@@ -1,4 +1,4 @@
-module Lainbit.Words.Landing (Facts, Course, Card, Bank, Figure, Picture(..), Step, Extra, Answer, Words, portuguese, english) where
+module Lainbit.Words.Landing (Facts, Course, Card, Bank, Stop, Answer, Words, portuguese, english) where
 
 import Prelude
 
@@ -34,15 +34,13 @@ type Bank = { name :: String, questions :: Int, first :: Int, last :: Int }
 
 type Answer = { question :: String, answer :: String }
 
-type Figure = { value :: String, label :: String }
-
-data Picture
-  = Screen { file :: String, alt :: String }
-  | Sticker { art :: String, tone :: String }
-
-type Step = { title :: String, text :: String, picture :: Picture }
-
-type Extra = { title :: String, text :: String, art :: String, tone :: String }
+type Stop =
+  { tone :: String
+  , art :: String
+  , title :: String
+  , text :: String
+  , shot :: Maybe { file :: String, alt :: String }
+  }
 
 type Words =
   { tag :: String
@@ -55,10 +53,8 @@ type Words =
   , hero :: { title :: String, mark :: String, lead :: String, start :: String, source :: String, logos :: Boolean }
   , shot :: { file :: String, alt :: String }
   , notes :: { next :: String, finish :: String }
-  , figures :: Array Figure
-  , steps :: { title :: String, list :: Array Step }
-  , course :: { title :: String, lead :: String, cards :: Array Card }
-  , extras :: Array Extra
+  , trail :: { title :: String, prop :: String, lead :: String, stops :: Array Stop }
+  , course :: { title :: String, prop :: String, lead :: String, cards :: Array Card }
   , questions :: { title :: String, list :: Array Answer }
   , closing :: { title :: String, text :: String, start :: String }
   , footer :: { made :: String, source :: String, links :: Array { name :: String, address :: String } }
@@ -98,50 +94,49 @@ portuguese facts =
       { next: "O que estudar hoje, do tamanho do seu dia"
       , finish: "Um toque e a tarefa está feita"
       }
-  , figures:
-      [ { value: grouped "pt-BR" facts.questions, label: "questões de provas" }
-      , { value: show facts.enemYears, label: "anos de ENEM" }
-      , { value: show facts.topics, label: "assuntos" }
-      , { value: grouped "pt-BR" facts.offers, label: "cursos no Sisu" }
-      ]
-  , steps:
-      { title: "Como funciona"
-      , list:
-          [ { title: "Um plano que cabe na sua semana"
+  , trail:
+      { title: "Do primeiro dia até a prova"
+      , prop: "/props/clock.webp"
+      , lead: "Cinco paradas, e o lainbit cuida da ordem."
+      , stops:
+          [ { tone: "blue"
+            , art: "/art/journal.webp"
+            , title: "Monte o plano em um minuto"
             , text: "Escolha a prova, a data e quanto tempo tem em cada dia. O lainbit distribui os " <> show facts.topics <> " assuntos até a prova e mostra quando você termina tudo."
-            , picture: Screen { file: "/shots/week.webp", alt: "Semana com os assuntos de cada dia e a data em que tudo termina" }
+            , shot: Just { file: "/shots/week.webp", alt: "Semana com os assuntos de cada dia e a data em que tudo termina" }
             }
-          , { title: "Questões de verdade, com gabarito oficial"
-            , text: grouped "pt-BR" facts.questions <> " questões do ENEM, da Fuvest e da Unicamp, por ano, área e assunto. Errou? Vira cartão de revisão com um toque."
-            , picture: Screen { file: "/shots/questions.webp", alt: "Questões do ENEM filtradas por área e ano" }
+          , { tone: "yellow"
+            , art: "/art/sheet.webp"
+            , title: "Resolva questões de verdade"
+            , text: grouped "pt-BR" facts.questions <> " questões do ENEM, da Fuvest e da Unicamp, com o gabarito oficial. Filtre por ano, área e assunto."
+            , shot: Just { file: "/shots/questions.webp", alt: "Questões do ENEM filtradas por área e ano" }
             }
-          , { title: "Redação toda semana"
-            , text: "Escreva sobre temas que já caíram no ENEM e na Fuvest, com uma hora no relógio. Antes de começar, o app ajuda você a montar a tese e a proposta de intervenção."
-            , picture: Sticker { art: "/art/Writing.webp", tone: "coral" }
+          , { tone: "coral"
+            , art: "/art/Writing.webp"
+            , title: "Escreva uma redação por semana"
+            , text: "Temas que já caíram no ENEM e na Fuvest, com uma hora no relógio. Antes de começar, o app ajuda você a montar a tese e a proposta de intervenção."
+            , shot: Nothing
             }
-          , { title: "Veja onde sua nota passa"
-            , text: "Faça um simulado com o relógio correndo e compare sua nota com as notas de corte de " <> grouped "pt-BR" facts.offers <> " cursos do Sisu, já com os pesos de cada um."
-            , picture: Screen { file: "/shots/sisu.webp", alt: "Busca de cursos de medicina no Sisu com a nota de corte de cada um" }
+          , { tone: "purple"
+            , art: "/art/alarm.webp"
+            , title: "Veja onde sua nota passa"
+            , text: "Faça um simulado com o relógio correndo e compare sua nota com o corte de " <> grouped "pt-BR" facts.offers <> " cursos do Sisu, já com os pesos de cada um."
+            , shot: Just { file: "/shots/sisu.webp", alt: "Busca de cursos de medicina no Sisu com a nota de corte de cada um" }
+            }
+          , { tone: "green"
+            , art: "/art/cards.webp"
+            , title: "Revise antes de esquecer"
+            , text: "Errou uma questão? Ela vira um cartão que volta na hora certa, e alguns minutos por dia seguram o que você aprendeu."
+            , shot: Nothing
             }
           ]
       }
   , course:
       { title: "Todas as matérias do ENEM"
+      , prop: "/props/globe.webp"
       , lead: show facts.topics <> " assuntos com o que cai na prova. Marque o que você já sabe e o plano pula."
       , cards: facts.subjects
       }
-  , extras:
-      [ { title: "Seu caderno fica com você"
-        , text: "Não precisa criar conta. Tudo fica salvo no seu navegador e pode ser baixado em Markdown quando quiser."
-        , art: "/art/parcel.webp"
-        , tone: "orange"
-        }
-      , { title: "E computação também"
-        , text: "Depois do vestibular, um curso completo de computação com " <> show facts.pt.courses <> " disciplinas de aulas gratuitas de universidades."
-        , art: "/art/Algorithms.webp"
-        , tone: "purple"
-        }
-      ]
   , questions:
       { title: "Perguntas frequentes"
       , list:
@@ -195,46 +190,43 @@ english facts =
       { next: "The next lecture is always one click away"
       , finish: "Say how many hours you have each week and see when you finish"
       }
-  , figures:
-      [ { value: show facts.en.courses, label: "disciplines" }
-      , { value: grouped "en" facts.en.lessons, label: "lectures" }
-      , { value: grouped "en" facts.en.hours, label: "hours of video" }
-      , { value: show facts.en.semesters, label: "semesters" }
-      ]
-  , steps:
-      { title: "How it works"
-      , list:
-          [ { title: "See the whole map"
+  , trail:
+      { title: "From the first lecture to the last"
+      , prop: "/props/clock.webp"
+      , lead: "Four stops, and lainbit keeps the order."
+      , stops:
+          [ { tone: "blue"
+            , art: "/art/journal.webp"
+            , title: "See the whole map"
             , text: "Computing split into " <> show facts.en.areas <> " areas, with disciplines in course order. Electives wait until you feel like it."
-            , picture: Screen { file: "/shots/areas.webp", alt: "Areas of computing, each with its map of disciplines" }
+            , shot: Just { file: "/shots/areas.webp", alt: "Areas of computing, each with its map of disciplines" }
             }
-          , { title: "Watch and take notes beside it"
-            , text: "Each discipline follows one full course, from the first lecture to the last. Write while you watch, stamped with the minute, and check off the goals of each module."
-            , picture: Screen { file: "/shots/discipline.webp", alt: "Data structures discipline with modules, goals and lectures" }
+          , { tone: "coral"
+            , art: "/art/Writing.webp"
+            , title: "Watch and take notes beside it"
+            , text: "Each discipline follows one full course, from the first lecture to the last. Write while you watch, stamped with the minute."
+            , shot: Just { file: "/shots/discipline.webp", alt: "Data structures discipline with modules, goals and lectures" }
             }
-          , { title: "Review before you forget"
+          , { tone: "purple"
+            , art: "/art/cards.webp"
+            , title: "Review before you forget"
             , text: "Whatever is worth remembering becomes a card. Each one comes back at the right time, and a few minutes a day keep what you learned."
-            , picture: Sticker { art: "/art/cards.webp", tone: "purple" }
+            , shot: Nothing
+            }
+          , { tone: "green"
+            , art: "/art/alarm.webp"
+            , title: "Know when you finish"
+            , text: "Say how many hours you have each week and the app shows the date you finish all " <> show facts.en.semesters <> " semesters."
+            , shot: Nothing
             }
           ]
       }
   , course:
       { title: "From your first program to distributed systems"
+      , prop: "/props/Functional.webp"
       , lead: "Full lecture series from MIT, Harvard, UC Berkeley, Carnegie Mellon, ETH Zurich and more, free to watch."
       , cards: facts.en.stages
       }
-  , extras:
-      [ { title: "Your notebook stays with you"
-        , text: "No account needed. Everything is saved in your browser, and you can download it as Markdown whenever you like."
-        , art: "/art/parcel.webp"
-        , tone: "orange"
-        }
-      , { title: "Open from end to end"
-        , text: "Every lecture is free to watch, and the whole app is open source on GitHub."
-        , art: "/art/Software.webp"
-        , tone: "sand"
-        }
-      ]
   , questions:
       { title: "Questions"
       , list:

@@ -6,7 +6,7 @@ import Data.Argonaut.Core (Json, stringify)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
 import Data.Foldable (foldMap)
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), maybe)
 import Data.String (Pattern(..))
 import Data.String as String
 import Data.Tuple (Tuple(..))
@@ -16,7 +16,7 @@ import Lainbit.Landing.Facts (Sources, found)
 import Lainbit.Landing.Llms (llms, llmsFull)
 import Lainbit.Landing.Sisu (sisuPages)
 import Lainbit.Tone (trackTone)
-import Lainbit.Words.Landing (Card, Picture(..), Step, Words, english, portuguese)
+import Lainbit.Words.Landing (Card, Stop, Words, english, portuguese)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.SVG as SVG
@@ -161,7 +161,7 @@ described words =
             , isAccessibleForFree: true
             , image: site <> words.shot.file
             , screenshot: site <> words.shot.file
-            , featureList: words.steps.list <#> _.title
+            , featureList: words.trail.stops <#> _.title
             , publisher: reference "/#organization"
             , offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" }
             }
@@ -186,9 +186,8 @@ body words =
   [ R.main_
       [ hero words
       , showcase words
-      , steps words
+      , trail words
       , course words
-      , extras words
       , questions words
       , closing words
       ]
@@ -236,9 +235,16 @@ hero words =
                 , if words.hero.logos then logos else empty
                 ]
             }
-        , R.img { className: "landing-friend", src: "/scenery/night-friend.webp", alt: "", width: "340", height: "300" }
+        , R.div
+            { className: "landing-props"
+            , _aria: Object.singleton "hidden" "true"
+            , children: props <#> \name -> R.img { className: "is-" <> name, src: "/props/" <> name <> ".webp", alt: "" }
+            }
         ]
     }
+
+props :: Array String
+props = [ "calendar", "pencil", "clock", "flask", "globe", "cards", "plant", "flame" ]
 
 showcase :: Words -> JSX
 showcase words =
@@ -254,12 +260,9 @@ showcase words =
                     , children: [ R.img { src: words.shot.file, alt: words.shot.alt, width: "1456", height: "817" } ]
                     }
                 , R.p { className: "landing-note is-finish", children: [ R.span_ [ R.text words.notes.finish ], arrow ] }
+                , R.div { className: "landing-petals", _aria: Object.singleton "hidden" "true", children: Array.replicate 14 (R.i_ []) }
+                , R.img { className: "landing-friend", src: "/scenery/night-friend.webp", alt: "", width: "340", height: "300" }
                 ]
-            }
-        , R.ul
-            { className: "landing-figures"
-            , children: words.figures <#> \figure ->
-                R.li_ [ R.strong_ [ R.text figure.value ], R.span_ [ R.text figure.label ] ]
             }
         ]
     }
@@ -269,6 +272,7 @@ marked title mark = case String.indexOf (Pattern mark) title of
   Nothing -> [ R.text title ]
   Just at ->
     [ R.text (String.take at title)
+    , R.img { className: "landing-buddy", src: "/art/bit.webp", alt: "", width: "480", height: "400" }
     , R.span
         { className: "landing-mark"
         , children:
@@ -277,7 +281,7 @@ marked title mark = case String.indexOf (Pattern mark) title of
                 { viewBox: "0 0 200 20"
                 , preserveAspectRatio: "none"
                 , _aria: Object.singleton "hidden" "true"
-                , children: [ SVG.path { d: "M4 13 C 50 5, 120 3, 196 10" } ]
+                , children: [ SVG.path { d: "M4 13 C 50 5, 120 3, 196 10", pathLength: "1" } ]
                 }
             ]
         }
@@ -311,49 +315,55 @@ arrow =
         ]
     }
 
-steps :: Words -> JSX
-steps words =
+titled :: String -> String -> JSX
+titled title prop = R.h2_ [ R.text title, R.img { className: "landing-inline", src: prop, alt: "", width: "200", height: "280" } ]
+
+trail :: Words -> JSX
+trail words =
   R.section
-    { className: "landing-section landing-steps"
+    { className: "landing-section landing-trail"
     , children:
-        [ R.h2_ [ R.text words.steps.title ]
+        [ titled words.trail.title words.trail.prop
+        , R.p { className: "landing-lead", children: [ R.text words.trail.lead ] }
         , R.ol
-            { className: "landing-timeline"
-            , children: Array.mapWithIndex step words.steps.list
+            { className: "landing-steps"
+            , children: Array.mapWithIndex stop words.trail.stops
             }
         ]
     }
 
-step :: Int -> Step -> JSX
-step index { title, text, picture } =
-  R.li_
-    [ R.span { className: "landing-dot", children: [ R.text (show (index + 1)) ] }
-    , R.div
-        { className: "landing-step-text"
-        , children: [ R.h3_ [ R.text title ], R.p_ [ R.text text ] ]
-        }
-    , pictured picture
-    ]
-
-pictured :: Picture -> JSX
-pictured = case _ of
-  Screen { file, alt } ->
-    R.figure
-      { className: "landing-step-shot"
-      , children: [ R.img { src: file, alt, width: "1440", height: "900", loading: "lazy" } ]
-      }
-  Sticker { art, tone } ->
-    R.figure
-      { className: "landing-sticker tone-" <> tone
-      , children: [ R.img { src: art, alt: "", width: "480", height: "400", loading: "lazy" } ]
-      }
+stop :: Int -> Stop -> JSX
+stop index { tone, art, title, text, shot } =
+  R.li
+    { className: "landing-step tone-" <> tone
+    , children:
+        [ R.div
+            { className: "landing-step-text"
+            , children:
+                [ R.span { className: "landing-step-number", children: [ R.text ("0" <> show (index + 1)) ] }
+                , R.h3_ [ R.text title ]
+                , R.p_ [ R.text text ]
+                ]
+            }
+        , R.div
+            { className: "landing-step-scene" <> maybe " is-art" (const "") shot
+            , children: case shot of
+                Just { file, alt } ->
+                  [ R.figure_ [ R.img { src: file, alt, width: "1456", height: "817", loading: "lazy" } ]
+                  , R.img { className: "landing-step-friend", src: art, alt: "", width: "480", height: "400", loading: "lazy" }
+                  ]
+                Nothing ->
+                  [ R.img { className: "landing-step-art", src: art, alt: "", width: "480", height: "400", loading: "lazy" } ]
+            }
+        ]
+    }
 
 course :: Words -> JSX
 course words =
   R.section
     { className: "landing-section landing-course"
     , children:
-        [ R.h2_ [ R.text words.course.title ]
+        [ titled words.course.title words.course.prop
         , R.p { className: "landing-lead", children: [ R.text words.course.lead ] }
         , R.ol
             { className: "landing-cards"
@@ -367,7 +377,8 @@ card { name, note, summary, track } =
   R.li
     { className: "landing-card tone-" <> trackTone track
     , children:
-        [ R.span_ [ R.text note ]
+        [ R.img { className: "landing-card-prop", src: "/props/" <> track <> ".webp", alt: "", width: "200", height: "280", loading: "lazy" }
+        , R.span_ [ R.text note ]
         , R.h3_ [ R.text name ]
         , R.p_ [ R.text summary ]
         ]
@@ -383,34 +394,13 @@ logos =
   where
   exams = [ Tuple "enem.svg" "ENEM", Tuple "fuvest.webp" "Fuvest", Tuple "unicamp.svg" "Unicamp" ]
 
-extras :: Words -> JSX
-extras words =
-  R.section
-    { className: "landing-section landing-extras"
-    , children: words.extras <#> \extra ->
-        R.article
-          { className: "landing-extra tone-" <> extra.tone
-          , children:
-              [ R.img { src: extra.art, alt: "", width: "480", height: "400", loading: "lazy" }
-              , R.h2_ [ R.text extra.title ]
-              , R.p_ [ R.text extra.text ]
-              ]
-          }
-    }
-
 questions :: Words -> JSX
 questions words =
   R.section
     { className: "landing-section landing-questions"
     , id: "faq"
     , children:
-        [ R.div
-            { className: "landing-questions-head"
-            , children:
-                [ R.h2_ [ R.text words.questions.title ]
-                , R.img { className: "landing-questions-art", src: "/art/journal.webp", alt: "", width: "480", height: "400", loading: "lazy" }
-                ]
-            }
+        [ titled words.questions.title "/props/cards.webp"
         , R.div
             { className: "landing-answers"
             , children: words.questions.list <#> \{ question, answer } ->
@@ -427,9 +417,15 @@ closing words =
   R.section
     { className: "landing-closing"
     , children:
-        [ R.h2_ [ R.text words.closing.title ]
-        , R.p { className: "landing-lead", children: [ R.text words.closing.text ] }
-        , R.a { className: "landing-button", href: "/app", children: [ R.text words.closing.start ] }
+        [ R.div
+            { className: "landing-closing-stage"
+            , children:
+                [ R.h2_ [ R.text words.closing.title ]
+                , R.p { className: "landing-lead", children: [ R.text words.closing.text ] }
+                , R.a { className: "landing-button", href: "/app", children: [ R.text words.closing.start ] }
+                , R.img { className: "landing-closing-friend", src: "/scenery/evening-friend.webp", alt: "", width: "340", height: "300", loading: "lazy" }
+                ]
+            }
         ]
     }
 
