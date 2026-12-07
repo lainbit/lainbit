@@ -1,0 +1,511 @@
+module Lainbit.Editor
+  ( Model (..)
+  , Menu (..)
+  , Selection (..)
+  , Awaiting (..)
+  , Range (..)
+  , Msg (..)
+  , Effect (..)
+  , open
+  , update
+  , document
+  , focusedRow
+  , activeField
+  , engaged
+  , quiet
+  , visible
+  , choices
+  , selectedSpan
+  , Screen (..)
+  , Line (..)
+  , Content (..)
+  , Field (..)
+  , Fold (..)
+  , screen
+  ) where
+
+import Data.List (find)
+import Data.Maybe (fromMaybe, isJust, listToMaybe)
+import Data.Set (Set)
+import Data.Set qualified as Set
+import Data.Text (Text)
+import Data.Text qualified as T
+import Lainbit.Completion (Insertion (NewPage), Item (..), Match)
+import Lainbit.Completion qualified as Completion
+import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
+import Lainbit.Document qualified as Document
+import Lainbit.Format (Continuation (..), Frame (..), Kind, Style)
+import Lainbit.Format qualified as Format
+import Lainbit.History (History (..))
+import Lainbit.History qualified as History
+import Lainbit.Markup (Token, tokenize)
+import Lainbit.Outline (Block)
+import Lainbit.Properties (Properties)
+
+data Model = Model
+  { history :: History Doc
+  , focus :: Maybe Caret
+  , moves :: Int
+  , typingIn :: Maybe Int
+  , folded :: Set Int
+  , menu :: Maybe Menu
+  , selection :: Maybe Selection
+  , awaiting :: Maybe Awaiting
+  , today :: Text
+  , pages :: [Text]
+  }
+  deriving stock (Show, Eq)
+
+data Menu = Menu
+  { match :: Match
+  , highlighted :: Int
+  }
+  deriving stock (Show, Eq)
+
+data Selection = Selection
+  { anchor :: Int
+  , tip :: Int
+  }
+  deriving stock (Show, Eq)
+
+data Awaiting = Awaiting
+  { target :: Int
+  , replacing :: Match
+  }
+  deriving stock (Show, Eq)
+
+data Range = Range
+  { start :: Int
+  , end :: Int
+  }
+  deriving stock (Show, Eq)
+
+data Msg
+  = Focus Int Int
+  | Blur Int
+  | Type Text Int
+  | Paste Text
+  | Break Range
+  | JoinAbove
+  | Unstyle
+  | GoUp
+  | GoDown
+  | WriteAtEnd
+  | Apply Style Range
+  | InsertCode Text
+  | TurnInto Int Kind
+  | ToggleTask Int
+  | ToggleFold Int
+  | Highlight Int
+  | Choose Int
+  | CloseMenu
+  | LinkCreatedPage Text
+  | Select Int
+  | ExtendTo Int
+  | SelectAll
+  | Unselect
+  | Nest Int
+  | Move Int
+  | Drop Int Place
+  | Paint (Maybe Text)
+  | Duplicate
+  | Copy
+  | Cut
+  | Erase
+  | SetProperty Text (Maybe Text)
+  | SetPages [Text]
+  | Undo
+  | Redo
+  deriving stock (Show, Eq)
+
+data Effect
+  = Save [Block]
+  | CopyText Text
+  | CreatePage
+  deriving stock (Show, Eq)
+
+open :: Text -> [Text] -> [Block] -> Model
+open today pages blocks =
+  Model
+    { history = History.start (Document.fromBlocks blocks)
+    , focus = Nothing
+    , moves = 0
+    , typingIn = Nothing
+    , folded = Set.empty
+    , menu = Nothing
+    , selection = Nothing
+    , awaiting = Nothing
+    , today = today
+    , pages = pages
+    }
+
+document :: Model -> Doc
+document model = model.history.current
+
+focusedRow :: Model -> Maybe Row
+focusedRow model = do
+  at <- model.focus
+  Document.rowAt at.row (document model)
+
+activeField :: Model -> Maybe (Int, Field)
+activeField model = do
+  at <- model.focus
+  r <- focusedRow model
+  pure (r.rowId, fieldOf model r at)
+
+engaged :: Model -> Bool
+engaged model = isJust model.focus || isJust model.selection
+
+quiet :: Model -> Model
+quiet model = model {focus = Nothing, selection = Nothing, menu = Nothing}
+
+visible :: Model -> Doc
+visible model = doc {rows = Document.visibleRows model.folded doc}
+  where
+    doc = document model
+
+choices :: Model -> [Item]
+choices model = case model.menu of
+  Just shown -> Completion.items model.today model.pages shown.match
+  Nothing -> []
+
+selectedSpan :: Model -> Maybe Span
+selectedSpan model = do
+  chosen <- model.selection
+  pure (Document.ordered chosen.anchor chosen.tip (document model))
+
+type Step = (Model, [Effect])
+
+update :: Msg -> Model -> Step
+update msg model = case msg of
+  Focus key at -> case Document.rowAt key doc of
+    Just r -> still (moveTo (Caret key (T.length (Format.frame r.text).opening + at)) model)
+    Nothing -> still model
+  Blur key
+    | fmap (.row) model.focus == Just key -> still (model {focus = Nothing, menu = Nothing})
+    | otherwise -> still model
+  Type new at -> onFocused (typed new at)
+  Paste source -> onFocused $ \r -> edited (Document.paste r.rowId (Document.fromPlain source) doc) model
+  Break range -> onFocused (broken range)
+  JoinAbove -> onFocused $ \r -> edited (Document.mergeUp r.rowId doc) model
+  Unstyle -> onFocused $ \r ->
+    let plain = if Format.isCode r.text then "" else Format.body r.text
+     in apply (Edit (Document.setText r.rowId plain doc) (Caret r.rowId 0)) model
+  GoUp -> onFocused $ \r -> still (maybe model (`moveTo` model) (Document.caretAbove r.rowId (visible model)))
+  GoDown -> onFocused goDown
+  WriteAtEnd -> case lastRow of
+    Just r | T.null r.text -> still (moveTo (Caret r.rowId 0) model)
+    _ -> apply (Document.append "" doc) model
+  Apply style range -> styled style range
+  InsertCode language -> insertCode (Format.codeBlock language)
+  TurnInto key kind -> retext key (Format.turnInto kind)
+  ToggleTask key -> retext key Format.flipTask
+  ToggleFold key -> still (model {folded = toggled key model.folded})
+  Highlight index -> still (highlight index model)
+  Choose index -> choose index
+  CloseMenu -> still (model {menu = Nothing})
+  LinkCreatedPage name -> linkPage name
+  Select key -> still (select (Selection key key) model)
+  ExtendTo key -> still (select (Selection (anchorFor key) key) model)
+  SelectAll -> case (listToMaybe shownRows, listToMaybe (reverse shownRows)) of
+    (Just top, Just bottom) -> still (select (Selection top.rowId bottom.rowId) model)
+    _ -> still model
+  Unselect -> still (model {selection = Nothing})
+  Nest delta -> onTarget (Document.shiftSpan delta)
+  Move direction -> case (model.selection, model.focus) of
+    (Nothing, Just at) ->
+      let move = if direction < 0 then Document.moveUp else Document.moveDown
+       in change (maybe doc (.doc) (move at doc)) model
+    _ -> onTarget (Document.moveSpan direction)
+  Drop key place -> change (fromMaybe doc (Document.relocate (spanAround key) place doc)) model
+  Paint color -> onTarget (painted color)
+  Duplicate -> onTarget Document.duplicate
+  Copy -> (model, [CopyText (Document.toPlain (targetRows doc)) | isJust targetSpan])
+  Cut ->
+    let (erased, effects) = erase
+     in (erased, [CopyText (Document.toPlain (targetRows doc)) | isJust targetSpan] <> effects)
+  Erase -> erase
+  SetProperty key new -> change (Document.setProperty key new doc) model
+  SetPages names -> still (model {pages = names})
+  Undo -> travel (History.undo model.history)
+  Redo -> travel (History.redo model.history)
+  where
+    doc = document model
+    shownRows = (visible model).rows
+    lastRow = listToMaybe (reverse doc.rows)
+
+    onFocused :: (Row -> Step) -> Step
+    onFocused act = maybe (still model) act (focusedRow model)
+
+    typed :: Text -> Int -> Row -> Step
+    typed new at r =
+      let shape = Format.frame r.text
+          code = Format.isCode r.text
+          raw = shape.opening <> new <> shape.closing
+          formatted = if T.null shape.opening then Format.autoformat raw else raw
+          offset = T.length shape.opening + at + T.length formatted - T.length raw
+          changed = Document.setText r.rowId formatted doc
+          sameGroup = model.typingIn == Just r.rowId
+          remember = if sameGroup then History.replaceCurrent else History.record
+          suggestion = if code then Nothing else Completion.detect formatted offset
+          written =
+            model
+              { history = remember changed model.history
+              , typingIn = Just r.rowId
+              , focus = Just (Caret r.rowId offset)
+              , menu = fmap (`Menu` 0) suggestion
+              }
+          reshaped = T.length (Format.frame formatted).opening /= T.length shape.opening
+       in (if reshaped then moveTo (Caret r.rowId offset) written else written, [save changed])
+
+    broken :: Range -> Row -> Step
+    broken range r
+      | Format.isCode r.text = still model
+      | Format.afterQuestion r.text from to = apply (Document.addChild r.rowId doc) model
+      | Just (Continuation marker bare) <- Format.continuing r.text
+      , bare || from >= T.length marker =
+          if bare
+            then apply (Edit (Document.setText r.rowId "" doc) (Caret r.rowId 0)) model
+            else edited (continuedWith marker <$> Document.split r.rowId from to doc) model
+      | otherwise = edited (Document.split r.rowId from to doc) model
+      where
+        shift = T.length (Format.frame r.text).opening
+        from = shift + range.start
+        to = shift + range.end
+
+    continuedWith :: Text -> Edit -> Edit
+    continuedWith marker (Edit new at) =
+      let rest = maybe "" (.text) (Document.rowAt at.row new)
+       in Edit (Document.setText at.row (marker <> rest) new) (Caret at.row (T.length marker))
+
+    goDown :: Row -> Step
+    goDown r = case Document.caretBelow r.rowId (visible model) of
+      Just below -> still (moveTo below model)
+      Nothing
+        | Format.isCode r.text ->
+            let end = T.length r.text
+             in edited (Document.split r.rowId end end doc) model
+        | otherwise -> still model
+
+    styled :: Style -> Range -> Step
+    styled style range = case focusedRow model of
+      Just r
+        | not (Format.isCode r.text) ->
+            let shift = T.length (Format.frame r.text).opening
+             in restyle doc r.rowId r.text (shift + range.start) (shift + range.end)
+        | otherwise -> onBlank (Document.insertAfter r.rowId "" doc)
+      Nothing -> onBlank blankAtEnd
+      where
+        onBlank (Edit new at) = restyle new at.row "" 0 0
+
+        restyle base key source from to =
+          let (new, offset) = Format.style style source from to
+              (moved, effects) = apply (Edit (Document.setText key new base) (Caret key offset)) model
+           in (moved {menu = fmap (`Menu` 0) (Completion.detect new offset)}, effects)
+
+    blankAtEnd :: Edit
+    blankAtEnd = case lastRow of
+      Just r | T.null r.text -> Edit doc (Caret r.rowId 0)
+      _ -> Document.append "" doc
+
+    insertCode :: Text -> Step
+    insertCode snippet = case focusedRow model of
+      Just r
+        | T.null r.text -> apply (Edit (Document.setText r.rowId snippet doc) (Caret r.rowId inside)) model
+        | otherwise -> apply (within (Document.insertAfter r.rowId snippet doc)) model
+      Nothing ->
+        let Edit new at = blankAtEnd
+         in apply (Edit (Document.setText at.row snippet new) (Caret at.row inside)) model
+      where
+        inside = T.length (Format.frame snippet).opening
+        within (Edit new at) = Edit new (Caret at.row inside)
+
+    retext :: Int -> (Text -> Text) -> Step
+    retext key f = case Document.rowAt key doc of
+      Just r -> change (Document.setText key (f r.text) doc) model
+      Nothing -> still model
+
+    choose :: Int -> Step
+    choose index = fromMaybe (still model) $ do
+      shown <- model.menu
+      r <- focusedRow model
+      item <- listToMaybe (drop index (choices model))
+      pure $ case item.insertion of
+        NewPage -> (model {menu = Nothing, awaiting = Just (Awaiting r.rowId shown.match)}, [CreatePage])
+        insertion -> accepted shown.match insertion r
+
+    linkPage :: Text -> Step
+    linkPage name = fromMaybe (still model) $ do
+      waiting <- model.awaiting
+      r <- Document.rowAt waiting.target doc
+      let (linked, effects) = accepted waiting.replacing (Completion.pageLink name) r
+      pure (linked {awaiting = Nothing}, effects)
+
+    accepted :: Match -> Completion.Insertion -> Row -> Step
+    accepted found insertion r =
+      let (new, offset) = Completion.accept found insertion r.text
+       in apply (Edit (Document.setText r.rowId new doc) (Caret r.rowId offset)) model
+
+    anchorFor :: Int -> Int
+    anchorFor key = case (model.selection, model.focus) of
+      (Just chosen, _) -> chosen.anchor
+      (Nothing, Just at) -> at.row
+      (Nothing, Nothing) -> key
+
+    targetSpan :: Maybe Span
+    targetSpan = case selectedSpan model of
+      Just chosen -> Just chosen
+      Nothing -> Document.single . (.row) <$> model.focus
+
+    targetRows :: Doc -> [Row]
+    targetRows base = maybe [] (`Document.spanRows` base) targetSpan
+
+    onTarget :: (Span -> Doc -> Doc) -> Step
+    onTarget act = case targetSpan of
+      Just chosen -> change (act chosen doc) model
+      Nothing -> still model
+
+    spanAround :: Int -> Span
+    spanAround key = case selectedSpan model of
+      Just chosen | any ((== key) . (.rowId)) (Document.spanRows chosen doc) -> chosen
+      _ -> Document.single key
+
+    painted :: Maybe Text -> Span -> Doc -> Doc
+    painted color chosen base =
+      foldr (\r -> Document.setColor r.rowId color) base (Document.spanRows chosen base)
+
+    erase :: Step
+    erase =
+      let (erased, effects) = onTarget Document.remove
+       in (erased {selection = Nothing, focus = Nothing, menu = Nothing}, effects)
+
+    travel :: Maybe (History Doc) -> Step
+    travel Nothing = still model
+    travel (Just moved) =
+      let restored = model {history = moved, typingIn = Nothing, menu = Nothing}
+          back = model.focus >>= (`caretAfter` moved.current)
+       in (maybe restored (`moveTo` restored) back, [save moved.current])
+
+    caretAfter :: Caret -> Doc -> Maybe Caret
+    caretAfter at new = case Document.rowAt at.row new of
+      Just r -> Just (Caret r.rowId (min at.offset (T.length r.text)))
+      Nothing -> do
+        let index = length (takeWhile ((/= at.row) . (.rowId)) doc.rows)
+        r <- listToMaybe (drop (min index (length new.rows - 1)) new.rows)
+        pure (Caret r.rowId (T.length r.text))
+
+still :: Model -> Step
+still model = (model, [])
+
+save :: Doc -> Effect
+save = Save . Document.toBlocks
+
+change :: Doc -> Model -> Step
+change new model
+  | new == document model = still model
+  | otherwise = (model {history = History.record new model.history, typingIn = Nothing}, [save new])
+
+apply :: Edit -> Model -> Step
+apply (Edit new at) model =
+  let (changed, effects) = change new model
+   in (moveTo at changed, effects)
+
+edited :: Maybe Edit -> Model -> Step
+edited result model = maybe (still model) (`apply` model) result
+
+moveTo :: Caret -> Model -> Model
+moveTo at model = model {focus = Just at, moves = model.moves + 1, menu = Nothing, selection = Nothing}
+
+select :: Selection -> Model -> Model
+select chosen model = model {selection = Just chosen, focus = Nothing, menu = Nothing}
+
+highlight :: Int -> Model -> Model
+highlight index model = case (model.menu, length (choices model)) of
+  (Just shown, count) | count > 0 -> model {menu = Just (Menu shown.match (index `mod` count))}
+  _ -> model
+
+toggled :: Int -> Set Int -> Set Int
+toggled key keys
+  | key `Set.member` keys = Set.delete key keys
+  | otherwise = Set.insert key keys
+
+data Screen = Screen
+  { heading :: Properties
+  , body :: [Line]
+  , suggestions :: [Item]
+  , suggested :: Int
+  }
+  deriving stock (Show, Eq)
+
+data Line = Line
+  { key :: Int
+  , level :: Int
+  , kind :: Kind
+  , tint :: Maybe Text
+  , source :: Text
+  , content :: Content
+  , field :: Maybe Field
+  , fold :: Fold
+  , selected :: Bool
+  }
+  deriving stock (Show, Eq)
+
+data Content
+  = Prose [Token]
+  | Code Text Text
+  | Divider
+  deriving stock (Show, Eq)
+
+data Field = Field
+  { input :: Text
+  , cursor :: Int
+  , revision :: Int
+  }
+  deriving stock (Show, Eq)
+
+data Fold = Leaf | Expanded | Collapsed
+  deriving stock (Show, Eq)
+
+screen :: Model -> Screen
+screen model =
+  Screen
+    { heading = doc.properties
+    , body = map line (visible model).rows
+    , suggestions = choices model
+    , suggested = maybe 0 (.highlighted) model.menu
+    }
+  where
+    doc = document model
+    chosen = Set.fromList (maybe [] (map (.rowId) . (`Document.spanRows` doc)) (selectedSpan model))
+
+    line :: Row -> Line
+    line r =
+      Line
+        { key = r.rowId
+        , level = r.indent
+        , kind = Format.kindOf r.text
+        , tint = r.color
+        , source = (Format.frame r.text).value
+        , content = contentOf r.text
+        , field = fieldOf model r <$> find ((== r.rowId) . (.row)) model.focus
+        , fold = foldOf r
+        , selected = r.rowId `Set.member` chosen
+        }
+
+    contentOf :: Text -> Content
+    contentOf source
+      | Just shape <- Format.codeFrame source = Code (T.strip (T.drop 3 shape.opening)) shape.value
+      | source == "---" = Divider
+      | otherwise = Prose (tokenize (Format.body source))
+
+    foldOf :: Row -> Fold
+    foldOf r
+      | not (Document.hasChildren r.rowId doc) = Leaf
+      | r.rowId `Set.member` model.folded = Collapsed
+      | otherwise = Expanded
+
+fieldOf :: Model -> Row -> Caret -> Field
+fieldOf model r at = Field shape.value (max 0 (min (T.length shape.value) inside)) model.moves
+  where
+    shape = Format.frame r.text
+    inside = at.offset - T.length shape.opening
