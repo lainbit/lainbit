@@ -1,0 +1,165 @@
+module EditorSpec (spec) where
+
+import Data.Maybe (isJust, listToMaybe, mapMaybe)
+import Data.Text (Text)
+import Data.Text qualified as T
+import Lainbit.Document (Caret (..), Doc, Place (..))
+import Lainbit.Document qualified as Document
+import Lainbit.Editor (Effect (..), Field (..), Line (..), Model (..), Msg (..), Range (..), Screen (..), open, update)
+import Lainbit.Editor qualified as Editor
+import Lainbit.Format (Style (Bold))
+import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
+import Lainbit.Markup (Token (..), tokenize)
+import Lainbit.Outline (Block (Block), normalize)
+import Lainbit.Search (finds)
+import Test.Hspec
+import Test.Hspec.QuickCheck (prop)
+import Test.QuickCheck
+
+spec :: Spec
+spec = do
+  describe "Document" $ do
+    prop "blocks survive a round trip" $
+      forAll someBlocks $ \blocks ->
+        Document.toBlocks (Document.fromBlocks blocks) === (if null blocks then [Block 0 ""] else blocks)
+
+    it "keeps page properties and block colors" $ do
+      let blocks = [Block 0 "cor:: rosa\nicone:: 🌱", Block 0 "a\ncor:: azul"]
+      Document.toBlocks (Document.fromBlocks blocks) `shouldBe` blocks
+
+  describe "Editor" $ do
+    prop "no command sequence breaks the tree or loses the focus" $
+      forAll someBlocks $ \blocks ->
+        forAll (listOf someMsg) $ \msgs ->
+          let model = run msgs blocks
+              doc = Editor.document model
+           in conjoin
+                [ normalize (Document.toBlocks doc) === Document.toBlocks doc
+                , counterexample "focus on a missing block" (focusExists model doc)
+                ]
+
+    it "Enter continues the list" $
+      contents (run [Focus 0 3, Break (Range 3 3), Type "milk" 4] [Block 0 "- tea"])
+        `shouldBe` [Block 0 "- tea", Block 0 "- milk"]
+
+    it "Enter on an empty item leaves the list" $
+      contents (run [Focus 0 0, Break (Range 0 0)] [Block 0 "- "]) `shouldBe` [Block 0 ""]
+
+    it "Enter after a question opens its answer" $
+      contents (run [Focus 0 2, Break (Range 2 2)] [Block 0 "Q? #card"])
+        `shouldBe` [Block 0 "Q? #card", Block 1 ""]
+
+    it "undoes typing as one step and redoes it" $ do
+      let typing = [Focus 0 0, Type "h" 1, Type "hi" 2]
+      contents (run (typing <> [Undo]) [Block 0 ""]) `shouldBe` [Block 0 ""]
+      contents (run (typing <> [Undo, Redo]) [Block 0 ""]) `shouldBe` [Block 0 "hi"]
+
+    it "[] becomes a task and its marker leaves the field" $ do
+      let model = run [Focus 0 0, Type "[] " 3] [Block 0 ""]
+      contents model `shouldBe` [Block 0 "TODO "]
+      fieldAt model `shouldBe` Just ("", 0)
+
+    it "/haskell creates a code block with the cursor inside" $ do
+      let model = run [Focus 0 0, Type "/haskell" 8, Choose 0] [Block 0 ""]
+      contents model `shouldBe` [Block 0 "```haskell\n\n```"]
+      fieldAt model `shouldBe` Just ("", 0)
+
+    it "typing code leaves the fences alone" $
+      contents (run [Focus 0 0, Type "main = pure ()" 14] [Block 0 "```haskell\n\n```"])
+        `shouldBe` [Block 0 "```haskell\nmain = pure ()\n```"]
+
+    it "the page command asks for a page and then links to it" $ do
+      let asking = run [Focus 0 0, Type "/página" 7] [Block 0 ""]
+          (waiting, effects) = update (Choose 0) asking
+      effects `shouldBe` [CreatePage]
+      contents (fst (update (LinkCreatedPage "Cálculo") waiting)) `shouldBe` [Block 0 "[[Cálculo]]"]
+
+    it "bold wraps the selection" $
+      contents (run [Focus 0 0, Apply Bold (Range 0 2)] [Block 0 "hi"]) `shouldBe` [Block 0 "**hi**"]
+
+    it "moving a block carries its children" $
+      contents (run [Focus 0 0, Move 1] [Block 0 "a", Block 1 "child", Block 0 "b"])
+        `shouldBe` [Block 0 "b", Block 0 "a", Block 1 "child"]
+
+    it "cut copies and saves" $
+      snd (update Cut (run [Select 1] [Block 0 "a", Block 0 "b"]))
+        `shouldBe` [CopyText "b", Save [Block 0 "a"]]
+
+    it "does not save when nothing changed" $
+      snd (update (Nest 1) (run [Focus 0 0] [Block 0 "a"])) `shouldBe` []
+
+  describe "Keymap" $ do
+    it "Backspace joins with the block above unless it is code" $ do
+      let pressed = keymap [] `flip` plainKey Backspace
+      pressed (run [Focus 1 0] [Block 0 "a", Block 0 "b"]) `shouldBe` Just JoinAbove
+      pressed (run [Focus 0 0] [Block 0 "a"]) `shouldBe` Nothing
+      pressed (run [Focus 1 0] [Block 0 "```c\n\n```", Block 0 "b"]) `shouldBe` Nothing
+
+    it "digits paint the selected blocks" $ do
+      let selected = run [Select 0] [Block 0 "a"]
+      keymap ["azul", "rosa"] selected (plainKey (Letter '2')) `shouldBe` Just (Paint (Just "rosa"))
+      keymap ["azul", "rosa"] selected (plainKey (Letter '0')) `shouldBe` Just (Paint Nothing)
+      keymap ["azul", "rosa"] selected (plainKey (Letter '3')) `shouldBe` Nothing
+
+    it "undoes even when no block is focused" $
+      keymap [] (open "2026-12-13" [] []) (KeyPress (Letter 'z') True False False (Range 0 0) False)
+        `shouldBe` Just Undo
+
+  describe "Markup" $
+    it "splits bold, math and links" $
+      tokenize "a **b** $x^2$ [[Álgebra]]"
+        `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
+
+  describe "Search" $
+    it "ignores accents and case" $
+      finds "calculo" "Cálculo I" `shouldBe` True
+
+run :: [Msg] -> [Block] -> Model
+run msgs blocks = foldl (\model msg -> fst (update msg model)) (open "2026-12-13" ["Álgebra"] blocks) msgs
+
+contents :: Model -> [Block]
+contents = Document.toBlocks . Editor.document
+
+fieldAt :: Model -> Maybe (Text, Int)
+fieldAt model = do
+  found <- listToMaybe (mapMaybe (.field) (Editor.screen model).body)
+  pure (found.input, found.cursor)
+
+focusExists :: Model -> Doc -> Bool
+focusExists model doc = maybe True (\at -> isJust (Document.rowAt at.row doc)) model.focus
+
+plainKey :: Key -> KeyPress
+plainKey pressed = KeyPress pressed False False False (Range 0 0) False
+
+someBlocks :: Gen [Block]
+someBlocks = normalize <$> listOf (Block <$> choose (0, 3) <*> someText)
+
+someText :: Gen Text
+someText = T.pack <$> listOf (elements "ab -\n#[]/é")
+
+someMsg :: Gen Msg
+someMsg =
+  oneof
+    [ Focus <$> someKey <*> choose (0, 4)
+    , Type <$> someText <*> choose (0, 4)
+    , Paste <$> someText
+    , Break <$> someRange
+    , Apply <$> elements [minBound .. maxBound] <*> someRange
+    , ExtendTo <$> someKey
+    , Select <$> someKey
+    , ToggleFold <$> someKey
+    , Drop <$> someKey <*> (elements [Before, Inside, After] <*> someKey)
+    , Nest <$> elements [-1, 1]
+    , Move <$> elements [-1, 1]
+    , Choose <$> choose (0, 3)
+    , elements [JoinAbove, Unstyle, GoUp, GoDown, WriteAtEnd, SelectAll, Duplicate, Cut, Erase, Undo, Redo]
+    ]
+
+someKey :: Gen Int
+someKey = choose (0, 8)
+
+someRange :: Gen Range
+someRange = do
+  from <- choose (0, 4)
+  size <- choose (0, 3)
+  pure (Range from (from + size))
