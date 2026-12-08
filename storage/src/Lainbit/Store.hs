@@ -1,0 +1,139 @@
+module Lainbit.Store
+  ( Store
+  , openStore
+  , exclusively
+  , validName
+  , pageNames
+  , loadPage
+  , loadPages
+  , savePage
+  , renamePage
+  , trashPage
+  , loadProgress
+  , saveProgress
+  ) where
+
+import Control.Concurrent.MVar (MVar, newMVar, withMVar)
+import Control.Monad (when)
+import Data.Aeson (eitherDecodeStrict, encode)
+import Data.ByteString qualified as BS
+import Data.ByteString.Lazy qualified as LBS
+import Data.Char (chr, digitToInt, isAlphaNum, isHexDigit, ord)
+import Data.List (find, sortOn)
+import Data.Maybe (fromMaybe)
+import Data.Text qualified as T
+import Data.Text.Encoding (decodeUtf8With, encodeUtf8)
+import Data.Text.Encoding.Error (lenientDecode)
+import Data.Time.Clock (getCurrentTime)
+import Data.Time.Format (defaultTimeLocale, formatTime)
+import Lainbit.Notes (Page (..), PageName, isJournal, nameKey, sameName)
+import Lainbit.Outline (Block, parse, render)
+import Lainbit.Progress (Progress, emptyProgress)
+import Numeric (showHex)
+import System.Directory (createDirectoryIfMissing, doesFileExist, listDirectory, renameFile)
+import System.FilePath (dropExtension, takeExtension, takeFileName, (<.>), (</>))
+
+data Store = Store
+  { root :: FilePath
+  , lock :: MVar ()
+  }
+
+openStore :: FilePath -> IO Store
+openStore path = do
+  mapM_ (createDirectoryIfMissing True . (path </>)) ["pages", "journals", "trash"]
+  Store path <$> newMVar ()
+
+exclusively :: Store -> IO a -> IO a
+exclusively store = withMVar store.lock . const
+
+validName :: PageName -> Bool
+validName name =
+  not (T.null (T.strip name))
+    && T.strip name == name
+    && BS.length (encodeUtf8 (T.pack (encodeName name))) <= 240
+
+pageNames :: Store -> IO [PageName]
+pageNames store = sortOn nameKey . concat <$> mapM names ["journals", "pages"]
+  where
+    names dir = do
+      files <- listDirectory (store.root </> dir)
+      pure [decodeName (dropExtension f) | f <- files, takeExtension f == ".md"]
+
+loadPage :: Store -> PageName -> IO Page
+loadPage store requested = existingName store requested >>= readPage store
+
+loadPages :: Store -> IO [Page]
+loadPages store = pageNames store >>= mapM (readPage store)
+
+readPage :: Store -> PageName -> IO Page
+readPage store name = do
+  exists <- doesFileExist path
+  content <- if exists then parse . decodeUtf8With lenientDecode <$> BS.readFile path else pure []
+  pure Page {name = name, blocks = content}
+  where
+    path = pagePath store name
+
+savePage :: Store -> PageName -> [Block] -> IO PageName
+savePage store requested blocks = do
+  name <- existingName store requested
+  writeAtomically (pagePath store name) (encodeUtf8 (render blocks))
+  pure name
+
+renamePage :: Store -> PageName -> PageName -> IO ()
+renamePage store old new = renameFile (pagePath store old) (pagePath store new)
+
+trashPage :: Store -> PageName -> IO ()
+trashPage store requested = do
+  name <- existingName store requested
+  exists <- doesFileExist (pagePath store name)
+  when exists $ do
+    stamp <- formatTime defaultTimeLocale "%Y%m%d%H%M%S%q" <$> getCurrentTime
+    renameFile (pagePath store name) (store.root </> "trash" </> stamp <> "-" <> takeFileName (pagePath store name))
+
+existingName :: Store -> PageName -> IO PageName
+existingName store requested =
+  fromMaybe requested . find (sameName requested) <$> pageNames store
+
+pagePath :: Store -> PageName -> FilePath
+pagePath store name = store.root </> dir </> encodeName name <.> "md"
+  where
+    dir = if isJournal name then "journals" else "pages"
+
+encodeName :: PageName -> FilePath
+encodeName = concatMap encodeChar . T.unpack
+  where
+    encodeChar c
+      | isAlphaNum c || c `elem` (" -_" :: String) || ord c > 0xff = [c]
+      | otherwise = '%' : pad (showHex (ord c) "")
+    pad hex = replicate (2 - length hex) '0' <> hex
+
+decodeName :: FilePath -> PageName
+decodeName = T.pack . go
+  where
+    go ('%' : a : b : rest)
+      | isHexDigit a && isHexDigit b = chr (16 * digitToInt a + digitToInt b) : go rest
+    go (c : rest) = c : go rest
+    go [] = []
+
+loadProgress :: Store -> IO Progress
+loadProgress store = do
+  exists <- doesFileExist path
+  if exists
+    then either corrupted pure . eitherDecodeStrict =<< BS.readFile path
+    else pure emptyProgress
+  where
+    path = progressPath store
+    corrupted e = ioError (userError (path <> " não pôde ser lido: " <> e))
+
+saveProgress :: Store -> Progress -> IO ()
+saveProgress store = writeAtomically (progressPath store) . LBS.toStrict . encode
+
+progressPath :: Store -> FilePath
+progressPath store = store.root </> "progress.json"
+
+writeAtomically :: FilePath -> BS.ByteString -> IO ()
+writeAtomically path content = do
+  BS.writeFile temporary content
+  renameFile temporary path
+  where
+    temporary = path <> ".tmp"
