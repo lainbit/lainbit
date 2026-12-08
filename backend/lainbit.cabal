@@ -1,0 +1,45 @@
+cabal-version:      3.0
+name:               lainbit
+version:            0.1.0.0
+synopsis:           Web server for lainbit
+build-type:         Simple
+
+common shared
+    default-language:   GHC2021
+    default-extensions: DeriveAnyClass
+                        DerivingStrategies
+                        DuplicateRecordFields
+                        LambdaCase
+                        NoFieldSelectors
+                        OverloadedRecordDot
+                        OverloadedStrings
+    ghc-options:        -Wall -Wcompat -Wincomplete-uni-patterns
+
+library
+    import:           shared
+    hs-source-dirs:   src
+    exposed-modules:  Lainbit.Api
+                      Lainbit.Server
+    build-depends:    base >=4.18 && <5
+                    , aeson >=2.1 && <2.4
+                    , bytestring
+                    , containers
+                    , lainbit-core
+                    , lainbit-storage
+                    , servant >=0.20 && <0.21
+                    , servant-server >=0.20 && <0.21
+                    , text >=2.0 && <2.2
+                    , time
+                    , wai-app-static >=3.1 && <3.3
+
+executable lainbit
+    import:           shared
+    hs-source-dirs:   app
+    main-is:          Main.hs
+    ghc-options:      -threaded -rtsopts
+    build-depends:    base
+                    , lainbit
+                    , lainbit-core
+                    , lainbit-storage
+                    , text
+                    , warp >=3.3 && <3.5
