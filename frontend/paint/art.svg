@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="bear">
+<path d="M-19-16v13M19-16v13" stroke-width="9"/>
+<circle cx="-30" cy="-91" r="15" fill="#fff8ea"/><circle cx="30" cy="-91" r="15" fill="#fff8ea"/>
+<circle cx="-30" cy="-91" r="5" fill="var(--tone)" stroke="none"/><circle cx="30" cy="-91" r="5" fill="var(--tone)" stroke="none"/>
+<rect x="-46" y="-98" width="92" height="84" rx="34" fill="#fff8ea"/>
+<circle cx="-30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/><circle cx="30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/>
+<ellipse cx="-16" cy="-61" rx="5" ry="7" fill="var(--outline)" stroke="none"/><ellipse cx="16" cy="-61" rx="5" ry="7" fill="var(--outline)" stroke="none"/><circle cx="-14" cy="-64" r="2" fill="#fff" stroke="none"/><circle cx="18" cy="-64" r="2" fill="#fff" stroke="none"/><path d="M-7-48q7 8 14 0" stroke-width="4"/>
+</g>
+<g id="think">
+<path d="M-19-16v13M19-16v13" stroke-width="9"/>
+<circle cx="-30" cy="-91" r="15" fill="#fff8ea"/><circle cx="30" cy="-91" r="15" fill="#fff8ea"/>
+<circle cx="-30" cy="-91" r="5" fill="var(--tone)" stroke="none"/><circle cx="30" cy="-91" r="5" fill="var(--tone)" stroke="none"/>
+<rect x="-46" y="-98" width="92" height="84" rx="34" fill="#fff8ea"/>
+<circle cx="-30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/><circle cx="30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/>
+<ellipse cx="-11" cy="-68" rx="5" ry="7" fill="var(--outline)" stroke="none"/><ellipse cx="20" cy="-68" rx="5" ry="7" fill="var(--outline)" stroke="none"/><circle cx="-9" cy="-71" r="2" fill="#fff" stroke="none"/><circle cx="22" cy="-71" r="2" fill="#fff" stroke="none"/><path d="M0-49h9" stroke-width="4"/>
+</g>
+<g id="joy">
+<path d="M-19-16v13M19-16v13" stroke-width="9"/>
+<circle cx="-30" cy="-91" r="15" fill="#fff8ea"/><circle cx="30" cy="-91" r="15" fill="#fff8ea"/>
+<circle cx="-30" cy="-91" r="5" fill="var(--tone)" stroke="none"/><circle cx="30" cy="-91" r="5" fill="var(--tone)" stroke="none"/>
+<rect x="-46" y="-98" width="92" height="84" rx="34" fill="#fff8ea"/>
+<circle cx="-30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/><circle cx="30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/>
+<path d="M-23-59q7-9 14 0M9-59q7-9 14 0" stroke-width="4"/><path d="M-9-50q9 15 18 0z" fill="var(--outline)" stroke-width="3"/>
+</g>
+<g id="sleepy">
+<path d="M-19-16v13M19-16v13" stroke-width="9"/>
+<circle cx="-30" cy="-91" r="15" fill="#fff8ea"/><circle cx="30" cy="-91" r="15" fill="#fff8ea"/>
+<circle cx="-30" cy="-91" r="5" fill="var(--tone)" stroke="none"/><circle cx="30" cy="-91" r="5" fill="var(--tone)" stroke="none"/>
+<rect x="-46" y="-98" width="92" height="84" rx="34" fill="#fff8ea"/>
+<circle cx="-30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/><circle cx="30" cy="-47" r="7" fill="#ff9f8f" stroke="none"/>
+<path d="M-23-60q7 7 14 0M9-60q7 7 14 0" stroke-width="4"/><path d="M-4-47h8" stroke-width="4"/>
+</g>
+</defs>
+<symbol id="Foundations" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(78 188) rotate(0)"/>
+<path d="M140 188h82l-12-60h-82z" fill="var(--outline)"/>
+<circle cx="174" cy="158" r="7" fill="var(--tone)" stroke="none"/>
+<path d="M116 188h116" stroke-width="8"/>
+</g>
+</symbol>
+<symbol id="Mathematics" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(84 188) rotate(0)"/>
+<path d="M134 188V82l88 106z" fill="#fff8ea"/>
+<path d="M158 164v-24l20 24z" fill="var(--tone)"/>
+<path d="M134 108h10M134 128h10M134 148h10M134 168h10" stroke-width="4"/>
+<g transform="translate(176 46) rotate(14)"><path d="M0-18V18M-18 0H18" stroke-width="10"/>
+</g><path d="M204 88h26" stroke-width="10"/>
+</g>
+</symbol>
+<symbol id="Functional" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(86 188) rotate(0)"/>
+<path d="M142 62h18q10 0 14 12l36 114M180 102l-40 86" stroke-width="30"/>
+<path d="M142 62h18q10 0 14 12l36 114M180 102l-40 86" stroke="#fff8ea" stroke-width="19"/>
+</g>
+</symbol>
+<symbol id="Algorithms" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 188v-34h44v34zM66 188v-62h44v62zM110 188V98h44v90zM154 188V64h44v124z" fill="#fff8ea"/>
+<path d="M110 188V98h44v90z" fill="var(--outline)"/>
+<g transform="translate(176 64) scale(.58)"><use href="#joy"/>
+</g><path d="M44 130v-26m-11 10 11-12 11 12M88 102V76m-11 10 11-12 11 12" stroke-width="5"/>
+</g>
+</symbol>
+<symbol id="Systems" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(78 188) rotate(0)"/>
+<rect x="126" y="66" width="92" height="38" rx="10" fill="#fff8ea"/>
+<rect x="126" y="108" width="92" height="38" rx="10" fill="var(--outline)"/>
+<rect x="126" y="150" width="92" height="38" rx="10" fill="#fff8ea"/>
+<path d="M180 85h20M180 169h20" stroke-width="5"/>
+<path d="M180 127h20" stroke="#fff8ea" stroke-width="5"/>
+<circle cx="146" cy="85" r="5" fill="var(--outline)"/>
+<circle cx="146" cy="127" r="5" fill="var(--tone)" stroke="none"/>
+<circle cx="146" cy="169" r="5" fill="var(--outline)"/>
+<path d="M172 66V48q0-16-18-16H78q-12 0-12 12v36"/>
+</g>
+</symbol>
+<symbol id="Languages" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(80 188) rotate(0)"/>
+<path d="M132 32h76q18 0 18 18v46q0 18-18 18h-44l-30 24 4-26q-22-2-22-20V50q0-18 16-18z" fill="#fff8ea"/>
+<path d="M152 52q-10 0-10 10t-8 11q8 1 8 11t10 10M190 52q10 0 10 10t8 11q-8 1-8 11t-10 10" stroke-width="6"/>
+<path d="M162 80l14-16" stroke-width="6"/>
+</g>
+</symbol>
+<symbol id="Theory" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#think" transform="translate(120 146) rotate(0)"/>
+<path d="M8 140h224v48H8z" fill="#fff8ea"/>
+<path d="M52 140v48M97 140v48M142 140v48M187 140v48"/>
+<rect x="97" y="140" width="45" height="48" fill="var(--outline)"/>
+<path d="M30 154v20M120 154v20M210 154v20" stroke-width="6"/>
+<path d="M120 154v20" stroke="#fff8ea" stroke-width="6"/>
+<ellipse cx="75" cy="164" rx="8" ry="11"/>
+<ellipse cx="165" cy="164" rx="8" ry="11"/>
+<path d="M186 92q-6-28 14-28t12 18q-2 8-12 12v8" stroke-width="7"/>
+<path d="M200 118v1" stroke-width="9"/>
+</g>
+</symbol>
+<symbol id="Intelligence" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(74 188) rotate(0)"/>
+<path d="M138 62l46 30M138 120l46-28M138 62l46 88M138 120l46 30M184 92l34 28M184 150l34-30"/>
+<circle cx="138" cy="62" r="14" fill="#fff8ea"/>
+<circle cx="138" cy="120" r="14" fill="var(--outline)"/>
+<circle cx="184" cy="92" r="14" fill="#fff8ea"/>
+<circle cx="184" cy="150" r="14" fill="#fff8ea"/>
+<circle cx="218" cy="120" r="14" fill="var(--tone)"/>
+</g>
+</symbol>
+<symbol id="Writing" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(80 188) rotate(0)"/>
+<g transform="rotate(24 178 110)"><path d="M160 34h36v108l-18 32-18-32z" fill="#fff8ea"/>
+<path d="M160 56h36M160 142h36M178 56v86"/>
+<path d="M160 34h36v22h-36z" fill="var(--outline)"/>
+<path d="M170 160l8 14 8-14z" fill="var(--outline)"/>
+</g><path d="M96 190q16-10 30 0t28-4" />
+</g>
+</symbol>
+<symbol id="Portuguese" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(120 150) rotate(0)"/>
+<path d="M120 188q-40-26-100-16V106q60-10 100 18 40-28 100-18v66q-60-10-100 16z" fill="#fff8ea"/>
+<path d="M120 124v64M42 130q34-2 56 10M42 150q34-2 56 10M198 130q-34-2-56 10M198 150q-34-2-56 10" stroke-width="5"/>
+</g>
+</symbol>
+<symbol id="SchoolMath" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(76 188) rotate(0)"/>
+<circle cx="172" cy="126" r="56" fill="#fff8ea"/>
+<path d="M172 126V70a56 56 0 0 1 56 56z" fill="var(--outline)"/>
+<path d="M172 126l-38 41M172 126l34 45"/>
+<path d="M190 52a56 56 0 0 1 50 50l-50 0z" fill="var(--tone)" transform="translate(-2 -4)"/>
+</g>
+</symbol>
+<symbol id="Physics" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#think" transform="translate(70 188) rotate(0)"/>
+<path d="M112 40h124M120 40v148M228 40v148" stroke-width="7"/>
+<path d="M144 40v84M168 40v84M192 40l14 80"/>
+<circle cx="144" cy="138" r="13" fill="#fff8ea"/>
+<circle cx="168" cy="138" r="13" fill="#fff8ea"/>
+<circle cx="208" cy="132" r="13" fill="var(--outline)"/>
+</g>
+</symbol>
+<symbol id="Chemistry" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(74 188) rotate(0)"/>
+<path d="M156 46v46l-38 74q-8 22 14 22h76q22 0 14-22l-38-74V46z" fill="#fff8ea"/>
+<path d="M136 132h68l18 34q8 22-14 22h-76q-22 0-14-22z" fill="var(--tone)"/>
+<path d="M146 46h48" stroke-width="8"/>
+<circle cx="158" cy="160" r="7" fill="#fff8ea"/>
+<circle cx="184" cy="168" r="5" fill="#fff8ea"/>
+<circle cx="180" cy="26" r="7" fill="#fff8ea"/>
+<circle cx="162" cy="12" r="5" fill="#fff8ea"/>
+</g>
+</symbol>
+<symbol id="Biology" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(76 188) rotate(0)"/>
+<path d="M172 142V70" stroke-width="7"/>
+<path d="M172 98q-44 2-46-40 44-2 46 40z" fill="#fff8ea"/>
+<path d="M172 78q0-46 50-48 2 48-50 48z" fill="var(--outline)"/>
+<path d="M138 140h68l-10 48h-48z" fill="#fff8ea"/>
+<path d="M132 140h80" stroke-width="9"/>
+</g>
+</symbol>
+<symbol id="History" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(70 188) rotate(0)"/>
+<path d="M116 92l55-40 55 40z" fill="#fff8ea"/>
+<path d="M128 92h18v78h-18zM162 92h18v78h-18zM196 92h18v78h-18z" fill="#fff8ea"/>
+<path d="M118 92h106M118 170h106v18H118z" fill="var(--outline)"/>
+<circle cx="171" cy="77" r="4" fill="var(--outline)"/>
+</g>
+</symbol>
+<symbol id="Geography" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(70 188) rotate(0)"/>
+<circle cx="168" cy="98" r="50" fill="#fff8ea"/>
+<path d="M130 76q18-24 34-18t4 20-20 16-4 20-14-6-8-20zM178 118q8-20 26-14l8 4q-6 22-26 30-12-6-8-20z" fill="var(--outline)" stroke-width="3"/>
+<path d="M196 34q44 26 30 76-12 40-58 46v28"/>
+<path d="M140 188h56" stroke-width="9"/>
+</g>
+</symbol>
+<symbol id="Society" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(120 188) rotate(0)"/>
+<path d="M18 34h62q14 0 14 14v28q0 14-14 14H62l-16 18-2-18H18Q4 90 4 76V48q0-14 14-14z" fill="#fff8ea"/>
+<path d="M160 20h62q14 0 14 14v28q0 14-14 14h-26l-14 18-2-18h-20q-14 0-14-14V34q0-14 14-14z" fill="var(--outline)"/>
+<path d="M26 54h46M26 70h28" stroke-width="5"/>
+<path d="M166 40h48M166 56h30" stroke="#fff8ea" stroke-width="5"/>
+</g>
+</symbol>
+<symbol id="journal" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(82 188) rotate(0)"/>
+<rect x="130" y="72" width="94" height="116" rx="14" fill="#fff8ea"/>
+<path d="M130 100V86q0-14 14-14h66q14 0 14 14v14z" fill="var(--outline)"/>
+<path d="M154 60v22M200 60v22" stroke-width="8"/>
+<path d="M150 144l18 18 34-36" stroke-width="10"/>
+</g>
+</symbol>
+<symbol id="sheet" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(82 188) rotate(0)"/>
+<path d="M134 64h62l28 28v96h-90z" fill="#fff8ea"/>
+<path d="M196 64v28h28z" fill="var(--outline)"/>
+<path d="M152 112h52M152 134h52M152 156h30" stroke-width="5"/>
+</g>
+</symbol>
+<symbol id="cards" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#think" transform="translate(74 188) rotate(0)"/>
+<g transform="rotate(-10 170 120)"><rect x="126" y="62" width="78" height="112" rx="12" fill="var(--outline)"/>
+</g><g transform="rotate(9 170 120)"><rect x="138" y="60" width="78" height="112" rx="12" fill="#fff8ea"/>
+<path d="M166 98q0-14 12-14t12 12q0 9-12 14v8" stroke-width="7"/>
+<path d="M178 138v1" stroke-width="9"/>
+</g>
+</g>
+</symbol>
+<symbol id="flame" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(74 188) rotate(0)"/>
+<path d="M172 188c-34 0-50-24-46-52 3-20 20-28 22-58 20 6 30 24 30 40 8-4 12-12 12-22 22 16 32 36 30 54-2 24-20 38-48 38z" fill="#fff8ea"/>
+<path d="M174 188c-16 0-24-12-20-26 3-10 12-14 14-28 18 8 28 22 26 36-2 12-10 18-20 18z" fill="var(--outline)"/>
+</g>
+</symbol>
+<symbol id="sleep" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#sleepy" transform="translate(104 188) rotate(0)"/>
+<path d="M166 96h22l-22 26h22M196 50h28l-28 34h28" stroke-width="7"/>
+</g>
+</symbol>
+<symbol id="bit" viewBox="28 80 108 112">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(82 188)"/>
+</g>
+</symbol>
+<symbol id="face" viewBox="14 14 212 212">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(120 244) scale(2.1)"><use href="#bear"/>
+</g>
+</g>
+</symbol>
+</svg>
