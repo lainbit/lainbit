@@ -1,0 +1,36 @@
+package:
+  name: lainbit-web
+  dependencies:
+    - aff
+    - aff-promise
+    - argonaut-codecs
+    - argonaut-core
+    - arrays
+    - control
+    - effect
+    - either
+    - exceptions
+    - foldable-traversable
+    - foreign-object
+    - integers
+    - js-timers
+    - maybe
+    - nullable
+    - numbers
+    - prelude
+    - react-basic
+    - react-basic-dom
+    - react-basic-hooks
+    - strings
+    - tuples
+    - web-dom
+    - web-html
+  bundle:
+    module: Main
+    outfile: public/app.js
+    platform: browser
+    type: app
+    minify: true
+workspace:
+  packageSet:
+    registry: 86.0.0

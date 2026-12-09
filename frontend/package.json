@@ -1,0 +1,42 @@
+{
+  "name": "lainbit-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "rm -rf public/katex && mkdir -p public/katex && cp -r node_modules/katex/dist/katex.min.css node_modules/katex/dist/fonts public/katex/ && rm -rf public/fonts && mkdir -p public/fonts && cp -r node_modules/@fontsource-variable/* public/fonts/",
+    "styles": "esbuild src/Main.css --bundle --minify --target=chrome100,firefox100,safari15 '--external:*.webp' '--external:*.svg' --outfile=public/style.css",
+    "build": "npm run assets && npm run styles && spago bundle",
+    "site": "npm run build && node tools/site.mjs"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.0.0",
+    "@codemirror/commands": "^6.0.0",
+    "@codemirror/lang-cpp": "^6.0.0",
+    "@codemirror/lang-javascript": "^6.0.0",
+    "@codemirror/lang-python": "^6.0.0",
+    "@codemirror/lang-rust": "^6.0.0",
+    "@codemirror/lang-sql": "^6.0.0",
+    "@codemirror/language": "^6.0.0",
+    "@codemirror/legacy-modes": "^6.0.0",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@fontsource-variable/figtree": "^5.0.0",
+    "@fontsource-variable/gabarito": "^5.0.0",
+    "@fontsource-variable/jetbrains-mono": "^5.0.0",
+    "@fontsource-variable/lexend": "^5.0.0",
+    "@fontsource-variable/manrope": "^5.0.0",
+    "@fontsource-variable/nunito": "^5.0.0",
+    "@fontsource-variable/onest": "^5.0.0",
+    "@fontsource-variable/space-grotesk": "^5.0.0",
+    "@lezer/highlight": "^1.0.0",
+    "d3-force": "^3.0.1",
+    "katex": "^0.19.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "purescript": "0.15.17",
+    "spago": "^1.0.6"
+  }
+}
