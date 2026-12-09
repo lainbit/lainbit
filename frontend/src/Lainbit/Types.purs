@@ -1,0 +1,149 @@
+module Lainbit.Types where
+
+import Prelude
+
+import Data.Argonaut.Decode (class DecodeJson, JsonDecodeError(..), decodeJson)
+import Data.Either (Either(..))
+import Data.Maybe (Maybe)
+import Lainbit.Properties (Properties)
+
+data Course = Computing | Enem
+
+derive instance Eq Course
+
+instance DecodeJson Course where
+  decodeJson json = decodeJson json >>= case _ of
+    "Computing" -> Right Computing
+    "Enem" -> Right Enem
+    _ -> Left (UnexpectedValue json)
+
+courseName :: Course -> String
+courseName = case _ of
+  Computing -> "Computação"
+  Enem -> "ENEM"
+
+data Status = Locked | Available | Learning | Learned
+
+derive instance Eq Status
+
+instance DecodeJson Status where
+  decodeJson json = decodeJson json >>= case _ of
+    "Locked" -> Right Locked
+    "Available" -> Right Available
+    "Learning" -> Right Learning
+    "Learned" -> Right Learned
+    _ -> Left (UnexpectedValue json)
+
+statusLabel :: Status -> String
+statusLabel = case _ of
+  Locked -> "Bloqueado"
+  Available -> "Liberado"
+  Learning -> "Estudando"
+  Learned -> "Aprendido"
+
+statusClass :: Status -> String
+statusClass = case _ of
+  Locked -> "is-locked"
+  Available -> "is-available"
+  Learning -> "is-learning"
+  Learned -> "is-learned"
+
+type Resource = { title :: String, url :: String }
+
+type Lesson = { teacher :: String, title :: String, url :: String, minutes :: Int }
+
+type Goal = { text :: String, done :: Boolean }
+
+type Section = { name :: String, goals :: Array String, lessons :: Array String }
+
+type Topic =
+  { slug :: String
+  , title :: String
+  , track :: String
+  , prereqs :: Array String
+  , summary :: String
+  , goals :: Array Goal
+  , parts :: Array Section
+  , resources :: Array Resource
+  , lessons :: Array Lesson
+  , project :: String
+  , status :: Status
+  }
+
+type Track = { track :: String, name :: String, course :: Course, learned :: Int, total :: Int }
+
+type Roadmap = { topics :: Array Topic, tracks :: Array Track }
+
+type TopicUpdate = { mark :: Maybe String, doneGoals :: Array String }
+
+type Block = { indent :: Int, text :: String }
+
+type PageInfo = { name :: String, journal :: Boolean, preview :: String, links :: Array String, properties :: Properties }
+
+type Backlink = { page :: String, text :: String }
+
+type Page =
+  { name :: String
+  , blocks :: Array Block
+  , backlinks :: Array Backlink
+  }
+
+type Card =
+  { cardId :: String
+  , page :: String
+  , front :: String
+  , back :: Array Block
+  , options :: Maybe (Array Option)
+  , memory :: Maybe Memory
+  , elapsed :: Maybe Int
+  , topic :: Maybe String
+  }
+
+type Option = { text :: String, right :: Boolean }
+
+type Memory = { stability :: Number, difficulty :: Number, lapses :: Int }
+
+type Ahead = { tomorrow :: Int, waiting :: Int, cards :: Int }
+
+data Grade = Again | Hard | Good | Easy
+
+derive instance Eq Grade
+
+gradeName :: Grade -> String
+gradeName = case _ of
+  Again -> "Again"
+  Hard -> "Hard"
+  Good -> "Good"
+  Easy -> "Easy"
+
+gradeNamed :: String -> Grade
+gradeNamed = case _ of
+  "Hard" -> Hard
+  "Good" -> Good
+  "Easy" -> Easy
+  _ -> Again
+
+type DayCount = { day :: String, count :: Int }
+
+type Suggestion =
+  { slug :: String
+  , title :: String
+  , summary :: String
+  , status :: Status
+  }
+
+type Stats =
+  { streak :: Int
+  , xp :: Int
+  , level :: Int
+  , levelStart :: Int
+  , levelEnd :: Int
+  , dueCards :: Int
+  , reviews :: Int
+  , available :: Int
+  , learning :: Int
+  , learned :: Int
+  , heatmap :: Array DayCount
+  , next :: Array Suggestion
+  , tracks :: Array Track
+  }
