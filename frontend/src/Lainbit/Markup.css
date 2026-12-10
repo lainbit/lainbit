@@ -1,0 +1,62 @@
+.live-mark {
+  opacity: 0.4;
+}
+
+.live-bold {
+  -webkit-text-stroke: 0.035em currentColor;
+}
+
+.live-italic {
+  font-style: italic;
+}
+
+.live-strike {
+  text-decoration: line-through;
+
+  & .live-mark {
+    display: inline-block;
+  }
+}
+
+.live-link {
+  color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+}
+
+.live-code {
+  border-radius: 5px;
+  background: var(--raised);
+}
+
+.live-math {
+  color: var(--code-type);
+}
+
+.card-tag {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.math-block {
+  padding: 8px 0;
+  overflow-x: auto;
+}
+
+.live-blank, .blank {
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
+  color: inherit;
+}
+
+.blank {
+  padding: 1px 6px;
+}
+
+.hole {
+  display: inline-block;
+  min-width: 3.2em;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  text-align: center;
+}
