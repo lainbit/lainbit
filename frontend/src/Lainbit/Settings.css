@@ -1,0 +1,337 @@
+:root {
+  --paper: #fff8ea;
+  --ink: #17141f;
+  --accent: #ffd04f;
+  --tone: var(--accent);
+  --step: 28px;
+  --radius: 32px;
+  --gap: 16px;
+  --page: 1120px;
+  --column: 760px;
+  --side: max(60px, (100% - var(--column)) / 2);
+  --sheet: 18px;
+  --text-size: 18px;
+  --block-gap: 3px;
+  --sans: "Onest Variable", system-ui, sans-serif;
+  --display: "Gabarito Variable", var(--sans);
+  --mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --code-keyword: #c8b5ff;
+  --code-type: #8cc8ff;
+  --code-string: #84dfb8;
+  --code-number: #ffa653;
+  --code-function: var(--text);
+  --reach: 800px;
+
+  @media (max-width: 760px) {
+    --step: 20px;
+    --radius: 26px;
+    --gap: 12px;
+    --side: 20px;
+  }
+
+  @media (max-width: 520px) {
+    --reach: 170px;
+  }
+}
+
+:root, [data-theme="noite"] {
+  color-scheme: dark;
+  --bg: #14111a;
+  --deep: #0e0c13;
+  --panel: #1e1a27;
+  --raised: #2a2535;
+  --line: #3a3448;
+  --text: #fbf7ef;
+  --muted: #b7b0c4;
+  --vivid: 100%;
+}
+
+[data-theme="preto"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --deep: #0b0b0d;
+  --panel: #131316;
+  --raised: #202024;
+  --line: #333338;
+  --text: #f7f7f8;
+  --muted: #adadb5;
+  --vivid: 100%;
+}
+
+[data-theme="grafite"] {
+  color-scheme: dark;
+  --bg: #191a1c;
+  --deep: #121314;
+  --panel: #232427;
+  --raised: #303236;
+  --line: #424449;
+  --text: #f4f4f2;
+  --muted: #b3b5ba;
+  --vivid: 100%;
+}
+
+[data-theme="oceano"] {
+  color-scheme: dark;
+  --bg: #0b1620;
+  --deep: #071018;
+  --panel: #12222f;
+  --raised: #1c3243;
+  --line: #2b465a;
+  --text: #f0f7fb;
+  --muted: #a3bac9;
+  --vivid: 100%;
+}
+
+[data-theme="floresta"] {
+  color-scheme: dark;
+  --bg: #0f1712;
+  --deep: #0a100c;
+  --panel: #18241c;
+  --raised: #243429;
+  --line: #35493b;
+  --text: #f3f8ef;
+  --muted: #aabfae;
+  --vivid: 100%;
+}
+
+[data-theme="vinho"] {
+  color-scheme: dark;
+  --bg: #1b0f15;
+  --deep: #130a0f;
+  --panel: #281720;
+  --raised: #38222e;
+  --line: #4e3140;
+  --text: #fdf3f3;
+  --muted: #c9adb8;
+  --vivid: 100%;
+}
+
+[data-theme="claro"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --deep: #f4f3f7;
+  --panel: #f4f3f7;
+  --raised: #e7e5ed;
+  --line: #d3d0dc;
+  --text: #1b1822;
+  --muted: #605a6d;
+  --vivid: 45%;
+}
+
+[data-theme="papel"] {
+  color-scheme: light;
+  --bg: #f8f1e3;
+  --deep: #efe6d3;
+  --panel: #f0e7d5;
+  --raised: #e4d9c3;
+  --line: #cfc2a8;
+  --text: #2a2319;
+  --muted: #6a5f4c;
+  --vivid: 45%;
+}
+
+[data-theme="claro"], [data-theme="papel"] {
+  --code-keyword: #6a3fc4;
+  --code-type: #1464a5;
+  --code-string: #1b7347;
+  --code-number: #a84c05;
+}
+
+[data-accent="azul"] {
+  --accent: #8cc8ff;
+}
+
+[data-accent="roxo"] {
+  --accent: #bba4ff;
+}
+
+[data-accent="coral"] {
+  --accent: #ff8468;
+}
+
+[data-accent="verde"] {
+  --accent: #84dfb8;
+}
+
+[data-accent="laranja"] {
+  --accent: #ffa653;
+}
+
+[data-accent="rosa"] {
+  --accent: #ffa6d3;
+}
+
+[data-accent="lima"] {
+  --accent: #cfe96b;
+}
+
+[data-accent="areia"] {
+  --accent: #ead3a4;
+}
+
+[data-titles="onest"] {
+  --display: "Onest Variable", system-ui, sans-serif;
+}
+
+[data-titles="gabarito"] {
+  --display: "Gabarito Variable", system-ui, sans-serif;
+}
+
+[data-titles="figtree"] {
+  --display: "Figtree Variable", system-ui, sans-serif;
+}
+
+[data-titles="manrope"] {
+  --display: "Manrope Variable", system-ui, sans-serif;
+}
+
+[data-titles="nunito"] {
+  --display: "Nunito Variable", system-ui, sans-serif;
+}
+
+[data-titles="lexend"] {
+  --display: "Lexend Variable", system-ui, sans-serif;
+}
+
+[data-titles="space"] {
+  --display: "Space Grotesk Variable", system-ui, sans-serif;
+}
+
+[data-titles="mono"] {
+  --display: "JetBrains Mono Variable", system-ui, sans-serif;
+}
+
+[data-body="onest"] {
+  --sans: "Onest Variable", system-ui, sans-serif;
+}
+
+[data-body="gabarito"] {
+  --sans: "Gabarito Variable", system-ui, sans-serif;
+}
+
+[data-body="figtree"] {
+  --sans: "Figtree Variable", system-ui, sans-serif;
+}
+
+[data-body="manrope"] {
+  --sans: "Manrope Variable", system-ui, sans-serif;
+}
+
+[data-body="nunito"] {
+  --sans: "Nunito Variable", system-ui, sans-serif;
+}
+
+[data-body="lexend"] {
+  --sans: "Lexend Variable", system-ui, sans-serif;
+}
+
+[data-body="space"] {
+  --sans: "Space Grotesk Variable", system-ui, sans-serif;
+}
+
+[data-body="mono"] {
+  --sans: "JetBrains Mono Variable", system-ui, sans-serif;
+}
+
+[data-size="pequeno"] {
+  --text-size: 16px;
+}
+
+[data-size="grande"] {
+  --text-size: 20px;
+}
+
+[data-size="enorme"] {
+  --text-size: 23px;
+}
+
+[data-spacing="junto"] {
+  --block-gap: 0px;
+}
+
+[data-spacing="solto"] {
+  --block-gap: 8px;
+}
+
+[data-width="estreita"] {
+  --page: 880px;
+  --column: 620px;
+}
+
+[data-width="cheia"] {
+  --page: 100%;
+  --column: 100%;
+}
+
+[data-corners="suaves"] {
+  --radius: 16px;
+  --sheet: 10px;
+}
+
+[data-corners="retos"] {
+  --radius: 3px;
+  --sheet: 3px;
+}
+
+[data-corners="retos"] :not(.bullet, .stop-mark, .list-dot) {
+  border-radius: 3px;
+}
+
+[data-art="nao"] .art:not(.brand *), [data-week="nao"] .week, [data-today="nao"] :is(.today > a, .speech), [data-streak="nao"] .streak {
+  display: none;
+}
+
+[data-guides="nao"] .block::before {
+  display: none;
+}
+
+:root, .tone-purple {
+  --land: url(scenery/purple.webp);
+  --thumb: url(scenery/purple-thumb.webp);
+  --ground: #2b2463;
+  --air: #2a2262;
+  --front: #fff8ea;
+
+  @media (max-width: 520px) {
+    --land: url(scenery/purple-small.webp);
+  }
+}
+
+[data-art="nao"] .sky {
+  --friend: none;
+}
+
+[data-bullets="nenhum"] .writing > .outline {
+  left: 0;
+}
+
+[data-bullets="nenhum"] .handle:not(.has-children) {
+  display: none;
+}
+
+[data-bullets="nenhum"] .write-here {
+  padding-left: 0;
+}
+
+[data-bullets="nenhum"] .has-children .bullet {
+  width: 0;
+  height: 0;
+  border: 5px solid transparent;
+  border-top-color: var(--muted);
+  border-bottom-width: 0;
+  border-radius: 0;
+  background: none;
+}
+
+[data-bullets="nenhum"] .has-children.is-collapsed .bullet {
+  border: 5px solid transparent;
+  border-right-width: 0;
+  border-left-color: var(--accent);
+  outline: none;
+}
+
+[data-bullets="traco"] .bullet {
+  width: 10px;
+  height: 2px;
+  border-radius: 1px;
+}
