@@ -1,0 +1,107 @@
+.tone-blue {
+  --tone: #8cc8ff;
+  --land: url(scenery/blue.webp);
+  --thumb: url(scenery/blue-thumb.webp);
+  --ground: #234a88;
+  --air: #95cdf8;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/blue-small.webp);
+  }
+}
+
+.tone-yellow {
+  --tone: #ffd04f;
+  --land: url(scenery/yellow.webp);
+  --thumb: url(scenery/yellow-thumb.webp);
+  --ground: #8a4a22;
+  --air: #ffd479;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/yellow-small.webp);
+  }
+}
+
+.tone-purple {
+  --tone: #bba4ff;
+}
+
+.tone-coral {
+  --tone: #ff8468;
+  --land: url(scenery/coral.webp);
+  --thumb: url(scenery/coral-thumb.webp);
+  --ground: #6e2a5a;
+  --air: #ffa78b;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/coral-small.webp);
+  }
+}
+
+.tone-green {
+  --tone: #84dfb8;
+  --land: url(scenery/green.webp);
+  --thumb: url(scenery/green-thumb.webp);
+  --ground: #185248;
+  --air: #92dcbd;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/green-small.webp);
+  }
+}
+
+.tone-orange {
+  --tone: #ffa653;
+  --land: url(scenery/orange.webp);
+  --thumb: url(scenery/orange-thumb.webp);
+  --ground: #7a2d3a;
+  --air: #ffb771;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/orange-small.webp);
+  }
+}
+
+.tone-pink {
+  --tone: #ffa6d3;
+  --land: url(scenery/pink.webp);
+  --thumb: url(scenery/pink-thumb.webp);
+  --ground: #6d2b64;
+  --air: #ffb0cf;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/pink-small.webp);
+  }
+}
+
+.tone-lime {
+  --tone: #cfe96b;
+  --land: url(scenery/lime.webp);
+  --thumb: url(scenery/lime-thumb.webp);
+  --ground: #265a36;
+  --air: #cbe883;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/lime-small.webp);
+  }
+}
+
+.tone-sand {
+  --tone: #ead3a4;
+  --land: url(scenery/sand.webp);
+  --thumb: url(scenery/sand-thumb.webp);
+  --ground: #60402f;
+  --air: #ecd09a;
+  --front: var(--ink);
+
+  @media (max-width: 520px) {
+    --land: url(scenery/sand-small.webp);
+  }
+}
