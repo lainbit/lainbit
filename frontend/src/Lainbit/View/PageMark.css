@@ -1,0 +1,17 @@
+.page-mark {
+  flex: none;
+  width: 21px;
+  height: 21px;
+  background: color-mix(in srgb, var(--tone) var(--mark, 100%), var(--text));
+  mask: url(bear.svg) center / contain no-repeat;
+
+  &.has-icon {
+    height: auto;
+    margin: 0;
+    background: none;
+    mask: none;
+    font-size: 16px;
+    line-height: 1;
+    text-align: center;
+  }
+}

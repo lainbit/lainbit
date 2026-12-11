@@ -1,0 +1,28 @@
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.swatch {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--tone);
+
+  &:not([class*="tone-"]) {
+    border: 2px solid var(--muted);
+    background: linear-gradient(to top right, transparent 46%, var(--muted) 46% 54%, transparent 54%);
+  }
+
+  &:hover {
+    background-color: var(--tone);
+    transform: scale(1.12);
+  }
+
+  &.is-active {
+    outline: 3px solid var(--text);
+    outline-offset: 2px;
+  }
+}
