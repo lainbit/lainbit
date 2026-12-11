@@ -1,0 +1,106 @@
+.toolbar {
+  position: fixed;
+  bottom: 24px;
+  left: calc(50% + 134px);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  max-width: calc(100vw - 24px);
+  padding: 5px;
+  overflow-x: auto;
+  border-radius: 18px;
+  background: var(--raised);
+  box-shadow: 0 10px 30px rgb(8 6 12 / 0.4);
+  opacity: 0;
+  pointer-events: none;
+  scrollbar-width: none;
+  transform: translate(-50%, 8px);
+  transition: opacity 140ms ease-out, transform 140ms ease-out;
+
+  & button {
+    flex: none;
+    gap: 7px;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 13px;
+    background: none;
+    font-size: 15px;
+    line-height: 1;
+  }
+
+  & button:hover {
+    background: var(--line);
+  }
+
+  & .icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  & [class^="tone-"] .icon {
+    color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  }
+
+  @media (max-width: 760px) {
+    bottom: 84px;
+  }
+}
+
+.app:not(.is-wide) :is(.toolbar, .selection-bar) {
+  @media (min-width: 901px) {
+    max-width: calc(100vw - 284px - 40px);
+  }
+}
+
+.app:has(> .beside) main :is(.toolbar, .selection-bar) {
+  @media (min-width: 1081px) {
+    left: calc(50% + 134px - min(238px, 19vw + 8px));
+    max-width: calc(100vw - 284px - min(476px, 38vw + 16px) - 40px);
+  }
+}
+
+.is-wide :is(.toolbar, .selection-bar) {
+  left: 50%;
+}
+
+.toolbar-divider {
+  flex: none;
+  width: 2px;
+  height: 20px;
+  margin: 0 7px;
+  background: var(--line);
+}
+
+.save-state {
+  margin-left: auto;
+  padding: 0 12px;
+  color: var(--muted);
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.app :is(.toolbar, .selection-bar) {
+  @media (max-width: 900px) {
+    left: 50%;
+  }
+}
+
+.app:has(.outline :is(textarea, .cm-content):focus) {
+  @media (max-width: 760px) {
+    & .tabs {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 16px);
+    }
+
+    & .toolbar {
+      bottom: 12px;
+    }
+  }
+}
+
+:root:not([data-dock="sim"]) .toolbar {
+  @media (min-width: 761px) and (pointer: fine) {
+    display: none;
+  }
+}

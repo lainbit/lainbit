@@ -1,0 +1,58 @@
+.block-menu {
+  top: 34px;
+  left: -50px;
+  gap: 10px;
+  width: min(320px, 100vw - 32px);
+  padding: 12px;
+
+  &.is-above {
+    top: auto;
+    bottom: 4px;
+  }
+
+  & .swatches {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 4px;
+    padding: 4px;
+  }
+
+  & .swatch {
+    flex: none;
+    width: 22px;
+    height: 22px;
+  }
+
+  & .icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  & .keys {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  @media (max-width: 760px) {
+    right: 0;
+    left: auto;
+
+    & .keys {
+      display: none;
+    }
+  }
+}
+
+.kinds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  padding-block: 8px;
+  border-block: 1px solid var(--line);
+
+  & button {
+    justify-content: flex-start;
+    padding: 8px 10px;
+  }
+}
