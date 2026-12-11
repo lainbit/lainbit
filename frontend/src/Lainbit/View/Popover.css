@@ -1,0 +1,101 @@
+.popover-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  color: var(--text);
+  font: 400 16px/1.5 var(--sans);
+  letter-spacing: 0;
+
+  .banner > & {
+    top: 54px;
+    right: 14px;
+    left: auto;
+
+    @media (min-width: 761px) {
+      top: 118px;
+    }
+
+    @media (max-width: 760px) {
+      right: auto;
+      left: 20px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    right: 0;
+    left: auto;
+  }
+}
+
+.scrim {
+  position: fixed;
+  inset: 0;
+}
+
+.popover {
+  position: absolute;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: 18px;
+  border-radius: min(24px, var(--radius));
+  outline: none;
+  background: var(--raised);
+  box-shadow: 0 16px 40px rgb(8 6 12 / 0.45);
+
+  & h3:not(:first-child) {
+    margin-top: 8px;
+  }
+
+  & button:not(.swatch) {
+    background: none;
+    color: var(--text);
+    font-size: 15px;
+  }
+
+  & button:not(.swatch):hover {
+    background: var(--line);
+  }
+
+  & button.is-active:not(.swatch) {
+    background: var(--accent);
+    color: var(--ink);
+  }
+
+  & button.danger {
+    background: #ff8468;
+    color: var(--ink);
+  }
+}
+
+.options {
+  display: grid;
+
+  & button {
+    justify-content: flex-start;
+    padding: 8px 10px;
+  }
+}
+
+.segmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: min(16px, var(--radius));
+  background: var(--bg);
+
+  & button {
+    flex: 1 0 auto;
+    padding: 6px 12px;
+    border-radius: min(12px, var(--radius));
+    background: none;
+    font-size: 15px;
+  }
+
+  & button.is-active {
+    background: var(--accent);
+    color: var(--ink);
+  }
+}
