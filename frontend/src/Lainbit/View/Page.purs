@@ -1,0 +1,136 @@
+module Lainbit.View.Page
+  ( Workspace
+  , page
+  , topicNotes
+  , beside
+  ) where
+
+import Prelude
+
+import Data.Array as Array
+import Data.Maybe (Maybe(..))
+import Effect (Effect)
+import Lainbit.Dom (pageTitle)
+import Lainbit.Look as Look
+import Lainbit.Markup as Markup
+import Lainbit.Route (Route(Page), href)
+import Lainbit.Types (Backlink, PageInfo, Roadmap, Topic)
+import Lainbit.View.Cover as Cover
+import Lainbit.Tree as Tree
+import Lainbit.View.Icon as Icon
+import Lainbit.View.Notes as Notes
+import Lainbit.View.PageMark (pageMark)
+import React.Basic (JSX, empty, keyed)
+import React.Basic (fragment) as React
+import React.Basic.DOM as R
+import React.Basic.Events (handler_)
+
+type Workspace =
+  { notes :: Notes.Props -> JSX
+  , cover :: Cover.Props -> JSX
+  , pages :: Array PageInfo
+  , plan :: Roadmap
+  , onError :: String -> Effect Unit
+  , onSaved :: Effect Unit
+  , onRenamed :: { from :: String, to :: String } -> Effect Unit
+  , onRemoved :: String -> Effect Unit
+  , newPageIn :: String -> (String -> Effect Unit) -> Effect Unit
+  , create :: Maybe String -> Effect Unit
+  , live :: Notes.Live
+  }
+
+page :: Workspace -> String -> JSX
+page { notes, cover, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, create, live } name = R.article
+  { className: "page"
+  , children:
+      [ keyed name $ notes
+          { name
+          , pages: map _.name pages
+          , onError
+          , onSaved
+          , onRenamed
+          , onRemoved
+          , onNewPage: newPageIn name
+          , live
+          , tools: true
+          , eager: true
+          , tone: _.tone <<< Look.page Nothing name
+          , header: \header -> cover { name, topic: Nothing, detail: empty, header }
+          , footer: context plan pages create name
+          }
+      ]
+  }
+
+topicNotes :: Workspace -> Topic -> JSX
+topicNotes { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, create, live } topic = keyed topic.slug $ notes
+  { name: topic.title
+  , pages: map _.name pages
+  , onError
+  , onSaved
+  , onRenamed
+  , onRemoved
+  , onNewPage: newPageIn topic.title
+  , live
+  , tools: true
+  , eager: false
+  , tone: const ""
+  , header: const empty
+  , footer: context plan pages create topic.title
+  }
+
+context :: Roadmap -> Array PageInfo -> (Maybe String -> Effect Unit) -> String -> Array Backlink -> JSX
+context plan pages create name links = React.fragment
+  [ subpages
+  , if Array.null links then empty else R.aside { className: "context", children: [ backlinks links ] }
+  ]
+  where
+  subpages = R.section
+    { className: "subpages"
+    , children: map subpage (Tree.childrenOf pages name) <>
+        [ R.button { type: "button", onClick: handler_ (create (Just name)), children: [ Icon.plus, R.text "Página aqui dentro" ] } ]
+    }
+
+  subpage child = R.a
+    { key: child.name
+    , href: href (Page child.name)
+    , children: [ pageMark plan.topics child, R.text child.name ]
+    }
+
+beside :: Workspace -> Effect Unit -> String -> JSX
+beside { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } close name = R.aside
+  { className: "beside"
+  , children:
+      [ R.header_
+          [ R.h2_ [ R.a { href: href (Page name), children: [ R.text (pageTitle name) ] } ]
+          , R.button { type: "button", title: "Fechar", onClick: handler_ close, children: [ Icon.close ] }
+          ]
+      , keyed name $ notes
+          { name
+          , pages: map _.name pages
+          , onError
+          , onSaved
+          , onRenamed
+          , onRemoved
+          , onNewPage: newPageIn name
+          , live
+          , tools: true
+          , eager: true
+          , tone: _.tone <<< Look.page (Array.find (\t -> t.title == name) plan.topics) name
+          , header: const empty
+          , footer: const empty
+          }
+      ]
+  }
+
+backlinks :: Array Backlink -> JSX
+backlinks links
+  | Array.null links = empty
+  | otherwise = R.section { className: "panel", children: [ R.h2_ [ R.text "Citada em" ] ] <> map backlink links }
+      where
+      backlink link = R.div
+        { className: "backlink"
+        , children:
+            [ R.a { href: href (Page link.page), children: [ R.text (pageTitle link.page) ] }
+            , R.p_ (Markup.render (Markup.withoutTask link.text))
+            ]
+        }

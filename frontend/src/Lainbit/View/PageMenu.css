@@ -1,0 +1,67 @@
+.page-menu-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+}
+
+.page-menu {
+  top: max(8px, min(var(--y), 100dvh - 440px));
+  left: max(8px, min(var(--x), 100vw - 290px));
+  width: 280px;
+  gap: 10px;
+  padding: 14px;
+  font-size: 15px;
+
+  & .swatches {
+    gap: 3px;
+  }
+
+  & .swatch {
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    background: var(--tone);
+  }
+
+  & .options button {
+    width: 100%;
+    gap: 10px;
+    border-radius: 10px;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  & .options button:hover {
+    background: var(--line);
+  }
+
+  & .options .danger, & .options .danger:hover {
+    background: #ff8468;
+    color: var(--ink);
+  }
+}
+
+.steps {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  padding-left: 10px;
+  color: var(--muted);
+
+  & span {
+    margin-right: auto;
+  }
+
+  & button {
+    padding: 8px;
+  }
+
+  & button:hover:not(:disabled) {
+    background: var(--line);
+  }
+
+  & button:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+}
