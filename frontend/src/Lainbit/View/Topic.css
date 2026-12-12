@@ -1,0 +1,168 @@
+.goals {
+  & label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 7px 0;
+    cursor: pointer;
+  }
+
+  & .is-done {
+    color: var(--muted);
+    text-decoration: none;
+  }
+}
+
+.topic-body {
+  display: grid;
+  gap: 64px;
+
+  & p + h2 {
+    margin-top: 28px;
+  }
+
+  & > section:not(.panel) h2 {
+    margin-bottom: 22px;
+  }
+}
+
+.resources {
+  & li {
+    padding: 4px 0;
+  }
+
+  & a {
+    font-weight: 600;
+  }
+}
+
+.lessons {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  list-style: none;
+
+  & li {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  & a {
+    display: flex;
+    flex: 1;
+    gap: 16px;
+    align-items: center;
+    min-width: 0;
+    padding: 8px 0;
+    color: var(--text);
+  }
+
+  & a:hover {
+    text-decoration: none;
+  }
+
+  & a:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  & strong, & a span span {
+    display: block;
+  }
+
+  & strong {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  & a span span {
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  & button {
+    padding: 10px;
+    border-radius: 12px;
+    background: none;
+    color: var(--muted);
+  }
+
+  & button:hover {
+    color: var(--tone);
+  }
+}
+
+.play {
+  display: grid;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  color: var(--tone);
+  place-items: center;
+
+  & .icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+}
+
+.is-preferred {
+  & .play {
+    background: var(--tone);
+    color: var(--ink);
+  }
+
+  & button {
+    color: var(--tone);
+  }
+
+  & button .icon {
+    fill: currentColor;
+  }
+}
+
+.neighbours {
+  display: grid;
+  gap: 8px;
+}
+
+.neighbour {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  width: fit-content;
+  color: var(--text);
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  &:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  & .art {
+    width: 84px;
+    height: 68px;
+    padding: 6px;
+    border-radius: 18px;
+    background: var(--thumb) center bottom / cover no-repeat, var(--air);
+  }
+
+  & strong {
+    font-size: 17px;
+  }
+}
+
+.topic > .cover > a {
+  @media (max-width: 760px) {
+    margin-top: 14px;
+  }
+}

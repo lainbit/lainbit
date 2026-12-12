@@ -1,0 +1,161 @@
+.parts {
+  display: grid;
+  gap: 36px;
+
+  & .goals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 26px;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+.part {
+  display: grid;
+  gap: 8px;
+
+  & h3 {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    font-size: 19px;
+    line-height: 1.25;
+  }
+
+  & h3 span {
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  &.is-whole h3 span {
+    color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  }
+}
+
+.clips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 0;
+  list-style: none;
+
+  & li {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  & a {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    padding: 8px 14px 8px 11px;
+    border-radius: 14px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  & a:hover {
+    background: var(--raised);
+    text-decoration: none;
+  }
+
+  & .icon {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+    color: var(--tone);
+  }
+}
+
+.clip-title {
+  overflow: hidden;
+  max-width: 340px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clip-length {
+  flex: none;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.unfolded {
+  display: grid;
+  grid-column: 1 / -1;
+  gap: 26px;
+  margin-top: 26px;
+  padding: 26px 28px 30px;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--tone) 9%, var(--bg));
+  scroll-margin: 90px;
+  animation: unfold 260ms ease-out;
+
+  & > header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    align-items: center;
+  }
+
+  & > header h3 {
+    margin-right: auto;
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  & > header p {
+    flex: 1 0 100%;
+    order: 3;
+    color: var(--muted);
+    font-size: 16px;
+  }
+
+  & > header button {
+    padding: 9px;
+    background: none;
+    color: var(--muted);
+  }
+
+  & .parts {
+    gap: 24px 40px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    align-items: start;
+  }
+
+  & .clips a {
+    background: color-mix(in srgb, var(--tone) 15%, var(--bg));
+  }
+
+  & .clip-title {
+    max-width: 200px;
+  }
+
+  @media (max-width: 760px) {
+    padding: 20px 18px 24px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.topic-notes {
+  scroll-margin-top: 80px;
+
+  & .write-here {
+    min-height: 56px;
+  }
+}
