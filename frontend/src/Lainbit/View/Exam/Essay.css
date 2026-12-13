@@ -1,0 +1,230 @@
+.own-theme {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 26px;
+
+  & input {
+    flex: 1;
+    width: 0;
+  }
+
+  & button {
+    flex: none;
+  }
+}
+
+.essay-themes {
+  display: grid;
+  gap: 2px;
+  margin-top: 10px;
+
+  & :is(a, button) {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr) auto;
+    gap: 4px 16px;
+    align-items: baseline;
+    justify-content: start;
+    width: 100%;
+    padding: 11px 0;
+    background: none;
+    color: var(--text);
+    text-align: left;
+  }
+
+  & :is(a, button):hover {
+    background: none;
+    text-decoration: none;
+  }
+
+  & :is(a, button):hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  & strong {
+    font-size: 17px;
+    font-weight: 550;
+    line-height: 1.4;
+  }
+
+  @media (max-width: 760px) {
+    & :is(a, button) {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    & strong {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.theme-source {
+  color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.theme-mark {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.exam .essay-cover:not(:has(.actions)) {
+  @media (max-width: 760px) {
+    padding-bottom: 128px;
+  }
+}
+
+.exam .essay-cover h1 {
+  max-width: 100%;
+  font-size: 34px;
+  line-height: 1.1;
+
+  @media (max-width: 760px) {
+    font-size: 24px;
+  }
+}
+
+.essay-path {
+  display: grid;
+}
+
+.essay-stop {
+  position: relative;
+  padding-bottom: 26px;
+
+  &:not(.is-last)::before {
+    position: absolute;
+    top: 14px;
+    bottom: -14px;
+    left: 12px;
+    width: 5px;
+    background: color-mix(in srgb, var(--tone) 38%, var(--bg));
+    content: "";
+  }
+
+  &.is-answered:not(.is-last)::before {
+    background: var(--tone);
+  }
+}
+
+.essay-question {
+  position: relative;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 0;
+  background: none;
+  text-align: left;
+
+  &:hover {
+    background: none;
+  }
+
+  & strong {
+    display: block;
+    font: 700 20px/29px var(--display);
+    letter-spacing: -0.015em;
+  }
+
+  .essay-stop:not(.is-here, .is-answered) & strong {
+    color: var(--muted);
+  }
+}
+
+.essay-mark {
+  display: grid;
+  flex: none;
+  width: 29px;
+  height: 29px;
+  border: 4px solid var(--tone);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--ink);
+  place-items: center;
+
+  .is-answered > .essay-question > & {
+    background: var(--tone);
+  }
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+    stroke-width: 4;
+  }
+}
+
+.essay-said {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.essay-answer {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  padding-left: 47px;
+
+  & textarea {
+    width: 100%;
+    padding: 14px 18px;
+    resize: none;
+    font-size: 17px;
+    line-height: 1.6;
+    field-sizing: content;
+    min-height: 92px;
+  }
+
+  & .essay-text {
+    min-height: 300px;
+    margin-top: 12px;
+  }
+
+  & button:disabled {
+    display: none;
+  }
+
+  @media (max-width: 760px) {
+    padding-left: 0;
+
+    .essay-stop:not(.is-last) > & {
+      padding-left: 40px;
+    }
+  }
+}
+
+.essay-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.marking {
+  & .muted {
+    margin-bottom: 10px;
+  }
+
+  & li {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    min-height: 46px;
+  }
+
+  & li strong {
+    width: 28px;
+    color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  }
+
+  & li > span {
+    flex: 1;
+  }
+}
