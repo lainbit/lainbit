@@ -1,0 +1,474 @@
+module Lainbit.View.App (mkApp) where
+
+import Prelude
+
+import Data.Array as Array
+import Data.Foldable (for_, traverse_)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.String (Pattern(..), joinWith, split)
+import Effect (Effect)
+import Foreign.Object as Object
+import Lainbit.Api as Api
+import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
+import Lainbit.Device as Device
+import Lainbit.Exam as Exam
+import Lainbit.Exam.Days as Days
+import Lainbit.Exam.Store as ExamStore
+import Lainbit.Look as Look
+import Lainbit.Route (Corner(..), Route(..))
+import Lainbit.Route as Route
+import Lainbit.Outline as Outline
+import Lainbit.Properties as Properties
+import Lainbit.Settings as Settings
+import Lainbit.Stage as Stage
+import Lainbit.Teachers as Teachers
+import Lainbit.Tree as Tree
+import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
+import Lainbit.View.Cover (mkCover)
+import Lainbit.View.Customize (mkCustomize)
+import Lainbit.View.Drawer as Drawer
+import Lainbit.View.Exam (mkExam)
+import Lainbit.View.Exam.Group (mkGroup)
+import Lainbit.View.Finish (returning, topicFinish)
+import Lainbit.View.Icon as Icon
+import Lainbit.View.Journal (mkJournal)
+import Lainbit.View.Library (mkLibrary)
+import Lainbit.View.Notes (mkNotes)
+import Lainbit.View.Page (beside, page, topicNotes)
+import Lainbit.View.Palette (mkPalette)
+import Lainbit.View.Progress (mkProgress)
+import Lainbit.View.Review (mkReview)
+import Lainbit.View.Sidebar (mkSidebar)
+import Lainbit.View.Topic (courseTopics, topicPage)
+import Lainbit.View.Trail (mkTrail)
+import React.Basic (JSX, empty, keyed)
+import React.Basic.DOM as R
+import React.Basic.Events (handler_)
+import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, readRef, useRef, useState, useState', (/\))
+import React.Basic.Hooks as React
+
+mkApp :: Component Unit
+mkApp = do
+  journal <- mkJournal
+  library <- mkLibrary
+  review <- mkReview
+  notes <- mkNotes
+  progress <- mkProgress
+  palette <- mkPalette
+  cover <- mkCover
+  customize <- mkCustomize
+  sidebar <- mkSidebar
+  trail <- mkTrail
+  exam <- mkExam
+  examGroup <- mkGroup
+  savedExam <- ExamStore.load
+  savedRecent <- stored recentKey
+  savedSidebar <- stored sidebarKey
+  savedOpen <- stored openKey
+  narrow <- isNarrow
+  savedSettings <- Settings.load
+  savedTeachers <- Teachers.load
+  today <- Route.todayIso
+  sky <- Look.skyAt <$> hour
+  savedCourse <- stored courseKey
+  let firstCourse = if savedCourse == Just "enem" then Enem else Computing
+  initial <- Route.opening case Object.lookup "start" savedSettings of
+    Just "notas" -> Library
+    Just "vestibular" -> Exam Today
+    Just "trilha" -> Trail firstCourse
+    _ -> Journal
+  component "App" \_ -> React.do
+    route /\ setRoute <- useState' initial
+    course /\ setCourse <- useState' firstCourse
+    settings /\ setSettings <- useState' savedSettings
+    teachers /\ setTeachers <- useState' savedTeachers
+    customizing /\ setCustomizing <- useState false
+    pages /\ setPages <- useState' []
+    plan /\ setPlan <- useState' { topics: [], tracks: [] }
+    stats /\ setStats <- useState' Nothing
+    side /\ setSide <- useState' Nothing
+    searching /\ setSearching <- useState' false
+    problem /\ setProblem <- useState' Nothing
+    finishedTopic /\ setFinishedTopic <- useState' Nothing
+    examPlan /\ setExamPlan <- useState' savedExam
+    examDay /\ setExamDay <- useState' (dayOf today)
+
+    let
+      onError = setProblem <<< Just
+      refreshPages = Api.run onError Api.pages setPages
+      refreshStats = Api.run onError Api.stats (setStats <<< Just)
+      updateTopic slug change = Api.run onError (Api.updateTopic slug change) \new -> do
+        let finishedIn roadmap = Array.any (\t -> t.slug == slug && Exam.isFinished t) roadmap.topics
+        setPlan new
+        if finishedIn new then unless (finishedIn plan) (setFinishedTopic (Just slug))
+        else setFinishedTopic Nothing
+      examTopics = Array.filter (Exam.isCharged examPlan) (courseTopics Enem plan)
+      reviseExam change = ExamStore.revise change >>= setExamPlan
+      wakeExam = do
+        day <- dayOf <$> Route.todayIso
+        setExamDay day
+        reviseExam (Exam.wake day plan.topics examTopics)
+
+    recent /\ setRecent <- useState (lines savedRecent)
+    open /\ setOpen <- useState (lines savedOpen)
+    hidden /\ setHidden <- useState (narrow || savedSidebar == Just "escondida")
+    live <- useRef Object.empty
+
+    let
+      blankPage parent = case parent of
+        Nothing -> [ { indent: 0, text: "" } ]
+        Just name -> [ { indent: 0, text: Properties.toText (Object.singleton "dentro" (Tree.inside name)) } ]
+
+      createNamed parent name = Api.run onError (Api.savePage name (blankPage parent)) \_ -> do
+        refreshPages
+        Route.navigate (Page name)
+
+      create parent = createNamed parent (Tree.untitled pages)
+
+      newPageIn parent insert = do
+        let name = Tree.untitled pages
+        insert name
+        createNamed (Just parent) name
+
+      arrange { page: moved, parent, siblings } = do
+        open <- readRef live
+        let
+          orderOf name = Array.find (\p -> p.name == name) pages >>= \p -> Object.lookup "ordem" p.properties
+          reorder index = Outline.setProperty "ordem" (Just (show index))
+          step index name
+            | name == moved = [ { name, edit: reorder index <<< Outline.setProperty "dentro" (map Tree.inside parent) } ]
+            | orderOf name == Just (show index) = []
+            | otherwise = [ { name, edit: reorder index } ]
+          steps = Array.concat (Array.mapWithIndex step siblings)
+        for_ steps \{ name, edit } -> for_ (Object.lookup name open) \note -> note.edit edit
+        Api.run onError (traverse_ rewrite (Array.filter (\s -> not (Object.member s.name open)) steps)) \_ -> refreshPages
+
+      rewrite { name, edit } = do
+        found <- Api.page name
+        Api.savePage name (Outline.toBlocks (edit (Outline.fromBlocks found.blocks)))
+
+      toggleSidebar = Stage.fold (setHidden not)
+
+      search = do
+        setCustomizing \_ -> false
+        setSearching true
+
+      toggleCustomize = do
+        setSearching false
+        setCustomizing not
+
+    useEffectOnce do
+      refreshPages
+      Api.run onError Api.roadmap setPlan
+      Route.listen (Stage.travel <<< setRoute)
+
+    useEffect (map (\t -> { slug: t.slug, finished: Exam.isFinished t }) plan.topics) do
+      wakeExam
+      ExamStore.onReturn wakeExam
+
+    useEffect pages (onAltShortcut "KeyN" (create Nothing))
+    useEffectOnce (onShortcut "\\" toggleSidebar)
+
+    useEffect open do
+      store openKey (joinWith "\n" open)
+      pure (pure unit)
+
+    useEffect hidden do
+      small <- isNarrow
+      unless small (store sidebarKey (if hidden then "escondida" else "aberta"))
+      pure (pure unit)
+
+    useEffectOnce (onShortcut "k" search)
+    useEffectOnce (Drawer.onToggleKey "," toggleCustomize)
+    useEffectOnce (Route.onShiftOpen (setSide <<< Just))
+
+    useEffect route do
+      refreshStats
+      setFinishedTopic Nothing
+      case route of
+        Trail chosen -> do
+          setCourse chosen
+          store courseKey (if chosen == Enem then "enem" else "computacao")
+        Page name -> do
+          let names = Array.take 30 (Array.cons name (Array.delete name recent))
+          setRecent \_ -> names
+          store recentKey (joinWith "\n" names)
+        _ -> pure unit
+      small <- isNarrow
+      when small (setHidden \_ -> true)
+      pure (pure unit)
+
+    let
+      onRenamed { from, to } = do
+        let follow name = if name == from then to else name
+        setRecent (map follow)
+        setOpen (map follow)
+        setSide (map follow side)
+        open <- readRef live
+        for_ (Object.delete from open) \note -> note.edit (Outline.renameLinks from to)
+        refreshPages
+        when (route == Page from) (Route.navigate (Page to))
+
+      onRemoved name = do
+        when (side == Just name) (setSide Nothing)
+        refreshPages
+        when (route == Page name || map (Topic <<< _.slug) (Array.find (\t -> t.title == name) plan.topics) == Just route) (Route.navigate Library)
+
+      onNote name whenOpen otherwise = do
+        open <- readRef live
+        maybe otherwise whenOpen (Object.lookup name open)
+
+      setProperty name key value = do
+        let edit = Outline.setProperty key value
+        onNote name (\note -> note.edit edit) (Api.run onError (rewrite { name, edit }) \_ -> refreshPages)
+
+      rename from to = onNote from (\note -> note.rename to)
+        (Api.run onError (Api.renamePage from to) \_ -> onRenamed { from, to })
+
+      remove name = onNote name _.remove (Api.run onError (Api.removePage name) \_ -> onRemoved name)
+
+      duplicate name = do
+        let
+          copy = Tree.fresh (name <> " (cópia)") pages
+          bare = Outline.setProperty "fixada" Nothing <<< Outline.setProperty "ordem" Nothing
+          save = do
+            found <- Api.page name
+            Api.savePage copy (Outline.toBlocks (bare (Outline.fromBlocks found.blocks)))
+        Api.run onError save \_ -> do
+          refreshPages
+          Route.navigate (Page copy)
+
+      workspace = { notes, cover, pages, plan, newPageIn, create, live, onError, onSaved: refreshPages
+        , onRenamed
+        , onRemoved
+        }
+
+      prefer track teacher = do
+        let new = Teachers.prefer track teacher teachers
+        setTeachers new
+        Teachers.save new
+
+      changeSettings new = do
+        setSettings new
+        Settings.save new
+
+      desk =
+        { plan: examPlan
+        , day: examDay
+        , topics: examTopics
+        , tracks: Array.filter (\t -> t.course == Enem) plan.tracks
+        , due: maybe 0 _.dueCards stats
+        , revise: reviseExam
+        , update: updateTopic
+        , touch
+        }
+
+      touch = when Device.active (Api.run onError Api.touch \_ -> refreshStats)
+      schedule = { plan: examPlan, day: examDay, revise: reviseExam }
+      recalls = Exam.dueTopics examDay examPlan plan.topics
+      waiting = map (\s -> s { dueCards = s.dueCards + Array.length recalls }) stats
+
+      nextAfter topic = case route of
+        Exam _ -> Nothing
+        _ -> Array.head (Array.filter isFree (Array.filter (\t -> Array.elem topic.slug t.prereqs) plan.topics <> Array.filter (\t -> t.track == topic.track) plan.topics))
+
+      isFree topic = topic.status == Available || topic.status == Learning
+
+      screen = case route of
+        Exam corner -> exam corner desk
+        Journal -> journal { today, sky, course, stats: waiting, workspace }
+        Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
+        Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
+        Trail chosen -> trail { course: chosen, plan, teachers, prefer, update: updateTopic }
+        Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
+        Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
+        Progress -> keyed "progress" (progress { onError })
+        Page name -> maybe (page workspace name) topicScreen (topicNamed name)
+
+      topicNamed name = Array.find (\t -> t.title == name) plan.topics
+
+      topicScreen topic = topicPage
+        { plan, update: updateTopic, teachers, prefer, returning: returning schedule, notes: topicNotes workspace topic }
+        topic
+
+      isOpen name = case route of
+        Topic slug -> map _.slug (topicNamed name) == Just slug
+        Journal -> Array.any (\p -> p.name == name && p.journal) pages
+        Page current -> current == name
+        _ -> false
+
+      sidePage = case side of
+        Just name | not (isOpen name) -> beside workspace (setSide Nothing) name
+        _ -> empty
+
+    pure $ R.div
+      { className: "app" <> (if hidden then " is-wide" else "") <> (if customizing then " is-customizing" else "")
+      , children:
+          [ topBar
+              { route
+              , course
+              , stats: waiting
+              , hidden
+              , onSidebar: toggleSidebar
+              , onSearch: search
+              , customizing
+              , onCustomize: toggleCustomize
+              }
+          , R.div { className: "peek" }
+          , sidebar
+              { route
+              , pages
+              , topics: plan.topics
+              , open
+              , setOpen
+              , onCreate: create
+              , onArrange: arrange
+              , onSet: setProperty
+              , onRename: rename
+              , onDuplicate: duplicate
+              , onRemove: remove
+              , onBeside: setSide <<< Just
+              , fixed: examGroup { desk, route }
+              }
+          , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
+          , keyed (Route.href route) (R.main_ [ breadcrumbs pages course route, screen ])
+          , sidePage
+          , customize { onError, settings, change: changeSettings, isOpen: customizing, opener: customizeButton, close: setCustomizing \_ -> false }
+          , if searching then palette
+              { pages
+              , topics: plan.topics
+              , recent: case route of
+                  Page name -> Array.delete name recent
+                  _ -> recent
+              , onCreate: createNamed Nothing
+              , onCustomize: setCustomizing \_ -> true
+              , onClose: setSearching false
+              }
+            else empty
+          , maybe empty (\topic -> keyed topic.slug (topicFinish { schedule, next: nextAfter topic, close: setFinishedTopic Nothing } topic))
+              (finishedTopic >>= \slug -> Array.find (\t -> t.slug == slug) plan.topics)
+          , errorBar problem (setProblem Nothing)
+          ]
+      }
+
+dayOf :: String -> Int
+dayOf = fromMaybe 0 <<< Days.fromIso
+
+lines :: Maybe String -> Array String
+lines = maybe [] (Array.filter (_ /= "") <<< split (Pattern "\n"))
+
+openKey :: String
+openKey = "lainbit.open"
+
+recentKey :: String
+recentKey = "lainbit.recent"
+
+sidebarKey :: String
+sidebarKey = "lainbit.sidebar"
+
+courseKey :: String
+courseKey = "lainbit.course"
+
+customizeButton :: String
+customizeButton = "open-customize"
+
+type TopBar =
+  { route :: Route
+  , course :: Course
+  , stats :: Maybe Stats
+  , hidden :: Boolean
+  , onSidebar :: Effect Unit
+  , onSearch :: Effect Unit
+  , customizing :: Boolean
+  , onCustomize :: Effect Unit
+  }
+
+topBar :: TopBar -> JSX
+topBar { route, course, stats, hidden, onSidebar, onSearch, customizing, onCustomize } = R.header
+  { className: "top-bar"
+  , children:
+      [ R.a { className: "brand", href: Route.href Journal, title: "Diário", children: [ R.img { src: "logo.svg", alt: "lainbit" } ] }
+      , R.button
+          { type: "button"
+          , className: "sidebar-toggle"
+          , title: (if hidden then "Mostrar páginas" else "Esconder páginas") <> " (Ctrl+\\)"
+          , onClick: handler_ onSidebar
+          , children: [ Icon.panel ]
+          }
+      , R.nav
+          { className: "tabs"
+          , children:
+              [ tab (route == Journal) Journal "Diário" empty
+              , tab inPages Library "Páginas" empty
+              , tab inTrail (Trail course) "Trilha" empty
+              , tab (route == Review) Review "Revisar" (due stats)
+              , R.a
+                  { className: if inExam then "tab pocket-tab is-active" else "tab pocket-tab"
+                  , href: Route.href (Exam Today)
+                  , children: [ R.text "Prova" ]
+                  }
+              ]
+          }
+      , R.button { className: "search-button", type: "button", title: "Buscar (Ctrl+K)", onClick: handler_ onSearch, children: [ Icon.search ] }
+      , R.button
+          { id: customizeButton
+          , type: "button"
+          , title: "Personalizar (Ctrl+,)"
+          , _aria: Object.fromHomogeneous { haspopup: "dialog", expanded: if customizing then "true" else "false" }
+          , onClick: handler_ onCustomize
+          , children: [ Icon.sliders ]
+          }
+      ]
+  }
+  where
+  tab active target label extra = R.a
+    { className: if active then "tab is-active" else "tab"
+    , href: Route.href target
+    , children: [ R.text label, extra ]
+    }
+
+  inPages = case route of
+    Library -> true
+    Graph -> true
+    Page _ -> true
+    _ -> false
+
+  inExam = case route of
+    Exam _ -> true
+    _ -> false
+
+  inTrail = case route of
+    Trail _ -> true
+    Topic _ -> true
+    _ -> false
+
+due :: Maybe Stats -> JSX
+due = case _ of
+  Just s | s.dueCards > 0 -> R.span { className: "due", children: [ R.text (show s.dueCards) ] }
+  _ -> empty
+
+breadcrumbs :: Array PageInfo -> Course -> Route -> JSX
+breadcrumbs pages course = case _ of
+  Page name
+    | isJust (journalDay name) -> trailTo [ { label: "Diário", target: Journal } ] (pageTitle name)
+    | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
+  Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
+  Topic _ -> trailTo [ { label: "Trilha", target: Trail course } ] "Assunto"
+  _ -> empty
+  where
+  library = { label: "Páginas", target: Library }
+  ancestor p = { label: pageTitle p.name, target: Page p.name }
+  trailTo path here = R.nav { className: "breadcrumbs", children: map crumb path <> [ R.span_ [ R.text here ] ] }
+  crumb { label, target } = R.a { key: label, href: Route.href target, children: [ R.text label ] }
+
+errorBar :: Maybe String -> Effect Unit -> JSX
+errorBar problem dismiss = case problem of
+  Nothing -> empty
+  Just text -> R.div
+    { className: "error-bar"
+    , role: "alert"
+    , children:
+        [ R.span_ [ R.text text ]
+        , R.button { type: "button", onClick: handler_ dismiss, children: [ R.text "Fechar" ] }
+        ]
+    }
