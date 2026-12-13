@@ -1,0 +1,9 @@
+packages: .
+          ../core
+          ../storage
+
+package nano-ui-sdl
+  flags: +sdl
+
+package nano-ui-ttf
+  flags: +sdl

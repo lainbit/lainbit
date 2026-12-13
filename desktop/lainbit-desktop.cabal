@@ -1,0 +1,62 @@
+cabal-version:      3.0
+name:               lainbit-desktop
+version:            0.1.0.0
+synopsis:           Native desktop window drawn with nano-ui
+build-type:         Simple
+data-files:         assets/*.jpg
+                    assets/*.png
+
+executable lainbit-desktop
+    default-language:   GHC2021
+    default-extensions: DerivingStrategies
+                        DuplicateRecordFields
+                        LambdaCase
+                        NoFieldSelectors
+                        OverloadedRecordDot
+                        OverloadedStrings
+    ghc-options:        -Wall -Wcompat -Wincomplete-uni-patterns
+                        -threaded -rtsopts "-with-rtsopts=-N1 -A64m -I0"
+    hs-source-dirs:     app
+    main-is:            Main.hs
+    other-modules:      App
+                        BlockView
+                        Blocks
+                        Cover
+                        Gallery
+                        Goals
+                        GrowthView
+                        Icon
+                        JournalView
+                        Keyboard
+                        LibraryView
+                        Look
+                        Menus
+                        PageView
+                        Palette
+                        Parts
+                        Paths_lainbit_desktop
+                        Prose
+                        ReviewView
+                        Room
+                        Route
+                        Session
+                        Shell
+                        Sidebar
+                        Toolbar
+                        TopBar
+                        TopicView
+                        TrailView
+    autogen-modules:    Paths_lainbit_desktop
+    build-depends:      base >=4.20 && <4.23
+                      , bytestring
+                      , containers
+                      , directory
+                      , filepath
+                      , JuicyPixels ^>=3.3
+                      , lainbit-core
+                      , lainbit-storage
+                      , nano-ui ^>=0.2
+                      , nano-ui-sdl ^>=0.2
+                      , text >=2.1.2 && <2.2
+                      , time
+                      , vector
