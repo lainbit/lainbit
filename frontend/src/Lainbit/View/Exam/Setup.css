@@ -1,0 +1,59 @@
+.setup-dates, .setup-hours {
+  display: grid;
+
+  & li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 50px;
+  }
+}
+
+.setup-hours {
+  max-width: 380px;
+  margin-top: 18px;
+
+  & li {
+    min-height: 44px;
+  }
+}
+
+.setup-dates {
+  & li > strong {
+    font-size: 18px;
+  }
+
+  & li > button {
+    padding: 9px 16px;
+    background: var(--panel);
+    font-size: 15px;
+  }
+
+  & li > button:hover {
+    background: var(--raised);
+  }
+}
+
+.date-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  .exam & .select-trigger {
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+.setup {
+  & .essay-tools > .primary, & .essay-tools > a.primary {
+    padding: 14px 26px;
+    border-radius: min(18px, var(--radius));
+    background: var(--accent);
+    color: var(--ink);
+    font-size: 17px;
+  }
+}

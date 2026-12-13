@@ -1,0 +1,114 @@
+.errands {
+  display: grid;
+  gap: 26px;
+}
+
+.errand {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+
+  & input[type="checkbox"] {
+    width: 36px;
+    height: 36px;
+    margin: 0;
+  }
+
+  &.is-complete .art {
+    opacity: 0.45;
+  }
+
+  &.is-complete strong {
+    color: var(--muted);
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+  }
+
+  @media (max-width: 760px) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 12px;
+  }
+}
+
+.errand-view {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  align-items: center;
+  min-width: 0;
+  color: var(--text);
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  &:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  & .art {
+    width: 112px;
+    height: 88px;
+    padding: 8px 6px 4px;
+    border-radius: min(20px, var(--radius));
+    background: var(--thumb) center bottom / cover no-repeat, var(--air);
+    transition: opacity 200ms ease-out;
+  }
+
+  @media (max-width: 760px) {
+    gap: 14px;
+    align-items: flex-start;
+
+    & .art {
+      width: 76px;
+      height: 64px;
+      border-radius: min(16px, var(--radius));
+    }
+  }
+}
+
+.errand-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+
+  & strong {
+    font: 700 21px/1.2 var(--display);
+    letter-spacing: -0.015em;
+  }
+}
+
+.errand-label {
+  color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.errand-line {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.errand-forgot {
+  padding: 8px 12px;
+  background: none;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 500;
+
+  &:hover {
+    background: var(--panel);
+    color: var(--text);
+  }
+
+  @media (max-width: 760px) {
+    grid-row: 2;
+    grid-column: 1;
+    justify-self: start;
+    margin-left: 80px;
+    padding: 8px 10px;
+  }
+}
