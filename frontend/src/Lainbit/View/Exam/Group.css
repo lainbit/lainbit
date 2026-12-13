@@ -1,0 +1,207 @@
+.exam-group {
+  margin-bottom: 22px;
+
+  .tree & ul {
+    padding: 0;
+  }
+}
+
+.exam-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 34px;
+  padding-right: 10px;
+
+  & .exam-fold {
+    gap: 6px;
+    padding: 4px 10px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  & .icon {
+    width: 14px;
+    height: 14px;
+    stroke-width: 3;
+  }
+
+  & .exam-fold .icon {
+    opacity: 0;
+    transition: transform 160ms ease-out, opacity 120ms ease-out;
+  }
+
+  & .exam-fold.is-open .icon {
+    transform: rotate(90deg);
+  }
+
+  &:hover .exam-fold .icon, & .exam-fold:focus-visible .icon, & .exam-fold:not(.is-open) .icon {
+    opacity: 1;
+  }
+}
+
+.exam-days {
+  color: var(--muted);
+  font-size: 14px;
+
+  &:hover {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  &.is-quiet {
+    display: grid;
+    padding: 6px;
+    place-items: center;
+  }
+
+  &.is-quiet .icon {
+    width: 17px;
+    height: 17px;
+    stroke-width: 2.2;
+  }
+}
+
+.exam-group .exam-row {
+  gap: 9px;
+  padding: 0 10px 0 8px;
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  & .tree-name {
+    flex: 1;
+  }
+}
+
+.exam-count {
+  min-width: 20px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.exam-mark {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  background-repeat: no-repeat;
+  opacity: 0.92;
+
+  .exam-row:is(:hover, .is-active) > & {
+    opacity: 1;
+  }
+
+  &.is-flame {
+    background-image: url(art/flame.webp);
+    background-position: -24.7px -15.8px;
+    background-size: 52.2px auto;
+  }
+
+  &.is-calendar {
+    background-image: url(art/journal.webp);
+    background-position: -19.8px -9.9px;
+    background-size: 44.8px auto;
+    clip-path: inset(0 0 0 3px);
+  }
+
+  &.is-book {
+    background-image: url(art/Portuguese.webp);
+    background-position: -2.2px -2.2px;
+    background-size: 30.4px auto;
+  }
+
+  &.is-pencil {
+    background-image: url(art/Writing.webp);
+    background-position: -20px -4.5px;
+    background-size: 42.1px auto;
+  }
+
+  &.is-pie {
+    background-image: url(art/SchoolMath.webp);
+    background-position: -18.6px -7.5px;
+    background-size: 42.9px auto;
+    clip-path: inset(0 0 0 1.6px);
+  }
+}
+
+.exam-timer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 2px;
+  align-items: center;
+  margin-top: 6px;
+  padding: 10px 6px 8px 10px;
+  border-radius: min(14px, var(--radius));
+  background: var(--panel);
+
+  .exam & {
+    display: none;
+    margin-bottom: 24px;
+
+    @media (max-width: 900px) {
+      display: flex;
+    }
+  }
+
+  & a {
+    flex: 1 0 100%;
+    min-width: 0;
+    color: var(--text);
+  }
+
+  & a:hover {
+    text-decoration: none;
+  }
+
+  & a strong {
+    display: block;
+    font: 700 24px/1.1 var(--display);
+    font-variant-numeric: tabular-nums;
+  }
+
+  & a span {
+    display: block;
+    overflow: hidden;
+    color: var(--muted);
+    font-size: 14px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  & button, .exam & button {
+    padding: 6px 8px;
+    background: none;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  & button:hover {
+    color: var(--text);
+  }
+
+  & button:first-of-type {
+    margin-left: -8px;
+  }
+
+  &.is-over {
+    background: var(--accent);
+  }
+
+  &.is-over :is(a, a span, button) {
+    color: var(--ink);
+  }
+
+  .sidebar & {
+    @media (max-width: 900px) {
+      background: var(--raised);
+    }
+
+    &.is-over {
+      background: var(--accent);
+    }
+  }
+}
