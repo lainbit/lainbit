@@ -8,6 +8,13 @@ module Lainbit.View.Icon
   , text
   , title
   , subtitle
+  , heading
+  , highlight
+  , table
+  , rowAdd
+  , rowDrop
+  , columnAdd
+  , columnDrop
   , list
   , numbers
   , quote
@@ -199,3 +206,24 @@ icon shapes = SVG.svg
   , viewBox: "0 0 24 24"
   , children: map (\d -> SVG.path { key: d, d }) shapes
   }
+
+heading :: JSX
+heading = icon [ "M4 6v12", "M12 6v12", "M4 12h8", "M16 10.500a2 2 0 112 2.500a2 2 0 11-2.200 2.500" ]
+
+highlight :: JSX
+highlight = icon [ "M8 14l-3 3 2 2 3-3", "M8 14l8-10 4 4-10 8z", "M13 20h7" ]
+
+table :: JSX
+table = icon [ "M4 5h16v14H4z", "M4 10h16", "M4 14.500h16", "M12 5v14" ]
+
+rowAdd :: JSX
+rowAdd = icon [ "M4 5h16v6H4z", "M12 14v7", "M8.500 17.500h7" ]
+
+rowDrop :: JSX
+rowDrop = icon [ "M4 5h16v6H4z", "M9 15l6 6", "M15 15l-6 6" ]
+
+columnAdd :: JSX
+columnAdd = icon [ "M5 4h6v16H5z", "M14 12h7", "M17.500 8.500v7" ]
+
+columnDrop :: JSX
+columnDrop = icon [ "M5 4h6v16H5z", "M15 9l6 6", "M21 9l-6 6" ]

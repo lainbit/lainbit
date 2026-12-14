@@ -12,6 +12,7 @@ import React.Basic.Events (handler, handler_)
 type Actions =
   { bold :: Effect Unit
   , italic :: Effect Unit
+  , highlight :: Effect Unit
   , code :: Effect Unit
   , task :: Effect Unit
   , card :: Effect Unit
@@ -31,6 +32,7 @@ toolbar status actions = R.div
   , children:
       [ symbol Icon.bold "Negrito (Ctrl+B)" actions.bold
       , symbol Icon.italic "Itálico (Ctrl+I)" actions.italic
+      , symbol Icon.highlight "Marca-texto (Ctrl+Shift+H)" actions.highlight
       , divider
       , insert "tone-purple" Icon.block "Código" actions.code
       , insert "tone-green" Icon.task "Tarefa" actions.task

@@ -62,7 +62,7 @@
 .block {
   position: relative;
   display: flex;
-  gap: 8px;
+  gap: 5px;
   margin-left: calc(var(--depth) * var(--step));
   padding: var(--block-gap) 0;
 
@@ -78,18 +78,26 @@
     letter-spacing: -0.015em;
   }
 
+  &.is-heading {
+    margin-top: 0.3em;
+    font: 700 1.1em/1.5 var(--display);
+    letter-spacing: -0.01em;
+  }
+
   &::before {
     content: "";
     position: absolute;
     inset-block: 0;
-    left: calc(var(--depth) * -1 * var(--step) + 9px);
+    left: calc(var(--depth) * -1 * var(--step) + 11px);
     width: calc(var(--depth) * var(--step));
     background: repeating-linear-gradient(to right, var(--line) 0 2px, transparent 1px var(--step));
     pointer-events: none;
   }
 
   & input.task {
-    margin: calc(0.825em - 11px) 4px 0 0;
+    width: 24px;
+    height: 24px;
+    margin: calc(0.825em - 13.5px) 0 0;
   }
 }
 
@@ -108,11 +116,23 @@
   }
 }
 
-.list-dot {
+.list-mark {
+  display: grid;
   flex: none;
+  min-width: 24px;
+  height: 1.65em;
+  place-items: center;
+}
+
+.list-number {
+  padding-right: 2px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.list-dot {
   width: 7px;
   height: 7px;
-  margin: calc(0.825em - 3.5px) 4px 0 6px;
   border-radius: 50%;
   background: currentColor;
 }
@@ -154,7 +174,7 @@
 .grip, .adder {
   position: absolute;
   top: calc(var(--block-gap) + 0.825em - 14px);
-  left: -26px;
+  left: -42px;
   z-index: 1;
   width: 22px;
   height: 28px;
@@ -178,8 +198,8 @@
 }
 
 .adder {
-  left: -50px;
-  width: 24px;
+  left: -64px;
+  width: 22px;
   cursor: pointer;
 
   & .icon {
@@ -315,13 +335,24 @@
   }
 
   & .swatches {
-    flex-wrap: nowrap;
+    grid-template-columns: repeat(10, 30px);
+    gap: 2px;
 
     @media (max-width: 760px) {
-      padding: 6px;
+      min-width: 0;
       overflow-x: auto;
       scrollbar-width: none;
     }
+  }
+
+  & .paint {
+    height: 38px;
+    border-radius: min(11px, var(--radius));
+  }
+
+  & .paint-bear {
+    width: 22px;
+    height: 22px;
   }
 
   @media (max-width: 760px) {
@@ -344,14 +375,26 @@
   z-index: 2;
   width: min(330px, 100vw - 48px);
   max-height: 340px;
-  padding: 6px;
+  padding: 6px 6px 18px;
   overflow-y: auto;
   border-radius: min(18px, var(--radius));
   background: var(--raised);
   box-shadow: 0 12px 32px rgb(8 6 12 / 0.6);
   overscroll-behavior: contain;
   overflow-wrap: normal;
+  scrollbar-width: none;
   white-space: normal;
+
+  &::after {
+    position: sticky;
+    bottom: -18px;
+    display: block;
+    height: 34px;
+    margin: 0 -6px -34px;
+    background: linear-gradient(to top, var(--raised) 30%, transparent);
+    content: "";
+    pointer-events: none;
+  }
 
   &.is-above {
     top: auto;

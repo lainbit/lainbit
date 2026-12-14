@@ -14,6 +14,7 @@ module Lainbit.Outline
   , addChild
   , indentRow
   , outdentRow
+  , renumber
   , mergeUp
   , mergeDown
   , insertBeside
@@ -58,8 +59,10 @@ import Data.String (Pattern(..), Replacement(..), replaceAll, stripPrefix, trim)
 import Data.String as Strings
 import Data.String.CodeUnits as String
 import Foreign.Object as Object
+import Lainbit.Numbered as Numbered
 import Lainbit.Properties (Properties)
 import Lainbit.Properties as Properties
+import Lainbit.Table as Table
 import Lainbit.Types (Block)
 
 type Row = { id :: Int, indent :: Int, text :: String, color :: Maybe String }
@@ -111,6 +114,9 @@ isBlank doc = Array.all (\row -> trim row.text == "") doc.rows
 setText :: Int -> String -> Doc -> Doc
 setText id text doc =
   doc { rows = map (\row -> if row.id == id then row { text = text } else row) doc.rows }
+
+renumber :: Doc -> Doc -> Doc
+renumber before after = after { rows = Numbered.renumber before.rows after.rows }
 
 split :: { id :: Int, start :: Int, end :: Int } -> Doc -> Maybe Edit
 split at doc = do
@@ -510,11 +516,14 @@ recallList question list doc = case list.parent, list.above of
     }
 
 fromPlain :: String -> Array Block
-fromPlain source = (foldl step { fenced: false, blocks: [] } (Strings.split (Pattern "\n") source)).blocks
+fromPlain source = (foldl step { fenced: false, blocks: [] } lines).blocks >>= Table.apart
   where
+  lines = Strings.split (Pattern "\n") source
+
   step acc raw
     | acc.fenced = acc { fenced = trim raw /= "```", blocks = appendLine raw acc.blocks }
     | trim raw == "" = acc
+    | Table.isLine raw && maybe false (_.text >>> Table.isLine) (Array.last acc.blocks) = acc { blocks = appendLine (trim raw) acc.blocks }
     | otherwise =
         let
           content = String.dropWhile isSpace raw
@@ -544,8 +553,8 @@ fromMarkdown content = fromMaybe content (Array.findMap translate marks)
     , { from: "+ ", to: "- " }
     , { from: "• ", to: "- " }
     , { from: "•\t", to: "- " }
-    , { from: "### ", to: "## " }
-    , { from: "#### ", to: "## " }
+    , { from: "#### ", to: "### " }
+    , { from: "##### ", to: "### " }
     ]
 
 toPlain :: Array Row -> String

@@ -1,7 +1,3 @@
-.live-mark {
-  opacity: 0.4;
-}
-
 .live-bold {
   -webkit-text-stroke: 0.035em currentColor;
 }
@@ -12,10 +8,16 @@
 
 .live-strike {
   text-decoration: line-through;
+}
 
-  & .live-mark {
-    display: inline-block;
-  }
+.live-highlight, .highlight {
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--highlight) 34%, transparent);
+  color: inherit;
+}
+
+.highlight {
+  box-decoration-break: clone;
 }
 
 .live-link {

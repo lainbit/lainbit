@@ -26,7 +26,7 @@ derive instance Eq Trigger
 
 type Match = { trigger :: Trigger, query :: String, from :: Int, to :: Int }
 
-data Insertion = Insert String Int | TurnInto Kind | NewPage | Quiz
+data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | Quiz
 
 type Item = { label :: String, hint :: String, icon :: JSX, group :: String, action :: Insertion }
 
@@ -87,10 +87,12 @@ commands today =
   [ basic "Texto" "" "paragrafo" Icon.text (TurnInto Text)
   , basic "Título" "#" "h1 cabecalho" Icon.title (TurnInto Title)
   , basic "Subtítulo" "##" "h2 cabecalho" Icon.subtitle (TurnInto Subtitle)
+  , basic "Tópico" "###" "h3 cabecalho subtitulo menor" Icon.heading (TurnInto Heading)
   , basic "Tarefa" "[]" "todo checkbox marcar" Icon.task (TurnInto Task)
   , basic "Lista" "-" "bullet marcador topico" Icon.list (TurnInto Bullet)
-  , basic "Lista numerada" "1." "ordem passos" Icon.numbers (Insert "1. " 0)
+  , basic "Lista numerada" "1." "ordem passos" Icon.numbers (TurnInto (Number "1. "))
   , basic "Citação" ">" "quote" Icon.quote (TurnInto Quote)
+  , basic "Tabela" "linhas e colunas" "table planilha grade" Icon.table NewTable
   , basic "Divisória" "---" "linha separador" Icon.divider (Insert "---" 0)
   , basic "Página" "dentro desta" "subpagina nova" Icon.page NewPage
   , study "Cartão" "pergunta e resposta" "card flashcard revisar" Icon.card (Insert " #card" 6)
@@ -98,6 +100,7 @@ commands today =
   , study "Questão" "com alternativas" "quiz prova multipla" Icon.choices Quiz
   , insert "Link" "[[" "pagina ligar" Icon.link (Insert "[[" 0)
   , insert "Hoje" "@" "data diario dia" Icon.day (Insert ("[[" <> today <> "]]") 0)
+  , insert "Marca-texto" "==" "destacar grifar highlight" Icon.highlight (Insert "====" 2)
   , insert "Fórmula" "$" "latex matematica" Icon.formula (Insert "$$" 1)
   , insert "Fórmula em destaque" "$$" "latex matematica bloco" Icon.formula (Insert "$$$$" 2)
   , snippet "Haskell" "haskell"
@@ -121,6 +124,7 @@ accept :: String -> Match -> Item -> String -> { text :: String, caret :: Int }
 accept newPage match item text = case item.action of
   NewPage -> accept newPage match (item { action = Insert ("[[" <> newPage <> "]]") 0 }) text
   Quiz -> { text: before <> after, caret: match.from }
+  NewTable -> { text: before <> after, caret: match.from }
   Insert new caretBack -> { text: before <> new <> remaining, caret: match.from + length new - caretBack }
   TurnInto kind ->
     let

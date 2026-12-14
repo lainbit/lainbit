@@ -4,7 +4,7 @@ import Prelude
 
 import Data.Maybe (Maybe, maybe)
 import Effect (Effect)
-import Lainbit.Format (Kind(..))
+import Lainbit.Format (Kind(..), isSameKind)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Swatches (swatches)
 import React.Basic (JSX, empty)
@@ -58,14 +58,16 @@ blockMenu props = R.div
         [ kindButton current Text Icon.text "Texto"
         , kindButton current Title Icon.title "Título"
         , kindButton current Subtitle Icon.subtitle "Subtítulo"
+        , kindButton current Heading Icon.heading "Tópico"
         , kindButton current Bullet Icon.list "Lista"
+        , kindButton current (Number "1. ") Icon.numbers "Numerada"
         , kindButton current Task Icon.task "Tarefa"
         , kindButton current Quote Icon.quote "Citação"
         ]
     }
 
   kindButton current kind icon label = R.button
-    { className: if current == kind then "is-active" else ""
+    { className: if isSameKind current kind then "is-active" else ""
     , type: "button"
     , onClick: handler_ (props.onKind kind)
     , children: [ icon, R.text label ]

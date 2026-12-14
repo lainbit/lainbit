@@ -3,6 +3,7 @@
   --ink: #17141f;
   --accent: #ffd04f;
   --tone: var(--accent);
+  --highlight: #ffd04f;
   --step: 28px;
   --radius: 32px;
   --gap: 16px;
@@ -313,6 +314,23 @@
   padding-left: 0;
 }
 
+[data-bullets="nenhum"] .has-children {
+  position: absolute;
+  top: var(--block-gap);
+  left: -21px;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 120ms;
+
+  .block:hover > &, .is-focused > &, &.is-collapsed, &:focus-visible {
+    opacity: 1;
+  }
+
+  @media (hover: none) {
+    opacity: 1;
+  }
+}
+
 [data-bullets="nenhum"] .has-children .bullet {
   width: 0;
   height: 0;
@@ -321,6 +339,10 @@
   border-bottom-width: 0;
   border-radius: 0;
   background: none;
+}
+
+[data-bullets="nenhum"] .has-children:hover .bullet {
+  border-top-color: var(--text);
 }
 
 [data-bullets="nenhum"] .has-children.is-collapsed .bullet {

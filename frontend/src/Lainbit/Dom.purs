@@ -5,6 +5,8 @@ module Lainbit.Dom
   , selectAt
   , selectionIn
   , onLeave
+  , onCopyRange
+  , fieldKeys
   , onSweep
   , onPressOutside
   , onLooseHistory
@@ -95,7 +97,27 @@ onLeave :: Effect Unit -> EventHandler
 onLeave effect = handling \event -> do
   left <- target event
   focused <- active
-  unless (maybe false (\element -> same element focused) left) effect
+  next <- find "relatedTarget" event
+  isInBubble <- maybe (pure false) (map isJust <<< nearest ".bubble") next
+  unless (isInBubble || maybe false (\element -> same element focused) left) effect
+
+onCopyRange :: (Range -> Maybe String) -> EventHandler
+onCopyRange choose = handling \event -> do
+  area <- get "target" event
+  start <- get "selectionStart" area
+  end <- get "selectionEnd" area
+  kind :: String <- get "type" event
+  when (start /= end) $ for_ (choose { start, end }) \text -> do
+    prevent event
+    get "clipboardData" event >>= run "setData" [ thing "text/plain", thing text ]
+    when (kind == "cut") (get "document" page >>= run "execCommand" [ thing "delete" ])
+
+fieldKeys :: { onEnter :: Effect Unit, onEscape :: Effect Unit } -> EventHandler
+fieldKeys { onEnter, onEscape: leave } = handling \event -> do
+  { key } <- pressOf event
+  stop event
+  when (key == "Enter") (prevent event *> onEnter)
+  when (key == "Escape") (prevent event *> leave)
 
 onSweep :: Effect Unit -> EventHandler
 onSweep effect = handling \event -> do

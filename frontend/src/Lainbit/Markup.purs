@@ -1,7 +1,5 @@
 module Lainbit.Markup
-  ( Token(..)
-  , tokenize
-  , render
+  ( render
   , live
   , renderOutline
   , moment
@@ -11,17 +9,22 @@ module Lainbit.Markup
 
 import Prelude
 
-import Control.Alternative (guard, (<|>))
+import Control.Alt ((<|>))
 import Data.Array as Array
-import Data.Foldable (foldl, intercalate)
+import Data.Foldable (intercalate)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
-import Data.String (Pattern(..), Replacement(..), contains, replaceAll, split, stripPrefix, toLower, toUpper, trim)
-import Data.String.CodeUnits (drop, indexOf, lastIndexOf, length, take)
+import Data.String (Pattern(..), Replacement(..), replaceAll, split, stripPrefix, trim)
+import Data.String.CodeUnits (drop, indexOf, length)
 import Lainbit.Katex (mathHtml)
 import Lainbit.Format (body)
 import Lainbit.Moment as Moment
 import Lainbit.Player as Player
-import Lainbit.Route (Route(..), href)
+import Lainbit.Rich (Mark(..), Node)
+import Lainbit.Rich as Rich
+import Lainbit.Route (href)
+import Lainbit.Route as Route
+import Lainbit.Table (Table)
+import Lainbit.Table as Table
 import Lainbit.Types (Block)
 import Lainbit.View.Icon as Icon
 import React.Basic (JSX)
@@ -29,53 +32,14 @@ import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (EventHandler, handler)
 
-data Token
-  = Plain String
-  | Bold String
-  | Italic String
-  | Strike String
-  | Code String
-  | CodeBlock String
-  | Math String
-  | MathBlock String
-  | Link String
-  | WebLink { label :: String, url :: String }
-  | Blank String
-
-derive instance Eq Token
-
-type Delimiter = { open :: String, close :: String, hugs :: Boolean, make :: String -> Token }
-
-type Match = { at :: Int, token :: Token, delimiter :: Delimiter, rest :: String }
-
-delimiters :: Array Delimiter
-delimiters =
-  [ { open: "```", close: "```", hugs: false, make: CodeBlock <<< dropLanguage }
-  , { open: "`", close: "`", hugs: false, make: Code }
-  , { open: "$$", close: "$$", hugs: false, make: MathBlock }
-  , { open: "$", close: "$", hugs: true, make: Math }
-  , { open: "**", close: "**", hugs: false, make: Bold }
-  , { open: "*", close: "*", hugs: true, make: Italic }
-  , { open: "~~", close: "~~", hugs: true, make: Strike }
-  , { open: "[[", close: "]]", hugs: false, make: Link <<< trim }
-  , { open: "{{", close: "}}", hugs: false, make: Blank }
-  ]
-
 plain :: String -> String
-plain = withoutTask >>> tokenize >>> map content >>> intercalate ""
+plain = withoutTask >>> Rich.parse >>> map content >>> intercalate ""
   where
   content = case _ of
-    Plain text -> text
-    Bold text -> text
-    Italic text -> text
-    Strike text -> text
-    Code text -> text
-    CodeBlock text -> text
-    Math text -> replaceAll (Pattern "\\") (Replacement "") text
-    MathBlock text -> replaceAll (Pattern "\\") (Replacement "") text
-    Link text -> text
-    WebLink link -> link.label
-    Blank text -> text
+    Rich.Plain { text } -> text
+    Rich.Solid { solid: Rich.Fence, inner } -> dropLanguage inner
+    Rich.Solid { inner } -> replaceAll (Pattern "\\") (Replacement "") inner
+    Rich.Marked { inside } -> intercalate "" (map content inside)
 
 withoutTask :: String -> String
 withoutTask text = fromMaybe text (stripPrefix (Pattern "TODO ") text <|> stripPrefix (Pattern "DONE ") text)
@@ -83,114 +47,67 @@ withoutTask text = fromMaybe text (stripPrefix (Pattern "TODO ") text <|> stripP
 dropLanguage :: String -> String
 dropLanguage code = maybe code (\end -> drop (end + 1) code) (indexOf (Pattern "\n") code)
 
-tokenize :: String -> Array Token
-tokenize = go []
-  where
-  go acc "" = acc
-  go acc source = case firstMatch source of
-    Nothing -> Array.snoc acc (Plain source)
-    Just found ->
-      let
-        before = if found.at == 0 then acc else Array.snoc acc (Plain (take found.at source))
-      in
-        go (Array.snoc before found.token) found.rest
-
-firstMatch :: String -> Maybe Match
-firstMatch source = foldl earliest Nothing (Array.mapMaybe match delimiters <> Array.fromFoldable (webLink source))
-  where
-  earliest :: Maybe Match -> Match -> Maybe Match
-  earliest best candidate = case best of
-    Just b | b.at <= candidate.at -> best
-    _ -> Just candidate
-
-  match :: Delimiter -> Maybe Match
-  match = matchFrom 0
-
-  matchFrom :: Int -> Delimiter -> Maybe Match
-  matchFrom start d = do
-    at <- (start + _) <$> indexOf (Pattern d.open) (drop start source)
-    let
-      body = drop (at + length d.open) source
-      found = do
-        end <- indexOf (Pattern d.close) body
-        guard (end > 0)
-        guard (not d.hugs || hugs (take 1 (drop (at - 1) (take at source))) (take end body))
-        pure { at, token: d.make (take end body), delimiter: d, rest: drop (end + length d.close) body }
-    if d.hugs then found <|> matchFrom (at + length d.open) d else found
-
-webLink :: String -> Maybe Match
-webLink source = do
-  middle <- indexOf (Pattern "](http") source
-  at <- lastIndexOf (Pattern "[") (take middle source)
-  size <- indexOf (Pattern ")") (drop (middle + 2) source)
-  let
-    label = drop (at + 1) (take middle source)
-    url = take size (drop (middle + 2) source)
-  guard (label /= "" && not (contains (Pattern " ") url))
-  pure
-    { at
-    , token: WebLink { label, url }
-    , delimiter: { open: "[", close: ")", hugs: false, make: Plain }
-    , rest: drop (middle + 3 + size) source
-    }
-
-hugs :: String -> String -> Boolean
-hugs previous inner =
-  not (isWordEnd previous) && trim inner == inner && take 1 inner /= "*" && indexOf (Pattern "\n") inner == Nothing
-
-isWordEnd :: String -> Boolean
-isWordEnd text = toLower text /= toUpper text || (text >= "0" && text <= "9")
-
 live :: String -> Array JSX
-live source = case firstMatch source of
-  Nothing -> [ R.text source ]
-  Just found ->
-    let
-      { open, close } = found.delimiter
-      raw = take (length source - length found.rest - found.at) (drop found.at source)
-      inner = take (length raw - length open - length close) (drop (length open) raw)
-    in
-      [ R.text (take found.at source)
-      , R.span
-          { className: "live " <> liveClass found.token
-          , children: [ mark open, R.text inner, mark close ]
-          }
-      ] <> live found.rest
+live = Rich.parse >>> map piece
   where
-  mark text = R.span { className: "live-mark", children: [ R.text text ] }
+  piece = case _ of
+    Rich.Plain { text } -> R.text text
+    Rich.Solid { solid, text } -> R.span { className: if solid == Rich.Fence then "live-code" else "live-math", children: [ R.text text ] }
+    Rich.Marked { mark, inside } -> R.span { className: liveClass mark, children: map piece inside }
 
-liveClass :: Token -> String
+liveClass :: Mark -> String
 liveClass = case _ of
-  Bold _ -> "live-bold"
-  Italic _ -> "live-italic"
-  Strike _ -> "live-strike"
-  Link _ -> "live-link"
-  WebLink _ -> "live-link"
-  Math _ -> "live-math"
-  MathBlock _ -> "live-math"
-  Blank _ -> "live-blank"
-  _ -> "live-code"
+  Bold -> "live-bold"
+  Italic -> "live-italic"
+  Strike -> "live-strike"
+  Highlight -> "live-highlight"
+  Blank -> "live-blank"
+  Web _ -> "live-link"
+  Page -> "live-link"
+  Code -> "live-code"
 
 render :: String -> Array JSX
-render source = tokenize source >>= renderToken
+render = Rich.parse >=> renderNode
 
-renderToken :: Token -> Array JSX
-renderToken = case _ of
-  Plain text -> renderPlain text
-  Bold text -> [ R.strong_ [ R.text text ] ]
-  Italic text -> [ R.em_ [ R.text text ] ]
-  Strike text -> [ R.s_ [ R.text text ] ]
-  Code text -> [ R.code_ [ R.text text ] ]
-  CodeBlock text -> [ R.pre_ [ R.code_ [ R.text text ] ] ]
-  Math source -> [ R.span { dangerouslySetInnerHTML: { __html: mathHtml false source } } ]
-  MathBlock source -> [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true source } } ]
-  Blank "?" -> [ R.span { className: "hole", title: "Lacuna", children: [ R.text "?" ] } ]
-  Blank text -> [ R.mark { className: "blank", children: render text } ]
-  WebLink { label, url }
-    | Just found <- Moment.read ("[" <> label <> "](" <> url <> ")") -> [ moment found ]
-    | otherwise -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children: [ R.text label ] } ]
-  Link name ->
-    [ R.a { className: "page-link", href: href (Page name), title: "Shift+clique abre ao lado", onClick: keepClick, children: [ R.text name ] } ]
+renderNode :: Node -> Array JSX
+renderNode = case _ of
+  Rich.Plain { text } -> renderPlain text
+  Rich.Solid { solid: Rich.Fence, inner } -> [ R.pre_ [ R.code_ [ R.text (dropLanguage inner) ] ] ]
+  Rich.Solid { solid: Rich.Math, inner } -> [ R.span { dangerouslySetInnerHTML: { __html: mathHtml false inner } } ]
+  Rich.Solid { solid: Rich.MathBlock, inner } ->
+    [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } } ]
+  Rich.Marked { mark, inside } -> renderMark mark inside
+
+renderMark :: Mark -> Array Node -> Array JSX
+renderMark mark inside = case mark of
+  Bold -> [ R.strong_ children ]
+  Italic -> [ R.em_ children ]
+  Strike -> [ R.s_ children ]
+  Highlight -> [ R.mark { className: "highlight", children } ]
+  Code -> [ R.code_ [ R.text text ] ]
+  Blank
+    | text == "?" -> [ R.span { className: "hole", title: "Lacuna", children: [ R.text "?" ] } ]
+    | otherwise -> [ R.mark { className: "blank", children } ]
+  Web url
+    | Just found <- Moment.read ("[" <> text <> "](" <> url <> ")") -> [ moment found ]
+    | otherwise -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children } ]
+  Page -> [ pageLink (trim text) ]
+  where
+  children = inside >>= renderNode
+  text = intercalate "" (map wordsOf inside)
+  wordsOf = case _ of
+    Rich.Plain node -> node.text
+    Rich.Solid node -> node.text
+    Rich.Marked node -> intercalate "" (map wordsOf node.inside)
+
+pageLink :: String -> JSX
+pageLink name = R.a
+  { className: "page-link"
+  , href: href (Route.Page name)
+  , title: "Shift+clique abre ao lado"
+  , onClick: keepClick
+  , children: [ R.text name ]
+  }
 
 moment :: Moment.Moment -> JSX
 moment { label, video, seconds, prefix } = R.a
@@ -227,6 +144,19 @@ renderOutline blocks = R.div { className: "outline", children: map row blocks }
     , style: R.css { "--depth": block.indent }
     , children:
         [ R.span { className: "handle", children: [ R.span { className: "bullet", children: [] } ] }
-        , R.div { className: "block-text", children: render (body block.text) }
+        , case Table.fromText block.text of
+            Just table -> renderTable table
+            Nothing -> R.div { className: "block-text", children: render (body block.text) }
         ]
     }
+
+renderTable :: Table -> JSX
+renderTable { head, rows } = R.div
+  { className: "table"
+  , children:
+      [ R.table_
+          [ R.thead_ [ R.tr_ (map (\cell -> R.th_ (render cell)) head) ]
+          , R.tbody_ (map (\row -> R.tr_ (map (\cell -> R.td_ (render cell)) row)) rows)
+          ]
+      ]
+  }

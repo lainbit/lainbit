@@ -21,7 +21,7 @@ import Lainbit.Autosave as Autosave
 import Lainbit.Code as Code
 import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
-import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn)
+import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn)
 import Lainbit.Format as Format
 import Lainbit.History as History
 import Lainbit.Look as Look
@@ -30,14 +30,18 @@ import Lainbit.Moment as Moment
 import Lainbit.Outline (Caret, Doc, Edit, Place(..), Row, Span)
 import Lainbit.Outline as Outline
 import Lainbit.Properties (Properties)
+import Lainbit.Rich (Mark(..))
+import Lainbit.Rich as Rich
 import Lainbit.Route (todayIso)
 import Lainbit.Stage as Stage
+import Lainbit.Table as Table
 import Lainbit.Types (Backlink)
 import Lainbit.View.BlockMenu (blockMenu)
 import Lainbit.View.Bubble (mkBubble)
 import Lainbit.View.Finish (listFinish)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Swatches (swatches)
+import Lainbit.View.Table (mkTable)
 import Lainbit.View.Toolbar (toolbar)
 import React.Basic (JSX, Ref, empty)
 import React.Basic.DOM as R
@@ -80,7 +84,7 @@ type LiveNote =
   , settle :: Effect Unit
   }
 
-data Landing = Stay | At Int Int | OnFirstLine | OnLastLine
+data Landing = Stay | At Int Int | Shown Int Int | OnFirstLine | OnLastLine
 
 type Menu = { match :: Match, selected :: Int }
 
@@ -88,6 +92,7 @@ mkNotes :: Component Props
 mkNotes = do
   codeEditor <- Code.mkCodeEditor
   bubble <- mkBubble
+  tableEditor <- mkTable
   today <- todayIso
   component "Notes" \{ name, pages, onError, onSaved, onRenamed, onRemoved, onNewPage, live, tools, eager, tone, header, footer } -> React.do
     loaded /\ setLoaded <- useState' Nothing
@@ -110,6 +115,8 @@ mkNotes = do
     landing <- useRef Stay
     pressed <- useRef (Nothing :: Maybe Int)
     lastTyped <- useRef 0.0
+    resting <- useRef (Nothing :: Maybe Caret)
+    styles <- useRef ([] :: Array Mark)
 
     let
       doc = history.current
@@ -129,6 +136,7 @@ mkNotes = do
 
       land spot id offset = do
         writeRef landing spot
+        writeRef styles []
         setMenu Nothing
         setSelected \_ -> Nothing
         setCaret \_ -> Just { id, offset }
@@ -145,7 +153,8 @@ mkNotes = do
         let hiding = Outline.ancestors id current
         setCollapsed (Array.filter (\folded -> not (Array.elem folded hiding)))
 
-      change new = do
+      change altered = do
+        let new = Outline.renumber doc altered
         setHistory (History.record new)
         setTypingIn Nothing
         Autosave.schedule saver new
@@ -169,7 +178,7 @@ mkNotes = do
         selection <- selectionIn (rowId id)
         change edit.doc
         unfoldTo id edit.doc
-        land (At selection.start selection.end) id edit.caret.offset
+        land (Shown selection.start selection.end) id edit.caret.offset
 
       edit alter = do
         let altered = alter doc
@@ -235,9 +244,17 @@ mkNotes = do
       for_ caret \c -> do
         spot <- readRef landing
         writeRef landing Stay
+        let
+          source = maybe "" (Format.body <<< _.text) (Array.find (\row -> row.id == c.id) doc.rows)
+          visibleAt = Rich.shownAt source
         case spot of
           Stay -> pure unit
-          At start end -> selectAt (rowId c.id) start end
+          Shown start end -> do
+            writeRef resting Nothing
+            selectAt (rowId c.id) start end
+          At start end -> do
+            writeRef resting (if start == end then Just { id: c.id, offset: start } else Nothing)
+            selectAt (rowId c.id) (visibleAt start) (visibleAt end)
           OnFirstLine -> landOn (rowId c.id) false
           OnLastLine -> landOn (rowId c.id) true
       pure (pure unit)
@@ -290,9 +307,11 @@ mkNotes = do
 
       place = case caret >>= \c -> Array.find (\row -> row.id == c.id) doc.rows of
         Just row
-          | Code.fromText row.text == Nothing -> do
-              selection <- selectionIn (rowId row.id)
-              let before = prefixLength row.text
+          | not (isWidget row) -> do
+              shown <- selectionIn (rowId row.id)
+              let
+                before = prefixLength row.text
+                selection = Rich.sourceRange (Format.body row.text) shown
               pure { doc, id: row.id, text: row.text, start: before + selection.start, end: before + selection.end }
           | otherwise -> pure (blank (Outline.insertAfter row.id "" doc))
         Nothing -> pure case Array.last doc.rows of
@@ -309,6 +328,35 @@ mkNotes = do
         change (Outline.setText at.id result.text at.doc)
         land (At (max 0 (result.start - before)) (max 0 (result.caret - before))) at.id result.caret
         setMenu (map { match: _, selected: 0 } (Completion.detect result.text result.caret))
+
+      decorate mark = for_ focusedText \row -> do
+        let
+          before = Format.prefix (Format.kindOf row.text)
+          source = Format.body row.text
+        selected' <- selectionIn (rowId row.id)
+        if selected'.start == selected'.end then decorateNext mark row.id source selected'.start
+        else restyle row (Rich.toggle mark source selected') \text -> if mark == Blank && text /= source then Format.tagged (before <> text) else before <> text
+
+      decorateNext mark id source at = do
+        let isInside = at > 0 && Array.elem mark (Rich.marksIn source { start: at - 1, end: at })
+        case Rich.restsAtEdge source at of
+          Just outside | isInside -> writeRef resting (Just { id, offset: outside })
+          _ -> do
+            current <- readRef styles
+            writeRef styles (if Array.elem mark current then Array.delete mark current else Array.snoc current mark)
+
+      restyle row result complete = do
+        let text = complete result.text
+        change (Outline.setText row.id text doc)
+        land (At result.start result.end) row.id (prefixLength text + result.end)
+
+      relink row address range =
+        restyle row (Rich.relink address (Format.body row.text) range) (Format.prefix (Format.kindOf row.text) <> _)
+
+      focusedText = do
+        { id } <- caret
+        row <- Array.find (\row -> row.id == id) doc.rows
+        if isWidget row then Nothing else Just row
 
       insertCode = do
         at <- place
@@ -339,8 +387,9 @@ mkNotes = do
       shift step = for_ caret \c -> restructure c.id (step c doc)
 
       actions =
-        { bold: format Format.bold
-        , italic: format Format.italic
+        { bold: decorate Bold
+        , italic: decorate Italic
+        , highlight: decorate Highlight
         , code: insertCode
         , task: format Format.task
         , card: format Format.card
@@ -363,28 +412,54 @@ mkNotes = do
           Completion.Quiz -> do
             let question = Completion.accept "" open.match item row.text
             for_ (Outline.quiz row.id question.text doc) apply
+          Completion.NewTable -> do
+            let
+              remaining = Completion.accept "" open.match item row.text
+              table = Table.toText Table.empty
+              isAlone = trim (Format.body remaining.text) == ""
+              new =
+                if isAlone then { doc: Outline.setText row.id table doc, caret: { id: row.id, offset: 0 } }
+                else Outline.insertAfter row.id table (Outline.setText row.id remaining.text doc)
+            apply (followed new)
           _ -> accepted ""
 
+      followed edit = case Outline.caretBelow edit.caret.id edit.doc of
+        Just _ -> edit
+        Nothing -> edit { doc = (Outline.append "" edit.doc).doc }
+
       edited row { value, caret: at } = do
+        rested <- readRef resting
+        pendingStyles <- readRef styles
         let
           before = Format.prefix (Format.kindOf row.text)
-          typed = before <> value
+          result = Rich.retype
+            { source: Format.body row.text
+            , value
+            , caret: at
+            , resting: rested >>= \spot -> if spot.id == row.id then Just spot.offset else Nothing
+            , styles: pendingStyles
+            }
+          typed = before <> result.text
           text = Format.autoformat typed
-          offset = length before + at + length text - length typed
-        typeIn row.id (Outline.setText row.id text doc)
-        if prefixLength text == length before then
+          offset = length before + result.caret + length text - length typed
+          new = Outline.setText row.id text doc
+        typeIn row.id new
+        writeRef styles []
+        writeRef resting (Just { id: row.id, offset: offset - prefixLength text })
+        if prefixLength text == length before && Rich.shown (Format.body text) == value then
           setMenu (map { match: _, selected: 0 } (Completion.detect text offset))
-        else moveIn (Outline.setText row.id text doc) { id: row.id, offset }
+        else moveIn new { id: row.id, offset }
 
       pasted row lines range = do
         let
-          before = prefixLength row.text
+          lead = Format.prefix (Format.kindOf row.text)
           isBare = Format.body row.text == ""
-          start = if range.start == 0 then 0 else before + range.start
-          end = if range.end == 0 then 0 else before + range.end
-          target = if isBare then Outline.setText row.id "" doc else doc
-          at = if isBare then { id: row.id, start: 0, end: 0 } else { id: row.id, start, end }
-        for_ (Outline.paste at (Outline.fromPlain lines) target) apply
+          { before, after } = Rich.parted (Format.body row.text) range
+          opened' = if range.start == 0 then "" else lead <> before
+          closed = if range.end == 0 then lead <> after else after
+          target = Outline.setText row.id (if isBare then "" else opened' <> closed) doc
+          at = if isBare then 0 else length opened'
+        for_ (Outline.paste { id: row.id, start: at, end: at } (Outline.fromPlain lines) target) apply
 
       pastedBeside lines = for_ span \chosen -> for_ (Outline.pasteBeside chosen (Outline.fromPlain lines) doc) apply
 
@@ -523,9 +598,10 @@ mkNotes = do
             , grip row
             , handle row
             , lead row
-            , case Code.fromText row.text of
-                Just snippet -> codeView row snippet
-                Nothing -> if isFocused row then editor row else display row
+            , case Code.fromText row.text, Table.fromText row.text of
+                Just snippet, _ -> codeView row snippet
+                _, Just table -> tableView row table
+                _, _ -> if isFocused row then editor row else display row
             , if opened == Just row.id then menuFor row else empty
             ]
         }
@@ -533,7 +609,8 @@ mkNotes = do
       lead row = case Format.kindOf row.text of
         Format.Task -> checkbox row false
         Format.Done -> checkbox row true
-        Format.Bullet -> R.span { className: "list-dot" }
+        Format.Bullet -> R.span { className: "list-mark", children: [ R.span { className: "list-dot" } ] }
+        Format.Number number -> R.span { className: "list-mark list-number", children: [ R.text (trim number) ] }
         Format.Moment _ -> maybe empty Markup.moment (Moment.read row.text)
         _ -> empty
 
@@ -542,6 +619,7 @@ mkNotes = do
         , case Format.kindOf row.text of
             Format.Title -> "is-title"
             Format.Subtitle -> "is-subtitle"
+            Format.Heading -> "is-heading"
             Format.Quote -> "is-quote"
             Format.Done -> "is-checked"
             _ -> ""
@@ -585,7 +663,7 @@ mkNotes = do
         }
 
       menuFor row = blockMenu
-        { kind: if Code.fromText row.text == Nothing then Just (Format.kindOf row.text) else Nothing
+        { kind: if isWidget row then Nothing else Just (Format.kindOf row.text)
         , color: row.color
         , onKind: closing \kind -> change (Outline.setText row.id (Format.turnInto kind row.text) doc)
         , onColor: closing (recolor (spanOf row.id))
@@ -631,10 +709,34 @@ mkNotes = do
         where
         end = String.length row.text
 
+      tableView row table = tableEditor
+        { area: rowId row.id
+        , table
+        , focused: isFocused row
+        , atEnd: maybe false (\c -> c.offset > 0) caret
+        , onFocus: unless (isFocused row) (moveTo { id: row.id, offset: 0 })
+        , onLeave: setCaret \c -> if map _.id c == Just row.id then Nothing else c
+        , onType: \new -> typeIn row.id (Outline.setText row.id (Table.toText new) doc)
+        , onChange: \new -> change (Outline.setText row.id (Table.toText new) doc)
+        , onEscape: select row.id
+        , onUndo: travel History.undo
+        , onRedo: travel History.redo
+        , onLeaveUp: for_ (Outline.caretAbove row.id visibleDoc) moveTo
+        , onLeaveDown: \new -> do
+            let current = Outline.setText row.id (Table.toText new) doc
+            case Outline.caretBelow row.id visibleDoc of
+              Just below -> change current *> moveIn current below
+              Nothing -> apply (Outline.insertAfter row.id "" current)
+        , onRemove: do
+            let cleared = Outline.setText row.id "" doc
+            change cleared
+            moveIn cleared { id: row.id, offset: 0 }
+        }
+
       display row = R.div
         { className: "block-text"
-        , onClick: onPoint (Format.body row.text) \{ start, end } ->
-            land (At start end) row.id (prefixLength row.text + end)
+        , onClick: onPoint (Rich.shown (Format.body row.text)) \{ start, end } ->
+            land (Shown start end) row.id (prefixLength row.text + end)
         , children: rowContent row
         }
 
@@ -657,14 +759,20 @@ mkNotes = do
             [ R.div { className: "block-mirror", children: Markup.live (Format.body row.text) <> [ R.text " " ] }
             , R.textarea
                 { id: rowId row.id
-                , value: Format.body row.text
+                , value: Rich.shown (Format.body row.text)
                 , onPaste: onPasteLines (pasted row)
+                , onCopy: copying row
+                , onCut: copying row
                 , rows: 1
                 , spellCheck: false
                 , placeholder: case Format.kindOf row.text of
                     Format.Title -> "Título"
                     Format.Subtitle -> "Subtítulo"
+                    Format.Heading -> "Tópico"
                     Format.Task -> "Tarefa"
+                    Format.Bullet -> "Lista"
+                    Format.Number _ -> "Lista"
+                    Format.Quote -> "Citação"
                     _ -> "Escreva, ou digite / para ver tudo"
                 , onChange: onEdit (edited row)
                 , onKeyDown: keyHandler \press -> onKey row press
@@ -676,12 +784,17 @@ mkNotes = do
             , completionMenu row
             , bubble
                 { area: rowId row.id
-                , text: Format.body row.text
-                , format
+                , source: Format.body row.text
+                , onMark: decorate
+                , onFormula: format Format.formula
+                , onPage: format Format.link
+                , onLink: relink row
                 , onMore: setOpened (Just row.id)
                 }
             ]
         }
+
+      copying row = onCopyRange \range -> Just (Rich.copied (Format.body row.text) range)
 
       completionMenu row = case menu of
         Just open | not (Array.null choices) -> R.div
@@ -740,10 +853,11 @@ mkNotes = do
             "z" -> Just (travel (if press.shift then History.redo else History.undo))
             "y" -> Just (travel History.redo)
             "Enter" -> Just (mark row.id (Outline.cycleTask row.text))
-            "b" -> Just (format Format.bold)
-            "i" -> Just (format Format.italic)
-            "e" -> Just (format Format.code)
-            "s" | press.shift -> Just (format Format.strike)
+            "b" -> Just (decorate Bold)
+            "i" -> Just (decorate Italic)
+            "e" -> Just (decorate Code)
+            "s" | press.shift -> Just (decorate Strike)
+            "h" | press.shift -> Just (decorate Highlight)
             "/" -> Just (setOpened (Just row.id))
             "a" | press.start == 0 && press.end == String.length press.value -> selectAll
             "." | Outline.hasChildren row.id doc -> Just (toggle row.id)
@@ -760,9 +874,9 @@ mkNotes = do
                 moveIn fenced { id: row.id, offset: 0 }
             "Enter" | not press.shift && isEnd && isFolded && not (onlyMark row) ->
               Just (besideFolded row)
-            "Enter" | not press.shift && Format.afterQuestion { text: row.text, start: before + press.start, end: before + press.end } ->
+            "Enter" | not press.shift && Format.afterQuestion { text: row.text, start: before + at.start, end: before + at.end } ->
               Just (apply (Outline.addChild row.id doc))
-            "Enter" | not press.shift && not (insideFence press) -> enter row { start: before + press.start, end: before + press.end }
+            "Enter" | not press.shift && not (insideFence press) -> enter row { start: press.start, end: press.end }
             "Tab" ->
               Just (restructure row.id (if press.shift then Outline.outdentRow (caretIn row press) doc else Outline.indentRow (caretIn row press) doc))
             "Backspace" | press.start == 0 && press.end == 0 && before > 0 ->
@@ -770,8 +884,8 @@ mkNotes = do
                 let plain = Outline.setText row.id (Format.body row.text) doc
                 change plain
                 moveIn plain { id: row.id, offset: 0 }
-            "Backspace" | isStart && not (aboveIsCode row) -> apply <$> (Outline.mergeUp row.id doc <|> dropFirst row)
-            "Delete" | isEnd && not isFolded && not (belowIsCode row) -> apply <$> Outline.mergeDown row.id Format.body doc
+            "Backspace" | isStart && not (aboveIsWidget row) -> apply <$> (Outline.mergeUp row.id doc <|> dropFirst row)
+            "Delete" | isEnd && not isFolded && not (belowIsWidget row) -> apply <$> Outline.mergeDown row.id Format.body doc
             "ArrowLeft" | isStart && not press.shift -> moveTo <$> Outline.caretAbove row.id visibleDoc
             "ArrowRight" | isEnd && not press.shift -> do
               below <- Outline.caretBelow row.id visibleDoc
@@ -791,21 +905,28 @@ mkNotes = do
             _ -> Nothing
         where
         before = prefixLength row.text
+        at = Rich.sourceRange (Format.body row.text) { start: press.start, end: press.end }
         isStart = press.start == 0 && press.end == 0
         isEnd = press.start == press.end && press.end == String.length press.value
         isFolded = Array.elem row.id collapsed && Outline.hasChildren row.id doc
 
-      enter row at = case Format.continuing row.text of
-        Just { next, own, isBare }
+      enter row range = case Format.continuing row.text of
+        Just { next, isBare }
           | isBare -> Just do
               let plain = Outline.setText row.id "" doc
               change plain
               moveIn plain { id: row.id, offset: 0 }
-          | at.start >= own -> do
-              edit <- Outline.split { id: row.id, start: at.start, end: at.end } doc
+          | otherwise -> do
+              edit <- divided (length lead + length before) (length lead + length before)
               created <- Array.find (\r -> r.id == edit.caret.id) edit.doc.rows
               pure (apply { doc: Outline.setText created.id (next <> created.text) edit.doc, caret: { id: created.id, offset: length next } })
-        _ -> apply <$> Outline.split { id: row.id, start: at.start, end: at.end } doc
+        _
+          | range.end == 0 -> apply <$> divided 0 0
+          | otherwise -> apply <$> divided (length lead + length before) (length lead + length before)
+        where
+        lead = Format.prefix (Format.kindOf row.text)
+        { before, after } = Rich.parted (Format.body row.text) range
+        divided start end = Outline.split { id: row.id, start, end } (Outline.setText row.id (lead <> before <> after) doc)
 
       onlyMark row = maybe false _.isBare (Format.continuing row.text)
 
@@ -820,16 +941,15 @@ mkNotes = do
         if row.text == "" && not (Outline.hasChildren row.id doc) then Just { doc: Outline.remove (Outline.single row.id) doc, caret: next }
         else Nothing
 
-      belowIsCode row = fromMaybe false do
+      belowIsWidget row = fromMaybe false do
         below <- Outline.caretBelow row.id doc
         found <- Array.find (\r -> r.id == below.id) doc.rows
-        pure (isJust (Code.fromText found.text))
+        pure (isWidget found)
 
-      aboveIsCode row = fromMaybe false do
+      aboveIsWidget row = fromMaybe false do
         above <- Outline.caretAbove row.id doc
         found <- Array.find (\r -> r.id == above.id) doc.rows
-        _ <- Code.fromText found.text
-        pure (row.text /= "")
+        pure (isWidget found && row.text /= "")
 
     pure case loaded of
       Nothing -> empty
@@ -872,6 +992,9 @@ prefixLength = String.length <<< Format.prefix <<< Format.kindOf
 
 caretIn :: Row -> KeyPress -> Caret
 caretIn row press = { id: row.id, offset: prefixLength row.text + press.start }
+
+isWidget :: Row -> Boolean
+isWidget row = isJust (Code.fromText row.text) || isJust (Table.fromText row.text)
 
 flipTask :: String -> String
 flipTask text = Format.turnInto (if Format.kindOf text == Format.Done then Format.Task else Format.Done) text
