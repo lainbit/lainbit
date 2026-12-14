@@ -17,7 +17,7 @@ import Data.Foldable (foldl, intercalate)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), Replacement(..), contains, replaceAll, split, stripPrefix, toLower, toUpper, trim)
 import Data.String.CodeUnits (drop, indexOf, lastIndexOf, length, take)
-import Lainbit.Dom (mathHtml)
+import Lainbit.Katex (mathHtml)
 import Lainbit.Format (body)
 import Lainbit.Moment as Moment
 import Lainbit.Player as Player

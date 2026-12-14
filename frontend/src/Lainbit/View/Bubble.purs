@@ -3,7 +3,6 @@ module Lainbit.View.Bubble (Props, mkBubble) where
 import Prelude
 
 import Data.Maybe (Maybe(..))
-import Data.Nullable (toMaybe)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (Highlight, keepInView, watchSelection)
@@ -28,7 +27,7 @@ mkBubble :: Component Props
 mkBubble = component "Bubble" \{ area, text, format, onMore } -> React.do
   highlight /\ setHighlight <- useState' (Nothing :: Maybe Highlight)
 
-  useEffect area (watchSelection area (setHighlight <<< toMaybe))
+  useEffect area (watchSelection area (setHighlight))
 
   useLayoutEffect highlight do
     keepInView "bubble"

@@ -12,6 +12,7 @@ package:
     - exceptions
     - foldable-traversable
     - foreign-object
+    - functions
     - integers
     - js-date
     - js-timers
@@ -20,6 +21,7 @@ package:
     - nullable
     - numbers
     - ordered-collections
+    - parallel
     - partial
     - prelude
     - react-basic
@@ -34,6 +36,7 @@ package:
     - web-events
     - web-file
     - web-html
+    - web-storage
   bundle:
     module: Main
     outfile: public/app.js

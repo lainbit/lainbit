@@ -9,6 +9,7 @@ module Lainbit.Browser
   , call
   , run
   , make
+  , construct
   , hear
   ) where
 
@@ -50,10 +51,10 @@ run :: String -> Array Thing -> Thing -> Effect Unit
 run name values on = void (runEffectFn3 callImpl name values on)
 
 make :: String -> Array Thing -> Effect Thing
-make name values = do
-  kind <- get name page
-  reflect <- get "Reflect" page
-  call "construct" [ kind, thing values ] reflect
+make name values = get name page >>= \kind -> construct kind values
+
+construct :: Thing -> Array Thing -> Effect Thing
+construct kind values = get "Reflect" page >>= call "construct" [ kind, thing values ]
 
 hear :: String -> Boolean -> Thing -> (Thing -> Effect Unit) -> Effect (Effect Unit)
 hear name early on effect = do
