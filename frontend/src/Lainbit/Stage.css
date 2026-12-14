@@ -47,10 +47,6 @@
   view-transition-name: sidebar;
 }
 
-.is-folding .tabs {
-  view-transition-name: tabs;
-}
-
 :is(.is-travelling, .is-folding)::view-transition-group(*) {
   animation-duration: 520ms;
   animation-timing-function: cubic-bezier(0.5, 0, 0.15, 1);
@@ -115,7 +111,7 @@
   z-index: 1;
 }
 
-::view-transition-group(bar), ::view-transition-group(tab), ::view-transition-group(tabs) {
+::view-transition-group(bar), ::view-transition-group(tab) {
   z-index: 2;
 }
 
@@ -125,8 +121,7 @@
   }
 
   &::view-transition-old(sheet), &::view-transition-new(sheet),
-  &::view-transition-old(land), &::view-transition-new(land),
-  &::view-transition-old(tabs), &::view-transition-new(tabs) {
+  &::view-transition-old(land), &::view-transition-new(land) {
     left: 50%;
     width: auto;
     transform: translateX(-50%);

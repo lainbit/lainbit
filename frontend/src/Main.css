@@ -20,6 +20,8 @@
 @import "./Lainbit/Code.css";
 @import "./Lainbit/View/Topic.css";
 @import "./Lainbit/View/Parts.css";
+@import "./Lainbit/View/Lectures.css";
+@import "./Lainbit/View/Room.css";
 @import "./Lainbit/View/Popover.css";
 @import "./Lainbit/View/BlockMenu.css";
 @import "./Lainbit/View/Swatches.css";
@@ -28,6 +30,7 @@
 @import "./Lainbit/View/Palette.css";
 @import "./Lainbit/View/Exam/Exam.css";
 @import "./Lainbit/View/Exam/Group.css";
+@import "./Lainbit/View/Places.css";
 @import "./Lainbit/View/Exam/Today.css";
 @import "./Lainbit/View/Exam/Week.css";
 @import "./Lainbit/View/Exam/Subjects.css";

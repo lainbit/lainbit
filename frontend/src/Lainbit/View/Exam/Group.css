@@ -99,6 +99,7 @@
     background-image: url(art/flame.webp);
     background-position: -24.7px -15.8px;
     background-size: 52.2px auto;
+    clip-path: inset(0 0 0 2px);
   }
 
   &.is-calendar {
@@ -118,13 +119,14 @@
     background-image: url(art/Writing.webp);
     background-position: -20px -4.5px;
     background-size: 42.1px auto;
+    clip-path: inset(0 0 0 2px);
   }
 
   &.is-pie {
     background-image: url(art/SchoolMath.webp);
     background-position: -18.6px -7.5px;
     background-size: 42.9px auto;
-    clip-path: inset(0 0 0 1.6px);
+    clip-path: inset(0 0 0 2px);
   }
 }
 

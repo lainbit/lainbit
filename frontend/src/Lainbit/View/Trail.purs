@@ -13,6 +13,7 @@ import Lainbit.Teachers (Teachers)
 import Lainbit.Teachers as Teachers
 import Lainbit.Types (Course(..), Roadmap, Status(..), Topic, Track, courseName, statusClass, statusLabel)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Lectures (Classroom)
 import Lainbit.View.Parts (Update, goalsDone, partList)
 import Lainbit.View.Select (Align(..), select)
 import Foreign.Object as Object
@@ -23,11 +24,11 @@ import React.Basic.Hooks (Component, component, useEffect, useState, (/\))
 import React.Basic.Hooks as React
 
 type Props =
-  { course :: Course
-  , plan :: Roadmap
+  { plan :: Roadmap
   , teachers :: Teachers
   , prefer :: String -> Maybe String -> Effect Unit
   , update :: Update
+  , classroom :: Classroom
   }
 
 mkTrail :: Component Props
@@ -44,28 +45,22 @@ unfoldedId :: String
 unfoldedId = "unfolded-topic"
 
 trail :: Props -> String -> (String -> Effect Unit) -> JSX
-trail { course, plan: { topics, tracks }, teachers, prefer, update } unfolded unfold = R.div
+trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
   { className: "trail"
   , children:
       [ R.header
           { className: "cover tone-green"
           , children:
               [ edge
-              , art (if course == Enem then "Geography" else "Foundations")
-              , R.h1_ [ R.text (courseName course) ]
-              , R.div { className: "actions", children: map courseTab [ Computing, Enem ] }
+              , art "Foundations"
+              , R.h1_ [ R.text (courseName Computing) ]
+              , R.p_ [ R.text "Do primeiro programa até sistemas e teoria, um assunto puxando o outro." ]
               ]
           }
-      , R.div { className: "subjects", children: map subject (Array.filter (\t -> t.course == course) tracks) }
+      , R.div { className: "subjects", children: map subject (Array.filter (\t -> t.course == Computing) tracks) }
       ]
   }
   where
-  courseTab other = R.a
-    { className: if other == course then "choice is-active" else "choice"
-    , href: href (Trail other)
-    , children: [ R.text (courseName other) ]
-    }
-
   subject :: Track -> JSX
   subject track = R.section
     { key: track.track
@@ -96,7 +91,7 @@ trail { course, plan: { topics, tracks }, teachers, prefer, update } unfolded un
             , R.button { type: "button", title: "Fechar", onClick: handler_ (unfold topic.slug), children: [ Icon.close ] }
             , R.p_ [ R.text topic.summary ]
             ]
-        , partList { update, favourite: Teachers.preferred teachers topic.track } topic
+        , partList { update, favourite: Teachers.preferred teachers topic.track, classroom } topic
         ]
     }
 
