@@ -1,0 +1,62 @@
+.areas .exam-mark {
+  &.is-Foundations {
+    background-image: url(art/Foundations.webp);
+    background-position: -20.4px -14.5px;
+    background-size: 46.3px auto;
+    clip-path: inset(0 1px 0 2px);
+  }
+
+  &.is-Mathematics {
+    background-image: url(art/Mathematics.webp);
+    background-position: -24.6px -15.4px;
+    background-size: 50.5px auto;
+    clip-path: inset(0 1px 0 3px);
+  }
+
+  &.is-Functional {
+    background-image: url(art/Functional.webp);
+    background-position: -14.3px -6.4px;
+    background-size: 37.8px auto;
+    clip-path: inset(0 1px 0 5px);
+  }
+
+  &.is-Algorithms {
+    background-image: url(art/Algorithms.webp);
+    background-position: -1.2px 0.4px;
+    background-size: 31.0px auto;
+    clip-path: inset(0 1px 0 0px);
+  }
+
+  &.is-Systems {
+    background-image: url(art/Systems.webp);
+    background-position: -18.7px -10.2px;
+    background-size: 44.3px auto;
+    clip-path: inset(0 1px 0 4px);
+  }
+
+  &.is-Languages {
+    background-image: url(art/Languages.webp);
+    background-position: -21.7px -4.3px;
+    background-size: 49.0px auto;
+    clip-path: inset(0 1px 0 1px);
+  }
+
+  &.is-Theory {
+    background-image: url(art/Theory.webp);
+    background-position: -36.6px -55.2px;
+    background-size: 101.1px auto;
+    clip-path: inset(0 1px 0 1px);
+  }
+
+  &.is-Intelligence {
+    background-image: url(art/Intelligence.webp);
+    background-position: -22.1px -7.9px;
+    background-size: 47.4px auto;
+    clip-path: inset(0 1px 0 2px);
+  }
+}
+
+.area-count {
+  color: var(--muted);
+  font-size: 14px;
+}

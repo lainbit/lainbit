@@ -5,24 +5,10 @@
     background-size: 40px auto;
   }
 
-  &.is-sheet {
-    background-image: url(art/sheet.webp);
-    background-position: -19.6px -10px;
-    background-size: 43.8px auto;
-    clip-path: inset(0 0 0 4px);
-  }
-
   &.is-cards {
     background-image: url(art/cards.webp);
     background-position: -19.5px -9.2px;
     background-size: 45.5px auto;
     clip-path: inset(0 0 0 3px);
-  }
-
-  &.is-laptop {
-    background-image: url(art/Foundations.webp);
-    background-position: -24.3px -20.4px;
-    background-size: 51.4px auto;
-    clip-path: inset(0 0 0 1px);
   }
 }

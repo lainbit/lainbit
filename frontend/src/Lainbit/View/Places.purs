@@ -8,17 +8,15 @@ import Lainbit.Types (Stats)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
-type Props = { route :: Route, inTrail :: Boolean, stats :: Maybe Stats }
+type Props = { route :: Route, stats :: Maybe Stats }
 
 places :: Props -> JSX
-places { route, inTrail, stats } = R.nav
+places { route, stats } = R.nav
   { className: "exam-group places"
   , children:
       [ R.ul_
           [ place { label: "Diário", target: Journal, mark: "is-bear", isHere: route == Journal, extra: empty }
-          , place { label: "Páginas", target: Library, mark: "is-sheet", isHere: route == Library || route == Graph, extra: empty }
           , place { label: "Revisar", target: Review, mark: "is-cards", isHere: route == Review, extra: due }
-          , place { label: "Trilha de computação", target: Trail, mark: "is-laptop", isHere: inTrail, extra: empty }
           ]
       ]
   }

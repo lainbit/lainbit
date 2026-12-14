@@ -31,7 +31,7 @@ const WELCOME = {
     [1, "DONE Caatinga"],
     [1, "TODO Mata Atlântica"],
     [1, "A Caatinga ocupa perto de 10% do país, quase toda no Nordeste."],
-    [0, "Estuda para o vestibular? Abra Hoje e monte seu plano. Estuda computação? Siga a Trilha"],
+    [0, "Estuda para o vestibular? Abra Hoje e monte seu plano. Estuda computação? Abra Computação na lateral"],
   ].map(([indent, text]) => ({ indent, text })),
 };
 

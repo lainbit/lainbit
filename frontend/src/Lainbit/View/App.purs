@@ -4,7 +4,7 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
-import Data.Foldable (for_, traverse_)
+import Data.Foldable (fold, for_, traverse_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), joinWith, split)
 import Effect (Effect)
@@ -27,6 +27,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
+import Lainbit.View.Areas (mkAreas)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
 import Lainbit.View.Drawer as Drawer
@@ -68,6 +69,7 @@ mkApp = do
   room <- mkRoom
   exam <- mkExam
   examGroup <- mkGroup
+  areas <- mkAreas
   savedExam <- ExamStore.load
   savedRecent <- stored recentKey
   savedSidebar <- stored sidebarKey
@@ -79,11 +81,11 @@ mkApp = do
   today <- Route.todayIso
   sky <- Look.skyAt <$> hour
   savedCourse <- stored courseKey
-  let firstCourse = if savedCourse == Just "enem" then Enem else Computing
+  let firstCourse = if savedCourse == Just "computacao" then Computing else Enem
   initial <- Route.opening case Object.lookup "start" savedSettings of
     Just "notas" -> Library
     Just "vestibular" -> Exam Today
-    Just "trilha" -> Trail
+    Just "trilha" -> Trail ""
     _ -> Journal
   component "App" \_ -> React.do
     route /\ setRoute <- useState' initial
@@ -199,7 +201,7 @@ mkApp = do
       Lessons.load >>= setVisits
       setFinishedTopic Nothing
       case route of
-        Trail -> keepCourse Computing
+        Trail _ -> keepCourse Computing
         Exam _ -> keepCourse Enem
         Page name -> do
           let names = Array.take 30 (Array.cons name (Array.delete name recent))
@@ -311,7 +313,7 @@ mkApp = do
 
       shownCourse = case route of
         Exam _ -> Just Enem
-        Trail -> Just Computing
+        Trail _ -> Just Computing
         Topic slug -> courseOf (\t -> t.slug == slug)
         Room { slug, video } -> courseOf (\t -> t.slug == slug) <|> courseOf (\t -> Array.any (\l -> Lessons.videoOf l == video) t.lessons)
         _ -> Nothing
@@ -320,8 +322,17 @@ mkApp = do
         topic <- Array.find matches plan.topics
         _.course <$> Array.find (\t -> t.track == topic.track) plan.tracks
 
+      shownTrack = case route of
+        Trail track -> track
+        Topic slug -> trackOf (\t -> t.slug == slug)
+        Room { video } -> trackOf (\t -> Array.any (\l -> Lessons.videoOf l == video) t.lessons)
+        _ -> ""
+
+      trackOf matches = maybe "" _.track (Array.find matches plan.topics)
+
       frame = case route of
         Room _ -> "room"
+        Trail _ -> "trail"
         _ -> Route.href route
 
       nextAfter topic = case route of
@@ -335,7 +346,7 @@ mkApp = do
         Journal -> journal { today, sky, course, stats: waiting, workspace }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
-        Trail -> trail { plan, teachers, prefer, update: updateTopic, classroom }
+        Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
@@ -386,7 +397,11 @@ mkApp = do
               , onDuplicate: duplicate
               , onRemove: remove
               , onBeside: setSide <<< Just
-              , fixed: places { route, inTrail: shownCourse == Just Computing, stats: waiting } <> examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route }
+              , fixed: fold
+                  [ places { route, stats: waiting }
+                  , examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route }
+                  , areas { tracks: Array.filter (\t -> t.course == Computing) plan.tracks, shown: if shownCourse == Just Computing then Just shownTrack else Nothing }
+                  ]
               }
           , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe course shownCourse) route, screen ])
@@ -458,7 +473,6 @@ topBar { route, shownCourse, stats, hidden, onSidebar, onSearch, customizing, on
           , children:
               [ tab (route == Journal) Journal "Diário" empty
               , tab inPages Library "Páginas" empty
-              , tab (shownCourse == Just Computing) Trail "Trilha" empty
               , tab (route == Review) Review "Revisar" (due stats)
               , R.a
                   { className: if shownCourse == Just Enem then "tab is-active" else "tab"
@@ -502,7 +516,7 @@ breadcrumbs pages course = case _ of
     | isJust (journalDay name) -> trailTo [ { label: "Diário", target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Trilha", target: Trail } ] "Assunto"
+  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Trail "" } ] "Assunto"
   _ -> empty
   where
   library = { label: "Páginas", target: Library }

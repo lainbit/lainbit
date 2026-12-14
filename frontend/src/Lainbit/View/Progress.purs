@@ -40,8 +40,8 @@ view stats = R.div
               ]
           }
       , R.div { className: "course", children: [ R.div { className: "heatmap", children: map cell stats.heatmap } ] }
-      , courseTracks Computing
       , courseTracks Enem
+      , courseTracks Computing
       ]
   }
   where
