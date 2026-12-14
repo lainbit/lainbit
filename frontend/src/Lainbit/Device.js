@@ -2,6 +2,7 @@ const PAGE = "lainbit.page.";
 const PROGRESS = "lainbit.progress";
 const WELCOMED = "lainbit.welcomed";
 const EXAM = "lainbit.exam";
+const LESSONS = "lainbit.lessons";
 const FORMAT = "lainbit-1";
 const PROPERTIES = ["icone", "cor", "capa", "fixada", "dentro", "ordem"];
 const NEW_PER_DAY = 15;
@@ -30,7 +31,7 @@ const WELCOME = {
     [1, "DONE Caatinga"],
     [1, "TODO Mata Atlântica"],
     [1, "A Caatinga ocupa perto de 10% do país, quase toda no Nordeste."],
-    [0, "Em Trilha, escolha ENEM ou Computação e marque o que já aprendeu"],
+    [0, "Estuda para o vestibular? Abra Hoje e monte seu plano. Estuda computação? Siga a Trilha"],
   ].map(([indent, text]) => ({ indent, text })),
 };
 
@@ -541,7 +542,7 @@ export const requestWith = (reviewer) => async (method, path, body) => {
   return JSON.stringify(await answer(reviewer, method, path, body === null ? null : JSON.parse(body)));
 };
 
-export const backup = () => ({ format: FORMAT, pages: readPages(), progress: readProgress(), exam: readJson(EXAM, null) });
+export const backup = () => ({ format: FORMAT, pages: readPages(), progress: readProgress(), exam: readJson(EXAM, null), lessons: readJson(LESSONS, {}) });
 
 const isPage = (page) =>
   typeof page?.name === "string" &&
@@ -597,6 +598,16 @@ const joinExam = (saved) => {
   });
 };
 
+const joinLessons = (saved) => {
+  const own = readJson(LESSONS, {});
+  const visits = Object.entries(saved).filter(([, visit]) => Number.isInteger(visit?.seconds));
+  const joined = visits.map(([video, { mark = null, seconds }]) => [
+    video,
+    { mark: own[video]?.mark ?? mark, seconds: own[video]?.seconds || seconds },
+  ]);
+  writeJson(LESSONS, { ...own, ...Object.fromEntries(joined) });
+};
+
 export const bringBack = (text) => {
   const unreadable = new Error("Esse arquivo não é uma cópia do lainbit.");
   let saved;
@@ -616,6 +627,7 @@ export const bringBack = (text) => {
   const { topics, cards, activity, reviews } = saved.progress ?? {};
   if (topics && cards && activity && Number.isInteger(reviews)) joinProgress({ topics, cards, activity, reviews });
   if (isExam(saved.exam)) joinExam(saved.exam);
+  if (isRecord(saved.lessons)) joinLessons(saved.lessons);
 };
 
 export const download = () => {

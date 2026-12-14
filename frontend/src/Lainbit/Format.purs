@@ -28,17 +28,18 @@ import Prelude
 
 import Data.Array as Array
 import Data.Int (fromString)
-import Data.Maybe (Maybe(..), fromMaybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), contains, stripPrefix, stripSuffix)
 import Data.String.CodeUnits (drop, length, slice)
 import Data.String.CodeUnits as String
+import Lainbit.Moment as Moment
 import Lainbit.Outline (cycleTask)
 
 type Span = { text :: String, start :: Int, end :: Int }
 
 type Result = { text :: String, start :: Int, caret :: Int }
 
-data Kind = Text | Bullet | Title | Subtitle | Quote | Task | Done
+data Kind = Text | Bullet | Title | Subtitle | Quote | Task | Done | Moment String
 
 derive instance Eq Kind
 
@@ -51,9 +52,12 @@ prefix = case _ of
   Quote -> "> "
   Task -> "TODO "
   Done -> "DONE "
+  Moment lead -> lead
 
 kindOf :: String -> Kind
-kindOf text = fromMaybe Text (Array.find (\kind -> stripPrefix (Pattern (prefix kind)) text /= Nothing) [ Bullet, Title, Subtitle, Quote, Task, Done ])
+kindOf text = maybe plain (Moment <<< _.prefix) (Moment.read text)
+  where
+  plain = fromMaybe Text (Array.find (\kind -> stripPrefix (Pattern (prefix kind)) text /= Nothing) [ Bullet, Title, Subtitle, Quote, Task, Done ])
 
 body :: String -> String
 body text = fromMaybe text (stripPrefix (Pattern (prefix (kindOf text))) text)

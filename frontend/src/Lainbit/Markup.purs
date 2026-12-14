@@ -4,6 +4,7 @@ module Lainbit.Markup
   , render
   , live
   , renderOutline
+  , moment
   , plain
   , withoutTask
   ) where
@@ -18,11 +19,14 @@ import Data.String (Pattern(..), Replacement(..), contains, replaceAll, split, s
 import Data.String.CodeUnits (drop, indexOf, lastIndexOf, length, take)
 import Lainbit.Dom (mathHtml)
 import Lainbit.Format (body)
+import Lainbit.Moment as Moment
+import Lainbit.Player as Player
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (Block)
+import Lainbit.View.Icon as Icon
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (stopPropagation)
+import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (EventHandler, handler)
 
 data Token
@@ -182,9 +186,21 @@ renderToken = case _ of
   MathBlock source -> [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true source } } ]
   Blank "?" -> [ R.span { className: "hole", title: "Lacuna", children: [ R.text "?" ] } ]
   Blank text -> [ R.mark { className: "blank", children: render text } ]
-  WebLink { label, url } -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children: [ R.text label ] } ]
+  WebLink { label, url }
+    | Just found <- Moment.read ("[" <> label <> "](" <> url <> ")") -> [ moment found ]
+    | otherwise -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children: [ R.text label ] } ]
   Link name ->
     [ R.a { className: "page-link", href: href (Page name), title: "Shift+clique abre ao lado", onClick: keepClick, children: [ R.text name ] } ]
+
+moment :: Moment.Moment -> JSX
+moment { label, video, seconds, prefix } = R.a
+  { className: "moment"
+  , href: fromMaybe "" (Array.head (split (Pattern ")") (drop (length label + 3) prefix)))
+  , title: "Ir para " <> label <> " da aula"
+  , onMouseDown: keepPress
+  , onClick: Player.visit video seconds
+  , children: [ Icon.play, R.text label ]
+  }
 
 renderPlain :: String -> Array JSX
 renderPlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
@@ -196,6 +212,9 @@ renderPlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (s
 
   isUrl w = startsWith "https://" w || startsWith "http://" w
   startsWith prefix w = stripPrefix (Pattern prefix) w /= Nothing
+
+keepPress :: EventHandler
+keepPress = handler (preventDefault <<< stopPropagation) \_ -> pure unit
 
 keepClick :: EventHandler
 keepClick = handler stopPropagation \_ -> pure unit

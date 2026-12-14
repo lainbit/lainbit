@@ -40,6 +40,10 @@ module Lainbit.View.Icon
   , down
   , pin
   , play
+  , skip
+  , thumbDown
+  , pause
+  , back
   , heart
   , arrow
   ) where
@@ -152,6 +156,18 @@ up = icon [ "M12 19V5", "M6 11l6-6 6 6" ]
 
 down :: JSX
 down = icon [ "M12 5v14", "M6 13l6 6 6-6" ]
+
+skip :: JSX
+skip = icon [ "M6 6l8 6-8 6z", "M18 6v12" ]
+
+thumbDown :: JSX
+thumbDown = icon [ "M7 4h9.500a2 2 0 012 1.600l1.200 6a2 2 0 01-2 2.400H13l.8 4a1.800 1.800 0 01-3.300 1.200L7 14z", "M7 4H4v10h3" ]
+
+pause :: JSX
+pause = icon [ "M9 6v12", "M15 6v12" ]
+
+back :: JSX
+back = icon [ "M4.500 5v5h5", "M4.900 10a8 8 0 111 6.500" ]
 
 play :: JSX
 play = icon [ "M8 5l11 7-11 7z" ]

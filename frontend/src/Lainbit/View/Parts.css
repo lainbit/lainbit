@@ -34,57 +34,6 @@
   }
 }
 
-.clips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 4px;
-  padding: 0;
-  list-style: none;
-
-  & li {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  & a {
-    display: flex;
-    gap: 9px;
-    align-items: center;
-    padding: 8px 14px 8px 11px;
-    border-radius: 14px;
-    background: var(--panel);
-    color: var(--text);
-    font-size: 15px;
-    line-height: 1.3;
-  }
-
-  & a:hover {
-    background: var(--raised);
-    text-decoration: none;
-  }
-
-  & .icon {
-    width: 14px;
-    height: 14px;
-    fill: currentColor;
-    color: var(--tone);
-  }
-}
-
-.clip-title {
-  overflow: hidden;
-  max-width: 340px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.clip-length {
-  flex: none;
-  color: var(--muted);
-  font-size: 14px;
-}
-
 .unfolded {
   display: grid;
   grid-column: 1 / -1;
@@ -124,16 +73,12 @@
 
   & .parts {
     gap: 24px 40px;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
     align-items: start;
   }
 
-  & .clips a {
+  & .mark:not(.is-chosen) {
     background: color-mix(in srgb, var(--tone) 15%, var(--bg));
-  }
-
-  & .clip-title {
-    max-width: 200px;
   }
 
   @media (max-width: 760px) {

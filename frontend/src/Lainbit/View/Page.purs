@@ -2,6 +2,7 @@ module Lainbit.View.Page
   ( Workspace
   , page
   , topicNotes
+  , roomNotes
   , beside
   ) where
 
@@ -62,7 +63,13 @@ page { notes, cover, pages, plan, onError, onSaved, onRenamed, onRemoved, newPag
   }
 
 topicNotes :: Workspace -> Topic -> JSX
-topicNotes { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, create, live } topic = keyed topic.slug $ notes
+topicNotes workspace@{ pages, plan, create } topic = embedded workspace topic (context plan pages create topic.title)
+
+roomNotes :: Workspace -> Topic -> JSX
+roomNotes workspace topic = embedded workspace topic (const empty)
+
+embedded :: Workspace -> Topic -> (Array Backlink -> JSX) -> JSX
+embedded { notes, pages, onError, onSaved, onRenamed, onRemoved, newPageIn, live } topic footer = keyed topic.slug $ notes
   { name: topic.title
   , pages: map _.name pages
   , onError
@@ -75,7 +82,7 @@ topicNotes { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPage
   , eager: false
   , tone: const ""
   , header: const empty
-  , footer: context plan pages create topic.title
+  , footer
   }
 
 context :: Roadmap -> Array PageInfo -> (Maybe String -> Effect Unit) -> String -> Array Backlink -> JSX

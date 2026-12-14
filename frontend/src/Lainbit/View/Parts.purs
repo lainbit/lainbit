@@ -1,15 +1,14 @@
-module Lainbit.View.Parts (Update, partList, goalsDone, duration) where
+module Lainbit.View.Parts (Update, Slice, partList, goalList, slices, looseLessons, goalsDone) where
 
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..), fromMaybe)
-import Data.String (Pattern(..), split)
+import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Types (Goal, Lesson, Status(..), Topic, TopicUpdate)
-import Lainbit.View.Icon as Icon
+import Lainbit.View.Lectures (Classroom, lectureList)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -18,8 +17,8 @@ type Update = String -> TopicUpdate -> Effect Unit
 
 type Slice = { name :: String, goals :: Array Goal, lessons :: Array Lesson }
 
-partList :: { update :: Update, favourite :: Maybe String } -> Topic -> JSX
-partList { update, favourite } topic = R.div { className: "parts", children: map slice (slices topic) }
+partList :: { update :: Update, favourite :: Maybe String, classroom :: Classroom } -> Topic -> JSX
+partList { update, favourite, classroom } topic = R.div { className: "parts", children: map slice (slices topic) <> [ loose ] }
   where
   slice :: Slice -> JSX
   slice { name, goals, lessons } = R.section
@@ -27,13 +26,26 @@ partList { update, favourite } topic = R.div { className: "parts", children: map
     , className: if Array.all _.done goals then "part is-whole" else "part"
     , children:
         [ R.h3_ [ R.text name, R.span_ [ R.text (show (Array.length (Array.filter _.done goals)) <> "/" <> show (Array.length goals)) ] ]
-        , R.ul { className: "goals", children: map goal goals }
-        , if Array.null lessons then empty
-          else R.ul { className: "clips", children: map clip (Teachers.arranged favourite lessons) }
+        , goalList update topic goals
+        , lectures lessons
         ]
     }
 
-  goal :: Goal -> JSX
+  loose = case looseLessons topic of
+    [] -> empty
+    others -> R.section
+      { key: "loose-lessons"
+      , className: "part"
+      , children: [ R.h3_ [ R.text (if Array.length others == Array.length topic.lessons then "Aulas" else "Mais aulas") ], lectures others ]
+      }
+
+  lectures lessons
+    | Array.null lessons = empty
+    | otherwise = lectureList classroom topic (Teachers.arranged favourite lessons)
+
+goalList :: Update -> Topic -> Array Goal -> JSX
+goalList update topic goals = R.ul { className: "goals", children: map goal goals }
+  where
   goal g = R.li
     { key: g.text
     , children:
@@ -42,24 +54,6 @@ partList { update, favourite } topic = R.div { className: "parts", children: map
             , children:
                 [ R.input { type: "checkbox", checked: g.done, onChange: handler_ (toggle g *> unless g.done (if isLast g then Stage.shower else Stage.petalsFrom)) }
                 , R.span_ [ R.text g.text ]
-                ]
-            }
-        ]
-    }
-
-  clip :: Lesson -> JSX
-  clip lesson = R.li
-    { key: lesson.url
-    , children:
-        [ R.a
-            { href: lesson.url
-            , target: "_blank"
-            , rel: "noreferrer"
-            , title: lesson.title <> ", com " <> lesson.teacher
-            , children:
-                [ Icon.play
-                , R.span { className: "clip-title", children: [ R.text (short lesson.title) ] }
-                , R.span { className: "clip-length", children: [ R.text (duration lesson.minutes) ] }
                 ]
             }
         ]
@@ -83,14 +77,8 @@ slices topic = map fromPart topic.parts <> if Array.null practice then [] else [
     }
   practice = Array.filter (\goal -> not (Array.any (\part -> Array.elem goal.text part.goals) topic.parts)) topic.goals
 
+looseLessons :: Topic -> Array Lesson
+looseLessons topic = Array.filter (\lesson -> not (Array.any (\part -> Array.elem lesson.url part.lessons) topic.parts)) topic.lessons
+
 goalsDone :: Topic -> Array String
 goalsDone topic = map _.text (Array.filter _.done topic.goals)
-
-short :: String -> String
-short title = fromMaybe title (Array.head (split (Pattern " · ") title))
-
-duration :: Int -> String
-duration minutes
-  | minutes < 60 = show minutes <> " min"
-  | minutes `mod` 60 == 0 = show (minutes / 60) <> " h"
-  | otherwise = show (minutes / 60) <> " h " <> (if minutes `mod` 60 < 10 then "0" else "") <> show (minutes `mod` 60)

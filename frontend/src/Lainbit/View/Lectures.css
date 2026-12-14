@@ -1,0 +1,243 @@
+.lectures {
+  display: grid;
+  container-type: inline-size;
+  gap: 6px;
+  margin-inline: -12px;
+  padding: 0;
+  list-style: none;
+}
+
+.lecture {
+  position: relative;
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  column-gap: 20px;
+  padding: 12px;
+  border-radius: min(24px, var(--radius));
+
+  &:hover {
+    background: color-mix(in srgb, var(--tone) 9%, transparent);
+  }
+
+  &:hover .play {
+    background: var(--tone);
+    color: var(--ink);
+  }
+
+  & .marks {
+    position: relative;
+    grid-row: 3;
+    grid-column: 2;
+    justify-self: start;
+    margin: 6px 0 0 -9px;
+  }
+
+  & .mark:not(.is-chosen) {
+    background: none;
+
+    &:hover {
+      background: var(--raised);
+    }
+  }
+
+  & .mark.is-chosen {
+    margin-left: 9px;
+  }
+
+  &.is-marked .lecture-cover img {
+    opacity: 0.45;
+  }
+
+  &.is-marked .lecture-text a {
+    color: var(--muted);
+  }
+
+  @container (max-width: 560px) {
+    grid-template-columns: 124px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 14px;
+
+    & .lecture-cover {
+      grid-row: 1;
+    }
+
+    & .play {
+      width: 30px;
+      height: 30px;
+      margin-bottom: 14px;
+    }
+
+    & .play .icon {
+      width: 13px;
+      height: 13px;
+    }
+
+    & .lecture-length {
+      right: 5px;
+      bottom: 6px;
+      padding: 1px 6px;
+      font-size: 11.5px;
+    }
+
+    & .lecture-text {
+      grid-row: 1;
+      align-self: center;
+    }
+
+    & .marks {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+
+    & .mark.is-chosen {
+      margin-top: 4px;
+    }
+  }
+}
+
+.lecture-cover {
+  position: relative;
+  display: grid;
+  grid-row: 1 / -1;
+  align-self: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: min(16px, var(--radius));
+  background: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  place-items: center;
+
+  & > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.lecture-length {
+  position: absolute;
+  right: 7px;
+  bottom: 8px;
+  padding: 2px 7px;
+  border-radius: 8px;
+  background: rgb(16 14 22 / 82%);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.lecture-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: rgb(16 14 22 / 70%);
+
+  & span {
+    display: block;
+    height: 100%;
+    background: var(--tone);
+  }
+}
+
+.lecture-text {
+  grid-row: 2;
+  min-width: 0;
+
+  & a {
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-wrap: pretty;
+  }
+
+  & a:hover {
+    text-decoration: none;
+  }
+
+  & a::after {
+    position: absolute;
+    inset: 0;
+    border-radius: min(24px, var(--radius));
+    content: "";
+  }
+
+  & a:focus-visible {
+    outline: none;
+  }
+
+  & a:focus-visible::after {
+    outline: 2px solid var(--tone);
+  }
+
+  & p {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+  }
+}
+
+.play {
+  position: relative;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgb(16 14 22 / 78%);
+  color: #fff;
+  place-items: center;
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+  }
+}
+
+.marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mark {
+  gap: 6px;
+  padding: 7px 12px 7px 9px;
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.3;
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  &:hover {
+    background: var(--raised);
+    color: var(--text);
+  }
+
+  &.is-watched {
+    --mark: #84dfb8;
+  }
+
+  &.is-skipped {
+    --mark: #8cc8ff;
+  }
+
+  &.is-unhelpful {
+    --mark: #ffa653;
+  }
+
+  &.is-chosen {
+    background: color-mix(in srgb, var(--mark) 20%, var(--bg));
+    color: var(--mark);
+  }
+}

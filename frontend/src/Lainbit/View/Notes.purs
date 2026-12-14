@@ -26,6 +26,7 @@ import Lainbit.Format as Format
 import Lainbit.History as History
 import Lainbit.Look as Look
 import Lainbit.Markup as Markup
+import Lainbit.Moment as Moment
 import Lainbit.Outline (Caret, Doc, Edit, Place(..), Row, Span)
 import Lainbit.Outline as Outline
 import Lainbit.Properties (Properties)
@@ -69,7 +70,7 @@ type Header =
   , write :: Effect Unit
   }
 
-type Live = Ref (Object { edit :: (Doc -> Doc) -> Effect Unit, rename :: String -> Effect Unit, remove :: Effect Unit })
+type Live = Ref (Object { edit :: (Doc -> Doc) -> Effect Unit, insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit, rename :: String -> Effect Unit, remove :: Effect Unit })
 
 data Landing = Stay | At Int Int | OnFirstLine | OnLastLine
 
@@ -166,6 +167,8 @@ mkNotes = do
         let altered = alter doc
         when (Outline.toBlocks altered /= Outline.toBlocks doc) (change altered)
 
+      insert step = apply (step (map _.id caret) doc)
+
       rename to = Autosave.exclusively saver doc (Api.renamePage name to) \_ -> do
         writeRef target to
         writeRef saving false
@@ -216,7 +219,7 @@ mkNotes = do
         Autosave.flush saver
 
     React.useLayoutEffectAlways do
-      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name { edit, rename, remove })
+      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name { edit, insert, rename, remove })
       pure (readRef live >>= writeRef live <<< Object.delete name)
 
     useLayoutEffect { caret, moves } do
@@ -522,6 +525,7 @@ mkNotes = do
         Format.Task -> checkbox row false
         Format.Done -> checkbox row true
         Format.Bullet -> R.span { className: "list-dot" }
+        Format.Moment _ -> maybe empty Markup.moment (Moment.read row.text)
         _ -> empty
 
       classes row =
