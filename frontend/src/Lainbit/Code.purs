@@ -2,7 +2,6 @@ module Lainbit.Code
   ( Snippet
   , fromText
   , toText
-  , languages
   , Props
   , mkCodeEditor
   ) where
@@ -16,7 +15,7 @@ import Data.Nullable (Nullable, null)
 import Data.String (Pattern(..), stripPrefix, stripSuffix, trim)
 import Data.String.CodeUnits (drop, indexOf, take)
 import Effect (Effect)
-import Effect.Uncurried (EffectFn2, runEffectFn2)
+import Lainbit.Code.Editor (Handle, languages, mount)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -40,21 +39,6 @@ fromText text = do
 
 toText :: Snippet -> String
 toText snippet = "```" <> snippet.language <> "\n" <> snippet.code <> "\n```"
-
-type Options =
-  { language :: String
-  , code :: String
-  , onChange :: String -> Effect Unit
-  , onLeaveUp :: Effect Unit
-  , onLeaveDown :: Effect Unit
-  , onRemove :: Effect Unit
-  , onEscape :: Effect Unit
-  }
-
-type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit }
-
-foreign import mountImpl :: EffectFn2 Node Options Handle
-foreign import languages :: Array String
 
 type Props =
   { snippet :: Snippet
@@ -81,7 +65,7 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
   useEffect props.snippet.language do
     node <- readRefMaybe host
     for_ node \parent -> do
-      mounted <- runEffectFn2 mountImpl parent
+      mounted <- mount parent
         { language: props.snippet.language
         , code: props.snippet.code
         , onChange: \code -> do

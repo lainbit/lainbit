@@ -1,0 +1,163 @@
+module Lainbit.Code.Editor
+  ( Options
+  , Handle
+  , mount
+  , languages
+  ) where
+
+import Prelude
+
+import Data.Array as Array
+import Data.Maybe (Maybe(..))
+import Data.Nullable (toMaybe)
+import Data.Traversable (sequence, traverse)
+import Data.Tuple (Tuple(..), fst, snd)
+import Effect (Effect)
+import Effect.Uncurried (EffectFn1, mkEffectFn1, runEffectFn1)
+import Effect.Unsafe (unsafePerformEffect)
+import Foreign.Object as Object
+import Lainbit.Browser (Thing, call, construct, get, run, thing)
+import Web.DOM (Node)
+
+type Options =
+  { language :: String
+  , code :: String
+  , onChange :: String -> Effect Unit
+  , onLeaveUp :: Effect Unit
+  , onLeaveDown :: Effect Unit
+  , onRemove :: Effect Unit
+  , onEscape :: Effect Unit
+  }
+
+type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit }
+
+foreign import closeBrackets :: Effect Thing
+foreign import closeBracketsKeymap :: Array Thing
+foreign import defaultKeymap :: Array Thing
+foreign import history :: Effect Thing
+foreign import historyKeymap :: Array Thing
+foreign import indentWithTab :: Thing
+foreign import cpp :: Effect Thing
+foreign import javascript :: EffectFn1 { typescript :: Boolean } Thing
+foreign import python :: Effect Thing
+foreign import rust :: Effect Thing
+foreign import sql :: Effect Thing
+foreign import highlightStyle :: Thing
+foreign import streamLanguage :: Thing
+foreign import bracketMatching :: Effect Thing
+foreign import indentOnInput :: Effect Thing
+foreign import syntaxHighlighting :: EffectFn1 Thing Thing
+foreign import haskell :: Thing
+foreign import shell :: Thing
+foreign import annotation :: Thing
+foreign import editorState :: Thing
+foreign import editorView :: Thing
+foreign import drawSelection :: Effect Thing
+foreign import highlightActiveLine :: Effect Thing
+foreign import keymap :: Thing
+foreign import lineNumbers :: Effect Thing
+foreign import tags :: Thing
+
+grammars :: Array (Tuple String (Effect Thing))
+grammars =
+  [ Tuple "haskell" (call "define" [ haskell ] streamLanguage)
+  , Tuple "bash" (call "define" [ shell ] streamLanguage)
+  , Tuple "c" cpp
+  , Tuple "cpp" cpp
+  , Tuple "javascript" (runEffectFn1 javascript { typescript: false })
+  , Tuple "typescript" (runEffectFn1 javascript { typescript: true })
+  , Tuple "python" python
+  , Tuple "rust" rust
+  , Tuple "sql" sql
+  ]
+
+languages :: Array String
+languages = Array.cons "texto" (map fst grammars)
+
+colors :: Thing
+colors = unsafePerformEffect do
+  comment <- tagNamed "comment"
+  variable <- tagNamed "variableName"
+  functions <- traverse (\kind -> call kind [ variable ] tags) [ "function", "definition" ]
+  plain <- traverse painted
+    [ { names: [ "keyword", "operatorKeyword", "modifier" ], color: "var(--code-keyword)" }
+    , { names: [ "typeName", "className", "namespace" ], color: "var(--code-type)" }
+    , { names: [ "string", "character", "regexp" ], color: "var(--code-string)" }
+    , { names: [ "number", "bool", "atom" ], color: "var(--code-number)" }
+    ]
+  let
+    others =
+      [ thing { tag: functions, color: "var(--code-function)" }
+      , thing { tag: comment, color: "var(--muted)", fontStyle: "italic" }
+      ]
+  call "define" [ thing (plain <> others) ] highlightStyle
+  where
+  tagNamed name = get name tags :: Effect Thing
+  painted { names, color } = (\tag -> thing { tag, color }) <$> traverse tagNamed names
+
+fromOutside :: Thing
+fromOutside = unsafePerformEffect (call "define" [] annotation)
+
+binding :: String -> (Thing -> Effect Boolean) -> Thing
+binding key command = thing { key, run: mkEffectFn1 command }
+
+mount :: Node -> Options -> Effect Handle
+mount parent options = do
+  keys <- call "of" [ thing (own <> closeBracketsKeymap <> defaultKeymap <> historyKeymap <> [ indentWithTab ]) ] keymap
+  basics <- sequence
+    [ lineNumbers, history, drawSelection, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
+  label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" ("Código em " <> options.language)) ]
+  listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
+  grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
+  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener ] <> grammar } ] editorState
+  view <- construct editorView [ thing { parent, state: state :: Thing } ]
+  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view }
+  where
+  own =
+    [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
+    , binding "ArrowDown" (leave (\lines line -> line == lines) options.onLeaveDown)
+    , binding "Escape" \_ -> true <$ options.onEscape
+    , binding "Mod-Enter" \_ -> true <$ options.onLeaveDown
+    , binding "Backspace" \view -> do
+        size <- docOf view >>= get "length"
+        if size == 0 then true <$ options.onRemove else pure false
+    ]
+
+docOf :: Thing -> Effect Thing
+docOf holder = get "state" holder >>= get "doc"
+
+textOf :: Thing -> Effect String
+textOf holder = docOf holder >>= call "toString" []
+
+leave :: (Int -> Int -> Boolean) -> Effect Unit -> Thing -> Effect Boolean
+leave isAtEdge effect view = do
+  main <- get "state" view >>= get "selection" >>= get "main"
+  isEmpty <- get "empty" main
+  head :: Thing <- get "head" main
+  doc <- docOf view
+  line <- call "lineAt" [ head ] doc >>= get "number"
+  lines <- get "lines" doc
+  if isEmpty && isAtEdge lines line then true <$ effect else pure false
+
+tell :: (String -> Effect Unit) -> Thing -> Effect Unit
+tell onChange update = do
+  isChanged <- get "docChanged" update
+  transactions <- get "transactions" update
+  notes <- traverse (map toMaybe <<< call "annotation" [ fromOutside ]) (transactions :: Array Thing)
+  when (isChanged && not (Array.elem (Just true) notes)) (textOf update >>= onChange)
+
+focus :: Thing -> Boolean -> Effect Unit
+focus view atEnd = do
+  isFocused <- get "hasFocus" view
+  unless isFocused do
+    size <- docOf view >>= get "length"
+    run "dispatch" [ thing { selection: { anchor: if atEnd then size else 0 } } ] view
+    run "focus" [] view
+
+sync :: Thing -> String -> Effect Unit
+sync view code = do
+  current <- textOf view
+  unless (current == code) do
+    size :: Int <- docOf view >>= get "length"
+    mark :: Thing <- call "of" [ thing true ] fromOutside
+    run "dispatch" [ thing { changes: { from: 0, to: size, insert: code }, annotations: mark } ] view
