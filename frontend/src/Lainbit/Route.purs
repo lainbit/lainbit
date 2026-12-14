@@ -9,6 +9,7 @@ module Lainbit.Route
   , listen
   , onShiftOpen
   , encodeSegment
+  , decodeSegment
   , todayIso
   ) where
 

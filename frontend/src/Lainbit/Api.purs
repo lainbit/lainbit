@@ -26,11 +26,9 @@ import Data.Either (Either(..))
 import Data.Foldable (for_)
 import Data.Maybe (Maybe(..))
 import Data.MediaType.Common (applicationJSON)
-import Data.Nullable (toNullable)
 import Effect (Effect)
 import Effect.Aff (Aff, error, message, runAff_, throwError)
 import Effect.Class (liftEffect)
-import Effect.Uncurried (runEffectFn3)
 import Lainbit.Browser (call, get, page, set, thing) as Browser
 import Lainbit.Device as Device
 import Lainbit.Route (encodeSegment)
@@ -89,9 +87,8 @@ touch = send "POST" "/api/activity" (Just (encodeJson {}))
 
 send :: forall a. DecodeJson a => String -> String -> Maybe Json -> Aff a
 send method path body = do
-  let content = map stringify body
-  raw <- if Device.active then toAffE (runEffectFn3 Device.request method path (toNullable content)) else fetched method path content
-  case parseJson raw >>= decodeJson of
+  answer <- if Device.active then Right <$> Device.request method path body else parseJson <$> fetched method path (map stringify body)
+  case answer >>= decodeJson of
     Left e -> throwError (error (printJsonDecodeError e))
     Right a -> pure a
 
