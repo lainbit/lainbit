@@ -70,7 +70,7 @@ type Header =
   , write :: Effect Unit
   }
 
-type Live = Ref (Object { edit :: (Doc -> Doc) -> Effect Unit, insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit, rename :: String -> Effect Unit, remove :: Effect Unit })
+type Live = Ref (Object { edit :: (Doc -> Doc) -> Effect Unit, insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit, rename :: String -> Effect Unit, remove :: Effect Unit, settle :: Effect Unit })
 
 data Landing = Stay | At Int Int | OnFirstLine | OnLastLine
 
@@ -219,7 +219,7 @@ mkNotes = do
         Autosave.flush saver
 
     React.useLayoutEffectAlways do
-      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name { edit, insert, rename, remove })
+      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name { edit, insert, rename, remove, settle: Autosave.flush saver })
       pure (readRef live >>= writeRef live <<< Object.delete name)
 
     useLayoutEffect { caret, moves } do

@@ -3,10 +3,10 @@ module Lainbit.View.Customize (Props, mkCustomize) where
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (fromMaybe)
+import Data.Foldable (fold)
+import Data.Maybe (Maybe, fromMaybe, isJust)
 import Effect (Effect)
 import Foreign.Object as Object
-import Lainbit.Device as Device
 import Lainbit.Dom (onEdit)
 import Lainbit.Look (toneOf)
 import Lainbit.Settings (Choice, Preview(..), Setting, Settings, sections, value)
@@ -19,16 +19,16 @@ import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useSta
 import React.Basic.Hooks as React
 
 type Props =
-  { onError :: String -> Effect Unit
-  , settings :: Settings
+  { settings :: Settings
   , change :: Settings -> Effect Unit
   , isOpen :: Boolean
   , opener :: String
   , close :: Effect Unit
+  , copies :: Maybe JSX
   }
 
 mkCustomize :: Component Props
-mkCustomize = component "Customize" \{ onError, settings, change, isOpen, opener, close } -> React.do
+mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, copies } -> React.do
   shown /\ setShown <- useState' "Cores"
 
   useEffectOnce (Drawer.pullDown drawerId close)
@@ -63,7 +63,7 @@ mkCustomize = component "Customize" \{ onError, settings, change, isOpen, opener
         , R.div
             { className: "customize-tabs"
             , role: "tablist"
-            , children: map tab (map _.title sections <> (if Device.active then [ ownNotes ] else []))
+            , children: map tab (map _.title sections <> (if isJust copies then [ ownNotes ] else []))
             }
         , React.keyed shown $ R.div
             { className: "customize-body"
@@ -71,7 +71,7 @@ mkCustomize = component "Customize" \{ onError, settings, change, isOpen, opener
             , _aria: Object.singleton "label" shown
             , children:
                 [ controls shown
-                , if shown == ownNotes then copies onError else empty
+                , if shown == ownNotes then fold copies else empty
                 , if shown == "Página" then ownStyle settings change else empty
                 ]
             }
@@ -162,15 +162,5 @@ ownStyle settings change = R.details
           , value: fromMaybe "" (Object.lookup "css" settings)
           , onChange: onEdit \edit -> change (Object.insert "css" edit.value settings)
           }
-      ]
-  }
-
-copies :: (String -> Effect Unit) -> JSX
-copies onError = R.div
-  { className: "own-notes"
-  , children:
-      [ R.p_ [ R.text "Suas notas ficam só neste navegador, sem conta. Limpar os dados dele ou trocar de aparelho apaga tudo daqui, então baixe uma cópia de vez em quando." ]
-      , R.button { type: "button", className: "primary", onClick: handler_ Device.download, children: [ R.text "Baixar cópia" ] }
-      , R.button { type: "button", onClick: handler_ (Device.restore onError), children: [ R.text "Trazer de uma cópia" ] }
       ]
   }

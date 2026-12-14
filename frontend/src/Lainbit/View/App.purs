@@ -4,13 +4,16 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
+import Data.Either (Either(..))
 import Data.Foldable (fold, for_, traverse_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), joinWith, split)
 import Effect (Effect)
+import Effect.Exception (message, try)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
+import Lainbit.Copy as Copy
 import Lainbit.Device as Device
 import Lainbit.Exam as Exam
 import Lainbit.Exam.Days as Days
@@ -28,6 +31,7 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (mkAreas)
+import Lainbit.View.Copies (copies)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
 import Lainbit.View.Drawer as Drawer
@@ -81,6 +85,7 @@ mkApp = do
   today <- Route.todayIso
   sky <- Look.skyAt <$> hour
   savedCourse <- stored courseKey
+  savedCopy <- Copy.latest
   let firstCourse = if savedCourse == Just "computacao" then Computing else Enem
   initial <- Route.opening case Object.lookup "start" savedSettings of
     Just "notas" -> Library
@@ -103,6 +108,7 @@ mkApp = do
     finishedTopic /\ setFinishedTopic <- useState' Nothing
     examPlan /\ setExamPlan <- useState' savedExam
     examDay /\ setExamDay <- useState' (dayOf today)
+    copied /\ setCopied <- useState' { file: Nothing, latest: savedCopy }
 
     let
       onError = setProblem <<< Just
@@ -170,6 +176,16 @@ mkApp = do
       toggleCustomize = do
         setSearching false
         setCustomizing not
+
+      settle = readRef live >>= traverse_ _.settle
+
+      saveCopy = do
+        settle
+        try Copy.save >>= case _ of
+          Left failure -> onError (message failure)
+          Right { file, at } -> setCopied { file: Just file, latest: Just at }
+
+      ownCopies = { today: examDay, latest: copied.latest, file: copied.file, save: saveCopy, bring: Copy.bring settle onError }
 
     useEffectOnce do
       refreshPages
@@ -406,7 +422,7 @@ mkApp = do
           , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe course shownCourse) route, screen ])
           , sidePage
-          , customize { onError, settings, change: changeSettings, isOpen: customizing, opener: customizeButton, close: setCustomizing \_ -> false }
+          , customize { settings, change: changeSettings, isOpen: customizing, opener: customizeButton, close: setCustomizing \_ -> false, copies: if Device.active then Just (copies ownCopies) else Nothing }
           , if searching then palette
               { pages
               , topics: plan.topics

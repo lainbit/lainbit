@@ -542,7 +542,8 @@ export const requestWith = (reviewer) => async (method, path, body) => {
   return JSON.stringify(await answer(reviewer, method, path, body === null ? null : JSON.parse(body)));
 };
 
-export const backup = () => ({ format: FORMAT, pages: readPages(), progress: readProgress(), exam: readJson(EXAM, null), lessons: readJson(LESSONS, {}) });
+export const backup = () =>
+  JSON.stringify({ format: FORMAT, pages: readPages(), progress: readProgress(), exam: readJson(EXAM, null), lessons: readJson(LESSONS, {}) });
 
 const isPage = (page) =>
   typeof page?.name === "string" &&
@@ -608,7 +609,7 @@ const joinLessons = (saved) => {
   writeJson(LESSONS, { ...own, ...Object.fromEntries(joined) });
 };
 
-export const bringBack = (text) => {
+export const bringBack = (text) => () => {
   const unreadable = new Error("Esse arquivo não é uma cópia do lainbit.");
   let saved;
   try {
@@ -628,24 +629,4 @@ export const bringBack = (text) => {
   if (topics && cards && activity && Number.isInteger(reviews)) joinProgress({ topics, cards, activity, reviews });
   if (isExam(saved.exam)) joinExam(saved.exam);
   if (isRecord(saved.lessons)) joinLessons(saved.lessons);
-};
-
-export const download = () => {
-  const address = URL.createObjectURL(new Blob([JSON.stringify(backup())], { type: "application/json" }));
-  const link = Object.assign(document.createElement("a"), { href: address, download: `lainbit-${today()}.json` });
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(address), 10_000);
-};
-
-export const restore = (onError) => () => {
-  const picker = Object.assign(document.createElement("input"), { type: "file", accept: ".json,application/json" });
-  picker.onchange = async () => {
-    try {
-      bringBack(await picker.files[0].text());
-      location.reload();
-    } catch (problem) {
-      onError(problem.message)();
-    }
-  };
-  picker.click();
 };

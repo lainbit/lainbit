@@ -1,8 +1,8 @@
 module Lainbit.Device
   ( active
   , request
-  , download
-  , restore
+  , backup
+  , bringBack
   ) where
 
 import Prelude
@@ -18,8 +18,8 @@ type Reviewer = String -> Int -> Nullable Memory -> Memory.Outcome
 
 foreign import active :: Boolean
 foreign import requestWith :: Reviewer -> EffectFn3 String String (Nullable String) (Promise String)
-foreign import download :: Effect Unit
-foreign import restore :: (String -> Effect Unit) -> Effect Unit
+foreign import backup :: Effect String
+foreign import bringBack :: String -> Effect Unit
 
 request :: EffectFn3 String String (Nullable String) (Promise String)
 request = requestWith \grade elapsed memory -> Memory.review (gradeNamed grade) elapsed (toMaybe memory)

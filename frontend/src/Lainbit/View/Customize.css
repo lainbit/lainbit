@@ -407,18 +407,6 @@
   resize: vertical;
 }
 
-.own-notes {
-  display: grid;
-  gap: 10px;
-
-  & p {
-    margin: 0 0 10px;
-    color: var(--muted);
-    font-size: 16px;
-    line-height: 1.55;
-  }
-}
-
 .customize > .reset {
   flex: none;
   gap: 8px;
