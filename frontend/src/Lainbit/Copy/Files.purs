@@ -6,7 +6,17 @@ import Data.Array as Array
 import Data.Map (Map)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe)
-import Data.String (Pattern(..), Replacement(..), joinWith, replaceAll, split, stripPrefix, stripSuffix, toLower, trim)
+import Data.String
+  ( Pattern(..)
+  , Replacement(..)
+  , joinWith
+  , replaceAll
+  , split
+  , stripPrefix
+  , stripSuffix
+  , toLower
+  , trim
+  )
 import Data.Tuple (Tuple(..))
 import Foreign.Object as Object
 import Lainbit.Copy.FileName (Wanted)
@@ -31,9 +41,14 @@ type Family = Map String { name :: String, parent :: Maybe String }
 
 files :: String -> Source -> Array File
 files day { notes, essays, backup } =
-  [ { path: "LEIA-ME.txt", text: guide day } ] <> Array.zipWith written drafts paths <> [ { path: fullCopy, text: backup } ]
+  Array.concat
+    [ [ { path: "LEIA-ME.txt", text: guide day } ]
+    , Array.zipWith written drafts paths
+    , [ { path: fullCopy, text: backup } ]
+    ]
   where
-  family = Map.fromFoldable (map (\note -> Tuple (keyOf note.name) { name: note.name, parent: parentOf note }) notes)
+  family = Map.fromFoldable (map member notes)
+  member note = Tuple (keyOf note.name) { name: note.name, parent: parentOf note }
   drafts = map (noteDraft family) notes <> map essayDraft essays
   paths = FileName.place (map _.wanted drafts)
   homes = Map.fromFoldable (Array.zipWith (\note path -> Tuple (keyOf note.name) path) notes paths)
@@ -72,29 +87,37 @@ noteDraft :: Family -> Note -> Draft
 noteDraft family { name, blocks } = case dayOf name of
   Just day ->
     { wanted: { root: "Diário", folders: [], name }
-    , write: \retarget -> Markdown.document retarget { title: Days.weekdayName (Days.weekdayOf day) <> ", " <> dated day, icon: Nothing } blocks
+    , write: \retarget -> Markdown.document retarget { title: dayTitle day, icon: Nothing } blocks
     }
   Nothing ->
     { wanted: { root: "Páginas", folders: above family name, name }
     , write: \retarget -> Markdown.document retarget { title: name, icon } blocks
     }
   where
+  dayTitle day = Days.weekdayName (Days.weekdayOf day) <> ", " <> dated day
   icon = Array.head blocks >>= (Properties.fromText <<< _.text) >>= Object.lookup "icone"
 
 essayDraft :: Essay -> Draft
 essayDraft essay =
-  { wanted: { root: "Redações", folders: [], name: essay.day <> " " <> replaceAll (Pattern "/") (Replacement "-") essay.theme }
-  , write: const (joinWith "\n\n" ([ "# " <> essay.theme, situation, if trim essay.text == "" then "Ainda sem texto." else essay.text ] <> plan) <> "\n")
+  { wanted: { root: "Redações", folders: [], name }
+  , write: const (joinWith "\n\n" ([ "# " <> essay.theme, situation, body ] <> plan) <> "\n")
   }
   where
+  name = essay.day <> " " <> replaceAll (Pattern "/") (Replacement "-") essay.theme
+  body = if isEmpty essay.text then "Ainda sem texto." else essay.text
+  isEmpty text = trim text == ""
+
   situation = case essay.finished >>= dayOf of
     Just day -> "Terminada em " <> dated day
     Nothing -> "Rascunho" <> maybeDay (dayOf essay.day)
   maybeDay = case _ of
     Just day -> " de " <> dated day
     Nothing -> ""
-  answered = Array.filter (\{ answer } -> trim answer /= "") (Array.zipWith (\step answer -> { title: step.title, answer }) (steps essay.exam) essay.answers)
-  plan = if Array.null answered then [] else [ "## Ideias" ] <> (answered >>= \{ title, answer } -> [ "**" <> title <> "**", answer ])
+
+  ideas = Array.zipWith (\{ title } answer -> { title, answer }) (steps essay.exam) essay.answers
+  answered = Array.filter (\{ answer } -> not (isEmpty answer)) ideas
+  plan = if Array.null answered then [] else [ "## Ideias" ] <> Array.concatMap idea answered
+  idea { title, answer } = [ "**" <> title <> "**", answer ]
 
 dayOf :: String -> Maybe Day
 dayOf text = do
@@ -122,7 +145,9 @@ guide day = "\xfeff" <> joinWith "\r\n"
   , "PARA TRAZER DE VOLTA"
   , "1. Abra o lainbit no navegador."
   , "2. Toque em Personalizar e depois em Notas."
-  , "3. Escolha Trazer de uma cópia e aponte para o arquivo .zip que você baixou. O " <> fullCopy <> " também serve."
+  , "3. Escolha Trazer de uma cópia e aponte para o arquivo .zip que você baixou. O "
+      <> fullCopy
+      <> " também serve."
   , "Nada do que já estiver lá é apagado."
   , ""
   , "Mudar um arquivo .md aqui não muda o que está no lainbit."

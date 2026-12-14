@@ -8,7 +8,18 @@ import Data.Array.NonEmpty as NonEmpty
 import Data.Foldable (foldl)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Monoid (power)
-import Data.String (Pattern(..), Replacement(..), contains, drop, joinWith, length, replaceAll, split, stripPrefix, trim)
+import Data.String
+  ( Pattern(..)
+  , Replacement(..)
+  , contains
+  , drop
+  , joinWith
+  , length
+  , replaceAll
+  , split
+  , stripPrefix
+  , trim
+  )
 import Data.String.Regex (Regex)
 import Data.String.Regex as Regex
 import Data.String.Regex.Flags as Flags
@@ -21,8 +32,9 @@ type Heading = { title :: String, icon :: Maybe String }
 data Piece = Gap | Item String | Text String
 
 document :: (String -> String) -> Heading -> Array Block -> String
-document retarget { title, icon } blocks = joined (Array.cons (Text heading) (pieces (map render (leveled (withoutProperties blocks)))))
+document retarget { title, icon } blocks = joined (Array.cons (Text heading) content)
   where
+  content = pieces (map render (leveled (withoutProperties blocks)))
   heading = "# " <> maybe "" (_ <> " ") icon <> oneLine title
   render block = block { text = wiki retarget (highlighted block.text) }
 
@@ -53,9 +65,10 @@ pieces blocks = (foldl next { base: 1, done: [] } blocks).done
         Just row -> { base: 0, done: Array.snoc done (Item (item 0 row)) }
         Nothing -> { base: 1, done: Array.snoc done (if isEmpty block.text then Gap else Text block.text) }
     | otherwise =
-        { base
-        , done: Array.snoc done (Item (item (block.indent - base) (fromMaybe { mark: "- ", text: block.text } (markOf block.text))))
-        }
+        let
+          row = fromMaybe { mark: "- ", text: block.text } (markOf block.text)
+        in
+          { base, done: Array.snoc done (Item (item (block.indent - base) row)) }
 
 isEmpty :: String -> Boolean
 isEmpty text = trim text == ""
@@ -96,8 +109,10 @@ joined all = (foldl next { text: "", before: Gap } all).text <> "\n"
 
 highlighted :: String -> String
 highlighted = Regex.replace' holes \whole inside -> case Array.head inside of
-  Just (Just text) | not (contains (Pattern "\n") text) && not (contains (Pattern "==") text) -> "==" <> trim text <> "=="
+  Just (Just text) | isPlain text -> "==" <> trim text <> "=="
   _ -> whole
+  where
+  isPlain text = not (contains (Pattern "\n") text || contains (Pattern "==") text)
 
 wiki :: (String -> String) -> String -> String
 wiki retarget = Regex.replace' links \whole inside -> case Array.head inside of
@@ -114,4 +129,9 @@ links :: Regex
 links = outsideCode "\\[\\[([\\s\\S]*?)\\]\\]"
 
 outsideCode :: String -> Regex
-outsideCode wanted = unsafeRegex ("```[\\s\\S]*?```|`[^`]*`|\\$\\$[\\s\\S]*?\\$\\$|\\$[^$]*\\$|" <> wanted) Flags.global
+outsideCode wanted = unsafeRegex (joinWith "|" [ codeBlock, code, mathBlock, math, wanted ]) Flags.global
+  where
+  codeBlock = "```[\\s\\S]*?```"
+  code = "`[^`]*`"
+  mathBlock = "\\$\\$[\\s\\S]*?\\$\\$"
+  math = "\\$[^$]*\\$"

@@ -77,15 +77,24 @@ bare :: String -> String
 bare = Regex.replace (everywhere "[\\s.\\u200d]+$") ""
 
 shortened :: String -> String
-shortened name
-  | Points.length name > mostLetters || weight name > mostBytes = shortened (Points.take (min mostLetters (Points.length name - 1)) name)
-  | otherwise = name
+shortened name =
+  if letters > mostLetters then shortened (Points.take mostLetters name)
+  else if weight name > mostBytes then shortened (Points.take (letters - 1) name)
+  else name
+  where
+  letters = Points.length name
 
 weight :: String -> Int
-weight text = length (Regex.replace (everywhere "[^\\u0000-\\u007f]") "xxx" (Regex.replace (everywhere "[\\u{10000}-\\u{10ffff}]") "xxxx" text))
+weight = fourBytes >>> threeBytes >>> length
+  where
+  fourBytes = Regex.replace (everywhere "[\\u{10000}-\\u{10ffff}]") "xxxx"
+  threeBytes = Regex.replace (everywhere "[^\\u0000-\\u007f]") "xxx"
 
 reserved :: Regex
-reserved = unsafeRegex "^(con|prn|aux|nul|conin\\$|conout\\$|clock\\$|(com|lpt)[0-9\\u00b9\\u00b2\\u00b3])\\s*(\\.|$)" Flags.ignoreCase
+reserved = unsafeRegex ("^(" <> joinWith "|" names <> ")\\s*(\\.|$)") Flags.ignoreCase
+  where
+  names =
+    [ "con", "prn", "aux", "nul", "conin\\$", "conout\\$", "clock\\$", "(com|lpt)[0-9\\u00b9\\u00b2\\u00b3]" ]
 
 hidden :: Regex
 hidden = unsafeRegex "^\\." Flags.noFlags
