@@ -1,4 +1,4 @@
-module Lainbit.Search (simplify, finds) where
+module Lainbit.Search (simplify, fold, finds) where
 
 import Prelude
 
@@ -11,10 +11,10 @@ import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Browser (call, thing)
 
 simplify :: String -> String
-simplify = trim <<< toLower <<< withoutAccents
+simplify = trim <<< fold
 
-withoutAccents :: String -> String
-withoutAccents text = Regex.replace accents "" (unsafePerformEffect (call "normalize" [ thing "NFD" ] (thing text)))
+fold :: String -> String
+fold text = toLower (Regex.replace accents "" (unsafePerformEffect (call "normalize" [ thing "NFD" ] (thing text))))
 
 accents :: Regex
 accents = unsafeRegex "\\p{M}" (Flags.global <> Flags.unicode)

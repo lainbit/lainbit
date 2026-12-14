@@ -10,13 +10,19 @@ import Prelude
 import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.Nullable (Nullable, null, toNullable)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
+import Data.Nullable (Nullable, null)
 import Data.String (Pattern(..), contains, length, split, stripPrefix)
 import Effect (Effect)
+import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
+import Lainbit.Browser (get, set, thing)
+import Lainbit.Dom.Event (Press, isComposing, pressOf, prevent, stop, target)
+import Lainbit.Search (fold)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Select.Panel (focusTrigger, present, showActive)
+import Lainbit.View.Select.Typing (pendingText, remember)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (stopPropagation, targetValue)
@@ -24,6 +30,7 @@ import React.Basic.Events (EventHandler, handler, handler_)
 import React.Basic.Hooks (Component, component, readRefMaybe, useId, useLayoutEffect, useRef, useState, (/\))
 import React.Basic.Hooks as React
 import Web.DOM (Node)
+import Web.HTML.HTMLInputElement as Input
 
 data Align = Start | End
 
@@ -41,17 +48,30 @@ type Props =
   , onChange :: String -> Effect Unit
   }
 
-type Press = { key :: String, command :: Boolean, alt :: Boolean }
+onKeys :: (Press -> Maybe (Effect Unit)) -> EventHandler
+onKeys decide = mkEffectFn1 \synthetic -> do
+  let event = thing synthetic
+  composing <- isComposing event
+  unless composing do
+    press <- pressOf event
+    case decide press of
+      Nothing -> set "isPropagationStopped" (\(_ :: Unit) -> true) event
+      Just effect -> do
+        stop event
+        when (press.key /= "Tab") (prevent event)
+        effect
 
-foreign import present :: { atEnd :: Boolean, close :: Effect Unit } -> Node -> Effect (Effect Unit)
-foreign import focusTrigger :: Node -> Effect Unit
-foreign import showActive :: Node -> Effect Unit
-foreign import onKeysImpl :: (Press -> Nullable (Effect Unit)) -> EventHandler
-foreign import onPoint :: Effect Unit -> EventHandler
-foreign import keepFocus :: EventHandler
-foreign import fold :: String -> String
-foreign import remember :: String -> Effect { text :: String, advances :: Boolean }
-foreign import pendingText :: Effect String
+onPoint :: Effect Unit -> EventHandler
+onPoint effect = mkEffectFn1 \synthetic -> do
+  across <- get "movementX" (thing synthetic)
+  down <- get "movementY" (thing synthetic)
+  when (across /= 0.0 || down /= 0.0) effect
+
+keepFocus :: EventHandler
+keepFocus = mkEffectFn1 \synthetic -> do
+  let event = thing synthetic
+  pressed <- target event
+  when (isNothing (pressed >>= Input.fromElement)) (prevent event)
 
 select :: Props -> JSX
 select = unsafePerformEffect mkSelect
@@ -186,7 +206,7 @@ mkSelect = component "Select" \props -> React.do
     , onClick: handler stopPropagation \_ -> pure unit
     , onFocus: handler stopPropagation \_ -> pure unit
     , onBlur: handler stopPropagation \_ -> pure unit
-    , onKeyDown: onKeysImpl (toNullable <<< if state.isOpen then whenOpen else whenClosed)
+    , onKeyDown: onKeys (if state.isOpen then whenOpen else whenClosed)
     , children:
         [ R.button
             { id: if props.id == "" then unique <> "trigger" else props.id
