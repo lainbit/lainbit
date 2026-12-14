@@ -16,6 +16,7 @@ import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..))
 import Lainbit.Stage as Stage
 import Lainbit.View.Exam.Desk (Desk, strip)
+import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Icon as Icon
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -53,9 +54,9 @@ mkMocks = component "ExamMocks" \desk -> React.do
     examTab exam = R.button
       { key: exam.id
       , type: "button"
-      , className: "exam-chip" <> if exam.id == chosen then " is-active" else ""
+      , className: "exam-chip exam-tab" <> if exam.id == chosen then " is-active" else ""
       , onClick: handler_ (setChosen exam.id *> setDraft Nothing)
-      , children: [ R.text exam.name ]
+      , children: [ logo exam.id, R.text exam.name ]
       }
 
     number label value change = R.input
@@ -156,7 +157,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
                 , if Array.null mocks then empty else climb goal total mocks
                 , goalView
                 , if Array.null mocks then empty else R.ul { className: "mock-list", children: map mockRow (Array.reverse mocks) }
-                , maybe empty (\papers -> R.p_ [ R.a { href: papers.url, target: "_blank", rel: "noreferrer", children: [ R.text papers.label ] } ]) sheet.papers
+                , maybe empty (\papers -> R.p { className: "exam-name", children: [ if Array.length plan.exams > 1 then empty else logo chosen, R.a { href: papers.url, target: "_blank", rel: "noreferrer", children: [ R.text papers.label ] } ] }) sheet.papers
                 ]
             }
         ]

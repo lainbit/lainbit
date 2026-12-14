@@ -12,6 +12,7 @@ import Lainbit.Exam.Clock as Clock
 import Lainbit.Exam.Days (fromIso, spoken)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, andList, counted, faceOf, pending, strip, tick, waitOf)
+import Lainbit.View.Exam.Logo (logo)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -24,6 +25,7 @@ today timer desk = R.div
       [ cover desk (pending desk)
       , strip Today
       , timer
+      , exams
       , notice
       , R.ol { className: "errands", children: Array.mapWithIndex (errand desk) items }
       , R.div { className: "exam-foot", children: [ cards, tomorrow ] }
@@ -31,6 +33,26 @@ today timer desk = R.div
   }
   where
   items = maybe [] _.items desk.plan.today
+
+  exams = R.ul { className: "today-exams", children: map ahead desk.plan.exams }
+
+  ahead exam = R.li
+    { key: exam.id
+    , children:
+        [ R.a
+            { href: href (Exam Setup)
+            , children:
+                [ logo exam.id
+                , R.span_ [ R.strong_ [ R.text exam.name ], R.small_ [ R.text (maybe "Escolher o dia" countdown (exam.date >>= fromIso)) ] ]
+                ]
+            }
+        ]
+    }
+
+  countdown date = case date - desk.day of
+    0 -> "é hoje"
+    1 -> "é amanhã"
+    left -> if left < 0 then "já passou" else "faltam " <> show left <> " dias"
 
   passed = Array.filter (\exam -> maybe false (_ < desk.day) (exam.date >>= fromIso)) desk.plan.exams
 

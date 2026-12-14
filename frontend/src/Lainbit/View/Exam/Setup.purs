@@ -12,6 +12,7 @@ import Lainbit.Exam (Chosen, blank, reshape, roster, wake)
 import Lainbit.Exam.Days (fromIso, fromParts, monthLength, monthNames, parts, toIso, weekdayName)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, hourChoice)
+import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (empty)
 import React.Basic.DOM as R
@@ -39,9 +40,9 @@ mkSetup = component "ExamSetup" \desk -> React.do
     chip one = R.button
       { key: one.id
       , type: "button"
-      , className: "exam-chip" <> if isChosen one.id then " is-active" else ""
+      , className: "exam-chip exam-choice" <> if isChosen one.id then " is-active" else ""
       , onClick: handler_ (choose one)
-      , children: [ R.text one.name ]
+      , children: [ logo one.id, R.text one.name ]
       }
 
     change id edit = desk.revise \now -> now { exams = map (\exam -> if exam.id == id then edit exam else exam) now.exams }
@@ -61,8 +62,14 @@ mkSetup = component "ExamSetup" \desk -> React.do
         R.li
           { key: exam.id
           , children:
-              [ if exam.id == "other" then R.input { type: "text", value: exam.name, title: "Nome da prova", onChange: onEdit \edit -> change "other" _ { name = edit.value } }
-                else R.strong_ [ R.text exam.name ]
+              [ R.div
+                  { className: "exam-name"
+                  , children:
+                      [ logo exam.id
+                      , if exam.id == "other" then R.input { type: "text", value: exam.name, title: "Nome da prova", onChange: onEdit \edit -> change "other" _ { name = edit.value } }
+                        else R.strong_ [ R.text exam.name ]
+                      ]
+                  }
               , case known of
                   Nothing -> R.button { type: "button", onClick: handler_ (set next), children: [ R.text "Escolher o dia" ] }
                   Just now -> R.div
@@ -114,7 +121,7 @@ mkSetup = component "ExamSetup" \desk -> React.do
         , R.div
             { className: "sheet setup tone-green"
             , children:
-                [ R.section_ [ R.h2_ [ R.text "Qual prova?" ], R.div { className: "exam-chips", children: map chip roster } ]
+                [ R.section_ [ R.h2_ [ R.text "Qual prova?" ], R.div { className: "exam-choices", children: map chip roster } ]
                 , R.section_ [ R.h2_ [ R.text "Quando é?" ], R.ul { className: "setup-dates", children: map dateRow plan.exams } ]
                 , R.section_
                     [ R.h2_ [ R.text "Quanto tempo por dia?" ]
