@@ -1,4 +1,4 @@
-module Lainbit.View.Notes (Props, Header, Live, mkNotes) where
+module Lainbit.View.Notes (Props, Header, Live, LiveNote, mkNotes) where
 
 import Prelude
 
@@ -70,7 +70,15 @@ type Header =
   , write :: Effect Unit
   }
 
-type Live = Ref (Object { edit :: (Doc -> Doc) -> Effect Unit, insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit, rename :: String -> Effect Unit, remove :: Effect Unit, settle :: Effect Unit })
+type Live = Ref (Object LiveNote)
+
+type LiveNote =
+  { edit :: (Doc -> Doc) -> Effect Unit
+  , insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit
+  , rename :: String -> Effect Unit
+  , remove :: Effect Unit
+  , settle :: Effect Unit
+  }
 
 data Landing = Stay | At Int Int | OnFirstLine | OnLastLine
 
@@ -219,7 +227,8 @@ mkNotes = do
         Autosave.flush saver
 
     React.useLayoutEffectAlways do
-      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name { edit, insert, rename, remove, settle: Autosave.flush saver })
+      let note = { edit, insert, rename, remove, settle: Autosave.flush saver }
+      for_ loaded \_ -> (readRef live >>= writeRef live <<< Object.insert name note)
       pure (readRef live >>= writeRef live <<< Object.delete name)
 
     useLayoutEffect { caret, moves } do
