@@ -16,7 +16,7 @@ import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), Replacement(..), replaceAll, split, stripPrefix, trim)
 import Data.String.CodeUnits (drop, indexOf, length)
 import Lainbit.Katex (mathHtml)
-import Lainbit.Format (body)
+import Lainbit.Format (Kind(..), body, isItem, kindOf)
 import Lainbit.Moment as Moment
 import Lainbit.Player as Player
 import Lainbit.Rich (Mark(..), Node)
@@ -27,7 +27,7 @@ import Lainbit.Table (Table)
 import Lainbit.Table as Table
 import Lainbit.Types (Block)
 import Lainbit.View.Icon as Icon
-import React.Basic (JSX)
+import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (EventHandler, handler)
@@ -140,15 +140,41 @@ renderOutline :: Array Block -> JSX
 renderOutline blocks = R.div { className: "outline", children: map row blocks }
   where
   row block = R.div
-    { className: "block"
+    { className: "block " <> styleOf (kindOf block.text)
     , style: R.css { "--depth": block.indent }
     , children:
         [ R.span { className: "handle", children: [ R.span { className: "bullet", children: [] } ] }
+        , lead block.text
         , case Table.fromText block.text of
             Just table -> renderTable table
-            Nothing -> R.div { className: "block-text", children: render (body block.text) }
+            Nothing
+              | block.text == "---" -> R.hr {}
+              | otherwise -> R.div { className: "block-text", children: render (body block.text) }
         ]
     }
+
+  lead text = case kindOf text of
+    Bullet -> mark "" [ R.span { className: "list-dot" } ]
+    Number number -> mark " list-number" [ R.text (trim number) ]
+    Toggle -> mark " fold is-open" [ Icon.chevron ]
+    Task -> box false
+    Done -> box true
+    Callout -> R.span { className: "callout-icon", children: [ R.text "💡" ] }
+    Moment _ -> maybe empty moment (Moment.read text)
+    _ -> empty
+
+  mark name children = R.span { className: "list-mark" <> name, children }
+
+  box checked = R.input { type: "checkbox", className: "task", checked, readOnly: true, disabled: true }
+
+  styleOf = case _ of
+    Title -> "is-title"
+    Subtitle -> "is-subtitle"
+    Heading -> "is-heading"
+    Quote -> "is-quote"
+    Callout -> "is-callout"
+    Done -> "is-item is-checked"
+    kind -> if isItem kind then "is-item" else ""
 
 renderTable :: Table -> JSX
 renderTable { head, rows } = R.div
