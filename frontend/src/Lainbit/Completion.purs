@@ -130,14 +130,17 @@ commands today =
   , block "Duplicar" "Ctrl D" "copiar repetir" Icon.copy Duplicate
   , block "Excluir" "" "apagar remover deletar" Icon.trash Erase
   , paint "Sem cor" "tirar padrao" "" Nothing
-  ] <> map (\color -> paint ("Cor " <> color.name) "fundo pintar" color.tone (Just color.name)) Look.colors
+  ] <> map filled Look.colors
+    <> map inked Look.colors
   where
   basic = command "Básico"
   study = command "Para revisar"
   insert = command "Inserir"
   block = command "Este bloco"
+  filled { name, tone } = paint ("Fundo " <> name) "cor pintar" ("is-filled " <> tone) (Just name)
+  inked { name, tone } = paint ("Texto " <> name) "cor pintar letra" tone (Just (Look.inked name))
   paint label words tone color =
-    command "Cor" label "" words (R.span { className: "menu-color " <> tone }) (Paint color)
+    command "Cor" label "" words (R.span { className: "paint-mark " <> tone, children: [ R.text "A" ] }) (Paint color)
   snippet label language = command "Código" label "" "codigo programa" Icon.code (Insert ("```" <> language <> "\n\n```") 4)
   command group label hint words icon action = { group, words, item: { label, hint, icon, group, action } }
 

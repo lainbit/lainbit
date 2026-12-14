@@ -23,6 +23,7 @@ import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
 import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn)
 import Lainbit.Format as Format
+import Lainbit.Numbered as Numbered
 import Lainbit.History as History
 import Lainbit.Look as Look
 import Lainbit.Markup as Markup
@@ -36,7 +37,7 @@ import Lainbit.Route (todayIso)
 import Lainbit.Stage as Stage
 import Lainbit.Table as Table
 import Lainbit.Types (Backlink)
-import Lainbit.View.BlockMenu (blockMenu)
+import Lainbit.View.BlockMenu (mkBlockMenu)
 import Lainbit.View.Bubble (mkBubble)
 import Lainbit.View.Finish (listFinish)
 import Lainbit.View.Icon as Icon
@@ -92,6 +93,7 @@ mkNotes :: Component Props
 mkNotes = do
   codeEditor <- Code.mkCodeEditor
   bubble <- mkBubble
+  blockMenu <- mkBlockMenu
   tableEditor <- mkTable
   today <- todayIso
   component "Notes" \{ name, pages, onError, onSaved, onRenamed, onRemoved, onNewPage, live, tools, eager, tone, header, footer } -> React.do
@@ -280,6 +282,7 @@ mkNotes = do
       if opened == Nothing then pure (pure unit)
       else do
         focusAt "block-menu" 0
+        focusAt "block-search" 0
         liftIntoView "block-menu"
         onEscape (setOpened Nothing)
 
@@ -600,6 +603,11 @@ mkNotes = do
               ]
           }
 
+      sizeOf row =
+        { words: wordsIn (Outline.single row.id)
+        , letters: String.length (Rich.shown (Format.body row.text))
+        }
+
       wordsIn chosen = Array.length do
         row <- Outline.spanRows chosen doc
         word <- split (Pattern " ") (Rich.shown (Format.body row.text))
@@ -649,12 +657,17 @@ mkNotes = do
       lead row = case Format.kindOf row.text of
         Format.Task -> checkbox row false
         Format.Done -> checkbox row true
-        Format.Bullet -> R.span { className: "list-mark", children: [ R.span { className: "list-dot" } ] }
-        Format.Number number -> R.span { className: "list-mark list-number", children: [ R.text (trim number) ] }
+        Format.Bullet -> R.span { className: "list-mark", children: [ R.span { className: dotOf (nesting row doc) } ] }
+        Format.Number number -> R.span { className: "list-mark list-number", children: [ R.text (Numbered.shownAt (nesting row doc) (trim number)) ] }
         Format.Toggle -> folder row
         Format.Callout -> R.span { className: "callout-icon", children: [ R.text "💡" ] }
         Format.Moment _ -> maybe empty Markup.moment (Moment.read row.text)
         _ -> empty
+
+      dotOf depth = case depth `mod` 3 of
+        1 -> "list-dot is-hollow"
+        2 -> "list-dot is-square"
+        _ -> "list-dot"
 
       folder row = R.button
         { className: if isOpen row then "list-mark fold is-open" else "list-mark fold"
@@ -679,7 +692,7 @@ mkNotes = do
             Format.Done -> "is-checked"
             _ -> ""
         , if isFocused row then "is-focused" else ""
-        , maybe "" (\color -> "is-colored " <> Look.toneOf color) row.color
+        , maybe "" (\color -> Look.paintOf color) row.color
         , if Array.elem row.id chosenIds || opened == Just row.id then "is-selected" else ""
         , if map _.first dragged == Just row.id then "is-dragged" else ""
         , case drop of
@@ -720,6 +733,7 @@ mkNotes = do
       menuFor row = blockMenu
         { kind: if isWidget row then Nothing else Just (Format.kindOf row.text)
         , color: row.color
+        , size: sizeOf row
         , onKind: closing \kind -> turn kind (Outline.spanRows (spanOf row.id) doc # Array.filter (\other -> other.id == row.id || Array.elem row.id chosenIds))
         , onColor: closing (recolor (spanOf row.id))
         , onUp: closing (\_ -> change (Outline.moveSpan (-1) (spanOf row.id) doc)) unit
@@ -855,7 +869,7 @@ mkNotes = do
                     Format.Quote -> "Citação"
                     Format.Toggle -> "Abre e fecha"
                     Format.Callout -> "Escreva uma dica ou um aviso"
-                    _ -> "Escreva, ou digite / para ver tudo"
+                    _ -> "Escreva, ou aperte / para ver os comandos"
                 , onChange: onEdit (edited row)
                 , onKeyDown: keyHandler \press -> onKey row press
                 , onFocus: handler_ (setCaret \c -> if map _.id c == Just row.id then c else Just { id: row.id, offset: 0 })
@@ -1085,6 +1099,15 @@ caretIn row press = { id: row.id, offset: prefixLength row.text + press.start }
 
 isWidget :: Row -> Boolean
 isWidget row = isJust (Code.fromText row.text) || isJust (Table.fromText row.text)
+
+nesting :: Row -> Doc -> Int
+nesting row doc
+  | row.indent == 0 = 0
+  | otherwise = Array.length (Array.filter isAlike parents)
+      where
+      above = Outline.ancestors row.id doc
+      parents = Array.filter (\other -> Array.elem other.id above) doc.rows
+      isAlike other = Format.isSameKind (Format.kindOf other.text) (Format.kindOf row.text)
 
 counted :: Int -> String -> String -> String
 counted total one many = show total <> " " <> if total == 1 then one else many

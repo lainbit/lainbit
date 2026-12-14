@@ -4,6 +4,7 @@
   --accent: #ffd04f;
   --tone: var(--accent);
   --highlight: #ffd04f;
+  --select: #4f9cf0;
   --step: 28px;
   --radius: 32px;
   --gap: 16px;
@@ -307,6 +308,10 @@
 }
 
 [data-bullets="nenhum"] .handle:not(.has-children) {
+  display: none;
+}
+
+[data-bullets="nenhum"] .outline > .block::before {
   display: none;
 }
 
