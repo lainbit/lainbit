@@ -237,7 +237,13 @@ export const keepInView = (id) => () => {
 
 export const liftIntoView = (id) => () => {
   const element = document.getElementById(id);
-  element?.classList.toggle("is-above", element.getBoundingClientRect().bottom > window.innerHeight - 12);
+  if (element === null) return;
+  element.classList.remove("is-above");
+  element.style.marginBlock = "";
+  if (element.getBoundingClientRect().bottom <= window.innerHeight - 12) return;
+  element.classList.add("is-above");
+  const { top } = element.getBoundingClientRect();
+  if (top < 12) element.style.marginBottom = `${top - 12}px`;
 };
 
 export const focusTitle = (id) => () => {

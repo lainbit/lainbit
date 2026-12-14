@@ -269,27 +269,6 @@
   max-height: 60vh;
   overflow-y: auto;
 
-  & .swatches {
-    display: grid;
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    justify-items: center;
-
-    @media (max-width: 760px) {
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 8px;
-    }
-  }
-
-  & .swatch {
-    width: min(26px, 100%);
-    height: auto;
-    aspect-ratio: 1;
-
-    @media (max-width: 760px) {
-      width: 36px;
-    }
-  }
-
   & input {
     min-width: 0;
     padding: 10px 14px;

@@ -10,15 +10,17 @@
     bottom: 4px;
   }
 
-  & .swatches {
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    gap: 4px;
-    padding: 4px;
+  & .paints {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 0;
   }
 
-  & .swatch {
-    flex: none;
+  & .paint {
+    height: 34px;
+    border-radius: min(11px, var(--radius));
+  }
+
+  & .paint-bear {
     width: 22px;
     height: 22px;
   }
