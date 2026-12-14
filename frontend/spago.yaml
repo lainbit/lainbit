@@ -20,6 +20,7 @@ package:
     - nullable
     - numbers
     - ordered-collections
+    - partial
     - prelude
     - react-basic
     - react-basic-dom
