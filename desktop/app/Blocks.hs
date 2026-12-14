@@ -12,7 +12,19 @@ import Lainbit.Editor (Line (..), Msg (Select), Screen (..))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Notes (PageName)
 import Lainbit.Outline (Block)
-import NanoUI (Color, Composition, NanoUI, columnWith, fitH, fixedW, gap, padAll, padLeft, uiMousePos, withKey)
+import NanoUI
+  ( Color
+  , Composition
+  , NanoUI
+  , columnWith
+  , fitH
+  , fixedW
+  , gap
+  , padAll
+  , padLeft
+  , uiMousePos
+  , withKey
+  )
 import NanoUI.Monad (liftIO, requestFrame)
 import Room (gutter)
 import Route (Route (Open))

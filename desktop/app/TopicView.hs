@@ -14,7 +14,14 @@ import Icon qualified
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Preferences (Preferences (..))
 import Lainbit.Progress (Mark (..), TopicProgress)
-import Lainbit.Roadmap (Lesson (..), Resource (..), Status (..), Topic (..), courseName, trackCourse)
+import Lainbit.Roadmap
+  ( Lesson (..)
+  , Resource (..)
+  , Status (..)
+  , Topic (..)
+  , courseName
+  , trackCourse
+  )
 import Lainbit.Study qualified as Study
 import Look (Look (..), Shades (..), Tone (..))
 import Look qualified
@@ -52,7 +59,20 @@ import NanoUI
   )
 import NanoUI.Backend.Sdl (openUrl)
 import NanoUI.Monad (liftIO)
-import Parts (Skin (..), bare, button, contained, covering, heightOf, iconButton, linkText, paragraph, place, quiet, roundedOff)
+import Parts
+  ( Skin (..)
+  , bare
+  , button
+  , contained
+  , covering
+  , heightOf
+  , iconButton
+  , linkText
+  , paragraph
+  , place
+  , quiet
+  , roundedOff
+  )
 import Prose (Ink (..))
 import Prose qualified
 import Room (Room (..))
@@ -67,12 +87,20 @@ topicView app state room shades topic = do
       note = Prose.face 18 WeightNormal banner.front
   titleHeight <- heightOf wide title topic.title
   noteHeight <- heightOf wide note topic.summary
-  _ <- cover app room shades banner {above = 116} (titleHeight + noteHeight + 68) (const (pure ())) trailCrumb $ do
-    paragraph wide title topic.title
-    space 10
-    paragraph wide note topic.summary
-    space 18
-    rowWith (gap 8 . tight) actions
+  _ <- cover
+    app
+    room
+    shades
+    banner {above = 116}
+    (titleHeight + noteHeight + 68)
+    (const (pure ()))
+    trailCrumb
+    $ do
+      paragraph wide title topic.title
+      space 10
+      paragraph wide note topic.summary
+      space 18
+      rowWith (gap 8 . tight) actions
   space 22
   columnWith (padLeft room.margin . fixedW (room.margin + room.column) . fitH . bare) $ do
     heading room.column "Objetivos"
@@ -137,10 +165,14 @@ topicView app state room shades topic = do
       pressed <- layersWith (fixedWH width 62 . bare) $ do
         resp <- canvasConfigured (pressable width 62) $ \(Rect x y _ _) -> do
           context <- drawContext
-          drawRoundedRect (Rect x (y + 8) 46 46) 16 (if isChosen then tone.color else lerpColor shades.background tone.color 0.24)
+          drawRoundedRect
+            (Rect x (y + 8) 46 46)
+            16
+            (if isChosen then tone.color else lerpColor shades.background tone.color 0.24)
           drawTextWith name.font (V2 (x + 62) (y + 21)) AlignStart AlignMiddle title name.color
           drawTextWith note.font (V2 (x + 62) (y + 43)) AlignStart AlignMiddle detail note.color
-          when (cdcHovered context) $ drawStrokeAA (V2 (x + 62) (y + 31.5)) (V2 (x + 62 + underline) (y + 31.5)) 1.5 name.color
+          when (cdcHovered context) $
+            drawStrokeAA (V2 (x + 62) (y + 31.5)) (V2 (x + 62 + underline) (y + 31.5)) 1.5 name.color
         icon (place 13 21 20 20 . pointer PointerPass) (if isChosen then Look.ink else tone.color) Icon.play
         pure resp
       when (respClicked pressed) (browse lesson.url)
@@ -150,7 +182,9 @@ topicView app state room shades topic = do
           iconButton 38 (quiet (if isChosen then tone.color else Look.muted) shades.raised) Icon.heart $
             (if isChosen then "Não preferir mais " else "Preferir ") <> lesson.teacher <> " nesta matéria"
         when (respClicked heart) $
-          App.act app (\session -> Session.prefer session track (if isChosen then Nothing else Just lesson.teacher))
+          App.act
+            app
+            (\session -> Session.prefer session track (if isChosen then Nothing else Just lesson.teacher))
 
     neighbours :: Text -> [Topic] -> NanoUI ()
     neighbours title related = unless (null related) . withKey title $ do
@@ -171,8 +205,12 @@ topicView app state room shades topic = do
           contained (Rect (x + 6) (y + 6) 72 60) art
           roundedOff tile 18 shades.background
           drawTextWith name.font (V2 (x + 100) (y + 34)) AlignStart AlignMiddle other.title name.color
-          when (cdcHovered context) $ drawStrokeAA (V2 (x + 100) (y + 47)) (V2 (x + 100 + width) (y + 47)) 1.5 name.color
+          when (cdcHovered context) $
+            drawStrokeAA (V2 (x + 100) (y + 47)) (V2 (x + 100 + width) (y + 47)) 1.5 name.color
         when (respClicked pressed) (App.visit app (Subject other.slug))
 
     pressable width height =
-      defaultCanvasConfig {canvasLayout = fixedWH width height, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}
+      defaultCanvasConfig
+        { canvasLayout = fixedWH width height
+        , canvasCursor = Just (\_ _ _ -> UiCursorPointer)
+        }

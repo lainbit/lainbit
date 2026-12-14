@@ -56,9 +56,16 @@ topBar app state room shades = do
     brand = do
       face <- Gallery.picture app.gallery (Gallery.artFile "face")
       layersWith (place 10 10 (if room.width < 700 then 52 else 206) 54) $ do
-        when (room.side == 0) $ () <$ canvas (fixedWH (if room.width < 700 then 52 else 206) 54) (\area -> drawRoundedRect area 20 shades.panel)
+        when (room.side == 0) $
+          ()
+            <$ canvas
+              (fixedWH (if room.width < 700 then 52 else 206) 54)
+              (\area -> drawRoundedRect area 20 shades.panel)
         rowWith (pinAt 8 8 . gap 8 . tight) $ do
-          let title = if state.preferences.sidebarHidden then "Mostrar páginas (Ctrl+\\)" else "Esconder páginas (Ctrl+\\)"
+          let title =
+                if state.preferences.sidebarHidden
+                  then "Mostrar páginas (Ctrl+\\)"
+                  else "Esconder páginas (Ctrl+\\)"
           toggle <- iconButton 38 (quiet Look.muted shades.raised) Icon.panel title
           when (respClicked toggle) (App.act app Session.toggleSidebar)
           when (room.width >= 700) $ do
@@ -81,10 +88,22 @@ topBar app state room shades = do
               context <- drawContext
               let ink = tabInk (isActive || cdcHovered context)
               drawRoundedRect area 15 (if isActive then shades.raised else colorTransparent)
-              drawTextWith ink.font (V2 (x + (w - badgeSpace badge) / 2) (y + h / 2)) AlignCenter AlignMiddle label ink.color
+              drawTextWith
+                ink.font
+                (V2 (x + (w - badgeSpace badge) / 2) (y + h / 2))
+                AlignCenter
+                AlignMiddle
+                label
+                ink.color
               when (badge > 0) $ do
                 drawRoundedRect (Rect (x + w - 38) (y + 10) 26 20) 10 Look.accent
-                drawTextWith (Prose.face 13 WeightBold Look.ink).font (V2 (x + w - 25) (y + 20)) AlignCenter AlignMiddle (T.pack (show badge)) Look.ink
+                drawTextWith
+                  (Prose.face 13 WeightBold Look.ink).font
+                  (V2 (x + w - 25) (y + 20))
+                  AlignCenter
+                  AlignMiddle
+                  (T.pack (show badge))
+                  Look.ink
             when (respClicked pressed) (App.visit app destination)
 
     entries :: [(Text, Bool, Route, Int)]
@@ -116,4 +135,7 @@ badgeSpace count = if count > 0 then 30 else 0
 
 pressable :: Float -> Float -> CanvasConfig
 pressable width height =
-  defaultCanvasConfig {canvasLayout = fixedWH width height . bare, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}
+  defaultCanvasConfig
+    { canvasLayout = fixedWH width height . bare
+    , canvasCursor = Just (\_ _ _ -> UiCursorPointer)
+    }

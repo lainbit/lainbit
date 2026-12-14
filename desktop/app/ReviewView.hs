@@ -43,7 +43,19 @@ import NanoUI
   , withClip
   , withKey
   )
-import Parts (Skin (..), bare, buttonWide, contained, filled, heightOf, linkText, paragraph, place, proseRows, roundedOff)
+import Parts
+  ( Skin (..)
+  , bare
+  , buttonWide
+  , contained
+  , filled
+  , heightOf
+  , linkText
+  , paragraph
+  , place
+  , proseRows
+  , roundedOff
+  )
 import Prose qualified
 import Room (Room (..))
 import Route (Route (..))
@@ -85,7 +97,10 @@ front app room shades look hasMore card = do
   let lettering = Prose.lineHeight ink * fromIntegral (length rows)
       height = max 420 (246 + 34 + lettering + 36)
   linked <- slab app room shades look hasMore height $ do
-    clicked <- layersWith (place 44 (height - 36 - lettering - 34) inner 26) (linkText (Prose.face 17 WeightSemiBold Look.paper) (titleOf card.page))
+    clicked <-
+      layersWith
+        (place 44 (height - 36 - lettering - 34) inner 26)
+        (linkText (Prose.face 17 WeightSemiBold Look.paper) (titleOf card.page))
     when clicked (App.visit app (Open card.page))
     layersWith (place 44 (height - 36 - lettering) inner lettering) (proseRows inner ink rows)
   for_ linked (App.visit app . Open)
@@ -100,10 +115,17 @@ slab app room shades look hasMore height body = layersWith (fixedWH room.column 
   _ <- canvas (fixedWH room.column (height + spare)) $ \(Rect x y w _) -> do
     let top = Rect x y w 250
         ground = look.tone.ground
-    when hasMore $ drawRoundedRect (Rect (x + 24) (y + height - 64) (w - 48) 80) 36 (lerpColor shades.background ground 0.6)
+    when hasMore $
+      drawRoundedRect
+        (Rect (x + 24) (y + height - 64) (w - 48) 80)
+        36
+        (lerpColor shades.background ground 0.6)
     drawRoundedRect (Rect x y w height) 36 ground
     withClip top $ for_ land $ \picture ->
-      drawImage (Rect (x + w - 44 + 800 - picture.width) (y + 250 - picture.height) picture.width picture.height) picture.image colorWhite
+      drawImage
+        (Rect (x + w - 44 + 800 - picture.width) (y + 250 - picture.height) picture.width picture.height)
+        picture.image
+        colorWhite
     drawLinearGradientV (Rect x (y + 180) w 71) (withAlpha ground 0) ground
     drawRect (Rect x (y + 250) w (min 40 (height - 290))) ground
     contained (Rect (x + w - 284) (y + 28) 240 200) art
@@ -120,7 +142,8 @@ back app room shades look card = do
     outline app room.column look.tone.color card.back
     space 28
     rowWith (gap 8 . tight) . forM_ grades $ \(grade, label, key, color) -> withKey label $ do
-      pressed <- buttonWide ((room.column - 24) / 4) (wideSkin (colorHex color)) Nothing (label <> "  " <> key)
+      pressed <-
+        buttonWide ((room.column - 24) / 4) (wideSkin (colorHex color)) Nothing (label <> "  " <> key)
       when (respClicked pressed) (App.act app (`Session.answer` grade))
   where
     grades =
@@ -148,4 +171,5 @@ finished app state room shades = do
     heading = if isIdle then "Nada para revisar hoje" else "Revisão de hoje concluída"
     title = Prose.face 40 WeightBold Look.paper
     note = Prose.face 18 WeightNormal Look.paper
-    advice = "Para criar um cartão, escreva uma pergunta com #card em qualquer nota e coloque a resposta nos blocos filhos."
+    advice =
+      "Para criar um cartão, escreva uma pergunta com #card em qualquer nota e coloque a resposta nos blocos filhos."

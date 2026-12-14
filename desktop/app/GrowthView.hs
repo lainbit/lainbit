@@ -43,10 +43,17 @@ import Session (State (..))
 growthView :: App -> State -> Room -> Shades -> NanoUI ()
 growthView app state room shades = do
   _ <- cover app room shades banner 94 (const (pure ())) (pure ()) $ do
-    paragraph room.column (Prose.face 52 WeightExtraBold banner.front) (counted streak "dia seguido" "dias seguidos")
+    paragraph
+      room.column
+      (Prose.face 52 WeightExtraBold banner.front)
+      (counted streak "dia seguido" "dias seguidos")
     space 10
     paragraph (room.column - 100) (Prose.face 18 WeightNormal banner.front) $
-      "Nível " <> number level <> ". Faltam " <> number (Progress.levelStart (level + 1) - points) <> " XP para o próximo."
+      "Nível "
+        <> number level
+        <> ". Faltam "
+        <> number (Progress.levelStart (level + 1) - points)
+        <> " XP para o próximo."
   space 22
   columnWith (padLeft room.margin . fixedW (room.margin + room.column) . fitH . bare) $ do
     heatmap state room.column shades
@@ -63,8 +70,10 @@ heatmap state width shades = do
     forM_ (zip [0 ..] days) $ \(index, day) -> do
       let (week, weekday) = index `divMod` (7 :: Int)
           level = fromIntegral (Study.heat (Study.activityOn state.progress day)) * 0.25
-      drawRoundedRect (Rect (x + fromIntegral week * step) (y + fromIntegral weekday * step) each each) (each * 0.3) $
-        lerpColor shades.raised (Look.tone "laranja").color level
+      drawRoundedRect
+        (Rect (x + fromIntegral week * step) (y + fromIntegral weekday * step) each each)
+        (each * 0.3)
+        $ lerpColor shades.raised (Look.tone "laranja").color level
   over <- isOver resp
   V2 mouseX mouseY <- uiMousePos
   let Rect x y _ _ = respRect resp
@@ -96,8 +105,10 @@ courseTracks state width shades course = do
       resp <- canvas (fixedWH width 42) $ \(Rect x y _ h) -> do
         drawTextWith ink.font (V2 x (y + h / 2)) AlignStart AlignMiddle (trackName tally.track) ink.color
         forM_ [0 .. tally.total - 1] $ \index ->
-          drawRoundedRect (Rect (x + 216 + (each + between) * fromIntegral index) (y + h / 2 - 8) each 16) (min 8 (each / 2)) $
-            if index < tally.learned then look.tone.color else shades.raised
+          drawRoundedRect
+            (Rect (x + 216 + (each + between) * fromIntegral index) (y + h / 2 - 8) each 16)
+            (min 8 (each / 2))
+            $ if index < tally.learned then look.tone.color else shades.raised
       tooltip resp (number tally.learned <> " de " <> number tally.total)
 
 counted :: Int -> Text -> Text -> Text

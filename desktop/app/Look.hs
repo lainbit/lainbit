@@ -85,7 +85,8 @@ danger = colorHex 0xff8468
 blue, yellow, purple, coral, green, orange, pink, lime, sand :: Tone
 blue = Tone "blue" (colorHex 0x8cc8ff) (colorHex 0x95cdf8) ink (colorHex 0x234a88) (colorHex 0x1d4a8c)
 yellow = Tone "yellow" accent (colorHex 0xffd479) ink (colorHex 0x8a4a22) (colorHex 0x8a4a1c)
-purple = Tone "purple" (colorHex 0xbba4ff) (colorHex 0x2a2262) paper (colorHex 0x2b2463) (colorHex 0x33298a)
+purple =
+  Tone "purple" (colorHex 0xbba4ff) (colorHex 0x2a2262) paper (colorHex 0x2b2463) (colorHex 0x33298a)
 coral = Tone "coral" danger (colorHex 0xffa78b) ink (colorHex 0x6e2a5a) (colorHex 0x86264f)
 green = Tone "green" (colorHex 0x84dfb8) (colorHex 0x92dcbd) ink (colorHex 0x185248) (colorHex 0x0f6152)
 orange = Tone "orange" (colorHex 0xffa653) (colorHex 0xffb771) ink (colorHex 0x7a2d3a) (colorHex 0x8c3426)
@@ -184,7 +185,14 @@ trackLook track = Look chosen (Just (T.pack (show track)))
 
 skyLook :: Sky -> SkyLook
 skyLook = \case
-  Morning -> SkyLook "morning" "morning" (colorHex 0xcbe7f4) (colorHex 0x2b2233) (colorHex 0xf58bab) (colorHex 0x14566a)
+  Morning ->
+    SkyLook
+      "morning"
+      "morning"
+      (colorHex 0xcbe7f4)
+      (colorHex 0x2b2233)
+      (colorHex 0xf58bab)
+      (colorHex 0x14566a)
   Evening -> SkyLook "evening" "evening" (colorHex 0x55306f) paper (colorHex 0xffd3c0) (colorHex 0x6a2a72)
   Night -> nightly "night"
   Late -> nightly "late"

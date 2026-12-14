@@ -146,7 +146,11 @@ moodOf state = case state.route of
   Today -> (Look.skyLook (skyAt state.hour)).mood
   Library -> (Look.tone "roxo").mood
   Trail _ -> (Look.tone "verde").mood
-  Subject slug -> maybe (Look.tone "roxo").mood (\topic -> (Look.trackLook topic.track).tone.mood) (Study.topicAt slug)
+  Subject slug ->
+    maybe
+      (Look.tone "roxo").mood
+      (\topic -> (Look.trackLook topic.track).tone.mood)
+      (Study.topicAt slug)
   Review -> (reviewLook state).tone.mood
   Growth -> (Look.tone "laranja").mood
   Open name -> (pageLook state name).tone.mood
@@ -210,7 +214,9 @@ errorBar app room problem = layersWith (place (room.width - width - 20) (room.he
   _ <- canvas (fixedWH width 56) $ \area@(Rect x y _ h) -> do
     drawRoundedRect area 18 Look.danger
     drawTextWith ink.font (V2 (x + 20) (y + h / 2)) AlignStart AlignMiddle shown ink.color
-  pressed <- layersWith (place (width - 92) 9 80 38) $ button (filled Look.ink Look.deep Look.paper) {radius = 12, tall = 38, edge = 14} Nothing "Fechar"
+  pressed <-
+    layersWith (place (width - 92) 9 80 38) $
+      button (filled Look.ink Look.deep Look.paper) {radius = 12, tall = 38, edge = 14} Nothing "Fechar"
   when (respClicked pressed) (App.act app Session.dismiss)
   where
     width = min 560 (room.width - 40)

@@ -7,10 +7,10 @@ import Data.Map.Strict qualified as Map
 
 import Lainbit.Roadmap (Lesson (..), Slug)
 
-lessonsOf :: Slug -> [ Lesson]
+lessonsOf :: Slug -> [Lesson]
 lessonsOf slug = Map.findWithDefault [] slug lessons
 
-lessons :: Map Slug [ Lesson]
+lessons :: Map Slug [Lesson]
 lessons =
   Map.fromList
     [ ( "redacao-dissertacao"

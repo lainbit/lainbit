@@ -28,16 +28,16 @@ import Look qualified
 import NanoUI
   ( AlignX (AlignCenter)
   , AlignY (AlignMiddle)
+  , CanvasConfig (..)
   , Composition
   , FontWeight (..)
   , NanoUI
   , PointerMode (PointerPass)
   , Rect (Rect)
+  , UiCursorKind (UiCursorText)
   , V2 (V2)
   , canvas
   , canvasConfigured
-  , CanvasConfig (..)
-  , UiCursorKind (UiCursorText)
   , colorHex
   , colorTransparent
   , columnWith
@@ -59,7 +59,24 @@ import NanoUI
   , withKey
   )
 import NanoUI.Monad (liftIO)
-import Parts (Outcome (..), Skin (..), bare, bear, button, buttonWide, field, filled, heightOf, iconButton, isOver, linkText, paragraph, place, prose, quiet)
+import Parts
+  ( Outcome (..)
+  , Skin (..)
+  , bare
+  , bear
+  , button
+  , buttonWide
+  , field
+  , filled
+  , heightOf
+  , iconButton
+  , isOver
+  , linkText
+  , paragraph
+  , place
+  , prose
+  , quiet
+  )
 import Prose (Ink (..))
 import Prose qualified
 import Room (Room (..))
@@ -67,7 +84,8 @@ import Route (Route (..))
 import Session (State (..))
 import Session qualified
 
-pageView :: App -> State -> Room -> Shades -> Look -> Properties -> Maybe Composition -> PageName -> NanoUI ()
+pageView
+  :: App -> State -> Room -> Shades -> Look -> Properties -> Maybe Composition -> PageName -> NanoUI ()
 pageView app state room shades look properties preedit name = do
   pageCover app state room shades look properties name
   space 22
@@ -86,7 +104,12 @@ pageView app state room shades look properties preedit name = do
       forM_ (zip [0 :: Int ..] state.citations) $ \(index, citation) -> withKey index $ do
         clicked <- linkText (Prose.face 18 WeightSemiBold look.tone.color) (titleOf citation.page)
         when clicked (App.visit app (Open citation.page))
-        linked <- prose room.column look.tone.color (Prose.face 17 WeightNormal Look.muted) (tokenize (Format.body citation.text))
+        linked <-
+          prose
+            room.column
+            look.tone.color
+            (Prose.face 17 WeightNormal Look.muted)
+            (tokenize (Format.body citation.text))
         for_ linked (App.visit app . Open)
         space 14
   where
@@ -103,10 +126,21 @@ pageCover app state room shades look properties name = do
   _ <- cover app room shades banner {above = 116} tall (const (pure ())) (over dialog) $ do
     for_ emoji $ \drawing ->
       canvas (fixedWH 60 58) $ \(Rect x y _ _) ->
-        drawTextWith (Prose.face 46 WeightNormal banner.front).font (V2 (x + 26) (y + 26)) AlignCenter AlignMiddle drawing banner.front
+        drawTextWith
+          (Prose.face 46 WeightNormal banner.front).font
+          (V2 (x + 26) (y + 26))
+          AlignCenter
+          AlignMiddle
+          drawing
+          banner.front
     if isNaming
       then do
-        outcome <- field app colorTransparent "Sem título" (fixedWH (room.column - 60) 64 . fontSize 50 . fontExtraBold . fontColor banner.front)
+        outcome <-
+          field
+            app
+            colorTransparent
+            "Sem título"
+            (fixedWH (room.column - 60) 64 . fontSize 50 . fontExtraBold . fontColor banner.front)
         when (outcome /= Typing) (App.settle app)
       else titleText shown
     for_ topic $ \found -> do
@@ -128,9 +162,16 @@ pageCover app state room shades look properties name = do
       hovered <- isOver area
       when (hovered && dialog == Closed || isPersonalizing dialog) $
         rowWith (place (room.width - 222) 76 208 38 . gap 6 . tight) $ do
-          pin <- iconButton 40 tool {ink = if isPinned then Look.accent else Look.paper} Icon.pin (if isPinned then "Desafixar" else "Fixar na lateral")
+          pin <-
+            iconButton
+              40
+              tool {ink = if isPinned then Look.accent else Look.paper}
+              Icon.pin
+              (if isPinned then "Desafixar" else "Fixar na lateral")
           when (respClicked pin) $
-            App.act app (\session -> Session.setProperty session name "fixada" (if isPinned then Nothing else Just "sim"))
+            App.act
+              app
+              (\session -> Session.setProperty session name "fixada" (if isPinned then Nothing else Just "sim"))
           change <- button tool (Just Icon.sliders) "Personalizar"
           when (respClicked change) (App.present app (Personalize False) "")
 
@@ -138,7 +179,9 @@ pageCover app state room shades look properties name = do
 
     path
       | isJournal name = [("Diário", Today)]
-      | otherwise = ("Páginas", Library) : [(titleOf page.name, Open page.name) | page <- Tree.ancestors state.infos name]
+      | otherwise =
+          ("Páginas", Library)
+            : [(titleOf page.name, Open page.name) | page <- Tree.ancestors state.infos name]
 
     isPersonalizing = \case
       Personalize _ -> True
@@ -148,9 +191,19 @@ pageCover app state room shades look properties name = do
     titleText shown
       | isFree = layersWith (bare . fixedW (room.column - 100) . fitH) $ do
           tallness <- heightOf (room.column - 100) ink shown
-          resp <- canvasConfigured defaultCanvasConfig {canvasLayout = fixedWH (room.column - 100) tallness, canvasCursor = Just (\_ _ _ -> UiCursorText)} (const (pure ()))
-          columnWith (place 0 0 (room.column - 100) tallness . pointer PointerPass) (paragraph (room.column - 100) ink shown)
-          when (respClicked resp) (App.present app (RenameTitle name) (if Tree.isUntitled name then "" else name))
+          resp <-
+            canvasConfigured
+              defaultCanvasConfig
+                { canvasLayout = fixedWH (room.column - 100) tallness
+                , canvasCursor = Just (\_ _ _ -> UiCursorText)
+                }
+              (const (pure ()))
+          columnWith
+            (place 0 0 (room.column - 100) tallness . pointer PointerPass)
+            (paragraph (room.column - 100) ink shown)
+          when
+            (respClicked resp)
+            (App.present app (RenameTitle name) (if Tree.isUntitled name then "" else name))
       | otherwise = paragraph (room.column - 100) ink shown
 
     doneCount :: Topic -> Text
@@ -164,11 +217,27 @@ subpages app state room shades name = do
     let found = Look.lookOf (Study.topicNamed page.name) page.name page.properties
         width = min room.column 420
     pressed <- layersWith (fixedWH width 40 . bare) $ do
-      resp <- buttonWide width (quiet Look.text shades.panel) {edge = 37, size = 18, tall = 40, radius = 9} Nothing (titleOf page.name)
+      resp <-
+        buttonWide
+          width
+          (quiet Look.text shades.panel) {edge = 37, size = 18, tall = 40, radius = 9}
+          Nothing
+          (titleOf page.name)
       _ <- canvas (place 4 0 28 40 . pointer PointerPass) $ \(Rect x y _ h) -> case Map.lookup "icone" page.properties of
-        Just emoji -> drawTextWith (Prose.face 17 WeightNormal Look.text).font (V2 (x + 13) (y + h / 2)) AlignCenter AlignMiddle emoji Look.text
+        Just emoji ->
+          drawTextWith
+            (Prose.face 17 WeightNormal Look.text).font
+            (V2 (x + 13) (y + h / 2))
+            AlignCenter
+            AlignMiddle
+            emoji
+            Look.text
         Nothing -> bear (V2 (x + 13) (y + h / 2)) 21 found.tone.color
       pure resp
     when (respClicked pressed) (App.visit app (Open page.name))
-  create <- button (quiet Look.muted shades.panel) {edge = 6, size = 16, radius = 9, weight = WeightMedium} (Just Icon.plus) "Página aqui dentro"
+  create <-
+    button
+      (quiet Look.muted shades.panel) {edge = 6, size = 16, radius = 9, weight = WeightMedium}
+      (Just Icon.plus)
+      "Página aqui dentro"
   when (respClicked create) (App.newPage app (Just name))

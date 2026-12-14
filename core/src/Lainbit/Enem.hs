@@ -5,7 +5,8 @@ module Lainbit.Enem
 import Lainbit.Roadmap (Resource (..), Topic (..), Track (..))
 
 enem :: [Topic]
-enem = concat [writing, portuguese, schoolMath, physics, chemistry, biology, history, geography, society]
+enem =
+  concat [writing, portuguese, schoolMath, physics, chemistry, biology, history, geography, society]
 
 writing :: [Topic]
 writing =
@@ -22,7 +23,9 @@ writing =
           ]
       , resources =
           [ Resource "Dissertação (Brasil Escola)" "https://brasilescola.uol.com.br/redacao/dissertacao.htm"
-          , Resource "Provas e gabaritos (Inep)" "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+          , Resource
+              "Provas e gabaritos (Inep)"
+              "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
           ]
       , project = "Pegue um tema de prova antiga e escreva só a introdução, em três versões."
       }
@@ -51,7 +54,11 @@ writing =
           , "Citar uma lei, um livro e um fato histórico para o mesmo tema"
           , "Evitar citações prontas que servem para qualquer tema"
           ]
-      , resources = [Resource "Repertório sociocultural (Brasil Escola)" "https://brasilescola.uol.com.br/redacao/repertorio-sociocultural.htm"]
+      , resources =
+          [ Resource
+              "Repertório sociocultural (Brasil Escola)"
+              "https://brasilescola.uol.com.br/redacao/repertorio-sociocultural.htm"
+          ]
       , project = "Monte um cartão para cada repertório que você já domina e revise toda semana."
       }
   , Topic
@@ -79,7 +86,11 @@ writing =
           , "Fechar uma redação de até 30 linhas em uma hora"
           , "Corrigir o próprio texto pelas cinco competências"
           ]
-      , resources = [Resource "Provas e gabaritos (Inep)" "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"]
+      , resources =
+          [ Resource
+              "Provas e gabaritos (Inep)"
+              "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+          ]
       , project = "Escreva uma redação por semana durante um mês e compare a primeira com a última."
       }
   ]
@@ -99,7 +110,9 @@ portuguese =
           ]
       , resources =
           [ Resource "Gramática e texto (Brasil Escola)" "https://brasilescola.uol.com.br/gramatica"
-          , Resource "Provas e gabaritos (Inep)" "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+          , Resource
+              "Provas e gabaritos (Inep)"
+              "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
           ]
       , project = "Resolva 20 questões antigas e anote por que cada alternativa errada está errada."
       }
@@ -155,7 +168,11 @@ portuguese =
           , "Explicar o efeito de sentido de um conectivo"
           , "Reconhecer as funções da linguagem"
           ]
-      , resources = [Resource "Variações linguísticas (Brasil Escola)" "https://brasilescola.uol.com.br/gramatica/variacoes-linguisticas.htm"]
+      , resources =
+          [ Resource
+              "Variações linguísticas (Brasil Escola)"
+              "https://brasilescola.uol.com.br/gramatica/variacoes-linguisticas.htm"
+          ]
       , project = "Reescreva a mesma mensagem para um amigo, um professor e um jornal."
       }
   , Topic
@@ -248,7 +265,9 @@ schoolMath =
           ]
       , resources =
           [ Resource "Porcentagem (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/porcentagem.htm"
-          , Resource "Regra de três (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/regra-tres-simples.htm"
+          , Resource
+              "Regra de três (Brasil Escola)"
+              "https://brasilescola.uol.com.br/matematica/regra-tres-simples.htm"
           ]
       , project = "Compare o preço por quilo de dez produtos do mercado."
       }
@@ -263,7 +282,8 @@ schoolMath =
           , "Achar o máximo ou mínimo de uma parábola"
           , "Ler crescimento e variação em um gráfico"
           ]
-      , resources = [Resource "Funções (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/funcoes.htm"]
+      , resources =
+          [Resource "Funções (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/funcoes.htm"]
       , project = "Modele a conta de luz ou o plano do celular como função e desenhe o gráfico."
       }
   , Topic
@@ -305,7 +325,11 @@ schoolMath =
           , "Usar semelhança de triângulos e Tales"
           , "Aplicar Pitágoras em um problema real"
           ]
-      , resources = [Resource "Geometria plana (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/geometria-plana.htm"]
+      , resources =
+          [ Resource
+              "Geometria plana (Brasil Escola)"
+              "https://brasilescola.uol.com.br/matematica/geometria-plana.htm"
+          ]
       , project = "Meça um cômodo, desenhe em escala e calcule a área do piso."
       }
   , Topic
@@ -387,7 +411,11 @@ schoolMath =
           , "Ler gráficos e tabelas sem cair em pegadinha"
           , "Explicar o que o desvio padrão mede"
           ]
-      , resources = [Resource "Probabilidade (Brasil Escola)" "https://brasilescola.uol.com.br/matematica/probabilidade.htm"]
+      , resources =
+          [ Resource
+              "Probabilidade (Brasil Escola)"
+              "https://brasilescola.uol.com.br/matematica/probabilidade.htm"
+          ]
       , project = "Anote seu tempo de estudo por sete dias e calcule média e mediana."
       }
   , Topic
@@ -419,7 +447,8 @@ physics =
           , "Ler gráficos de posição e de velocidade"
           , "Diferenciar movimento uniforme e acelerado"
           ]
-      , resources = [Resource "Mecânica (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/mecanica.htm"]
+      , resources =
+          [Resource "Mecânica (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/mecanica.htm"]
       , project = "Cronometre uma caminhada e faça o gráfico da posição."
       }
   , Topic
@@ -515,7 +544,8 @@ physics =
           , "Calcular trocas de calor com calor específico"
           , "Explicar condução, convecção e radiação"
           ]
-      , resources = [Resource "Termologia (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/termologia.htm"]
+      , resources =
+          [Resource "Termologia (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/termologia.htm"]
       , project = "Compare o esfriamento da água em três recipientes e explique a diferença."
       }
   , Topic
@@ -542,7 +572,8 @@ physics =
           , "Calcular o consumo em kWh de um aparelho"
           , "Comparar associação em série e em paralelo"
           ]
-      , resources = [Resource "Eletricidade (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/eletricidade.htm"]
+      , resources =
+          [Resource "Eletricidade (Brasil Escola)" "https://brasilescola.uol.com.br/fisica/eletricidade.htm"]
       , project = "Calcule o custo mensal de cada aparelho da sua casa."
       }
   , Topic
@@ -632,7 +663,11 @@ chemistry =
           , "Explicar polaridade e solubilidade"
           , "Relacionar forças intermoleculares e ponto de ebulição"
           ]
-      , resources = [Resource "Ligações químicas (Brasil Escola)" "https://brasilescola.uol.com.br/quimica/ligacoes-quimicas.htm"]
+      , resources =
+          [ Resource
+              "Ligações químicas (Brasil Escola)"
+              "https://brasilescola.uol.com.br/quimica/ligacoes-quimicas.htm"
+          ]
       , project = "Explique com polaridade por que o sabão limpa gordura."
       }
   , Topic
@@ -660,7 +695,11 @@ chemistry =
           , "Converter entre massa, mol e número de moléculas"
           , "Considerar rendimento e pureza"
           ]
-      , resources = [Resource "Estequiometria (Brasil Escola)" "https://brasilescola.uol.com.br/quimica/estequiometria.htm"]
+      , resources =
+          [ Resource
+              "Estequiometria (Brasil Escola)"
+              "https://brasilescola.uol.com.br/quimica/estequiometria.htm"
+          ]
       , project = "Calcule quanto de CO₂ um litro de etanol libera ao queimar."
       }
   , Topic
@@ -676,7 +715,9 @@ chemistry =
           ]
       , resources =
           [ Resource "Soluções (Brasil Escola)" "https://brasilescola.uol.com.br/quimica/solucoes.htm"
-          , Resource "Equilíbrio químico (Brasil Escola)" "https://brasilescola.uol.com.br/quimica/equilibrio-quimico.htm"
+          , Resource
+              "Equilíbrio químico (Brasil Escola)"
+              "https://brasilescola.uol.com.br/quimica/equilibrio-quimico.htm"
           ]
       , project = "Leia o rótulo do soro fisiológico e calcule o sal em um litro."
       }
@@ -747,7 +788,11 @@ chemistry =
           , "Identificar isomeria em uma estrutura"
           , "Comparar combustíveis fósseis e renováveis"
           ]
-      , resources = [Resource "Química orgânica (Brasil Escola)" "https://brasilescola.uol.com.br/quimica/quimica-organica.htm"]
+      , resources =
+          [ Resource
+              "Química orgânica (Brasil Escola)"
+              "https://brasilescola.uol.com.br/quimica/quimica-organica.htm"
+          ]
       , project = "Escolha três rótulos e encontre as funções orgânicas dos ingredientes."
       }
   , Topic
@@ -779,7 +824,8 @@ biology =
           , "Explicar respiração celular e fotossíntese"
           , "Dizer o papel das principais organelas"
           ]
-      , resources = [Resource "Célula (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/celula.htm"]
+      , resources =
+          [Resource "Célula (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/celula.htm"]
       , project = "Desenhe uma célula de memória e depois corrija pelo livro."
       }
   , Topic
@@ -807,7 +853,8 @@ biology =
           , "Explicar o caminho do DNA até a proteína"
           , "Interpretar um heredograma"
           ]
-      , resources = [Resource "Genética (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/genetica.htm"]
+      , resources =
+          [Resource "Genética (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/genetica.htm"]
       , project = "Monte o heredograma de uma característica da sua família."
       }
   , Topic
@@ -821,7 +868,8 @@ biology =
           , "Diferenciar Lamarck e Darwin"
           , "Ler uma árvore filogenética"
           ]
-      , resources = [Resource "Evolução (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/evolucao.htm"]
+      , resources =
+          [Resource "Evolução (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/evolucao.htm"]
       , project = "Explique a resistência de bactérias a antibióticos em um parágrafo."
       }
   , Topic
@@ -863,7 +911,9 @@ biology =
           , "Relacionar hormônios e sistema nervoso"
           , "Explicar como vacina e soro protegem"
           ]
-      , resources = [Resource "Corpo humano (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/corpo-humano.htm"]
+      , resources =
+          [ Resource "Corpo humano (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/corpo-humano.htm"
+          ]
       , project = "Meça seu pulso parado e depois de correr e explique a diferença."
       }
   , Topic
@@ -891,7 +941,8 @@ biology =
           , "Explicar os ciclos do carbono e do nitrogênio"
           , "Comparar os biomas brasileiros"
           ]
-      , resources = [Resource "Ecologia (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/ecologia.htm"]
+      , resources =
+          [Resource "Ecologia (Brasil Escola)" "https://brasilescola.uol.com.br/biologia/ecologia.htm"]
       , project = "Pesquise um problema ambiental da sua região e ligue a um ciclo natural."
       }
   , Topic
@@ -966,7 +1017,9 @@ history =
           , "Comparar a Inconfidência Mineira e a Conjuração Baiana"
           ]
       , resources =
-          [ Resource "Brasil Colônia (Brasil Escola)" "https://brasilescola.uol.com.br/historiab/brasil-colonia.htm"
+          [ Resource
+              "Brasil Colônia (Brasil Escola)"
+              "https://brasilescola.uol.com.br/historiab/brasil-colonia.htm"
           , Resource "História do Brasil (Brasil Escola)" "https://brasilescola.uol.com.br/historiab"
           ]
       , project = "Monte uma linha do tempo da colônia com dez acontecimentos."
@@ -997,7 +1050,9 @@ history =
           , "Descrever a ditadura militar e a redemocratização"
           ]
       , resources =
-          [ Resource "Brasil República (Brasil Escola)" "https://brasilescola.uol.com.br/historiab/brasil-republica.htm"
+          [ Resource
+              "Brasil República (Brasil Escola)"
+              "https://brasilescola.uol.com.br/historiab/brasil-republica.htm"
           , Resource "Era Vargas (Brasil Escola)" "https://brasilescola.uol.com.br/historiab/era-vargas.htm"
           ]
       , project = "Entreviste alguém que viveu os anos 1980 e relacione com o período."
@@ -1042,7 +1097,9 @@ history =
           , "Dar exemplos da Guerra Fria fora da Europa"
           ]
       , resources =
-          [ Resource "Segunda Guerra Mundial (Brasil Escola)" "https://brasilescola.uol.com.br/historiag/segunda-guerra-mundial.htm"
+          [ Resource
+              "Segunda Guerra Mundial (Brasil Escola)"
+              "https://brasilescola.uol.com.br/historiag/segunda-guerra-mundial.htm"
           , Resource "Guerra Fria (Brasil Escola)" "https://brasilescola.uol.com.br/guerras/guerra-fria.htm"
           ]
       , project = "Compare dois cartazes de propaganda de lados opostos."
@@ -1062,7 +1119,8 @@ geography =
           , "Explicar por que todo mapa distorce"
           , "Calcular a hora em outro fuso"
           ]
-      , resources = [Resource "Cartografia (Brasil Escola)" "https://brasilescola.uol.com.br/geografia/cartografia.htm"]
+      , resources =
+          [Resource "Cartografia (Brasil Escola)" "https://brasilescola.uol.com.br/geografia/cartografia.htm"]
       , project = "Meça um caminho no mapa do seu bairro e confira andando."
       }
   , Topic
@@ -1132,7 +1190,8 @@ geography =
           , "Ler uma pirâmide etária"
           , "Relacionar moradia, transporte e desigualdade"
           ]
-      , resources = [Resource "Urbanização (Brasil Escola)" "https://brasilescola.uol.com.br/brasil/urbanizacao.htm"]
+      , resources =
+          [Resource "Urbanização (Brasil Escola)" "https://brasilescola.uol.com.br/brasil/urbanizacao.htm"]
       , project = "Compare duas pirâmides etárias do Brasil e escreva o que mudou."
       }
   , Topic
@@ -1209,7 +1268,11 @@ society =
           , "Diferenciar Hobbes, Locke e Rousseau"
           , "Reconhecer a ideia de um filósofo em um trecho"
           ]
-      , resources = [Resource "Filosofia política (Brasil Escola)" "https://brasilescola.uol.com.br/filosofia/filosofia-politica.htm"]
+      , resources =
+          [ Resource
+              "Filosofia política (Brasil Escola)"
+              "https://brasilescola.uol.com.br/filosofia/filosofia-politica.htm"
+          ]
       , project = "Escreva como Kant e Aristóteles julgariam a mesma situação."
       }
   , Topic

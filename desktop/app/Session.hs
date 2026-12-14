@@ -50,7 +50,17 @@ import Lainbit.Editor (Effect (..), Field (..), Model, Msg (..))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Entry (Entry (..))
 import Lainbit.Entry qualified as Entry
-import Lainbit.Notes (Backlink, Card (..), Page (..), PageInfo (..), PageName, backlinks, isJournal, pageInfo, sameName)
+import Lainbit.Notes
+  ( Backlink
+  , Card (..)
+  , Page (..)
+  , PageInfo (..)
+  , PageName
+  , backlinks
+  , isJournal
+  , pageInfo
+  , sameName
+  )
 import Lainbit.Outline (Block (..), pageProperties)
 import Lainbit.Preferences (Preferences (..), loadPreferences, savePreferences)
 import Lainbit.Progress (Progress, TopicProgress)
@@ -198,7 +208,9 @@ go session destination = do
   saved <- flush session
   when saved $ do
     (today, hour) <- moment
-    modifyIORef' session.state (\before -> arrive destination before {today = today, hour = hour, earlier = 5})
+    modifyIORef'
+      session.state
+      (\before -> arrive destination before {today = today, hour = hour, earlier = 5})
     settled <- current session
     keep session (visited settled.route settled.preferences)
 
@@ -280,7 +292,8 @@ schedule now waiting = \case
 flush :: Session -> IO Bool
 flush session = do
   before <- current session
-  and <$> mapM (saveSheet session) (Map.keys (Map.filter (not . isNothing . (.unsaved)) before.sheets))
+  and
+    <$> mapM (saveSheet session) (Map.keys (Map.filter (not . isNothing . (.unsaved)) before.sheets))
 
 autosave :: Session -> IO (Maybe Double)
 autosave session = do
@@ -304,7 +317,11 @@ saveSheet session name = do
         Right (page, progress) -> do
           modifyIORef' session.state $ \state ->
             catalogued (replaced page state.pages) $
-              state {sheets = Map.adjust (waitingFor Nothing) name state.sheets, progress = progress, problem = Nothing}
+              state
+                { sheets = Map.adjust (waitingFor Nothing) name state.sheets
+                , progress = progress
+                , problem = Nothing
+                }
           pure True
         Left e -> do
           now <- getMonotonicTime
@@ -320,7 +337,8 @@ waitingFor unsaved sheet = Sheet sheet.model unsaved
 
 replaced :: Page -> [Page] -> [Page]
 replaced page pages
-  | any (sameName page.name . (.name)) pages = map (\other -> if sameName other.name page.name then page else other) pages
+  | any (sameName page.name . (.name)) pages =
+      map (\other -> if sameName other.name page.name then page else other) pages
   | otherwise = page : pages
 
 catalogued :: [Page] -> State -> State
@@ -330,7 +348,10 @@ catalogued pages before = derived before {pages = pages, infos = infos, sheets =
     names = map (.name) infos
     sheets
       | names == map (.name) before.infos = before.sheets
-      | otherwise = Map.map (\sheet -> Sheet (fst (Editor.update (SetPages names) sheet.model)) sheet.unsaved) before.sheets
+      | otherwise =
+          Map.map
+            (\sheet -> Sheet (fst (Editor.update (SetPages names) sheet.model)) sheet.unsaved)
+            before.sheets
 
 createPage :: Session -> Maybe PageName -> IO ()
 createPage session parent = do
@@ -357,7 +378,12 @@ create session name parent = do
   saved <- flush session
   when saved $ do
     let exists = any (sameName name . (.name)) before.infos
-        content = [Block {indent = 0, text = maybe "" (Properties.toText . Map.singleton "dentro" . Tree.inside) parent}]
+        content =
+          [ Block
+              { indent = 0
+              , text = maybe "" (Properties.toText . Map.singleton "dentro" . Tree.inside) parent
+              }
+          ]
     done <- if exists then pure True else writePage session before.today name content
     when done $ do
       forM_ parent $ \above -> adjust session (\p -> p {unfolded = nub (above : p.unfolded)})
@@ -367,7 +393,9 @@ writePage :: Session -> Day -> PageName -> [Block] -> IO Bool
 writePage session day name content =
   attempt session "Não consegui salvar a página" $ do
     (page, progress) <- exclusively session.store (saveNote session.store day name content)
-    modifyIORef' session.state (\state -> catalogued (replaced page state.pages) state {progress = progress})
+    modifyIORef'
+      session.state
+      (\state -> catalogued (replaced page state.pages) state {progress = progress})
 
 renamePage :: Session -> PageName -> Text -> IO ()
 renamePage session old typed
@@ -392,7 +420,8 @@ renamePage session old typed
 removePage :: Session -> PageName -> IO ()
 removePage session name = do
   modifyIORef' session.state (\state -> state {sheets = Map.delete name state.sheets})
-  done <- attempt session "Não consegui excluir" (exclusively session.store (trashPage session.store name))
+  done <-
+    attempt session "Não consegui excluir" (exclusively session.store (trashPage session.store name))
   when done $ do
     modifyIORef' session.state $ \state ->
       catalogued (filter (not . sameName name . (.name)) state.pages) state
@@ -468,7 +497,9 @@ toggleSidebar session = adjust session (\p -> p {sidebarHidden = not p.sidebarHi
 
 toggleUnfolded :: Session -> PageName -> IO ()
 toggleUnfolded session name =
-  adjust session (\p -> p {unfolded = if name `elem` p.unfolded then delete name p.unfolded else name : p.unfolded})
+  adjust
+    session
+    (\p -> p {unfolded = if name `elem` p.unfolded then delete name p.unfolded else name : p.unfolded})
 
 adjust :: Session -> (Preferences -> Preferences) -> IO ()
 adjust session change = do

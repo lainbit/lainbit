@@ -12,6 +12,7 @@ module Cover
 import App (App (..))
 import App qualified
 import Control.Monad (forM_, when)
+import Data.Text (Text)
 import Gallery (Picture (..), artFile, friendFile, landFile)
 import Gallery qualified
 import Look (Look (..), Shades (..), SkyLook (..), Tone (..))
@@ -42,7 +43,6 @@ import NanoUI
   , withClip
   , withKey
   )
-import Data.Text (Text)
 import Parts (Skin (..), bare, contained, filled, linkText, paragraph, place)
 import Prose qualified
 import Room (Room (..))
@@ -86,7 +86,16 @@ skyward sky =
     , below = 58
     }
 
-cover :: App -> Room -> Shades -> Banner -> Float -> (Rect -> CanvasM ()) -> NanoUI () -> NanoUI () -> NanoUI Response
+cover
+  :: App
+  -> Room
+  -> Shades
+  -> Banner
+  -> Float
+  -> (Rect -> CanvasM ())
+  -> NanoUI ()
+  -> NanoUI ()
+  -> NanoUI Response
 cover app room shades banner tall extra over body = layersWith (fixedWH room.width height . bare) $ do
   land <- Gallery.picture app.gallery banner.land
   figure <- maybe (pure Nothing) (Gallery.picture app.gallery) banner.figure
@@ -102,9 +111,14 @@ cover app room shades banner tall extra over body = layersWith (fixedWH room.wid
       contained (Rect (x + w - room.spot - right - wide) (y + h - bottom - high) wide high) figure
     forM_ edge $ \picture ->
       forM_ (takeWhile (< w) (iterate (+ picture.width) 0)) $ \start ->
-        drawImage (Rect (x + start) (y + h - picture.height) picture.width picture.height) picture.image shades.background
+        drawImage
+          (Rect (x + start) (y + h - picture.height) picture.width picture.height)
+          picture.image
+          shades.background
     drawRect (Rect x (y + h - 1) w 1) shades.background
-  columnWith (pinAt room.margin (height - banner.below - tall) . fixedW room.column . fitH . bare) body
+  columnWith
+    (pinAt room.margin (height - banner.below - tall) . fixedW room.column . fitH . bare)
+    body
   over
   pure resp
   where
@@ -121,7 +135,11 @@ actionSkin banner
 
 choiceSkin :: Banner -> Bool -> Skin
 choiceSkin banner isActive =
-  (filled resting (withAlpha banner.front (if isActive then 0.18 else 0.1)) banner.front) {radius = 12, edge = 14, tall = 38}
+  (filled resting (withAlpha banner.front (if isActive then 0.18 else 0.1)) banner.front)
+    { radius = 12
+    , edge = 14
+    , tall = 38
+    }
   where
     resting = if isActive then withAlpha banner.front 0.18 else colorTransparent
 

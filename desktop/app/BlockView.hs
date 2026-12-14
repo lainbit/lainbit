@@ -229,7 +229,13 @@ blockView width tone line writing = do
         drawTextWith Prose.small (V2 (x + w - 14) (y + 18)) AlignEnd AlignMiddle name Look.muted
       forM_ marks $ \mark -> drawRect (shifted x y mark) (withAlpha Look.accent 0.28)
       when isEmptyWriting $
-        drawTextWith base.font (V2 (x + sheet.inset) firstMiddle) AlignStart AlignMiddle hint (withAlpha Look.muted 0.6)
+        drawTextWith
+          base.font
+          (V2 (x + sheet.inset) firstMiddle)
+          AlignStart
+          AlignMiddle
+          hint
+          (withAlpha Look.muted 0.6)
       Prose.drawRows (V2 (x + sheet.inset) (y + sheet.top)) sheet.rowHeight sheet.rows
       forM_ bar $ \rect -> drawRect (shifted x y rect) tone
 

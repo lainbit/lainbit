@@ -67,7 +67,9 @@ family :: [PageInfo] -> Family
 family pages =
   Family
     { top = roots pages
-    , within = sorted <$> Map.fromListWith (<>) [(name, [page]) | page <- pages, Just name <- [parentName pages page]]
+    , within =
+        sorted
+          <$> Map.fromListWith (<>) [(name, [page]) | page <- pages, Just name <- [parentName pages page]]
     }
 
 parentName :: [PageInfo] -> PageInfo -> Maybe PageName

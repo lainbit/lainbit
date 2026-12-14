@@ -88,7 +88,9 @@ trashPage store requested = do
   exists <- doesFileExist (pagePath store name)
   when exists $ do
     stamp <- formatTime defaultTimeLocale "%Y%m%d%H%M%S%q" <$> getCurrentTime
-    renameFile (pagePath store name) (store.root </> "trash" </> stamp <> "-" <> takeFileName (pagePath store name))
+    renameFile
+      (pagePath store name)
+      (store.root </> "trash" </> stamp <> "-" <> takeFileName (pagePath store name))
 
 existingName :: Store -> PageName -> IO PageName
 existingName store requested =

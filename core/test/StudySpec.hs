@@ -63,7 +63,8 @@ spec = do
       names (Tree.childrenOf family "Faculdade") `shouldBe` ["Álgebra", "Cálculo"]
 
     it "agrees with the children it groups at once" $
-      fmap names (Map.lookup "Faculdade" (Tree.family family).within) `shouldBe` Just ["Álgebra", "Cálculo"]
+      fmap names (Map.lookup "Faculdade" (Tree.family family).within)
+        `shouldBe` Just ["Álgebra", "Cálculo"]
 
     it "finds the way up" $
       names (Tree.ancestors family "Cálculo") `shouldBe` ["Faculdade"]
@@ -80,7 +81,13 @@ spec = do
 
     it "offers only the steps that exist" $
       map (Tree.steps family) (filter ((== "Álgebra") . (.name)) family)
-        `shouldBe` [Steps {up = Nothing, down = Just (Below "Cálculo"), inward = Nothing, outward = Just (Below "Faculdade")}]
+        `shouldBe` [ Steps
+                       { up = Nothing
+                       , down = Just (Below "Cálculo")
+                       , inward = Nothing
+                       , outward = Just (Below "Faculdade")
+                       }
+                   ]
 
     it "names blank pages without repeating" $ do
       Tree.untitled [] `shouldBe` "Sem título"
@@ -92,7 +99,11 @@ spec = do
         reach progress = map (Study.statusIn progress) topics
 
     it "starts a topic when its first goal is checked" $ do
-      let begun = foldr (\topic -> Study.changeTopic today topic (Study.toggled (firstGoal topic) topic emptyProgress)) emptyProgress topics
+      let begun =
+            foldr
+              (\topic -> Study.changeTopic today topic (Study.toggled (firstGoal topic) topic emptyProgress))
+              emptyProgress
+              topics
       reach emptyProgress `shouldBe` [Available]
       reach begun `shouldBe` [Learning]
 
@@ -102,13 +113,21 @@ spec = do
       map (Study.goalsDone changed) topics `shouldBe` [Set.empty]
 
     it "brings a forgotten card back at the end" $ do
-      let cards = Study.dueOn today emptyProgress [Page "P" [Block 0 "a #card", Block 1 "x", Block 0 "b #card", Block 1 "y"]]
+      let cards =
+            Study.dueOn
+              today
+              emptyProgress
+              [Page "P" [Block 0 "a #card", Block 1 "x", Block 0 "b #card", Block 1 "y"]]
       map (.front) (Study.requeue Again cards) `shouldBe` ["b", "a"]
       map (.front) (Study.requeue Good cards) `shouldBe` ["b"]
 
     it "leaves a remembered card for another day" $ do
       let pages = [Page "P" [Block 0 "a #card", Block 1 "x"]]
-          reviewed = foldr (\card -> recordReview today card.cardId Good) emptyProgress (Study.dueOn today emptyProgress pages)
+          reviewed =
+            foldr
+              (\card -> recordReview today card.cardId Good)
+              emptyProgress
+              (Study.dueOn today emptyProgress pages)
       map (.front) (Study.dueOn today reviewed pages) `shouldBe` []
 
     it "starts the heatmap on a Monday and ends it today" $ do

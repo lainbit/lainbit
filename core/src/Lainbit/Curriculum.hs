@@ -7,7 +7,12 @@ import Lainbit.Parts qualified as Parts
 import Lainbit.Roadmap (Resource (..), Topic (..), Track (..))
 
 curriculum :: [Topic]
-curriculum = map detailed (concat [foundations, mathematics, functional, algorithms, systems, languages, theory, intelligence, enem])
+curriculum =
+  map
+    detailed
+    ( concat
+        [foundations, mathematics, functional, algorithms, systems, languages, theory, intelligence, enem]
+    )
 
 detailed :: Topic -> Topic
 detailed topic = topic {goals = concatMap (.goals) (Parts.partsOf topic.slug) <> topic.goals}
@@ -81,7 +86,10 @@ mathematics =
           , "Definir relação de equivalência e de ordem com exemplos"
           ]
       , resources =
-          [Resource "Mathematics for Computer Science (MIT 6.042J)" "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/"]
+          [ Resource
+              "Mathematics for Computer Science (MIT 6.042J)"
+              "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/"
+          ]
       , project = "Faça um verificador de tautologias: recebe uma fórmula e imprime a tabela-verdade."
       }
   , Topic
@@ -95,7 +103,11 @@ mathematics =
           , "Resolver sistemas por eliminação de Gauss"
           , "Explicar autovalores e autovetores com um desenho"
           ]
-      , resources = [Resource "Linear Algebra, Gilbert Strang (MIT 18.06SC)" "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"]
+      , resources =
+          [ Resource
+              "Linear Algebra, Gilbert Strang (MIT 18.06SC)"
+              "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+          ]
       , project = "Implemente o PageRank com iteração de potência sobre um grafo pequeno."
       }
   , Topic
@@ -109,7 +121,11 @@ mathematics =
           , "Calcular esperança e variância de uma variável aleatória"
           , "Explicar entropia como surpresa média"
           ]
-      , resources = [Resource "Information Theory, Inference, and Learning Algorithms" "https://www.inference.org.uk/mackay/itila/"]
+      , resources =
+          [ Resource
+              "Information Theory, Inference, and Learning Algorithms"
+              "https://www.inference.org.uk/mackay/itila/"
+          ]
       , project = "Escreva um compressor de Huffman e compare a taxa obtida com a entropia do texto."
       }
   ]
@@ -160,7 +176,11 @@ functional =
           , "Usar async e tratar cancelamento corretamente"
           , "Distinguir paralelismo de concorrência com um exemplo"
           ]
-      , resources = [Resource "Parallel and Concurrent Programming in Haskell" "https://simonmar.github.io/pages/pcph.html"]
+      , resources =
+          [ Resource
+              "Parallel and Concurrent Programming in Haskell"
+              "https://simonmar.github.io/pages/pcph.html"
+          ]
       , project = "Faça um servidor de chat TCP com salas, usando STM."
       }
   , Topic
@@ -191,7 +211,8 @@ functional =
           , "Enunciar o lema de Yoneda e dar um exemplo em Haskell"
           , "Explicar mônada como monoide na categoria de endofunctors"
           ]
-      , resources = [Resource "Category Theory for Programmers" "https://github.com/hmemcpy/milewski-ctfp-pdf"]
+      , resources =
+          [Resource "Category Theory for Programmers" "https://github.com/hmemcpy/milewski-ctfp-pdf"]
       , project = "Implemente catamorfismos com Fix e reescreva três funções recursivas com eles."
       }
   ]
@@ -210,7 +231,9 @@ algorithms =
           , "Explicar colisões e fator de carga em hash tables"
           ]
       , resources =
-          [ Resource "Introduction to Algorithms (MIT 6.006)" "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+          [ Resource
+              "Introduction to Algorithms (MIT 6.006)"
+              "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
           , Resource "Algorithms, Sedgewick e Wayne" "https://algs4.cs.princeton.edu/home/"
           ]
       , project = "Implemente Map com árvore rubro-negra e teste os invariantes com QuickCheck."
@@ -227,7 +250,8 @@ algorithms =
           , "Implementar BFS, DFS e Dijkstra"
           , "Resolver recorrências com o teorema mestre"
           ]
-      , resources = [Resource "Algorithms, Jeff Erickson" "https://jeffe.cs.illinois.edu/teaching/algorithms/"]
+      , resources =
+          [Resource "Algorithms, Jeff Erickson" "https://jeffe.cs.illinois.edu/teaching/algorithms/"]
       , project = "Faça um diff de arquivos com subsequência comum máxima."
       }
   , Topic
@@ -241,7 +265,11 @@ algorithms =
           , "Analisar um algoritmo aleatorizado pela esperança"
           , "Dar um algoritmo de aproximação com garantia provada"
           ]
-      , resources = [Resource "Design and Analysis of Algorithms (MIT 6.046J)" "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/"]
+      , resources =
+          [ Resource
+              "Design and Analysis of Algorithms (MIT 6.046J)"
+              "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/"
+          ]
       , project = "Implemente um Bloom filter e compare a taxa de falsos positivos com a teoria."
       }
   ]
@@ -346,7 +374,9 @@ systems =
           ]
       , resources =
           [ Resource "Cryptopals" "https://cryptopals.com"
-          , Resource "Computer Systems Security (MIT 6.858)" "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
+          , Resource
+              "Computer Systems Security (MIT 6.858)"
+              "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
           ]
       , project = "Resolva o primeiro set do Cryptopals em Haskell."
       }
@@ -379,7 +409,11 @@ languages =
           , "Implementar eliminação de código morto"
           , "Explicar alocação de registradores como coloração de grafo"
           ]
-      , resources = [Resource "Advanced Compilers (Cornell CS 6120)" "https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/"]
+      , resources =
+          [ Resource
+              "Advanced Compilers (Cornell CS 6120)"
+              "https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/"
+          ]
       , project = "Compile a sua linguagem para WebAssembly ou LLVM IR."
       }
   , Topic
@@ -393,7 +427,8 @@ languages =
           , "Enunciar progresso e preservação"
           , "Implementar unificação"
           ]
-      , resources = [Resource "Practical Foundations for Programming Languages" "https://www.cs.cmu.edu/~rwh/pfpl/"]
+      , resources =
+          [Resource "Practical Foundations for Programming Languages" "https://www.cs.cmu.edu/~rwh/pfpl/"]
       , project = "Implemente inferência Hindley-Milner para a sua linguagem."
       }
   ]
@@ -411,7 +446,11 @@ theory =
           , "Mostrar que uma linguagem não é regular"
           , "Provar que o problema da parada é indecidível"
           ]
-      , resources = [Resource "Theory of Computation, Sipser (MIT 18.404J)" "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"]
+      , resources =
+          [ Resource
+              "Theory of Computation, Sipser (MIT 18.404J)"
+              "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"
+          ]
       , project = "Faça um motor de expressões regulares com autômatos e um simulador de máquina de Turing."
       }
   , Topic
@@ -425,7 +464,11 @@ theory =
           , "Fazer uma redução polinomial completa"
           , "Reconhecer um problema NP-difícil no dia a dia"
           ]
-      , resources = [Resource "Theory of Computation, Sipser (MIT 18.404J)" "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"]
+      , resources =
+          [ Resource
+              "Theory of Computation, Sipser (MIT 18.404J)"
+              "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"
+          ]
       , project = "Escreva um SAT solver DPLL e resolva Sudoku com ele."
       }
   , Topic
@@ -461,7 +504,8 @@ intelligence =
           , "Diagnosticar overfitting com treino e validação"
           , "Explicar o equilíbrio entre viés e variância"
           ]
-      , resources = [Resource "Deep Learning (Goodfellow, Bengio, Courville)" "https://www.deeplearningbook.org"]
+      , resources =
+          [Resource "Deep Learning (Goodfellow, Bengio, Courville)" "https://www.deeplearningbook.org"]
       , project = "Classifique dígitos com regressão logística escrita do zero."
       }
   , Topic

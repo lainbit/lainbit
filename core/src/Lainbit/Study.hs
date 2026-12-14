@@ -37,7 +37,16 @@ import Lainbit.Lessons (lessonsOf)
 import Lainbit.Notes (Card (..), Page, allCards)
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Progress qualified as Progress
-import Lainbit.Roadmap (Course, Lesson (..), Slug, Status (..), Topic (..), Track, statusOf, trackCourse)
+import Lainbit.Roadmap
+  ( Course
+  , Lesson (..)
+  , Slug
+  , Status (..)
+  , Topic (..)
+  , Track
+  , statusOf
+  , trackCourse
+  )
 import Lainbit.Srs (Grade (Again))
 import Lainbit.Srs qualified as Srs
 
@@ -103,7 +112,11 @@ restarted = TopicProgress {mark = Nothing, doneGoals = Set.empty}
 changeTopic :: Day -> Topic -> TopicProgress -> Progress -> Progress
 changeTopic today topic new = Progress.updateTopic today topic.slug valid
   where
-    valid = TopicProgress {mark = new.mark, doneGoals = Set.intersection (Set.fromList topic.goals) new.doneGoals}
+    valid =
+      TopicProgress
+        { mark = new.mark
+        , doneGoals = Set.intersection (Set.fromList topic.goals) new.doneGoals
+        }
 
 dueOn :: Day -> Progress -> [Page] -> [Card]
 dueOn today progress pages = [card | (card, Just _) <- due] <> [card | (card, Nothing) <- due]

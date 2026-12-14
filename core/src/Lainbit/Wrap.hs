@@ -80,7 +80,11 @@ opened at built = Building ((built.begin, reverse built.current) : built.above) 
 
 added :: (a, Text, Int, Float) -> Building a -> Building a
 added (mark, source, at, width) built =
-  Building built.above built.begin (Piece mark source at built.edge width : built.current) (built.edge + width)
+  Building
+    built.above
+    built.begin
+    (Piece mark source at built.edge width : built.current)
+    (built.edge + width)
 
 chunks :: Int -> [(a, Text)] -> [Chunk a]
 chunks _ [] = []

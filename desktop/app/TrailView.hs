@@ -14,7 +14,15 @@ import Goals (space)
 import Icon (icon)
 import Icon qualified
 import Lainbit.Preferences (Preferences (..))
-import Lainbit.Roadmap (Course (..), Status (..), Topic (..), Track, courseName, trackCourse, trackName)
+import Lainbit.Roadmap
+  ( Course (..)
+  , Status (..)
+  , Topic (..)
+  , Track
+  , courseName
+  , trackCourse
+  , trackName
+  )
 import Lainbit.Study (Tally (..))
 import Lainbit.Study qualified as Study
 import Lainbit.Wrap qualified as Wrap
@@ -74,7 +82,8 @@ trailView app state room shades course = do
     forM_ [tally | tally <- Study.tallies state.progress, trackCourse tally.track == course] $ \tally ->
       withKey (trackName tally.track) (subject app state room shades tally)
   where
-    banner = toned (Look.Look (Look.tone "verde") (Just (if course == Enem then "Geography" else "Foundations")))
+    banner =
+      toned (Look.Look (Look.tone "verde") (Just (if course == Enem then "Geography" else "Foundations")))
 
 subject :: App -> State -> Room -> Shades -> Tally -> NanoUI ()
 subject app state room shades tally = rowWith (fixedW room.wide . fitH . gap 26 . tight) $ do
@@ -89,17 +98,26 @@ subject app state room shades tally = rowWith (fixedW room.wide . fitH . gap 26 
   columnWith (fixedW 168 . fitH . bare) $ do
     when (lift > 0) (space lift)
     paragraph 168 (Prose.face 21 WeightBold Look.text) (trackName tally.track)
-    paragraph 168 (Prose.face 15 WeightNormal Look.muted) (T.pack (show tally.learned) <> " de " <> T.pack (show tally.total))
+    paragraph
+      168
+      (Prose.face 15 WeightNormal Look.muted)
+      (T.pack (show tally.learned) <> " de " <> T.pack (show tally.total))
     unless (null (Study.teachersOf tally.track)) $ do
-      let favourite = fromMaybe "Qualquer professor" (Map.lookup (T.pack (show tally.track)) state.preferences.teachers)
+      let favourite =
+            fromMaybe "Qualquer professor" (Map.lookup (T.pack (show tally.track)) state.preferences.teachers)
       shown <- Prose.fitted (Prose.face 15 WeightNormal Look.muted) 160 favourite
-      pressed <- button (quiet Look.muted shades.raised) {edge = 4, tall = 28, radius = 8, weight = WeightNormal} Nothing shown
+      pressed <-
+        button
+          (quiet Look.muted shades.raised) {edge = 4, tall = 28, radius = 8, weight = WeightNormal}
+          Nothing
+          shown
       let Rect x y _ h = respRect pressed
       when (respClicked pressed) (App.present app (TeacherMenu tally.track (V2 x (y + h + 4))) "")
   stops app state look.tone shades (room.wide - 112 - 168 - 52) lift tally.track
   where
     look = Look.trackLook tally.track
-    lift = if any ((== Learning) . Study.statusIn state.progress) (Study.topicsOf tally.track) then 40 else 0
+    lift =
+      if any ((== Learning) . Study.statusIn state.progress) (Study.topicsOf tally.track) then 40 else 0
 
 stops :: App -> State -> Tone -> Shades -> Float -> Float -> Track -> NanoUI ()
 stops app state tone shades width lift track =
@@ -128,12 +146,17 @@ stops app state tone shades width lift track =
 
     path before = if before == Learned then tone.color else dim
 
-    stop :: Int -> Int -> Topic -> Status -> Maybe Status -> Bool -> [Wrap.Row Ink] -> Float -> NanoUI ()
+    stop
+      :: Int -> Int -> Topic -> Status -> Maybe Status -> Bool -> [Wrap.Row Ink] -> Float -> NanoUI ()
     stop index count topic status previous hasNext rows height = layersWith (fixedWH cell height . bare) $ do
-      bit <- if status == Learning then Gallery.picture app.gallery (Gallery.artFile "bit") else pure Nothing
+      bit <-
+        if status == Learning then Gallery.picture app.gallery (Gallery.artFile "bit") else pure Nothing
       resp <-
         canvasConfigured
-          defaultCanvasConfig {canvasLayout = fixedWH cell height, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}
+          defaultCanvasConfig
+            { canvasLayout = fixedWH cell height
+            , canvasCursor = Just (\_ _ _ -> UiCursorPointer)
+            }
           $ \(Rect x y w _) -> do
             context <- drawContext
             let middle = x + w / 2
@@ -147,8 +170,15 @@ stops app state tone shades width lift track =
             contained (Rect (middle - 25) (y + lift - 42) 50 52) bit
             forM_ (zip [0 :: Int ..] rows) $ \(line, row) ->
               let ink = labelInk topic
-               in drawTextWith ink.font (V2 middle (y + lift + 47 + 18 * fromIntegral line)) AlignCenter AlignMiddle (rowText row) ink.color
-      when (status == Learned) $ icon (place (cell / 2 - 8) (lift + 6.5) 16 16 . pointer PointerPass) Look.ink Icon.check
+               in drawTextWith
+                    ink.font
+                    (V2 middle (y + lift + 47 + 18 * fromIntegral line))
+                    AlignCenter
+                    AlignMiddle
+                    (rowText row)
+                    ink.color
+      when (status == Learned) $
+        icon (place (cell / 2 - 8) (lift + 6.5) 16 16 . pointer PointerPass) Look.ink Icon.check
       tooltip resp (statusName status)
       when (respClicked resp) (App.visit app (Subject topic.slug))
 

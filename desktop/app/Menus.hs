@@ -61,7 +61,21 @@ import NanoUI
   )
 import NanoUI.Monad (liftIO, requestFrame)
 import Palette (palette)
-import Parts (Outcome (..), Skin (..), bare, button, buttonWide, contained, field, iconButton, paragraph, place, quiet, scrim, swatches)
+import Parts
+  ( Outcome (..)
+  , Skin (..)
+  , bare
+  , button
+  , buttonWide
+  , contained
+  , field
+  , iconButton
+  , paragraph
+  , place
+  , quiet
+  , scrim
+  , swatches
+  )
 import Prose (Ink (..))
 import Prose qualified
 import Room (Room (..))
@@ -120,7 +134,10 @@ pageMenu app state room shades at isSure page = panel room shades at 236 (if isF
   pin <- option shades Icon.pin (if isPinned then "Desafixar" else "Fixar no topo")
   when pin $ do
     App.close app
-    App.act app (\session -> Session.setProperty session page.name "fixada" (if isPinned then Nothing else Just "sim"))
+    App.act
+      app
+      ( \session -> Session.setProperty session page.name "fixada" (if isPinned then Nothing else Just "sim")
+      )
   when isFree $
     if isSure
       then do
@@ -131,10 +148,18 @@ pageMenu app state room shades at isSure page = panel room shades at 236 (if isF
         when remove (change (PageMenu page.name at True))
   space 8
   rowWith (gap 2 . tight) $ do
-    layersWith (fixedWH 88 34 . bare) $ layersWith (place 10 5 78 24) (paragraph 78 (Prose.face 15 WeightNormal Look.muted) "Mover")
+    layersWith (fixedWH 88 34 . bare) $
+      layersWith (place 10 5 78 24) (paragraph 78 (Prose.face 15 WeightNormal Look.muted) "Mover")
     forM_ moves $ \(drawing, title, target) -> withKey title . disabledWhen (not (isJust target)) $ do
-      pressed <- iconButton 34 (quiet (if isJust target then Look.text else withAlpha Look.text 0.3) shades.line) {tall = 34} drawing title
-      when (respClicked pressed) (for_ target (\to -> App.act app (\session -> Session.movePage session page.name to)))
+      pressed <-
+        iconButton
+          34
+          (quiet (if isJust target then Look.text else withAlpha Look.text 0.3) shades.line) {tall = 34}
+          drawing
+          title
+      when
+        (respClicked pressed)
+        (for_ target (\to -> App.act app (\session -> Session.movePage session page.name to)))
   where
     isFree = not (isJust (Study.topicNamed page.name)) && not page.journal
     isPinned = Map.member "fixada" page.properties
@@ -160,11 +185,20 @@ blockMenu app state room shades at = for_ (Map.lookup state.front state.sheets) 
       forM_ [take 3 choices, drop 3 choices] $ \line -> rowWith (gap 4 . tight) . forM_ line $ \(kind, label) -> withKey label $ do
         let isActive = kinds == [kind]
             skin = quiet (if isActive then Look.ink else Look.text) (if isActive then Look.accent else shades.line)
-        pressed <- buttonWide 94 skin {fill = if isActive then Look.accent else shades.background, centred = True} Nothing label
+        pressed <-
+          buttonWide
+            94
+            skin {fill = if isActive then Look.accent else shades.background, centred = True}
+            Nothing
+            label
         when (respClicked pressed) (forM_ rows (\row -> App.say app (TurnInto row.rowId kind)))
       space 12
-    forM_ [(Icon.up, "Mover para cima", Move (-1)), (Icon.down, "Mover para baixo", Move 1), (Icon.copy, "Duplicar", Duplicate)] $
-      \(drawing, label, msg) -> withKey label $ do
+    forM_
+      [ (Icon.up, "Mover para cima", Move (-1))
+      , (Icon.down, "Mover para baixo", Move 1)
+      , (Icon.copy, "Duplicar", Duplicate)
+      ]
+      $ \(drawing, label, msg) -> withKey label $ do
         pressed <- buttonWide 290 (optionSkin shades) (Just drawing) label
         when (respClicked pressed) (App.say app msg)
     remove <- buttonWide 290 (optionSkin shades) (Just Icon.trash) "Excluir"
@@ -203,8 +237,17 @@ personalize app state room shades isSure = panel room shades (V2 (room.width - 4
     forM_ (chunks 9 (Nothing : map Just emojis)) $ \line -> rowWith (gap 4 . tight) . forM_ line $ \choice ->
       withKey (maybe "" id choice) $ do
         let isActive = choice == Map.lookup "icone" properties
-            skin = (quiet Look.text shades.line) {fill = if isActive then Look.accent else colorTransparent, radius = 10, size = 20, edge = 0, tall = 36, centred = True}
-        pressed <- buttonWide 36 skin (if choice == Nothing then Just Icon.close else Nothing) (maybe "" id choice)
+            skin =
+              (quiet Look.text shades.line)
+                { fill = if isActive then Look.accent else colorTransparent
+                , radius = 10
+                , size = 20
+                , edge = 0
+                , tall = 36
+                , centred = True
+                }
+        pressed <-
+          buttonWide 36 skin (if choice == Nothing then Just Icon.close else Nothing) (maybe "" id choice)
         when (respClicked pressed) (set "icone" choice)
     space 8
     outcome <- field app shades.deep "Ou cole outro emoji" (fixedWH width 38)
@@ -215,17 +258,27 @@ personalize app state room shades isSure = panel room shades (V2 (room.width - 4
     heading "Desenho"
     forM_ (chunks 4 (("nenhuma", "Sem desenho") : Look.scenes)) $ \line -> rowWith (gap 6 . tight) $ do
       pictures <- forM line $ \(scene, label) -> do
-        found <- if scene == "nenhuma" then pure Nothing else Gallery.picture app.gallery (Gallery.artFile scene)
+        found <-
+          if scene == "nenhuma" then pure Nothing else Gallery.picture app.gallery (Gallery.artFile scene)
         pure (scene, label, found)
       forM_ pictures $ \(scene, label, found) -> withKey scene $ do
         let isActive = Just scene == Map.lookup "capa" properties
         pressed <- canvasConfigured (pressable 88 96) $ \area@(Rect x y w _) -> do
           context <- drawContext
-          drawRoundedRect area 14 (if isActive then Look.accent else if cdcHovered context then shades.line else colorTransparent)
+          drawRoundedRect
+            area
+            14
+            (if isActive then Look.accent else if cdcHovered context then shades.line else colorTransparent)
           unless (scene == "nenhuma") $ do
             drawRoundedRect (Rect (x + 8) (y + 8) 72 60) 12 look.tone.color
             contained (Rect (x + 12) (y + 12) 64 52) found
-          drawTextWith caption.font (V2 (x + w / 2) (y + 82)) AlignCenter AlignMiddle label (if isActive then Look.ink else Look.text)
+          drawTextWith
+            caption.font
+            (V2 (x + w / 2) (y + 82))
+            AlignCenter
+            AlignMiddle
+            label
+            (if isActive then Look.ink else Look.text)
         when (respClicked pressed) (set "capa" (if isActive then Nothing else Just scene))
     when isFree $ do
       space 14

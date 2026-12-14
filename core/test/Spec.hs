@@ -12,10 +12,10 @@ import Lainbit.Progress
 import Lainbit.Roadmap (Status (..), Topic (..), statusOf, suggestions, validate)
 import Lainbit.Srs (CardState (..), Grade (..), newCard, review)
 import StudySpec qualified
-import TextSpec qualified
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
 import Test.QuickCheck
+import TextSpec qualified
 
 newtype Outline = Outline [Block]
   deriving stock (Show)
@@ -54,8 +54,10 @@ main = hspec $ do
         `shouldBe` "ver [[B]] e [[C]] e [[aberto"
 
     it "separates properties from text" $ do
-      pageProperties [Block 0 "cor:: rosa\nicone:: 🌱"] `shouldBe` Map.fromList [("cor", "rosa"), ("icone", "🌱")]
-      pageProperties [Block 0 "dentro:: [[Faculdade]]"] `shouldBe` Map.fromList [("dentro", "[[Faculdade]]")]
+      pageProperties [Block 0 "cor:: rosa\nicone:: 🌱"]
+        `shouldBe` Map.fromList [("cor", "rosa"), ("icone", "🌱")]
+      pageProperties [Block 0 "dentro:: [[Faculdade]]"]
+        `shouldBe` Map.fromList [("dentro", "[[Faculdade]]")]
       pageProperties [Block 0 "double:: Int"] `shouldBe` Map.empty
       withoutProperties "pergunta #card\ncor:: azul" `shouldBe` "pergunta #card"
 
@@ -63,14 +65,14 @@ main = hspec $ do
       flashcards [Block 0 "O que é um functor? #card", Block 1 "fmap", Block 2 "leis", Block 0 "fora"]
         `shouldBe` [Flashcard "O que é um functor?" [Block 0 "fmap", Block 1 "leis"]]
 
-  describe "Notes" $
-    it "backlinks ignore case and the page itself" $
-      backlinks
-        "Haskell"
-        [ Page "Haskell" [Block 0 "eu: [[Haskell]]"]
-        , Page "Tipos" [Block 0 "visto em [[haskell]]", Block 0 "nada"]
-        ]
-        `shouldBe` [Backlink "Tipos" "visto em [[haskell]]"]
+  describe "Notes"
+    $ it "backlinks ignore case and the page itself"
+    $ backlinks
+      "Haskell"
+      [ Page "Haskell" [Block 0 "eu: [[Haskell]]"]
+      , Page "Tipos" [Block 0 "visto em [[haskell]]", Block 0 "nada"]
+      ]
+      `shouldBe` [Backlink "Tipos" "visto em [[haskell]]"]
 
   describe "Roadmap" $ do
     it "the curriculum is a DAG without broken references" $

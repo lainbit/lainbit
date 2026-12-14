@@ -65,7 +65,11 @@ palette app state room shades at = do
     _ <- canvas (fixedWH width height) (\area -> drawRoundedRect area 28 shades.raised)
     outcome <-
       layersWith (place 16 16 (width - 32) 52) $
-        field app shades.raised "Ir para uma página, ou digite um nome novo" (fixedWH (width - 32) 52 . fontSize 22 . fontSemiBold)
+        field
+          app
+          shades.raised
+          "Ir para uma página, ou digite um nome novo"
+          (fixedWH (width - 32) 52 . fontSize 22 . fontSemiBold)
     forM_ (zip [0 ..] found) $ \(index, choice) -> withKey (index :: Int) $ do
       let isChosen = index == chosen
           name = Prose.face 16 WeightMedium (if isChosen then Look.ink else Look.text)
@@ -80,7 +84,10 @@ palette app state room shades at = do
             }
           $ \area@(Rect x y w h) -> do
             context <- drawContext
-            drawRoundedRect area 14 (if isChosen then Look.accent else if cdcHovered context then shades.line else colorTransparent)
+            drawRoundedRect
+              area
+              14
+              (if isChosen then Look.accent else if cdcHovered context then shades.line else colorTransparent)
             drawTextWith name.font (V2 (x + 16) (y + h / 2)) AlignStart AlignMiddle label name.color
             drawTextWith note.font (V2 (x + w - 16) (y + h / 2)) AlignEnd AlignMiddle hint note.color
       when (respClicked pressed || (isChosen && outcome == Submitted)) $ do
@@ -109,6 +116,9 @@ choices state wanted = take 9 (filter (finds wanted . (.label)) known) <> [Choic
     pageChoice page =
       Choice
         { label = titleOf page.name
-        , hint = if page.journal then "diário" else T.intercalate " / " (map (.name) (Tree.ancestors state.infos page.name))
+        , hint =
+            if page.journal
+              then "diário"
+              else T.intercalate " / " (map (.name) (Tree.ancestors state.infos page.name))
         , destination = Just (Open page.name)
         }

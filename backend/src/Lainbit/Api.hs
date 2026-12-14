@@ -35,7 +35,11 @@ type Routes =
     :<|> "pages" :> Get '[JSON] [PageInfo]
     :<|> "pages" :> Capture "name" PageName :> Get '[JSON] PageView
     :<|> "pages" :> Capture "name" PageName :> ReqBody '[JSON] [Block] :> Put '[JSON] PageInfo
-    :<|> "pages" :> Capture "name" PageName :> "rename" :> ReqBody '[JSON] RenameRequest :> Post '[JSON] [PageInfo]
+    :<|> "pages"
+      :> Capture "name" PageName
+      :> "rename"
+      :> ReqBody '[JSON] RenameRequest
+      :> Post '[JSON] [PageInfo]
     :<|> "pages" :> Capture "name" PageName :> Delete '[JSON] [PageInfo]
     :<|> "review" :> Get '[JSON] [Card]
     :<|> "review" :> ReqBody '[JSON] ReviewRequest :> Post '[JSON] Int

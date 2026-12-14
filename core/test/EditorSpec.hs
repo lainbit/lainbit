@@ -5,7 +5,17 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Document (Caret (..), Doc, Place (..))
 import Lainbit.Document qualified as Document
-import Lainbit.Editor (Effect (..), Field (..), Line (..), Model (..), Msg (..), Range (..), Screen (..), open, update)
+import Lainbit.Editor
+  ( Effect (..)
+  , Field (..)
+  , Line (..)
+  , Model (..)
+  , Msg (..)
+  , Range (..)
+  , Screen (..)
+  , open
+  , update
+  )
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Style (Bold))
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
@@ -105,14 +115,14 @@ spec = do
       keymap [] (open "2026-12-13" [] []) (KeyPress (Letter 'z') True False False (Range 0 0) False)
         `shouldBe` Just Undo
 
-  describe "Markup" $
-    it "splits bold, math and links" $
-      tokenize "a **b** $x^2$ [[Álgebra]]"
-        `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
+  describe "Markup"
+    $ it "splits bold, math and links"
+    $ tokenize "a **b** $x^2$ [[Álgebra]]"
+      `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
 
-  describe "Search" $
-    it "ignores accents and case" $
-      finds "calculo" "Cálculo I" `shouldBe` True
+  describe "Search"
+    $ it "ignores accents and case"
+    $ finds "calculo" "Cálculo I" `shouldBe` True
 
 run :: [Msg] -> [Block] -> Model
 run msgs blocks = foldl (\model msg -> fst (update msg model)) (open "2026-12-13" ["Álgebra"] blocks) msgs
@@ -152,7 +162,8 @@ someMsg =
     , Nest <$> elements [-1, 1]
     , Move <$> elements [-1, 1]
     , Choose <$> choose (0, 3)
-    , elements [JoinAbove, Unstyle, GoUp, GoDown, WriteAtEnd, SelectAll, Duplicate, Cut, Erase, Undo, Redo]
+    , elements
+        [JoinAbove, Unstyle, GoUp, GoDown, WriteAtEnd, SelectAll, Duplicate, Cut, Erase, Undo, Redo]
     ]
 
 someKey :: Gen Int

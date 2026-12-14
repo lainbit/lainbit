@@ -128,7 +128,11 @@ proseRows width ink rows = do
   let Rect x y _ _ = respRect resp
       under = take 1 (drop (floor ((mouseY - y) / each)) rows)
       inside piece = mouseX - x >= piece.left && mouseX - x < piece.left + piece.width
-  pure (if respClicked resp then listToMaybe under >>= find inside . (.pieces) >>= (.mark.target) else Nothing)
+  pure
+    ( if respClicked resp
+        then listToMaybe under >>= find inside . (.pieces) >>= (.mark.target)
+        else Nothing
+    )
   where
     each = Prose.lineHeight ink
     hasLinks = any (any (isJust . (.mark.target)) . (.pieces)) rows
@@ -199,7 +203,10 @@ buttonWide width skin drawing label = layersWith (fixedWH width skin.tall . bare
     ink = Prose.face skin.size skin.weight skin.ink
     space = iconSpace drawing label
     pressable =
-      defaultCanvasConfig {canvasLayout = fixedWH width skin.tall, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}
+      defaultCanvasConfig
+        { canvasLayout = fixedWH width skin.tall
+        , canvasCursor = Just (\_ _ _ -> UiCursorPointer)
+        }
 
 iconButton :: Float -> Skin -> Icon -> Text -> NanoUI Response
 iconButton width skin drawing title = do
@@ -230,7 +237,9 @@ field :: App -> Color -> Text -> LayoutModifier -> NanoUI Outcome
 field app ground placeholder shape = do
   resp <-
     styled plainInput $
-      textInputConfigured' defaultTextInputConfig {ticPlaceholder = placeholder, ticLayout = shape} app.draft
+      textInputConfigured'
+        defaultTextInputConfig {ticPlaceholder = placeholder, ticLayout = shape}
+        app.draft
   focused <- isFocused (respId resp)
   grip <- liftIO (readIORef app.grip)
   let dropped = not focused && grip == Holding
@@ -242,7 +251,10 @@ field app ground placeholder shape = do
       then Submitted
       else if dropped then Dropped else Typing
   where
-    plainInput theme = theme {themeInput = (themeInput theme) {styleBg = ground, styleHoverBg = ground, styleActiveBg = ground}}
+    plainInput theme =
+      theme
+        { themeInput = (themeInput theme) {styleBg = ground, styleHoverBg = ground, styleActiveBg = ground}
+        }
 
 isOver :: Response -> NanoUI Bool
 isOver resp = do
@@ -271,9 +283,15 @@ roundedOff area radius color = drawPathWith EvenOdd (Path.rect area <> Path.roun
 bear :: V2 -> Float -> Color -> CanvasM ()
 bear (V2 x y) size tone = do
   forM_ [-1, 1] $ \way -> drawCircle (V2 (x + way * size * 0.31) (y - size * 0.3)) (size * 0.17) tone
-  drawPathWith EvenOdd (Path.ellipse (V2 x (y + size * 0.05)) (V2 (size * 0.46) (size * 0.4))) (Solid tone)
+  drawPathWith
+    EvenOdd
+    (Path.ellipse (V2 x (y + size * 0.05)) (V2 (size * 0.46) (size * 0.4)))
+    (Solid tone)
   forM_ [-1, 1] $ \way -> drawCircle (V2 (x + way * size * 0.17) y) (size * 0.055) Look.ink
-  drawPathWith EvenOdd (Path.ellipse (V2 x (y + size * 0.15)) (V2 (size * 0.08) (size * 0.055))) (Solid Look.ink)
+  drawPathWith
+    EvenOdd
+    (Path.ellipse (V2 x (y + size * 0.15)) (V2 (size * 0.08) (size * 0.055)))
+    (Solid Look.ink)
 
 swatches :: Float -> Maybe Text -> NanoUI (Maybe (Maybe Text))
 swatches size chosen = rowWith (gap 7 . tight) $ do
@@ -293,7 +311,9 @@ swatches size chosen = rowWith (gap 7 . tight) $ do
             Nothing -> do
               drawStrokeCircle middle reach 2 Look.muted
               drawStrokeAA (V2 (x + w * 0.28) (y + h * 0.72)) (V2 (x + w * 0.72) (y + h * 0.28)) 2 Look.muted
-          when (fmap fst choice == chosen) (drawCircle middle (w * 0.16) (maybe Look.muted (const Look.ink) choice))
+          when
+            (fmap fst choice == chosen)
+            (drawCircle middle (w * 0.16) (maybe Look.muted (const Look.ink) choice))
     pure (if respClicked resp then Just (fst <$> choice) else Nothing)
   pure (listToMaybe (catMaybes found))
 

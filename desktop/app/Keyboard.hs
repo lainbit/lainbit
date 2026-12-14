@@ -40,7 +40,12 @@ import NanoUI
   , useInputMethod
   )
 import NanoUI.Monad (liftIO, nextId, requestFrame)
-import NanoUI.Widgets.Custom (CustomWidgetSpec (..), KeyClaim (KeysAll), customWidgetWithId, defaultCustomWidgetSpec)
+import NanoUI.Widgets.Custom
+  ( CustomWidgetSpec (..)
+  , KeyClaim (KeysAll)
+  , customWidgetWithId
+  , defaultCustomWidgetSpec
+  )
 import Prose qualified
 import Route (Route (Review))
 import Session (Active (..), Exam (..), Sheet (..), State (..))
@@ -201,7 +206,8 @@ local app model modifiers key entry = case key of
   KeyChar c | commanded modifiers -> clipboard app isCode c entry
   KeyLeft
     | modMacCommand modifiers -> toEdge (.start)
-    | otherwise -> App.write app (Entry.move extending (if modJump modifiers then PreviousWord else Previous))
+    | otherwise ->
+        App.write app (Entry.move extending (if modJump modifiers then PreviousWord else Previous))
   KeyRight
     | modMacCommand modifiers -> toEdge (.stop)
     | otherwise -> App.write app (Entry.move extending (if modJump modifiers then NextWord else Next))

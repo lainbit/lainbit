@@ -7,6 +7,7 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Lainbit.Roadmap (Topic (..))
 import Lainbit.Study qualified as Study
+import Lainbit.Wrap qualified as Wrap
 import Look qualified
 import NanoUI
   ( CanvasConfig (..)
@@ -28,7 +29,6 @@ import NanoUI
   , respClicked
   , withKey
   )
-import Lainbit.Wrap qualified as Wrap
 import Parts (paragraph)
 import Prose qualified
 import Session (State (..))
@@ -63,4 +63,6 @@ goalList app state width tone topic = forM_ topic.goals $ \goal -> withKey goal 
           else drawStrokeRoundedRect box 9 2.5 (if cdcHovered context then tone else Look.muted)
         Prose.drawRows (V2 (x + 40) (y + 7)) each rows
   when (respClicked pressed) $
-    App.act app (\session -> Session.changeTopic session topic (Study.toggled goal topic state.progress))
+    App.act
+      app
+      (\session -> Session.changeTopic session topic (Study.toggled goal topic state.progress))

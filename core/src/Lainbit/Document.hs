@@ -304,7 +304,11 @@ relocate chosen place doc = do
 paste :: Int -> [Block] -> Doc -> Maybe Edit
 paste key blocks doc = do
   (before, r, after) <- locate key doc
-  let added = zipWith (\new (Block level source) -> Row new (r.indent + level) source Nothing) [doc.nextId ..] blocks
+  let added =
+        zipWith
+          (\new (Block level source) -> Row new (r.indent + level) source Nothing)
+          [doc.nextId ..]
+          blocks
       kept = [r | not (T.null r.text)]
   end <- lastOf added
   pure

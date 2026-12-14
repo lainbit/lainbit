@@ -59,7 +59,9 @@ toolbar app state room shades = for_ state.active $ \active -> when (room.width 
       divider "history"
       symbol Icon.undo "Desfazer (Ctrl+Z)" (App.say app Undo)
       symbol Icon.redo "Refazer (Ctrl+Shift+Z)" (App.say app Redo)
-      layersWith (fixedWH 76 36 . bare) $ layersWith (place 10 7 66 22) $ paragraph 66 (Prose.face 14 WeightNormal Look.muted) status
+      layersWith (fixedWH 76 36 . bare)
+        $ layersWith (place 10 7 66 22)
+        $ paragraph 66 (Prose.face 14 WeightNormal Look.muted) status
   where
     width = 36 * 5 + 92 * 5 + 14 * 3 + 76 + 10
     isWaiting = isJust (Map.lookup state.front state.sheets >>= (.unsaved))
@@ -67,8 +69,11 @@ toolbar app state room shades = for_ state.active $ \active -> when (room.width 
     skin = (quiet Look.text shades.line) {tall = 36, radius = 13, edge = 8, weight = WeightNormal}
 
     divider :: Text -> NanoUI ()
-    divider key = withKey key . (() <$) $
-      canvas (fixedWH 14 36) (\(Rect x y _ _) -> drawRoundedRect (Rect (x + 6) (y + 8) 2 20) 1 shades.line)
+    divider key =
+      withKey key . (() <$) $
+        canvas
+          (fixedWH 14 36)
+          (\(Rect x y _ _) -> drawRoundedRect (Rect (x + 6) (y + 8) 2 20) 1 shades.line)
 
     symbol :: Icon -> Text -> NanoUI () -> NanoUI ()
     symbol drawing title action = withKey title $ do

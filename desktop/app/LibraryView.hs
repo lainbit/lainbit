@@ -61,7 +61,8 @@ libraryView app state room shades = do
   columnWith (padLeft room.wideMargin . fixedW (room.wideMargin + room.wide) . fitH . gap 48 . tight) $
     forM_ (zip [0 :: Int ..] (chunks columns shown)) $ \(index, line) -> withKey index $
       rowWith (gap 28 . tight) $
-        forM_ line $ \page -> withKey page.name (noteCard app shades width page)
+        forM_ line $
+          \page -> withKey page.name (noteCard app shades width page)
   where
     banner = toned (Look.Look (Look.tone "roxo") (Just "Portuguese"))
     columns = max 1 (floor ((room.wide + 28) / 248)) :: Int
@@ -75,12 +76,16 @@ noteCard :: App -> Shades -> Float -> PageInfo -> NanoUI ()
 noteCard app shades width page = do
   thumb <- Gallery.picture app.gallery (Gallery.thumbFile look.tone.file)
   art <- maybe (pure Nothing) (Gallery.picture app.gallery . Gallery.artFile) look.art
-  title <- Prose.fitted name width (maybe "" (<> " ") (Map.lookup "icone" page.properties) <> page.name)
+  title <-
+    Prose.fitted name width (maybe "" (<> " ") (Map.lookup "icone" page.properties) <> page.name)
   rows <- Wrap.wrap Prose.measure width (Prose.proseRuns Look.muted note (tokenize page.preview))
   pressed <- layersWith (fixedWH width 222 . bare) $ do
     resp <-
       canvasConfigured
-        defaultCanvasConfig {canvasLayout = fixedWH width 222, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}
+        defaultCanvasConfig
+          { canvasLayout = fixedWH width 222
+          , canvasCursor = Just (\_ _ _ -> UiCursorPointer)
+          }
         $ \(Rect x y w _) -> do
           let tile = Rect x y w 132
           drawRect tile look.tone.air

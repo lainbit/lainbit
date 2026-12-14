@@ -148,7 +148,8 @@ data Flashcard = Flashcard
 flashcards :: [Block] -> [Flashcard]
 flashcards [] = []
 flashcards (b : rest)
-  | isCard && not (null children) = Flashcard {front = question, back = normalize children} : flashcards rest
+  | isCard && not (null children) =
+      Flashcard {front = question, back = normalize children} : flashcards rest
   | otherwise = flashcards rest
   where
     isCard = "#card" `elem` T.words b.text

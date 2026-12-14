@@ -11,7 +11,17 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (Day)
 import Goals (space)
-import Lainbit.Calendar (dateOf, dayOf, greeting, lastDays, nameOf, numberOf, shortMonthOf, shortWeekdayOf, weekdayOf)
+import Lainbit.Calendar
+  ( dateOf
+  , dayOf
+  , greeting
+  , lastDays
+  , nameOf
+  , numberOf
+  , shortMonthOf
+  , shortWeekdayOf
+  , weekdayOf
+  )
 import Lainbit.Notes (PageInfo (..))
 import Lainbit.Preferences (Preferences (..))
 import Lainbit.Progress qualified as Progress
@@ -87,7 +97,9 @@ journalView app state room shades sky preedit = do
   blocks app state room.margin room.column Look.accent preedit today
   forM_ shownDays $ \(day, name) -> withKey name $ do
     if room.margin - room.side >= 124
-      then layersWith (fixedWH room.width 62 . bare) . columnWith (place (room.margin - 112) 60 120 44) $ pastHeading app day name
+      then
+        layersWith (fixedWH room.width 62 . bare) . columnWith (place (room.margin - 112) 60 120 44) $
+          pastHeading app day name
       else do
         space 48
         columnWith (padLeft room.margin . fixedW room.width . fitH . bare) (pastHeading app day name)
@@ -107,7 +119,9 @@ nextTopic :: State -> Maybe Topic
 nextTopic state = Study.nextTopic state.preferences.course state.progress
 
 studyLabel :: State -> Topic -> Text
-studyLabel state topic = (if Study.statusIn state.progress topic == Learning then "Continuar " else "Começar ") <> topic.title
+studyLabel state topic =
+  (if Study.statusIn state.progress topic == Learning then "Continuar " else "Começar ")
+    <> topic.title
 
 pastHeading :: App -> Day -> Text -> NanoUI ()
 pastHeading app day name = do
@@ -115,7 +129,13 @@ pastHeading app day name = do
     context <- drawContext
     let soft = Prose.face 14 WeightMedium (if cdcHovered context then Look.text else Look.muted)
         strong = Prose.face 36 WeightBold Look.text
-    drawTextWith strong.font (V2 (x + 44) (y + 20)) AlignEnd AlignMiddle (number (numberOf day)) strong.color
+    drawTextWith
+      strong.font
+      (V2 (x + 44) (y + 20))
+      AlignEnd
+      AlignMiddle
+      (number (numberOf day))
+      strong.color
     drawTextWith soft.font (V2 (x + 52) (y + 12)) AlignStart AlignMiddle (shortWeekdayOf day) soft.color
     drawTextWith soft.font (V2 (x + 52) (y + 29)) AlignStart AlignMiddle (shortMonthOf day) soft.color
   when (respClicked pressed) (App.visit app (Open name))
@@ -131,8 +151,20 @@ weekDay app state day = withKey name $ do
           | cdcHovered context = withAlpha Look.text 0.14
           | otherwise = colorTransparent
     drawRoundedRect area 14 ground
-    drawTextWith (Prose.face 13 WeightNormal soft).font (center 15) AlignCenter AlignMiddle (shortWeekdayOf day) soft
-    drawTextWith (Prose.face 18 WeightSemiBold soft).font (center 35) AlignCenter AlignMiddle (number (numberOf day)) soft
+    drawTextWith
+      (Prose.face 13 WeightNormal soft).font
+      (center 15)
+      AlignCenter
+      AlignMiddle
+      (shortWeekdayOf day)
+      soft
+    drawTextWith
+      (Prose.face 18 WeightSemiBold soft).font
+      (center 35)
+      AlignCenter
+      AlignMiddle
+      (number (numberOf day))
+      soft
     when isWritten (drawCircle (center 51.5) 2.5 (if isToday then Look.ink else Look.accent))
   tooltip pressed (dateOf day)
   when (respClicked pressed) (App.visit app (if isToday then Today else Open name))
@@ -146,23 +178,41 @@ skyCover app state room shades sky = do
   now <- uiTime
   gusted <- liftIO (readIORef app.gust)
   let since = realToFrac (now - gusted)
-  resp <- cover app room shades banner 198 (petals room sky.petal (realToFrac (now - 3600 * fromIntegral (floor (now / 3600) :: Int))) since) shake $ do
-    paragraph room.column (Prose.face 17 WeightSemiBold sky.front) (greeting state.hour)
-    space 2
-    paragraph room.column (Prose.face 60 WeightExtraBold sky.front) (weekdayOf state.today)
-    space 6
-    rowWith (fixedWH room.column 30 . gap 18 . tight) $ do
-      let small = Prose.face 18 WeightSemiBold sky.front
-      dated <- Prose.measure small (dateOf state.today)
-      paragraph (dated + 1) small (dateOf state.today)
-      when (streak > 0) $ do
-        clicked <- linkText (Prose.face 18 WeightSemiBold (withAlpha sky.front 0.72)) (if streak == 1 then "1 dia seguido" else number streak <> " dias seguidos")
-        when clicked (App.visit app Growth)
-    space 14
-    forM_ action $ \(label, destination) -> do
-      let skin = (filled sky.front (lerpColor sky.front sky.air 0.12) sky.air) {radius = 15, tall = 42, edge = 20, size = 16, weight = WeightBold}
-      pressed <- button skin Nothing label
-      when (respClicked pressed) (App.visit app destination)
+  resp <- cover
+    app
+    room
+    shades
+    banner
+    198
+    (petals room sky.petal (realToFrac (now - 3600 * fromIntegral (floor (now / 3600) :: Int))) since)
+    shake
+    $ do
+      paragraph room.column (Prose.face 17 WeightSemiBold sky.front) (greeting state.hour)
+      space 2
+      paragraph room.column (Prose.face 60 WeightExtraBold sky.front) (weekdayOf state.today)
+      space 6
+      rowWith (fixedWH room.column 30 . gap 18 . tight) $ do
+        let small = Prose.face 18 WeightSemiBold sky.front
+        dated <- Prose.measure small (dateOf state.today)
+        paragraph (dated + 1) small (dateOf state.today)
+        when (streak > 0) $ do
+          clicked <-
+            linkText
+              (Prose.face 18 WeightSemiBold (withAlpha sky.front 0.72))
+              (if streak == 1 then "1 dia seguido" else number streak <> " dias seguidos")
+          when clicked (App.visit app Growth)
+      space 14
+      forM_ action $ \(label, destination) -> do
+        let skin =
+              (filled sky.front (lerpColor sky.front sky.air 0.12) sky.air)
+                { radius = 15
+                , tall = 42
+                , edge = 20
+                , size = 16
+                , weight = WeightBold
+                }
+        pressed <- button skin Nothing label
+        when (respClicked pressed) (App.visit app destination)
   let Rect _ top _ height = respRect resp
   when (top + height > 0) (wakeAfter (1 / 30))
   where
@@ -177,7 +227,10 @@ skyCover app state room shades sky = do
       | otherwise = (\topic -> (studyLabel state topic, Subject topic.slug)) <$> nextTopic state
 
     shake = do
-      pressed <- canvasConfigured pressable {canvasLayout = place (room.width - room.spot - 180) 70 (room.spot + 180) 110} (const (pure ()))
+      pressed <-
+        canvasConfigured
+          pressable {canvasLayout = place (room.width - room.spot - 180) 70 (room.spot + 180) 110}
+          (const (pure ()))
       when (respClicked pressed) $ do
         now <- uiTime
         liftIO (writeIORef app.gust now)

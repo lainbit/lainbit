@@ -23,7 +23,15 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import GHC.Generics (Generic)
 import Lainbit.Calendar (dayOf)
-import Lainbit.Outline (Block (..), Flashcard (..), flashcards, pageLinks, pageProperties, renameLinks, withoutProperties)
+import Lainbit.Outline
+  ( Block (..)
+  , Flashcard (..)
+  , flashcards
+  , pageLinks
+  , pageProperties
+  , renameLinks
+  , withoutProperties
+  )
 import Lainbit.Properties (Properties)
 
 type PageName = Text
@@ -106,7 +114,8 @@ relink :: PageName -> PageName -> Page -> Page
 relink old new page =
   Page
     { name = page.name
-    , blocks = [Block {indent = b.indent, text = renameLinks (sameName old) new b.text} | b <- page.blocks]
+    , blocks =
+        [Block {indent = b.indent, text = renameLinks (sameName old) new b.text} | b <- page.blocks]
     }
 
 allCards :: [Page] -> [Card]

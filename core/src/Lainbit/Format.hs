@@ -133,7 +133,8 @@ codeFrame source = do
   inner <- T.stripSuffix fence =<< T.stripPrefix fence source
   let (language, rest) = T.breakOn "\n" inner
   code <- T.stripPrefix "\n" rest
-  pure (Frame (fence <> T.strip language <> "\n") (fromMaybe code (T.stripSuffix "\n" code)) ("\n" <> fence))
+  pure
+    (Frame (fence <> T.strip language <> "\n") (fromMaybe code (T.stripSuffix "\n" code)) ("\n" <> fence))
 
 isCode :: Text -> Bool
 isCode = isJust . codeFrame

@@ -74,7 +74,12 @@ small :: TextFont
 small = TextFont 13 FontMono WeightNormal FontStyleNormal DecorationNone False
 
 mono :: Float -> Ink -> Ink
-mono size base = Ink (TextFont size FontMono WeightNormal FontStyleNormal DecorationNone False) base.color Nothing Nothing
+mono size base =
+  Ink
+    (TextFont size FontMono WeightNormal FontStyleNormal DecorationNone False)
+    base.color
+    Nothing
+    Nothing
 
 lineHeight :: Ink -> Float
 lineHeight base = fromIntegral (round (size * stretch) :: Int)
@@ -99,7 +104,11 @@ proseRuns tone base = map $ \case
     snippet = Ink (mono (size * 0.88) base).font base.color (Just (withAlpha Look.text 0.09)) Nothing
     formula = Ink (mono (size * 0.94) base).font tone Nothing Nothing
     reweighted weight =
-      Ink (TextFont size FontRegular weight FontStyleNormal base.font.textFontDecoration False) base.color Nothing Nothing
+      Ink
+        (TextFont size FontRegular weight FontStyleNormal base.font.textFontDecoration False)
+        base.color
+        Nothing
+        Nothing
 
 composed :: Ink -> Entry -> Maybe Composition -> ([(Ink, Text)], Int)
 composed base entry preedit = case preedit of
@@ -130,14 +139,16 @@ measure :: Measure NanoUI Ink
 measure with source
   | T.null source = pure 0
   | otherwise = do
-      metrics <- resolveFontUi font.textFontSize font.textFontWeight font.textFontStyle font.textFontVariant
+      metrics <-
+        resolveFontUi font.textFontSize font.textFontWeight font.textFontStyle font.textFontVariant
       lineWidthUi metrics source
   where
     font = with.font
 
 fitted :: Ink -> Float -> Text -> NanoUI Text
 fitted with width source = do
-  metrics <- resolveFontUi font.textFontSize font.textFontWeight font.textFontStyle font.textFontVariant
+  metrics <-
+    resolveFontUi font.textFontSize font.textFontWeight font.textFontStyle font.textFontVariant
   truncateTextWithUi EllipsisEnd metrics width source
   where
     font = with.font
@@ -150,4 +161,10 @@ drawRows (V2 x y) height rows =
     forM_ row.pieces $ \piece -> do
       forM_ piece.mark.ground $ \tint ->
         drawRoundedRect (Rect (x + piece.left - 3) (top + 3) (piece.width + 6) (height - 6)) 5 tint
-      drawTextWith piece.mark.font (V2 (x + piece.left) middle) AlignStart AlignMiddle piece.text piece.mark.color
+      drawTextWith
+        piece.mark.font
+        (V2 (x + piece.left) middle)
+        AlignStart
+        AlignMiddle
+        piece.text
+        piece.mark.color

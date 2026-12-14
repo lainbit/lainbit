@@ -3,11 +3,11 @@ module Main (main) where
 import Control.Monad (unless, void)
 import Data.Maybe (fromMaybe)
 import Data.Text.IO qualified as T
+import GHC.IO.Encoding (setFileSystemEncoding, setLocaleEncoding, utf8)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Roadmap (validate)
 import Lainbit.Server (application)
 import Lainbit.Store (loadProgress, openStore)
-import GHC.IO.Encoding (setFileSystemEncoding, setLocaleEncoding, utf8)
 import Network.Wai.Handler.Warp (defaultSettings, runSettings, setBeforeMainLoop, setHost, setPort)
 import System.Environment (lookupEnv)
 import System.Exit (die, exitFailure)
