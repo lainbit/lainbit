@@ -8,17 +8,19 @@ import Prelude
 import Control.Alt ((<|>))
 import Control.Alternative (guard)
 import Control.Apply (lift2)
-import Data.Argonaut.Core (Json, jsonNull, stringify, toArray, toBoolean, toObject)
+import Data.Argonaut.Core (Json, jsonNull, stringify, toArray, toBoolean, toObject, toString)
 import Data.Argonaut.Core as Json
 import Data.Argonaut.Encode (encodeJson)
 import Data.Argonaut.Parser (jsonParser)
 import Data.Array as Array
 import Data.Either (hush)
-import Data.Foldable (for_)
+import Data.Foldable (foldM, foldl, for_)
 import Data.Int (toNumber)
+import Data.Map (Map)
+import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Number (floor, isFinite)
-import Data.String (trim)
+import Data.String (Pattern(..), stripPrefix, trim)
 import Data.Traversable (traverse)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
@@ -28,7 +30,7 @@ import Foreign.Object as Object
 import Lainbit.Device.Fields (list, number, record, text, value, whole)
 import Lainbit.Device.Page (checkName, keyOf, linesFrom)
 import Lainbit.Device.Progress as Progress
-import Lainbit.Device.Store (nameLike, pageNames, readBlocks, readJson, readPage, readProgress, reviseProgress, writeBlocks, writeJson)
+import Lainbit.Device.Store (pageNames, readBlocks, readJson, readPage, readProgress, reviseProgress, writeBlocks, writeJson)
 
 type Copy = { pages :: Array { name :: String, blocks :: Json }, rest :: Object Json }
 
@@ -51,7 +53,8 @@ bringBack :: String -> Effect Unit
 bringBack file = case copyFrom file of
   Nothing -> throw "Esse arquivo não é uma cópia do lainbit."
   Just { pages, rest } -> do
-    for_ pages bringPage
+    names <- pageNames
+    void (foldM bringPage (Map.fromFoldable (map (\name -> Tuple (keyOf name) name) (Array.reverse names))) pages)
     for_ (value "progress" rest >>= Progress.fromCopy) (reviseProgress [ "topics", "activity" ] <<< Progress.merge)
     for_ (value "exam" rest >>= examFrom) joinExam
     for_ (value "lessons" rest >>= toObject) joinLessons
@@ -74,24 +77,28 @@ pageFrom json = do
   where
   isWhole indent = isFinite indent && floor indent == indent
 
-bringPage :: { name :: String, blocks :: Json } -> Effect Unit
-bringPage { name, blocks } = do
+bringPage :: Map String String -> { name :: String, blocks :: Json } -> Effect (Map String String)
+bringPage names { name, blocks } = do
   checkName name
-  ownName <- nameLike name
+  let ownName = fromMaybe name (Map.lookup (keyOf name) names)
   own <- readPage ownName
   before <- readBlocks ownName
-  unless (stringify before == stringify blocks) do
-    target <- if Array.all (\line -> trim line.text == "") own.lines then pure ownName else freeName name
-    writeBlocks target blocks
+  if isSame before then pure names
+  else if Array.all (\line -> trim line.text == "") own.lines then write ownName
+  else beside 1
+  where
+  isSame other = stringify other == stringify blocks
+  base = name <> " (da cópia)"
 
-freeName :: String -> Effect String
-freeName name = do
-  taken <- map keyOf <$> pageNames
-  let
-    base = name <> " (da cópia)"
-    numbered number = if Array.elem (keyOf (candidate number)) taken then numbered (number + 1) else candidate number
-    candidate number = if number == 1 then base else base <> " " <> show number
-  pure (numbered 1)
+  beside number = case Map.lookup (keyOf candidate) names of
+    Nothing -> write candidate
+    Just taken -> do
+      there <- readBlocks taken
+      if isSame there then pure names else beside (number + 1)
+    where
+    candidate = if number == 1 then base else base <> " " <> show number
+
+  write target = Map.insert (keyOf target) target names <$ writeBlocks target blocks
 
 examFrom :: Json -> Maybe (Object Json)
 examFrom json = do
@@ -111,7 +118,7 @@ joinExam copy = do
     changes =
       [ Tuple "kept" (Json.fromObject (Object.unionWith latest (section "kept" copy) (section "kept" own)))
       , Tuple "goals" (Json.fromObject (Object.union (section "goals" own) (section "goals" copy)))
-      , Tuple "essays" (encodeJson (joinById (list "essays" own) (list "essays" copy)))
+      , Tuple "essays" (encodeJson (joinEssays (list "essays" own) (list "essays" copy)))
       , Tuple "mocks" (encodeJson (joinById (list "mocks" own) (list "mocks" copy)))
       ]
 
@@ -119,6 +126,33 @@ joinExam copy = do
   section key exam = fromMaybe Object.empty (Object.lookup key exam >>= toObject)
   latest theirs mine = if fromMaybe false (lift2 (<) (lastOf mine) (lastOf theirs)) then theirs else mine
   lastOf = toObject >=> text "last"
+
+joinEssays :: Array Json -> Array Json -> Array Json
+joinEssays own copy = foldl join own (Array.mapMaybe toObject copy)
+  where
+  join essays theirs = case Array.findIndex (\essay -> (toObject essay >>= Object.lookup "id") == Object.lookup "id" theirs) essays of
+    Nothing -> Array.snoc essays (Json.fromObject theirs)
+    Just index -> case Array.index essays index >>= toObject of
+      Just mine
+        | mine `covers` theirs -> essays
+        | theirs `covers` mine -> fromMaybe essays (Array.updateAt index (Json.fromObject theirs) essays)
+      _ | Array.any (\essay -> maybe false (_ `covers` theirs) (toObject essay)) essays -> essays
+      _ -> Array.snoc essays (Json.fromObject (beside 2 essays theirs))
+
+  beside number essays theirs =
+    let
+      id = encodeJson (fromMaybe "" (text "id" theirs) <> "-" <> show number)
+      isTaken = Array.any (\essay -> (toObject essay >>= Object.lookup "id") == Just id) essays
+    in
+      if isTaken then beside (number + 1) essays theirs
+      else Object.insert "id" id (Object.insert "theme" (encodeJson (trim (fromMaybe "" (text "theme" theirs) <> " (da cópia)"))) theirs)
+
+covers :: Object Json -> Object Json -> Boolean
+covers fuller other = startsWith (text "text" other) (text "text" fuller) && Array.all holds [ "answers", "marks" ] && maybe true (\day -> value "finished" fuller == Just day) (value "finished" other)
+  where
+  startsWith opening whole = isJust (stripPrefix (Pattern (fromMaybe "" opening)) (fromMaybe "" whole))
+  holds key = isEmpty (list key other) || list key other == list key fuller
+  isEmpty = Array.all \item -> (trim <$> toString item) == Just ""
 
 joinById :: Array Json -> Array Json -> Array Json
 joinById own copy = own <> Array.filter (\item -> not (Array.elem (idOf item) (map idOf own))) copy
