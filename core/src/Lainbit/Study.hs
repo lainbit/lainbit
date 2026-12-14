@@ -23,16 +23,16 @@ module Lainbit.Study
   , duration
   ) where
 
-import Data.List (nub, partition)
+import Data.List (nub, partition, sortOn)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (listToMaybe)
+import Data.Maybe (fromMaybe, listToMaybe)
 import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (Day, DayOfWeek (Monday), addDays, dayOfWeek)
-import Lainbit.Curriculum (curriculum)
+import Lainbit.Curriculum (curriculum, stepOf)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Notes (Card (..), Page, allCards)
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
@@ -84,7 +84,11 @@ topicsOf track = filter ((== track) . (.track)) curriculum
 nextTopic :: Course -> Progress -> Maybe Topic
 nextTopic course progress = listToMaybe (withStatus Learning <> withStatus Available)
   where
-    inCourse = filter ((== course) . trackCourse . (.track)) curriculum
+    inCourse = sortOn place (filter ((== course) . trackCourse . (.track)) curriculum)
+
+    place :: Topic -> Int
+    place topic = fromMaybe maxBound (stepOf topic.slug)
+
     withStatus status = filter ((== status) . statusIn progress) inCourse
 
 before, after :: Topic -> [Topic]

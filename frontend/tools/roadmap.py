@@ -15,7 +15,11 @@ def field(source, name, after):
     return re.search(rf"\b{name} =(.*?)\n\s+{after}", source, re.S)[1]
 
 
-def topics(source, lessons, parts):
+def read_essentials(source):
+    return strings(re.search(r"^essentials =\n(.*?)\n  \]", source, re.S | re.M)[1])
+
+
+def topics(source, lessons, parts, steps):
     for chunk in re.split(r"[\[,] Topic\n", source)[1:]:
         resources = strings(field(chunk, "resources", ", project ="))
         slug = strings(field(chunk, "slug", ", title ="))[0]
@@ -30,6 +34,7 @@ def topics(source, lessons, parts):
             "resources": [{"title": title, "url": url} for title, url in zip(resources[::2], resources[1::2])],
             "lessons": lessons.get(slug, []),
             "project": strings(field(chunk, "project", "}"))[0],
+            **({"step": steps.index(slug) + 1} if slug in steps else {}),
         }
 
 
@@ -64,8 +69,9 @@ def main():
     read = lambda name: (CORE / f"{name}.hs").read_text()
     lessons = read_lessons(read("Lessons"))
     parts = read_parts(read("Parts"))
+    steps = read_essentials(read("Curriculum"))
     roadmap = {
-        "topics": [topic for name in ("Curriculum", "Enem") for topic in topics(read(name), lessons, parts)],
+        "topics": [topic for name in ("Curriculum", "Enem") for topic in topics(read(name), lessons, parts, steps)],
         "tracks": tracks(read("Roadmap")),
     }
     (FRONTEND / "public/roadmap.json").write_text(json.dumps(roadmap, ensure_ascii=False, separators=(",", ":")))

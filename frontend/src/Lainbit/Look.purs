@@ -31,12 +31,14 @@ track name = { tone: "tone-" <> tone, art: art name }
   tone = case name of
     "Foundations" -> "blue"
     "Mathematics" -> "yellow"
-    "Functional" -> "purple"
+    "Interfaces" -> "purple"
     "Algorithms" -> "coral"
     "Systems" -> "green"
+    "Software" -> "sand"
+    "Intelligence" -> "lime"
     "Languages" -> "orange"
     "Theory" -> "pink"
-    "Intelligence" -> "lime"
+    "Functional" -> "purple"
     "Writing" -> "coral"
     "Portuguese" -> "yellow"
     "SchoolMath" -> "blue"
@@ -88,9 +90,11 @@ scenes =
   , { name: "Foundations", label: "Notebook" }
   , { name: "Mathematics", label: "Esquadro" }
   , { name: "SchoolMath", label: "Gráfico" }
+  , { name: "Interfaces", label: "Janela" }
   , { name: "Functional", label: "Lambda" }
   , { name: "Algorithms", label: "Degraus" }
   , { name: "Systems", label: "Servidor" }
+  , { name: "Software", label: "Blocos" }
   , { name: "Languages", label: "Código" }
   , { name: "Theory", label: "Fita" }
   , { name: "Intelligence", label: "Rede" }

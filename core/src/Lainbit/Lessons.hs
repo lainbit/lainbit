@@ -1298,4 +1298,246 @@ lessons =
         , Lesson "Professor Noslen" "Linguagem Formal x Linguagem Informal" "https://www.youtube.com/watch?v=9zZI2oNZvv4" 13
         ]
       )
+    , ( "primeiro-programa"
+      , [ Lesson "CCSL do IME/USP" "O que é ciência da computação" "https://www.youtube.com/watch?v=rh65Lh5V7S0" 12
+        , Lesson "Fom3 de Tecnologia" "Programar em Python no celular" "https://www.youtube.com/watch?v=cyJiQHMcyzY" 7
+        , Lesson "Curso em Vídeo" "Curso Python #04: Primeiros comandos em Python3" "https://www.youtube.com/watch?v=31llNGKWDdo" 28
+        , Lesson "Curso em Vídeo" "Curso Python #10: Condições (parte 1)" "https://www.youtube.com/watch?v=K10u3XIf1-Q" 35
+        , Lesson "Curso em Vídeo" "Curso Python #014: Estrutura de repetição while" "https://www.youtube.com/watch?v=LH6OIn2lBaI" 38
+        , Lesson "UNIVESP" "Pensamento Computacional: Algoritmo e lógica de programação" "https://www.youtube.com/watch?v=0nQydU6FQF8" 19
+        ]
+      )
+    , ( "funcoes-e-colecoes"
+      , [ Lesson "CCSL do IME/USP" "Funções" "https://www.youtube.com/watch?v=AMUxtcJ8yfc" 17
+        , Lesson "Curso em Vídeo" "Curso Python #17: Listas (parte 1)" "https://www.youtube.com/watch?v=N1hTsbW50eM" 40
+        , Lesson "Curso em Vídeo" "Curso Python #19: Dicionários" "https://www.youtube.com/watch?v=ZWj8o692qGY" 45
+        , Lesson "Bóson Treinamentos" "Curso de Python: Arquivos - Abrindo e lendo arquivos de texto" "https://www.youtube.com/watch?v=neCfKlK74a8" 16
+        ]
+      )
+    , ( "desenho-de-programas"
+      , [ Lesson "pythonando" "Modularização com Python: Domine a importação de módulos" "https://www.youtube.com/watch?v=_bZe0sh0tCs" 20
+        , Lesson "Curso em Vídeo" "Python Orientado a Objetos: Criando classes e objetos na prática" "https://www.youtube.com/watch?v=dJyZmwLpxnE" 35
+        , Lesson "Pietro Martins de Oliveira" "Aprendendo a debug (depuração de código)" "https://www.youtube.com/watch?v=dkuu0kbl_Fc" 14
+        , Lesson "Curso em Vídeo" "Curso Python #23: Tratamento de erros e exceções" "https://www.youtube.com/watch?v=xz2B3bfNjEk" 38
+        , Lesson "Bóson Treinamentos" "Curso de Python: Funções - Recursividade" "https://www.youtube.com/watch?v=fbj5Y19x0fs" 16
+        ]
+      )
+    , ( "ler-documentacao"
+      , [ Lesson "Brasil Escola" "Técnicas de leitura para interpretação de textos em inglês" "https://www.youtube.com/watch?v=C-Mc6SlvrfM" 9
+        , Lesson "Inglês Para Devs" "Como ler documentação de códigos em inglês: 3 dicas para desenvolvedores" "https://www.youtube.com/watch?v=XDbUO-dm4jQ" 7
+        , Lesson "Ayrton Teshima" "Medo de documentação! Como aprender por ela?" "https://www.youtube.com/watch?v=rI4BX_bW9qA" 12
+        , Lesson "Matheus Leandro Ferreira" "Como ler qualquer documentação de programação!" "https://www.youtube.com/watch?v=_1yN9RCZDwk" 19
+        ]
+      )
+    , ( "matematica-de-base"
+      , [ Lesson "Principia Matemática" "O que é uma função? Entenda tudo em 18 minutos" "https://www.youtube.com/watch?v=6OkI2V-kUo4" 18
+        , Lesson "Professor Douglas Maioli" "Pré-Cálculo: Função exponencial" "https://www.youtube.com/watch?v=MSUreYH2bDE" 22
+        , Lesson "Professor Douglas Maioli" "Pré-Cálculo: Logaritmo" "https://www.youtube.com/watch?v=nPE5TXdqug0" 39
+        , Lesson "Principia Matemática" "Somatório do zero: Entenda o que é de uma vez" "https://www.youtube.com/watch?v=AyZCHk9_BPg" 24
+        , Lesson "Principia Matemática" "Entenda ciclo trigonométrico de uma vez por todas" "https://www.youtube.com/watch?v=sFmTiBXcFd0" 19
+        ]
+      )
+    , ( "calculo"
+      , [ Lesson "UNIVESP" "Cálculo I: Limites (parte 1)" "https://www.youtube.com/watch?v=h8mn9FJUrZg" 22
+        , Lesson "Principia Matemática" "O que é uma derivada? (aprenda finalmente)" "https://www.youtube.com/watch?v=-RdvM3J9DpA" 18
+        , Lesson "Equaciona Com Paulo Pereira" "Regras de derivação: Cálculo 1 (#18)" "https://www.youtube.com/watch?v=2NBVVW3XvZc" 21
+        , Lesson "Equaciona Com Paulo Pereira" "Máximos e mínimos (por derivada): Cálculo 1 (#34)" "https://www.youtube.com/watch?v=dDwWaoJlSlA" 21
+        , Lesson "UNIVESP" "Cálculo I: Integral definida - Teorema fundamental do cálculo" "https://www.youtube.com/watch?v=pJpUMUJlLpk" 22
+        , Lesson "UNIVESP" "Cálculo II: Derivada direcional e gradiente" "https://www.youtube.com/watch?v=3ktGwOYFwQk" 21
+        ]
+      )
+    , ( "estatistica"
+      , [ Lesson "Dicasdemat Sandro Curió" "Estatística: Média, moda, mediana, desvio padrão" "https://www.youtube.com/watch?v=mSk2vjGXA90" 10
+        , Lesson "UNIVESP" "Estatística e Probabilidade: Introdução à inferência estatística" "https://www.youtube.com/watch?v=MmWwHz8nsVc" 20
+        , Lesson "UNIVESP" "Estatística Aplicada aos Negócios: Intervalos de confiança" "https://www.youtube.com/watch?v=xMRJpDG8bvs" 19
+        , Lesson "Alana Estatística" "Como fazer teste de hipóteses em 4 passos" "https://www.youtube.com/watch?v=uH3CCIoGbog" 11
+        , Lesson "UNIVESP" "Estatística: Correlação e regressão linear" "https://www.youtube.com/watch?v=uF78_zMorHU" 15
+        , Lesson "ProjetoSigma" "Estatística: Correlação não significa causalidade!" "https://www.youtube.com/watch?v=KJFc_fR6lAE" 19
+        ]
+      )
+    , ( "metodos-numericos"
+      , [ Lesson "Matemática Universitária" "Sistema de ponto flutuante (SPF) e erros numéricos" "https://www.youtube.com/watch?v=usAVN11obrk" 31
+        , Lesson "Matemática Universitária" "Zeros de funções: Método de Newton-Raphson" "https://www.youtube.com/watch?v=l5NE-2k8T8Y" 20
+        , Lesson "UNIVESP" "Cálculo Numérico: Interpolação linear" "https://www.youtube.com/watch?v=OuB9fULYYZ0" 23
+        , Lesson "Prof. Milena Brandão" "Integração numérica: Regra dos trapézios e de Simpson" "https://www.youtube.com/watch?v=Sk-4b64xKeQ" 34
+        , Lesson "UNIVESP" "Modelagem e Simulação: Simulação de Monte Carlo" "https://www.youtube.com/watch?v=_dqcIbabEJk" 22
+        ]
+      )
+    , ( "programacao-competitiva"
+      , [ Lesson "Maratona UFMG" "Busca binária" "https://www.youtube.com/watch?v=s9W9zJrcrzY" 58
+        , Lesson "Maratona UFMG" "SegTree" "https://www.youtube.com/watch?v=OW_nQN-UQhA" 65
+        , Lesson "PET Ciência da Computação UFRN" "Árvore de segmentos: Implementação" "https://www.youtube.com/watch?v=gvaDSThIDhk" 29
+        , Lesson "Maratona UFMG" "Programação dinâmica" "https://www.youtube.com/watch?v=IGBXQVZblxg" 83
+        ]
+      )
+    , ( "computacao-paralela"
+      , [ Lesson "Aulas de Computação" "Lei de Amdahl" "https://www.youtube.com/watch?v=QApHDvt8Hm4" 11
+        , Lesson "dubita illustrandas" "Programação Paralela OpenMP: Aula 1" "https://www.youtube.com/watch?v=1JU931jZP2s" 36
+        , Lesson "Augusto Galego" "Todo dev sênior precisa saber sobre race conditions" "https://www.youtube.com/watch?v=FJ5jSO9PJtc" 21
+        , Lesson "Fernando Emilio Puntel" "MPI na prática: Como vários processos trabalham juntos" "https://www.youtube.com/watch?v=nYRc0UcT_YU" 9
+        , Lesson "Roan Brasil Monteiro" "Por que GPU? Seu primeiro kernel CUDA" "https://www.youtube.com/watch?v=OcRLGGMd-A4" 9
+        ]
+      )
+    , ( "arquitetura-de-computadores"
+      , [ Lesson "Canal TI" "Arquitetura de von Neumann em 6 minutos" "https://www.youtube.com/watch?v=V5qE-u6jGo4" 6
+        , Lesson "UNIVESP" "Organização de Computadores: Arquitetura do conjunto de instruções" "https://www.youtube.com/watch?v=i01yuM5KyNg" 23
+        , Lesson "DesCOMPlica, Oliba!" "Pipeline de instruções: Estágios, hazard de dados e de controle e bypassing" "https://www.youtube.com/watch?v=QnpDwbLHOfY" 14
+        , Lesson "UNIVESP" "Organização de Computadores: Memória cache" "https://www.youtube.com/watch?v=7j7A88izk8E" 24
+        , Lesson "UNIVESP" "Organização de Computadores: Tópicos de entrada e saída" "https://www.youtube.com/watch?v=O2YILF5BfIE" 23
+        ]
+      )
+    , ( "programar-em-c"
+      , [ Lesson "Prof. Felipe Louza (UFU)" "Primeiro programa em linguagem C" "https://www.youtube.com/watch?v=hPHm98pS4zo" 9
+        , Lesson "Prof. Bruno Ribas" "Revisão de ponteiros na linguagem C" "https://www.youtube.com/watch?v=r3ooCq07dOA" 39
+        , Lesson "Prof. Bruno Ribas" "Revisão de ponteiros na linguagem C: Parâmetro por cópia e referência" "https://www.youtube.com/watch?v=9aRluvp7Nc8" 19
+        , Lesson "DesCOMPlica, Oliba!" "Manipulação de strings e biblioteca string.h" "https://www.youtube.com/watch?v=fac-pNtxsdM" 18
+        , Lesson "Pietro Martins de Oliveira" "Estude structs (registros) em C" "https://www.youtube.com/watch?v=-SgbvUL2UVc" 30
+        , Lesson "Programe seu futuro" "Como criar arquivos de cabeçalho .h na linguagem C?" "https://www.youtube.com/watch?v=THTUPFpY-SU" 12
+        ]
+      )
+    , ( "sistemas-embarcados"
+      , [ Lesson "UNIVESP" "Sistemas Embarcados: Introdução aos sistemas embarcados e ao ambiente de desenvolvimento" "https://www.youtube.com/watch?v=NSC_bW4vW0U" 21
+        , Lesson "Manual do Mundo" "Use um Arduino sem ter Arduino!" "https://www.youtube.com/watch?v=CrHJj4OQ6Sw" 28
+        , Lesson "Professor Vargas" "ESP32: Simulação na ferramenta Wokwi" "https://www.youtube.com/watch?v=BZlPE8Fzeck" 16
+        , Lesson "Brincando com Ideias" "Explorando o Arduino: Interrupções" "https://www.youtube.com/watch?v=3IFcafUIkOM" 16
+        , Lesson "WR Kits" "ESP32: Utilizando FreeRTOS e tasks na prática!" "https://www.youtube.com/watch?v=_PKJTS38HM8" 14
+        ]
+      )
+    , ( "paginas-web"
+      , [ Lesson "Curso em Vídeo" "Seu primeiro código HTML" "https://www.youtube.com/watch?v=E6CdIawPTh0" 18
+        , Lesson "Curso em Vídeo" "A diferença entre HTML, CSS e JavaScript" "https://www.youtube.com/watch?v=B4FU3NFRTDw" 27
+        , Lesson "Curso em Vídeo" "Primeiros passos com Flexbox CSS" "https://www.youtube.com/watch?v=YeGn9nGies0" 22
+        , Lesson "Larissa Kich" "Media queries no CSS: O que são e como usar?" "https://www.youtube.com/watch?v=kZTmF63CyPc" 17
+        , Lesson "Rafaella Ballerini" "Como usar acessibilidade web no seu projeto front end na prática!" "https://www.youtube.com/watch?v=zWARLxSSDHI" 13
+        ]
+      )
+    , ( "javascript-no-navegador"
+      , [ Lesson "Curso em Vídeo" "Variáveis e tipos primitivos: Curso JavaScript #05" "https://www.youtube.com/watch?v=Vbabsye7mWo" 32
+        , Lesson "Curso em Vídeo" "Funções: Curso JavaScript #16" "https://www.youtube.com/watch?v=mc3TKp2XzhI" 26
+        , Lesson "Curso em Vídeo" "Introdução ao DOM: Curso JavaScript #09" "https://www.youtube.com/watch?v=WWZX8RWLxIk" 28
+        , Lesson "Curso em Vídeo" "Eventos DOM: Curso JavaScript #10" "https://www.youtube.com/watch?v=wWnBB-mZIvY" 29
+        , Lesson "Mario Souto" "Callbacks, síncrono, assíncrono e event loop no JavaScript" "https://www.youtube.com/watch?v=6lbBaM18X3g" 18
+        , Lesson "Mario Souto" "Como usar async/await? Promises no JavaScript?" "https://www.youtube.com/watch?v=q28lfkBd9F4" 12
+        , Lesson "Tempos Esquisitos" "Armazenando dados na máquina cliente usando local storage" "https://www.youtube.com/watch?v=zmuP_2qmWfE" 11
+        ]
+      )
+    , ( "interacao-humano-computador"
+      , [ Lesson "UNIVESP" "Interface Humano-Computador: Fundamentos de IHC" "https://www.youtube.com/watch?v=cMdbD7PKCqc" 17
+        , Lesson "UNIVESP" "Interface Humano-Computador: Processos e modelos de design de sistemas interativos" "https://www.youtube.com/watch?v=Rzlx9WQ98c8" 24
+        , Lesson "DesCOMPlica, Oliba!" "As dez heurísticas de usabilidade de Jacob Nielsen" "https://www.youtube.com/watch?v=1gBV5PmiQz4" 16
+        , Lesson "DesignTeam" "Testes de usabilidade na prática: Como validar produtos com usuários reais" "https://www.youtube.com/watch?v=HFAmiNVFuj4" 13
+        , Lesson "Thiago Jabur" "Acessibilidade: Visão geral - WCAG - Chrome Lighthouse" "https://www.youtube.com/watch?v=JS13yObcBG8" 15
+        ]
+      )
+    , ( "computacao-grafica"
+      , [ Lesson "Professor Julio Lombaldo" "Matrizes na computação gráfica" "https://www.youtube.com/watch?v=birX8wltc8Y" 10
+        , Lesson "Aldo von Wangenheim" "Computação Gráfica: Transformações básicas em 2D e coordenadas homogêneas" "https://www.youtube.com/watch?v=HYRbRAc2eQI" 52
+        , Lesson "Professor Rafael Ivo" "A pipeline gráfica" "https://www.youtube.com/watch?v=x_6KiG8OocA" 10
+        , Lesson "Educação Branch" "Como funciona o ray tracing em jogos e filmes?" "https://www.youtube.com/watch?v=gGhDYWJUiYY" 29
+        , Lesson "Programação Dinâmica" "Implementando o algoritmo ray tracing do zero" "https://www.youtube.com/watch?v=LlNaI6upK94" 233
+        ]
+      )
+    , ( "jogos-digitais"
+      , [ Lesson "Pingüim Bipolar" "Criando primeiro jogo da sua vida! (usando Godot)" "https://www.youtube.com/watch?v=RO_DD1U1KWg" 31
+        , Lesson "CiaNCI Studio" "GDScript do básico ao avançado: Gameloop" "https://www.youtube.com/watch?v=0RPU8eTF4q4" 12
+        , Lesson "Marcos Game Dev" "Aprenda como usar o delta time para tornar seu jogo independente de frame rate" "https://www.youtube.com/watch?v=PKLyW3_yGUI" 21
+        , Lesson "HashLDash" "Algoritmo AABB para detecção de colisões" "https://www.youtube.com/watch?v=gkwpFS9zNBU" 15
+        , Lesson "Fábrica de Jogos" "Estruturando mecânicas de jogos no game design" "https://www.youtube.com/watch?v=V_2n4fOG8wg" 19
+        , Lesson "Fábrica de Jogos" "Técnicas de balanceamento de jogos no game design" "https://www.youtube.com/watch?v=hLzqN9J40yE" 16
+        ]
+      )
+    , ( "testes-e-refatoracao"
+      , [ Lesson "Attekita Dev" "Descomplicando testes unitários! (guia rápido para iniciantes na programação)" "https://www.youtube.com/watch?v=HcDJdKfm5nA" 13
+        , Lesson "Eduardo Mendes" "O mínimo que você deveria saber sobre testes unitários" "https://www.youtube.com/watch?v=pZvhZ-Lr-PE" 45
+        , Lesson "Full Cycle" "Testes unitários, integração e E2E: Você realmente sabe a diferença?" "https://www.youtube.com/watch?v=5HBS5M97wXo" 14
+        , Lesson "Código Fonte TV" "TDD (Test Driven Development): Dicionário do programador" "https://www.youtube.com/watch?v=bLdEypr2e-8" 8
+        , Lesson "Filipe Deschamps" "Refatoração de código com mestre Martin Fowler (dicas importantes)" "https://www.youtube.com/watch?v=H__7Kx8Z7hE" 17
+        ]
+      )
+    , ( "servicos-web"
+      , [ Lesson "Rocketseat" "O que é API? REST e RESTful?" "https://www.youtube.com/watch?v=ghTrp1x_1As" 34
+        , Lesson "Dev Aprender" "Como criar uma API com Python do zero" "https://www.youtube.com/watch?v=FBLAV1SbJFk" 22
+        , Lesson "Eduardo Mendes" "Curso de FastAPI: Fundamentos do desenvolvimento web" "https://www.youtube.com/watch?v=JFJErxis_ZM" 102
+        , Lesson "iLucianoDev" "Cookies, sessões e JWT: do cookie ao token opaco" "https://www.youtube.com/watch?v=3UQkw1JLS4w" 10
+        ]
+      )
+    , ( "engenharia-de-software"
+      , [ Lesson "UNIVESP" "Engenharia de Software: Introdução à engenharia de software" "https://www.youtube.com/watch?v=AJmCNoi9NTI" 20
+        , Lesson "Agilizando!" "Requisitos ágeis: Como escrever histórias de usuário incríveis!" "https://www.youtube.com/watch?v=yG6GUqrje1k" 7
+        , Lesson "Gustavo Caetano" "O que é engenharia de requisitos" "https://www.youtube.com/watch?v=i5WR9xFKg70" 10
+        , Lesson "Código Fonte TV" "Git Flow: Dicionário do programador" "https://www.youtube.com/watch?v=oweffeS8TRc" 9
+        , Lesson "Gustavo Caetano" "Como fazer um pull request: Git e GitHub" "https://www.youtube.com/watch?v=IMerCpaT_zM" 20
+        , Lesson "Mario Souto" "O que é CI e CD? Como usar GitHub Actions?" "https://www.youtube.com/watch?v=IKjcdYQvcDo" 20
+        ]
+      )
+    , ( "etica-e-privacidade"
+      , [ Lesson "Me Julga, Cíntia Brunelli" "Direito digital e LGPD (resumo): Lei Geral de Proteção de Dados Pessoais" "https://www.youtube.com/watch?v=So9Lhgbq2sk" 13
+        , Lesson "*desinformante" "O que é o Marco Civil da Internet?" "https://www.youtube.com/watch?v=L0mKvO27n_g" 5
+        , Lesson "Código Fonte TV" "Licenças de software: Dicionário do programador" "https://www.youtube.com/watch?v=fPfzp6ov2bQ" 14
+        , Lesson "TV Univap" "Racismo algorítmico: Do que se trata?" "https://www.youtube.com/watch?v=GqeaDEMp_PY" 24
+        , Lesson "UNIVESP" "Impactos da Computação na Sociedade: Ética e inteligência artificial" "https://www.youtube.com/watch?v=p4QwU2Y5JGE" 22
+        , Lesson "UNIVESP" "Impactos da Computação na Sociedade: A ética profissional em computação" "https://www.youtube.com/watch?v=gtO20bGQgbY" 21
+        ]
+      )
+    , ( "arquitetura-de-software"
+      , [ Lesson "Filipe Deschamps" "SOLID fica fácil com essas ilustrações" "https://www.youtube.com/watch?v=6SfrO3D4dHM" 20
+        , Lesson "Augusto Galego" "Arquitetura hexagonal: Explicação de um dev sr." "https://www.youtube.com/watch?v=LHhm1gzIzOE" 15
+        , Lesson "Renato Augusto" "Padrão de projeto Strategy: Tudo o que você precisa saber sobre esse design pattern" "https://www.youtube.com/watch?v=DzlXwgsc_AU" 22
+        , Lesson "Otávio Miranda" "Observer teoria: Padrões de projeto" "https://www.youtube.com/watch?v=iMV1aHaijhQ" 11
+        , Lesson "Augusto Galego" "Quando usar monolitos vs microserviços" "https://www.youtube.com/watch?v=ooJjxNsQnK4" 22
+        ]
+      )
+    , ( "nuvem-e-conteineres"
+      , [ Lesson "Slackjeff" "Configuração completa do servidor SSH" "https://www.youtube.com/watch?v=VX3phETfmZ8" 29
+        , Lesson "Diolinux" "O mínimo que você precisa saber sobre Docker!" "https://www.youtube.com/watch?v=ntbpIfS44Gw" 14
+        , Lesson "Fabio Akita" "Entendendo funcionamento de containers" "https://www.youtube.com/watch?v=85k8se4Zo70" 52
+        , Lesson "Código Fonte TV" "Kubernetes: Dicionário do programador" "https://www.youtube.com/watch?v=mVL0nOM3AGo" 9
+        , Lesson "O Back Dev" "Monitoramento e observabilidade (logs, métricas e traces)" "https://www.youtube.com/watch?v=qffRr6b908w" 19
+        ]
+      )
+    , ( "projeto-final"
+      , [ Lesson "Programação Dinâmica" "7 ideias para TCC (Trabalho de Conclusão de Curso) em computação" "https://www.youtube.com/watch?v=1nvDIeR8mr4" 19
+        , Lesson "Gabriel Valle" "O que é MVP (produto mínimo viável)? Exemplos práticos" "https://www.youtube.com/watch?v=i6nWH7STrb4" 6
+        , Lesson "Fernanda Kipper" "Como criar seus READMEs? Guia do README completo" "https://www.youtube.com/watch?v=k4Rsy8GbKE0" 26
+        , Lesson "TCC Prático" "Apresentação de TCC: Roteiro de apresentação de TCC" "https://www.youtube.com/watch?v=L3tZAUAu23I" 13
+        ]
+      )
+    , ( "modelagem-e-sql"
+      , [ Lesson "UNIVESP" "Banco de Dados: Modelo entidade-relacionamento (MER) - Parte I" "https://www.youtube.com/watch?v=IpFn-KsWPW0" 19
+        , Lesson "DesCOMPlica, Oliba!" "Normalização de dados em bancos de dados (1FN, 2FN, 3FN)" "https://www.youtube.com/watch?v=TOFZQ5wm1UI" 18
+        , Lesson "Curso em Vídeo" "Curso MySQL #11: SELECT (parte 1)" "https://www.youtube.com/watch?v=GaOlyL3Uv9M" 35
+        , Lesson "Cod3r Cursos" "Bancos relacionais! Conheça os JOINs do SQL" "https://www.youtube.com/watch?v=165r4qUvp8Q" 15
+        , Lesson "Programação Dinâmica" "Como usar GROUP BY, HAVING e CASE em consultas SQL na prática" "https://www.youtube.com/watch?v=VRPsBvN4hyY" 21
+        , Lesson "Curso em Vídeo" "Banco de Dados com Python: SQLite, consultas e SQL injection" "https://www.youtube.com/watch?v=lb1eN-D5v9Y" 36
+        ]
+      )
+    , ( "inteligencia-artificial"
+      , [ Lesson "Hemerson Pistori" "Busca em espaço de estados em inteligência artificial" "https://www.youtube.com/watch?v=nwvGg94ivac" 26
+        , Lesson "UNIVESP" "Inteligência Artificial: Busca informada - Heurísticas" "https://www.youtube.com/watch?v=Y9Rs90WBZb8" 24
+        , Lesson "Eduardo Beckemkamp" "Minimax e poda alfa-beta" "https://www.youtube.com/watch?v=ceU9sNFaSM8" 14
+        , Lesson "Prof. Faria" "Problema de satisfação de restrição (PSR)" "https://www.youtube.com/watch?v=hdMZxZkhV_s" 30
+        , Lesson "UFABC HAL" "Inteligência Artificial: Processo de decisão de Markov" "https://www.youtube.com/watch?v=GiPXPvk3OKc" 24
+        ]
+      )
+    , ( "recuperacao-de-informacao"
+      , [ Lesson "Marcos André Silveira Kutova" "Listas invertidas" "https://www.youtube.com/watch?v=dRQYShH-Nxw" 19
+        , Lesson "IA Expert Academy" "TF-IDF (Term Frequency - Inverse Document Frequency)" "https://www.youtube.com/watch?v=RVx_QYZPGaU" 9
+        , Lesson "Cursos Online de Computação da UFAM" "Recuperação de Informação: BM25" "https://www.youtube.com/watch?v=pRyuk8u2vT0" 22
+        , Lesson "DataStax Developers" "Embeddings e vector search para IA generativa: O que são, como gerar e usar" "https://www.youtube.com/watch?v=ygRurMXa5uw" 12
+        ]
+      )
+    , ( "paradigmas-de-programacao"
+      , [ Lesson "Bóson Treinamentos" "O que são paradigmas de programação" "https://www.youtube.com/watch?v=UubmwhIbHUY" 17
+        , Lesson "Augusto Galego" "Os paradigmas da programação explicados" "https://www.youtube.com/watch?v=7R6CIDND87Y" 24
+        , Lesson "UNIVESP" "Programação Orientada a Objetos: Herança e polimorfismo - Parte 1" "https://www.youtube.com/watch?v=cmxIBX44Uws" 18
+        , Lesson "Mauricio Eloy" "Programação funcional: map, filter e reduce" "https://www.youtube.com/watch?v=hdXsufVSB7o" 13
+        , Lesson "IA Expert Academy" "Introdução à linguagem Prolog: Parte 1" "https://www.youtube.com/watch?v=omLANiMqbuY" 22
+        ]
+      )
+    , ( "criptografia"
+      , [ Lesson "Professor Paiva" "Protocolo criptográfico Diffie-Hellman explicado" "https://www.youtube.com/watch?v=y4v8tdU7nmk" 11
+        , Lesson "Gean Marques" "Algoritmo RSA: Como funciona" "https://www.youtube.com/watch?v=yqo3Xa06tZc" 14
+        , Lesson "LSEC ICMC USP" "Criptografia de curvas elípticas (ECC)" "https://www.youtube.com/watch?v=AEVrpvaObdI" 21
+        ]
+      )
     ]

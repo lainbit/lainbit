@@ -67,6 +67,7 @@ type Topic =
   , resources :: Array Resource
   , lessons :: Array Lesson
   , project :: String
+  , step :: Maybe Int
   , status :: Status
   }
 

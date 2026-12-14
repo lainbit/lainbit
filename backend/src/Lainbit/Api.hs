@@ -63,6 +63,7 @@ data TopicView = TopicView
   , resources :: [Resource]
   , lessons :: [Lesson]
   , project :: Text
+  , step :: Maybe Int
   , status :: Status
   }
   deriving stock (Show, Generic)

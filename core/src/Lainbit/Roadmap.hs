@@ -39,12 +39,14 @@ courseName = \case
 data Track
   = Foundations
   | Mathematics
-  | Functional
+  | Interfaces
   | Algorithms
   | Systems
+  | Software
+  | Intelligence
   | Languages
   | Theory
-  | Intelligence
+  | Functional
   | Writing
   | Portuguese
   | SchoolMath
@@ -61,12 +63,14 @@ trackName :: Track -> Text
 trackName = \case
   Foundations -> "Fundamentos"
   Mathematics -> "Matemática"
-  Functional -> "Haskell"
+  Interfaces -> "Web e interfaces"
   Algorithms -> "Algoritmos"
   Systems -> "Sistemas"
+  Software -> "Construir software"
+  Intelligence -> "Dados e IA"
   Languages -> "Linguagens"
   Theory -> "Teoria"
-  Intelligence -> "Aprendizado de máquina"
+  Functional -> "Haskell"
   Writing -> "Redação"
   Portuguese -> "Linguagens"
   SchoolMath -> "Matemática"

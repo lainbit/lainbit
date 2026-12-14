@@ -115,9 +115,11 @@ scenes =
   , ("Foundations", "Notebook")
   , ("Mathematics", "Esquadro")
   , ("SchoolMath", "Gráfico")
+  , ("Interfaces", "Janela")
   , ("Functional", "Lambda")
   , ("Algorithms", "Degraus")
   , ("Systems", "Servidor")
+  , ("Software", "Blocos")
   , ("Languages", "Código")
   , ("Theory", "Fita")
   , ("Intelligence", "Rede")
@@ -167,12 +169,14 @@ trackLook track = Look chosen (Just (T.pack (show track)))
     chosen = case track of
       Foundations -> blue
       Mathematics -> yellow
-      Functional -> purple
+      Interfaces -> purple
       Algorithms -> coral
       Systems -> green
+      Software -> sand
+      Intelligence -> lime
       Languages -> orange
       Theory -> pink
-      Intelligence -> lime
+      Functional -> purple
       Writing -> coral
       Portuguese -> yellow
       SchoolMath -> blue

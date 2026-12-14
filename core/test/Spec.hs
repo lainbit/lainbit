@@ -5,7 +5,7 @@ import Data.Set qualified as Set
 import Data.Text qualified as T
 import Data.Time.Calendar (Day, addDays, fromGregorian)
 import EditorSpec qualified
-import Lainbit.Curriculum (curriculum)
+import Lainbit.Curriculum (curriculum, essentials, stepOf)
 import Lainbit.Notes (Backlink (..), Page (..), backlinks)
 import Lainbit.Outline
 import Lainbit.Progress
@@ -88,6 +88,18 @@ main = hspec $ do
         , p <- t.prereqs
         , Map.lookup p trackOf == Just t.track
         ]
+
+    it "the essential path visits every prerequisite before it is needed" $
+      sequence_
+        [ stepOf p `shouldSatisfy` maybe False (\place -> Just place < stepOf t.slug)
+        | t <- curriculum
+        , t.slug `elem` essentials
+        , p <- t.prereqs
+        ]
+
+    it "the essential path visits known topics once" $ do
+      Set.size (Set.fromList essentials) `shouldBe` length essentials
+      Set.fromList essentials `shouldSatisfy` (`Set.isSubsetOf` Set.fromList (map (.slug) curriculum))
 
     it "suggests only available topics to a beginner" $ do
       let next = suggestions Set.empty Set.empty curriculum
