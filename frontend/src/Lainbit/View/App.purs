@@ -13,7 +13,8 @@ import Effect.Exception (message, try)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
-import Lainbit.Copy as Copy
+import Lainbit.Copy.Bring (bring)
+import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
 import Lainbit.Exam as Exam
 import Lainbit.Exam.Days as Days
@@ -185,7 +186,22 @@ mkApp = do
           Left failure -> onError (message failure)
           Right { file, at } -> setCopied { file: Just file, latest: Just at }
 
-      ownCopies = { today: examDay, latest: copied.latest, file: copied.file, save: saveCopy, bring: Copy.bring settle onError }
+      ownCopies =
+        { today: examDay
+        , latest: copied.latest
+        , file: copied.file
+        , save: saveCopy
+        , bring: bring settle onError
+        }
+
+      copyCommands =
+        [ { words: "salvar exportar copia backup computador zip"
+          , choice: { label: "Baixar minhas notas", hint: "cópia em .zip", run: ownCopies.save }
+          }
+        , { words: "importar restaurar copia backup zip"
+          , choice: { label: "Trazer de uma cópia", hint: "abrir um .zip", run: ownCopies.bring }
+          }
+        ]
 
     useEffectOnce do
       refreshPages
@@ -423,7 +439,14 @@ mkApp = do
           , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe course shownCourse) route, screen ])
           , sidePage
-          , customize { settings, change: changeSettings, isOpen: customizing, opener: customizeButton, close: setCustomizing \_ -> false, copies: if Device.active then Just (copies ownCopies) else Nothing }
+          , customize
+              { settings
+              , change: changeSettings
+              , isOpen: customizing
+              , opener: customizeButton
+              , close: setCustomizing \_ -> false
+              , copies: if Device.active then Just (copies ownCopies) else Nothing
+              }
           , if searching then palette
               { pages
               , topics: plan.topics
@@ -432,11 +455,7 @@ mkApp = do
                   _ -> recent
               , onCreate: createNamed Nothing
               , onCustomize: setCustomizing \_ -> true
-              , commands: if Device.active then
-                  [ { words: "salvar exportar copia backup computador zip", choice: { label: "Baixar minhas notas", hint: "cópia em .zip", run: ownCopies.save } }
-                  , { words: "importar restaurar copia backup zip", choice: { label: "Trazer de uma cópia", hint: "abrir um .zip", run: ownCopies.bring } }
-                  ]
-                else []
+              , commands: if Device.active then copyCommands else []
               , onClose: setSearching false
               }
             else empty
