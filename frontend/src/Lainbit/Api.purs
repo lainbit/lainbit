@@ -18,21 +18,25 @@ module Lainbit.Api
 
 import Prelude
 
-import Control.Promise (Promise, toAffE)
+import Control.Promise (toAffE)
 import Data.Argonaut.Core (Json, stringify)
 import Data.Argonaut.Decode (class DecodeJson, decodeJson, parseJson, printJsonDecodeError)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (Either(..))
+import Data.Foldable (for_)
 import Data.Maybe (Maybe(..))
-import Data.Nullable (Nullable, toNullable)
+import Data.MediaType.Common (applicationJSON)
+import Data.Nullable (toNullable)
 import Effect (Effect)
 import Effect.Aff (Aff, error, message, runAff_, throwError)
-import Effect.Uncurried (EffectFn3, runEffectFn3)
+import Effect.Class (liftEffect)
+import Effect.Uncurried (runEffectFn3)
+import Lainbit.Browser (call, get, page, set, thing) as Browser
 import Lainbit.Device as Device
 import Lainbit.Route (encodeSegment)
+import Foreign.Object as Object
+import Web.File.Blob as Blob
 import Lainbit.Types (Ahead, Block, Card, Grade, Page, PageInfo, Roadmap, Stats, TopicUpdate, gradeName)
-
-foreign import requestImpl :: EffectFn3 String String (Nullable String) (Promise String)
 
 run :: forall a. (String -> Effect Unit) -> Aff a -> (a -> Effect Unit) -> Effect Unit
 run onError request onSuccess = runAff_ finish request
@@ -85,7 +89,27 @@ touch = send "POST" "/api/activity" (Just (encodeJson {}))
 
 send :: forall a. DecodeJson a => String -> String -> Maybe Json -> Aff a
 send method path body = do
-  raw <- toAffE (runEffectFn3 (if Device.active then Device.request else requestImpl) method path (toNullable (map stringify body)))
+  let content = map stringify body
+  raw <- if Device.active then toAffE (runEffectFn3 Device.request method path (toNullable content)) else fetched method path content
   case parseJson raw >>= decodeJson of
     Left e -> throwError (error (printJsonDecodeError e))
     Right a -> pure a
+
+fetched :: String -> String -> Maybe String -> Aff String
+fetched method path body = do
+  options <- liftEffect do
+    let options = Browser.thing (Object.singleton "method" method)
+    for_ body \content -> do
+      Browser.set "body" content options
+      Browser.set "headers" (Object.singleton "Content-Type" "application/json") options
+      Browser.set "keepalive" (Blob.size (Blob.fromString content applicationJSON) < keepaliveLimit) options
+    pure options
+  response <- toAffE (Browser.call "fetch" [ Browser.thing path, options ] Browser.page)
+  text <- toAffE (Browser.call "text" [] response)
+  isOk <- liftEffect (Browser.get "ok" response)
+  status <- liftEffect (Browser.get "status" response)
+  if isOk then pure text
+  else throwError (error (if text == "" then "Erro HTTP " <> show (status :: Int) else text))
+
+keepaliveLimit :: Number
+keepaliveLimit = 60000.0

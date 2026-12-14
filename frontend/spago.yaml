@@ -13,17 +13,25 @@ package:
     - foldable-traversable
     - foreign-object
     - integers
+    - js-date
     - js-timers
     - maybe
+    - media-types
     - nullable
     - numbers
+    - ordered-collections
     - prelude
     - react-basic
     - react-basic-dom
     - react-basic-hooks
+    - refs
     - strings
     - tuples
+    - unsafe-coerce
+    - unsafe-reference
     - web-dom
+    - web-events
+    - web-file
     - web-html
   bundle:
     module: Main

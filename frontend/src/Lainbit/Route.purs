@@ -5,6 +5,7 @@ module Lainbit.Route
   , href
   , opening
   , navigate
+  , setHash
   , listen
   , onShiftOpen
   , encodeSegment
@@ -13,18 +14,29 @@ module Lainbit.Route
 
 import Prelude
 
+import Data.Either (either)
 import Data.Foldable (for_)
+import Data.Int as Int
+import Data.JSDate as JSDate
 import Data.Maybe (Maybe(..))
-import Data.String (Pattern(..), split)
+import Data.String (Pattern(..), joinWith, length, split)
 import Effect (Effect)
-import Lainbit.Types (Course(..))
+import Effect.Exception (try)
+import Effect.Unsafe (unsafePerformEffect)
+import Lainbit.Browser (call, find, get, hear, page, run, thing)
+import Web.DOM.Element as Element
+import Web.DOM.ParentNode (QuerySelector(..))
+import Web.HTML (window)
+import Web.HTML.Location as Location
+import Web.HTML.Window as Window
 
 data Route
   = Journal
   | Library
   | Graph
-  | Trail Course
+  | Trail
   | Topic String
+  | Room { slug :: String, video :: String }
   | Progress
   | Review
   | Page String
@@ -36,22 +48,53 @@ data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Setup
 
 derive instance Eq Corner
 
-foreign import encodeSegment :: String -> String
-foreign import decodeSegment :: String -> String
-foreign import currentHash :: Effect String
-foreign import setHash :: String -> Effect Unit
-foreign import onHashChange :: Effect Unit -> Effect (Effect Unit)
-foreign import onShiftClick :: (String -> Effect Unit) -> Effect (Effect Unit)
+encodeSegment :: String -> String
+encodeSegment text = unsafePerformEffect (call "encodeURIComponent" [ thing text ] page)
 
-foreign import todayIso :: Effect String
+decodeSegment :: String -> String
+decodeSegment text = unsafePerformEffect (either (const text) identity <$> try (call "decodeURIComponent" [ thing text ] page))
+
+currentHash :: Effect String
+currentHash = window >>= Window.location >>= Location.hash
+
+setHash :: String -> Effect Unit
+setHash hash = window >>= Window.location >>= Location.setHash hash
+
+onHashChange :: Effect Unit -> Effect (Effect Unit)
+onHashChange effect = hear "hashchange" false page (const effect)
+
+onShiftClick :: (String -> Effect Unit) -> Effect (Effect Unit)
+onShiftClick open = hear "click" true page \event -> do
+  isShift <- get "shiftKey" event
+  target <- find "target" event
+  when isShift $ for_ (target >>= Element.fromEventTarget) \element -> do
+    link <- Element.closest (QuerySelector "a[href^=\"#/pagina/\"]") element
+    for_ link \found -> do
+      run "preventDefault" [] event
+      run "stopPropagation" [] event
+      address <- Element.getAttribute "href" found
+      for_ address open
+
+todayIso :: Effect String
+todayIso = do
+  today <- JSDate.now
+  year <- JSDate.getFullYear today
+  month <- JSDate.getMonth today
+  day <- JSDate.getDate today
+  pure (joinWith "-" (map padded [ year, month + 1.0, day ]))
+  where
+  padded number = let text = show (Int.floor number) in if length text == 1 then "0" <> text else text
 
 parse :: String -> Route
 parse hash = case split (Pattern "/") hash of
   [ "#", "notas" ] -> Library
   [ "#", "mapa" ] -> Graph
-  [ "#", "trilha", "enem" ] -> Trail Enem
-  [ "#", "trilha", _ ] -> Trail Computing
+  [ "#", "trilha", "enem" ] -> Exam Subjects
+  [ "#", "trilha" ] -> Trail
+  [ "#", "trilha", _ ] -> Trail
   [ "#", "assunto", slug ] -> Topic (decodeSegment slug)
+  [ "#", "aula", video ] -> Room { slug: "", video: decodeSegment video }
+  [ "#", "aula", slug, video ] -> Room { slug: decodeSegment slug, video: decodeSegment video }
   [ "#", "revisao" ] -> Review
   [ "#", "progresso" ] -> Progress
   [ "#", "pagina", name ] | name /= "" -> Page (decodeSegment name)
@@ -69,9 +112,10 @@ href = case _ of
   Journal -> "#/"
   Library -> "#/notas"
   Graph -> "#/mapa"
-  Trail Computing -> "#/trilha/computacao"
-  Trail Enem -> "#/trilha/enem"
+  Trail -> "#/trilha"
   Topic slug -> "#/assunto/" <> encodeSegment slug
+  Room { slug: "", video } -> "#/aula/" <> encodeSegment video
+  Room { slug, video } -> "#/aula/" <> encodeSegment slug <> "/" <> encodeSegment video
   Review -> "#/revisao"
   Progress -> "#/progresso"
   Page name -> "#/pagina/" <> encodeSegment name

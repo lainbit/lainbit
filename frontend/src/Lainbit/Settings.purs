@@ -15,11 +15,14 @@ import Data.Argonaut.Core (stringify)
 import Data.Argonaut.Decode (decodeJson, parseJson)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (hush)
-import Data.Maybe (fromMaybe)
+import Data.FoldableWithIndex (forWithIndex_)
+import Data.Maybe (fromMaybe, isJust, maybe)
+import Data.Nullable (toMaybe)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Browser (Thing, call, find, get, page, run, set, thing)
 import Lainbit.Dom (store, stored)
 import Lainbit.Stage as Stage
 
@@ -33,8 +36,28 @@ type Choice = { value :: String, label :: String }
 
 type Setting = { key :: String, label :: String, preview :: Preview, standard :: String, choices :: Array Choice }
 
-foreign import paint :: Settings -> Effect Unit
-foreign import changesColors :: Settings -> Effect Boolean
+paint :: Settings -> Effect Unit
+paint settings = do
+  document <- get "document" page
+  shown <- get "documentElement" document >>= get "dataset"
+  forWithIndex_ (Object.delete "css" settings) \key chosen -> set key chosen shown
+  found <- toMaybe <$> call "getElementById" [ thing "custom-css" ] document
+  sheet <- maybe (newSheet document) pure found
+  set "textContent" (fromMaybe "" (Object.lookup "css" settings)) sheet
+
+newSheet :: Thing -> Effect Thing
+newSheet document = do
+  sheet <- call "createElement" [ thing "style" ] document
+  set "id" "custom-css" sheet
+  get "head" document >>= run "append" [ sheet ]
+  pure sheet
+
+changesColors :: Settings -> Effect Boolean
+changesColors settings = do
+  shown <- get "document" page >>= get "documentElement" >>= get "dataset"
+  theme <- find "theme" shown
+  accent <- find "accent" shown
+  pure (isJust theme && (theme /= Object.lookup "theme" settings || accent /= Object.lookup "accent" settings))
 
 apply :: Settings -> Effect Unit
 apply settings = do
