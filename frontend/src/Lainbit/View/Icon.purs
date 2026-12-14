@@ -13,6 +13,10 @@ module Lainbit.View.Icon
   , table
   , callout
   , contents
+  , bearLost
+  , bearUnsure
+  , bearCalm
+  , bearHappy
   , rowAdd
   , rowDrop
   , columnAdd
@@ -58,6 +62,7 @@ module Lainbit.View.Icon
   ) where
 
 import Data.Functor (map)
+import Data.Semigroup ((<>))
 import React.Basic (JSX)
 import React.Basic.DOM.SVG as SVG
 
@@ -83,10 +88,10 @@ code :: JSX
 code = icon [ "M8 7l-5 5 5 5", "M16 7l5 5-5 5" ]
 
 task :: JSX
-task = icon [ "M5 4h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1z", "M8 12l3 3 5-6" ]
+task = icon [ "M6.500 4h11a2.500 2.500 0 012.500 2.500v11a2.500 2.500 0 01-2.500 2.500h-11A2.500 2.500 0 014 17.500v-11A2.500 2.500 0 016.500 4z", "M8.500 12.200l2.500 2.500 4.700-5.200" ]
 
 card :: JSX
-card = icon [ "M4 8h12v12H4z", "M8 8V4h12v12h-4" ]
+card = icon [ "M6 8.500h7.500a2 2 0 012 2V18a2 2 0 01-2 2H6a2 2 0 01-2-2v-7.500a2 2 0 012-2z", "M8.500 5.200A2 2 0 0110.300 4H18a2 2 0 012 2v7.700a2 2 0 01-1.200 1.800" ]
 
 formula :: JSX
 formula = icon [ "M17 5H7l6 7-6 7h10" ]
@@ -119,7 +124,7 @@ list :: JSX
 list = icon [ "M5 6h.01", "M5 12h.01", "M5 18h.01", "M10 6h10", "M10 12h10", "M10 18h10" ]
 
 numbers :: JSX
-numbers = icon [ "M4 5l2-1v6", "M4 14h2.500L4 20h3", "M11 6h9", "M11 12h9", "M11 18h9" ]
+numbers = icon [ "M4 5.500L5.800 4.500V10", "M4 15.200a1.600 1.600 0 113 .8L4 19.500h3.200", "M11.500 7H20", "M11.500 17H20" ]
 
 quote :: JSX
 quote = icon [ "M5 5v14", "M10 8h9", "M10 12h9", "M10 16h5" ]
@@ -128,19 +133,19 @@ divider :: JSX
 divider = icon [ "M4 12h16" ]
 
 blank :: JSX
-blank = icon [ "M4 12h3", "M17 12h3", "M9 8h6v8H9z" ]
+blank = icon [ "M8 7H6a2.500 2.500 0 00-2.500 2.500v5A2.500 2.500 0 006 17h2", "M16 7h2a2.500 2.500 0 012.500 2.500v5A2.500 2.500 0 0118 17h-2", "M9.500 12h.01", "M14.500 12h.01" ]
 
 choices :: JSX
-choices = icon [ "M6 4a2 2 0 100 4 2 2 0 000-4z", "M6 16a2 2 0 100 4 2 2 0 000-4z", "M12 6h8", "M12 18h8", "M12 12h8", "M4 12l1.500 1.500L8 11" ]
+choices = icon [ "M6.500 4.500a2.500 2.500 0 100 5 2.500 2.500 0 000-5z", "M4 17l2 2 3.500-4", "M13 7h7", "M13 17h7" ]
 
 page :: JSX
-page = icon [ "M6 4h8l4 4v12H6z", "M14 4v4h4" ]
+page = icon [ "M13.500 3.500H8A2.500 2.500 0 005.500 6v12A2.500 2.500 0 008 20.500h8a2.500 2.500 0 002.500-2.500V8.500z", "M13.500 3.500v5h5" ]
 
 day :: JSX
-day = icon [ "M4 6h16v14H4z", "M4 10h16", "M8 4v4", "M16 4v4" ]
+day = icon [ "M6.500 5.500h11A2.500 2.500 0 0120 8v9.500a2.500 2.500 0 01-2.500 2.500h-11A2.500 2.500 0 014 17.500V8a2.500 2.500 0 012.500-2.500z", "M4 11h16", "M8.500 3v4", "M15.500 3v4" ]
 
 block :: JSX
-block = icon [ "M4 5h16v14H4z", "M8 10l2 2-2 2", "M13 14h3" ]
+block = icon [ "M6 5h12a2.500 2.500 0 012.500 2.500v9A2.500 2.500 0 0118 19H6a2.500 2.500 0 01-2.500-2.500v-9A2.500 2.500 0 016 5z", "M7.500 9.500L10 12l-2.500 2.500", "M13 14.500h3.500" ]
 
 undo :: JSX
 undo = icon [ "M8 5L4 9l4 4", "M4 9h10a5 5 0 010 10h-4" ]
@@ -152,13 +157,13 @@ grip :: JSX
 grip = icon [ "M9 6h.01", "M15 6h.01", "M9 12h.01", "M15 12h.01", "M9 18h.01", "M15 18h.01" ]
 
 sliders :: JSX
-sliders = icon [ "M4 7h10", "M18 7h2", "M16 5v4", "M4 17h2", "M10 17h10", "M8 15v4" ]
+sliders = icon [ "M4 8h7", "M16 8h4", "M13.500 5.500a2.500 2.500 0 100 5 2.500 2.500 0 000-5z", "M4 16h2", "M11 16h9", "M8.500 13.500a2.500 2.500 0 100 5 2.500 2.500 0 000-5z" ]
 
 copy :: JSX
-copy = icon [ "M9 9h11v11H9z", "M5 15H4V4h11v1" ]
+copy = icon [ "M11 9h7a2 2 0 012 2v7a2 2 0 01-2 2h-7a2 2 0 01-2-2v-7a2 2 0 012-2z", "M5.500 15A2 2 0 014 13V6a2 2 0 012-2h7a2 2 0 012 1.500" ]
 
 trash :: JSX
-trash = icon [ "M4 7h16", "M9 7V4h6v3", "M6 7l1 13h10l1-13" ]
+trash = icon [ "M4 7h16", "M9 7V5.500A1.500 1.500 0 0110.500 4h3A1.500 1.500 0 0115 5.500V7", "M6 7l.8 11a2 2 0 002 2h6.400a2 2 0 002-2L18 7" ]
 
 up :: JSX
 up = icon [ "M12 19V5", "M6 11l6-6 6 6" ]
@@ -213,10 +218,10 @@ heading :: JSX
 heading = icon [ "M4 6v12", "M12 6v12", "M4 12h8", "M16 10.500a2 2 0 112 2.500a2 2 0 11-2.200 2.500" ]
 
 highlight :: JSX
-highlight = icon [ "M8 14l-3 3 2 2 3-3", "M8 14l8-10 4 4-10 8z", "M13 20h7" ]
+highlight = icon [ "M9 13.500l6.800-8.700a1.800 1.800 0 012.700-.1l.9.900a1.800 1.800 0 01-.1 2.700L10.500 15z", "M9 13.500L6 17.500h4.500V15", "M4 21h16" ]
 
 table :: JSX
-table = icon [ "M4 5h16v14H4z", "M4 10h16", "M4 14.500h16", "M12 5v14" ]
+table = icon [ "M6 5h12a2.500 2.500 0 012.500 2.500v9A2.500 2.500 0 0118 19H6a2.500 2.500 0 01-2.500-2.500v-9A2.500 2.500 0 016 5z", "M3.500 10.500h17", "M11 10.500V19" ]
 
 rowAdd :: JSX
 rowAdd = icon [ "M4 5h16v6H4z", "M12 14v7", "M8.500 17.500h7" ]
@@ -231,7 +236,24 @@ columnDrop :: JSX
 columnDrop = icon [ "M5 4h6v16H5z", "M15 9l6 6", "M21 9l-6 6" ]
 
 callout :: JSX
-callout = icon [ "M4 5h16v14H4z", "M8 10v4", "M12 10h4", "M12 14h4" ]
+callout = icon [ "M9.500 17.500h5", "M10.500 21h3", "M9.500 14.500A6 6 0 1114.500 14.500z" ]
 
 contents :: JSX
 contents = icon [ "M4 6h16", "M8 11h12", "M8 16h12", "M4 11h.01", "M4 16h.01" ]
+
+bearLost :: JSX
+bearLost = bear [ "M7.800 11.200l2-1.100", "M16.200 11.200l-2-1.100", "M9.300 13h.01", "M14.700 13h.01", "M10 17c1.200-1.200 2.800-1.200 4 0" ]
+
+bearUnsure :: JSX
+bearUnsure = bear [ "M9 12h.01", "M15 12h.01", "M10 16.500h4" ]
+
+bearCalm :: JSX
+bearCalm = bear [ "M9 12h.01", "M15 12h.01", "M9.500 15.500c1.500 1.600 3.500 1.600 5 0" ]
+
+bearHappy :: JSX
+bearHappy = bear [ "M8 12.200c.6-1.200 1.800-1.200 2.400 0", "M13.600 12.200c.6-1.200 1.800-1.200 2.400 0", "M9 15.200h6c-.3 3.200-5.700 3.200-6 0z" ]
+
+bear :: Array String -> JSX
+bear face = icon ([ head ] <> face)
+  where
+  head = "M7.200 5.600a3 3 0 10-3.400 4.200 8.600 8.600 0 1016.400 0 3 3 0 10-3.400-4.200 9.500 9.500 0 00-9.600 0z"
