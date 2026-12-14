@@ -3,6 +3,8 @@ module Lainbit.Look
   , track
   , page
   , toneOf
+  , inked
+  , paintOf
   , colors
   , scenes
   , Sky
@@ -15,6 +17,7 @@ import Data.Array as Array
 import Data.Char (toCharCode)
 import Data.Foldable (foldl)
 import Data.Maybe (Maybe(..), maybe)
+import Data.String (Pattern(..), stripPrefix)
 import Data.String.CodeUnits (toCharArray)
 import Foreign.Object as Object
 import Lainbit.Art (art)
@@ -65,6 +68,14 @@ page topic name properties =
 
 toneOf :: String -> String
 toneOf name = maybe "" _.tone (Array.find (\color -> color.name == name) colors)
+
+inked :: String -> String
+inked name = "texto " <> name
+
+paintOf :: String -> String
+paintOf name = case stripPrefix (Pattern "texto ") name of
+  Just ink -> "is-inked " <> toneOf ink
+  Nothing -> "is-colored " <> toneOf name
 
 toneFor :: String -> String
 toneFor name = maybe "tone-purple" _.tone (Array.index colors (hash name `mod` Array.length colors))

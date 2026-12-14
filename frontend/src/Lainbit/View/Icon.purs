@@ -12,6 +12,8 @@ module Lainbit.View.Icon
   , highlight
   , table
   , callout
+  , swap
+  , paint
   , contents
   , bearLost
   , bearUnsure
@@ -257,3 +259,9 @@ bear :: Array String -> JSX
 bear face = icon ([ head ] <> face)
   where
   head = "M7.200 5.600a3 3 0 10-3.400 4.200 8.600 8.600 0 1016.400 0 3 3 0 10-3.400-4.200 9.500 9.500 0 00-9.600 0z"
+
+swap :: JSX
+swap = icon [ "M7 4L3.500 7.500 7 11", "M3.500 7.500H16a4 4 0 014 4v.5", "M17 20l3.500-3.500L17 13", "M20.500 16.500H8a4 4 0 01-4-4V12" ]
+
+paint :: JSX
+paint = icon [ "M6.500 4h9A1.500 1.500 0 0117 5.500v3a1.500 1.500 0 01-1.500 1.500h-9A1.500 1.500 0 015 8.500v-3A1.500 1.500 0 016.500 4z", "M17 7h1.500A1.500 1.500 0 0120 8.500v2a2 2 0 01-2 2h-5a1.500 1.500 0 00-1.500 1.500v1", "M11.500 15v5" ]
