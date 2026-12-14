@@ -40,6 +40,7 @@ import Web.DOM.Text as Text
 
 type KeyPress =
   { key :: String
+  , code :: String
   , shift :: Boolean
   , alt :: Boolean
   , command :: Boolean
@@ -120,12 +121,12 @@ keyHandler decide = mkEffectFn1 \synthetic -> do
   composing <- isComposing event
   unless composing do
     area <- get "target" event
-    { key, shift, alt, command } <- pressOf event
+    { key, code, shift, alt, command } <- pressOf event
     unless (isVertical key) (Ref.write Nothing column)
     value <- get "value" (thing area)
     range <- selectionOf area
     lines <- if isVertical key then linesAround area range else pure { first: true, last: true }
-    for_ (decide { key, shift, alt, command, value, start: range.start, end: range.end, first: lines.first, last: lines.last }) \effect -> do
+    for_ (decide { key, code, shift, alt, command, value, start: range.start, end: range.end, first: lines.first, last: lines.last }) \effect -> do
       prevent event
       effect
 

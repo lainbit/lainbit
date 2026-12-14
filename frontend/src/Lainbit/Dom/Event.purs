@@ -19,16 +19,17 @@ import Lainbit.Dom.Element (nearest)
 import Web.DOM (Element)
 import Web.DOM.Element (fromEventTarget)
 
-type Press = { key :: String, shift :: Boolean, alt :: Boolean, command :: Boolean }
+type Press = { key :: String, code :: String, shift :: Boolean, alt :: Boolean, command :: Boolean }
 
 pressOf :: Thing -> Effect Press
 pressOf event = do
   key <- get "key" event
+  code <- get "code" event
   shift <- get "shiftKey" event
   alt <- get "altKey" event
   control <- get "ctrlKey" event
   meta <- get "metaKey" event
-  pure { key, shift, alt, command: control || meta }
+  pure { key, code, shift, alt, command: control || meta }
 
 isComposing :: Thing -> Effect Boolean
 isComposing event = get "nativeEvent" event >>= get "isComposing"

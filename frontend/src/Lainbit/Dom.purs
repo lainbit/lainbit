@@ -232,7 +232,8 @@ onEdit effect = handling \event -> do
 onShortcut :: String -> Effect Unit -> Effect (Effect Unit)
 onShortcut letter effect = onWindow "keydown" \event -> do
   { key, alt, command } <- pressOf event
-  when (command && not alt && toLower key == letter) do
+  isHandled <- get "defaultPrevented" event
+  when (command && not alt && not isHandled && toLower key == letter) do
     prevent event
     effect
 
