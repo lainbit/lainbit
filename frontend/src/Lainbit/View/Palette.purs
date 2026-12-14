@@ -25,13 +25,16 @@ type Props =
   , recent :: Array String
   , onCreate :: String -> Effect Unit
   , onCustomize :: Effect Unit
+  , commands :: Array Command
   , onClose :: Effect Unit
   }
 
 type Choice = { label :: String, hint :: String, run :: Effect Unit }
 
+type Command = { words :: String, choice :: Choice }
+
 mkPalette :: Component Props
-mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize, onClose } -> React.do
+mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize, commands, onClose } -> React.do
   query /\ setQuery <- useState' ""
   selected /\ setSelected <- useState' 0
 
@@ -43,6 +46,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     wanted = trim query
     rank page = { place: fromMaybe 1000 (Array.elemIndex page.name recent), journal: page.journal }
     matches choice = finds wanted choice.label
+    called command = wanted /= "" && finds wanted (command.choice.label <> " " <> command.words)
 
     pageChoice page =
       { label: pageTitle page.name
@@ -55,7 +59,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     isNew = wanted /= "" && not (Array.any (\page -> toLower page.name == toLower wanted) pages)
 
     choices :: Array Choice
-    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> details <> [ { label: "Seu progresso", hint: "dias seguidos e trilhas", run: Route.navigate Route.Progress }, { label: "Personalizar", hint: "tema, fontes e formato", run: onCustomize } ]))
+    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> details <> [ { label: "Seu progresso", hint: "dias seguidos e trilhas", run: Route.navigate Route.Progress }, { label: "Personalizar", hint: "tema, fontes e formato", run: onCustomize } ]) <> map _.choice (Array.filter called commands))
       <> if isNew then [ { label: wanted, hint: "criar página", run: onCreate wanted } ] else []
 
     open choice = do

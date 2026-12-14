@@ -432,6 +432,11 @@ mkApp = do
                   _ -> recent
               , onCreate: createNamed Nothing
               , onCustomize: setCustomizing \_ -> true
+              , commands: if Device.active then
+                  [ { words: "salvar exportar copia backup computador zip", choice: { label: "Baixar minhas notas", hint: "cópia em .zip", run: ownCopies.save } }
+                  , { words: "importar restaurar copia backup zip", choice: { label: "Trazer de uma cópia", hint: "abrir um .zip", run: ownCopies.bring } }
+                  ]
+                else []
               , onClose: setSearching false
               }
             else empty
