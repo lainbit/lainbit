@@ -25,6 +25,7 @@ npm-debug.log*
 /frontend/public/fonts/
 /frontend/public/katex/
 /frontend/site/
+/frontend/tools/
 
 __pycache__/
 *.py[cod]

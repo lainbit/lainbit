@@ -29,8 +29,8 @@ cd frontend && npm install && npm run site
 ```
 
 This writes `frontend/site`, which any static host can serve. Notes then stay in
-the browser. After changing the roadmap in `core`, run
-`python3 frontend/tools/roadmap.py` first.
+the browser. `frontend/public/roadmap.json` mirrors the roadmap in `core`, so
+change both together.
 
 ## Desktop
 
