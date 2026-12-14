@@ -63,7 +63,7 @@ fromJson json = do
   cards <- value "cards" saved >>= entries
   guard (not (Array.any isNull (Object.values cards)))
   activity <- section "activity" saved
-  pure { saved, topics, cards: map upgraded cards, activity, reviews: reviewsIn saved, extra: value "extra" saved >>= toObject >>= extraFrom }
+  pure { saved, topics: moved topics, cards: map upgraded cards, activity, reviews: reviewsIn saved, extra: value "extra" saved >>= toObject >>= extraFrom }
   where
   section key saved = maybe (Just Object.empty) entries (value key saved)
   entries found = toObject found <|> (toArray found >>= \items -> Object.empty <$ guard (Array.null items))
@@ -79,7 +79,7 @@ fromCopy json = do
   cards <- value "cards" saved >>= toObject
   activity <- value "activity" saved >>= toObject
   reviews <- whole "reviews" saved
-  pure none { topics = topics, cards = map upgraded cards, activity = activity, reviews = reviews }
+  pure none { topics = moved topics, cards = map upgraded cards, activity = activity, reviews = reviews }
 
 toJson :: Progress -> Json
 toJson { saved, topics, cards, activity, reviews, extra } = Json.fromObject (Object.union (Object.fromFoldable (Array.catMaybes known)) saved)
@@ -110,6 +110,20 @@ upgraded json = fromMaybe json do
     , due
     , born: Just (toIso last)
     }
+
+moved :: Object Json -> Object Json
+moved topics = fromMaybe topics do
+  old <- Object.lookup "bancos-de-dados" topics >>= toObject
+  let
+    { yes, no } = Array.partition (\goal -> Array.elem goal (map encodeJson modelling)) (list "doneGoals" old)
+    target = fromMaybe Object.empty (Object.lookup "modelagem-e-sql" topics >>= toObject)
+    goals = encodeJson (Array.nub (list "doneGoals" target <> yes))
+  guard (not (Array.null yes))
+  pure
+    $ Object.insert "bancos-de-dados" (Json.fromObject (Object.insert "doneGoals" (encodeJson no) old))
+    $ Object.insert "modelagem-e-sql" (Json.fromObject (Object.insert "doneGoals" goals (Object.union target (Object.singleton "mark" Json.jsonNull)))) topics
+  where
+  modelling = [ "Modelo relacional", "Normalização", "Chaves e restrições", "Consultas e filtros", "Joins", "Agregações e janelas" ]
 
 rememberedFrom :: Json -> Maybe Remembered
 rememberedFrom json = do
