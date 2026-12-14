@@ -43,7 +43,7 @@ type Props =
   , touch :: Effect Unit
   }
 
-type Answered = { card :: Card, right :: Boolean, before :: Maybe Kept }
+type Answered = { card :: Card, grade :: Grade, before :: Maybe Kept }
 
 type Session =
   { queue :: Array Card
@@ -103,7 +103,7 @@ mkReview = component "Review" \{ onError, plan, onAnswered, recalls, schedule, t
       , answer: \grade -> attempt session (sendAnswer grade card) \_ -> do
           Stage.deal (throwFor grade) $ setLoaded $ Just session
             { queue = advance grade card session.queue
-            , past = Array.cons { card, right: grade /= Again, before: card.topic >>= \slug -> Object.lookup slug schedule.plan.kept } session.past
+            , past = Array.cons { card, grade, before: card.topic >>= \slug -> Object.lookup slug schedule.plan.kept } session.past
             , revealed = false
             , chosen = Nothing
             , sending = false
@@ -148,6 +148,7 @@ mkReview = component "Review" \{ onError, plan, onAnswered, recalls, schedule, t
     pure (pure unit)
 
   useEffect isFinished do
+    when isFinished (reveal "review-end")
     when (isFinished && Device.active) (Api.run onError Api.ahead (setAhead <<< Just))
     pure (pure unit)
 
@@ -207,6 +208,16 @@ recallCard { plan, day } topic = do
 elapsedOf :: Card -> Int
 elapsedOf card = fromMaybe 0 card.elapsed
 
+isRight :: Answered -> Boolean
+isRight { grade } = grade /= Again
+
+bearOf :: Grade -> JSX
+bearOf = case _ of
+  Again -> Icon.bearLost
+  Hard -> Icon.bearUnsure
+  Good -> Icon.bearCalm
+  Easy -> Icon.bearHappy
+
 choseRight :: Session -> Array Option -> Boolean
 choseRight session options = maybe false _.right (session.chosen >>= Array.index options)
 
@@ -249,11 +260,13 @@ finished { past, ahead, others, undo, everything, more } = R.div
   { className: "review"
   , children:
       [ R.div
-          { className: "flashcard is-done tone-green"
+          { id: "review-end"
+          , className: "flashcard is-done tone-green" <> if answered == 0 then " is-compact" else ""
           , children:
               [ art (if answered == 0 then "sleep" else "flame")
               , R.h1_ [ R.text title ]
               , if answered > 0 then R.p_ [ R.text (score <> tomorrow) ] else empty
+              , if answered > 0 then tally past else empty
               , if waiting > 0 && answered == 0 then R.p_ [ R.text "Os cartões novos de hoje acabaram, mas tem mais esperando." ] else empty
               , R.div
                   { className: "done-actions"
@@ -265,12 +278,14 @@ finished { past, ahead, others, undo, everything, more } = R.div
                   }
               ]
           }
-      , if answered == 0 && others == 0 && waiting == 0 then recipes else empty
+      , if Array.null missed then empty else missedList missed
+      , if answered == 0 && others == 0 && waiting == 0 then recipes (maybe 0 _.cards ahead) else empty
       ]
   }
   where
   answered = Array.length past
-  right = Array.length (Array.filter _.right past)
+  right = Array.length (Array.filter isRight past)
+  missed = Array.nubByEq (\a b -> a.cardId == b.cardId) (map _.card (Array.filter (not <<< isRight) (Array.reverse past)))
   waiting = maybe 0 _.waiting ahead
   title
     | others > 0 = "Esta parte acabou"
@@ -283,18 +298,70 @@ finished { past, ahead, others, undo, everything, more } = R.div
     Just { tomorrow: count } -> " Amanhã voltam " <> show count <> "."
     Nothing -> ""
 
-recipes :: JSX
-recipes = R.div
-  { className: "recipes"
+tally :: Array Answered -> JSX
+tally past = R.ul { className: "tally", children: Array.mapMaybe count grades }
+  where
+  grades =
+    [ { grade: Again, kind: "again", label: "Errei" }
+    , { grade: Hard, kind: "hard", label: "Difícil" }
+    , { grade: Good, kind: "good", label: "Bom" }
+    , { grade: Easy, kind: "easy", label: "Fácil" }
+    ]
+
+  count { grade, kind, label } = case Array.length (Array.filter (\answer -> answer.grade == grade) past) of
+    0 -> Nothing
+    total -> Just $ R.li
+      { key: kind
+      , className: "is-" <> kind
+      , title: label
+      , children: [ bearOf grade, R.strong_ [ R.text (show total) ], R.span_ [ R.text label ] ]
+      }
+
+missedList :: Array Card -> JSX
+missedList cards = R.section
+  { className: "missed"
   , children:
-      [ R.h2_ [ R.text "Três jeitos de criar um cartão" ]
-      , recipe "Pergunta" "Escreva a pergunta, termine com #card e coloque a resposta dentro dela."
-      , recipe "Lacuna" "Cerque com chaves duplas o que quer esconder: A {{mitocôndria}} respira #card"
-      , recipe "Questão" "Digite /questão, preencha as alternativas e marque a certa."
+      [ R.h2_ [ R.text "Vale reler" ]
+      , R.ul_ (map missed cards)
       ]
   }
   where
-  recipe name how = R.p_ [ R.strong_ [ R.text name ], R.text how ]
+  missed card = R.li
+    { key: card.cardId
+    , children:
+        [ R.div_ (Markup.render (body card.front))
+        , R.a { href: href (maybe (Page card.page) Topic card.topic), children: [ R.text (pageTitle card.page), Icon.arrow ] }
+        ]
+    }
+
+recipes :: Int -> JSX
+recipes cards = R.section
+  { className: "recipes"
+  , children:
+      [ R.h2_ [ R.text (if cards == 0 then "Crie seu primeiro cartão" else "Crie mais cartões") ]
+      , R.div
+          { className: "recipe-list"
+          , children:
+              [ recipe Icon.card "Pergunta" "tone-yellow" "/cartão" "A resposta vai dentro, na linha de baixo."
+                  [ R.text "O que é um gene?" ]
+              , recipe Icon.blank "Lacuna" "tone-green" "/lacuna" "Esconde uma palavra da frase."
+                  (Markup.render "A {{?}} respira")
+              , recipe Icon.choices "Questão" "tone-pink" "/questão" "Alternativas, com uma certa."
+                  [ R.span { className: "option-letter", children: [ Icon.check ] }, R.text "Caatinga" ]
+              ]
+          }
+      , R.a { className: "button", href: href Journal, children: [ Icon.pencil, R.text "Escrever no diário" ] }
+      ]
+  }
+  where
+  recipe icon name tone command how example = R.article
+    { className: "recipe " <> tone
+    , children:
+        [ R.div { className: "recipe-example", children: example }
+        , R.h3_ [ icon, R.text name ]
+        , R.p_ [ R.text "Digite ", R.code_ [ R.text command ], R.text (". " <> how) ]
+        ]
+    }
 
 undoButton :: Effect Unit -> JSX
 undoButton undo = R.button
@@ -338,7 +405,7 @@ cardView plan schedule session card actions = R.div
   where
   look = Look.page (Array.find (\t -> t.title == card.page) plan.topics) card.page Object.empty
   left = Array.length (selected plan session)
-  answered = Array.length (Array.filter _.right session.past)
+  answered = Array.length (Array.filter isRight session.past)
   missed = maybe false (not <<< choseRight session) card.options
   lapses = maybe 0 _.lapses card.memory
   topic = card.topic >>= \slug -> Array.find (\t -> t.slug == slug) plan.topics
@@ -374,10 +441,10 @@ cardView plan schedule session card actions = R.div
   grades
     | missed = [ gradeButton "again" Icon.back "Ver de novo daqui a pouco" "1" Again 0 ]
     | otherwise =
-        (if isJust card.options then [] else [ gradeButton "again" Icon.bearLost "Errei" "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
-          [ gradeButton "hard" Icon.bearUnsure "Difícil" "2" Hard days.hard
-          , gradeButton "good" Icon.bearCalm "Bom" "3" Good days.good
-          , gradeButton "easy" Icon.bearHappy "Fácil" "4" Easy days.easy
+        (if isJust card.options then [] else [ gradeButton "again" (bearOf Again) "Errei" "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
+          [ gradeButton "hard" (bearOf Hard) "Difícil" "2" Hard days.hard
+          , gradeButton "good" (bearOf Good) "Bom" "3" Good days.good
+          , gradeButton "easy" (bearOf Easy) "Fácil" "4" Easy days.easy
           ]
 
   gradeButton kind icon label key grade wait = R.button
