@@ -7,12 +7,15 @@ module Lainbit.Dom
   , onLeave
   , onCopyRange
   , fieldKeys
+  , menuKeys
+  , onMouseOver
   , onSweep
   , onPressOutside
   , onLooseHistory
   , now
   , keepInView
   , liftIntoView
+  , nudgeIntoView
   , focusTitle
   , awaitWriting
   , isAwaited
@@ -119,6 +122,17 @@ fieldKeys { onEnter, onEscape: leave } = handling \event -> do
   when (key == "Enter") (prevent event *> onEnter)
   when (key == "Escape") (prevent event *> leave)
 
+menuKeys :: (String -> Maybe (Effect Unit)) -> EventHandler
+menuKeys decide = handling \event -> do
+  { key } <- pressOf event
+  stop event
+  for_ (decide key) \effect -> prevent event *> effect
+
+onMouseOver :: Effect Unit -> EventHandler
+onMouseOver effect = handling \_ -> do
+  canHover <- media "(hover: hover)"
+  when canHover effect
+
 onSweep :: Effect Unit -> EventHandler
 onSweep effect = handling \event -> do
   buttons <- get "buttons" event
@@ -168,6 +182,16 @@ liftIntoView id = withId id \element -> do
     toggled "is-above" true element
     { top } <- box element
     when (top < 12.0) (style "margin-bottom" (pixels (top - 12.0)) element)
+
+nudgeIntoView :: String -> Effect Unit
+nudgeIntoView id = withId id \element -> do
+  unstyle "translate" element
+  { width, height } <- viewport
+  { right, bottom } <- box element
+  let
+    left = min 0.0 (width - 12.0 - right)
+    up = min 0.0 (height - 12.0 - bottom)
+  style "translate" (pixels left <> " " <> pixels up) element
 
 focusTitle :: String -> Effect Unit
 focusTitle id = withId id \element -> do
