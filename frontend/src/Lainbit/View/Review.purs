@@ -331,7 +331,7 @@ cardView plan schedule session card actions = R.div
           { className: "primary"
           , type: "button"
           , onClick: handler_ actions.reveal
-          , children: [ R.text (if isJust topic then "Já tentei, conferir " else "Mostrar resposta "), R.kbd_ [ R.text "espaço" ] ]
+          , children: [ R.text (if isJust topic then "Já tentei, conferir" else "Mostrar resposta"), R.kbd_ [ R.text "espaço" ] ]
           }
       ]
   }
@@ -372,21 +372,23 @@ cardView plan schedule session card actions = R.div
     }
 
   grades
-    | missed = [ gradeButton "again" "Ver de novo daqui a pouco" "1" Again 0 ]
+    | missed = [ gradeButton "again" Icon.back "Ver de novo daqui a pouco" "1" Again 0 ]
     | otherwise =
-        (if isJust card.options then [] else [ gradeButton "again" "Errei" "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
-          [ gradeButton "hard" "Difícil" "2" Hard days.hard
-          , gradeButton "good" "Bom" "3" Good days.good
-          , gradeButton "easy" "Fácil" "4" Easy days.easy
+        (if isJust card.options then [] else [ gradeButton "again" Icon.bearLost "Errei" "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
+          [ gradeButton "hard" Icon.bearUnsure "Difícil" "2" Hard days.hard
+          , gradeButton "good" Icon.bearCalm "Bom" "3" Good days.good
+          , gradeButton "easy" Icon.bearHappy "Fácil" "4" Easy days.easy
           ]
 
-  gradeButton kind label key grade wait = R.button
+  gradeButton kind icon label key grade wait = R.button
     { className: "grade is-" <> kind
     , type: "button"
     , disabled: session.sending
     , onClick: handler_ (actions.answer grade)
     , children:
-        [ R.span_ [ R.text (label <> " "), R.kbd_ [ R.text key ] ]
+        [ icon
+        , R.span_ [ R.text label ]
+        , R.kbd_ [ R.text key ]
         , if Device.active && not missed then R.small_ [ R.text (Memory.wait wait) ] else empty
         ]
     }
