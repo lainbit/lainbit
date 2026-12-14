@@ -55,6 +55,13 @@
     font-size: 15px;
   }
 
+  & button.named > .icon:last-child:not(:first-child) {
+    width: 13px;
+    height: 13px;
+    color: var(--muted);
+    rotate: 90deg;
+  }
+
   & button.named {
     gap: 7px;
     width: auto;

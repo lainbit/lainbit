@@ -11,6 +11,8 @@ module Lainbit.View.Icon
   , heading
   , highlight
   , table
+  , callout
+  , contents
   , rowAdd
   , rowDrop
   , columnAdd
@@ -227,3 +229,9 @@ columnAdd = icon [ "M5 4h6v16H5z", "M14 12h7", "M17.500 8.500v7" ]
 
 columnDrop :: JSX
 columnDrop = icon [ "M5 4h6v16H5z", "M15 9l6 6", "M21 9l-6 6" ]
+
+callout :: JSX
+callout = icon [ "M4 5h16v14H4z", "M8 10v4", "M12 10h4", "M12 14h4" ]
+
+contents :: JSX
+contents = icon [ "M4 6h16", "M8 11h12", "M8 16h12", "M4 11h.01", "M4 16h.01" ]

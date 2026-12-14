@@ -23,6 +23,8 @@ import React.Basic.Hooks as React
 type Props =
   { area :: String
   , source :: String
+  , kind :: String
+  , linkRequests :: Int
   , onMark :: Mark -> Effect Unit
   , onFormula :: Effect Unit
   , onPage :: Effect Unit
@@ -37,10 +39,21 @@ mkBubble = component "Bubble" \props -> React.do
   highlight /\ setHighlight <- useState' (Nothing :: Maybe Highlight)
   linking /\ setLinking <- useState' (Nothing :: Maybe Linking)
 
+  let
+    addressAt :: Highlight -> Maybe String
+    addressAt at = Rich.linkIn props.source { start: at.start, end: at.end }
+
+    startLinking :: Highlight -> Effect Unit
+    startLinking at = setLinking (Just { at, url: fromMaybe "" (addressAt at) })
+
   useEffect props.area (watchSelection props.area setHighlight)
 
   useLayoutEffect { highlight, isLinking: isJust linking } do
     keepInView "bubble"
+    pure (pure unit)
+
+  useEffect props.linkRequests do
+    when (props.linkRequests > 0) (for_ highlight startLinking)
     pure (pure unit)
 
   useEffect (isJust linking) do
@@ -61,14 +74,22 @@ mkBubble = component "Bubble" \props -> React.do
     buttons at = R.div
       { className: "bubble-buttons"
       , children:
-          [ mark Bold Icon.bold "Negrito (Ctrl+B)"
+          [ R.button
+              { type: "button"
+              , className: "named"
+              , title: "Tipo e cor do bloco (Ctrl+/)"
+              , onClick: handler_ props.onMore
+              , children: [ R.text props.kind, Icon.chevron ]
+              }
+          , R.span { className: "toolbar-divider" }
+          , mark Bold Icon.bold "Negrito (Ctrl+B)"
           , mark Italic Icon.italic "Itálico (Ctrl+I)"
           , mark Strike Icon.strike "Riscado (Ctrl+Shift+S)"
           , mark Highlight Icon.highlight "Marca-texto (Ctrl+Shift+H)"
           , mark Code Icon.code "Código (Ctrl+E)"
           , button (Format.isFormula { text: props.source, start: source.start, end: source.end }) Icon.formula "Fórmula" props.onFormula
           , R.span { className: "toolbar-divider" }
-          , button (isJust address) Icon.link "Link (Ctrl+K)" (setLinking (Just { at, url: fromMaybe "" address }))
+          , button (isJust (addressAt at)) Icon.link "Link (Ctrl+K)" (startLinking at)
           , button false Icon.page "Ligar a uma página" props.onPage
           , R.button
               { type: "button"
@@ -77,15 +98,12 @@ mkBubble = component "Bubble" \props -> React.do
               , onClick: handler_ (props.onMark Blank)
               , children: [ Icon.blank, R.text "Lacuna" ]
               }
-          , R.span { className: "toolbar-divider" }
-          , button false Icon.more "Cor e tipo do bloco (Ctrl+/)" props.onMore
           ]
       }
       where
       range = { start: at.start, end: at.end }
       marks = Rich.marksIn props.source range
       source = Rich.sourceRange props.source range
-      address = Rich.linkIn props.source range
       mark style icon title = button (Array.elem style marks) icon title (props.onMark style)
 
     button :: Boolean -> JSX -> String -> Effect Unit -> JSX
@@ -120,7 +138,7 @@ mkBubble = component "Bubble" \props -> React.do
       }
       where
       range = { start: at.start, end: at.end }
-      known = isJust (Rich.linkIn props.source range)
+      known = isJust (addressAt at)
       finish address = do
         setLinking Nothing
         props.onLink address range

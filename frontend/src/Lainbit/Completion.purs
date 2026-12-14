@@ -15,18 +15,21 @@ import Data.Array as Array
 import Data.Maybe (Maybe(..))
 import Data.String (Pattern(..), contains, stripPrefix, toLower, trim)
 import Data.String.CodeUnits (drop, indexOf, lastIndexOf, length, take)
+import Lainbit.Emoji (emojis)
 import Lainbit.Format (Kind(..), turnInto)
+import Lainbit.Look as Look
 import Lainbit.Search (finds, simplify)
 import Lainbit.View.Icon as Icon
 import React.Basic (JSX)
+import React.Basic.DOM as R
 
-data Trigger = Command | Mention | PageLink
+data Trigger = Command | Mention | PageLink | Symbol
 
 derive instance Eq Trigger
 
 type Match = { trigger :: Trigger, query :: String, from :: Int, to :: Int }
 
-data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | Quiz
+data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | Quiz | Paint (Maybe String) | Duplicate | Erase
 
 type Item = { label :: String, hint :: String, icon :: JSX, group :: String, action :: Insertion }
 
@@ -34,6 +37,7 @@ detect :: String -> Int -> Maybe Match
 detect text caret = case pageLink of
   Just found -> Just found
   Nothing -> opened "/" Command (\query -> not (contains (Pattern " ") query)) <|> opened "@" Mention (\query -> take 1 query /= " " && length query < 40)
+    <|> opened ":" Symbol (\query -> length query > 1 && not (contains (Pattern " ") query))
   where
   before = take caret text
 
@@ -61,6 +65,7 @@ items today pages match = case match.trigger of
       others = Array.filter (\c -> finds query (c.item.label <> " " <> c.words <> " " <> c.group)) no
     in
       map (\c -> c.item { group = "" }) (yes <> others)
+  Symbol -> Array.take 8 (map emojiItem (Array.filter (\emoji -> finds match.query (emoji.name <> " " <> emoji.words)) emojis))
   Mention ->
     let
       day = if finds query "Hoje" then [ { label: "Hoje", hint: "diário", icon: Icon.day, group: "", action: Insert ("[[" <> today <> "]] ") 0 } ] else []
@@ -77,6 +82,13 @@ items today pages match = case match.trigger of
   where
   query = simplify match.query
   matches = finds match.query
+  emojiItem { symbol, name } =
+    { label: name
+    , hint: ""
+    , icon: R.span { className: "menu-emoji", children: [ R.text symbol ] }
+    , group: ""
+    , action: Insert (symbol <> " ") 0
+    }
   startsWith label = stripPrefix (Pattern query) (simplify label) /= Nothing
   link after hint page = { label: page, hint, icon: Icon.page, group: "", action: Insert ("[[" <> page <> "]]" <> after) 0 }
 
@@ -91,9 +103,12 @@ commands today =
   , basic "Tarefa" "[]" "todo checkbox marcar" Icon.task (TurnInto Task)
   , basic "Lista" "-" "bullet marcador topico" Icon.list (TurnInto Bullet)
   , basic "Lista numerada" "1." "ordem passos" Icon.numbers (TurnInto (Number "1. "))
+  , basic "Lista que abre e fecha" "+" "toggle alternante recolher esconder" Icon.chevron (TurnInto Toggle)
+  , basic "Destaque" "!" "callout aviso dica caixa frase" Icon.callout (TurnInto Callout)
   , basic "Citação" ">" "quote" Icon.quote (TurnInto Quote)
   , basic "Tabela" "linhas e colunas" "table planilha grade" Icon.table NewTable
   , basic "Divisória" "---" "linha separador" Icon.divider (Insert "---" 0)
+  , basic "Índice" "títulos da página" "sumario toc conteudo" Icon.contents (Insert "[TOC]" 0)
   , basic "Página" "dentro desta" "subpagina nova" Icon.page NewPage
   , study "Cartão" "pergunta e resposta" "card flashcard revisar" Icon.card (Insert " #card" 6)
   , study "Lacuna" "esconde um pedaço" "cloze card completar" Icon.blank (Insert "{{}} #card" 8)
@@ -112,19 +127,28 @@ commands today =
   , snippet "TypeScript" "typescript"
   , snippet "SQL" "sql"
   , snippet "Bash" "bash"
-  ]
+  , block "Duplicar" "Ctrl D" "copiar repetir" Icon.copy Duplicate
+  , block "Excluir" "" "apagar remover deletar" Icon.trash Erase
+  , paint "Sem cor" "tirar padrao" "" Nothing
+  ] <> map (\color -> paint ("Cor " <> color.name) "fundo pintar" color.tone (Just color.name)) Look.colors
   where
   basic = command "Básico"
   study = command "Para revisar"
   insert = command "Inserir"
+  block = command "Este bloco"
+  paint label words tone color =
+    command "Cor" label "" words (R.span { className: "menu-color " <> tone }) (Paint color)
   snippet label language = command "Código" label "" "codigo programa" Icon.code (Insert ("```" <> language <> "\n\n```") 4)
   command group label hint words icon action = { group, words, item: { label, hint, icon, group, action } }
 
 accept :: String -> Match -> Item -> String -> { text :: String, caret :: Int }
 accept newPage match item text = case item.action of
   NewPage -> accept newPage match (item { action = Insert ("[[" <> newPage <> "]]") 0 }) text
-  Quiz -> { text: before <> after, caret: match.from }
-  NewTable -> { text: before <> after, caret: match.from }
+  Quiz -> bare
+  NewTable -> bare
+  Paint _ -> bare
+  Duplicate -> bare
+  Erase -> bare
   Insert new caretBack -> { text: before <> new <> remaining, caret: match.from + length new - caretBack }
   TurnInto kind ->
     let
@@ -134,6 +158,7 @@ accept newPage match item text = case item.action of
   where
   before = take match.from text
   after = drop match.to text
+  bare = { text: before <> after, caret: match.from }
   remaining = case match.trigger, indexOf (Pattern "]]") after of
     PageLink, Just end | not (contains (Pattern "[[") (take end after) || contains (Pattern "\n") (take end after)) -> drop (end + 2) after
     _, _ -> after

@@ -64,7 +64,13 @@
   display: flex;
   gap: 5px;
   margin-left: calc(var(--depth) * var(--step));
-  padding: var(--block-gap) 0;
+  padding: var(--pad) 0;
+
+  --pad: calc(var(--block-gap) + 1px);
+
+  &.is-item {
+    --pad: max(0px, calc(var(--block-gap) - 2px));
+  }
 
   &.is-title {
     margin-top: 0.5em;
@@ -101,6 +107,51 @@
   }
 }
 
+.is-callout {
+  --pad: 12px;
+
+  margin-block: 6px;
+  padding-inline: 14px;
+  border-radius: min(14px, var(--radius));
+  background: color-mix(in srgb, var(--tone) 13%, var(--bg));
+
+  &.is-colored > :is(.block-text, .block-editor) {
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+
+  &.is-colored {
+    background: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  }
+}
+
+.callout-icon {
+  flex: none;
+  width: 30px;
+}
+
+.contents {
+  display: grid;
+  justify-items: start;
+  padding: 6px 0;
+
+  & button {
+    padding: 3px 8px;
+    margin-left: calc(var(--level) * 22px - 8px);
+    border-radius: 8px;
+    background: none;
+    color: var(--muted);
+    font: inherit;
+    text-align: left;
+  }
+
+  & button:hover {
+    background: var(--raised);
+    color: var(--text);
+  }
+}
+
 .is-quote {
   & > :is(.block-text, .block-editor) {
     padding-left: 18px;
@@ -122,6 +173,30 @@
   min-width: 24px;
   height: 1.65em;
   place-items: center;
+}
+
+.fold {
+  width: 24px;
+  padding: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--muted);
+
+  & .icon {
+    width: 17px;
+    height: 17px;
+    stroke-width: 2.6;
+    transition: transform 140ms ease-out;
+  }
+
+  &.is-open .icon {
+    transform: rotate(90deg);
+  }
+
+  &:hover {
+    background: var(--raised);
+    color: var(--text);
+  }
 }
 
 .list-number {
@@ -173,7 +248,7 @@
 
 .grip, .adder {
   position: absolute;
-  top: calc(var(--block-gap) + 0.825em - 14px);
+  top: calc(var(--pad) + 0.825em - 14px);
   left: -42px;
   z-index: 1;
   width: 22px;
@@ -321,8 +396,17 @@
   font-size: 16px;
   transform: translateX(-50%);
 
-  & strong {
+  & strong, & .selection-count {
     white-space: nowrap;
+  }
+
+  & .selection-count {
+    margin-left: -4px;
+    color: var(--muted);
+
+    @media (max-width: 760px) {
+      display: none;
+    }
   }
 
   & button:not(.swatch) {
@@ -460,4 +544,25 @@
   &.is-active .muted {
     color: var(--ink);
   }
+}
+
+.menu-color {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--tone);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--tone) 40%, transparent);
+
+  &:not([class*="tone-"]) {
+    --tone: var(--muted);
+
+    background: none;
+  }
+}
+
+.menu-emoji {
+  flex: none;
+  width: 22px;
+  text-align: center;
 }

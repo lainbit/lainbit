@@ -24,7 +24,7 @@
   --reach: 800px;
 
   @media (max-width: 760px) {
-    --step: 20px;
+    --step: 26px;
     --radius: 26px;
     --gap: 12px;
     --side: 20px;
@@ -316,7 +316,7 @@
 
 [data-bullets="nenhum"] .has-children {
   position: absolute;
-  top: var(--block-gap);
+  top: var(--pad);
   left: -21px;
   z-index: 1;
   opacity: 0;

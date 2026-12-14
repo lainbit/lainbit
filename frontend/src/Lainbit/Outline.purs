@@ -550,9 +550,12 @@ fromMarkdown content = fromMaybe content (Array.findMap translate marks)
     , { from: "* [ ] ", to: "TODO " }
     , { from: "* [x] ", to: "DONE " }
     , { from: "* ", to: "- " }
-    , { from: "+ ", to: "- " }
     , { from: "• ", to: "- " }
     , { from: "•\t", to: "- " }
+    , { from: "> [!tip] ", to: "> [!note] " }
+    , { from: "> [!info] ", to: "> [!note] " }
+    , { from: "> [!important] ", to: "> [!note] " }
+    , { from: "> [!warning] ", to: "> [!note] " }
     , { from: "#### ", to: "### " }
     , { from: "##### ", to: "### " }
     ]

@@ -13,6 +13,9 @@ module Lainbit.Format
   , Kind(..)
   , kindOf
   , isSameKind
+  , isItem
+  , label
+  , kindFor
   , turnInto
   , prefix
   , body
@@ -24,10 +27,12 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
+import Data.Foldable (lookup)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), contains, stripPrefix, stripSuffix)
 import Data.String.CodeUnits (drop, length, slice)
 import Data.String.CodeUnits as String
+import Data.Tuple (Tuple(..))
 import Lainbit.Moment as Moment
 import Lainbit.Numbered as Numbered
 import Lainbit.Outline (cycleTask)
@@ -36,7 +41,7 @@ type Span = { text :: String, start :: Int, end :: Int }
 
 type Result = { text :: String, start :: Int, caret :: Int }
 
-data Kind = Text | Bullet | Number String | Title | Subtitle | Heading | Quote | Task | Done | Moment String
+data Kind = Text | Bullet | Number String | Toggle | Title | Subtitle | Heading | Quote | Callout | Task | Done | Moment String
 
 derive instance Eq Kind
 
@@ -45,10 +50,12 @@ prefix = case _ of
   Text -> ""
   Bullet -> "- "
   Number lead -> lead
+  Toggle -> "+ "
   Title -> "# "
   Subtitle -> "## "
   Heading -> "### "
   Quote -> "> "
+  Callout -> "> [!note] "
   Task -> "TODO "
   Done -> "DONE "
   Moment lead -> lead
@@ -57,7 +64,7 @@ kindOf :: String -> Kind
 kindOf text = fromMaybe Text (plain <|> numbered <|> moment)
   where
   plain = Array.find (\kind -> stripPrefix (Pattern (prefix kind)) text /= Nothing)
-    [ Bullet, Title, Subtitle, Heading, Quote, Task, Done ]
+    [ Bullet, Toggle, Title, Subtitle, Heading, Callout, Quote, Task, Done ]
   numbered = Number <<< _.lead <$> Numbered.read text
   moment = Moment <<< _.prefix <$> Moment.read text
 
@@ -66,6 +73,43 @@ isSameKind = case _, _ of
   Number _, Number _ -> true
   Moment _, Moment _ -> true
   one, other -> one == other
+
+isItem :: Kind -> Boolean
+isItem = case _ of
+  Bullet -> true
+  Number _ -> true
+  Toggle -> true
+  Task -> true
+  Done -> true
+  _ -> false
+
+label :: Kind -> String
+label = case _ of
+  Text -> "Texto"
+  Bullet -> "Lista"
+  Number _ -> "Numerada"
+  Toggle -> "Abre e fecha"
+  Title -> "Título"
+  Subtitle -> "Subtítulo"
+  Heading -> "Tópico"
+  Quote -> "Citação"
+  Callout -> "Destaque"
+  Task -> "Tarefa"
+  Done -> "Tarefa"
+  Moment _ -> "Aula"
+
+kindFor :: String -> Maybe Kind
+kindFor code = lookup code
+  [ Tuple "Digit0" Text
+  , Tuple "Digit1" Title
+  , Tuple "Digit2" Subtitle
+  , Tuple "Digit3" Heading
+  , Tuple "Digit4" Task
+  , Tuple "Digit5" Bullet
+  , Tuple "Digit6" (Number "1. ")
+  , Tuple "Digit7" Toggle
+  , Tuple "Digit8" Callout
+  ]
 
 body :: String -> String
 body text = fromMaybe text (stripPrefix (Pattern (prefix (kindOf text))) text)
@@ -76,6 +120,7 @@ turnInto kind text = prefix kind <> body text
 continuing :: String -> Maybe { next :: String, own :: Int, isBare :: Boolean }
 continuing text = case kind of
   Bullet -> following "- "
+  Toggle -> following "+ "
   Task -> following "TODO "
   Done -> following "TODO "
   Number lead -> following (maybe lead (\found -> Numbered.write (found.number + 1)) (Numbered.read lead))
@@ -98,6 +143,9 @@ autoformat text = fromMaybe text (Array.findMap translate marks)
     , { from: "- [x] ", to: "DONE " }
     , { from: "* ", to: "- " }
     , { from: "1) ", to: "1. " }
+    , { from: "\" ", to: "> " }
+    , { from: ">> ", to: "+ " }
+    , { from: "! ", to: "> [!note] " }
     ]
 
 tagged :: String -> String

@@ -74,7 +74,7 @@ isEmpty :: String -> Boolean
 isEmpty text = trim text == ""
 
 markOf :: String -> Maybe { mark :: String, text :: String }
-markOf text = started "- " "- " <|> started "TODO " "- [ ] " <|> started "DONE " "- [x] " <|> numbered
+markOf text = started "- " "- " <|> started "+ " "- " <|> started "TODO " "- [ ] " <|> started "DONE " "- [x] " <|> numbered
   where
   started lead mark = { mark, text: _ } <$> stripPrefix (Pattern lead) text
   numbered = do

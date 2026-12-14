@@ -7,8 +7,8 @@ import Data.Array as Array
 import Data.Foldable (foldl, for_)
 import Data.Int (fromString)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.String (Pattern(..), contains, split, stripPrefix, toLower, trim)
-import Data.String.CodeUnits (length)
+import Data.String (Pattern(..), contains, split, stripPrefix, toLower, toUpper, trim)
+import Data.String.CodeUnits (length, toCharArray)
 import Data.String.CodeUnits as String
 import Effect (Effect)
 import Effect.Class (liftEffect)
@@ -117,6 +117,7 @@ mkNotes = do
     lastTyped <- useRef 0.0
     resting <- useRef (Nothing :: Maybe Caret)
     styles <- useRef ([] :: Array Mark)
+    linkRequests /\ setLinkRequests <- useState 0
 
     let
       doc = history.current
@@ -291,7 +292,10 @@ mkNotes = do
       visible = Outline.visibleRows collapsed doc
       visibleDoc = doc { rows = visible }
 
-      toggle id = setCollapsed \ids -> if Array.elem id ids then Array.delete id ids else Array.cons id ids
+      toggle id = do
+        let isHidingCaret = maybe false (\c -> Array.elem id (Outline.ancestors c.id doc)) caret
+        setCollapsed \ids -> if Array.elem id ids then Array.delete id ids else Array.cons id ids
+        when isHidingCaret (for_ (Array.find (\row -> row.id == id) doc.rows) \row -> moveTo { id, offset: length row.text })
 
       choices = case menu of
         Nothing -> []
@@ -421,7 +425,36 @@ mkNotes = do
                 if isAlone then { doc: Outline.setText row.id table doc, caret: { id: row.id, offset: 0 } }
                 else Outline.insertAfter row.id table (Outline.setText row.id remaining.text doc)
             apply (followed new)
+          Completion.Paint color -> acting open item row \cleared -> do
+            let painted = Outline.setColor row.id color cleared
+            change painted
+            moveIn painted { id: row.id, offset: length (textIn painted row.id) }
+          Completion.Duplicate -> acting open item row \cleared -> do
+            let doubled = Outline.duplicate (Outline.single row.id) cleared
+            change doubled
+            moveIn doubled { id: row.id, offset: length (textIn doubled row.id) }
+          Completion.Erase -> acting open item row \cleared -> do
+            let
+              left = Outline.remove (Outline.single row.id) cleared
+              first = (\next -> { id: next.id, offset: 0 }) <$> Array.head left.rows
+            change left
+            for_ (Outline.caretAbove row.id visibleDoc <|> first) (moveIn left)
           _ -> accepted ""
+
+      acting open item row effect =
+        effect (Outline.setText row.id (Completion.accept "" open.match item row.text).text doc)
+
+      textIn current id = maybe "" _.text (Array.find (\row -> row.id == id) current.rows)
+
+      turn kind rows = change (foldl (\current row -> if isWidget row then current else Outline.setText row.id (Format.turnInto kind row.text) current) doc rows)
+
+      turnHere kind row = do
+        shown <- selectionIn (rowId row.id)
+        turn kind [ row ]
+        land (Shown shown.start shown.end) row.id 0
+
+      toggleAll = setCollapsed \ids ->
+        if Array.null ids then map _.id (Array.filter (\row -> Outline.hasChildren row.id doc) doc.rows) else []
 
       followed edit = case Outline.caretBelow edit.caret.id edit.doc of
         Just _ -> edit
@@ -518,6 +551,7 @@ mkNotes = do
           "." -> Just (toggle head)
           "z" -> Just (travel (if press.shift then History.redo else History.undo))
           "/" -> Just (setOpened (Just head))
+          _ | press.shift, Just kind <- Format.kindFor press.code -> Just (turn kind (Outline.spanRows chosen doc))
           _ -> Nothing
         else if press.alt then case press.key of
           "ArrowUp" -> Just (change (Outline.moveSpan (-1) chosen doc))
@@ -550,7 +584,8 @@ mkNotes = do
           { className: "selection-bar"
           , onMouseDown: handler preventDefault \_ -> pure unit
           , children:
-              [ R.strong_ [ R.text (if Array.length chosenIds == 1 then "1 bloco" else show (Array.length chosenIds) <> " blocos") ]
+              [ R.strong_ [ R.text (counted (Array.length chosenIds) "bloco" "blocos") ]
+              , R.span { className: "selection-count", children: [ R.text (counted (wordsIn chosen) "palavra" "palavras") ] }
               , swatches Nothing (recolor chosen)
               , R.button { type: "button", title: "Duplicar (Ctrl+D)", onClick: handler_ (change (Outline.duplicate chosen doc)), children: [ Icon.copy ] }
               , R.button
@@ -564,6 +599,11 @@ mkNotes = do
               , R.button { type: "button", title: "Fechar (Esc)", onClick: handler_ unselect, children: [ Icon.close ] }
               ]
           }
+
+      wordsIn chosen = Array.length do
+        row <- Outline.spanRows chosen doc
+        word <- split (Pattern " ") (Rich.shown (Format.body row.text))
+        if Array.any isLetter (toCharArray word) then [ word ] else []
 
       finishing = case finished of
         Just { id, kept } | kept || isJust (Outline.finishedList id doc) -> listFinish
@@ -611,16 +651,31 @@ mkNotes = do
         Format.Done -> checkbox row true
         Format.Bullet -> R.span { className: "list-mark", children: [ R.span { className: "list-dot" } ] }
         Format.Number number -> R.span { className: "list-mark list-number", children: [ R.text (trim number) ] }
+        Format.Toggle -> folder row
+        Format.Callout -> R.span { className: "callout-icon", children: [ R.text "💡" ] }
         Format.Moment _ -> maybe empty Markup.moment (Moment.read row.text)
         _ -> empty
 
+      folder row = R.button
+        { className: if isOpen row then "list-mark fold is-open" else "list-mark fold"
+        , type: "button"
+        , title: if isOpen row then "Fechar" else "Abrir"
+        , onMouseDown: handler preventDefault \_ -> pure unit
+        , onClick: handler_ (if Outline.hasChildren row.id doc then toggle row.id else apply (Outline.addChild row.id doc))
+        , children: [ Icon.chevron ]
+        }
+
+      isOpen row = Outline.hasChildren row.id doc && not (Array.elem row.id collapsed)
+
       classes row =
         [ "block"
+        , if Format.isItem (Format.kindOf row.text) then "is-item" else ""
         , case Format.kindOf row.text of
             Format.Title -> "is-title"
             Format.Subtitle -> "is-subtitle"
             Format.Heading -> "is-heading"
             Format.Quote -> "is-quote"
+            Format.Callout -> "is-callout"
             Format.Done -> "is-checked"
             _ -> ""
         , if isFocused row then "is-focused" else ""
@@ -665,7 +720,7 @@ mkNotes = do
       menuFor row = blockMenu
         { kind: if isWidget row then Nothing else Just (Format.kindOf row.text)
         , color: row.color
-        , onKind: closing \kind -> change (Outline.setText row.id (Format.turnInto kind row.text) doc)
+        , onKind: closing \kind -> turn kind (Outline.spanRows (spanOf row.id) doc # Array.filter (\other -> other.id == row.id || Array.elem row.id chosenIds))
         , onColor: closing (recolor (spanOf row.id))
         , onUp: closing (\_ -> change (Outline.moveSpan (-1) (spanOf row.id) doc)) unit
         , onDown: closing (\_ -> change (Outline.moveSpan 1 (spanOf row.id) doc)) unit
@@ -682,7 +737,7 @@ mkNotes = do
       isFocused row = map _.id caret == Just row.id
 
       handle row
-        | Outline.hasChildren row.id doc = R.button
+        | Outline.hasChildren row.id doc && Format.kindOf row.text /= Format.Toggle = R.button
             { className: if Array.elem row.id collapsed then "handle has-children is-collapsed" else "handle has-children"
             , type: "button"
             , title: if Array.elem row.id collapsed then "Expandir" else "Recolher"
@@ -743,7 +798,32 @@ mkNotes = do
       rowContent row
         | row.text == "" = [ R.span { className: "placeholder", children: [ R.text "Escreva aqui" ] } ]
         | row.text == "---" = [ R.hr {} ]
+        | row.text == "[TOC]" = [ contents ]
         | otherwise = Markup.render (Format.body row.text)
+
+      contents = R.nav
+        { className: "contents"
+        , children: case Array.mapMaybe entry doc.rows of
+            [] -> [ R.span { className: "muted", children: [ R.text "Os títulos desta página vão aparecer aqui." ] } ]
+            entries -> entries
+        }
+
+      entry row = entryAt row <$> case Format.kindOf row.text of
+        Format.Title -> Just 0
+        Format.Subtitle -> Just 1
+        Format.Heading -> Just 2
+        _ -> Nothing
+
+      entryAt row level = R.button
+        { key: show row.id
+        , type: "button"
+        , style: R.css { "--level": level }
+        , onClick: handler stopPropagation \_ -> do
+            unfoldTo row.id doc
+            moveTo { id: row.id, offset: prefixLength row.text }
+            reveal (rowId row.id)
+        , children: [ R.text (Rich.shown (Format.body row.text)) ]
+        }
 
       checkbox row checked = R.input
         { type: "checkbox"
@@ -773,6 +853,8 @@ mkNotes = do
                     Format.Bullet -> "Lista"
                     Format.Number _ -> "Lista"
                     Format.Quote -> "Citação"
+                    Format.Toggle -> "Abre e fecha"
+                    Format.Callout -> "Escreva uma dica ou um aviso"
                     _ -> "Escreva, ou digite / para ver tudo"
                 , onChange: onEdit (edited row)
                 , onKeyDown: keyHandler \press -> onKey row press
@@ -785,6 +867,8 @@ mkNotes = do
             , bubble
                 { area: rowId row.id
                 , source: Format.body row.text
+                , kind: Format.label (Format.kindOf row.text)
+                , linkRequests
                 , onMark: decorate
                 , onFormula: format Format.formula
                 , onPage: format Format.link
@@ -852,7 +936,11 @@ mkNotes = do
         | press.command = case if String.length press.key == 1 then toLower press.key else press.key of
             "z" -> Just (travel (if press.shift then History.redo else History.undo))
             "y" -> Just (travel History.redo)
+            "Enter" | Format.kindOf row.text == Format.Toggle && Outline.hasChildren row.id doc -> Just (toggle row.id)
             "Enter" -> Just (mark row.id (Outline.cycleTask row.text))
+            "k" | press.start /= press.end -> Just (setLinkRequests (_ + 1))
+            "t" | press.alt -> Just toggleAll
+            _ | press.shift, Just kind <- Format.kindFor press.code -> Just (turnHere kind row)
             "b" -> Just (decorate Bold)
             "i" -> Just (decorate Italic)
             "e" -> Just (decorate Code)
@@ -911,6 +999,8 @@ mkNotes = do
         isFolded = Array.elem row.id collapsed && Outline.hasChildren row.id doc
 
       enter row range = case Format.continuing row.text of
+        Just _ | Format.kindOf row.text == Format.Toggle && isOpen row && range.start == length (Rich.shown (Format.body row.text)) ->
+          Just (apply (Outline.insertAfter row.id "" doc))
         Just { next, isBare }
           | isBare -> Just do
               let plain = Outline.setText row.id "" doc
@@ -995,6 +1085,14 @@ caretIn row press = { id: row.id, offset: prefixLength row.text + press.start }
 
 isWidget :: Row -> Boolean
 isWidget row = isJust (Code.fromText row.text) || isJust (Table.fromText row.text)
+
+counted :: Int -> String -> String -> String
+counted total one many = show total <> " " <> if total == 1 then one else many
+
+isLetter :: Char -> Boolean
+isLetter letter = (letter >= '0' && letter <= '9') || toLower text /= toUpper text
+  where
+  text = String.singleton letter
 
 flipTask :: String -> String
 flipTask text = Format.turnInto (if Format.kindOf text == Format.Done then Format.Task else Format.Done) text

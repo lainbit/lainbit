@@ -4,7 +4,7 @@ import Prelude
 
 import Data.Maybe (Maybe, maybe)
 import Effect (Effect)
-import Lainbit.Format (Kind(..), isSameKind)
+import Lainbit.Format (Kind(..), isSameKind, label)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Swatches (swatches)
 import React.Basic (JSX, empty)
@@ -55,26 +55,28 @@ blockMenu props = R.div
   kinds current = R.div
     { className: "kinds"
     , children:
-        [ kindButton current Text Icon.text "Texto"
-        , kindButton current Title Icon.title "Título"
-        , kindButton current Subtitle Icon.subtitle "Subtítulo"
-        , kindButton current Heading Icon.heading "Tópico"
-        , kindButton current Bullet Icon.list "Lista"
-        , kindButton current (Number "1. ") Icon.numbers "Numerada"
-        , kindButton current Task Icon.task "Tarefa"
-        , kindButton current Quote Icon.quote "Citação"
+        [ kindButton current Text Icon.text
+        , kindButton current Title Icon.title
+        , kindButton current Subtitle Icon.subtitle
+        , kindButton current Heading Icon.heading
+        , kindButton current Bullet Icon.list
+        , kindButton current (Number "1. ") Icon.numbers
+        , kindButton current Task Icon.task
+        , kindButton current Toggle Icon.chevron
+        , kindButton current Quote Icon.quote
+        , kindButton current Callout Icon.callout
         ]
     }
 
-  kindButton current kind icon label = R.button
+  kindButton current kind icon = R.button
     { className: if isSameKind current kind then "is-active" else ""
     , type: "button"
     , onClick: handler_ (props.onKind kind)
-    , children: [ icon, R.text label ]
+    , children: [ icon, R.text (label kind) ]
     }
 
-  action icon label keys effect = R.button
+  action icon name keys effect = R.button
     { type: "button"
     , onClick: handler_ effect
-    , children: [ icon, R.text label, R.span { className: "keys", children: [ R.text keys ] } ]
+    , children: [ icon, R.text name, R.span { className: "keys", children: [ R.text keys ] } ]
     }
