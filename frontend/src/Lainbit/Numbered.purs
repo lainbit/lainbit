@@ -1,4 +1,4 @@
-module Lainbit.Numbered (Numbered, read, write, renumber) where
+module Lainbit.Numbered (Numbered, read, write, shownAt, renumber) where
 
 import Prelude
 
@@ -31,6 +31,25 @@ read text = do
 
 write :: Int -> String
 write number = show number <> ". "
+
+shownAt :: Int -> String -> String
+shownAt depth text = case depth `mod` 3, fromString (take (length text - 1) text) of
+  1, Just number | number > 0 && number <= 26 -> take 1 (drop (number - 1) "abcdefghijklmnopqrstuvwxyz") <> "."
+  2, Just number | number > 0 && number < 40 -> roman number <> "."
+  _, _ -> text
+
+roman :: Int -> String
+roman number = fromMaybe "" do
+  { value, sign } <- Array.find (\numeral -> numeral.value <= number) numerals
+  pure (sign <> roman (number - value))
+  where
+  numerals =
+    [ { value: 10, sign: "x" }
+    , { value: 9, sign: "ix" }
+    , { value: 5, sign: "v" }
+    , { value: 4, sign: "iv" }
+    , { value: 1, sign: "i" }
+    ]
 
 itemsOf :: forall row. Array (Line row) -> Array Item
 itemsOf rows = (foldl step { open: [], items: [] } rows).items
