@@ -122,3 +122,19 @@
 .note-card:active > .art {
   transform: scale(0.98);
 }
+.choice {
+  padding: 8px 14px;
+  border-radius: 12px;
+  color: var(--front);
+  font-size: 15px;
+  font-weight: 600;
+
+  &:hover {
+    background: color-mix(in srgb, var(--front) 10%, transparent);
+    text-decoration: none;
+  }
+
+  &.is-active {
+    background: color-mix(in srgb, var(--front) 18%, transparent);
+  }
+}

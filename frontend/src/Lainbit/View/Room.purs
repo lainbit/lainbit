@@ -216,7 +216,7 @@ lostRoom course video = R.article
           { className: "actions"
           , children:
               [ R.a { className: "button", href: "https://www.youtube.com/watch?v=" <> video, target: "_blank", rel: "noreferrer", children: [ R.text "Abrir no YouTube" ] }
-              , R.a { className: "button", href: href (if course == Enem then Exam Subjects else Trail), children: [ R.text (if course == Enem then "Ver as matérias" else "Ver a trilha") ] }
+              , R.a { className: "button", href: href (if course == Enem then Exam Subjects else Trail ""), children: [ R.text (if course == Enem then "Ver as matérias" else "Ver a trilha") ] }
               ]
           }
       ]

@@ -45,7 +45,7 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
           { className: "cover"
           , children:
               [ edge
-              , R.a { href: href (if course == Enem then Exam Subjects else Trail), children: [ R.text (courseName course) ] }
+              , R.a { href: href (if course == Enem then Exam Subjects else Trail topic.track), children: [ R.text (courseName course) ] }
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
               , R.div { className: "actions", children: actions }
