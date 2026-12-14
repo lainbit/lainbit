@@ -45,3 +45,63 @@
     font-weight: 600;
   }
 }
+
+.sidebar .copy-row {
+  display: flex;
+  flex: none;
+  gap: 9px;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 46px;
+  margin: 0 16px 10px;
+  padding: 0 12px 0 8px;
+  border-radius: min(14px, var(--radius));
+  background: var(--panel);
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+
+  &:hover {
+    background: var(--raised);
+  }
+
+  & .exam-mark {
+    opacity: 1;
+  }
+
+  & .tree-name {
+    flex: 1;
+  }
+
+  @media (max-width: 900px) {
+    min-height: 50px;
+    background: var(--raised);
+  }
+}
+
+.exam-mark.is-parcel {
+  background-image: url(art/parcel.webp);
+  background-position: -18.6px -8px;
+  background-size: 42.7px auto;
+  clip-path: inset(0 0 0 2px);
+}
+
+.copy-when {
+  display: inline-flex;
+  flex: none;
+  gap: 4px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+
+  &.is-fresh {
+    color: var(--text);
+  }
+
+  .sidebar & .icon {
+    width: 14px;
+    height: 14px;
+    stroke-width: 3;
+  }
+}

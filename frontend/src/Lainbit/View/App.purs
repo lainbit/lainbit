@@ -31,7 +31,7 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (mkAreas)
-import Lainbit.View.Copies (copies)
+import Lainbit.View.Copies (copies, copyRow)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
 import Lainbit.View.Drawer as Drawer
@@ -418,6 +418,7 @@ mkApp = do
                   , examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route }
                   , areas { tracks: Array.filter (\t -> t.course == Computing) plan.tracks, shown: if shownCourse == Just Computing then Just shownTrack else Nothing }
                   ]
+              , foot: if Device.active then copyRow ownCopies else empty
               }
           , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe course shownCourse) route, screen ])

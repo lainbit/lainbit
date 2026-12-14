@@ -1,14 +1,14 @@
-module Lainbit.View.Copies (Props, copies) where
+module Lainbit.View.Copies (Props, copies, copyRow) where
 
 import Prelude
 
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), maybe)
 import Effect (Effect)
 import Lainbit.Art (art)
 import Lainbit.Copy (Latest)
 import Lainbit.Exam.Days as Days
 import Lainbit.View.Icon as Icon
-import React.Basic (JSX)
+import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 
@@ -43,6 +43,21 @@ copies { today, latest, file, save, bring } = R.div
     Just name, _ -> R.span_ [ R.strong_ [ R.text "Pronto!" ], R.text " Procure ", R.b_ [ R.text name ], R.text " nos seus downloads." ]
     _, Just at -> R.span_ [ R.text "Última cópia ", R.strong_ [ R.text (since today at.day <> (if since today at.day == "hoje" then ", às " <> at.time else "")) ] ]
     _, Nothing -> R.text "Você ainda não baixou nenhuma cópia"
+
+copyRow :: Props -> JSX
+copyRow { today, latest, file, save } = R.button
+  { type: "button"
+  , className: "copy-row"
+  , title: "Baixar um arquivo com todas as suas notas"
+  , onClick: handler_ save
+  , children:
+      [ R.span { className: "exam-mark is-parcel" }
+      , R.span { className: "tree-name", children: [ R.text "Baixar notas" ] }
+      , case file of
+          Just _ -> R.span { className: "copy-when is-fresh", role: "status", children: [ Icon.check, R.text "baixei" ] }
+          Nothing -> maybe empty (\at -> R.span { className: "copy-when", children: [ R.text (since today at.day) ] }) latest
+      ]
+  }
 
 since :: Int -> String -> String
 since today day = case Days.fromIso day of

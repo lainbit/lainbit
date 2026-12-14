@@ -37,6 +37,7 @@ type Props =
   , onRemove :: String -> Effect Unit
   , onBeside :: String -> Effect Unit
   , fixed :: JSX
+  , foot :: JSX
   }
 
 mkSidebar :: Component Props
@@ -235,6 +236,7 @@ mkSidebar = do
                   , R.button { className: "new-page", type: "button", title: "Alt+N", onClick: handler_ (create Nothing), children: [ Icon.plus, R.text "Nova página" ] }
                   ]
               }
+          , props.foot
           , maybe empty menuView menu
           ]
       }
