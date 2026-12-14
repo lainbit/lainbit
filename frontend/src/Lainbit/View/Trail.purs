@@ -5,7 +5,7 @@ import Prelude
 import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), fromMaybe, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Data.Nullable (toMaybe)
 import Data.String (joinWith)
 import Effect (Effect)
@@ -65,9 +65,9 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
           { className: "cover tone-green"
           , children:
               [ edge
-              , art "Functional"
+              , art "Foundations"
               , R.h1_ [ R.text (courseName Computing) ]
-              , R.p_ [ R.text "Comece pelos fundamentos. Cada assunto que você aprende abre os próximos." ]
+              , R.p_ [ R.text "Nunca programou? Comece no 1 e siga os números. O que é opcional espera até dar vontade." ]
               , maybe empty begin next
               ]
           }
@@ -77,7 +77,8 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
   where
   own = Array.filter (\t -> t.course == Computing) tracks
   ours = own >>= \t -> Array.filter (\topic -> topic.track == t.track) topics
-  next = Array.find (\t -> t.status == Learning) ours <|> Array.find (\t -> t.status == Available) ours
+  inOrder = Array.sortWith (fromMaybe top <<< _.step) ours
+  next = Array.find (\t -> t.status == Learning) inOrder <|> Array.find (\t -> t.status == Available) inOrder
 
   begin topic = R.div
     { className: "actions"
@@ -95,15 +96,16 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
             , children:
                 [ R.header_
                     [ R.h2_ [ R.text track.name ]
-                    , R.p_ [ R.text (if track.learned == 0 then counted track.total else show track.learned <> " de " <> show track.total <> " aprendidos") ]
+                    , R.p_ [ R.text (if track.learned == 0 then counted inTrack else show track.learned <> " de " <> show track.total <> " aprendidos") ]
                     , teacherChoice track (Teachers.available inTrack)
                     ]
                 , R.div
                     { className: "path"
+                    , style: R.css { "--rows": show (rowsOf (Array.length inTrack)) }
                     , children:
                         [ across (Array.length inTrack)
                         , down (Array.length inTrack)
-                        , R.ol { className: "stops", children: map stop inTrack }
+                        , R.ol { className: "stops", children: Array.mapWithIndex (stop <<< placeOf (Array.length inTrack)) inTrack }
                         ]
                     }
                 , look.art
@@ -132,9 +134,10 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
         ]
     }
 
-  stop :: Topic -> JSX
-  stop topic = R.li
+  stop :: Place -> Topic -> JSX
+  stop place topic = R.li
     { key: topic.slug
+    , style: R.css { "--column": show (place.column + 1), "--row": show (place.row + 1) }
     , children:
         [ R.button
             { type: "button"
@@ -143,12 +146,16 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
             , _aria: Object.singleton "expanded" (if topic.slug == unfolded then "true" else "false")
             , onClick: handler_ (unfold topic.slug)
             , children:
-                [ R.span { className: "stop-mark", style: R.css { "--done": show (percent topic) <> "%" }, children: [ R.span { className: "stop-bear" }, badge topic.status ] }
-                , R.span { className: "stop-name", children: [ R.text topic.title, progressOf topic ] }
+                [ R.span { className: "stop-mark", style: R.css { "--done": show (percent topic) <> "%" }, children: [ R.span { className: "stop-bear" }, maybe empty numbered topic.step, badge topic.status ] }
+                , R.span { className: "stop-name", children: [ R.text topic.title, optional topic, progressOf topic ] }
                 ]
             }
         ]
     }
+
+  numbered step = R.span { className: "stop-step", children: [ R.text (show step) ] }
+
+  optional topic = if isNothing topic.step then R.small_ [ R.text "opcional" ] else empty
 
   badge = case _ of
     Learned -> R.span { className: "stop-check", children: [ Icon.check ] }
@@ -181,25 +188,53 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
 
   teacherOption name = { value: name, label: name, hint: "" }
 
-counted :: Int -> String
-counted total = if total == 1 then "1 assunto" else show total <> " assuntos"
+counted :: Array Topic -> String
+counted topics = case Array.length topics, Array.length (Array.filter (isNothing <<< _.step) topics) of
+  total, optional | optional == total -> amount total "assunto opcional" "assuntos opcionais"
+  total, 0 -> amount total "assunto" "assuntos"
+  total, optional -> amount total "assunto" "assuntos" <> ", " <> amount optional "opcional" "opcionais"
+
+amount :: Int -> String -> String -> String
+amount count one many = show count <> " " <> if count == 1 then one else many
 
 areaId :: String -> String
 areaId track = "area-" <> track
 
+type Place = { column :: Int, row :: Int }
+
+rowsOf :: Int -> Int
+rowsOf total = (total + 5) / 6
+
+columnsOf :: Int -> Int
+columnsOf total = (total + rowsOf total - 1) / max 1 (rowsOf total)
+
+placeOf :: Int -> Int -> Place
+placeOf total index = { row, column: if row `mod` 2 == 0 then along else columns - 1 - along }
+  where
+  columns = max 1 (columnsOf total)
+  row = index / columns
+  along = index `mod` columns
+
 across :: Int -> JSX
 across total = SVG.svg
   { className: "path-across"
-  , viewBox: "0 0 " <> show (total * 100) <> " 130"
+  , viewBox: "0 0 " <> show (columnsOf total * 100) <> " " <> show (rowsOf total * rowHeight)
   , preserveAspectRatio: "none"
   , children: [ SVG.path { d: curve } ]
   }
   where
-  heightAt index = if index `mod` 2 == 0 then 88 else 42
+  rowHeight = 214
+  pointAt index = { x: place.column * 100 + 50, y: place.row * rowHeight + (if index `mod` 2 == 0 then 88 else 42), row: place.row }
+    where
+    place = placeOf total index
   curve = "M50 88" <> Array.foldMap bend (Array.range 1 (max 1 (total - 1)))
   bend index
     | index >= total = ""
-    | otherwise = " C" <> joinWith " " (map show [ index * 100, heightAt (index - 1), index * 100, heightAt index, index * 100 + 50, heightAt index ])
+    | otherwise = " C" <> joinWith " " (map show (pull (pointAt (index - 1)) (pointAt index)))
+  pull from to
+    | from.row == to.row = [ (from.x + to.x) / 2, from.y, (from.x + to.x) / 2, to.y, to.x, to.y ]
+    | otherwise = [ from.x + outward from, from.y, from.x + outward from, to.y, to.x, to.y ]
+  outward from = if from.row `mod` 2 == 0 then 68 else -68
 
 down :: Int -> JSX
 down total = SVG.svg

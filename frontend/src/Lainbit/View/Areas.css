@@ -13,6 +13,20 @@
     clip-path: inset(0 1px 0 3px);
   }
 
+  &.is-Interfaces {
+    background-image: url(art/Interfaces.webp);
+    background-position: -23.6px -11.7px;
+    background-size: 48.5px auto;
+    clip-path: inset(0 1px 0 0);
+  }
+
+  &.is-Software {
+    background-image: url(art/Software.webp);
+    background-position: -26.9px -3.6px;
+    background-size: 55px auto;
+    clip-path: inset(0 0 0 1px);
+  }
+
   &.is-Functional {
     background-image: url(art/Functional.webp);
     background-position: -14.3px -6.4px;
