@@ -8,6 +8,7 @@ module Lainbit.Roadmap
   , Topic (..)
   , Stage (..)
   , Resource (..)
+  , Book (..)
   , Lesson (..)
   , Status (..)
   , validate
@@ -96,6 +97,15 @@ trackCourse track
 data Resource = Resource
   { title :: Text
   , url :: Text
+  }
+  deriving stock (Show, Eq, Generic)
+  deriving anyclass (ToJSON)
+
+data Book = Book
+  { title :: Text
+  , author :: Text
+  , url :: Text
+  , free :: Maybe Text
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)

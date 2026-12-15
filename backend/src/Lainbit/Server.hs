@@ -12,6 +12,7 @@ import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (getZonedTime, localDay, zonedTimeToLocalTime)
 import Lainbit.Api
 import Lainbit.Curriculum (curriculum, stageOf, stages, stepOf)
+import Lainbit.Books (booksOf)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Notes (Card (..), Page (..), PageInfo, PageName, allCards, pageInfo)
 import Lainbit.Notes qualified as Notes
@@ -76,6 +77,7 @@ roadmapView progress =
             , parts = partsOf t.slug
             , resources = t.resources
             , lessons = lessonsOf t.slug
+            , books = booksOf t.slug
             , project = t.project
             , step = stepOf t.slug
             , stage = stageOf t.slug

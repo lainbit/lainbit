@@ -23,7 +23,7 @@ import Lainbit.Notes (Backlink, Card, PageInfo, PageName)
 import Lainbit.Outline (Block)
 import Lainbit.Parts (Part)
 import Lainbit.Progress (TopicProgress)
-import Lainbit.Roadmap (Course, Lesson, Resource, Slug, Stage, Status, Track)
+import Lainbit.Roadmap (Book, Course, Lesson, Resource, Slug, Stage, Status, Track)
 import Lainbit.Srs (Grade)
 import Servant.API
 
@@ -62,6 +62,7 @@ data TopicView = TopicView
   , parts :: [Part]
   , resources :: [Resource]
   , lessons :: [Lesson]
+  , books :: [Book]
   , project :: Text
   , step :: Maybe Int
   , stage :: Maybe Int

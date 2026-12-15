@@ -18,7 +18,8 @@ common shared
 library
     import:           shared
     hs-source-dirs:   src
-    exposed-modules:  Lainbit.Calendar
+    exposed-modules:  Lainbit.Books
+                      Lainbit.Calendar
                       Lainbit.Completion
                       Lainbit.Curriculum
                       Lainbit.Document

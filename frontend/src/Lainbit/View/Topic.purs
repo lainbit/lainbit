@@ -19,7 +19,7 @@ import Lainbit.Teachers as Teachers
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, roomOf)
 import Lainbit.View.Parts (Update, goalsDone, partList, slices, looseLessons)
-import Lainbit.Types (Course(..), Resource, Roadmap, Status(..), Topic, courseName)
+import Lainbit.Types (Book, Course(..), Resource, Roadmap, Status(..), Topic, courseName)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -118,12 +118,40 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
             ]
         ]
 
-  reading
+  reading = shelf <> links
+
+  shelf
+    | Array.null topic.books = []
+    | otherwise =
+        [ R.h2_ [ R.text "Livros" ]
+        , R.ul { className: "books", children: map book topic.books }
+        ]
+
+  links
     | Array.null topic.resources = []
     | otherwise =
         [ R.h2_ [ R.text "Para ler" ]
         , R.ul { className: "resources", children: map resource topic.resources }
         ]
+
+  book :: Book -> JSX
+  book b = R.li
+    { key: b.title
+    , className: "book"
+    , children:
+        [ R.span { className: "book-spine", children: [] }
+        , R.span
+            { className: "book-text"
+            , children:
+                [ R.a { href: b.url, target: "_blank", rel: "noreferrer", title: "Procurar na Amazon", children: [ R.text b.title ] }
+                , R.small_ [ R.text b.author ]
+                ]
+            }
+        , case b.free of
+            Just url -> R.a { className: "book-free", href: url, target: "_blank", rel: "noreferrer", children: [ R.text "Ler grátis" ] }
+            Nothing -> empty
+        ]
+    }
 
   favourite = Teachers.preferred teachers topic.track
 

@@ -52,6 +52,8 @@ type Resource = { title :: String, url :: String }
 
 type Lesson = { teacher :: String, title :: String, url :: String, minutes :: Int }
 
+type Book = { title :: String, author :: String, url :: String, free :: Maybe String }
+
 type Goal = { text :: String, done :: Boolean }
 
 type Section = { name :: String, goals :: Array String, lessons :: Array String }
@@ -66,6 +68,7 @@ type Topic =
   , parts :: Array Section
   , resources :: Array Resource
   , lessons :: Array Lesson
+  , books :: Array Book
   , project :: String
   , step :: Maybe Int
   , stage :: Maybe Int
