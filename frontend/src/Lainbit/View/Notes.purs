@@ -21,7 +21,7 @@ import Lainbit.Autosave as Autosave
 import Lainbit.Code as Code
 import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
-import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn)
+import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn, onMouseOver)
 import Lainbit.Format as Format
 import Lainbit.Numbered as Numbered
 import Lainbit.History as History
@@ -675,7 +675,7 @@ mkNotes = do
         , title: if isOpen row then "Fechar" else "Abrir"
         , onMouseDown: handler preventDefault \_ -> pure unit
         , onClick: handler_ (if Outline.hasChildren row.id doc then toggle row.id else apply (Outline.addChild row.id doc))
-        , children: [ Icon.chevron ]
+        , children: [ Icon.triangle ]
         }
 
       isOpen row = Outline.hasChildren row.id doc && not (Array.elem row.id collapsed)
@@ -899,23 +899,31 @@ mkNotes = do
           { id: "completions"
           , className: "menu"
           , role: "listbox"
-          , children: Array.concat (Array.mapWithIndex (choiceView row open.selected) choices)
+          , children: Array.concat (Array.mapWithIndex (choiceView row open) choices) <>
+              [ R.div
+                  { key: "foot"
+                  , className: "menu-foot"
+                  , onMouseDown: handler preventDefault \_ -> setMenu Nothing
+                  , children: [ R.span_ [ R.text "Fechar menu" ], R.span_ [ R.text "esc" ] ]
+                  }
+              ]
           }
         _ -> empty
 
-      choiceView row selected index item = heading <>
-        [ choiceRow row selected index item ]
+      choiceView row open index item = heading <>
+        [ choiceRow row open index item ]
         where
         before = map _.group (Array.index choices (index - 1))
         heading
           | item.group /= "" && before /= Just item.group = [ R.div { key: "group-" <> item.group, className: "menu-group", children: [ R.text item.group ] } ]
           | otherwise = []
 
-      choiceRow row selected index item = R.div
+      choiceRow row open index item = R.div
         { key: show index
-        , id: if index == selected then "chosen-completion" else ""
-        , className: if index == selected then "menu-item is-active" else "menu-item"
+        , id: if index == open.selected then "chosen-completion" else ""
+        , className: if index == open.selected then "menu-item is-active" else "menu-item"
         , role: "option"
+        , onMouseMove: onMouseOver (unless (index == open.selected) (setMenu (Just (open { selected = index }))))
         , onMouseDown: handler preventDefault \_ -> choose row item
         , children:
             [ item.icon

@@ -156,7 +156,7 @@ renderOutline blocks = R.div { className: "outline", children: map row blocks }
   lead text = case kindOf text of
     Bullet -> mark "" [ R.span { className: "list-dot" } ]
     Number number -> mark " list-number" [ R.text (trim number) ]
-    Toggle -> mark " fold is-open" [ Icon.chevron ]
+    Toggle -> mark " fold is-open" [ Icon.triangle ]
     Task -> box false
     Done -> box true
     Callout -> R.span { className: "callout-icon", children: [ R.text "💡" ] }

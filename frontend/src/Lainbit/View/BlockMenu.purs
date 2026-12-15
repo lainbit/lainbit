@@ -196,7 +196,7 @@ kindEntries choose current =
   , kind Bullet Icon.list "marcadores pontos"
   , kind (Number "1. ") Icon.numbers "lista numeros"
   , kind Task Icon.task "lista checkbox fazer"
-  , kind Toggle Icon.chevron "lista alternante esconder"
+  , kind Toggle Icon.triangle "lista alternante esconder"
   , kind Quote Icon.quote "frase"
   , kind Callout Icon.callout "dica aviso caixa"
   ]

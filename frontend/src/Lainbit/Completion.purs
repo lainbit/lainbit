@@ -103,7 +103,7 @@ commands today =
   , basic "Tarefa" "[]" "todo checkbox marcar" Icon.task (TurnInto Task)
   , basic "Lista" "-" "bullet marcador topico" Icon.list (TurnInto Bullet)
   , basic "Lista numerada" "1." "ordem passos" Icon.numbers (TurnInto (Number "1. "))
-  , basic "Lista que abre e fecha" "+" "toggle alternante recolher esconder" Icon.chevron (TurnInto Toggle)
+  , basic "Lista que abre e fecha" "+" "toggle alternante recolher esconder" Icon.triangle (TurnInto Toggle)
   , basic "Destaque" "!" "callout aviso dica caixa frase" Icon.callout (TurnInto Callout)
   , basic "Citação" ">" "quote" Icon.quote (TurnInto Quote)
   , basic "Tabela" "linhas e colunas" "table planilha grade" Icon.table NewTable
