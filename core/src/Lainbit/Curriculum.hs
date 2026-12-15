@@ -35,92 +35,84 @@ curriculum =
 stages :: [Stage]
 stages =
   [ Stage
-      { name = "Primeiros programas"
-      , summary = "Escrever, rodar e consertar programas pequenos, com a matemática que eles pedem."
+      { name = "Começar a programar"
+      , summary = "Python do zero, as ferramentas do dia a dia, a matemática de base e os circuitos que fazem o computador."
       , slugs =
           [ "primeiro-programa"
-          , "funcoes-e-colecoes"
           , "terminal-git"
           , "matematica-de-base"
+          , "como-computador-funciona"
           ]
       }
   , Stage
       { name = "Programar com método"
-      , summary = "Planejar antes de digitar, ler a documentação e provar o que o código faz."
+      , summary = "Programas maiores e bem organizados, a lógica das provas, o cálculo e as primeiras páginas web."
       , slugs =
           [ "desenho-de-programas"
-          , "ler-documentacao"
           , "matematica-discreta"
-          , "orientacao-a-objetos"
+          , "calculo"
           , "paginas-web"
           ]
       }
   , Stage
-      { name = "A web e os dados"
-      , summary = "Páginas vivas, tabelas bem desenhadas, testes e as primeiras estruturas de dados."
+      { name = "Estruturas e máquinas"
+      , summary = "Como guardar dados, como o processador trabalha, objetos, vetores e páginas que respondem."
       , slugs =
-          [ "javascript-no-navegador"
-          , "modelagem-e-sql"
-          , "testes-e-refatoracao"
-          , "como-computador-funciona"
-          , "estruturas-dados"
+          [ "estruturas-dados"
+          , "orientacao-a-objetos"
+          , "algebra-linear"
+          , "arquitetura-de-computadores"
+          , "javascript-no-navegador"
           ]
       }
   , Stage
-      { name = "Algoritmos"
-      , summary = "Resolver problemas com custo conhecido e descer até o C."
+      { name = "Algoritmos e dados"
+      , summary = "Resolver problemas com custo conhecido, descer até o C, modelar bancos de dados e trabalhar em equipe."
       , slugs =
           [ "algoritmos"
-          , "calculo"
-          , "servicos-web"
-          , "programar-em-c"
-          , "algebra-linear"
-          ]
-      }
-  , Stage
-      { name = "Dentro da máquina"
-      , summary = "Memória, processador, grafos e o trabalho em equipe."
-      , slugs =
-          [ "arquitetura-de-computadores"
-          , "c-e-memoria"
-          , "algoritmos-em-grafos"
-          , "engenharia-de-software"
-          , "interacao-humano-computador"
           , "probabilidade"
+          , "programar-em-c"
+          , "modelagem-e-sql"
+          , "engenharia-de-software"
           ]
       }
   , Stage
-      { name = "Sistemas e redes"
-      , summary = "O sistema operacional, a internet, a estatística e o código aberto."
+      { name = "Sistemas e teoria"
+      , summary = "O sistema operacional, a internet, os limites do que dá para computar e o lado servidor da web."
       , slugs =
           [ "sistemas-operacionais"
           , "redes"
-          , "estatistica"
           , "automatos-computabilidade"
-          , "codigo-aberto"
-          , "etica-e-privacidade"
+          , "servicos-web"
+          , "interacao-humano-computador"
           ]
       }
   , Stage
-      { name = "Teoria e escala"
-      , summary = "Paradigmas, bancos de dados, segurança e os limites do que dá para computar."
+      { name = "Linguagens e inteligência"
+      , summary = "Como as linguagens são feitas, como proteger sistemas e os fundamentos da inteligência artificial."
       , slugs =
           [ "paradigmas-de-programacao"
-          , "bancos-de-dados"
+          , "compiladores"
           , "seguranca"
-          , "complexidade"
           , "inteligencia-artificial"
           ]
       }
   , Stage
-      { name = "Formatura"
-      , summary = "Interpretadores, aprendizado de máquina, sistemas distribuídos e o seu projeto final."
+      { name = "Escala e números"
+      , summary = "Aprendizado de máquina, sistemas distribuídos, cálculo no computador e o impacto do que você constrói."
       , slugs =
-          [ "interpretadores"
-          , "machine-learning"
+          [ "machine-learning"
           , "sistemas-distribuidos"
+          , "metodos-numericos"
+          , "etica-e-privacidade"
+          ]
+      }
+  , Stage
+      { name = "Formatura"
+      , summary = "O seu trabalho de conclusão e o caminho até o primeiro emprego."
+      , slugs =
+          [ "projeto-final"
           , "carreira-e-entrevistas"
-          , "projeto-final"
           ]
       }
   ]
@@ -141,109 +133,103 @@ programming :: [Topic]
 programming =
   [ Topic
       { slug = "primeiro-programa"
-      , title = "Seu primeiro programa"
+      , title = "Introdução à programação"
       , track = Foundations
       , prereqs = []
-      , summary = "Escrever, rodar e consertar programas curtos em Python, sem saber nada antes."
+      , summary = "Do zero ao primeiro programa de verdade em Python: variáveis, decisões, repetições, funções e listas."
       , goals =
-          [ "Prever no papel o que um programa de dez linhas vai mostrar"
-          , "Ler uma mensagem de erro e achar a linha do problema"
-          , "Trocar linhas repetidas por um laço"
-          , "Dividir um problema do dia a dia em passos que o computador entende"
-          ]
-      , resources =
-          [ Resource "Pense em Python, em português" "https://penseallen.github.io/PensePython2e/"
-          , Resource
-              "Pensamento Computacional com Python (USP)"
-              "https://panda.ime.usp.br/cc110/static/cc110/"
-          , Resource
-              "Python Tutor, para ver o programa passo a passo (em inglês)"
-              "https://pythontutor.com"
-          ]
-      , project = "Faça um jogo de adivinhar o número: o programa sorteia, dá dicas de maior ou menor e conta as tentativas."
-      }
-  , Topic
-      { slug = "funcoes-e-colecoes"
-      , title = "Funções, listas e arquivos"
-      , track = Foundations
-      , prereqs = ["primeiro-programa"]
-      , summary = "Dar nome a pedaços de código e guardar muitos dados de uma vez."
-      , goals =
-          [ "Escrever uma função que devolve valor em vez de imprimir"
-          , "Escolher entre lista, dicionário e conjunto e justificar"
-          , "Explicar por que mudar uma lista dentro de uma função muda a lista de fora"
-          , "Processar um arquivo com mil linhas sem abrir o editor"
-          ]
-      , resources =
-          [ Resource "Pense em Python, em português" "https://penseallen.github.io/PensePython2e/"
-          , Resource
-              "Tutorial oficial do Python, em português"
-              "https://docs.python.org/pt-br/3/tutorial/"
-          ]
-      , project = "Crie um controle de gastos que lê um CSV, soma por categoria e grava um resumo do mês."
-      }
-  , Topic
-      { slug = "terminal-git"
-      , title = "Terminal e Git"
-      , track = Foundations
-      , prereqs = []
-      , summary = "A oficina onde todo o resto acontece."
-      , goals =
-          [ "Combinar comandos com pipes e redirecionamento"
-          , "Explicar o que são commit, branch e HEAD no grafo do Git"
-          , "Desfazer um erro com reflog sem entrar em pânico"
-          ]
-      , resources =
-          [ Resource "The Missing Semester (MIT) (em inglês)" "https://missing.csail.mit.edu"
-          , Resource "Pro Git, em português" "https://git-scm.com/book/pt-br/v2"
-          ]
-      , project = "Versione seus dotfiles com um script que configura uma máquina nova."
-      }
-  , Topic
-      { slug = "desenho-de-programas"
-      , title = "Desenhar programas"
-      , track = Foundations
-      , prereqs = ["funcoes-e-colecoes"]
-      , summary = "Sair do código que funciona por sorte para o código que você consegue explicar e mudar."
-      , goals =
-          [ "Planejar um programa no papel antes de abrir o editor"
-          , "Mudar um requisito alterando um só lugar do código"
-          , "Explicar seu programa em voz alta para alguém que não programa"
-          , "Conferir funções com assert"
-          ]
-      , resources =
-          [ Resource "Pense em Python, em português" "https://penseallen.github.io/PensePython2e/"
-          , Resource
-              "FAQ de programação do Python, em português"
-              "https://docs.python.org/pt-br/3/faq/programming.html"
-          , Resource "Composing Programs (em inglês)" "https://composingprograms.com"
-          ]
-      , project = "Faça uma agenda de contatos no terminal com busca, edição e gravação em arquivo, separada em módulos."
-      }
-  , Topic
-      { slug = "orientacao-a-objetos"
-      , title = "Orientação a objetos"
-      , track = Foundations
-      , prereqs = ["desenho-de-programas"]
-      , summary = "Classes, objetos e interfaces, e quando eles ajudam em vez de atrapalhar."
-      , goals =
-          [ "Modelar um pequeno sistema com classes, atributos e métodos bem escolhidos"
-          , "Proteger o estado de um objeto com encapsulamento e validação"
-          , "Trocar uma hierarquia de herança por composição e explicar o ganho"
-          , "Usar interfaces para que partes do programa troquem de implementação sem mudar o resto"
+          [ "Transformar um problema do dia a dia em um algoritmo passo a passo."
+          , "Escrever programas em Python que leem dados, fazem contas e mostram resultados."
+          , "Usar decisões e repetições para controlar o que o programa faz."
+          , "Organizar o código em funções e guardar dados em listas."
           ]
       , resources =
           [ Resource
-              "Tutorial do Python: Classes"
-              "https://docs.python.org/pt-br/3/tutorial/classes.html"
+              "Curso completo no YouTube: Algoritmos e Programação de Computadores I (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcUdIGv9aaZqkt-z0fepFa8"
           , Resource
-              "Apostila Java e Orientação a Objetos (Alura/Caelum)"
+              "Tutorial oficial do Python em português"
+              "https://docs.python.org/pt-br/3/tutorial/"
+          , Resource
+              "Pense em Python (livro gratuito)"
+              "https://penseallen.github.io/PensePython2e/"
+          ]
+      , project = "Escreva em Python um jogo de adivinhação que sorteia um número, dá dicas de maior ou menor e guarda numa lista os palpites do jogador."
+      }
+  , Topic
+      { slug = "terminal-git"
+      , title = "Ferramentas do programador"
+      , track = Foundations
+      , prereqs = []
+      , summary = "Terminal, editor e Git: a oficina onde todo o resto acontece."
+      , goals =
+          [ "Navegar, criar, mover e apagar arquivos e pastas só pelo terminal."
+          , "Descobrir sozinho como um comando funciona lendo o manual."
+          , "Editar arquivos de texto no terminal com Vim ou Nano."
+          , "Encadear comandos com redirecionamento e pipes para resolver tarefas rápidas."
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Curso de Terminal Linux (Daniel Bergholz)"
+              "https://www.youtube.com/playlist?list=PLbV6TI03ZWYXXwbP2TNTbviUaFh6YqqVt"
+          , Resource
+              "Pro Git, livro oficial do Git em português"
+              "https://git-scm.com/book/pt-br/v2"
+          , Resource
+              "O semestre que falta na sua faculdade (Missing Semester em português)"
+              "https://missing-semester-pt.github.io/"
+          ]
+      , project = "Crie pelo terminal uma pasta de projeto com um script e um README editados no Vim, transforme-a em repositório Git com pelo menos cinco commits e publique no GitHub."
+      }
+  , Topic
+      { slug = "desenho-de-programas"
+      , title = "Programação II"
+      , track = Foundations
+      , prereqs = ["primeiro-programa"]
+      , summary = "Programas maiores: funções bem desenhadas, dicionários, arquivos, módulos, erros e testes."
+      , goals =
+          [ "Escolher entre tupla, lista e dicionário para guardar os dados de um programa."
+          , "Escrever funções pequenas, com parâmetros, retorno e documentação."
+          , "Dividir um programa grande em módulos e pacotes reutilizáveis."
+          , "Tratar erros com try e except para o programa não quebrar na mão do usuário."
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Curso de Python 3, Mundo 3 (Curso em Vídeo)"
+              "https://www.youtube.com/playlist?list=PLHz_AreHm4dksnH2jVTIVNviIMBVYyFnH"
+          , Resource
+              "Tutorial do Python: leitura e escrita de arquivos"
+              "https://docs.python.org/pt-br/3/tutorial/inputoutput.html"
+          , Resource
+              "Pense em Python (livro gratuito)"
+              "https://penseallen.github.io/PensePython2e/"
+          ]
+      , project = "Crie em Python uma agenda de contatos dividida em módulos, com dicionários, funções documentadas, tratamento de erros e os dados salvos num arquivo."
+      }
+  , Topic
+      { slug = "orientacao-a-objetos"
+      , title = "Programação orientada a objetos"
+      , track = Foundations
+      , prereqs = ["desenho-de-programas"]
+      , summary = "Classes, objetos, herança, interfaces e padrões, com Java."
+      , goals =
+          [ "Modelar um problema em classes e objetos com atributos, métodos e encapsulamento"
+          , "Reaproveitar código com herança, polimorfismo, interfaces e classes abstratas"
+          , "Usar listas, conjuntos e mapas da biblioteca de coleções do Java"
+          , "Tratar erros com exceções e salvar objetos em arquivos com serialização"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Programação Orientada a Objetos (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcC0iaIe4ijXkh_iC3hracj"
+          , Resource
+              "Apostila Java e Orientação a Objetos (Caelum/Alura)"
               "https://www.alura.com.br/apostila-java-orientacao-objetos"
           , Resource
-              "Refactoring Guru: Padrões de projeto"
+              "Padrões de projeto explicados (Refactoring.Guru)"
               "https://refactoring.guru/pt-br/design-patterns"
           ]
-      , project = "Faça um sistema de biblioteca em que livros, usuários e empréstimos são objetos, com uma interface de notificação que pode mandar aviso por e-mail ou pelo terminal."
+      , project = "Crie em Java um sistema de biblioteca com livros, usuários e empréstimos, usando herança, interfaces, mapas e salvando os dados em arquivo."
       }
   ]
 
@@ -251,249 +237,171 @@ mathematics :: [Topic]
 mathematics =
   [ Topic
       { slug = "matematica-de-base"
-      , title = "Matemática para começar"
+      , title = "Pré-cálculo"
       , track = Mathematics
       , prereqs = []
-      , summary = "As ferramentas do ensino médio que a computação usa o tempo todo."
+      , summary = "Funções, potências, logaritmos e trigonometria: a matemática do ensino médio que a computação usa o tempo todo."
       , goals =
-          [ "Dizer quantas vezes dá para dividir um milhão por dois até chegar a um"
-          , "Comparar no gráfico o crescimento de n, n² e 2ⁿ"
-          , "Transformar um problema escrito em equação e resolver"
-          , "Calcular 1 + 2 + ... + n sem somar termo a termo"
+          [ "Fazer contas com frações, porcentagens, potências e raízes sem medo."
+          , "Usar logaritmos para resolver equações exponenciais e entender crescimento."
+          , "Ler e desenhar gráficos de funções do 1º e do 2º grau."
+          , "Resolver problemas de trigonometria no triângulo e no ciclo trigonométrico."
           ]
       , resources =
           [ Resource
-              "Pré-cálculo, um livro colaborativo (UFRGS)"
-              "https://www.ufrgs.br/reamat/PreCalculo/livro/main.html"
+              "Curso completo no YouTube: Matemática Básica (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHfkC-n82rUOWb-A6LYi7U4a"
           , Resource
-              "Matemática Básica MA091 (Unicamp)"
+              "Matemática Básica (Unicamp, livro gratuito do prof. Francisco Gomes)"
               "https://www.ime.unicamp.br/~chico/ma091/"
+          , Resource "Pré-cálculo na Khan Academy" "https://pt.khanacademy.org/math/precalculus"
           ]
-      , project = "Monte uma tabela que simula uma dívida com juros compostos e descubra, com logaritmo, quando ela dobra."
+      , project = "Monte uma planilha que simula um empréstimo com juros compostos e use logaritmos para calcular em quantos meses a dívida dobra."
       }
   , Topic
       { slug = "matematica-discreta"
       , title = "Matemática discreta"
       , track = Mathematics
-      , prereqs = ["matematica-de-base", "funcoes-e-colecoes"]
-      , summary = "Lógica, provas, conjuntos, contagem e grafos."
+      , prereqs = ["matematica-de-base"]
+      , summary = "Lógica, provas, conjuntos, relações, contagem, indução e grafos."
       , goals =
-          [ "Provar uma propriedade por indução"
-          , "Escrever uma prova por contradição"
-          , "Contar com combinações e com o princípio da casa dos pombos"
-          , "Definir relação de equivalência e de ordem com exemplos"
+          [ "Traduzir frases para lógica e checar argumentos com tabelas-verdade."
+          , "Escrever provas diretas, por contradição e por indução."
+          , "Trabalhar com conjuntos, relações e funções e contar possibilidades."
+          , "Modelar problemas reais como grafos e encontrar caminhos neles."
           ]
       , resources =
           [ Resource
-              "Mathematics for Computer Science (MIT 6.042J) (em inglês)"
+              "Curso completo no YouTube: Fundamentos Matemáticos da Computação (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcXBgFryV0AV7LYdLR1skuF"
+          , Resource
+              "Métodos de Contagem e Probabilidade (apostila gratuita da OBMEP)"
+              "https://www.obmep.org.br/docs/apostila2.pdf"
+          , Resource
+              "MIT 6.042J Mathematics for Computer Science (em inglês)"
               "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/"
           ]
-      , project = "Faça um verificador de tautologias: recebe uma fórmula e imprime a tabela-verdade."
-      }
-  , Topic
-      { slug = "logica-para-computacao"
-      , title = "Lógica para computação"
-      , track = Mathematics
-      , prereqs = ["matematica-discreta"]
-      , summary = "Lógica proposicional e de predicados, dedução natural e problemas SAT."
-      , goals =
-          [ "Montar a tabela-verdade de uma fórmula e dizer se ela é tautologia"
-          , "Traduzir frases do português para lógica de predicados com quantificadores"
-          , "Escrever uma prova em dedução natural para um argumento simples"
-          , "Converter uma fórmula para forma normal conjuntiva e resolvê-la com um resolvedor SAT"
-          ]
-      , resources =
-          [ Resource
-              "Apostila de Lógica para Computação (UFPE)"
-              "https://www.cin.ufpe.br/~mlogica/livros/Apostila_joao_victor.pdf"
-          , Resource
-              "Teoria da Computação: complexidade e lógica computacional (SBC)"
-              "https://books-sol.sbc.org.br/index.php/sbc/catalog/download/68/297/550?inline=1"
-          , Resource
-              "forall x: Calgary, livro aberto de lógica (em inglês)"
-              "https://forallx.openlogicproject.org/"
-          ]
-      , project = "Faça um verificador de tautologias: recebe uma fórmula e imprime a tabela-verdade."
-      }
-  , Topic
-      { slug = "teoria-dos-numeros"
-      , title = "Teoria dos números"
-      , track = Mathematics
-      , prereqs = ["matematica-discreta"]
-      , summary = "Divisibilidade, primos e aritmética modular, a base da criptografia."
-      , goals =
-          [ "Calcular o MDC e o inverso modular com o algoritmo de Euclides estendido"
-          , "Gerar todos os primos até um milhão com o crivo de Eratóstenes"
-          , "Calcular potências grandes módulo n com exponenciação rápida"
-          , "Explicar por que o RSA funciona usando o pequeno teorema de Fermat"
-          ]
-      , resources =
-          [ Resource
-              "Apostila de Aritmética do PIC (OBMEP)"
-              "https://www.obmep.org.br/docs/aritmetica.pdf"
-          , Resource
-              "Criptografia na Khan Academy"
-              "https://pt.khanacademy.org/computing/computer-science/cryptography"
-          , Resource
-              "Elementary Number Theory, de William Stein (em inglês)"
-              "https://wstein.org/ent/"
-          ]
-      , project = "Faça um RSA de brinquedo: gera duas chaves a partir de dois primos, cifra uma mensagem curta e depois decifra de volta."
+      , project = "Represente o mapa das linhas de ônibus do seu bairro como um grafo e escreva um programa que diz se dá para ir de um ponto a outro e por qual caminho."
       }
   , Topic
       { slug = "calculo"
-      , title = "Cálculo"
+      , title = "Cálculo I"
       , track = Mathematics
       , prereqs = ["matematica-de-base"]
-      , summary = "A matemática do que muda: velocidade, área e o melhor ponto possível."
+      , summary = "Limites, derivadas e integrais de uma variável, com aplicações."
       , goals =
-          [ "Achar o ponto mínimo de uma função e provar que é mínimo"
-          , "Derivar uma composição de funções sem consultar tabela"
-          , "Estimar uma área no computador e comparar com a integral exata"
-          , "Explicar por que o gradiente aponta para onde a função mais cresce"
+          [ "Calcular limites e explicar o que eles dizem sobre uma função."
+          , "Derivar funções com as regras de derivação e a regra da cadeia."
+          , "Usar derivadas para achar máximos e mínimos em problemas de otimização."
+          , "Calcular integrais e usá-las para encontrar áreas e acumulados."
           ]
       , resources =
           [ Resource
-              "OpenStax Calculus, volume 1 (em inglês)"
-              "https://openstax.org/details/books/calculus-volume-1"
+              "Curso completo no YouTube: Cálculo I (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdCutIIiKca1wrkuRLvBhHs"
           , Resource
-              "Pré-cálculo, um livro colaborativo (UFRGS), para revisar"
-              "https://www.ufrgs.br/reamat/PreCalculo/livro/main.html"
+              "Cálculo, livro aberto do REAMAT (UFRGS)"
+              "https://www.ufrgs.br/reamat/Calculo/"
+          , Resource "Cálculo 1 na Khan Academy" "https://pt.khanacademy.org/math/calculus-1"
           ]
-      , project = "Escreva um programa que acha o mínimo de uma função descendo pela derivada e mostre o caminho em um gráfico."
+      , project = "Escreva um programa que calcula derivadas e integrais numericamente e compare os resultados com as fórmulas exatas para três funções."
       }
   , Topic
       { slug = "algebra-linear"
       , title = "Álgebra linear"
       , track = Mathematics
-      , prereqs = ["matematica-de-base", "funcoes-e-colecoes"]
-      , summary = "Vetores, matrizes e transformações, com intuição geométrica."
+      , prereqs = ["matematica-de-base"]
+      , summary = "Vetores, matrizes, sistemas lineares, transformações e autovalores."
       , goals =
-          [ "Ver uma matriz como transformação linear"
-          , "Resolver sistemas por eliminação de Gauss"
-          , "Explicar autovalores e autovetores com um desenho"
+          [ "Operar com matrizes e calcular determinantes"
+          , "Resolver sistemas lineares por escalonamento"
+          , "Descrever transformações lineares do plano e do espaço por meio de matrizes"
+          , "Calcular autovalores e autovetores e usar produto interno em aplicações"
           ]
       , resources =
           [ Resource
-              "Álgebra Linear, um livro colaborativo (UFRGS)"
+              "Curso completo no YouTube: Álgebra Linear (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdUtWDKtTA9AmuICNyX9EIr"
+          , Resource
+              "Álgebra Linear, livro livre do projeto REAMAT (UFRGS)"
               "https://www.ufrgs.br/reamat/AlgebraLinear/livro/main.html"
           , Resource
-              "Linear Algebra, Gilbert Strang (MIT 18.06SC) (em inglês)"
-              "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+              "MIT 18.06 Linear Algebra, de Gilbert Strang (em inglês)"
+              "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
           ]
-      , project = "Implemente o PageRank com iteração de potência sobre um grafo pequeno."
-      }
-  , Topic
-      { slug = "calculo-varias-variaveis"
-      , title = "Cálculo de várias variáveis"
-      , track = Mathematics
-      , prereqs = ["calculo", "algebra-linear"]
-      , summary = "Derivadas parciais, gradiente e integrais múltiplas, a matemática do aprendizado de máquina."
-      , goals =
-          [ "Calcular derivadas parciais e o gradiente de uma função de duas variáveis"
-          , "Usar a regra da cadeia para derivar uma composição de funções, como numa rede neural"
-          , "Encontrar máximos e mínimos com e sem restrição"
-          , "Calcular áreas e volumes com integrais duplas"
-          ]
-      , resources =
-          [ Resource
-              "Cálculo de várias variáveis na Khan Academy"
-              "https://pt.khanacademy.org/math/multivariable-calculus"
-          , Resource
-              "OpenStax Calculus Volume 3 (em inglês)"
-              "https://openstax.org/details/books/calculus-volume-3"
-          ]
-      , project = "Faça um programa que desenha as curvas de nível de uma função e mostra a descida do gradiente caminhando até o mínimo."
+      , project = "Escreva um programa que aplique rotações, escalas e reflexões a um desenho 2D usando matrizes e mostre o resultado na tela."
       }
   , Topic
       { slug = "probabilidade"
-      , title = "Probabilidade e informação"
+      , title = "Probabilidade e estatística"
       , track = Mathematics
-      , prereqs = ["matematica-discreta", "calculo"]
-      , summary = "Raciocinar sob incerteza e medir informação."
+      , prereqs = ["calculo", "matematica-discreta"]
+      , summary = "Probabilidade, variáveis aleatórias, distribuições, inferência e regressão."
       , goals =
-          [ "Aplicar o teorema de Bayes em um problema real"
-          , "Calcular esperança e variância de uma variável aleatória"
-          , "Explicar entropia como surpresa média"
+          [ "Calcular probabilidades de eventos usando contagem e os teoremas básicos"
+          , "Escolher a distribuição de probabilidade certa para modelar um fenômeno"
+          , "Resumir um conjunto de dados com tabelas, médias e medidas de dispersão"
+          , "Tirar conclusões sobre uma população com intervalos de confiança, testes de hipóteses e regressão"
           ]
       , resources =
           [ Resource
-              "Seeing Theory, probabilidade com desenhos (em inglês)"
-              "https://seeing-theory.brown.edu"
+              "Curso completo no YouTube: Estatística (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdJq561NyRN9wZpTqVJn0Z0"
           , Resource
-              "Information Theory, Inference, and Learning Algorithms (em inglês)"
-              "https://www.inference.org.uk/mackay/itila/"
-          ]
-      , project = "Escreva um compressor de Huffman e compare a taxa obtida com a entropia do texto."
-      }
-  , Topic
-      { slug = "estatistica"
-      , title = "Estatística com dados"
-      , track = Mathematics
-      , prereqs = ["probabilidade", "funcoes-e-colecoes"]
-      , summary = "Tirar conclusões de dados sem se enganar, e notar quando alguém quer enganar você."
-      , goals =
-          [ "Escolher entre média e mediana para descrever salários"
-          , "Explicar o que um valor p não diz"
-          , "Achar o truque em um gráfico publicado em jornal"
-          , "Limpar uma tabela real com dados faltando"
-          ]
-      , resources =
-          [ Resource
-              "Seeing Theory, probabilidade e estatística com desenhos (em inglês)"
-              "https://seeing-theory.brown.edu"
+              "Seeing Theory: probabilidade visual e interativa (em inglês)"
+              "https://seeing-theory.brown.edu/"
           , Resource
-              "Think Stats, com Python (em inglês)"
-              "https://greenteapress.com/wp/think-stats-2e/"
-          , Resource
-              "OpenStax Introductory Statistics (em inglês)"
-              "https://openstax.org/details/books/introductory-statistics-2e"
+              "Estatística e probabilidade na Khan Academy"
+              "https://pt.khanacademy.org/math/statistics-probability"
           ]
-      , project = "Pegue uma base aberta do governo sobre a sua cidade, faça uma pergunta e responda em uma página com gráficos e a margem de erro."
+      , project = "Colete os tempos de resposta de um site ou app que você usa, calcule média e desvio padrão, monte um intervalo de confiança e teste se o tempo médio passa de um limite."
       }
   , Topic
       { slug = "metodos-numericos"
-      , title = "Métodos numéricos"
+      , title = "Cálculo numérico"
       , track = Mathematics
-      , prereqs = ["calculo", "algebra-linear", "funcoes-e-colecoes"]
-      , summary = "Resolver no computador as contas que ninguém resolve no papel."
+      , prereqs = ["calculo", "algebra-linear", "desenho-de-programas"]
+      , summary = "Erros, zeros de funções, sistemas lineares, interpolação e integração no computador."
       , goals =
-          [ "Mostrar um caso em que somar em outra ordem muda o resultado"
-          , "Estimar a ordem de convergência de um método"
-          , "Escolher o método certo e justificar pelo custo e pelo erro"
+          [ "Estimar o erro de uma conta feita com números de ponto flutuante"
+          , "Encontrar raízes de funções com bisseção e Newton em código"
+          , "Resolver sistemas lineares por eliminação de Gauss e métodos iterativos"
+          , "Aproximar dados e integrais com interpolação, quadrados mínimos e Simpson"
           ]
       , resources =
           [ Resource
-              "Cálculo Numérico, versão Python (UFRGS)"
-              "https://www.ufrgs.br/reamat/CalculoNumerico/livro-py/main.html"
+              "Curso completo no YouTube: Métodos Numéricos (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHebCIYfnSq7xoITrKOQpI0p"
           , Resource
-              "Python Programming and Numerical Methods (em inglês)"
-              "https://pythonnumericalmethods.studentorg.berkeley.edu/notebooks/Index.html"
+              "Cálculo Numérico: um livro colaborativo (REAMAT, UFRGS)"
+              "https://www.ufrgs.br/reamat/CalculoNumerico/"
           ]
-      , project = "Simule a órbita de um planeta com Euler e com Runge-Kutta e compare como a energia se perde em cada um."
+      , project = "Escreva uma pequena biblioteca em Python com bisseção, Newton, Gauss, interpolação de Lagrange e regra de Simpson, e compare cada resultado com o valor exato."
       }
   , Topic
-      { slug = "otimizacao"
-      , title = "Otimização e pesquisa operacional"
+      { slug = "calculo-varias-variaveis"
+      , title = "Cálculo II"
       , track = Mathematics
-      , prereqs = ["algebra-linear", "calculo"]
-      , summary = "Programação linear, inteira e heurísticas para escolher o melhor plano possível."
+      , prereqs = ["calculo", "algebra-linear"]
+      , summary = "Funções de várias variáveis, derivadas parciais, gradiente e integrais múltiplas."
       , goals =
-          [ "Modelar um problema de produção como programa linear"
-          , "Resolver um programa linear pequeno à mão com o simplex"
-          , "Modelar uma escala ou mochila com variáveis binárias e resolver com um resolvedor"
-          , "Implementar uma busca local para o caixeiro viajante e comparar com a solução ótima"
+          [ "Calcular derivadas parciais, gradientes e planos tangentes"
+          , "Encontrar máximos e mínimos com e sem restrições"
+          , "Resolver integrais duplas e triplas com mudança de coordenadas"
+          , "Aplicar os teoremas de Green, Stokes e da divergência"
           ]
       , resources =
           [ Resource
-              "Google OR-Tools: guias de otimização"
-              "https://developers.google.com/optimization?hl=pt-br"
-          , Resource "Documentação do PuLP (em inglês)" "https://coin-or.github.io/pulp/"
+              "Curso completo no YouTube: Cálculo II (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdk0qoXhima23tzo4QeMwW1"
           , Resource
-              "MIT 15.053 Optimization Methods (em inglês)"
-              "https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/"
+              "OpenStax Calculus Volume 3, livro gratuito (em inglês)"
+              "https://openstax.org/details/books/calculus-volume-3"
+          , Resource
+              "Paul's Online Notes: Calculus III (em inglês)"
+              "https://tutorial.math.lamar.edu/Classes/CalcIII/CalcIII.aspx"
           ]
-      , project = "Faça um montador de cardápio barato: escolhe alimentos que cumprem as necessidades de nutrientes do dia pelo menor preço usando programação linear."
+      , project = "Escreva um programa em Python que desenhe uma superfície z = f(x, y), mostre o gradiente em pontos da malha e encontre um mínimo por descida de gradiente."
       }
   ]
 
@@ -504,112 +412,50 @@ algorithms =
       , title = "Estruturas de dados"
       , track = Algorithms
       , prereqs = ["desenho-de-programas", "matematica-discreta"]
-      , summary = "Listas, árvores, heaps e hash tables, mutáveis e persistentes."
+      , summary = "Listas, pilhas, filas, árvores, tabelas hash e grafos: como guardar dados para achar rápido."
       , goals =
-          [ "Analisar custo com notação O, incluindo custo amortizado"
-          , "Implementar uma árvore balanceada persistente"
-          , "Explicar colisões e fator de carga em hash tables"
+          [ "Implementar listas ligadas, pilhas e filas em C, nas versões estática e dinâmica"
+          , "Escolher a estrutura certa para cada problema pensando no custo de cada operação"
+          , "Construir e balancear árvores binárias de busca e árvores AVL"
+          , "Representar grafos e percorrê-los com busca em profundidade, em largura e Dijkstra"
           ]
       , resources =
           [ Resource
-              "Algoritmos em Python, curso em português"
-              "https://algoritmosempython.com.br"
+              "Curso completo no YouTube: Estrutura de Dados (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHf8k8LrUePyj0y3lLpigGcl"
           , Resource
-              "Introduction to Algorithms (MIT 6.006) (em inglês)"
-              "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+              "Projeto de Algoritmos em C, de Paulo Feofiloff (IME-USP)"
+              "https://www.ime.usp.br/~pf/algoritmos/"
           , Resource
-              "Algorithms, Sedgewick e Wayne (em inglês)"
-              "https://algs4.cs.princeton.edu/home/"
+              "Tabelas de dispersão (hash), de Paulo Feofiloff (IME-USP)"
+              "https://www.ime.usp.br/~pf/algoritmos/aulas/hash.html"
           ]
-      , project = "Implemente um dicionário com árvore rubro-negra e confira os invariantes com testes gerados ao acaso."
+      , project = "Crie em C uma agenda de contatos com busca por nome numa árvore AVL e um histórico de desfazer usando uma pilha."
       }
   , Topic
       { slug = "algoritmos"
-      , title = "Projeto de algoritmos"
+      , title = "Projeto e análise de algoritmos"
       , track = Algorithms
-      , prereqs = ["estruturas-dados"]
-      , summary = "Dividir e conquistar, guloso, programação dinâmica e grafos."
+      , prereqs = ["estruturas-dados", "calculo"]
+      , summary = "Ordenação, divisão e conquista, algoritmos gulosos, programação dinâmica e grafos, com prova de custo."
       , goals =
-          [ "Formular um problema de programação dinâmica pela recorrência"
-          , "Provar que um algoritmo guloso é ótimo"
-          , "Comparar na prática merge sort, quicksort e ordenação por contagem"
-          , "Resolver recorrências com o teorema mestre"
+          [ "Analisar o custo de um algoritmo com notação assintótica e recorrências"
+          , "Resolver problemas com divisão e conquista, estratégia gulosa e programação dinâmica"
+          , "Aplicar buscas em grafos e o algoritmo de Dijkstra"
+          , "Reconhecer problemas NP-completos e usar reduções entre problemas"
           ]
       , resources =
           [ Resource
-              "Análise de Algoritmos, Paulo Feofiloff (USP)"
-              "https://users.ime.usp.br/~pf/analise_de_algoritmos/"
+              "Curso completo no YouTube: Projeto e Análise de Algoritmos (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHf0301dOCgw8a2U_G3UcOjh"
           , Resource
-              "Algorithms, Jeff Erickson (em inglês)"
+              "Análise de Algoritmos, de Paulo Feofiloff (IME-USP)"
+              "https://www.ime.usp.br/~pf/analise_de_algoritmos/"
+          , Resource
+              "Algorithms, livro livre de Jeff Erickson (em inglês)"
               "https://jeffe.cs.illinois.edu/teaching/algorithms/"
           ]
-      , project = "Faça um diff de arquivos com subsequência comum máxima."
-      }
-  , Topic
-      { slug = "algoritmos-em-grafos"
-      , title = "Algoritmos em grafos"
-      , track = Algorithms
-      , prereqs = ["algoritmos"]
-      , summary = "Busca em largura e profundidade, caminhos mínimos, árvores geradoras e fluxo."
-      , goals =
-          [ "Implementar busca em largura e profundidade e achar componentes conexas"
-          , "Implementar Dijkstra com heap e comparar com BFS"
-          , "Construir uma árvore geradora mínima com Kruskal e union-find"
-          , "Calcular o fluxo máximo de uma rede com Ford-Fulkerson"
-          ]
-      , resources =
-          [ Resource
-              "Algoritmos para Grafos, de Paulo Feofiloff (IME-USP)"
-              "https://www.ime.usp.br/~pf/algoritmos_para_grafos/"
-          , Resource
-              "Uma Introdução Sucinta à Teoria dos Grafos (IME-USP)"
-              "https://www.ime.usp.br/~pf/teoriadosgrafos/"
-          , Resource "CP-Algorithms: grafos (em inglês)" "https://cp-algorithms.com/"
-          ]
-      , project = "Faça um planejador de rotas de ônibus da sua cidade: lê as paradas e os tempos entre elas e mostra o caminho mais rápido com Dijkstra."
-      }
-  , Topic
-      { slug = "programacao-competitiva"
-      , title = "Maratona de programação"
-      , track = Algorithms
-      , prereqs = ["algoritmos"]
-      , summary = "Resolver problemas difíceis contra o relógio, sozinho ou em equipe."
-      , goals =
-          [ "Resolver cinquenta problemas de um juiz online"
-          , "Participar de uma prova inteira e refazer depois o que não saiu"
-          , "Manter um caderno próprio de códigos testados"
-          , "Explicar uma solução sua para outra pessoa do time"
-          ]
-      , resources =
-          [ Resource
-              "MOJ, juiz online brasileiro com problemas livres"
-              "https://moj.naquadah.com.br"
-          , Resource
-              "Competitive Programmer's Handbook (em inglês)"
-              "https://cses.fi/book/index.php"
-          , Resource
-              "Olimpíada Brasileira de Informática, provas e prática"
-              "https://olimpiada.ic.unicamp.br"
-          ]
-      , project = "Escreva um problema inédito com enunciado, casos de teste e duas soluções, uma lenta e uma rápida, e peça para amigos resolverem."
-      }
-  , Topic
-      { slug = "algoritmos-avancados"
-      , title = "Algoritmos avançados"
-      , track = Algorithms
-      , prereqs = ["algoritmos", "probabilidade"]
-      , summary = "Fluxo, aleatorização e aproximação."
-      , goals =
-          [ "Reduzir um problema a fluxo máximo"
-          , "Analisar um algoritmo aleatorizado pela esperança"
-          , "Dar um algoritmo de aproximação com garantia provada"
-          ]
-      , resources =
-          [ Resource
-              "Design and Analysis of Algorithms (MIT 6.046J) (em inglês)"
-              "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/"
-          ]
-      , project = "Implemente um Bloom filter e compare a taxa de falsos positivos com a teoria."
+      , project = "Implemente o merge sort, o problema da mochila com programação dinâmica e o Dijkstra, meça o tempo com entradas crescentes e compare com a análise teórica."
       }
   ]
 
@@ -617,161 +463,95 @@ systems :: [Topic]
 systems =
   [ Topic
       { slug = "como-computador-funciona"
-      , title = "Do NAND ao computador"
+      , title = "Circuitos digitais"
       , track = Systems
-      , prereqs = ["primeiro-programa"]
-      , summary = "Portas lógicas, ALU, memória e CPU, montadas por você."
+      , prereqs = []
+      , summary = "Bits, portas lógicas, circuitos combinacionais e sequenciais: como o computador é montado por dentro."
       , goals =
-          [ "Construir AND, OR e NOT usando só NAND"
-          , "Converter entre binário, hexadecimal e complemento de dois"
-          , "Descrever o ciclo de busca, decodificação e execução"
-          ]
-      , resources = [Resource "Nand2Tetris (em inglês)" "https://www.nand2tetris.org"]
-      , project = "Simule uma ALU de 16 bits em qualquer linguagem, partindo só de uma função nand."
-      }
-  , Topic
-      { slug = "programar-em-c"
-      , title = "Programar em C"
-      , track = Systems
-      , prereqs = ["desenho-de-programas", "terminal-git"]
-      , summary = "Uma segunda linguagem, pequena e direta, para chegar perto da máquina."
-      , goals =
-          [ "Reescrever em C um programa seu feito em Python"
-          , "Explicar cada asterisco e cada e comercial de um trecho de código"
-          , "Compilar sem nenhum aviso com -Wall e -Wextra"
-          , "Evitar estouro ao ler uma linha de texto"
+          [ "Converter números entre binário, decimal e hexadecimal."
+          , "Simplificar expressões booleanas e montar o circuito com portas lógicas."
+          , "Projetar um somador binário e entender como o computador faz contas."
+          , "Construir circuitos sequenciais como registradores e contadores num simulador."
           ]
       , resources =
           [ Resource
-              "Projeto de Algoritmos em C, Paulo Feofiloff (USP)"
-              "https://users.ime.usp.br/~pf/algoritmos/"
-          , Resource "Beej's Guide to C Programming (em inglês)" "https://beej.us/guide/bgc/"
+              "Curso completo no YouTube: Circuitos Digitais (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdjvEPWD0afDXR_34JpsOoD"
+          , Resource
+              "Nand2Tetris: do NAND ao computador completo (em inglês)"
+              "https://www.nand2tetris.org/"
           ]
-      , project = "Faça sua versão do comando wc: conta linhas, palavras e bytes de um ou mais arquivos e bate com a original."
+      , project = "Monte num simulador de circuitos uma calculadora de 4 bits que soma e subtrai e guarda o resultado num registrador."
       }
   , Topic
       { slug = "arquitetura-de-computadores"
-      , title = "Arquitetura de computadores"
+      , title = "Organização de computadores"
       , track = Systems
       , prereqs = ["como-computador-funciona"]
-      , summary = "Como um processador faz bilhões de instruções por segundo e onde ele perde tempo."
+      , summary = "Processador, conjunto de instruções, assembly, memória, cache e entrada e saída."
       , goals =
-          [ "Calcular o tempo de execução a partir de ciclos por instrução"
-          , "Simular à mão uma cache pequena para uma lista de endereços"
-          , "Escrever uma função curta em assembly RISC-V"
-          , "Explicar por que mais gigahertz não garante mais velocidade"
+          [ "Medir e comparar o desempenho de computadores"
+          , "Ler e escrever pequenos programas em assembly do MIPS"
+          , "Explicar como o processador executa instruções com caminho de dados e pipeline"
+          , "Entender como a hierarquia de memória e a cache deixam os programas mais rápidos"
           ]
       , resources =
           [ Resource
-              "An Introduction to Assembly Programming with RISC-V, livro de um professor da Unicamp (em inglês)"
-              "https://riscv-programming.org"
-          , Resource "Dive into Systems (em inglês)" "https://diveintosystems.org"
+              "Curso completo no YouTube: Organização de Computadores (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHdG-xUDj6i-HGB7IAsAU-t1"
+          , Resource
+              "Dive into Systems, livro livre (em inglês)"
+              "https://diveintosystems.org/book/"
           ]
-      , project = "Escreva um simulador de cache que lê uma lista de endereços e mostra acertos e falhas para cada configuração."
+      , project = "Escreva em assembly do MIPS um programa que ordena um vetor de números e rode-o passo a passo num simulador, acompanhando os registradores."
       }
   , Topic
-      { slug = "c-e-memoria"
-      , title = "C, memória e assembly"
+      { slug = "programar-em-c"
+      , title = "Programação em C"
       , track = Systems
-      , prereqs = ["programar-em-c", "arquitetura-de-computadores"]
-      , summary = "O que o seu programa vira quando chega na máquina."
+      , prereqs = ["desenho-de-programas", "arquitetura-de-computadores"]
+      , summary = "Ponteiros, memória, structs e arquivos: programar perto da máquina."
       , goals =
-          [ "Desenhar stack e heap durante uma chamada de função"
-          , "Ler o assembly gerado para um laço simples"
-          , "Explicar por que percorrer uma matriz por colunas é mais lento"
-          , "Achar um uso de memória inválido com um sanitizer"
+          [ "Escrever programas em C que leem dados, decidem e repetem"
+          , "Usar ponteiros para passar dados por referência e percorrer arrays"
+          , "Reservar e liberar memória com malloc, realloc e free sem vazamentos"
+          , "Guardar e recuperar structs em arquivos texto e binários"
           ]
-      , resources = [Resource "Dive into Systems (em inglês)" "https://diveintosystems.org"]
-      , project = "Escreva seu próprio malloc e free."
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Linguagem C (Programação Descomplicada)"
+              "https://www.youtube.com/playlist?list=PL8iN9FQ7_jt4DJbeQqv--jpTy-2gTA3Cp"
+          , Resource
+              "Projeto de Algoritmos em C (Paulo Feofiloff, IME-USP)"
+              "https://www.ime.usp.br/~pf/algoritmos/"
+          , Resource "Beej's Guide to C Programming (em inglês)" "https://beej.us/guide/bgc/"
+          ]
+      , project = "Escreva uma agenda de contatos em C que guarda structs alocadas dinamicamente num arquivo binário e permite buscar, incluir e remover contatos."
       }
   , Topic
       { slug = "sistemas-operacionais"
       , title = "Sistemas operacionais"
       , track = Systems
-      , prereqs = ["c-e-memoria"]
-      , summary = "Processos, memória virtual, concorrência e sistemas de arquivos."
+      , prereqs = ["programar-em-c"]
+      , summary = "Processos, threads, escalonamento, sincronização, memória virtual e arquivos."
       , goals =
-          [ "Explicar fork, exec e wait"
-          , "Traduzir um endereço virtual pela tabela de páginas"
-          , "Identificar e corrigir uma condição de corrida"
-          , "Explicar como journaling protege um sistema de arquivos"
+          [ "Explicar como o sistema operacional cria, escalona e encerra processos"
+          , "Sincronizar threads com semáforos e monitores evitando condições de corrida"
+          , "Descrever como a memória virtual e a paginação isolam os programas"
+          , "Entender como arquivos e diretórios são guardados no disco"
           ]
       , resources =
           [ Resource
-              "Sistemas Operacionais: Conceitos e Mecanismos, Carlos Maziero (UFPR)"
+              "Curso completo no YouTube: Sistemas Operacionais (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHeK7GUEGxMsqoPRmJKwI9Jw"
+          , Resource
+              "Sistemas Operacionais: Conceitos e Mecanismos (Carlos Maziero, livro gratuito)"
               "https://wiki.inf.ufpr.br/maziero/doku.php?id=socm:start"
           , Resource
               "Operating Systems: Three Easy Pieces (em inglês)"
               "https://pages.cs.wisc.edu/~remzi/OSTEP/"
-          , Resource
-              "Operating System Engineering (MIT 6.1810) (em inglês)"
-              "https://pdos.csail.mit.edu/6.1810/"
           ]
-      , project = "Escreva um shell com pipes, redirecionamento e jobs em background."
-      }
-  , Topic
-      { slug = "sistemas-embarcados"
-      , title = "Sistemas embarcados"
-      , track = Systems
-      , prereqs = ["c-e-memoria"]
-      , summary = "Programas que vivem dentro de coisas: sensores, motores e pouca memória."
-      , goals =
-          [ "Ler a folha de dados de um sensor e achar a faixa de tensão"
-          , "Piscar dois LEDs em ritmos diferentes sem travar o programa"
-          , "Medir quanta memória o seu programa usa"
-          ]
-      , resources =
-          [ Resource
-              "Documentação do Wokwi, simulador gratuito (em inglês)"
-              "https://docs.wokwi.com"
-          , Resource "Arduino, guias oficiais (em inglês)" "https://docs.arduino.cc/learn/"
-          ]
-      , project = "Monte no simulador uma estação que mede temperatura, mostra no visor e avisa quando passa do limite."
-      }
-  , Topic
-      { slug = "computacao-paralela"
-      , title = "Computação paralela"
-      , track = Systems
-      , prereqs = ["algoritmos", "sistemas-operacionais"]
-      , summary = "Dividir o trabalho entre muitos núcleos e descobrir quando isso não ajuda."
-      , goals =
-          [ "Medir a aceleração com 1, 2 e 4 núcleos e explicar a curva"
-          , "Achar a parte sequencial que limita um programa"
-          , "Corrigir uma soma paralela que dá resultado diferente a cada vez"
-          ]
-      , resources =
-          [ Resource
-              "OpenMP, tutorial do LLNL (em inglês)"
-              "https://hpc-tutorials.llnl.gov/openmp/"
-          , Resource "MPI, tutorial do LLNL (em inglês)" "https://hpc-tutorials.llnl.gov/mpi/"
-          , Resource "Programming Parallel Computers (em inglês)" "https://ppc.cs.aalto.fi"
-          ]
-      , project = "Gere o conjunto de Mandelbrot em sequência e em paralelo, e apresente o gráfico de tempo por número de núcleos."
-      }
-  , Topic
-      { slug = "desempenho"
-      , title = "Desempenho e profiling"
-      , track = Systems
-      , prereqs = ["c-e-memoria", "algoritmos"]
-      , summary = "Medir antes de otimizar: cache, profilers e benchmarks honestos."
-      , goals =
-          [ "Escrever um benchmark honesto, com aquecimento e várias repetições, e reportar a mediana"
-          , "Encontrar a função mais lenta de um programa usando cProfile e um flame graph"
-          , "Mostrar com números a diferença entre percorrer uma matriz por linha e por coluna"
-          , "Acelerar um programa real trocando o algoritmo e medir o ganho antes e depois"
-          ]
-      , resources =
-          [ Resource
-              "Documentação do Python: os profilers (cProfile)"
-              "https://docs.python.org/pt-br/3/library/profile.html"
-          , Resource
-              "Documentação do Python: timeit"
-              "https://docs.python.org/pt-br/3/library/timeit.html"
-          , Resource
-              "Brendan Gregg: exemplos de perf no Linux (em inglês)"
-              "https://www.brendangregg.com/perf.html"
-          ]
-      , project = "Faça um mini laboratório de desempenho: compare três formas de somar uma matriz grande, meça cada uma com repetições e mostre os tempos em uma tabela."
+      , project = "Escreva em C um programa produtor-consumidor com threads POSIX e semáforos, e meça como o tempo muda com o tamanho do buffer."
       }
   ]
 
@@ -779,127 +559,96 @@ networks :: [Topic]
 networks =
   [ Topic
       { slug = "redes"
-      , title = "Redes"
+      , title = "Redes de computadores"
       , track = Networks
-      , prereqs = ["c-e-memoria"]
-      , summary = "Do pacote ao HTTP: o que acontece quando você abre um site."
+      , prereqs = ["programar-em-c"]
+      , summary = "Camadas, Ethernet, IP, roteamento, TCP, UDP e as aplicações da internet."
       , goals =
-          [ "Descrever o handshake do TCP e para que serve cada passo"
-          , "Seguir uma consulta de DNS do começo ao fim"
-          , "Explicar o que o TLS garante e o que não garante"
+          [ "Explicar o caminho de uma requisição web pelas camadas da internet"
+          , "Distinguir quando usar TCP ou UDP numa aplicação"
+          , "Calcular sub-redes e entender como os roteadores escolhem caminhos"
+          , "Diagnosticar problemas de rede com ferramentas como ping e traceroute"
           ]
       , resources =
           [ Resource
+              "Curso completo no YouTube: Redes de Computadores (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHc-_dZ6nsfoon08i2-4OvEk"
+          , Resource
+              "Computer Networks: A Systems Approach (em inglês)"
+              "https://book.systemsapproach.org/"
+          , Resource
               "Beej's Guide to Network Programming (em inglês)"
               "https://beej.us/guide/bgnet/"
-          , Resource "High Performance Browser Networking (em inglês)" "https://hpbn.co"
           ]
-      , project = "Faça um servidor HTTP/1.1 em cima de sockets puros."
+      , project = "Escreva em C um servidor de chat com sockets TCP que atende vários clientes e capture o tráfego com o Wireshark para ver o handshake."
       }
   , Topic
       { slug = "seguranca"
-      , title = "Segurança e criptografia"
+      , title = "Segurança da informação"
       , track = Networks
-      , prereqs = ["redes", "servicos-web", "matematica-discreta"]
-      , summary = "Pensar como quem ataca para construir melhor."
+      , prereqs = ["redes"]
+      , summary = "Criptografia aplicada, autenticação, ataques comuns e defesa de sistemas."
       , goals =
-          [ "Montar um modelo de ameaças para um app seu"
-          , "Explicar um buffer overflow e suas mitigações"
-          , "Diferenciar hash, MAC, cifra e assinatura"
-          ]
-      , resources =
-          [ Resource "OWASP Top 10, em português" "https://top10.owasp.org/2021/pt-BR/"
-          , Resource "Cryptopals (em inglês)" "https://cryptopals.com"
-          , Resource
-              "Computer Systems Security (MIT 6.858) (em inglês)"
-              "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/"
-          ]
-      , project = "Monte no seu computador um app vulnerável a injeção de SQL e XSS, explore cada falha e corrija."
-      }
-  , Topic
-      { slug = "seguranca-web"
-      , title = "Segurança de aplicações web"
-      , track = Networks
-      , prereqs = ["seguranca"]
-      , summary = "OWASP Top 10, injeção, XSS, autenticação e sessões, do jeito de quem defende."
-      , goals =
-          [ "Corrigir uma consulta vulnerável a SQL injection usando parâmetros"
-          , "Bloquear um XSS armazenado escapando a saída e ativando uma CSP"
-          , "Guardar senhas com hash lento e sal, nunca em texto puro"
-          , "Revisar as rotas de uma aplicação e garantir que cada uma confere quem pode acessar o quê"
-          ]
-      , resources =
-          [ Resource "OWASP Top 10 (2021) em português" "https://top10.owasp.org/2021/pt-BR/"
-          , Resource "MDN: Segurança Web" "https://developer.mozilla.org/pt-BR/docs/Web/Security"
-          , Resource
-              "PortSwigger Web Security Academy, laboratórios gratuitos (em inglês)"
-              "https://portswigger.net/web-security"
-          ]
-      , project = "Faça um app de recados propositalmente vulnerável a SQL injection e XSS, escreva um teste que prove cada falha e depois corrija as duas."
-      }
-  , Topic
-      { slug = "criptografia"
-      , title = "Criptografia moderna"
-      , track = Networks
-      , prereqs = ["seguranca", "complexidade"]
-      , summary = "A matemática que deixa dois desconhecidos guardarem segredo em público."
-      , goals =
-          [ "Quebrar uma cifra que reaproveita a chave"
-          , "Explicar por que não se inventa a própria criptografia em produção"
-          , "Calcular um RSA pequeno à mão"
-          , "Escolher primitivas para um aplicativo de mensagens"
+          [ "Identificar ameaças a um sistema usando os pilares de confidencialidade, integridade e disponibilidade"
+          , "Escolher entre cifras simétricas, assimétricas, hashes e MACs para proteger dados"
+          , "Explicar como certificados digitais e mecanismos de autenticação garantem identidade"
+          , "Planejar defesas com firewall, detecção de intrusão e cuidados contra malware"
           ]
       , resources =
           [ Resource
-              "A Graduate Course in Applied Cryptography (em inglês)"
-              "https://toc.cryptobook.us"
-          , Resource "CryptoHack, desafios (em inglês)" "https://cryptohack.org"
-          , Resource "Cryptopals (em inglês)" "https://cryptopals.com"
+              "Curso completo no YouTube: Segurança da Informação (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHc_kWZ0XOny1Y0LcuU1n_86"
+          , Resource "Cartilha de Segurança para Internet (CERT.br)" "https://cartilha.cert.br/"
+          , Resource "OWASP Top 10 (em inglês)" "https://owasp.org/www-project-top-ten/"
           ]
-      , project = "Resolva o primeiro set do Cryptopals na linguagem que preferir e escreva como cada ataque funciona."
-      }
-  , Topic
-      { slug = "hacking-etico"
-      , title = "Segurança ofensiva e CTF"
-      , track = Networks
-      , prereqs = ["seguranca", "c-e-memoria"]
-      , summary = "Aprender a defender atacando em ambientes autorizados: CTFs, engenharia reversa e exploração."
-      , goals =
-          [ "Resolver os primeiros níveis do Bandit no OverTheWire usando só o terminal"
-          , "Completar desafios iniciantes do picoCTF em pelo menos três categorias"
-          , "Abrir um executável pequeno no GDB e descobrir a senha que ele espera"
-          , "Explicar um estouro de buffer em um programa seu e corrigi-lo com uma função segura"
-          ]
-      , resources =
-          [ Resource "picoCTF, CTF gratuito para estudantes (em inglês)" "https://picoctf.org/"
-          , Resource "OverTheWire: Bandit (em inglês)" "https://overthewire.org/wargames/bandit/"
-          , Resource
-              "Fundamentos de Engenharia Reversa, livro gratuito do Mente Binária"
-              "https://mentebinaria.gitbook.io/engenharia-reversa"
-          ]
-      , project = "Faça um crackme seu: um programa em C que pede uma senha, troque com um colega para cada um descobrir a do outro no GDB e escrevam juntos como deixar o programa mais seguro."
+      , project = "Faça uma auditoria de segurança de uma aplicação web sua: verifique senhas com hash, uso de HTTPS e as falhas do OWASP Top 10, e escreva um relatório com as correções."
       }
   , Topic
       { slug = "sistemas-distribuidos"
       , title = "Sistemas distribuídos"
       , track = Networks
-      , prereqs = ["redes", "bancos-de-dados"]
-      , summary = "Consenso, replicação e falhas parciais."
+      , prereqs = ["redes", "sistemas-operacionais"]
+      , summary = "Comunicação, tempo, consenso, replicação e tolerância a falhas."
       , goals =
-          [ "Explicar o teorema CAP sem simplificar demais"
-          , "Descrever eleição e replicação de log no Raft"
-          , "Projetar uma operação idempotente"
+          [ "Explicar como processos em máquinas diferentes conversam por mensagens e RPC"
+          , "Comparar arquiteturas cliente-servidor e peer-to-peer para um problema real"
+          , "Ordenar eventos com relógios lógicos e coordenar processos com eleição de líder"
+          , "Escolher um modelo de consistência e uma estratégia de replicação para um serviço"
           ]
       , resources =
           [ Resource
-              "Notas de Aula em Sistemas Distribuídos, em português"
-              "https://lasarojc.github.io/ds_notes/"
+              "Curso completo no YouTube: Sistemas Distribuídos (UFPB)"
+              "https://www.youtube.com/playlist?list=PLMrBOIEND0SY648InSZ6zxa3Fo04XvjMP"
           , Resource
-              "Distributed Systems (MIT 6.824) (em inglês)"
-              "https://pdos.csail.mit.edu/6.824/"
-          , Resource "Visualização do Raft (em inglês)" "https://raft.github.io"
+              "Distributed Systems, Maarten van Steen e Andrew Tanenbaum, livro gratuito (em inglês)"
+              "https://www.distributed-systems.net/index.php/books/ds4/"
           ]
-      , project = "Implemente Raft e derrube nós de propósito para testar."
+      , project = "Construa um pequeno armazenamento chave-valor com três réplicas que trocam mensagens por RPC e elegem um líder quando uma delas cai."
+      }
+  , Topic
+      { slug = "criptografia"
+      , title = "Criptografia"
+      , track = Networks
+      , prereqs = ["seguranca", "probabilidade"]
+      , summary = "Cifras simétricas, hashes, RSA, curvas elípticas e protocolos."
+      , goals =
+          [ "Cifrar e decifrar mensagens com AES escolhendo um modo de operação seguro"
+          , "Calcular chaves e cifrar com RSA em exemplos pequenos"
+          , "Verificar a integridade de arquivos com hashes e MACs"
+          , "Explicar como certificados e TLS protegem uma conexão HTTPS"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Criptografia e Segurança da Informação (curso completo)"
+              "https://www.youtube.com/playlist?list=PLfulfwErR0W_CgBwmdiDnp06dYNA1LRFQ"
+          , Resource
+              "Understanding Cryptography, de Paar e Pelzl: slides e aulas, incluindo curvas elípticas (em inglês)"
+              "https://www.crypto-textbook.com/"
+          , Resource
+              "A Graduate Course in Applied Cryptography, de Boneh e Shoup (em inglês)"
+              "https://toc.cryptobook.us/"
+          ]
+      , project = "Escreva um programa que gere um par de chaves RSA, assine um arquivo usando o hash SHA-256 e verifique a assinatura."
       }
   ]
 
@@ -907,110 +656,51 @@ databases :: [Topic]
 databases =
   [ Topic
       { slug = "modelagem-e-sql"
-      , title = "Modelagem de dados e SQL"
+      , title = "Banco de dados"
       , track = Databases
-      , prereqs = ["funcoes-e-colecoes"]
-      , summary = "Organizar informação em tabelas e fazer perguntas a elas."
+      , prereqs = ["desenho-de-programas"]
+      , summary = "Modelagem entidade-relacionamento, modelo relacional, normalização e SQL."
       , goals =
-          [ "Desenhar as tabelas de um pequeno negócio real"
-          , "Responder a uma pergunta que cruza três tabelas"
-          , "Explicar por que repetir o mesmo dado em dois lugares dá problema"
-          , "Escrever uma consulta que não aceita injeção de SQL"
+          [ "Modelar um problema real num diagrama entidade-relacionamento"
+          , "Transformar o modelo conceitual em tabelas com chaves e restrições"
+          , "Escrever consultas SQL com filtros, junções e agregações"
+          , "Normalizar um esquema para evitar redundância e anomalias"
           ]
       , resources =
           [ Resource
-              "PostgreSQL Prático, livro em português"
-              "https://pt.wikibooks.org/wiki/PostgreSQL_Pr%C3%A1tico"
-          , Resource "SQLBolt, exercícios no navegador (em inglês)" "https://sqlbolt.com"
-          , Resource "PostgreSQL Exercises (em inglês)" "https://pgexercises.com"
-          ]
-      , project = "Modele o campeonato do seu bairro: times, jogos e gols. Escreva consultas para a tabela de classificação e a artilharia."
-      }
-  , Topic
-      { slug = "bancos-de-dados"
-      , title = "Bancos de dados"
-      , track = Databases
-      , prereqs = ["modelagem-e-sql", "estruturas-dados", "sistemas-operacionais"]
-      , summary = "Árvores B, logs e transações: o que acontece por baixo de cada consulta."
-      , goals =
-          [ "Ler um plano de execução e escolher um índice"
-          , "Explicar os níveis de isolamento com anomalias de exemplo"
-          , "Descrever como o write-ahead log recupera de uma queda"
-          ]
-      , resources =
-          [ Resource
-              "Database Systems (CMU 15-445) (em inglês)"
-              "https://15445.courses.cs.cmu.edu"
-          , Resource "Use The Index, Luke (em inglês)" "https://use-the-index-luke.com"
-          ]
-      , project = "Faça um banco chave-valor em disco com log e recuperação após queda."
-      }
-  , Topic
-      { slug = "engenharia-de-dados"
-      , title = "Engenharia de dados"
-      , track = Databases
-      , prereqs = ["bancos-de-dados"]
-      , summary = "Pipelines, ETL, data warehouses e processamento em lote e em fluxo."
-      , goals =
-          [ "Montar um pipeline que baixa dados públicos, limpa e carrega em um banco SQL"
-          , "Modelar uma tabela fato e duas dimensões para responder perguntas de negócio"
-          , "Agendar o pipeline em uma DAG do Airflow que pode rodar de novo sem duplicar dados"
-          , "Comparar o mesmo cálculo feito em lote e em fluxo e explicar quando cada um faz sentido"
-          ]
-      , resources =
-          [ Resource
-              "Base dos Dados: dados públicos brasileiros tratados"
-              "https://basedosdados.org/"
+              "Curso completo no YouTube: Bancos de Dados (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHeHQr2McJ01e-ANyh3K0Lfq"
+          , Resource "SQLBolt: exercícios interativos de SQL (em inglês)" "https://sqlbolt.com/"
           , Resource
-              "Data Engineering Zoomcamp, curso gratuito (em inglês)"
-              "https://github.com/DataTalksClub/data-engineering-zoomcamp"
-          , Resource "Documentação do Apache Airflow (em inglês)" "https://airflow.apache.org/docs/"
+              "Tutorial oficial do PostgreSQL (em inglês)"
+              "https://www.postgresql.org/docs/current/tutorial.html"
           ]
-      , project = "Faça um pipeline diário que baixa dados públicos do seu município, valida as colunas, salva em Parquet e carrega em um modelo estrela no SQLite."
+      , project = "Modele o banco de dados de uma biblioteca escolar, normalize até a terceira forma normal, crie as tabelas no PostgreSQL ou SQLite e escreva as consultas de empréstimos atrasados."
       }
   , Topic
-      { slug = "visualizacao-de-dados"
-      , title = "Visualização de dados"
+      { slug = "ciencia-de-dados"
+      , title = "Ciência de dados com Python"
       , track = Databases
-      , prereqs = ["estatistica", "paginas-web"]
-      , summary = "Escolher o gráfico certo, contar uma história honesta e publicar na web."
+      , prereqs = ["probabilidade", "desenho-de-programas"]
+      , summary = "Pandas, limpeza de dados, visualização e análise exploratória com bases reais."
       , goals =
-          [ "Escolher o gráfico certo para comparar, mostrar evolução, distribuição ou parte do todo"
-          , "Refazer um gráfico enganoso da imprensa de forma honesta e explicar o que mudou"
-          , "Criar um gráfico com título que conta a conclusão e destaque só no que importa"
-          , "Publicar uma página web com um gráfico interativo feito com dados públicos"
+          [ "Carregar, filtrar e agrupar bases reais com Pandas"
+          , "Limpar dados faltantes, duplicados e inconsistentes"
+          , "Criar gráficos com Matplotlib e Seaborn para explorar uma base"
+          , "Treinar e avaliar um modelo simples de predição com scikit-learn"
           ]
       , resources =
           [ Resource
-              "From Data to Viz, guia para escolher o gráfico (em inglês)"
-              "https://www.data-to-viz.com/"
+              "Curso completo no YouTube: Introdução à Ciência de Dados (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHfsMKsLoHT5rKwOEffPgyWe"
           , Resource
-              "Fundamentals of Data Visualization, livro gratuito de Claus Wilke (em inglês)"
-              "https://clauswilke.com/dataviz/"
-          , Resource "Documentação do Chart.js (em inglês)" "https://www.chartjs.org/docs/latest/"
-          ]
-      , project = "Faça uma página web com três gráficos sobre dados públicos da sua cidade, cada um com um título que diga a conclusão e a fonte no rodapé."
-      }
-  , Topic
-      { slug = "recuperacao-de-informacao"
-      , title = "Busca e recuperação de informação"
-      , track = Databases
-      , prereqs = ["estruturas-dados", "estatistica", "algebra-linear"]
-      , summary = "Como um buscador acha a página certa entre milhões em um piscar de olhos."
-      , goals =
-          [ "Explicar por que um documento longo não pode vencer só por ser longo"
-          , "Comparar duas ordenações com uma métrica"
-          , "Tratar acentos e plural do português"
-          ]
-      , resources =
-          [ Resource
-              "Search Engines: Information Retrieval in Practice (em inglês)"
-              "https://ciir.cs.umass.edu/irbook/"
+              "Python for Data Analysis, de Wes McKinney, edição online gratuita (em inglês)"
+              "https://wesmckinney.com/book/"
           , Resource
-              "Speech and Language Processing, Jurafsky e Martin (em inglês)"
-              "https://web.stanford.edu/~jurafsky/slp3/"
+              "10 minutes to pandas, guia oficial (em inglês)"
+              "https://pandas.pydata.org/docs/user_guide/10min.html"
           ]
-      , project = "Construa um buscador para as suas próprias notas: índice invertido, ordenação com BM25 e destaque do trecho encontrado."
+      , project = "Faça no Google Colab uma análise exploratória dos microdados do ENEM de um estado, com limpeza, gráficos e um resumo das principais descobertas."
       }
   ]
 
@@ -1018,298 +708,145 @@ intelligence :: [Topic]
 intelligence =
   [ Topic
       { slug = "inteligencia-artificial"
-      , title = "Inteligência artificial clássica"
+      , title = "Inteligência artificial"
       , track = Intelligence
       , prereqs = ["algoritmos", "probabilidade"]
-      , summary = "Agentes que procuram, planejam e jogam, antes de qualquer rede neural."
+      , summary = "Busca, jogos, lógica, raciocínio com incerteza e os primeiros passos de aprendizado."
       , goals =
-          [ "Provar que uma heurística nunca passa do custo real"
-          , "Comparar quantos estados cada busca visita"
-          , "Escrever um jogador de jogo da velha que nunca perde"
-          , "Dizer quando um problema não precisa de aprendizado de máquina"
+          [ "Modelar um problema como espaço de estados e resolvê-lo com BFS, DFS e A*"
+          , "Programar um jogador de jogo da velha com minimax e poda alfa-beta"
+          , "Representar conhecimento em lógica proposicional e tirar conclusões por inferência"
+          , "Usar probabilidade, Naive Bayes e redes neurais simples para decidir com incerteza"
           ]
       , resources =
           [ Resource
-              "Introduction to Artificial Intelligence, texto de Berkeley (em inglês)"
-              "https://inst.eecs.berkeley.edu/~cs188/textbook/"
+              "Curso completo no YouTube: Introdução à Inteligência Artificial (AlgoritmoZ)"
+              "https://www.youtube.com/playlist?list=PLBqjnKyN75dQiW0WJtvNoBESF5q8OWdge"
           , Resource
-              "Introduction to the A* Algorithm, interativo (em inglês)"
-              "https://www.redblobgames.com/pathfinding/a-star/introduction.html"
-          , Resource
-              "CS50's Introduction to Artificial Intelligence with Python (em inglês)"
-              "https://cs50.harvard.edu/ai/"
+              "Site do livro Artificial Intelligence: A Modern Approach (em inglês)"
+              "https://aima.cs.berkeley.edu/"
+          , Resource "CS50 AI de Harvard (em inglês)" "https://cs50.harvard.edu/ai/"
           ]
-      , project = "Faça um programa que monta a grade de horários de uma escola respeitando salas, professores e turmas."
+      , project = "Programe em Python um resolvedor do quebra-cabeça de 8 peças com BFS e A*, compare quantos estados cada um explora e escreva um resumo dos resultados."
       }
   , Topic
       { slug = "machine-learning"
       , title = "Aprendizado de máquina"
       , track = Intelligence
-      , prereqs = ["algebra-linear", "calculo", "estatistica", "estruturas-dados"]
-      , summary = "Otimização, generalização e modelos clássicos."
+      , prereqs = ["algebra-linear", "probabilidade", "inteligencia-artificial"]
+      , summary = "Regressão, classificação, árvores, avaliação de modelos, agrupamento e redes neurais."
       , goals =
-          [ "Derivar o gradiente da regressão logística"
-          , "Diagnosticar overfitting com treino e validação"
-          , "Explicar o equilíbrio entre viés e variância"
+          [ "Separar dados em treino, validação e teste para medir o erro de um modelo"
+          , "Treinar e comparar modelos de regressão como KNN, lasso, árvores e florestas"
+          , "Construir classificadores e avaliá-los com métricas adequadas, mesmo com classes desbalanceadas"
+          , "Encontrar grupos e reduzir a dimensão de dados sem rótulos"
           ]
       , resources =
           [ Resource
-              "An Introduction to Statistical Learning (em inglês)"
-              "https://www.statlearning.com"
+              "Curso completo no YouTube: Aprendizado de Máquina: uma abordagem estatística (Rafael Izbicki, UFSCar)"
+              "https://www.youtube.com/playlist?list=PLMZwWwAgHhmAB8-qg5HWkdB5VDr8ROeyj"
           , Resource
-              "Deep Learning (Goodfellow, Bengio, Courville) (em inglês)"
-              "https://www.deeplearningbook.org"
+              "Livro gratuito: Aprendizado de Máquina, uma abordagem estatística"
+              "https://rafaelizbicki.com/AME.pdf"
+          , Resource
+              "Curso intensivo de machine learning do Google"
+              "https://developers.google.com/machine-learning/crash-course?hl=pt-br"
           ]
-      , project = "Classifique dígitos com regressão logística escrita do zero."
+      , project = "Use um conjunto de dados público, como o de preços de imóveis, para treinar e comparar regressão linear, lasso, árvore e floresta aleatória com validação cruzada, e explique qual modelo escolheria."
       }
   , Topic
       { slug = "redes-neurais"
-      , title = "Redes neurais e transformers"
+      , title = "Deep learning"
       , track = Intelligence
       , prereqs = ["machine-learning"]
-      , summary = "Do backpropagation a um GPT pequeno."
+      , summary = "Redes profundas, convolucionais, recorrentes e transformers."
       , goals =
-          [ "Implementar diferenciação automática reversa"
-          , "Explicar atenção com as matrizes Q, K e V"
-          , "Treinar um modelo de linguagem em nível de caractere"
-          ]
-      , resources =
-          [ Resource "Dive into Deep Learning, em português" "https://pt.d2l.ai"
-          , Resource
-              "Neural Networks: Zero to Hero (em inglês)"
-              "https://karpathy.ai/zero-to-hero.html"
-          ]
-      , project = "Faça uma biblioteca de autodiff do zero e treine uma rede com ela."
-      }
-  , Topic
-      { slug = "visao-computacional"
-      , title = "Visão computacional"
-      , track = Intelligence
-      , prereqs = ["redes-neurais"]
-      , summary = "Imagens como matrizes, convoluções, detecção e segmentação."
-      , goals =
-          [ "Carregar uma imagem como matriz e mudar brilho, contraste e cores com NumPy"
-          , "Aplicar filtros de convolução para desfocar e encontrar bordas"
-          , "Treinar uma rede convolucional pequena para classificar imagens"
-          , "Usar um modelo pronto para detectar objetos em fotos e medir os acertos"
+          [ "Treinar uma rede neural do zero entendendo o backpropagation"
+          , "Classificar imagens com uma rede convolucional"
+          , "Melhorar o treino com otimizadores, regularização e transferência de aprendizado"
+          , "Explicar e usar atenção e transformers em tarefas com texto"
           ]
       , resources =
           [ Resource
-              "Dive into Deep Learning: Redes Neurais Convolucionais"
-              "https://pt.d2l.ai/chapter_convolutional-neural-networks/index.html"
-          , Resource "Deep Learning Book" "https://www.deeplearningbook.com.br/"
+              "Curso completo no YouTube: Deep Learning (João Guilherme Madeira Araújo)"
+              "https://www.youtube.com/playlist?list=PL-iSnl3GkU0d7CVxHDVKSkfhtFujIjbfh"
           , Resource
-              "CS231n: Deep Learning for Computer Vision, Stanford (em inglês)"
-              "https://cs231n.github.io/"
+              "Mergulho Profundo no Aprendizado Profundo (d2l.ai em português)"
+              "https://pt.d2l.ai/"
           ]
-      , project = "Faça um detector de bordas: recebe uma foto, aplica um filtro de convolução escrito à mão e salva a imagem com os contornos destacados."
-      }
-  , Topic
-      { slug = "processamento-de-linguagem-natural"
-      , title = "Processamento de linguagem natural"
-      , track = Intelligence
-      , prereqs = ["redes-neurais"]
-      , summary = "Texto no computador: tokens, embeddings, classificação e tradução."
-      , goals =
-          [ "Quebrar textos em tokens e limpar ruído como pontuação e palavras vazias"
-          , "Representar frases com TF-IDF e embeddings e comparar a similaridade entre elas"
-          , "Treinar um classificador de sentimento e avaliar com precisão e revocação"
-          , "Explicar como a atenção ajuda um modelo a traduzir frases longas"
-          ]
-      , resources =
-          [ Resource "Livro das Brasileiras em PLN" "https://brasileiraspln.com/livro-pln/"
-          , Resource
-              "Curso de LLMs da Hugging Face"
-              "https://huggingface.co/learn/llm-course/pt/chapter1/1"
-          ]
-      , project = "Faça um classificador de avaliações: recebe comentários de produtos em português e diz se cada um é positivo ou negativo, usando TF-IDF e regressão logística."
-      }
-  , Topic
-      { slug = "modelos-de-linguagem"
-      , title = "Modelos de linguagem na prática"
-      , track = Intelligence
-      , prereqs = ["redes-neurais", "servicos-web"]
-      , summary = "Usar LLMs em programas: prompts, busca com contexto (RAG), avaliação e limites."
-      , goals =
-          [ "Chamar um LLM por API a partir de um programa e tratar erros e limites de uso"
-          , "Escrever prompts com exemplos que devolvem JSON válido para o programa ler"
-          , "Montar um RAG simples que busca trechos de documentos e cita a fonte na resposta"
-          , "Criar um conjunto de perguntas de teste para medir acertos e alucinações"
-          ]
-      , resources =
-          [ Resource
-              "Curso de LLMs da Hugging Face"
-              "https://huggingface.co/learn/llm-course/pt/chapter1/1"
-          , Resource "Guia de Engenharia de Prompt" "https://www.promptingguide.ai/pt"
-          , Resource "Livro das Brasileiras em PLN" "https://brasileiraspln.com/livro-pln/"
-          ]
-      , project = "Faça um tira-dúvidas das suas anotações: o programa busca os trechos mais parecidos com a pergunta, envia como contexto para um LLM e mostra a resposta com a fonte."
-      }
-  , Topic
-      { slug = "aprendizado-por-reforco"
-      , title = "Aprendizado por reforço"
-      , track = Intelligence
-      , prereqs = ["machine-learning", "probabilidade"]
-      , summary = "Agentes que aprendem por tentativa e erro: MDPs, Q-learning e políticas."
-      , goals =
-          [ "Modelar um problema simples como MDP com estados, ações e recompensas"
-          , "Calcular a melhor política de um labirinto pequeno com iteração de valor"
-          , "Implementar Q-learning com tabela e epsilon-guloso em um ambiente do Gymnasium"
-          , "Comparar a curva de recompensa com diferentes taxas de exploração"
-          ]
-      , resources =
-          [ Resource
-              "Reinforcement Learning: An Introduction, Sutton e Barto (em inglês)"
-              "http://incompleteideas.net/book/the-book-2nd.html"
-          , Resource
-              "Deep Reinforcement Learning Course, Hugging Face (em inglês)"
-              "https://huggingface.co/learn/deep-rl-course/unit0/introduction"
-          ]
-      , project = "Faça um agente que aprende a sair de um labirinto em grade: use Q-learning com tabela e mostre no terminal o caminho aprendido a cada 100 episódios."
+      , project = "Treine uma rede que classifica resenhas de filmes em português como positivas ou negativas, comparando uma LSTM com um pequeno transformer."
       }
   ]
 
 software :: [Topic]
 software =
   [ Topic
-      { slug = "testes-e-refatoracao"
-      , title = "Testes e refatoração"
-      , track = Software
-      , prereqs = ["desenho-de-programas", "terminal-git"]
-      , summary = "Mudar o código sem medo, porque algo avisa quando ele quebra."
-      , goals =
-          [ "Escrever um teste que falha pelo motivo certo"
-          , "Refatorar um programa antigo seu sem mudar o que ele faz"
-          , "Descobrir por que um teste às vezes passa e às vezes não"
-          , "Apontar um teste que não protege nada"
-          ]
-      , resources =
-          [ Resource
-              "Testes, capítulo 8 de Engenharia de Software Moderna"
-              "https://engsoftmoderna.info/cap8.html"
-          , Resource
-              "Refatoração, catálogo em português"
-              "https://refactoring.guru/pt-br/refactoring"
-          , Resource
-              "pytest, primeiros passos (em inglês)"
-              "https://docs.pytest.org/en/stable/getting-started.html"
-          ]
-      , project = "Pegue um programa que você escreveu no começo, cubra com testes e reescreva por dentro sem quebrar nenhum."
-      }
-  , Topic
-      { slug = "integracao-continua"
-      , title = "Integração e entrega contínua"
-      , track = Software
-      , prereqs = ["testes-e-refatoracao"]
-      , summary = "Testes automáticos a cada commit, builds reproduzíveis e deploy sem medo."
-      , goals =
-          [ "Configurar um workflow que roda lint e testes em todo push e pull request"
-          , "Bloquear o merge quando algum teste falhar"
-          , "Empacotar a aplicação em um container que gera o mesmo resultado em qualquer máquina"
-          , "Fazer deploy automático depois que os testes passam e saber voltar para a versão anterior"
-          ]
-      , resources =
-          [ Resource "Documentação do GitHub Actions" "https://docs.github.com/pt/actions"
-          , Resource
-              "Atlassian: o que é integração contínua"
-              "https://www.atlassian.com/br/continuous-delivery/continuous-integration"
-          , Resource
-              "Martin Fowler: Continuous Integration (em inglês)"
-              "https://martinfowler.com/articles/continuousIntegration.html"
-          ]
-      , project = "Faça um repositório com uma pequena API e um workflow que roda os testes a cada push e publica a aplicação só quando tudo passa."
-      }
-  , Topic
-      { slug = "servicos-web"
-      , title = "Serviços web"
-      , track = Software
-      , prereqs = ["paginas-web", "modelagem-e-sql", "testes-e-refatoracao"]
-      , summary = "O programa do outro lado: recebe pedidos, confere, guarda e responde."
-      , goals =
-          [ "Testar uma rota sem abrir o navegador"
-          , "Documentar uma API para outra pessoa usar"
-          , "Explicar o que acontece se o mesmo pedido chega duas vezes"
-          , "Colocar o serviço no ar com as senhas fora do código"
-          ]
-      , resources =
-          [ Resource
-              "FastAPI do Zero, curso gratuito em português"
-              "https://fastapidozero.dunossauro.com/estavel/"
-          , Resource
-              "HTTP no MDN, em português"
-              "https://developer.mozilla.org/pt-BR/docs/Web/HTTP"
-          , Resource "The Twelve-Factor App, em português" "https://12factor.net/pt_br/"
-          ]
-      , project = "Faça a API e as telas de uma biblioteca comunitária: cadastro de livros, empréstimo, devolução e login."
-      }
-  , Topic
       { slug = "engenharia-de-software"
       , title = "Engenharia de software"
       , track = Software
-      , prereqs = ["testes-e-refatoracao"]
-      , summary = "Construir com outras pessoas um sistema que ainda vai existir daqui a anos."
+      , prereqs = ["orientacao-a-objetos"]
+      , summary = "Requisitos, processos, modelagem UML, testes e qualidade em projetos de equipe."
       , goals =
-          [ "Escrever critérios de aceite que qualquer pessoa consegue conferir"
-          , "Revisar um pull request apontando problema e sugestão"
-          , "Configurar uma verificação automática que barra código quebrado"
-          , "Conduzir uma retrospectiva e sair com uma ação"
+          [ "Escolher um processo de desenvolvimento adequado ao tamanho e ao risco do projeto"
+          , "Levantar e documentar requisitos com o cliente"
+          , "Descrever um sistema com diagramas UML de classes, sequência e estados"
+          , "Planejar testes em vários níveis e versionar o código em equipe"
           ]
       , resources =
           [ Resource
-              "Engenharia de Software Moderna, Marco Tulio Valente (UFMG)"
-              "https://engsoftmoderna.info"
+              "Curso completo no YouTube: Engenharia de Software (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHfeoA_yMm9iKJVxQprljmL9"
           , Resource
-              "Olá, Mundo do GitHub, em português"
-              "https://docs.github.com/pt/get-started/using-github/hello-world"
+              "Engenharia de Software Moderna (Marco Tulio Valente, livro gratuito)"
+              "https://engsoftmoderna.info/"
           ]
-      , project = "Junte duas ou três pessoas, escolha um problema de uma escola ou associação e entregue três versões, com revisão e quadro público."
+      , project = "Em grupo, escreva os requisitos, os diagramas UML e os testes automatizados de um pequeno sistema de agendamento, versionando tudo num repositório Git."
       }
   , Topic
-      { slug = "arquitetura-de-software"
-      , title = "Arquitetura de software"
+      { slug = "servicos-web"
+      , title = "Desenvolvimento back-end"
       , track = Software
-      , prereqs = ["engenharia-de-software", "servicos-web"]
-      , summary = "Escolher onde cortar o sistema para ele mudar sem desmoronar."
+      , prereqs = ["javascript-no-navegador", "modelagem-e-sql"]
+      , summary = "Servidores, HTTP, APIs REST, autenticação e banco de dados em uma aplicação completa."
       , goals =
-          [ "Desenhar a arquitetura de um sistema de código aberto que você usa"
-          , "Justificar uma escolha listando o que se perde"
-          , "Trocar o banco de dados de um app sem tocar nas regras"
+          [ "Montar um servidor HTTP com Node, Express e TypeScript organizado em pastas e camadas"
+          , "Criar endpoints REST com status codes corretos e validação dos dados de entrada"
+          , "Guardar dados em um banco SQL usando migrations, seeds e providers"
+          , "Proteger rotas com senhas criptografadas e tokens JWT e publicar a API em produção"
           ]
       , resources =
           [ Resource
-              "Arquitetura, capítulo 7 de Engenharia de Software Moderna"
-              "https://engsoftmoderna.info/cap7.html"
+              "Curso completo no YouTube: API REST com Node e TypeScript (Lucas Souza Dev)"
+              "https://www.youtube.com/playlist?list=PL29TaWXah3iaaXDFPgTHiFMBF6wQahurP"
           , Resource
-              "Padrões de Projeto, catálogo em português"
-              "https://refactoring.guru/pt-br/design-patterns"
-          , Resource
-              "The Architecture of Open Source Applications (em inglês)"
-              "https://aosabook.org/en/"
+              "MDN: Express e Node.js"
+              "https://developer.mozilla.org/pt-BR/docs/Learn/Server-side/Express_Nodejs"
+          , Resource "MDN: guia de HTTP" "https://developer.mozilla.org/pt-BR/docs/Web/HTTP"
           ]
-      , project = "Pegue um serviço seu, isole as regras de negócio do framework e prove trocando a interface web por uma de terminal."
+      , project = "Crie uma API REST de lista de tarefas com cadastro, login por JWT, banco PostgreSQL e testes automatizados, e publique-a na internet."
       }
   , Topic
       { slug = "nuvem-e-conteineres"
-      , title = "Nuvem e contêineres"
+      , title = "DevOps: contêineres e nuvem"
       , track = Software
-      , prereqs = ["servicos-web", "sistemas-operacionais", "redes"]
-      , summary = "Colocar um serviço no ar e saber o que está acontecendo com ele."
+      , prereqs = ["sistemas-operacionais", "servicos-web"]
+      , summary = "Docker, Kubernetes, integração contínua e deploy."
       , goals =
-          [ "Reconstruir o servidor do zero só com o que está no repositório"
-          , "Explicar a diferença entre contêiner e máquina virtual"
-          , "Investigar uma lentidão a partir das métricas"
-          , "Restaurar uma cópia de segurança em outra máquina"
+          [ "Empacotar uma aplicação numa imagem Docker e enviá-la para um registry"
+          , "Fazer deploy no Kubernetes com manifestos, services e ingress"
+          , "Separar a configuração com ConfigMaps e Secrets e empacotar tudo com Helm"
+          , "Montar um pipeline de integração contínua que gere a imagem e faça o deploy"
           ]
       , resources =
-          [ Resource "Docker Learn, guia oficial (em inglês)" "https://docs.docker.com/learn/"
+          [ Resource
+              "Curso completo no YouTube: Kubernetes para Devs (Lucas Santos)"
+              "https://www.youtube.com/playlist?list=PLnOICPAPShyTwuLit7vP6In9kETQ0BSnQ"
+          , Resource "Documentação oficial do Kubernetes" "https://kubernetes.io/pt-br/docs/home/"
           , Resource
-              "Kubernetes, noções básicas em português"
-              "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/"
-          , Resource
-              "Site Reliability Engineering, Google (em inglês)"
-              "https://sre.google/sre-book/table-of-contents/"
+              "Documentação do GitHub Actions (integração contínua)"
+              "https://docs.github.com/pt/actions"
           ]
-      , project = "Publique um serviço seu em contêiner, com entrega automática a cada commit, painel de métricas e um plano de volta."
+      , project = "Crie um pipeline no GitHub Actions que gere a imagem Docker de uma API, envie para o Docker Hub e faça o deploy num cluster Kubernetes local com Helm."
       }
   ]
 
@@ -1317,154 +854,169 @@ interfaces :: [Topic]
 interfaces =
   [ Topic
       { slug = "paginas-web"
-      , title = "Páginas web"
+      , title = "Desenvolvimento web: HTML e CSS"
       , track = Interfaces
-      , prereqs = ["funcoes-e-colecoes"]
-      , summary = "Publicar uma página sua que abre bem no celular de qualquer pessoa."
+      , prereqs = ["primeiro-programa"]
+      , summary = "Páginas acessíveis e responsivas, do zero até publicar."
       , goals =
-          [ "Escrever uma página inteira sem copiar modelo pronto"
-          , "Descobrir pelo inspetor do navegador por que um estilo não pegou"
-          , "Passar uma página sua pelo leitor de tela do celular"
-          , "Colocar um site no ar de graça"
+          [ "Escrever páginas com HTML semântico, imagens com texto alternativo, listas, links, tabelas e formulários"
+          , "Estilizar páginas com CSS: cores, fontes, seletores e modelo de caixas"
+          , "Deixar um site responsivo com media queries, mobile first e Flexbox"
+          , "Publicar um site de graça no GitHub Pages"
           ]
       , resources =
           [ Resource
-              "Aprendendo desenvolvimento web (MDN), em português"
+              "Curso completo no YouTube: HTML5 e CSS3 (Curso em Vídeo)"
+              "https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n"
+          , Resource
+              "Aprendendo desenvolvimento web (MDN)"
               "https://developer.mozilla.org/pt-BR/docs/Learn_web_development"
-          , Resource "Aprenda CSS (web.dev), em português" "https://web.dev/learn/css?hl=pt-br"
-          , Resource "Flexbox Froggy, jogo em português" "https://flexboxfroggy.com/#pt-br"
+          , Resource "Learn CSS (web.dev, em inglês)" "https://web.dev/learn/css"
           ]
-      , project = "Faça e publique o site de um comércio ou projeto do seu bairro, com endereço, horários e contato."
+      , project = "Crie e publique no GitHub Pages um site pessoal responsivo, com menu, seção de projetos e formulário de contato acessível."
       }
   , Topic
       { slug = "javascript-no-navegador"
-      , title = "JavaScript no navegador"
+      , title = "Desenvolvimento web: JavaScript"
       , track = Interfaces
-      , prereqs = ["paginas-web", "desenho-de-programas"]
-      , summary = "Dar vida à página: responder a cliques, buscar dados e lembrar escolhas."
+      , prereqs = ["paginas-web"]
+      , summary = "Dar vida às páginas: DOM, eventos, funções, objetos e requisições."
       , goals =
-          [ "Prever a ordem em que mensagens assíncronas aparecem"
-          , "Mostrar carregando, erro e vazio ao buscar dados"
-          , "Inserir texto da pessoa na página sem abrir brecha de segurança"
-          , "Explicar a diferença entre == e ==="
+          [ "Escrever scripts que leem e alteram elementos da página pelo DOM"
+          , "Reagir a cliques e outros eventos do usuário"
+          , "Usar condições, laços, vetores e funções para organizar a lógica"
+          , "Montar pequenas páginas interativas como calculadoras e tabuadas"
           ]
       , resources =
           [ Resource
-              "Guia JavaScript do MDN, em português"
+              "Curso completo no YouTube: JavaScript para Iniciantes (Curso em Vídeo)"
+              "https://www.youtube.com/playlist?list=PLHz_AreHm4dlsK3Nr9GVvXCbpQyHQl1o1"
+          , Resource
+              "Guia de JavaScript (MDN)"
               "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide"
           , Resource
-              "JavaScript Eloquente, tradução em português"
-              "https://braziljs.github.io/eloquente-javascript/"
-          , Resource "The Modern JavaScript Tutorial (em inglês)" "https://javascript.info"
+              "Usando Fetch para fazer requisições (MDN)"
+              "https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch"
           ]
-      , project = "Crie um cronômetro de estudos que guarda suas sessões no navegador e continua abrindo sem internet."
-      }
-  , Topic
-      { slug = "aplicacoes-front-end"
-      , title = "Aplicações front-end"
-      , track = Interfaces
-      , prereqs = ["javascript-no-navegador"]
-      , summary = "Componentes, estado e rotas: construir uma aplicação web inteira com um framework como React."
-      , goals =
-          [ "Dividir uma interface em componentes reutilizáveis que recebem props"
-          , "Controlar formulários e listas com estado e eventos"
-          , "Buscar dados de uma API e mostrar carregamento e erro na tela"
-          , "Publicar a aplicação com várias páginas em uma hospedagem gratuita"
-          ]
-      , resources =
-          [ Resource "Documentação do React" "https://pt-br.react.dev/learn"
-          , Resource
-              "MDN: Frameworks e bibliotecas JavaScript"
-              "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Frameworks_libraries"
-          ]
-      , project = "Faça uma lista de estudos em React: cadastre matérias, marque as concluídas, abra uma página de detalhes por rota e publique o site de graça."
-      }
-  , Topic
-      { slug = "apps-para-celular"
-      , title = "Apps para celular"
-      , track = Interfaces
-      , prereqs = ["aplicacoes-front-end"]
-      , summary = "Criar, testar e publicar um app Android ou multiplataforma."
-      , goals =
-          [ "Criar um app com Expo e rodar no próprio celular"
-          , "Montar duas ou mais telas com navegação e dados salvos no aparelho"
-          , "Gerar um APK e instalar em outro celular para testar"
-          , "Preparar ícone, descrição e capturas de tela para publicar na Google Play"
-          ]
-      , resources =
-          [ Resource
-              "Tutorial oficial do Expo (em inglês)"
-              "https://docs.expo.dev/tutorial/introduction/"
-          , Resource
-              "Noções básicas do Android com Compose"
-              "https://developer.android.com/courses/android-basics-compose/course?hl=pt-br"
-          , Resource
-              "Primeiros passos com Flutter (em inglês)"
-              "https://docs.flutter.dev/get-started"
-          ]
-      , project = "Faça um app de flashcards para celular: crie cartas com pergunta e resposta, guarde no aparelho e gere um APK para instalar no celular de um amigo."
+      , project = "Crie uma página de lista de tarefas que adiciona, marca e remove itens pelo DOM e busca uma frase do dia numa API com fetch."
       }
   , Topic
       { slug = "interacao-humano-computador"
       , title = "Interação humano-computador"
       , track = Interfaces
       , prereqs = ["paginas-web"]
-      , summary = "Desenhar com as pessoas, testar com elas e corrigir o que atrapalha."
+      , summary = "Usabilidade, acessibilidade, prototipação e avaliação com pessoas."
       , goals =
-          [ "Conduzir um teste sem dar a resposta para a pessoa"
-          , "Avaliar um aplicativo do governo com as dez heurísticas"
-          , "Priorizar problemas por gravidade"
-          , "Defender uma decisão de tela com o que você observou"
+          [ "Explicar como percepção, memória e atenção das pessoas afetam o uso de uma interface"
+          , "Conduzir um processo de design centrado no humano, do estudo de usuários ao protótipo"
+          , "Aplicar regras de design, usabilidade e acessibilidade em telas web e de celular"
+          , "Avaliar uma interface com avaliação heurística e teste de usabilidade com pessoas"
           ]
       , resources =
           [ Resource
-              "eMAG, modelo de acessibilidade do governo brasileiro"
-              "https://emag.governoeletronico.gov.br"
+              "Curso completo no YouTube: Interface Humano-Computador (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHczJzQgf21ypX10GVTGXzM4"
           , Resource
-              "10 Usability Heuristics, Nielsen Norman Group (em inglês)"
-              "https://www.nngroup.com/articles/ten-usability-heuristics/"
-          , Resource
-              "Learn Accessibility, web.dev (em inglês)"
-              "https://web.dev/learn/accessibility"
+              "Livro gratuito: Interação Humano-Computador e Experiência do Usuário"
+              "https://leanpub.com/ihc-ux"
+          , Resource "WCAG 2.1 em português" "https://www.w3c.br/traducoes/wcag/wcag21-pt-BR/"
           ]
-      , project = "Escolha um serviço público digital, teste com três pessoas de idades diferentes e apresente um protótipo com as correções."
-      }
-  , Topic
-      { slug = "jogos-digitais"
-      , title = "Jogos digitais"
-      , track = Interfaces
-      , prereqs = ["desenho-de-programas", "matematica-de-base"]
-      , summary = "Programação, arte e regras juntas para alguém querer jogar de novo."
-      , goals =
-          [ "Fazer o jogo andar igual em computador rápido e lento"
-          , "Observar alguém jogando sem explicar nada"
-          , "Cortar uma ideia para terminar o jogo"
-          ]
-      , resources =
-          [ Resource
-              "Documentação da Godot, em português"
-              "https://docs.godotengine.org/pt-br/4.x/"
-          , Resource "Game Programming Patterns (em inglês)" "https://gameprogrammingpatterns.com"
-          ]
-      , project = "Termine e publique um jogo pequeno, de uma tela só, com começo, fim e pontuação."
+      , project = "Prototipe o redesenho de um site público que você usa, faça uma avaliação heurística e um teste de usabilidade com três pessoas e documente as melhorias."
       }
   , Topic
       { slug = "computacao-grafica"
       , title = "Computação gráfica"
       , track = Interfaces
-      , prereqs = ["algebra-linear", "algoritmos"]
-      , summary = "Transformar números em imagem: geometria, luz e muitos pixels."
+      , prereqs = ["algebra-linear", "programar-em-c"]
+      , summary = "Transformações, rasterização, iluminação, texturas e a GPU."
       , goals =
-          [ "Girar um objeto em torno de um ponto qualquer"
-          , "Explicar por que a ordem das matrizes importa"
-          , "Reconhecer serrilhado e aplicar uma correção"
+          [ "Aplicar transformações geométricas com matrizes em 2D e 3D"
+          , "Explicar cada etapa do pipeline gráfico, do vértice ao pixel na GPU"
+          , "Rasterizar linhas e triângulos com recorte e descarte de faces"
+          , "Implementar iluminação e texturas em shaders com OpenGL"
           ]
       , resources =
-          [ Resource "Ray Tracing in One Weekend (em inglês)" "https://raytracing.github.io"
-          , Resource "Learn OpenGL (em inglês)" "https://learnopengl.com"
-          , Resource "Scratchapixel (em inglês)" "https://www.scratchapixel.com"
+          [ Resource
+              "Curso completo no YouTube: Fundamentos de Computação Gráfica (UFRGS)"
+              "https://www.youtube.com/playlist?list=PLE51fUFkeIwLXwe4rvG4EMgw7zgjP-tDx"
+          , Resource
+              "Computer Graphics from Scratch, de Gabriel Gambetta (em inglês)"
+              "https://gabrielgambetta.com/computer-graphics-from-scratch/"
+          , Resource
+              "Tiny Renderer: um rasterizador do zero em C++ (em inglês)"
+              "https://github.com/ssloy/tinyrenderer/wiki"
           ]
-      , project = "Escreva um traçador de raios que gera a imagem de três esferas com sombra e reflexo."
+      , project = "Construa um visualizador 3D em OpenGL que carregue um modelo, deixe girar a câmera e aplique iluminação de Phong e uma textura."
+      }
+  , Topic
+      { slug = "jogos-digitais"
+      , title = "Desenvolvimento de jogos"
+      , track = Interfaces
+      , prereqs = ["orientacao-a-objetos"]
+      , summary = "Laço de jogo, física simples, colisões, câmeras e publicar um jogo pequeno."
+      , goals =
+          [ "Programar o laço de jogo com _physics_process e delta para mover personagens"
+          , "Montar fases com tile maps, colisores, câmera e paralaxe"
+          , "Organizar o comportamento do jogador e dos inimigos com máquinas de estados"
+          , "Exportar o jogo pela Godot e publicar uma versão jogável na web"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Godot do Zero: jogo de plataforma 2D (Rafael Forbeck)"
+              "https://www.youtube.com/playlist?list=PLNlPErl_v81vNINVVotsh0nYBBSp4LEgY"
+          , Resource
+              "Documentação da Godot: exportando projetos"
+              "https://docs.godotengine.org/pt-br/4.x/tutorials/export/exporting_projects.html"
+          , Resource
+              "Game Programming Patterns: o padrão Game Loop (em inglês)"
+              "https://gameprogrammingpatterns.com/game-loop.html"
+          ]
+      , project = "Crie e publique no itch.io um jogo de plataforma 2D com duas fases, um inimigo e um item coletável."
+      }
+  , Topic
+      { slug = "aplicacoes-front-end"
+      , title = "Front-end com React"
+      , track = Interfaces
+      , prereqs = ["javascript-no-navegador"]
+      , summary = "Componentes, estado, efeitos e rotas numa aplicação web completa."
+      , goals =
+          [ "Criar componentes reutilizáveis com JSX e props"
+          , "Controlar estado e eventos com useState e useEffect"
+          , "Navegar entre páginas com o React Router"
+          , "Consumir e atualizar dados de uma API num projeto completo"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Curso de React (Hora de Codar)"
+              "https://www.youtube.com/playlist?list=PLnDvRpP8BneyVA0SZ2okm-QBojomniQVO"
+          , Resource "Documentação oficial do React: Aprenda React" "https://pt-br.react.dev/learn"
+          ]
+      , project = "Construa um gerenciador de tarefas em React com rotas, formulário e dados salvos numa API local com json-server."
+      }
+  , Topic
+      { slug = "apps-para-celular"
+      , title = "Apps para celular"
+      , track = Interfaces
+      , prereqs = ["javascript-no-navegador"]
+      , summary = "Criar e publicar um app Android ou multiplataforma."
+      , goals =
+          [ "Criar telas com componentes do React Native e do Expo"
+          , "Navegar entre telas passando parâmetros com React Navigation"
+          , "Salvar dados no próprio celular com Async Storage"
+          , "Gerar um build Android e enviar o app para a Google Play"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Curso base de React Native (Lucas Souza Dev)"
+              "https://www.youtube.com/playlist?list=PL29TaWXah3ibI0ewWkI7xMI952wHEaFTK"
+          , Resource
+              "Tutorial oficial do Expo (em inglês)"
+              "https://docs.expo.dev/tutorial/introduction/"
+          , Resource
+              "Expo: enviar o app para a Google Play (em inglês)"
+              "https://docs.expo.dev/submit/android/"
+          ]
+      , project = "Crie e publique um app de hábitos diários com lista, formulário, navegação e dados salvos no celular."
       }
   ]
 
@@ -1474,117 +1026,44 @@ languages =
       { slug = "paradigmas-de-programacao"
       , title = "Paradigmas de programação"
       , track = Languages
-      , prereqs = ["estruturas-dados"]
-      , summary = "O mesmo problema visto de quatro jeitos, para escolher a ferramenta e não só o costume."
+      , prereqs = ["estruturas-dados", "orientacao-a-objetos"]
+      , summary = "Imperativo, orientado a objetos, funcional e lógico: as ideias por trás das linguagens."
       , goals =
-          [ "Resolver o mesmo problema em dois paradigmas e comparar"
-          , "Reconhecer qual paradigma uma biblioteca espera de você"
-          , "Trocar uma variável mutável por uma transformação"
-          , "Ler um programa em uma linguagem que você nunca viu e dizer o que ele faz"
+          [ "Comparar os paradigmas imperativo, orientado a objetos, funcional e lógico"
+          , "Resolver o mesmo problema em estilo imperativo e orientado a objetos em Python"
+          , "Usar funções puras, recursão e funções de ordem superior no lugar de laços"
+          , "Descrever um problema com fatos e regras no estilo da programação lógica"
           ]
       , resources =
           [ Resource
-              "Programação funcional em Python, guia oficial"
+              "Curso completo no YouTube: Paradigmas de Programação (João Paulo Leite)"
+              "https://www.youtube.com/playlist?list=PLsri1g4fxrjuf6UCYHqCmqsfXR4gofAFH"
+          , Resource
+              "Python: guia de programação funcional"
               "https://docs.python.org/pt-br/3/howto/functional.html"
-          , Resource "Composing Programs (em inglês)" "https://composingprograms.com"
+          , Resource "Wikilivros: Prolog" "https://pt.wikibooks.org/wiki/Prolog"
           ]
-      , project = "Escreva a árvore genealógica de uma família em Prolog e em Python e compare como cada uma responde quem é primo de quem."
-      }
-  , Topic
-      { slug = "interpretadores"
-      , title = "Interpretadores"
-      , track = Languages
-      , prereqs = ["estruturas-dados"]
-      , summary = "Do texto à execução: lexer, parser, AST e avaliação."
-      , goals =
-          [ "Escrever um lexer e um parser com precedência de operadores"
-          , "Implementar escopo léxico com closures"
-          , "Explicar a diferença entre AST e bytecode"
-          ]
-      , resources =
-          [ Resource "Crafting Interpreters (em inglês)" "https://craftinginterpreters.com"
-          ]
-      , project = "Crie uma linguagem pequena com funções de primeira classe e um REPL."
+      , project = "Implemente um sistema simples de biblioteca três vezes, em estilo imperativo, orientado a objetos e funcional, e escreva um texto comparando as versões."
       }
   , Topic
       { slug = "compiladores"
       , title = "Compiladores"
       , track = Languages
-      , prereqs = ["interpretadores", "c-e-memoria", "algoritmos"]
-      , summary = "Representações intermediárias, análise e otimização."
+      , prereqs = ["automatos-computabilidade", "programar-em-c"]
+      , summary = "Análise léxica e sintática, árvores, tipos, geração de código e otimização."
       , goals =
-          [ "Converter um programa para SSA"
-          , "Implementar eliminação de código morto"
-          , "Explicar alocação de registradores como coloração de grafo"
+          [ "Explicar o caminho do código-fonte até o código de máquina e o papel de cada fase"
+          , "Construir um analisador léxico a partir de expressões regulares e autômatos"
+          , "Calcular First e Follow e montar analisadores sintáticos LL e SLR"
+          , "Gerar código intermediário de três endereços e aplicar otimizações simples"
           ]
       , resources =
           [ Resource
-              "Advanced Compilers (Cornell CS 6120) (em inglês)"
-              "https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/"
+              "Curso completo no YouTube: Compiladores (Wilson Castello, IFSC)"
+              "https://www.youtube.com/playlist?list=PLzQ6XQkjUvZ-_oJbCrOplrsooavy1FqDj"
+          , Resource "Crafting Interpreters (em inglês)" "https://craftinginterpreters.com/"
           ]
-      , project = "Compile a sua linguagem para WebAssembly ou LLVM IR."
-      }
-  , Topic
-      { slug = "sistemas-de-tipos"
-      , title = "Sistemas de tipos"
-      , track = Languages
-      , prereqs = ["interpretadores", "matematica-discreta"]
-      , summary = "Cálculo lambda, regras de inferência e segurança de tipos."
-      , goals =
-          [ "Reduzir termos do cálculo lambda à mão"
-          , "Enunciar progresso e preservação"
-          , "Implementar unificação"
-          ]
-      , resources =
-          [ Resource
-              "Practical Foundations for Programming Languages (em inglês)"
-              "https://www.cs.cmu.edu/~rwh/pfpl/"
-          ]
-      , project = "Implemente inferência Hindley-Milner para a sua linguagem."
-      }
-  , Topic
-      { slug = "rust"
-      , title = "Rust e memória segura"
-      , track = Languages
-      , prereqs = ["c-e-memoria"]
-      , summary = "Posse, empréstimo e tempos de vida: a segurança de memória verificada pelo compilador."
-      , goals =
-          [ "Criar e rodar um projeto com Cargo usando structs, enums e match"
-          , "Explicar por que o compilador recusa um código com dois empréstimos mutáveis ao mesmo tempo"
-          , "Escrever uma função que devolve uma referência com a anotação de lifetime correta"
-          , "Tratar erros de leitura de arquivo com Result e o operador ? sem usar unwrap"
-          ]
-      , resources =
-          [ Resource
-              "A linguagem de programação Rust (livro em português)"
-              "https://rust-br.github.io/rust-book-pt-br/"
-          , Resource
-              "Rustlings: exercícios pequenos de Rust (em inglês)"
-              "https://github.com/rust-lang/rustlings"
-          , Resource "Rust by Example (em inglês)" "https://doc.rust-lang.org/rust-by-example/"
-          ]
-      , project = "Faça um contador de palavras de linha de comando: lê um arquivo, conta cada palavra num HashMap e trata os erros com Result."
-      }
-  , Topic
-      { slug = "programacao-logica"
-      , title = "Programação lógica"
-      , track = Languages
-      , prereqs = ["paradigmas-de-programacao", "logica-para-computacao"]
-      , summary = "Prolog, unificação e busca com retrocesso: programar dizendo o que é verdade."
-      , goals =
-          [ "Modelar uma árvore genealógica com fatos e regras e consultar quem é avô de quem"
-          , "Prever passo a passo como o Prolog unifica dois termos e quando ele volta atrás"
-          , "Escrever predicados recursivos sobre listas, como tamanho, soma e inverter"
-          , "Usar o corte para evitar respostas repetidas e explicar o que mudou na busca"
-          ]
-      , resources =
-          [ Resource
-              "Apostila de Prolog do prof. Silvio Lago (IME-USP)"
-              "https://www.ime.usp.br/~slago/slago-prolog.pdf"
-          , Resource "Learn Prolog Now! (em inglês)" "http://www.learnprolognow.org/"
-          , Resource "SWI-Prolog, interpretador gratuito (em inglês)" "https://www.swi-prolog.org/"
-          ]
-      , project = "Faça um resolvedor de labirinto em Prolog: descreva as passagens como fatos e peça ao programa um caminho da entrada até a saída."
+      , project = "Escreva um compilador para uma calculadora com variáveis, if e while que gere código de três endereços e o execute em um interpretador simples."
       }
   ]
 
@@ -1592,85 +1071,28 @@ theory :: [Topic]
 theory =
   [ Topic
       { slug = "automatos-computabilidade"
-      , title = "Autômatos e computabilidade"
+      , title = "Teoria da computação"
       , track = Theory
-      , prereqs = ["matematica-discreta", "funcoes-e-colecoes"]
-      , summary = "O que dá para computar, e o que nunca vai dar."
+      , prereqs = ["matematica-discreta", "estruturas-dados"]
+      , summary = "Linguagens formais, autômatos, gramáticas, máquinas de Turing, computabilidade e P versus NP."
       , goals =
-          [ "Converter uma expressão regular em autômato"
-          , "Mostrar que uma linguagem não é regular"
-          , "Provar que o problema da parada é indecidível"
+          [ "Projetar autômatos finitos e expressões regulares que reconhecem padrões"
+          , "Provar que uma linguagem não é regular com o lema do bombeamento"
+          , "Escrever gramáticas livres de contexto e autômatos de pilha para linguagens com aninhamento"
+          , "Explicar por que alguns problemas são indecidíveis e o que significa P versus NP"
           ]
       , resources =
           [ Resource
-              "Theory of Computation, Sipser (MIT 18.404J) (em inglês)"
+              "Curso completo no YouTube: Teoria da Computação (UFU)"
+              "https://www.youtube.com/playlist?list=PLuARAw3cqFRBLFB9VuGbwFyh_RehmBX1c"
+          , Resource
+              "Theory of Computation, MIT OpenCourseWare (em inglês)"
               "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"
-          ]
-      , project = "Faça um motor de expressões regulares com autômatos e um simulador de máquina de Turing."
-      }
-  , Topic
-      { slug = "complexidade"
-      , title = "Complexidade computacional"
-      , track = Theory
-      , prereqs = ["automatos-computabilidade", "algoritmos"]
-      , summary = "P, NP e o custo inevitável dos problemas."
-      , goals =
-          [ "Definir P, NP e NP-completo com precisão"
-          , "Fazer uma redução polinomial completa"
-          , "Reconhecer um problema NP-difícil no dia a dia"
-          ]
-      , resources =
-          [ Resource
-              "Theory of Computation, Sipser (MIT 18.404J) (em inglês)"
-              "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/"
-          ]
-      , project = "Escreva um SAT solver DPLL e resolva Sudoku com ele."
-      }
-  , Topic
-      { slug = "provas-formais"
-      , title = "Provas formais"
-      , track = Theory
-      , prereqs = ["sistemas-de-tipos"]
-      , summary = "Proposições como tipos, programas como provas."
-      , goals =
-          [ "Explicar a correspondência de Curry-Howard"
-          , "Provar a associatividade de append em um assistente de provas"
-          , "Usar tipos dependentes para expressar um invariante"
-          ]
-      , resources =
-          [ Resource
-              "Programming Language Foundations in Agda (em inglês)"
-              "https://plfa.github.io"
           , Resource
-              "Software Foundations (em inglês)"
-              "https://softwarefoundations.cis.upenn.edu"
-          , Resource
-              "Theorem Proving in Lean 4 (em inglês)"
-              "https://leanprover.github.io/theorem_proving_in_lean4/"
+              "Models of Computation, Jeff Erickson (em inglês)"
+              "https://jeffe.cs.illinois.edu/teaching/algorithms/"
           ]
-      , project = "Prove a corretude de um algoritmo de ordenação em Lean ou Agda."
-      }
-  , Topic
-      { slug = "computacao-quantica"
-      , title = "Computação quântica"
-      , track = Theory
-      , prereqs = ["algebra-linear", "probabilidade", "complexidade"]
-      , summary = "Qubits, portas, emaranhamento e os algoritmos de Deutsch, Grover e Shor."
-      , goals =
-          [ "Calcular à mão o estado de um qubit depois de aplicar Hadamard e medir"
-          , "Montar um circuito que cria um estado de Bell e conferir as medições num simulador"
-          , "Explicar por que o algoritmo de Deutsch precisa de uma consulta só ao oráculo"
-          , "Rodar a busca de Grover em 2 qubits no Qiskit e comparar com a busca clássica"
-          ]
-      , resources =
-          [ Resource
-              "IBM Quantum Learning, cursos gratuitos com Qiskit (em inglês)"
-              "https://quantum.cloud.ibm.com/learning"
-          , Resource
-              "Quantum Country, ensaio com revisão espaçada (em inglês)"
-              "https://quantum.country/"
-          ]
-      , project = "Faça um simulador de 2 qubits em Python com NumPy: aplica portas H, X e CNOT a um vetor de estado e sorteia o resultado da medição."
+      , project = "Programe um simulador que lê a descrição de um autômato finito ou de uma máquina de Turing e mostra passo a passo se uma palavra é aceita."
       }
   ]
 
@@ -1678,248 +1100,97 @@ functional :: [Topic]
 functional =
   [ Topic
       { slug = "haskell-basico"
-      , title = "Primeiros passos em Haskell"
+      , title = "Programação funcional em Haskell"
       , track = Functional
-      , prereqs = ["funcoes-e-colecoes"]
-      , summary = "Pensar em expressões, tipos e funções em vez de passos."
+      , prereqs = ["paradigmas-de-programacao"]
+      , summary = "Tipos, recursão, funções de alta ordem, classes de tipos e mônadas."
       , goals =
-          [ "Definir tipos com data e consumi-los com pattern matching"
-          , "Reescrever recursão explícita com map, filter e foldr"
-          , "Ler uma assinatura e prever o que a função pode fazer"
-          , "Explicar avaliação preguiçosa usando take em uma lista infinita"
+          [ "Escrever funções puras em Haskell com recursão e pattern matching"
+          , "Resolver problemas com map, filter e folds em vez de laços"
+          , "Modelar dados com tipos algébricos e classes de tipos"
+          , "Usar Functor, Applicative e mônadas para lidar com erros, estado e IO"
           ]
       , resources =
           [ Resource
-              "Learn You a Haskell (em inglês)"
-              "https://learnyouahaskell.github.io/chapters.html"
-          , Resource "Haskell MOOC (Helsinque) (em inglês)" "https://haskell.mooc.fi"
-          , Resource "CIS 194 (UPenn) (em inglês)" "https://www.cis.upenn.edu/~cis1940/spring13/"
-          ]
-      , project = "Escreva um jogo da velha no terminal em que estados inválidos não compilam."
-      }
-  , Topic
-      { slug = "typeclasses"
-      , title = "Functor, Applicative, Monad"
-      , track = Functional
-      , prereqs = ["haskell-basico"]
-      , summary = "As abstrações que organizam quase todo código Haskell."
-      , goals =
-          [ "Escrever instâncias de Functor, Applicative e Monad para um tipo seu"
-          , "Verificar as leis à mão para Maybe"
-          , "Escolher entre traverse, mapM_ e foldMap sem consultar nada"
-          , "Implementar State do zero"
-          ]
-      , resources =
-          [ Resource "Typeclassopedia (em inglês)" "https://wiki.haskell.org/Typeclassopedia"
-          , Resource "Learn4Haskell (em inglês)" "https://github.com/kowainik/learn4haskell"
-          ]
-      , project = "Faça um parser de JSON com combinadores próprios, sem bibliotecas de parsing."
-      }
-  , Topic
-      { slug = "haskell-aplicado"
-      , title = "Haskell no mundo real"
-      , track = Functional
-      , prereqs = ["typeclasses", "terminal-git"]
-      , summary = "Cabal, testes de propriedade, efeitos e aplicações de verdade."
-      , goals =
-          [ "Estruturar um projeto com biblioteca, executável e testes"
-          , "Testar propriedades com QuickCheck"
-          , "Organizar efeitos com ReaderT sobre IO"
-          , "Achar um vazamento de memória com o profiler"
-          ]
-      , resources = [Resource "Advent of Code (em inglês)" "https://adventofcode.com"]
-      , project = "Contribua com o lainbit: crie uma funcionalidade sua, com testes."
-      }
-  , Topic
-      { slug = "concorrencia-haskell"
-      , title = "Concorrência e STM"
-      , track = Functional
-      , prereqs = ["haskell-aplicado", "sistemas-operacionais"]
-      , summary = "Threads leves e memória transacional, sem locks na mão."
-      , goals =
-          [ "Explicar por que transações STM compõem e locks não"
-          , "Usar async e tratar cancelamento corretamente"
-          , "Distinguir paralelismo de concorrência com um exemplo"
-          ]
-      , resources =
-          [ Resource
-              "Parallel and Concurrent Programming in Haskell (em inglês)"
-              "https://simonmar.github.io/pages/pcph.html"
-          ]
-      , project = "Faça um servidor de chat TCP com salas, usando STM."
-      }
-  , Topic
-      { slug = "tipos-avancados"
-      , title = "Programação em nível de tipos"
-      , track = Functional
-      , prereqs = ["haskell-aplicado"]
-      , summary = "GADTs, type families e DataKinds para provar mais em compilação."
-      , goals =
-          [ "Modelar uma expressão bem tipada com GADTs"
-          , "Escrever Vec com o tamanho no tipo"
-          , "Explicar rank-N types e onde aparecem"
-          ]
-      , resources =
-          [ Resource "Blog Reasonably Polymorphic (em inglês)" "https://reasonablypolymorphic.com"
+              "Curso completo no YouTube: Programação Funcional em Haskell (UFABC)"
+              "https://www.youtube.com/playlist?list=PLYItvall0TqJ25sVTLcMhxsE0Hci58mpQ"
           , Resource
-              "Extensões da linguagem no manual do GHC (em inglês)"
-              "https://downloads.haskell.org/ghc/latest/docs/users_guide/exts.html"
+              "Introdução a Haskell, material do curso (Fabrício Olivetti, UFABC)"
+              "https://folivetti.github.io/courses/Haskell/"
+          , Resource
+              "Learn You a Haskell for Great Good (em inglês)"
+              "https://learnyouahaskell.github.io/"
           ]
-      , project = "Crie um mini-Servant: rotas descritas no tipo e handlers conferidos pelo GHC."
-      }
-  , Topic
-      { slug = "teoria-categorias"
-      , title = "Teoria das categorias"
-      , track = Functional
-      , prereqs = ["typeclasses", "matematica-discreta"]
-      , summary = "De onde vêm functors, mônadas e adjunções."
-      , goals =
-          [ "Definir categoria, functor e transformação natural"
-          , "Enunciar o lema de Yoneda e dar um exemplo em Haskell"
-          , "Explicar mônada como monoide na categoria de endofunctors"
-          ]
-      , resources =
-          [ Resource
-              "Category Theory for Programmers (em inglês)"
-              "https://github.com/hmemcpy/milewski-ctfp-pdf"
-          ]
-      , project = "Implemente catamorfismos com Fix e reescreva três funções recursivas com eles."
+      , project = "Escreva em Haskell uma calculadora de expressões que lê uma linha, monta uma árvore com tipos algébricos, avalia com a mônada Either para tratar erros e imprime o resultado."
       }
   ]
 
 career :: [Topic]
 career =
   [ Topic
-      { slug = "ler-documentacao"
-      , title = "Ler documentação e inglês técnico"
-      , track = Career
-      , prereqs = ["funcoes-e-colecoes"]
-      , summary = "Achar respostas na fonte, mesmo quando ela só existe em inglês."
-      , goals =
-          [ "Ler uma página técnica em inglês e resumir em cinco linhas"
-          , "Resolver uma dúvida usando só a documentação oficial"
-          , "Escrever uma pergunta que dá para responder sem pedir mais informação"
-          ]
-      , resources =
-          [ Resource
-              "MDN Web Docs, em português"
-              "https://developer.mozilla.org/pt-BR/docs/Learn_web_development"
-          , Resource "DevDocs, referência de várias linguagens (em inglês)" "https://devdocs.io"
-          , Resource
-              "VOA Learning English, leitura em nível fácil (em inglês)"
-              "https://learningenglish.voanews.com"
-          ]
-      , project = "Escolha uma função do Python que você nunca usou, leia a página oficial em inglês e escreva em português o guia que você queria ter encontrado."
-      }
-  , Topic
-      { slug = "codigo-aberto"
-      , title = "Código aberto e colaboração"
-      , track = Career
-      , prereqs = ["terminal-git", "ler-documentacao"]
-      , summary = "Contribuir com projetos abertos: issues, pull requests, revisão de código e licenças."
-      , goals =
-          [ "Fazer a primeira contribuição no repositório first-contributions do começo ao fim"
-          , "Encontrar uma issue marcada como good first issue e combinar com o time antes de começar"
-          , "Abrir um pull request pequeno, com descrição clara, e ajustar o código depois da revisão"
-          , "Explicar a diferença entre MIT e GPL e escolher uma licença para um projeto seu"
-          ]
-      , resources =
-          [ Resource "Guias de código aberto (em português)" "https://opensource.guide/pt/"
-          , Resource
-              "First Contributions: faça sua primeira contribuição (em português)"
-              "https://github.com/firstcontributions/first-contributions/blob/main/docs/translations/README.pt_br.md"
-          , Resource "Choose a License (em inglês)" "https://choosealicense.com/"
-          ]
-      , project = "Faça e publique no GitHub uma pequena biblioteca com README, licença MIT, guia CONTRIBUTING e três issues marcadas para iniciantes."
-      }
-  , Topic
       { slug = "etica-e-privacidade"
-      , title = "Ética, privacidade e LGPD"
+      , title = "Computação, ética e sociedade"
       , track = Career
       , prereqs = ["modelagem-e-sql"]
-      , summary = "O que a lei manda, o que ela não cobre e quem paga quando o sistema erra."
+      , summary = "Privacidade, LGPD, vieses, trabalho e o impacto do software na vida das pessoas."
       , goals =
-          [ "Listar cada dado que um app seu coleta e cortar o que não precisa"
-          , "Escrever um aviso de privacidade que sua família entende"
-          , "Planejar o que fazer nas primeiras horas após um vazamento"
-          , "Argumentar dos dois lados de um caso real sem lei clara"
+          [ "Avaliar decisões de projeto pelo impacto que causam nas pessoas"
+          , "Aplicar princípios de acessibilidade a uma interface que você construiu"
+          , "Escolher uma licença de software livre adequada para um projeto"
+          , "Identificar vieses e riscos de privacidade em sistemas de dados e IA"
           ]
       , resources =
           [ Resource
-              "Lei Geral de Proteção de Dados, texto oficial"
-              "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+              "Curso completo no YouTube: Impactos da Computação na Sociedade (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHfnRpf36l5UZ58_Vz7ma8je"
           , Resource
-              "Marco Civil da Internet, texto oficial"
-              "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
-          , Resource "Cartilha de Segurança para Internet (CERT.br)" "https://cartilha.cert.br"
+              "Perguntas frequentes sobre a LGPD (ANPD)"
+              "https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes"
           ]
-      , project = "Faça uma auditoria de privacidade de um projeto seu: mapa dos dados, base legal de cada um, prazo de guarda e botão de apagar conta."
-      }
-  , Topic
-      { slug = "carreira-e-entrevistas"
-      , title = "Portfólio e entrevistas"
-      , track = Career
-      , prereqs = ["algoritmos", "codigo-aberto"]
-      , summary = "Mostrar o que você sabe: portfólio, currículo, entrevistas técnicas, estágio e primeiro emprego."
-      , goals =
-          [ "Publicar um portfólio no GitHub Pages com pelo menos dois projetos explicados"
-          , "Montar um currículo de uma página e um perfil do LinkedIn focados em estágio"
-          , "Resolver 30 problemas no Beecrowd ou LeetCode, anotando o padrão de cada um"
-          , "Fazer uma entrevista simulada com um colega, explicando a solução em voz alta"
-          ]
-      , resources =
-          [ Resource
-              "GitHub Pages: guia de início rápido (em português)"
-              "https://docs.github.com/pt/pages/quickstart"
-          , Resource
-              "Projeto de Algoritmos, do prof. Paulo Feofiloff (IME-USP)"
-              "https://www.ime.usp.br/~pf/algoritmos/"
-          , Resource "Tech Interview Handbook (em inglês)" "https://www.techinterviewhandbook.org/"
-          ]
-      , project = "Faça seu site de portfólio no GitHub Pages com uma página por projeto, contando o problema, o que você fez e o link do código."
-      }
-  , Topic
-      { slug = "iniciacao-cientifica"
-      , title = "Pesquisa e escrita científica"
-      , track = Career
-      , prereqs = ["ler-documentacao", "estatistica"]
-      , summary = "Ler artigos, fazer perguntas testáveis, escrever em LaTeX e apresentar resultados."
-      , goals =
-          [ "Ler um artigo de computação e resumir em um parágrafo o problema, o método e o resultado"
-          , "Transformar uma curiosidade em uma pergunta de pesquisa que dá para testar com um experimento"
-          , "Escrever um relatório curto no Overleaf com figura, tabela, equação e referências em BibTeX"
-          , "Apresentar seus resultados em 5 minutos com slides e gráficos honestos"
-          ]
-      , resources =
-          [ Resource "Google Acadêmico" "https://scholar.google.com.br/"
-          , Resource
-              "Aprenda LaTeX em 30 minutos, do Overleaf (em inglês)"
-              "https://pt.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes"
-          , Resource "arXiv, artigos científicos gratuitos (em inglês)" "https://arxiv.org/"
-          ]
-      , project = "Faça um mini-artigo de 4 páginas em LaTeX comparando o tempo de dois algoritmos de ordenação, com hipótese, gráfico e conclusão."
+      , project = "Faça uma auditoria de um app que você usa: liste os dados pessoais que ele coleta, compare com a LGPD, aponte barreiras de acessibilidade e proponha três melhorias."
       }
   , Topic
       { slug = "projeto-final"
-      , title = "Projeto final"
+      , title = "Trabalho de conclusão"
       , track = Career
-      , prereqs = ["engenharia-de-software", "servicos-web", "interacao-humano-computador", "etica-e-privacidade", "algoritmos"]
-      , summary = "Um trabalho seu, do problema à defesa, usando o que você aprendeu na trilha."
+      , prereqs = ["engenharia-de-software", "servicos-web", "algoritmos"]
+      , summary = "Escolher um problema, pesquisar, construir, avaliar e apresentar um projeto seu do começo ao fim."
       , goals =
-          [ "Defender uma decisão técnica diante de alguém da área"
-          , "Terminar com algo menor do que o plano, mas inteiro"
-          , "Escrever um relatório que outra pessoa consegue repetir"
-          , "Dizer o que faria diferente se começasse hoje"
+          [ "Transformar um interesse em um problema de pesquisa claro e viável"
+          , "Montar um plano de projeto com cronograma e critérios de sucesso"
+          , "Buscar e organizar referências que sustentem o seu trabalho"
+          , "Avaliar os resultados com dados e apresentar as conclusões"
           ]
       , resources =
           [ Resource
-              "Como Contribuir para o Open Source, em português"
-              "https://opensource.guide/pt/how-to-contribute/"
-          , Resource "Make a README (em inglês)" "https://www.makeareadme.com"
-          , Resource
-              "Guia de documentação Write the Docs (em inglês)"
-              "https://www.writethedocs.org/guide/"
+              "Curso completo no YouTube: Metodologia Científica (UNIVESP)"
+              "https://www.youtube.com/playlist?list=PLxI8Can9yAHcZW4W6dht9temszDfmDsif"
+          , Resource "Portal de Periódicos CAPES" "https://www.periodicos.capes.gov.br/"
+          , Resource "SciELO: artigos científicos gratuitos" "https://www.scielo.br/"
           ]
-      , project = "Construa, publique e apresente um sistema que resolve um problema real de pessoas próximas, com código aberto, testes, avaliação com usuários e relatório."
+      , project = "Escolha um problema real da sua comunidade, escreva uma proposta de uma página, construa um software que o resolva, meça se funcionou e apresente tudo em um relatório curto."
+      }
+  , Topic
+      { slug = "carreira-e-entrevistas"
+      , title = "Portfólio e carreira"
+      , track = Career
+      , prereqs = ["algoritmos", "terminal-git"]
+      , summary = "Portfólio, currículo, código aberto, estágio e entrevistas técnicas."
+      , goals =
+          [ "Montar um currículo de uma página focado em projetos"
+          , "Criar um perfil no LinkedIn e no GitHub que mostre o seu trabalho"
+          , "Fazer a sua primeira contribuição para um projeto de código aberto"
+          , "Responder perguntas de RH e resolver problemas em entrevistas técnicas"
+          ]
+      , resources =
+          [ Resource
+              "Curso completo no YouTube: Como conseguir emprego em TI do zero (Daniel Carneiro)"
+              "https://www.youtube.com/playlist?list=PLam4rmrQWtdDykWisyroALeSxsF2kAZkO"
+          , Resource
+              "Como contribuir com código aberto (Open Source Guides)"
+              "https://opensource.guide/pt/how-to-contribute/"
+          , Resource "Tech Interview Handbook (em inglês)" "https://www.techinterviewhandbook.org/"
+          ]
+      , project = "Monte um portfólio público com três projetos seus documentados no GitHub, um currículo de uma página e um pull request aceito em um projeto de código aberto."
       }
   ]

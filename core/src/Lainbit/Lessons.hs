@@ -1033,200 +1033,6 @@ lessons =
         , Lesson "Descomplica" "Problemas e Fenômenos Sociais" "https://www.youtube.com/watch?v=j4P8NyPRuQ4" 15
         ]
       )
-    , ( "terminal-git"
-      , [ Lesson "Mateus Muller" "O que é pipe no Linux? Como combinar comandos" "https://www.youtube.com/watch?v=enJ21TJ8rFQ" 10
-        , Lesson "Bóson Treinamentos" "Redirecionamento e pipes no Linux: stdin, stdout, stderr" "https://www.youtube.com/watch?v=H9J_JG9oxl4" 18
-        , Lesson "Fabio Akita" "Entendendo Git (não é um tutorial!)" "https://www.youtube.com/watch?v=6Czd1Yetaac" 64
-        , Lesson "Dias de Dev" "Recuperando trabalho perdido com Git reflog" "https://www.youtube.com/watch?v=QFIXG_7nWE8" 5
-        ]
-      )
-    , ( "haskell-basico"
-      , [ Lesson "David Sena" "Introdução ao Haskell" "https://www.youtube.com/watch?v=HTYsItc6a_Y" 46
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Tipos de dados algébricos" "https://www.youtube.com/watch?v=u3TRRMQKnf8" 40
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Funções de alta ordem" "https://www.youtube.com/watch?v=TqLtexmxdko" 32
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Laziness" "https://www.youtube.com/watch?v=YjeLCT9h4Rk" 21
-        ]
-      )
-    , ( "como-computador-funciona"
-      , [ Lesson "GV ensino" "Universalidade das portas NAND e NOR (parte 1)" "https://www.youtube.com/watch?v=QrJZERCifGU" 18
-        , Lesson "Prof. Luiz Freitas" "Base binária: Complemento de 1 e complemento de 2" "https://www.youtube.com/watch?v=XrV5c871pSQ" 9
-        , Lesson "DesCOMPlica, Oliba!" "Ciclo de busca, decodificação e execução de instruções pela CPU" "https://www.youtube.com/watch?v=kEhztbcUBcg" 21
-        , Lesson "Fabio Akita" "O guia hardcore de introdução à computação" "https://www.youtube.com/watch?v=8G80nuEyDN4" 78
-        ]
-      )
-    , ( "matematica-discreta"
-      , [ Lesson "UNIVESP" "Fundamentos Matemáticos da Computação: Indução matemática" "https://www.youtube.com/watch?v=C3Qyl25a1h8" 25
-        , Lesson "Professor Aquino" "Prova por contradição ou prova por absurdo" "https://www.youtube.com/watch?v=YsMu7GrYvGs" 26
-        , Lesson "Professor Possani" "Princípio da casa do pombo" "https://www.youtube.com/watch?v=GuSltr_841A" 21
-        , Lesson "André Costa" "Relação de equivalência" "https://www.youtube.com/watch?v=QiLFcc5RS8w" 14
-        ]
-      )
-    , ( "algebra-linear"
-      , [ Lesson "Principia Matemática" "O que é uma matriz? De onde surge e para que serve?" "https://www.youtube.com/watch?v=YgVz-aqYeNU" 18
-        , Lesson "UNIVESP" "Álgebra Linear: Transformações lineares planas" "https://www.youtube.com/watch?v=NrzNe_AJeCs" 15
-        , Lesson "Matemática Universitária" "Método da eliminação de Gauss" "https://www.youtube.com/watch?v=dzmawu5f01s" 19
-        , Lesson "Matemateca - Ester Velasquez" "O que são autovalores e autovetores? Exercícios passo a passo" "https://www.youtube.com/watch?v=3UzV21Ak3uc" 21
-        ]
-      )
-    , ( "probabilidade"
-      , [ Lesson "Didática Tech" "Entenda o teorema de Bayes" "https://www.youtube.com/watch?v=I643PqSrETM" 20
-        , Lesson "UNIVESP" "Estatística e Probabilidade: Variáveis aleatórias e valores esperados" "https://www.youtube.com/watch?v=BdhPs55w9o0" 23
-        , Lesson "Professor Douglas Maioli" "Esperança (valor esperado), variância e desvio padrão" "https://www.youtube.com/watch?v=bD8q4xbVCwI" 28
-        , Lesson "Intervalo de Confiança" "Entropia de Shannon" "https://www.youtube.com/watch?v=Kg5F-tNhddU" 13
-        ]
-      )
-    , ( "typeclasses"
-      , [ Lesson "UFABC HAL" "Programação Funcional em Haskell: Classe Functor" "https://www.youtube.com/watch?v=7SuH3ymEG9M" 21
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Classe Applicative" "https://www.youtube.com/watch?v=DUmGOabTgnc" 21
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Classe Monad" "https://www.youtube.com/watch?v=GTWZbeuOwb8" 22
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Monad State" "https://www.youtube.com/watch?v=_yKJ2ft9Lg4" 30
-        ]
-      )
-    , ( "haskell-aplicado"
-      , [ Lesson "Edil Medeiros" "Gerenciando projetos em Haskell: Cabal, Stack e módulos" "https://www.youtube.com/watch?v=oYVRhLCKEQM" 112
-        , Lesson "UFABC HAL" "Testes de propriedades com QuickCheck" "https://www.youtube.com/watch?v=w1N9ecrABBA" 39
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Monad Reader" "https://www.youtube.com/watch?v=JGPz38LoOwQ" 25
-        , Lesson "UFABC HAL" "Programação Funcional em Haskell: Profile do projeto" "https://www.youtube.com/watch?v=KtNEdwnPawc" 33
-        ]
-      )
-    , ( "concorrencia-haskell"
-      , [ Lesson "Augusto Galego" "Concorrência é diferente de paralelismo" "https://www.youtube.com/watch?v=74RLgpAV6LQ" 12
-        , Lesson "UFABC HAL" "Concorrência em Haskell: Threads e forkIO" "https://www.youtube.com/watch?v=JTqXzLlNEow" 15
-        , Lesson "UFABC HAL" "Concorrência em Haskell: Async" "https://www.youtube.com/watch?v=hfqOYselemo" 24
-        , Lesson "Philipp Hagenlocher" "Haskell for Imperative Programmers: Software Transactional Memory (STM) (em inglês)" "https://www.youtube.com/watch?v=2lll2VbX8Vc" 24
-        ]
-      )
-    , ( "tipos-avancados"
-      , [ Lesson "UFABC HAL" "Desenvolvimento Orientado a Tipos: GADTs" "https://www.youtube.com/watch?v=2O9nMkuxyrg" 28
-        , Lesson "UFABC HAL" "Desenvolvimento Orientado a Tipos: Vetores indexáveis seguros" "https://www.youtube.com/watch?v=ewad2vlEhmU" 36
-        , Lesson "UFABC HAL" "Desenvolvimento Orientado a Tipos: Higher rank types" "https://www.youtube.com/watch?v=SWbKSjXGTQo" 23
-        ]
-      )
-    , ( "teoria-categorias"
-      , [ Lesson "Kaique Roberto" "Teoria das categorias para não matemáticos" "https://www.youtube.com/watch?v=11_E5iWEMBg" 10
-        , Lesson "Bartosz Milewski" "Category Theory: Natural transformations (em inglês)" "https://www.youtube.com/watch?v=2LJC-XD5Ffo" 51
-        , Lesson "Bartosz Milewski" "Category Theory: The Yoneda lemma (em inglês)" "https://www.youtube.com/watch?v=BiWqNdtptDI" 36
-        , Lesson "A Byte of Code" "A monad is a monoid in the category of endofunctors. What's the problem? (em inglês)" "https://www.youtube.com/watch?v=ENo_B8CZNRQ" 4
-        ]
-      )
-    , ( "estruturas-dados"
-      , [ Lesson "Augusto Galego" "Big O notation: Explicação para entrevistas" "https://www.youtube.com/watch?v=g-hIXvdDeZk" 23
-        , Lesson "Professor Mario" "Intuição sobre vetores autodimensionáveis e análise amortizada" "https://www.youtube.com/watch?v=xRRPinoDGKU" 12
-        , Lesson "Programação Dinâmica" "O que é árvore AVL, propriedades e por que é balanceada" "https://www.youtube.com/watch?v=l8IBdCb2BWA" 20
-        , Lesson "Programe seu futuro" "O que é e como funciona a tabela hash?" "https://www.youtube.com/watch?v=S-GP1UlmstU" 25
-        ]
-      )
-    , ( "algoritmos"
-      , [ Lesson "UNIVESP" "Projeto e Análise de Algoritmos: Introdução à programação dinâmica" "https://www.youtube.com/watch?v=G3pJMPqWeVw" 18
-        , Lesson "Carla Quem Disse" "Algoritmos gulosos e problema das tarefas compatíveis" "https://www.youtube.com/watch?v=PCMcGPknMwk" 30
-        , Lesson "Carla Quem Disse" "Método mestre (resolvendo recorrências)" "https://www.youtube.com/watch?v=6FcHxGcZnIQ" 24
-        ]
-      )
-    , ( "algoritmos-avancados"
-      , [ Lesson "Prof. Alexandre Levada" "Fluxo em redes" "https://www.youtube.com/watch?v=u6p4X8kW7Sw" 10
-        , Lesson "Prof. Alexandre Levada" "O algoritmo de Ford-Fulkerson" "https://www.youtube.com/watch?v=TPKNPWdZxhA" 8
-        , Lesson "Professor Mario" "Análise de tempo esperado do quicksort aleatorizado" "https://www.youtube.com/watch?v=6CPIDoA6ZwI" 13
-        , Lesson "Professor Mario" "Algoritmos de aproximação: Cobertura por vértices" "https://www.youtube.com/watch?v=79W48BUR7Ks" 19
-        ]
-      )
-    , ( "c-e-memoria"
-      , [ Lesson "Augusto Galego" "Você sabe onde suas variáveis ficam? Stack vs heap" "https://www.youtube.com/watch?v=4wdFLj9gZZI" 17
-        , Lesson "Mente Binária" "Engenharia reversa: Funções e pilha" "https://www.youtube.com/watch?v=j19hAw8oe5s" 21
-        , Lesson "DesCOMPlica, Oliba!" "Hierarquia de memória: Cache L1, L2, L3 e localidades espacial e temporal" "https://www.youtube.com/watch?v=1WGq74ptXGw" 12
-        , Lesson "xyve" "Catching memory errors in C (Address Sanitizer) (em inglês)" "https://www.youtube.com/watch?v=mGRjHN3PvkQ" 9
-        ]
-      )
-    , ( "sistemas-operacionais"
-      , [ Lesson "Prof. Bruno Ribas" "Aprendendo o fork()" "https://www.youtube.com/watch?v=xZpL7nIjNJQ" 13
-        , Lesson "UNIVESP" "Sistemas Operacionais: Paginação" "https://www.youtube.com/watch?v=4EaBN98dk40" 22
-        , Lesson "Ivan Süptitz" "Threads em C: Condição de corrida, mutex e semáforo" "https://www.youtube.com/watch?v=y73bgQNluBk" 7
-        , Lesson "Andre Carvalho" "Journaling em sistemas de arquivos" "https://www.youtube.com/watch?v=xe7mSFMOq_s" 17
-        ]
-      )
-    , ( "redes"
-      , [ Lesson "Fabio Akita" "Como funciona sockets, cliente, servidor e a web?" "https://www.youtube.com/watch?v=lc6U93P4Sxw" 46
-        , Lesson "Bóson Treinamentos" "O que é o handshake de três vias" "https://www.youtube.com/watch?v=1X-b7L0BzOk" 11
-        , Lesson "Bóson Treinamentos" "O que é DNS - Domain Name System" "https://www.youtube.com/watch?v=oukRwnVAamo" 17
-        , Lesson "Código Fonte TV" "SSL / TLS: Dicionário do programador" "https://www.youtube.com/watch?v=eOsGqXy2vmA" 11
-        ]
-      )
-    , ( "bancos-de-dados"
-      , [ Lesson "Augusto Galego" "Database indexes em 8 minutos" "https://www.youtube.com/watch?v=COurbijFW-o" 9
-        , Lesson "Eduardo Ogasawara" "Planos de execução SQL no PostgreSQL e MySQL: EXPLAIN e custos" "https://www.youtube.com/watch?v=gsv_wAwojVU" 17
-        , Lesson "Leonardo Zamariola" "Transaction isolation level: O segredo que nunca te contaram sobre bancos de dados" "https://www.youtube.com/watch?v=71_m6AJ6AuM" 22
-        , Lesson "Eduardo Ogasawara" "Recuperação em banco de dados: Log, undo, redo e checkpoint" "https://www.youtube.com/watch?v=1PyHq93kWN4" 14
-        ]
-      )
-    , ( "sistemas-distribuidos"
-      , [ Lesson "Augusto Galego" "Sistemas distribuídos: Explicação de um dev sênior" "https://www.youtube.com/watch?v=Z_cXDqNE9zo" 18
-        , Lesson "Pisani da ArcH" "Teorema CAP: A explicação definitiva" "https://www.youtube.com/watch?v=DQzstYrZwCA" 17
-        , Lesson "GopherCon Latam" "Raft: Algoritmo de consenso para todos" "https://www.youtube.com/watch?v=nL7L3rgscMk" 28
-        , Lesson "Augusto Galego" "Todo dev precisa entender isso: Idempotência" "https://www.youtube.com/watch?v=YNHKO_74sLU" 22
-        ]
-      )
-    , ( "seguranca"
-      , [ Lesson "Fabio Akita" "Entendendo conceitos básicos de criptografia (parte 1/2)" "https://www.youtube.com/watch?v=CcU5Kc_FN_4" 41
-        , Lesson "UNIVESP" "Funções de hash, códigos de autenticação e números aleatórios" "https://www.youtube.com/watch?v=EH7_uI_N8gI" 23
-        , Lesson "Codefólio" "Como identificar ameaças na engenharia de software? Threat modeling com STRIDE" "https://www.youtube.com/watch?v=a66LIPSbri8" 26
-        , Lesson "Leandro Trindade" "Como funcionam buffer overflows" "https://www.youtube.com/watch?v=0AdJvo6DRto" 26
-        ]
-      )
-    , ( "interpretadores"
-      , [ Lesson "JotaLab" "Escrevendo um lexer do zero: 27 linhas de Python" "https://www.youtube.com/watch?v=DHHIXbRhNUU" 13
-        , Lesson "JotaLab" "Escrevendo um parser do zero: 56 linhas de Python e Pratt" "https://www.youtube.com/watch?v=T7rVitZsFxo" 14
-        , Lesson "JotaLab" "Como funciona um compilador: seguindo uma linha de código até virar bytes" "https://www.youtube.com/watch?v=1TUr7uHCrbw" 8
-        , Lesson "Design Líquido" "Implementando uma linguagem de programação interpretada: Interpretador" "https://www.youtube.com/watch?v=OUt0s4F3jMk" 107
-        ]
-      )
-    , ( "compiladores"
-      , [ Lesson "Wilson Castello" "Compiladores: Geração de código intermediário" "https://www.youtube.com/watch?v=gtpkCNBZfZk" 42
-        , Lesson "Wilson Castello" "Compiladores: Otimização de código" "https://www.youtube.com/watch?v=0jX0Ahojo1Y" 44
-        , Lesson "Gopher Academy" "Generating Better Machine Code with SSA (em inglês)" "https://www.youtube.com/watch?v=uTMvKVma5ms" 35
-        , Lesson "David Broman" "Register Allocation using Graph Coloring (em inglês)" "https://www.youtube.com/watch?v=eWp_-XCwN1A" 18
-        ]
-      )
-    , ( "sistemas-de-tipos"
-      , [ Lesson "Cristiano Vasconcellos" "Uma brevíssima introdução ao cálculo lambda" "https://www.youtube.com/watch?v=jvAkNij65W4" 25
-        , Lesson "Davi Romero de Vasconcelos" "Lambda cálculo: Redução" "https://www.youtube.com/watch?v=jDCcpSbP0jo" 16
-        , Lesson "Neelakantan Krishnaswami" "Review of Type Safety Proofs (em inglês)" "https://www.youtube.com/watch?v=CR58Ms5Q6Ws" 54
-        , Lesson "Adam Jones" "Hindley-Milner helpers: substitutions, unification, instantiation, generalisation in TypeScript (em inglês)" "https://www.youtube.com/watch?v=K0Fu49yqEN4" 63
-        ]
-      )
-    , ( "automatos-computabilidade"
-      , [ Lesson "Carla Quem Disse" "Autômatos finitos determinísticos: Definições" "https://www.youtube.com/watch?v=0W_HK4MYKL8" 22
-        , Lesson "Carla Quem Disse" "Transformando uma expressão regular em um AFN" "https://www.youtube.com/watch?v=uypUSVRzyEQ" 9
-        , Lesson "Aulas de Computação" "Lema do bombeamento para linguagens regulares" "https://www.youtube.com/watch?v=0hbLhEdxuss" 18
-        , Lesson "Carla Quem Disse" "O problema da parada" "https://www.youtube.com/watch?v=SgzrgOMf5Ts" 14
-        ]
-      )
-    , ( "complexidade"
-      , [ Lesson "Tem Ciência" "P vs NP: O problema matemático que pode mudar o mundo" "https://www.youtube.com/watch?v=O-OLFG0WJpc" 18
-        , Lesson "UNIVESP" "Classes de problemas: Problemas P, NP e NP-completos" "https://www.youtube.com/watch?v=wsvXnmUHJX8" 22
-        , Lesson "Cursos de Computação da UFAM" "Classes NP-difícil e NP-completo: Exemplos de redução polinomial" "https://www.youtube.com/watch?v=aFkw--yDyHY" 64
-        , Lesson "Ciência Todo Dia" "O problema do caixeiro viajante explicado" "https://www.youtube.com/watch?v=Wtyl3Rh2gnA" 10
-        ]
-      )
-    , ( "provas-formais"
-      , [ Lesson "Adolfo Neto" "Uma introdução ao Lean 4" "https://www.youtube.com/watch?v=tfR_wCgIPcQ" 16
-        , Lesson "Função Gama" "Introdução à formalização de provas matemáticas com Lean 4 (dia 1)" "https://www.youtube.com/watch?v=tKirtYyEc9o" 73
-        , Lesson "Adolfo Neto" "Aprendendo Lean: Polimorfismo e listas" "https://www.youtube.com/watch?v=OfHyrzEPQe4" 32
-        , Lesson "Strange Loop Conference" "Propositions as Types (em inglês)" "https://www.youtube.com/watch?v=IOiZatlZtGU" 43
-        ]
-      )
-    , ( "machine-learning"
-      , [ Lesson "Sandeco" "Aprenda regressão logística em 10 minutos" "https://www.youtube.com/watch?v=8oE5FLGPDXw" 11
-        , Lesson "Daniel Hasan Dalip" "Regressão logística: Cálculo do gradiente" "https://www.youtube.com/watch?v=zIoznkDtaAc" 13
-        , Lesson "Didática Tech" "O que é overfitting e underfitting?" "https://www.youtube.com/watch?v=IHAb3NHDahU" 13
-        , Lesson "Iury Rosal" "Bias e variância: Fundamentos de machine learning" "https://www.youtube.com/watch?v=--NWR_1uIW0" 15
-        ]
-      )
-    , ( "redes-neurais"
-      , [ Lesson "Sandeco" "Backpropagation: Entenda de uma vez por todas" "https://www.youtube.com/watch?v=L3lbrdCTK9w" 10
-        , Lesson "Aprendiz do Futuro" "Modelo Transformer: Mecanismo de atenção (self-attention)" "https://www.youtube.com/watch?v=9pEUkg_VHqg" 18
-        , Lesson "Andrej Karpathy" "The spelled-out intro to neural networks and backpropagation: building micrograd (em inglês)" "https://www.youtube.com/watch?v=VMj-3S1tku0" 146
-        , Lesson "Andrej Karpathy" "Let's build GPT: from scratch, in code, spelled out (em inglês)" "https://www.youtube.com/watch?v=kCc8FmEb1nY" 116
-        ]
-      )
     , ( "matrizes-sistemas"
       , [ Lesson "Equaciona com Paulo Pereira" "Matrizes: Conceitos Iniciais" "https://www.youtube.com/watch?v=lZ9onrdpusA" 13
         , Lesson "Equaciona com Paulo Pereira" "Determinantes: Ordens 1, 2 e 3 (Regra de Sarrus)" "https://www.youtube.com/watch?v=XaZZNxj26qU" 10
@@ -1298,452 +1104,1203 @@ lessons =
         ]
       )
     , ( "primeiro-programa"
-      , [ Lesson "CCSL do IME/USP" "O que é ciência da computação" "https://www.youtube.com/watch?v=rh65Lh5V7S0" 12
-        , Lesson "Fom3 de Tecnologia" "Programar em Python no celular" "https://www.youtube.com/watch?v=cyJiQHMcyzY" 7
-        , Lesson "Curso em Vídeo" "Curso Python #04: Primeiros comandos em Python3" "https://www.youtube.com/watch?v=31llNGKWDdo" 28
-        , Lesson "Curso em Vídeo" "Curso Python #10: Condições (parte 1)" "https://www.youtube.com/watch?v=K10u3XIf1-Q" 35
-        , Lesson "Curso em Vídeo" "Curso Python #014: Estrutura de repetição while" "https://www.youtube.com/watch?v=LH6OIn2lBaI" 38
-        , Lesson "UNIVESP" "Pensamento Computacional: Algoritmo e lógica de programação" "https://www.youtube.com/watch?v=0nQydU6FQF8" 19
+      , [ Lesson "UNIVESP" "Noção de Algoritmos" "https://www.youtube.com/watch?v=MQMm7JuCJCc" 20
+        , Lesson "UNIVESP" "Fluxogramas" "https://www.youtube.com/watch?v=d54piSlu4zs" 17
+        , Lesson "UNIVESP" "Sobre Python" "https://www.youtube.com/watch?v=sBZUFk243n4" 23
+        , Lesson "UNIVESP" "Expressões aritméticas e operadores" "https://www.youtube.com/watch?v=ecE0tLSDFQY" 20
+        , Lesson "UNIVESP" "Expressões lógicas e operadores" "https://www.youtube.com/watch?v=qRXno770Mfs" 16
+        , Lesson "UNIVESP" "Variáveis" "https://www.youtube.com/watch?v=dFYaWTAemck" 15
+        , Lesson "UNIVESP" "Strings" "https://www.youtube.com/watch?v=0u27gmeqJZU" 19
+        , Lesson "UNIVESP" "Listas, tuplas e operadores" "https://www.youtube.com/watch?v=jIvDyTz5xDk" 13
+        , Lesson "UNIVESP" "Tipos de dados" "https://www.youtube.com/watch?v=M8B_fvO6SaA" 17
+        , Lesson "UNIVESP" "Biblioteca padrão Python" "https://www.youtube.com/watch?v=7zZR8z3CcR4" 15
+        , Lesson "UNIVESP" "Programas em Python" "https://www.youtube.com/watch?v=BZ3O39957Oc" 16
+        , Lesson "UNIVESP" "print(), input() e eval()" "https://www.youtube.com/watch?v=Dow-n6hqX-0" 18
+        , Lesson "UNIVESP" "Definição de funções" "https://www.youtube.com/watch?v=qCabcDN0LYI" 20
+        , Lesson "UNIVESP" "Documentação de programas" "https://www.youtube.com/watch?v=Kn-ekrQxvb8" 16
+        , Lesson "UNIVESP" "Estruturas de condição de uma ou duas vias" "https://www.youtube.com/watch?v=shoFjracm08" 15
+        , Lesson "UNIVESP" "Estruturas de condição de três ou mais vias" "https://www.youtube.com/watch?v=KsVwmmb_Dv8" 20
+        , Lesson "UNIVESP" "Estruturas de repetição - for" "https://www.youtube.com/watch?v=lBeAoYop1JE" 19
+        , Lesson "UNIVESP" "Estruturas de repetição - while" "https://www.youtube.com/watch?v=1YaGMruipOk" 16
+        , Lesson "UNIVESP" "Outros comandos: break, continue e pass" "https://www.youtube.com/watch?v=UrPTIgsBiCU" 15
+        , Lesson "UNIVESP" "Listas Multidimensionais" "https://www.youtube.com/watch?v=KeefJErKf9I" 16
+        , Lesson "UNIVESP" "Depuração de programas" "https://www.youtube.com/watch?v=RDC5Eu2PKU0" 23
         ]
       )
-    , ( "funcoes-e-colecoes"
-      , [ Lesson "CCSL do IME/USP" "Funções" "https://www.youtube.com/watch?v=AMUxtcJ8yfc" 17
-        , Lesson "Curso em Vídeo" "Curso Python #17: Listas (parte 1)" "https://www.youtube.com/watch?v=N1hTsbW50eM" 40
-        , Lesson "Curso em Vídeo" "Curso Python #19: Dicionários" "https://www.youtube.com/watch?v=ZWj8o692qGY" 45
-        , Lesson "Bóson Treinamentos" "Curso de Python: Arquivos - Abrindo e lendo arquivos de texto" "https://www.youtube.com/watch?v=neCfKlK74a8" 16
-        ]
-      )
-    , ( "desenho-de-programas"
-      , [ Lesson "pythonando" "Modularização com Python: Domine a importação de módulos" "https://www.youtube.com/watch?v=_bZe0sh0tCs" 20
-        , Lesson "Curso em Vídeo" "Python Orientado a Objetos: Criando classes e objetos na prática" "https://www.youtube.com/watch?v=dJyZmwLpxnE" 35
-        , Lesson "Pietro Martins de Oliveira" "Aprendendo a debug (depuração de código)" "https://www.youtube.com/watch?v=dkuu0kbl_Fc" 14
-        , Lesson "Curso em Vídeo" "Curso Python #23: Tratamento de erros e exceções" "https://www.youtube.com/watch?v=xz2B3bfNjEk" 38
-        , Lesson "Bóson Treinamentos" "Curso de Python: Funções - Recursividade" "https://www.youtube.com/watch?v=fbj5Y19x0fs" 16
-        ]
-      )
-    , ( "ler-documentacao"
-      , [ Lesson "Brasil Escola" "Técnicas de leitura para interpretação de textos em inglês" "https://www.youtube.com/watch?v=C-Mc6SlvrfM" 9
-        , Lesson "Inglês Para Devs" "Como ler documentação de códigos em inglês: 3 dicas para desenvolvedores" "https://www.youtube.com/watch?v=XDbUO-dm4jQ" 7
-        , Lesson "Ayrton Teshima" "Medo de documentação! Como aprender por ela?" "https://www.youtube.com/watch?v=rI4BX_bW9qA" 12
-        , Lesson "Matheus Leandro Ferreira" "Como ler qualquer documentação de programação!" "https://www.youtube.com/watch?v=_1yN9RCZDwk" 19
+    , ( "terminal-git"
+      , [ Lesson "Daniel Bergholz" "Introdução: O que você aprenderá nesse curso?" "https://www.youtube.com/watch?v=VRR3V42EdSg" 10
+        , Lesson "Daniel Bergholz" "Aula 1: O que é o terminal? E por que utilizá-lo?" "https://www.youtube.com/watch?v=BKRi5K4Ouuo" 16
+        , Lesson "Daniel Bergholz" "Aula 2: Movimentando-se pelo sistema de arquivos" "https://www.youtube.com/watch?v=uNcSM7-45fY" 42
+        , Lesson "Daniel Bergholz" "Aula 3: Aprendendo a ler o manual e passando argumentos para os comandos" "https://www.youtube.com/watch?v=a6FwSg0hVnM" 50
+        , Lesson "Daniel Bergholz" "Aula 4: Instalando softwares (APT, DPKG e SNAP)" "https://www.youtube.com/watch?v=pV8Yeg9S44I" 57
+        , Lesson "Daniel Bergholz" "Aula 5: Editando arquivos no terminal (VIM e NANO)" "https://www.youtube.com/watch?v=Oqui8e0OJ2w" 87
+        , Lesson "Daniel Bergholz" "Aula 6: Usuários, grupos e permissões" "https://www.youtube.com/watch?v=fs49n76pWv8" 74
+        , Lesson "Daniel Bergholz" "Aula 7: Redirecionamento de entrada e saída" "https://www.youtube.com/watch?v=Ofg2WlrSLfs" 37
         ]
       )
     , ( "matematica-de-base"
-      , [ Lesson "Principia Matemática" "O que é uma função? Entenda tudo em 18 minutos" "https://www.youtube.com/watch?v=6OkI2V-kUo4" 18
-        , Lesson "Professor Douglas Maioli" "Pré-Cálculo: Função exponencial" "https://www.youtube.com/watch?v=MSUreYH2bDE" 22
-        , Lesson "Professor Douglas Maioli" "Pré-Cálculo: Logaritmo" "https://www.youtube.com/watch?v=nPE5TXdqug0" 39
-        , Lesson "Principia Matemática" "Somatório do zero: Entenda o que é de uma vez" "https://www.youtube.com/watch?v=AyZCHk9_BPg" 24
-        , Lesson "Principia Matemática" "Entenda ciclo trigonométrico de uma vez por todas" "https://www.youtube.com/watch?v=sFmTiBXcFd0" 19
+      , [ Lesson "UNIVESP" "Aula 1 - Apresentação da disciplina" "https://www.youtube.com/watch?v=kRbtTfM79Ls" 19
+        , Lesson "UNIVESP" "Aula 2 - Noções de Lógica" "https://www.youtube.com/watch?v=ImCatYKG8UI" 22
+        , Lesson "UNIVESP" "Aula 3 - Conjuntos Numéricos" "https://www.youtube.com/watch?v=-AheSXxm_bE" 22
+        , Lesson "UNIVESP" "Aula 4 - Grandezas Proporcionais" "https://www.youtube.com/watch?v=qGdxJyaudHA" 21
+        , Lesson "UNIVESP" "Aula 5 - Frações e Porcentagem" "https://www.youtube.com/watch?v=MYJS5dJR73s" 21
+        , Lesson "UNIVESP" "Aula 6 - Potenciação" "https://www.youtube.com/watch?v=mKi8HsOyPbg" 21
+        , Lesson "UNIVESP" "Aula 7 - Notação Científica" "https://www.youtube.com/watch?v=qS-Krjqmods" 21
+        , Lesson "UNIVESP" "Aula 8 - Raízes em R" "https://www.youtube.com/watch?v=LOLTsguKiok" 22
+        , Lesson "UNIVESP" "Aula 9 - Logaritmos (Parte 1)" "https://www.youtube.com/watch?v=EU6fKjdm-5E" 21
+        , Lesson "UNIVESP" "Aula 10 - Logaritmos (Parte 2)" "https://www.youtube.com/watch?v=kGvtBDCBwxY" 22
+        , Lesson "UNIVESP" "Aula 11 - Gráficos das funções exponencial e logaritmo" "https://www.youtube.com/watch?v=5Ze5c0NBVLs" 21
+        , Lesson "UNIVESP" "Aula 12 - Polinômios (parte 1)" "https://www.youtube.com/watch?v=7fjeWSdyi24" 21
+        , Lesson "UNIVESP" "Aula 13 - Polinômios (parte 2)" "https://www.youtube.com/watch?v=W_zgoj2redw" 22
+        , Lesson "UNIVESP" "Aula 14 - Produtos Notáveis e Fatoração" "https://www.youtube.com/watch?v=NJa8HzoJCWg" 19
+        , Lesson "UNIVESP" "Aula 15 - Matrizes - parte 1" "https://www.youtube.com/watch?v=Mtz6Cthhhoc" 24
+        , Lesson "UNIVESP" "Aula 16 - Matrizes - parte 2" "https://www.youtube.com/watch?v=ypwf0woDlec" 21
+        , Lesson "UNIVESP" "Aula 17 - Função polinomial do 1º grau" "https://www.youtube.com/watch?v=Vkxrhm_UcJU" 22
+        , Lesson "UNIVESP" "Aula 18 - Equações e inequações do 1º grau" "https://www.youtube.com/watch?v=s5NXtCqH_ds" 23
+        , Lesson "UNIVESP" "Aula 19 - Função polinomial do 2º grau" "https://www.youtube.com/watch?v=2JyOb30cPvQ" 22
+        , Lesson "UNIVESP" "Aula 20 - Inequações do 2º grau" "https://www.youtube.com/watch?v=xUjNbDSA1NE" 21
+        , Lesson "UNIVESP" "Aula 21 - Inequações produto e inequações quociente" "https://www.youtube.com/watch?v=MW7A08TirRY" 23
+        , Lesson "UNIVESP" "Aula 22 - Trigonometria - parte 1" "https://www.youtube.com/watch?v=mmh3MYmRAqc" 18
+        , Lesson "UNIVESP" "Aula 23 - Trigonometria - parte 2" "https://www.youtube.com/watch?v=igFX-ymOF3E" 22
+        , Lesson "UNIVESP" "Aula 24 - Números Complexos" "https://www.youtube.com/watch?v=ZKP8evESWcM" 23
+        ]
+      )
+    , ( "como-computador-funciona"
+      , [ Lesson "UNIVESP" "Introdução aos Circuitos Digitais" "https://www.youtube.com/watch?v=zqqYV3MUO2A" 14
+        , Lesson "UNIVESP" "Sistemas de Numeração" "https://www.youtube.com/watch?v=af5vKBsOAos" 19
+        , Lesson "UNIVESP" "Portas Lógicas" "https://www.youtube.com/watch?v=AKcVR09WhaA" 16
+        , Lesson "UNIVESP" "Álgebra Booleana" "https://www.youtube.com/watch?v=IUuPUhvCJHA" 14
+        , Lesson "UNIVESP" "Simulação de Circuitos I" "https://www.youtube.com/watch?v=zSZryTGc6Fs" 10
+        , Lesson "UNIVESP" "Mapa de Karnaugh" "https://www.youtube.com/watch?v=hyCTj4WxkFY" 16
+        , Lesson "UNIVESP" "Circuitos Combinacionais" "https://www.youtube.com/watch?v=HFXlJJsAWWI" 16
+        , Lesson "UNIVESP" "Simulação de Circuitos II" "https://www.youtube.com/watch?v=FQul0mts6QM" 13
+        , Lesson "UNIVESP" "Representação de números com sinal e aritmética binária" "https://www.youtube.com/watch?v=MyD2-GWd6kM" 19
+        , Lesson "UNIVESP" "Circuitos Aritméticos" "https://www.youtube.com/watch?v=kPD7Aw1SrdY" 17
+        , Lesson "UNIVESP" "Simulação de Circuitos III" "https://www.youtube.com/watch?v=42cCI3pQClM" 15
+        , Lesson "UNIVESP" "Elementos de Armazenamento" "https://www.youtube.com/watch?v=EgfLscElTS8" 18
+        , Lesson "UNIVESP" "Registradores" "https://www.youtube.com/watch?v=qUTuU9c-ovg" 14
+        , Lesson "UNIVESP" "Simulação de Circuitos IV" "https://www.youtube.com/watch?v=NMHWe-7hbic" 14
+        , Lesson "UNIVESP" "Máquinas de Estado" "https://www.youtube.com/watch?v=uGRKEoTOinI" 14
+        , Lesson "UNIVESP" "Análise e síntese de circuitos sequenciais" "https://www.youtube.com/watch?v=StJ6GImXPDQ" 16
+        , Lesson "UNIVESP" "Simulação de Circuitos V" "https://www.youtube.com/watch?v=vptxbsQtCmU" 14
+        , Lesson "UNIVESP" "Contadores" "https://www.youtube.com/watch?v=-h5VpPw71PE" 16
+        , Lesson "UNIVESP" "Memórias" "https://www.youtube.com/watch?v=5uAfTCp5vjs" 13
+        ]
+      )
+    , ( "desenho-de-programas"
+      , [ Lesson "Curso em Vídeo" "Aula 16 - Tuplas" "https://www.youtube.com/watch?v=0LB3FSfjvao" 54
+        , Lesson "Curso em Vídeo" "Aula 17 - Listas (Parte 1)" "https://www.youtube.com/watch?v=N1hTsbW50eM" 40
+        , Lesson "Curso em Vídeo" "Aula 17 - Listas (Parte 2)" "https://www.youtube.com/watch?v=YV_JQmZNFsk" 39
+        , Lesson "Curso em Vídeo" "Aula 19 - Dicionários" "https://www.youtube.com/watch?v=ZWj8o692qGY" 45
+        , Lesson "Curso em Vídeo" "Aula 20 - Funções (Parte 1)" "https://www.youtube.com/watch?v=ezfr9d7wd_k" 52
+        , Lesson "Curso em Vídeo" "Aula 21 - Funções (Parte 2)" "https://www.youtube.com/watch?v=etjJ_4Eqrk8" 50
+        , Lesson "Curso em Vídeo" "Aula 22 - Módulos e Pacotes" "https://www.youtube.com/watch?v=s3r8_Aug4y8" 38
+        , Lesson "Curso em Vídeo" "Aula 23 - Tratamento de Erros e Exceções" "https://www.youtube.com/watch?v=xz2B3bfNjEk" 38
+        ]
+      )
+    , ( "matematica-discreta"
+      , [ Lesson "UNIVESP" "Aula 01 - Introdução à matemática discreta" "https://www.youtube.com/watch?v=ib3F1c2oKpA" 23
+        , Lesson "UNIVESP" "Aula 02 - Lógica proposicional" "https://www.youtube.com/watch?v=THieoMyTrLs" 22
+        , Lesson "UNIVESP" "Aula 03 - Manipulação lógica de proposições" "https://www.youtube.com/watch?v=a_PDPUmCZSI" 22
+        , Lesson "UNIVESP" "Aula 04 - Lógica de Predicados" "https://www.youtube.com/watch?v=JVdRaJ5__tc" 23
+        , Lesson "UNIVESP" "Aula 05 - Técnicas de prova" "https://www.youtube.com/watch?v=1jAOBgL6lbg" 23
+        , Lesson "UNIVESP" "Aula 06 - Provas de teoremas" "https://www.youtube.com/watch?v=47txTvB4x9o" 23
+        , Lesson "UNIVESP" "Aula 07 - Indução matemática" "https://www.youtube.com/watch?v=C3Qyl25a1h8" 25
+        , Lesson "UNIVESP" "Aula 08 - Relações e composição" "https://www.youtube.com/watch?v=gcgyBrlH2Cc" 22
+        , Lesson "UNIVESP" "Aula 09 - Fecho de relações" "https://www.youtube.com/watch?v=vWskxT8JcQ8" 22
+        , Lesson "UNIVESP" "Aula 10 - Funções e permutações" "https://www.youtube.com/watch?v=W5zo2DM8XGs" 23
+        , Lesson "UNIVESP" "Aula 11 - Sequências e contagem" "https://www.youtube.com/watch?v=0YemTlFxvsU" 24
+        , Lesson "UNIVESP" "Aula 12 - Introdução aos grafos" "https://www.youtube.com/watch?v=Uu6zgVOAPuM" 19
+        , Lesson "UNIVESP" "Aula 13 - Caminhos e circuitos em grafos" "https://www.youtube.com/watch?v=n9GvKxn45gU" 16
+        , Lesson "UNIVESP" "Aula 14 - Isomorfismo de grafos" "https://www.youtube.com/watch?v=QWZqVfHxgO0" 24
         ]
       )
     , ( "calculo"
-      , [ Lesson "UNIVESP" "Cálculo I: Limites (parte 1)" "https://www.youtube.com/watch?v=h8mn9FJUrZg" 22
-        , Lesson "Principia Matemática" "O que é uma derivada? (aprenda finalmente)" "https://www.youtube.com/watch?v=-RdvM3J9DpA" 18
-        , Lesson "Equaciona Com Paulo Pereira" "Regras de derivação: Cálculo 1 (#18)" "https://www.youtube.com/watch?v=2NBVVW3XvZc" 21
-        , Lesson "Equaciona Com Paulo Pereira" "Máximos e mínimos (por derivada): Cálculo 1 (#34)" "https://www.youtube.com/watch?v=dDwWaoJlSlA" 21
-        , Lesson "UNIVESP" "Cálculo I: Integral definida - Teorema fundamental do cálculo" "https://www.youtube.com/watch?v=pJpUMUJlLpk" 22
-        , Lesson "UNIVESP" "Cálculo II: Derivada direcional e gradiente" "https://www.youtube.com/watch?v=3ktGwOYFwQk" 21
-        ]
-      )
-    , ( "estatistica"
-      , [ Lesson "Dicasdemat Sandro Curió" "Estatística: Média, moda, mediana, desvio padrão" "https://www.youtube.com/watch?v=mSk2vjGXA90" 10
-        , Lesson "UNIVESP" "Estatística e Probabilidade: Introdução à inferência estatística" "https://www.youtube.com/watch?v=MmWwHz8nsVc" 20
-        , Lesson "UNIVESP" "Estatística Aplicada aos Negócios: Intervalos de confiança" "https://www.youtube.com/watch?v=xMRJpDG8bvs" 19
-        , Lesson "Alana Estatística" "Como fazer teste de hipóteses em 4 passos" "https://www.youtube.com/watch?v=uH3CCIoGbog" 11
-        , Lesson "UNIVESP" "Estatística: Correlação e regressão linear" "https://www.youtube.com/watch?v=uF78_zMorHU" 15
-        , Lesson "ProjetoSigma" "Estatística: Correlação não significa causalidade!" "https://www.youtube.com/watch?v=KJFc_fR6lAE" 19
-        ]
-      )
-    , ( "metodos-numericos"
-      , [ Lesson "Matemática Universitária" "Sistema de ponto flutuante (SPF) e erros numéricos" "https://www.youtube.com/watch?v=usAVN11obrk" 31
-        , Lesson "Matemática Universitária" "Zeros de funções: Método de Newton-Raphson" "https://www.youtube.com/watch?v=l5NE-2k8T8Y" 20
-        , Lesson "UNIVESP" "Cálculo Numérico: Interpolação linear" "https://www.youtube.com/watch?v=OuB9fULYYZ0" 23
-        , Lesson "Prof. Milena Brandão" "Integração numérica: Regra dos trapézios e de Simpson" "https://www.youtube.com/watch?v=Sk-4b64xKeQ" 34
-        , Lesson "UNIVESP" "Modelagem e Simulação: Simulação de Monte Carlo" "https://www.youtube.com/watch?v=_dqcIbabEJk" 22
-        ]
-      )
-    , ( "programacao-competitiva"
-      , [ Lesson "Maratona UFMG" "Busca binária" "https://www.youtube.com/watch?v=s9W9zJrcrzY" 58
-        , Lesson "Maratona UFMG" "SegTree" "https://www.youtube.com/watch?v=OW_nQN-UQhA" 65
-        , Lesson "PET Ciência da Computação UFRN" "Árvore de segmentos: Implementação" "https://www.youtube.com/watch?v=gvaDSThIDhk" 29
-        , Lesson "Maratona UFMG" "Programação dinâmica" "https://www.youtube.com/watch?v=IGBXQVZblxg" 83
-        ]
-      )
-    , ( "computacao-paralela"
-      , [ Lesson "Aulas de Computação" "Lei de Amdahl" "https://www.youtube.com/watch?v=QApHDvt8Hm4" 11
-        , Lesson "dubita illustrandas" "Programação Paralela OpenMP: Aula 1" "https://www.youtube.com/watch?v=1JU931jZP2s" 36
-        , Lesson "Augusto Galego" "Todo dev sênior precisa saber sobre race conditions" "https://www.youtube.com/watch?v=FJ5jSO9PJtc" 21
-        , Lesson "Fernando Emilio Puntel" "MPI na prática: Como vários processos trabalham juntos" "https://www.youtube.com/watch?v=nYRc0UcT_YU" 9
-        , Lesson "Roan Brasil Monteiro" "Por que GPU? Seu primeiro kernel CUDA" "https://www.youtube.com/watch?v=OcRLGGMd-A4" 9
-        ]
-      )
-    , ( "arquitetura-de-computadores"
-      , [ Lesson "Canal TI" "Arquitetura de von Neumann em 6 minutos" "https://www.youtube.com/watch?v=V5qE-u6jGo4" 6
-        , Lesson "UNIVESP" "Organização de Computadores: Arquitetura do conjunto de instruções" "https://www.youtube.com/watch?v=i01yuM5KyNg" 23
-        , Lesson "DesCOMPlica, Oliba!" "Pipeline de instruções: Estágios, hazard de dados e de controle e bypassing" "https://www.youtube.com/watch?v=QnpDwbLHOfY" 14
-        , Lesson "UNIVESP" "Organização de Computadores: Memória cache" "https://www.youtube.com/watch?v=7j7A88izk8E" 24
-        , Lesson "UNIVESP" "Organização de Computadores: Tópicos de entrada e saída" "https://www.youtube.com/watch?v=O2YILF5BfIE" 23
-        ]
-      )
-    , ( "programar-em-c"
-      , [ Lesson "Prof. Felipe Louza (UFU)" "Primeiro programa em linguagem C" "https://www.youtube.com/watch?v=hPHm98pS4zo" 9
-        , Lesson "Prof. Bruno Ribas" "Revisão de ponteiros na linguagem C" "https://www.youtube.com/watch?v=r3ooCq07dOA" 39
-        , Lesson "Prof. Bruno Ribas" "Revisão de ponteiros na linguagem C: Parâmetro por cópia e referência" "https://www.youtube.com/watch?v=9aRluvp7Nc8" 19
-        , Lesson "DesCOMPlica, Oliba!" "Manipulação de strings e biblioteca string.h" "https://www.youtube.com/watch?v=fac-pNtxsdM" 18
-        , Lesson "Pietro Martins de Oliveira" "Estude structs (registros) em C" "https://www.youtube.com/watch?v=-SgbvUL2UVc" 30
-        , Lesson "Programe seu futuro" "Como criar arquivos de cabeçalho .h na linguagem C?" "https://www.youtube.com/watch?v=THTUPFpY-SU" 12
-        ]
-      )
-    , ( "sistemas-embarcados"
-      , [ Lesson "UNIVESP" "Sistemas Embarcados: Introdução aos sistemas embarcados e ao ambiente de desenvolvimento" "https://www.youtube.com/watch?v=NSC_bW4vW0U" 21
-        , Lesson "Manual do Mundo" "Use um Arduino sem ter Arduino!" "https://www.youtube.com/watch?v=CrHJj4OQ6Sw" 28
-        , Lesson "Professor Vargas" "ESP32: Simulação na ferramenta Wokwi" "https://www.youtube.com/watch?v=BZlPE8Fzeck" 16
-        , Lesson "Brincando com Ideias" "Explorando o Arduino: Interrupções" "https://www.youtube.com/watch?v=3IFcafUIkOM" 16
-        , Lesson "WR Kits" "ESP32: Utilizando FreeRTOS e tasks na prática!" "https://www.youtube.com/watch?v=_PKJTS38HM8" 14
+      , [ Lesson "UNIVESP" "Aula 01 - A importância do cálculo na formação do engenheiro" "https://www.youtube.com/watch?v=Utj5xUmUEvk" 21
+        , Lesson "UNIVESP" "Aula 02 - Funções de uma variável e seus gráficos" "https://www.youtube.com/watch?v=msu-IxpSZG0" 22
+        , Lesson "UNIVESP" "Aula 03 - Limites (Parte 1)" "https://www.youtube.com/watch?v=h8mn9FJUrZg" 22
+        , Lesson "UNIVESP" "Aula 04 - Limites (Parte 2)" "https://www.youtube.com/watch?v=v8cG4IgCOMI" 21
+        , Lesson "UNIVESP" "Aula 05 - Derivada" "https://www.youtube.com/watch?v=qTc8dgd0Otk" 19
+        , Lesson "UNIVESP" "Aula 06 - Reta tangente e aproximação linear" "https://www.youtube.com/watch?v=SUUBdMvkei0" 20
+        , Lesson "UNIVESP" "Aula 07 - Regras de Derivação (parte 1)" "https://www.youtube.com/watch?v=6LRuQCqIYls" 20
+        , Lesson "UNIVESP" "Aula 08 - Regras de Derivação (parte 2)" "https://www.youtube.com/watch?v=4bP2E-4X6z8" 22
+        , Lesson "UNIVESP" "Aula 09 - Aplicações de derivadas - Taxa de variação" "https://www.youtube.com/watch?v=I_QQTHgddYc" 25
+        , Lesson "UNIVESP" "Aula 10 - Derivadas de ordem superior" "https://www.youtube.com/watch?v=In865MbZw-0" 19
+        , Lesson "UNIVESP" "Aula 11 - Regra da Cadeia" "https://www.youtube.com/watch?v=QKofygxAZuk" 22
+        , Lesson "UNIVESP" "Aula 12 - Regra de L'hôpital" "https://www.youtube.com/watch?v=HM-2zOZJZYM" 22
+        , Lesson "UNIVESP" "Aula 13 - Crescimento de funções" "https://www.youtube.com/watch?v=w0kBLUcjg-M" 21
+        , Lesson "UNIVESP" "Aula 14 - Pontos de máximo e pontos de mínimo" "https://www.youtube.com/watch?v=57KmW0Gne9s" 20
+        , Lesson "UNIVESP" "Aula 15 - Concavidade. Gráficos" "https://www.youtube.com/watch?v=-ETX6lmX7E4" 21
+        , Lesson "UNIVESP" "Aula 16 - Gráficos de funções" "https://www.youtube.com/watch?v=qMFd7lT00Ko" 19
+        , Lesson "UNIVESP" "Aula 17 - Polinômio de Taylor" "https://www.youtube.com/watch?v=rYLIouXKYZk" 23
+        , Lesson "UNIVESP" "Aula 18 - Primitivas" "https://www.youtube.com/watch?v=5QdPUXwKbLo" 23
+        , Lesson "UNIVESP" "Aula 19 - Integral Definida - Teorema Fundamental do Cálculo" "https://www.youtube.com/watch?v=pJpUMUJlLpk" 22
+        , Lesson "UNIVESP" "Aula 20 - Aplicações" "https://www.youtube.com/watch?v=xfVyZXD_hyg" 22
+        , Lesson "UNIVESP" "Aula 21 - Técnicas de integração - parte 1" "https://www.youtube.com/watch?v=gwd8FmP2gOc" 23
+        , Lesson "UNIVESP" "Aula 22 - Técnicas de integração - parte 2" "https://www.youtube.com/watch?v=y5Lmgs9_H4A" 22
+        , Lesson "UNIVESP" "Aula 23 - Aplicações da integral definida" "https://www.youtube.com/watch?v=_C9H1Y8y_UY" 21
+        , Lesson "UNIVESP" "Aula 24 - Integrais Impróprias" "https://www.youtube.com/watch?v=v9ypbwVMt-k" 21
         ]
       )
     , ( "paginas-web"
-      , [ Lesson "Curso em Vídeo" "Seu primeiro código HTML" "https://www.youtube.com/watch?v=E6CdIawPTh0" 18
+      , [ Lesson "Curso em Vídeo" "Como a Internet funciona?" "https://www.youtube.com/watch?v=nlO5hySqJFA" 22
+        , Lesson "Curso em Vídeo" "O que é domínio e hospedagem?" "https://www.youtube.com/watch?v=RFHSt1PCy0k" 20
         , Lesson "Curso em Vídeo" "A diferença entre HTML, CSS e JavaScript" "https://www.youtube.com/watch?v=B4FU3NFRTDw" 27
+        , Lesson "Curso em Vídeo" "Instalando todas as ferramentas" "https://www.youtube.com/watch?v=UForX7ehChM" 14
+        , Lesson "Curso em Vídeo" "Seu primeiro código HTML" "https://www.youtube.com/watch?v=E6CdIawPTh0" 18
+        , Lesson "Curso em Vídeo" "Parágrafos e Quebras" "https://www.youtube.com/watch?v=f6NTJdtEFOc" 10
+        , Lesson "Curso em Vídeo" "A tag img em HTML5" "https://www.youtube.com/watch?v=CwOmEetWMnU" 18
+        , Lesson "Curso em Vídeo" "Hierarquia de Títulos" "https://www.youtube.com/watch?v=aiOEBhozEOg" 16
+        , Lesson "Curso em Vídeo" "Semântica na HTML5 é importante" "https://www.youtube.com/watch?v=HaSgt1hK2Fs" 15
+        , Lesson "Curso em Vídeo" "Negrito e Itálico do jeito certo" "https://www.youtube.com/watch?v=T-d_hsO3hUI" 12
+        , Lesson "Curso em Vídeo" "Listas OL e UL" "https://www.youtube.com/watch?v=JlE0pzESf5g" 13
+        , Lesson "Curso em Vídeo" "Links e Âncoras em HTML5" "https://www.youtube.com/watch?v=LeOVXQDsAIY" 12
+        , Lesson "Curso em Vídeo" "Links internos" "https://www.youtube.com/watch?v=LeLnlT-ZKw8" 15
+        , Lesson "Curso em Vídeo" "Imagens que se adaptam sozinhas" "https://www.youtube.com/watch?v=cAgkwPWE4hU" 13
+        , Lesson "Curso em Vídeo" "Estilos CSS inline" "https://www.youtube.com/watch?v=byqhpuVpvEI" 16
+        , Lesson "Curso em Vídeo" "Estilos CSS internos" "https://www.youtube.com/watch?v=fzyab4P2pn8" 13
+        , Lesson "Curso em Vídeo" "Estilos CSS externos" "https://www.youtube.com/watch?v=-i1JVMspDJQ" 17
+        , Lesson "Curso em Vídeo" "Representando Cores com CSS3" "https://www.youtube.com/watch?v=uKjKnztS3cY" 21
+        , Lesson "Curso em Vídeo" "Famílias de fonte com CSS" "https://www.youtube.com/watch?v=dMp1UFD8_lE" 12
+        , Lesson "Curso em Vídeo" "Tamanho de fonte e suas medidas" "https://www.youtube.com/watch?v=NGfPXJGiNH8" 12
+        , Lesson "Curso em Vídeo" "Usando Google Fonts" "https://www.youtube.com/watch?v=FLuQonci9wU" 15
+        , Lesson "Curso em Vídeo" "As diferenças entre id e class" "https://www.youtube.com/watch?v=zXfTjPrMC_0" 13
+        , Lesson "Curso em Vídeo" "Pseudo-classes em CSS" "https://www.youtube.com/watch?v=WPtRX4n0UJs" 14
+        , Lesson "Curso em Vídeo" "Modelo de Caixas: primeiros passos" "https://www.youtube.com/watch?v=3ZFYXkzXhqE" 17
+        , Lesson "Curso em Vídeo" "Modelo de Caixas na prática (parte 1)" "https://www.youtube.com/watch?v=rXF1okX0v9E" 20
+        , Lesson "Curso em Vídeo" "Modelo de Caixas na prática (parte 2)" "https://www.youtube.com/watch?v=-CPoDvZLQ6k" 19
+        , Lesson "Curso em Vídeo" "Grouping Tags em HTML5" "https://www.youtube.com/watch?v=JPMm-jyKOaM" 15
+        , Lesson "Curso em Vídeo" "Variáveis em CSS" "https://www.youtube.com/watch?v=3S5ts5bzvzM" 20
+        , Lesson "Curso em Vídeo" "Responsividade para sites" "https://www.youtube.com/watch?v=WcGPSeuJDJ0" 20
+        , Lesson "Curso em Vídeo" "Responsividade na prática" "https://www.youtube.com/watch?v=rAdHLNBTCgs" 14
+        , Lesson "Curso em Vídeo" "Primeiro repositório git e GitHub" "https://www.youtube.com/watch?v=P0Hvrf8T3zo" 14
+        , Lesson "Curso em Vídeo" "Hospedando site gratuitamente com GitHub Pages" "https://www.youtube.com/watch?v=_jI3782DGDc" 15
+        , Lesson "Curso em Vídeo" "Sua primeira tabela em HTML" "https://www.youtube.com/watch?v=lIiZu-94PBk" 18
+        , Lesson "Curso em Vídeo" "Como criar formulários com HTML5" "https://www.youtube.com/watch?v=Wa1Ji2t2gmc" 13
+        , Lesson "Curso em Vídeo" "Usar Label vai melhorar seus formulários" "https://www.youtube.com/watch?v=MqdSffM1HZc" 13
+        , Lesson "Curso em Vídeo" "Criando caixas de texto e de senha" "https://www.youtube.com/watch?v=SinNyasc-zU" 18
+        , Lesson "Curso em Vídeo" "Checkbox e Radio button em HTML" "https://www.youtube.com/watch?v=iGDHFa4znHE" 13
+        , Lesson "Curso em Vídeo" "O que são Media Queries em CSS" "https://www.youtube.com/watch?v=9rY8V2rvP2o" 13
+        , Lesson "Curso em Vídeo" "Mobile First" "https://www.youtube.com/watch?v=q6SZKTHUQiw" 13
+        , Lesson "Curso em Vídeo" "Iniciando um site mobile first" "https://www.youtube.com/watch?v=wU80w4xbNxQ" 16
+        , Lesson "Curso em Vídeo" "Device breakpoints" "https://www.youtube.com/watch?v=S8YXMqDsbhA" 18
+        , Lesson "Curso em Vídeo" "Menu responsivo com HTML5 e CSS3" "https://www.youtube.com/watch?v=Zp3fnf99kTg" 11
         , Lesson "Curso em Vídeo" "Primeiros passos com Flexbox CSS" "https://www.youtube.com/watch?v=YeGn9nGies0" 22
-        , Lesson "Larissa Kich" "Media queries no CSS: O que são e como usar?" "https://www.youtube.com/watch?v=kZTmF63CyPc" 17
-        , Lesson "Rafaella Ballerini" "Como usar acessibilidade web no seu projeto front end na prática!" "https://www.youtube.com/watch?v=zWARLxSSDHI" 13
+        , Lesson "Curso em Vídeo" "Direções e Eixos Flexbox CSS" "https://www.youtube.com/watch?v=qtGI16QcV1U" 19
+        , Lesson "Curso em Vídeo" "Alinhamento nos eixos Flexbox" "https://www.youtube.com/watch?v=KKdr1KZeFqk" 24
         ]
       )
-    , ( "javascript-no-navegador"
-      , [ Lesson "Curso em Vídeo" "Variáveis e tipos primitivos: Curso JavaScript #05" "https://www.youtube.com/watch?v=Vbabsye7mWo" 32
-        , Lesson "Curso em Vídeo" "Funções: Curso JavaScript #16" "https://www.youtube.com/watch?v=mc3TKp2XzhI" 26
-        , Lesson "Curso em Vídeo" "Introdução ao DOM: Curso JavaScript #09" "https://www.youtube.com/watch?v=WWZX8RWLxIk" 28
-        , Lesson "Curso em Vídeo" "Eventos DOM: Curso JavaScript #10" "https://www.youtube.com/watch?v=wWnBB-mZIvY" 29
-        , Lesson "Mario Souto" "Callbacks, síncrono, assíncrono e event loop no JavaScript" "https://www.youtube.com/watch?v=6lbBaM18X3g" 18
-        , Lesson "Mario Souto" "Como usar async/await? Promises no JavaScript?" "https://www.youtube.com/watch?v=q28lfkBd9F4" 12
-        , Lesson "Tempos Esquisitos" "Armazenando dados na máquina cliente usando local storage" "https://www.youtube.com/watch?v=zmuP_2qmWfE" 11
-        ]
-      )
-    , ( "interacao-humano-computador"
-      , [ Lesson "UNIVESP" "Interface Humano-Computador: Fundamentos de IHC" "https://www.youtube.com/watch?v=cMdbD7PKCqc" 17
-        , Lesson "UNIVESP" "Interface Humano-Computador: Processos e modelos de design de sistemas interativos" "https://www.youtube.com/watch?v=Rzlx9WQ98c8" 24
-        , Lesson "DesCOMPlica, Oliba!" "As dez heurísticas de usabilidade de Jacob Nielsen" "https://www.youtube.com/watch?v=1gBV5PmiQz4" 16
-        , Lesson "DesignTeam" "Testes de usabilidade na prática: Como validar produtos com usuários reais" "https://www.youtube.com/watch?v=HFAmiNVFuj4" 13
-        , Lesson "Thiago Jabur" "Acessibilidade: Visão geral - WCAG - Chrome Lighthouse" "https://www.youtube.com/watch?v=JS13yObcBG8" 15
-        ]
-      )
-    , ( "computacao-grafica"
-      , [ Lesson "Professor Julio Lombaldo" "Matrizes na computação gráfica" "https://www.youtube.com/watch?v=birX8wltc8Y" 10
-        , Lesson "Aldo von Wangenheim" "Computação Gráfica: Transformações básicas em 2D e coordenadas homogêneas" "https://www.youtube.com/watch?v=HYRbRAc2eQI" 52
-        , Lesson "Professor Rafael Ivo" "A pipeline gráfica" "https://www.youtube.com/watch?v=x_6KiG8OocA" 10
-        , Lesson "Educação Branch" "Como funciona o ray tracing em jogos e filmes?" "https://www.youtube.com/watch?v=gGhDYWJUiYY" 29
-        , Lesson "Programação Dinâmica" "Implementando o algoritmo ray tracing do zero" "https://www.youtube.com/watch?v=LlNaI6upK94" 233
-        ]
-      )
-    , ( "jogos-digitais"
-      , [ Lesson "Pingüim Bipolar" "Criando primeiro jogo da sua vida! (usando Godot)" "https://www.youtube.com/watch?v=RO_DD1U1KWg" 31
-        , Lesson "CiaNCI Studio" "GDScript do básico ao avançado: Gameloop" "https://www.youtube.com/watch?v=0RPU8eTF4q4" 12
-        , Lesson "Marcos Game Dev" "Aprenda como usar o delta time para tornar seu jogo independente de frame rate" "https://www.youtube.com/watch?v=PKLyW3_yGUI" 21
-        , Lesson "HashLDash" "Algoritmo AABB para detecção de colisões" "https://www.youtube.com/watch?v=gkwpFS9zNBU" 15
-        , Lesson "Fábrica de Jogos" "Estruturando mecânicas de jogos no game design" "https://www.youtube.com/watch?v=V_2n4fOG8wg" 19
-        , Lesson "Fábrica de Jogos" "Técnicas de balanceamento de jogos no game design" "https://www.youtube.com/watch?v=hLzqN9J40yE" 16
-        ]
-      )
-    , ( "testes-e-refatoracao"
-      , [ Lesson "Attekita Dev" "Descomplicando testes unitários! (guia rápido para iniciantes na programação)" "https://www.youtube.com/watch?v=HcDJdKfm5nA" 13
-        , Lesson "Eduardo Mendes" "O mínimo que você deveria saber sobre testes unitários" "https://www.youtube.com/watch?v=pZvhZ-Lr-PE" 45
-        , Lesson "Full Cycle" "Testes unitários, integração e E2E: Você realmente sabe a diferença?" "https://www.youtube.com/watch?v=5HBS5M97wXo" 14
-        , Lesson "Código Fonte TV" "TDD (Test Driven Development): Dicionário do programador" "https://www.youtube.com/watch?v=bLdEypr2e-8" 8
-        , Lesson "Filipe Deschamps" "Refatoração de código com mestre Martin Fowler (dicas importantes)" "https://www.youtube.com/watch?v=H__7Kx8Z7hE" 17
-        ]
-      )
-    , ( "servicos-web"
-      , [ Lesson "Rocketseat" "O que é API? REST e RESTful?" "https://www.youtube.com/watch?v=ghTrp1x_1As" 34
-        , Lesson "Dev Aprender" "Como criar uma API com Python do zero" "https://www.youtube.com/watch?v=FBLAV1SbJFk" 22
-        , Lesson "Eduardo Mendes" "Curso de FastAPI: Fundamentos do desenvolvimento web" "https://www.youtube.com/watch?v=JFJErxis_ZM" 102
-        , Lesson "iLucianoDev" "Cookies, sessões e JWT: do cookie ao token opaco" "https://www.youtube.com/watch?v=3UQkw1JLS4w" 10
-        ]
-      )
-    , ( "engenharia-de-software"
-      , [ Lesson "UNIVESP" "Engenharia de Software: Introdução à engenharia de software" "https://www.youtube.com/watch?v=AJmCNoi9NTI" 20
-        , Lesson "Agilizando!" "Requisitos ágeis: Como escrever histórias de usuário incríveis!" "https://www.youtube.com/watch?v=yG6GUqrje1k" 7
-        , Lesson "Gustavo Caetano" "O que é engenharia de requisitos" "https://www.youtube.com/watch?v=i5WR9xFKg70" 10
-        , Lesson "Código Fonte TV" "Git Flow: Dicionário do programador" "https://www.youtube.com/watch?v=oweffeS8TRc" 9
-        , Lesson "Gustavo Caetano" "Como fazer um pull request: Git e GitHub" "https://www.youtube.com/watch?v=IMerCpaT_zM" 20
-        , Lesson "Mario Souto" "O que é CI e CD? Como usar GitHub Actions?" "https://www.youtube.com/watch?v=IKjcdYQvcDo" 20
-        ]
-      )
-    , ( "etica-e-privacidade"
-      , [ Lesson "Me Julga, Cíntia Brunelli" "Direito digital e LGPD (resumo): Lei Geral de Proteção de Dados Pessoais" "https://www.youtube.com/watch?v=So9Lhgbq2sk" 13
-        , Lesson "*desinformante" "O que é o Marco Civil da Internet?" "https://www.youtube.com/watch?v=L0mKvO27n_g" 5
-        , Lesson "Código Fonte TV" "Licenças de software: Dicionário do programador" "https://www.youtube.com/watch?v=fPfzp6ov2bQ" 14
-        , Lesson "TV Univap" "Racismo algorítmico: Do que se trata?" "https://www.youtube.com/watch?v=GqeaDEMp_PY" 24
-        , Lesson "UNIVESP" "Impactos da Computação na Sociedade: Ética e inteligência artificial" "https://www.youtube.com/watch?v=p4QwU2Y5JGE" 22
-        , Lesson "UNIVESP" "Impactos da Computação na Sociedade: A ética profissional em computação" "https://www.youtube.com/watch?v=gtO20bGQgbY" 21
-        ]
-      )
-    , ( "arquitetura-de-software"
-      , [ Lesson "Filipe Deschamps" "SOLID fica fácil com essas ilustrações" "https://www.youtube.com/watch?v=6SfrO3D4dHM" 20
-        , Lesson "Augusto Galego" "Arquitetura hexagonal: Explicação de um dev sr." "https://www.youtube.com/watch?v=LHhm1gzIzOE" 15
-        , Lesson "Renato Augusto" "Padrão de projeto Strategy: Tudo o que você precisa saber sobre esse design pattern" "https://www.youtube.com/watch?v=DzlXwgsc_AU" 22
-        , Lesson "Otávio Miranda" "Observer teoria: Padrões de projeto" "https://www.youtube.com/watch?v=iMV1aHaijhQ" 11
-        , Lesson "Augusto Galego" "Quando usar monolitos vs microserviços" "https://www.youtube.com/watch?v=ooJjxNsQnK4" 22
-        ]
-      )
-    , ( "nuvem-e-conteineres"
-      , [ Lesson "Slackjeff" "Configuração completa do servidor SSH" "https://www.youtube.com/watch?v=VX3phETfmZ8" 29
-        , Lesson "Diolinux" "O mínimo que você precisa saber sobre Docker!" "https://www.youtube.com/watch?v=ntbpIfS44Gw" 14
-        , Lesson "Fabio Akita" "Entendendo funcionamento de containers" "https://www.youtube.com/watch?v=85k8se4Zo70" 52
-        , Lesson "Código Fonte TV" "Kubernetes: Dicionário do programador" "https://www.youtube.com/watch?v=mVL0nOM3AGo" 9
-        , Lesson "O Back Dev" "Monitoramento e observabilidade (logs, métricas e traces)" "https://www.youtube.com/watch?v=qffRr6b908w" 19
-        ]
-      )
-    , ( "projeto-final"
-      , [ Lesson "Programação Dinâmica" "7 ideias para TCC (Trabalho de Conclusão de Curso) em computação" "https://www.youtube.com/watch?v=1nvDIeR8mr4" 19
-        , Lesson "Gabriel Valle" "O que é MVP (produto mínimo viável)? Exemplos práticos" "https://www.youtube.com/watch?v=i6nWH7STrb4" 6
-        , Lesson "Fernanda Kipper" "Como criar seus READMEs? Guia do README completo" "https://www.youtube.com/watch?v=k4Rsy8GbKE0" 26
-        , Lesson "TCC Prático" "Apresentação de TCC: Roteiro de apresentação de TCC" "https://www.youtube.com/watch?v=L3tZAUAu23I" 13
-        ]
-      )
-    , ( "modelagem-e-sql"
-      , [ Lesson "UNIVESP" "Banco de Dados: Modelo entidade-relacionamento (MER) - Parte I" "https://www.youtube.com/watch?v=IpFn-KsWPW0" 19
-        , Lesson "DesCOMPlica, Oliba!" "Normalização de dados em bancos de dados (1FN, 2FN, 3FN)" "https://www.youtube.com/watch?v=TOFZQ5wm1UI" 18
-        , Lesson "Curso em Vídeo" "Curso MySQL #11: SELECT (parte 1)" "https://www.youtube.com/watch?v=GaOlyL3Uv9M" 35
-        , Lesson "Cod3r Cursos" "Bancos relacionais! Conheça os JOINs do SQL" "https://www.youtube.com/watch?v=165r4qUvp8Q" 15
-        , Lesson "Programação Dinâmica" "Como usar GROUP BY, HAVING e CASE em consultas SQL na prática" "https://www.youtube.com/watch?v=VRPsBvN4hyY" 21
-        , Lesson "Curso em Vídeo" "Banco de Dados com Python: SQLite, consultas e SQL injection" "https://www.youtube.com/watch?v=lb1eN-D5v9Y" 36
-        ]
-      )
-    , ( "inteligencia-artificial"
-      , [ Lesson "Hemerson Pistori" "Busca em espaço de estados em inteligência artificial" "https://www.youtube.com/watch?v=nwvGg94ivac" 26
-        , Lesson "UNIVESP" "Inteligência Artificial: Busca informada - Heurísticas" "https://www.youtube.com/watch?v=Y9Rs90WBZb8" 24
-        , Lesson "Eduardo Beckemkamp" "Minimax e poda alfa-beta" "https://www.youtube.com/watch?v=ceU9sNFaSM8" 14
-        , Lesson "Prof. Faria" "Problema de satisfação de restrição (PSR)" "https://www.youtube.com/watch?v=hdMZxZkhV_s" 30
-        , Lesson "UFABC HAL" "Inteligência Artificial: Processo de decisão de Markov" "https://www.youtube.com/watch?v=GiPXPvk3OKc" 24
-        ]
-      )
-    , ( "recuperacao-de-informacao"
-      , [ Lesson "Marcos André Silveira Kutova" "Listas invertidas" "https://www.youtube.com/watch?v=dRQYShH-Nxw" 19
-        , Lesson "IA Expert Academy" "TF-IDF (Term Frequency - Inverse Document Frequency)" "https://www.youtube.com/watch?v=RVx_QYZPGaU" 9
-        , Lesson "Cursos Online de Computação da UFAM" "Recuperação de Informação: BM25" "https://www.youtube.com/watch?v=pRyuk8u2vT0" 22
-        , Lesson "DataStax Developers" "Embeddings e vector search para IA generativa: O que são, como gerar e usar" "https://www.youtube.com/watch?v=ygRurMXa5uw" 12
-        ]
-      )
-    , ( "paradigmas-de-programacao"
-      , [ Lesson "Bóson Treinamentos" "O que são paradigmas de programação" "https://www.youtube.com/watch?v=UubmwhIbHUY" 17
-        , Lesson "Augusto Galego" "Os paradigmas da programação explicados" "https://www.youtube.com/watch?v=7R6CIDND87Y" 24
-        , Lesson "UNIVESP" "Programação Orientada a Objetos: Herança e polimorfismo - Parte 1" "https://www.youtube.com/watch?v=cmxIBX44Uws" 18
-        , Lesson "Mauricio Eloy" "Programação funcional: map, filter e reduce" "https://www.youtube.com/watch?v=hdXsufVSB7o" 13
-        , Lesson "IA Expert Academy" "Introdução à linguagem Prolog: Parte 1" "https://www.youtube.com/watch?v=omLANiMqbuY" 22
-        ]
-      )
-    , ( "criptografia"
-      , [ Lesson "Professor Paiva" "Protocolo criptográfico Diffie-Hellman explicado" "https://www.youtube.com/watch?v=y4v8tdU7nmk" 11
-        , Lesson "Gean Marques" "Algoritmo RSA: Como funciona" "https://www.youtube.com/watch?v=yqo3Xa06tZc" 14
-        , Lesson "LSEC ICMC USP" "Criptografia de curvas elípticas (ECC)" "https://www.youtube.com/watch?v=AEVrpvaObdI" 21
+    , ( "estruturas-dados"
+      , [ Lesson "UNIVESP" "Aula 1 - Apresentação da disciplina" "https://www.youtube.com/watch?v=y0B-vQI6Tiw" 14
+        , Lesson "UNIVESP" "Aula 2 - Criação de uma primeira estrutura" "https://www.youtube.com/watch?v=x2DwllnUZDg" 21
+        , Lesson "UNIVESP" "Aula 3 - Lista linear sequencial" "https://www.youtube.com/watch?v=g_nbG7L5ou0" 20
+        , Lesson "UNIVESP" "Aula 4 - Lista linear sequencial (continuação)" "https://www.youtube.com/watch?v=iBoWPFDQC_I" 18
+        , Lesson "UNIVESP" "Aula 5 - Lista ligada (implementação estática)" "https://www.youtube.com/watch?v=bUAPkUGEPSE" 24
+        , Lesson "UNIVESP" "Aula 6 - Lista ligada (implementação dinâmica)" "https://www.youtube.com/watch?v=C6WOW0L1XO4" 22
+        , Lesson "UNIVESP" "Aula 7 - Lista ligada circular com nó cabeça" "https://www.youtube.com/watch?v=bxwIm3F6aaQ" 18
+        , Lesson "UNIVESP" "Aula 8 - Pilha - implementação estática" "https://www.youtube.com/watch?v=ruOzUIA4rbs" 14
+        , Lesson "UNIVESP" "Aula 9 - Pilha - implementação dinâmica" "https://www.youtube.com/watch?v=iphqkUNXxek" 18
+        , Lesson "UNIVESP" "Aula 10 - Deque" "https://www.youtube.com/watch?v=LawD4fYlEVo" 16
+        , Lesson "UNIVESP" "Aula 11 - Fila (implementação estática)" "https://www.youtube.com/watch?v=rIzGHX6ai70" 14
+        , Lesson "UNIVESP" "Aula 12 - Fila (implementação dinâmica)" "https://www.youtube.com/watch?v=tdRx2UeXBK4" 18
+        , Lesson "UNIVESP" "Aula 13 - Duas pilhas - implementação estática" "https://www.youtube.com/watch?v=YVvSYat-eqE" 17
+        , Lesson "UNIVESP" "Aula 14 - Matriz esparsa" "https://www.youtube.com/watch?v=C_ePgrEbLs0" 23
+        , Lesson "UNIVESP" "Aula 15 - Árvores - Conceitos básicos" "https://www.youtube.com/watch?v=eiMMtyRBYCE" 17
+        , Lesson "UNIVESP" "Aula 16 - Árvores binárias de pesquisa - Parte 1" "https://www.youtube.com/watch?v=7IKXYhqipK8" 18
+        , Lesson "UNIVESP" "Aula 17 - Árvores binárias de pesquisa - Parte 2" "https://www.youtube.com/watch?v=O4AqgoO42pc" 18
+        , Lesson "UNIVESP" "Aula 18 - Árvores binárias de pesquisa - Parte 3" "https://www.youtube.com/watch?v=3koM42vL6js" 18
+        , Lesson "UNIVESP" "Aula 19 - Árvores N-árias" "https://www.youtube.com/watch?v=cbOtqNKNZHw" 19
+        , Lesson "UNIVESP" "Aula 20 - Árvores N-árias: Tries" "https://www.youtube.com/watch?v=zNNKeMHIq14" 17
+        , Lesson "UNIVESP" "Aula 21 - Árvores AVL" "https://www.youtube.com/watch?v=YkF76cOgtMQ" 17
+        , Lesson "UNIVESP" "Aula 22 - Árvores AVL" "https://www.youtube.com/watch?v=2tXA9-0z4iI" 19
+        , Lesson "UNIVESP" "Aula 23 - Grafos - Conceitos básicos" "https://www.youtube.com/watch?v=MC0u4f334mI" 17
+        , Lesson "UNIVESP" "Aula 24 - Grafos - Representação" "https://www.youtube.com/watch?v=9m8wDGYWlXA" 18
+        , Lesson "UNIVESP" "Aula 25 - Grafos - Operações básicas" "https://www.youtube.com/watch?v=1bNHNG0s7ug" 16
+        , Lesson "UNIVESP" "Aula 26 - Grafos - Busca em profundidade" "https://www.youtube.com/watch?v=doH9o1sO-Cw" 18
+        , Lesson "UNIVESP" "Aula 27 - Grafos - Busca em largura" "https://www.youtube.com/watch?v=RNJxSV3BmcI" 19
+        , Lesson "UNIVESP" "Aula 28 - Grafos - Algoritmo de Dijkstra" "https://www.youtube.com/watch?v=ovkITlgyJ2s" 24
         ]
       )
     , ( "orientacao-a-objetos"
-      , [ Lesson "UNIVESP" "Programação Orientada a Objetos - Aula 01 - Introdução à orientação a objetos" "https://www.youtube.com/watch?v=yhEqroz32Nk" 23
-        , Lesson "UNIVESP" "Programação Orientada a Objetos - Classes e Objetos" "https://www.youtube.com/watch?v=GHLFEhdk7Ys" 16
-        , Lesson "Curso em Vídeo" "POO para Iniciantes: Guia Definitivo - Classes, Objetos, Atributos, etc - Curso Python POO: Aula 03" "https://www.youtube.com/watch?v=BQsv_BkoBCU" 26
-        , Lesson "UNIVESP" "Programação Orientada a Objetos - Herança e Polimorfismo - Parte 1" "https://www.youtube.com/watch?v=cmxIBX44Uws" 18
-        , Lesson "Fernando Magno Quintao Pereira" "Composição vs Herança - Interfaces" "https://www.youtube.com/watch?v=r1lGZiuys3Y" 10
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=IldU6EJ-CVk" 3
+        , Lesson "UNIVESP" "Paradigmas de Programação e Introdução ao Paradigma Orientado a Objetos" "https://www.youtube.com/watch?v=9czhqT7OyUs" 24
+        , Lesson "UNIVESP" "Java e Frameworks de Desenvolvimento" "https://www.youtube.com/watch?v=Cd7yxV_wqHs" 26
+        , Lesson "UNIVESP" "Classes e Objetos" "https://www.youtube.com/watch?v=GHLFEhdk7Ys" 16
+        , Lesson "UNIVESP" "Encapsulamento e Ocultação de Informação" "https://www.youtube.com/watch?v=fzdLzuD7RAg" 13
+        , Lesson "UNIVESP" "Herança e Polimorfismo - Parte 1" "https://www.youtube.com/watch?v=cmxIBX44Uws" 18
+        , Lesson "UNIVESP" "Herança e Polimorfismo - Parte 2" "https://www.youtube.com/watch?v=07SgD8JMHnY" 19
+        , Lesson "UNIVESP" "Interfaces e Classes Abstratas" "https://www.youtube.com/watch?v=bOZQ9q7WhaY" 23
+        , Lesson "UNIVESP" "Classes e Métodos Genéricos" "https://www.youtube.com/watch?v=ufJkkwdw1C4" 17
+        , Lesson "UNIVESP" "Coleções - Parte 1" "https://www.youtube.com/watch?v=vr581qxQ4SE" 22
+        , Lesson "UNIVESP" "Coleções - Parte 2" "https://www.youtube.com/watch?v=WIUq0-JRM8A" 23
+        , Lesson "UNIVESP" "Conjuntos" "https://www.youtube.com/watch?v=TZm-hxppNhM" 19
+        , Lesson "UNIVESP" "Mapas (Maps)" "https://www.youtube.com/watch?v=m-Vfco5-MXc" 24
+        , Lesson "UNIVESP" "Exceções - Parte 1" "https://www.youtube.com/watch?v=dicmUJ5A6NY" 14
+        , Lesson "UNIVESP" "Exceções - Parte 2" "https://www.youtube.com/watch?v=M4l_6bV_Wgw" 21
+        , Lesson "UNIVESP" "Streams, Serialização e Desserialização de Objetos - Parte 1" "https://www.youtube.com/watch?v=vtL2r-WrPd8" 24
+        , Lesson "UNIVESP" "Streams, Serialização e Desserialização de Objetos - Parte 2" "https://www.youtube.com/watch?v=1L8pBIFlxYs" 21
+        , Lesson "UNIVESP" "Threads em Java" "https://www.youtube.com/watch?v=EEkwS9NB8UE" 22
+        , Lesson "UNIVESP" "Programação Java para Redes de Computadores - Parte 1" "https://www.youtube.com/watch?v=56GZv0RA5hI" 19
+        , Lesson "UNIVESP" "Programação Java para Redes de Computadores - Parte 2" "https://www.youtube.com/watch?v=GTrpqriUxQI" 12
         ]
       )
-    , ( "logica-para-computacao"
-      , [ Lesson "Felippe Loureiro" "Proposições Lógicas - Aula 1" "https://www.youtube.com/watch?v=_yMyiFxJ10U" 17
-        , Lesson "Felippe Loureiro" "Entenda Tabela Verdade de uma vez por TODAS!" "https://www.youtube.com/watch?v=Ln2pvEPVTK0" 27
-        , Lesson "João Sarubbi" "Lógica dos Predicados - Parte 1 - Quantificadores - EP 20" "https://www.youtube.com/watch?v=StciiySWah4" 16
-        , Lesson "Computação - UFC Crateús" "Videoaula 5 - Sistemas Dedutivos - Dedução Natural" "https://www.youtube.com/watch?v=NeZvpg2ek4o" 27
-        , Lesson "Prof. Felipe Louza - Engenharia de Computação UFU" "[TCOMP] Aula 12.5 - NP-completude e o problema da satisfabilidade (SAT)" "https://www.youtube.com/watch?v=lG6dcDy66gM" 18
+    , ( "algebra-linear"
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=WsLmdMPU3Rc" 3
+        , Lesson "UNIVESP" "Aula 1 - Matrizes e Determinantes (Parte 1)" "https://www.youtube.com/watch?v=r1o7RryS8WM" 22
+        , Lesson "UNIVESP" "Aula 2 - Matrizes e Determinantes (Parte 2)" "https://www.youtube.com/watch?v=u4xKswRO4bQ" 21
+        , Lesson "UNIVESP" "Aula 3 - Equações" "https://www.youtube.com/watch?v=nPds6INVaEo" 8
+        , Lesson "UNIVESP" "Aula 4 - Sistemas de Equações Lineares" "https://www.youtube.com/watch?v=oGYDPxcNMmw" 25
+        , Lesson "UNIVESP" "Aula 5 - Vetores e espaço vetorial" "https://www.youtube.com/watch?v=FAJ5DFY6d0k" 20
+        , Lesson "UNIVESP" "Aula 6 - Base, mudança de base" "https://www.youtube.com/watch?v=lQT17sdopbA" 22
+        , Lesson "UNIVESP" "Aula 7 - Transformações Lineares" "https://www.youtube.com/watch?v=FcNZNzdOugY" 18
+        , Lesson "UNIVESP" "Aula 8 - Transformações lineares planas" "https://www.youtube.com/watch?v=NrzNe_AJeCs" 15
+        , Lesson "UNIVESP" "Aula 9 - Transformações lineares no espaço" "https://www.youtube.com/watch?v=FW7VQEubh3w" 17
+        , Lesson "UNIVESP" "Aula 10 - Resolução de exercícios e operadores lineares" "https://www.youtube.com/watch?v=wm4Vlu9LFCg" 19
+        , Lesson "UNIVESP" "Aula 11 - Autovalores e Autovetores" "https://www.youtube.com/watch?v=SazzwSJPd_g" 19
+        , Lesson "UNIVESP" "Aula 12 - Autovalores e Autovetores - Aplicações" "https://www.youtube.com/watch?v=h_cKoTIEgHg" 8
+        , Lesson "UNIVESP" "Aula 13 - Espaços vetoriais com produtos internos" "https://www.youtube.com/watch?v=0D-8NoSYPPk" 24
+        , Lesson "UNIVESP" "Aula 14 - Espaços vetoriais com produtos internos - aplicações" "https://www.youtube.com/watch?v=ngQp4Uh84Pk" 12
         ]
       )
-    , ( "teoria-dos-numeros"
-      , [ Lesson "UNIVESP" "Teoria dos Números - Aula 05 - Divisibilidade - Máximo Divisor Comum" "https://www.youtube.com/watch?v=dEq81ItGcKg" 13
-        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 10 - Números primos - Teorema Fundamental da Aritmética" "https://www.youtube.com/watch?v=krJI7EC9KqA" 59
-        , Lesson "UNIVESP" "Teoria dos Números - Aula 09 - Teorias das congruências, propriedades e aplicações" "https://www.youtube.com/watch?v=Xqwix_DePvA" 16
-        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 54 - Pequeno Teorema de Fermat" "https://www.youtube.com/watch?v=aXAMQ8ASEhI" 14
-        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 69 - Por que o método de criptografia RSA funciona - Legendado" "https://www.youtube.com/watch?v=MKK0mib7H2w" 15
+    , ( "arquitetura-de-computadores"
+      , [ Lesson "UNIVESP" "Aula 1 - Abstrações e tecnologias computacionais" "https://www.youtube.com/watch?v=HgA-oXOV7kI" 25
+        , Lesson "UNIVESP" "Aula 2 - Desempenho de Computadores" "https://www.youtube.com/watch?v=HJirZ2sHWgM" 21
+        , Lesson "UNIVESP" "Aula 3 - Barreira de potência e multicores" "https://www.youtube.com/watch?v=0FK13IR3P9M" 22
+        , Lesson "UNIVESP" "Aula 4 - Programa armazenado e organizações" "https://www.youtube.com/watch?v=Y8Rqq6f_Shs" 21
+        , Lesson "UNIVESP" "Aula 5 - Arquitetura do conjunto de instruções" "https://www.youtube.com/watch?v=i01yuM5KyNg" 23
+        , Lesson "UNIVESP" "Aula 6 - Conjunto de Instruções do MIPS" "https://www.youtube.com/watch?v=VYSy21RwNIc" 22
+        , Lesson "UNIVESP" "Aula 7 - Conjunto de Instruções do MIPS (Parte 2)" "https://www.youtube.com/watch?v=i_NeQ2hblX0" 23
+        , Lesson "UNIVESP" "Aula 8 - Tradução, compilação e desempenho" "https://www.youtube.com/watch?v=UnBiGE_8zaM" 25
+        , Lesson "UNIVESP" "Aula 9 - Processador: fluxo de dados" "https://www.youtube.com/watch?v=x2UsuPvRD5k" 24
+        , Lesson "UNIVESP" "Aula 10 - Organizações paralelas (pipeline) do processador" "https://www.youtube.com/watch?v=tiVY7TAIiSI" 26
+        , Lesson "UNIVESP" "Aula 11 - Hierarquia de Memória: definições e desempenho" "https://www.youtube.com/watch?v=w3V4_x15cbU" 25
+        , Lesson "UNIVESP" "Aula 12 - Memória Cache" "https://www.youtube.com/watch?v=7j7A88izk8E" 24
+        , Lesson "UNIVESP" "Aula 13 - Armazenamento" "https://www.youtube.com/watch?v=xwj1sOe_11w" 23
+        , Lesson "UNIVESP" "Aula 14 - Tópicos de entrada e saída" "https://www.youtube.com/watch?v=O2YILF5BfIE" 23
         ]
       )
-    , ( "calculo-varias-variaveis"
-      , [ Lesson "UNIVESP" "Cálculo II - Aula 01 - Apresentação da disciplina - Funções de várias variáveis" "https://www.youtube.com/watch?v=v90QbOma17I" 24
-        , Lesson "UNIVESP" "Cálculo II - Aula 03 - Derivadas parciais" "https://www.youtube.com/watch?v=BVLf9XjKC2U" 23
-        , Lesson "UNIVESP" "Cálculo II - Aula 04 - Regra da Cadeia" "https://www.youtube.com/watch?v=DOgVKMGQ_Jg" 23
-        , Lesson "UNIVESP" "Cálculo II - Aula 11 - Derivada direcional e gradiente" "https://www.youtube.com/watch?v=3ktGwOYFwQk" 21
-        , Lesson "Matemateca - Ester Velasquez" "Multiplicadores de Lagrange: Extremos com Restrição | Cálculo" "https://www.youtube.com/watch?v=wRsfMnbxH2A" 24
-        , Lesson "Canal USP" "Integrais Duplas: Introdução (Tópico 1, parte 1)" "https://www.youtube.com/watch?v=8mBTfk7s63s" 22
+    , ( "javascript-no-navegador"
+      , [ Lesson "Curso em Vídeo" "Aula 1 - O que o JavaScript é capaz de fazer?" "https://www.youtube.com/watch?v=Ptbk2af68e8" 29
+        , Lesson "Curso em Vídeo" "Aula 2 - JavaScript: como chegamos até aqui?" "https://www.youtube.com/watch?v=rUTKomc2gG8" 25
+        , Lesson "Curso em Vídeo" "Aula 3 - Dando os primeiros passos" "https://www.youtube.com/watch?v=FdePtO5JSd0" 33
+        , Lesson "Curso em Vídeo" "Aula 4 - Criando o seu primeiro script" "https://www.youtube.com/watch?v=OmmJBfcMJA8" 24
+        , Lesson "Curso em Vídeo" "Aula 5 - Variáveis e Tipos Primitivos" "https://www.youtube.com/watch?v=Vbabsye7mWo" 32
+        , Lesson "Curso em Vídeo" "Aula 6 - Tratamento de dados" "https://www.youtube.com/watch?v=OJgu_KCCUSY" 39
+        , Lesson "Curso em Vídeo" "Aula 7 - Operadores (Parte 1)" "https://www.youtube.com/watch?v=hZG9ODUdxHo" 26
+        , Lesson "Curso em Vídeo" "Aula 8 - Operadores (Parte 2)" "https://www.youtube.com/watch?v=BP63NhITvao" 24
+        , Lesson "Curso em Vídeo" "Aula 9 - Introdução ao DOM" "https://www.youtube.com/watch?v=WWZX8RWLxIk" 28
+        , Lesson "Curso em Vídeo" "Aula 10 - Eventos DOM" "https://www.youtube.com/watch?v=wWnBB-mZIvY" 29
+        , Lesson "Curso em Vídeo" "Aula 11 - Condições (Parte 1)" "https://www.youtube.com/watch?v=cOdG4eACN2A" 28
+        , Lesson "Curso em Vídeo" "Aula 12 - Condições (Parte 2)" "https://www.youtube.com/watch?v=EEStcIe8rAM" 29
+        , Lesson "Curso em Vídeo" "Aula 13 - Repetições (Parte 1)" "https://www.youtube.com/watch?v=5rZqYPKIwkY" 20
+        , Lesson "Curso em Vídeo" "Aula 14 - Repetições (Parte 2)" "https://www.youtube.com/watch?v=eX-lkN_Zahc" 20
+        , Lesson "Curso em Vídeo" "Aula 15 - Variáveis Compostas" "https://www.youtube.com/watch?v=XdkW62tkAgU" 33
+        , Lesson "Curso em Vídeo" "Aula 16 - Funções" "https://www.youtube.com/watch?v=mc3TKp2XzhI" 26
+        , Lesson "Curso em Vídeo" "Aula 17 - Próximos Passos" "https://www.youtube.com/watch?v=roP93FA-NgU" 21
         ]
       )
-    , ( "otimizacao"
-      , [ Lesson "UNIVESP" "Pesquisa Operacional I - Aula 1 - Introdução à Pesquisa Operacional (PO)" "https://www.youtube.com/watch?v=cq5DKvDEBzE" 13
-        , Lesson "UNIVESP" "Pesquisa Operacional I - Modelos de otimização Linear: Problema de planejamento da Produção" "https://www.youtube.com/watch?v=jG9SNO8aKjk" 21
-        , Lesson "UNIVESP" "Pesquisa Operacional I - Aula 7 - Algoritmo Simplex" "https://www.youtube.com/watch?v=qf1mAyDv61E" 19
-        , Lesson "UNIVESP" "Pesquisa Operacional II - Aula 01 - Programação Inteira" "https://www.youtube.com/watch?v=FKFdCXNWJis" 19
-        , Lesson "Pedro Munari" "Relaxação linear, arredondamento e introdução ao método branch-and-bound - Programação Inteira" "https://www.youtube.com/watch?v=SpaYPsKXbEA" 20
-        , Lesson "Pedro Munari" "Heurísticas: O que são? Heurísticas construtivas e de melhoria, Otimização, Pesquisa Operacional" "https://www.youtube.com/watch?v=cmlJnxPAuKw" 39
+    , ( "algoritmos"
+      , [ Lesson "UNIVESP" "Introdução ao Projeto e Análise de Algoritmos" "https://www.youtube.com/watch?v=1IdzuBjQojI" 24
+        , Lesson "UNIVESP" "Modelos computacionais" "https://www.youtube.com/watch?v=jf3UeWVb2AI" 20
+        , Lesson "UNIVESP" "Estudo da complexidade dos algoritmos (notação assintótica)" "https://www.youtube.com/watch?v=WXI3xX90k0U" 22
+        , Lesson "UNIVESP" "Indução matemática" "https://www.youtube.com/watch?v=_rf2e-UMyco" 21
+        , Lesson "UNIVESP" "Algoritmos de Ordenação" "https://www.youtube.com/watch?v=xG-yi7wzaCI" 20
+        , Lesson "UNIVESP" "Recorrência e relações de recorrência em algoritmos" "https://www.youtube.com/watch?v=CEg7Tl5Er30" 16
+        , Lesson "UNIVESP" "Divisão e Conquista" "https://www.youtube.com/watch?v=OCFyu4q1YOw" 20
+        , Lesson "UNIVESP" "Divisão e Conquista - Método da Substituição" "https://www.youtube.com/watch?v=-bsUqYj_fnU" 16
+        , Lesson "UNIVESP" "Divisão e Conquista - Método da árvore de recursão e Método Mestre" "https://www.youtube.com/watch?v=op_5UakucUo" 23
+        , Lesson "UNIVESP" "Grafos" "https://www.youtube.com/watch?v=wm_l4BMp2ko" 21
+        , Lesson "UNIVESP" "Busca em Largura em Grafos" "https://www.youtube.com/watch?v=u-ragWef0ng" 15
+        , Lesson "UNIVESP" "Busca em Profundidade em Grafos" "https://www.youtube.com/watch?v=_RGVxu-A8IE" 13
+        , Lesson "UNIVESP" "Introdução aos Algoritmos Gulosos" "https://www.youtube.com/watch?v=f59qUePBc7s" 15
+        , Lesson "UNIVESP" "Algoritmo de Dijkstra" "https://www.youtube.com/watch?v=bP0X4Akx3OE" 21
+        , Lesson "UNIVESP" "A codificação de Huffman" "https://www.youtube.com/watch?v=aXgRrGew3pI" 18
+        , Lesson "UNIVESP" "Introdução à Programação Dinâmica" "https://www.youtube.com/watch?v=G3pJMPqWeVw" 18
+        , Lesson "UNIVESP" "Programação dinâmica aplicada a problemas de otimização (Parte 1)" "https://www.youtube.com/watch?v=PXapliCklS4" 16
+        , Lesson "UNIVESP" "Programação dinâmica aplicada a problemas de otimização (Parte 2)" "https://www.youtube.com/watch?v=Fta5Wy8DB7k" 22
+        , Lesson "UNIVESP" "Redução" "https://www.youtube.com/watch?v=gKLgLgAfbEE" 17
+        , Lesson "UNIVESP" "Classes P e NP" "https://www.youtube.com/watch?v=7yAMl1ltKEs" 14
+        , Lesson "UNIVESP" "NP Completude" "https://www.youtube.com/watch?v=uSgUqx49r4c" 18
         ]
       )
-    , ( "algoritmos-em-grafos"
-      , [ Lesson "UNIVESP" "Estrutura de Dados - Aula 27 - Grafos - Busca em largura" "https://www.youtube.com/watch?v=RNJxSV3BmcI" 19
-        , Lesson "Luiz Alberto do Carmo Viana" "Algoritmos em Grafos - Buscas em Largura e Profundidade" "https://www.youtube.com/watch?v=5ifa_TgUVh0" 20
-        , Lesson "UNIVESP" "Estrutura de Dados - Aula 28 - Grafos - Algoritmo de Dijkstra" "https://www.youtube.com/watch?v=ovkITlgyJ2s" 24
-        , Lesson "Carla Quem Disse" "Problema da árvore geradora mínima" "https://www.youtube.com/watch?v=OUAf-RmK59g" 26
-        , Lesson "PROTIVA UNESP" "Árvore Geradora Mínima (MST) - Prim e Kruskal - LPC I 2021" "https://www.youtube.com/watch?v=I9cc2NTBs60" 34
-        , Lesson "João Sarubbi" "Problema de Fluxo Máximo - Parte 3 - Algoritmo Ford-Fulkerson" "https://www.youtube.com/watch?v=XjacgrrGZNQ" 10
+    , ( "probabilidade"
+      , [ Lesson "UNIVESP" "Aula 01 - Introdução à estatística" "https://www.youtube.com/watch?v=FDN6lXBj5Oo" 21
+        , Lesson "UNIVESP" "Aula 02 - Probabilidade. Conceitos fundamentais" "https://www.youtube.com/watch?v=yWJB3nMHRYE" 20
+        , Lesson "UNIVESP" "Aula 03 - Exercícios sobre probabilidade" "https://www.youtube.com/watch?v=qPUjLQStxzc" 22
+        , Lesson "UNIVESP" "Aula 04 - Contagem" "https://www.youtube.com/watch?v=U-x0-WCHFRo" 14
+        , Lesson "UNIVESP" "Aula 05 - Teoremas de probabilidade" "https://www.youtube.com/watch?v=Q6PQkFYiCRs" 11
+        , Lesson "UNIVESP" "Aula 06 - Exercícios sobre probabilidade" "https://www.youtube.com/watch?v=WEUzStGJIiQ" 19
+        , Lesson "UNIVESP" "Aula 07 - Variáveis aleatórias" "https://www.youtube.com/watch?v=K1MXYc_89D8" 25
+        , Lesson "UNIVESP" "Aula 08 - Exercícios sobre variáveis aleatórias" "https://www.youtube.com/watch?v=rsbhyTtwHfg" 18
+        , Lesson "UNIVESP" "Aula 09 - Distribuições de probabilidade" "https://www.youtube.com/watch?v=ZAIBVL4koGQ" 25
+        , Lesson "UNIVESP" "Aula 10 - Exercícios sobre distribuições de probabilidade" "https://www.youtube.com/watch?v=s28ss1X8W6Q" 23
+        , Lesson "UNIVESP" "Aula 11 - Amostragem - Conceitos Fundamentais" "https://www.youtube.com/watch?v=Vq1HiVbq7Sc" 28
+        , Lesson "UNIVESP" "Aula 12 - Exercícios amostragem" "https://www.youtube.com/watch?v=8ORL744-mog" 15
+        , Lesson "UNIVESP" "Aula 13 - Distribuição de frequência" "https://www.youtube.com/watch?v=JI7Qg6-vkKM" 26
+        , Lesson "UNIVESP" "Aula 14 - Exercícios - Distribuição de frequências" "https://www.youtube.com/watch?v=Ol6NpWnsU-c" 22
+        , Lesson "UNIVESP" "Aula 15 - Medidas de posição e dispersão" "https://www.youtube.com/watch?v=UYxzHu6UHA8" 29
+        , Lesson "UNIVESP" "Aula 16 - Exercícios medidas de posição e dispersão" "https://www.youtube.com/watch?v=0YG-J_7c13w" 31
+        , Lesson "UNIVESP" "Aula 18 - Exercícios sobre intervalo de confiança para média" "https://www.youtube.com/watch?v=cDriIcDVeL4" 18
+        , Lesson "UNIVESP" "Aula 19 - Intervalo de confiança para proporção e média com variância desconhecida" "https://www.youtube.com/watch?v=aCu4Ibc5dWU" 21
+        , Lesson "UNIVESP" "Aula 20 - Exercícios sobre intervalo de confiança para proporção e média com variância desconhecida" "https://www.youtube.com/watch?v=RgurwuK_UZY" 20
+        , Lesson "UNIVESP" "Aula 21 - Teste de Hipóteses para Média" "https://www.youtube.com/watch?v=9zMREPL93WA" 22
+        , Lesson "UNIVESP" "Aula 22 - Exercícios sobre Teste de Hipóteses para Média" "https://www.youtube.com/watch?v=XFlQjItLTZs" 16
+        , Lesson "UNIVESP" "Aula 23 - Teste de Hipóteses para Proporção" "https://www.youtube.com/watch?v=1N4-Su2XDgU" 17
+        , Lesson "UNIVESP" "Aula 24 - Teste de Hipóteses para Média com Variância Desconhecida" "https://www.youtube.com/watch?v=T9EMGDIBX8E" 17
+        , Lesson "UNIVESP" "Aula 25 - Correlação e Regressão" "https://www.youtube.com/watch?v=v6kI-9s2Qhk" 25
+        , Lesson "UNIVESP" "Aula 26 - Exercícios sobre Correlação" "https://www.youtube.com/watch?v=sKchGCUYJ5A" 20
+        , Lesson "UNIVESP" "Aula 27 - Correlação e Regressão" "https://www.youtube.com/watch?v=5WTiDaJg62k" 23
+        , Lesson "UNIVESP" "Aula 28 - Exercícios sobre Regressão" "https://www.youtube.com/watch?v=15nIzjMjjEQ" 17
         ]
       )
-    , ( "desempenho"
-      , [ Lesson "Augusto Galego" "Otimização Prematura É Ruim Mas é Bom" "https://www.youtube.com/watch?v=HtVfT4_7rME" 15
-        , Lesson "pythonbrazil" "Profiling de aplicações Python" "https://www.youtube.com/watch?v=JZSY64PMybI" 30
-        , Lesson "GOTO Conferences" "Visualizing Performance - The Developers’ Guide to Flame Graphs • Brendan Gregg • YOW! 2022 (em inglês)" "https://www.youtube.com/watch?v=VMpTU15rIZY" 50
-        , Lesson "UNIVESP" "Organização de Computadores - Aula 12 - Memória Cache" "https://www.youtube.com/watch?v=7j7A88izk8E" 24
-        , Lesson "Fabio Akita" "Tornando sua App Web Mais Rápida! | 4 Técnicas de Otimização" "https://www.youtube.com/watch?v=KyqFXVVgvIs" 49
+    , ( "programar-em-c"
+      , [ Lesson "Programação Descomplicada (André Backes)" "Aula 01 - Esqueleto de um programa em C" "https://www.youtube.com/watch?v=GiCt0Cwcp-U" 3
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 02 - Declaração de Variáveis" "https://www.youtube.com/watch?v=q51cHsgRHU4" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 03 - Comando printf" "https://www.youtube.com/watch?v=07YPObbEpU8" 3
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 04 - Comando scanf" "https://www.youtube.com/watch?v=yQx8sD6vK6M" 4
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 25 - Array / Vetor" "https://www.youtube.com/watch?v=CtM7o2rsTic" 9
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 26 - Array / Matriz" "https://www.youtube.com/watch?v=3TP0e-bfdfw" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 31 - Strings: conceitos básicos" "https://www.youtube.com/watch?v=5mJZh_ikDaQ" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 32 - Strings: biblioteca string.h" "https://www.youtube.com/watch?v=MEkrf1O_CIU" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 35 - Introdução as Estruturas (struct)" "https://www.youtube.com/watch?v=MatsUCe5uZw" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 36 - Trabalhando com estruturas (struct)" "https://www.youtube.com/watch?v=CAnQ6i8OwJA" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 37 - Arrays de struct" "https://www.youtube.com/watch?v=tbvo4QFyzqQ" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 38 - Aninhamento de struct" "https://www.youtube.com/watch?v=34_5n_NkDYU" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 41 - Enum" "https://www.youtube.com/watch?v=53onugS0M0A" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 42 - Comando Typedef" "https://www.youtube.com/watch?v=JmarMwaT_KQ" 4
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 43 - Função: Visão Geral" "https://www.youtube.com/watch?v=OrF2ydZIELk" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 44 - Parâmetros da função" "https://www.youtube.com/watch?v=5BBD_IfFUtk" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 46 - Retorno de uma Função" "https://www.youtube.com/watch?v=E3zGQKc0BX4" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 47 - Função: Passagem por Valor" "https://www.youtube.com/watch?v=4Astcs8IW3s" 4
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 48 - Função: Passagem por Referência" "https://www.youtube.com/watch?v=E-r4WkkwbVI" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 49 - Função: Array como parâmetro" "https://www.youtube.com/watch?v=SAhR1h3LpDY" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 50 - Função: struct como parâmetro" "https://www.youtube.com/watch?v=QuSHZ2IOYB4" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 55 - Ponteiros: Conceitos" "https://www.youtube.com/watch?v=SJzd9x2S2yg" 9
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 56 - Ponteiros: Operações" "https://www.youtube.com/watch?v=cg1mnWupbTE" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 57 - Ponteiro Genérico" "https://www.youtube.com/watch?v=bqw-GebrvEU" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 58 - Ponteiros e Arrays" "https://www.youtube.com/watch?v=w_BBUJWS-50" 10
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 59 - Ponteiro para Ponteiro" "https://www.youtube.com/watch?v=2-GllOuAYFE" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 60 - Alocação Dinâmica: Introdução" "https://www.youtube.com/watch?v=ErOmueylikM" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 61 - Alocação Dinâmica: sizeof()" "https://www.youtube.com/watch?v=p2ihD9uDZs4" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 62 - Alocação Dinâmica: malloc()" "https://www.youtube.com/watch?v=iU9CL5d-P5U" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 63 - Alocação Dinâmica: calloc()" "https://www.youtube.com/watch?v=34uZMXVQd08" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 64 - Alocação Dinâmica: Realloc" "https://www.youtube.com/watch?v=vEMTGkANXM4" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 65 - Alocação Dinâmica: Alocação de Matrizes" "https://www.youtube.com/watch?v=W4vbwEJn11U" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 66 - Arquivos: Introdução" "https://www.youtube.com/watch?v=LNu-0bzxpos" 4
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 67 - Arquivos: Arquivos texto e binário" "https://www.youtube.com/watch?v=ueg-IE8cZH4" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 68 - Arquivos: Abrir e Fechar" "https://www.youtube.com/watch?v=uYymG_oUPeY" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 69 - Arquivos: fputc()" "https://www.youtube.com/watch?v=X6BcBhRCR8M" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 70 - Arquivos: fgetc()" "https://www.youtube.com/watch?v=FwW2T3jGvdg" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 73 - Arquivos: fputs()" "https://www.youtube.com/watch?v=ODjgyg6WbPk" 5
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 74 - Arquivos: fgets()" "https://www.youtube.com/watch?v=GDVPYnD-T_w" 6
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 75 - Arquivos: fwrite()" "https://www.youtube.com/watch?v=rBnZTxbWqZQ" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 76 - Arquivos: fread()" "https://www.youtube.com/watch?v=ZxuacsaCdaI" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 79 - Arquivos: fseek() e rewind()" "https://www.youtube.com/watch?v=cdXGEy-6jMU" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 80 - Parâmetros da função main()" "https://www.youtube.com/watch?v=QsDFm8mtyJg" 7
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 94 - Ponteiro para função" "https://www.youtube.com/watch?v=naNqY-3Tha4" 8
+        , Lesson "Programação Descomplicada (André Backes)" "Aula 100 - Manipulação de memória - Parte 1" "https://www.youtube.com/watch?v=TQYYLTCoOTY" 10
         ]
       )
-    , ( "seguranca-web"
-      , [ Lesson "HackStation" "OWASP TOP 10: As Falhas MAIS CRÍTICAS em Aplicações Web" "https://www.youtube.com/watch?v=n8nI_IsH7rM" 14
-        , Lesson "Código Fonte TV" "SQL Injection (Do Ataque a Prevenção) // Dicionário do Programador" "https://www.youtube.com/watch?v=jN8QGOxdhvM" 16
-        , Lesson "Código Fonte TV" "XSS Attack (Como Funciona e Como Prevenir Ataques) // Dicionário do Programador" "https://www.youtube.com/watch?v=2LYPyUk-L0k" 9
-        , Lesson "GRIS - UFRJ" "PENSEC - Vulnerabilidades Web - CSRF" "https://www.youtube.com/watch?v=H5mU_TX7THQ" 7
-        , Lesson "Bits Conceituais" "Cookies, JWT e Sessões Server-Side: Como o gerenciamento de sessão funciona" "https://www.youtube.com/watch?v=dJ_ve06Y3ow" 5
-        , Lesson "GRIS - UFRJ" "PENSEC - Vulnerabilidades Web - IDOR" "https://www.youtube.com/watch?v=WfFr0vbDUys" 14
+    , ( "modelagem-e-sql"
+      , [ Lesson "UNIVESP" "Aula 01 - Visão geral sobre banco de dados e motivação" "https://www.youtube.com/watch?v=pmAxIs5U1KI" 23
+        , Lesson "UNIVESP" "Aula 02 - Modelo Entidade-Relacionamento (MER) - Parte I" "https://www.youtube.com/watch?v=oPlXecD-gZM" 19
+        , Lesson "UNIVESP" "Aula 03 - Modelo Entidade-Relacionamento (MER) - Parte II" "https://www.youtube.com/watch?v=KFIATc9nTrQ" 24
+        , Lesson "UNIVESP" "Aula 04 - Modelo Entidade - Relacionamento estendido" "https://www.youtube.com/watch?v=39058AQgBuA" 17
+        , Lesson "UNIVESP" "Aula 05 - Modelo Relacional (R) - características, formalização e restrições" "https://www.youtube.com/watch?v=yLuJbXcAvoc" 26
+        , Lesson "UNIVESP" "Aula 06 - Mapeamento MER para Relacional - Parte I: entidades, atributos, chaves" "https://www.youtube.com/watch?v=cQP-k9farRk" 19
+        , Lesson "UNIVESP" "Aula 07 - Mapeamento MER para Relacional - Parte II: relacionamentos, cardinalidades" "https://www.youtube.com/watch?v=HXNQEfG4-mA" 15
+        , Lesson "UNIVESP" "Aula 08 - Mapeamento MER para Relacional - Parte III" "https://www.youtube.com/watch?v=JKOGucl3KF0" 23
+        , Lesson "UNIVESP" "Aula 09 - Ferramentas CASE para modelagem de banco de dados" "https://www.youtube.com/watch?v=sau3lHggfwE" 24
+        , Lesson "UNIVESP" "Aula 10 - Linguagem de consulta - Álgebra Relacional - Parte I" "https://www.youtube.com/watch?v=jhD9WYNWorA" 31
+        , Lesson "UNIVESP" "Aula 11 - Linguagem de consulta - Álgebra Relacional - Parte II" "https://www.youtube.com/watch?v=mjjjwrh6_6Q" 21
+        , Lesson "UNIVESP" "Aula 12 - Linguagem de consulta - Cálculo Relacional" "https://www.youtube.com/watch?v=doJ1dI00Xbg" 28
+        , Lesson "UNIVESP" "Aula 13 - Linguagem de consulta - SQL Parte I" "https://www.youtube.com/watch?v=-HSyOYvksVw" 20
+        , Lesson "UNIVESP" "Aula 14 - Linguagem de consulta - SQL Parte II" "https://www.youtube.com/watch?v=XnS8XCXPkuk" 24
+        , Lesson "UNIVESP" "Aula 15 - Linguagem de consulta - SQL Parte III" "https://www.youtube.com/watch?v=oFti3s_Lc_o" 19
+        , Lesson "UNIVESP" "Aula 16 - Linguagem de consulta - SQL Parte IV" "https://www.youtube.com/watch?v=qxoBxi7LpXk" 25
+        , Lesson "UNIVESP" "Aula 17 - Diretrizes informais para um bom projeto de banco de dados" "https://www.youtube.com/watch?v=1Pcgwf5q9d4" 25
+        , Lesson "UNIVESP" "Aula 18 - Dependências Funcionais" "https://www.youtube.com/watch?v=KuakqxxghF8" 26
+        , Lesson "UNIVESP" "Aula 19 - Formas Normais - Parte I" "https://www.youtube.com/watch?v=Bt4UzD6yjF4" 23
+        , Lesson "UNIVESP" "Aula 20 - Formas Normais - Parte II" "https://www.youtube.com/watch?v=pIvuT6YMtDI" 23
+        , Lesson "UNIVESP" "Aula 21 - Aspectos de Segurança para Bancos de Dados" "https://www.youtube.com/watch?v=tvEpRQinYk4" 23
+        , Lesson "UNIVESP" "Aula 22 - Noções sobre Processamento de Consultas" "https://www.youtube.com/watch?v=pKlSEKNhYfc" 26
+        , Lesson "UNIVESP" "Aula 23 - Arquiteturas de Bancos de Dados" "https://www.youtube.com/watch?v=FgxWsxXXYD8" 30
+        , Lesson "UNIVESP" "Aula 24 - Transações" "https://www.youtube.com/watch?v=3FgsyHRG4SQ" 27
+        , Lesson "UNIVESP" "Aula 25 - Controle de concorrência - Parte I" "https://www.youtube.com/watch?v=zhL3pp4NdDY" 23
+        , Lesson "UNIVESP" "Aula 26 - Controle de concorrência - Parte II" "https://www.youtube.com/watch?v=5IlGUIvRu3k" 24
+        , Lesson "UNIVESP" "Aula 27 - Recuperação de falhas - Parte I" "https://www.youtube.com/watch?v=YgaOjbVeza0" 23
+        , Lesson "UNIVESP" "Aula 28 - Recuperação de falhas - Parte II" "https://www.youtube.com/watch?v=r0wbNxHhAW8" 28
         ]
       )
-    , ( "hacking-etico"
-      , [ Lesson "Mente Binária" "Por que jogar CTF?" "https://www.youtube.com/watch?v=lx7qJWwrBKo" 19
-        , Lesson "HackerSploit" "OverTheWire Bandit Walkthrough - Level 0 - 6 (em inglês)" "https://www.youtube.com/watch?v=ff2Au8BIy_A" 11
-        , Lesson "Mente Binária" "Curso de Engenharia Reversa Online - Aula 0 - Como funciona a Engenharia Reversa" "https://www.youtube.com/watch?v=IkUfXfnnKH4" 35
-        , Lesson "Mente Binária" "Curso de Engenharia Reversa Online - Aula 3 - Arquivos binários" "https://www.youtube.com/watch?v=b-oFTSZo-jY" 31
-        , Lesson "Mente Binária" "Curso de Exploração de Binários - Aula 02 - Simples Buffer Overflow" "https://www.youtube.com/watch?v=0kS-EpPOX7c" 29
+    , ( "engenharia-de-software"
+      , [ Lesson "UNIVESP" "Aula 01 - Modelos de processo de software e atividades de software" "https://www.youtube.com/watch?v=kO1PSkzTsYc" 23
+        , Lesson "UNIVESP" "Aula 02 - Processo unificado" "https://www.youtube.com/watch?v=o-09AFlJZTo" 20
+        , Lesson "UNIVESP" "Aula 03 - Métodos ágeis, desenvolvimento ágil e dirigido a planos" "https://www.youtube.com/watch?v=3vwne84TMgI" 25
+        , Lesson "UNIVESP" "Aula 04 - Programação extrema e escalamento de métodos ágeis" "https://www.youtube.com/watch?v=hF50lDTLYpo" 22
+        , Lesson "UNIVESP" "Aula 05 - Tipos de requisitos" "https://www.youtube.com/watch?v=Pn93e2fgIro" 18
+        , Lesson "UNIVESP" "Aula 06 - Processo de engenharia de requisitos" "https://www.youtube.com/watch?v=KT8HIqryUV8" 15
+        , Lesson "UNIVESP" "Aula 07 - Elicitação e análise de requisitos" "https://www.youtube.com/watch?v=ME0LrcqbeO0" 20
+        , Lesson "UNIVESP" "Aula 08 - Validação e gerenciamento de requisitos" "https://www.youtube.com/watch?v=WOyF1_dEiTA" 20
+        , Lesson "UNIVESP" "Aula 09 - Modelos de contexto e modelos de interação" "https://www.youtube.com/watch?v=KFTkzZ0Vfw0" 22
+        , Lesson "UNIVESP" "Aula 10 - Modelos estruturais" "https://www.youtube.com/watch?v=0uhwR0ieLaM" 17
+        , Lesson "UNIVESP" "Aula 11 - Modelos comportamentais e Engenharia dirigida a modelos" "https://www.youtube.com/watch?v=i6iCstibmtI" 24
+        , Lesson "UNIVESP" "Aula 12 - Projeto de software e Padrões de projeto" "https://www.youtube.com/watch?v=Zywc5kZyscg" 23
+        , Lesson "UNIVESP" "Aula 13 - Projeto de arquitetura de software (parte 1)" "https://www.youtube.com/watch?v=2R4l995J2Jw" 20
+        , Lesson "UNIVESP" "Aula 14 - Projeto de arquitetura de software (parte 2)" "https://www.youtube.com/watch?v=PwRvSNgbibU" 21
+        , Lesson "UNIVESP" "Aula 15 - Arquitetura orientada a serviços" "https://www.youtube.com/watch?v=jjv3Cati4NY" 22
+        , Lesson "UNIVESP" "Aula 16 - Gerenciamento de configurações (Parte 1)" "https://www.youtube.com/watch?v=eNYNv156YlY" 19
+        , Lesson "UNIVESP" "Aula 17 - Gerenciamento de configurações (Parte 2)" "https://www.youtube.com/watch?v=Rflg8-dBd_c" 22
+        , Lesson "UNIVESP" "Aula 18 - Visão geral de teste de software" "https://www.youtube.com/watch?v=rYBiuN02hls" 20
+        , Lesson "UNIVESP" "Aula 19 - Caracterização de teste de software" "https://www.youtube.com/watch?v=KzVyzmpRBBM" 23
+        , Lesson "UNIVESP" "Aula 20 - Níveis de teste e Desenvolvimento dirigido a testes" "https://www.youtube.com/watch?v=3NjdV_-UTWo" 15
+        , Lesson "UNIVESP" "Aula 21 - Visão geral de reúso de software" "https://www.youtube.com/watch?v=vSXV5egMeU8" 18
+        , Lesson "UNIVESP" "Aula 22 - Linha de produto de software, COTS" "https://www.youtube.com/watch?v=hv0IHmQ1CzU" 17
+        , Lesson "UNIVESP" "Aula 23 - Desenvolvimento baseado em componentes" "https://www.youtube.com/watch?v=_lBEYvZMJfI" 20
         ]
       )
-    , ( "engenharia-de-dados"
-      , [ Lesson "Matheus Gentil" "O que é um pipeline de dados? (ETL e ELT) | engenharia de dados" "https://www.youtube.com/watch?v=wyFOVkQaHtI" 13
-        , Lesson "Código Fonte TV" "Data Warehouse / Data Lake / Data Lakehouse // Dicionário do Programador" "https://www.youtube.com/watch?v=V07Pk4de-5M" 15
-        , Lesson "Victor Bertoldo" "Aprenda Modelagem dimensional em MENOS de 15 MINUTOS!!!" "https://www.youtube.com/watch?v=Osgqqt-VOV0" 17
-        , Lesson "Codifike" "Aprenda Airflow RÁPIDO para Engenharia de Dados" "https://www.youtube.com/watch?v=4DGRqMoyrPk" 26
-        , Lesson "Código Fonte TV" "Apache Spark (Data Analytics poderoso) // Dicionário do Programador" "https://www.youtube.com/watch?v=4TE6AGQ0IzI" 11
-        , Lesson "Código Fonte TV" "Kafka (Plataforma de Mensageria e Streaming) // Dicionário do Programador" "https://www.youtube.com/watch?v=qOqXz5Qv_-8" 11
+    , ( "sistemas-operacionais"
+      , [ Lesson "UNIVESP" "Aula 01 - Conceito de SO e Histórico" "https://www.youtube.com/watch?v=CCHZ_06DoEA" 25
+        , Lesson "UNIVESP" "Aula 02 - Tipos e Estruturas de SO" "https://www.youtube.com/watch?v=_J4CVHgXQ1c" 26
+        , Lesson "UNIVESP" "Aula 03 - Chamada de Sistema e Interrupção" "https://www.youtube.com/watch?v=IE9EVxy8Ups" 23
+        , Lesson "UNIVESP" "Aula 04 - Processos" "https://www.youtube.com/watch?v=Yb0rViAwVQ0" 24
+        , Lesson "UNIVESP" "Aula 05 - Processos e Escalonamento" "https://www.youtube.com/watch?v=mVz3s_03GkA" 23
+        , Lesson "UNIVESP" "Aula 06 - Escalonamento de Processo" "https://www.youtube.com/watch?v=MWbPgxOCrFk" 26
+        , Lesson "UNIVESP" "Aula 07 - Threads" "https://www.youtube.com/watch?v=Tbwu55Iov5s" 24
+        , Lesson "UNIVESP" "Aula 08 - Comunicação entre Processos" "https://www.youtube.com/watch?v=uPMaNFlBXzI" 22
+        , Lesson "UNIVESP" "Aula 09 - Soluções de Espera Ocupada" "https://www.youtube.com/watch?v=6wFCoa7x9BY" 22
+        , Lesson "UNIVESP" "Aula 10 - Soluções de Dormir e Acordar" "https://www.youtube.com/watch?v=LZM-9A8jWeg" 24
+        , Lesson "UNIVESP" "Aula 11 - Semáforos e Monitores" "https://www.youtube.com/watch?v=JaXr15a5cPA" 26
+        , Lesson "UNIVESP" "Aula 12 - Passagem de Mensagem" "https://www.youtube.com/watch?v=zhBJEtT9SCE" 27
+        , Lesson "UNIVESP" "Aula 13 - Problemas com Comunicação de Processos" "https://www.youtube.com/watch?v=Bh3erX2Lfzk" 24
+        , Lesson "UNIVESP" "Aula 14 - Deadlocks (Introdução)" "https://www.youtube.com/watch?v=V8969_UJA8U" 21
+        , Lesson "UNIVESP" "Aula 15 - Tratamento de Deadlocks I" "https://www.youtube.com/watch?v=o9wbX9vAlfA" 23
+        , Lesson "UNIVESP" "Aula 16 - Tratamento de Deadlocks II" "https://www.youtube.com/watch?v=nsAVa0cMgAc" 25
+        , Lesson "UNIVESP" "Aula 17 - Introdução ao Gerenciamento de Memória" "https://www.youtube.com/watch?v=Q8ZqjEafmNc" 26
+        , Lesson "UNIVESP" "Aula 18 - Técnicas de Memória Virtual" "https://www.youtube.com/watch?v=QjieJPckuDI" 25
+        , Lesson "UNIVESP" "Aula 19 - Paginação" "https://www.youtube.com/watch?v=4EaBN98dk40" 22
+        , Lesson "UNIVESP" "Aula 20 - Algoritmos de Substituição de Páginas" "https://www.youtube.com/watch?v=j6RMVMUxYmc" 19
+        , Lesson "UNIVESP" "Aula 21 - Introdução à E/S" "https://www.youtube.com/watch?v=E0HHKJPIwmg" 27
+        , Lesson "UNIVESP" "Aula 22 - Técnicas de E/S I" "https://www.youtube.com/watch?v=z-LNdajnk3E" 26
+        , Lesson "UNIVESP" "Aula 23 - Técnicas de E/S II" "https://www.youtube.com/watch?v=emkHtHpz6HQ" 26
+        , Lesson "UNIVESP" "Aula 24 - Hardware do disco e clocks" "https://www.youtube.com/watch?v=jq-1WHsvd6I" 28
+        , Lesson "UNIVESP" "Aula 25 - Introdução ao sistema de arquivos" "https://www.youtube.com/watch?v=PKox6AlVTT8" 23
+        , Lesson "UNIVESP" "Aula 26 - Arquivos e diretórios" "https://www.youtube.com/watch?v=iO_zTC2f0kA" 24
+        , Lesson "UNIVESP" "Aula 27 - Implementação do sistema de arquivos I" "https://www.youtube.com/watch?v=Jz7pt74tVuQ" 25
+        , Lesson "UNIVESP" "Aula 28 - Implementação do sistema de arquivos II" "https://www.youtube.com/watch?v=pXuk4Lot-TE" 26
         ]
       )
-    , ( "visualizacao-de-dados"
-      , [ Lesson "UNIVESP" "Visualização Computacional - Introdução à Visualização Computacional" "https://www.youtube.com/watch?v=4g2rBbexgpU" 21
-        , Lesson "UNIVESP" "Visualização Computacional - Padrões cognitivos para apresentação dos dados" "https://www.youtube.com/watch?v=rLVyiLUOMGY" 23
-        , Lesson "ProjetoSigma" "Estatística 11 - Como mentir com gráficos!" "https://www.youtube.com/watch?v=gdVimBJswak" 19
-        , Lesson "Base dos Dados" "Aula Aberta: Storytelling com dados | Aprenda a Transformar Dados em Narrativas Visuais" "https://www.youtube.com/watch?v=1pp6Ycpuuyg" 45
-        , Lesson "Asimov Dados" "Te ensino TUDO sobre criar gráficos com Python e Matplotlib" "https://www.youtube.com/watch?v=unEdvkCjL8U" 27
-        , Lesson "Bóson Treinamentos" "Introdução ao Chart.js: Como Criar Gráficos para Web com HTML e JavaScript" "https://www.youtube.com/watch?v=chWW55Y85Rs" 25
+    , ( "redes"
+      , [ Lesson "UNIVESP" "Aula 01 - Introdução às Redes de Computadores" "https://www.youtube.com/watch?v=1csTmCZj-io" 26
+        , Lesson "UNIVESP" "Aula 02 - Protocolos e Camadas" "https://www.youtube.com/watch?v=6-RzPthCSns" 27
+        , Lesson "UNIVESP" "Aula 03 - Camada da Aplicação" "https://www.youtube.com/watch?v=dngOrvAD0gY" 27
+        , Lesson "UNIVESP" "Aula 04 - Protocolos da Camada de Aplicação" "https://www.youtube.com/watch?v=0x4nEYyFjV8" 26
+        , Lesson "UNIVESP" "Aula 05 - Camada de Transporte" "https://www.youtube.com/watch?v=yMyKt68c_1E" 23
+        , Lesson "UNIVESP" "Aula 06 - Protocolo confiável e não confiável: TCP e o UDP" "https://www.youtube.com/watch?v=3MvynTbLPIw" 24
+        , Lesson "UNIVESP" "Aula 07 - Controle de Fluxo no TCP" "https://www.youtube.com/watch?v=SMLSB28RJ1c" 22
+        , Lesson "UNIVESP" "Aula 08 - Controle de Congestionamento no TCP" "https://www.youtube.com/watch?v=O7npnZXvTKw" 23
+        , Lesson "UNIVESP" "Aula 09 - Camada de Rede: Princípios" "https://www.youtube.com/watch?v=GuIxQmw75a4" 30
+        , Lesson "UNIVESP" "Aula 10 - Camada de Rede na Internet" "https://www.youtube.com/watch?v=yKxGZoYMxAo" 27
+        , Lesson "UNIVESP" "Aula 11 - Protocolos de Roteamento" "https://www.youtube.com/watch?v=hZF0Xco3144" 24
+        , Lesson "UNIVESP" "Aula 12 - Protocolos de Roteamento na Internet" "https://www.youtube.com/watch?v=Bb9U_e1Al7A" 27
+        , Lesson "UNIVESP" "Aula 13 - Camada de Enlace" "https://www.youtube.com/watch?v=zp9mQbGvndw" 20
+        , Lesson "UNIVESP" "Aula 14 - Camada de Enlace na Internet" "https://www.youtube.com/watch?v=l93e4P4d9mk" 29
         ]
       )
-    , ( "visao-computacional"
-      , [ Lesson "Programação Dinâmica" "O QUE É uma IMAGEM? | Processamento de Imagens #1" "https://www.youtube.com/watch?v=T9V_axU6jU8" 15
-        , Lesson "UNIVESP" "Visão Computacional - Fundamentos de Imagens Digitais" "https://www.youtube.com/watch?v=xumhbN3bOb8" 22
-        , Lesson "UNIVESP" "Visão Computacional - Filtragem espacial" "https://www.youtube.com/watch?v=YVAM_xzVknA" 18
-        , Lesson "UNIVESP" "Visão Computacional - Redes Neurais Convolucionais" "https://www.youtube.com/watch?v=jYmwMKAXrB8" 21
-        , Lesson "UNIVESP" "Visão Computacional - Segmentação de Imagens" "https://www.youtube.com/watch?v=eOrBkDDWpIA" 19
-        , Lesson "IA Expert Academy" "Introdução teórica ao YOLO para detecção de objetos" "https://www.youtube.com/watch?v=sH-zuu-RVKo" 12
+    , ( "automatos-computabilidade"
+      , [ Lesson "Felipe Louza (UFU)" "Aula 1.1 - Introdução à Teoria da Computação" "https://www.youtube.com/watch?v=fM3YNiEoQds" 9
+        , Lesson "Felipe Louza (UFU)" "Aula 1.2 - Autômatos, Computabilidade e Complexidade" "https://www.youtube.com/watch?v=WeRREvG6UfE" 7
+        , Lesson "Felipe Louza (UFU)" "Aula 1.3 - Alfabetos, Palavras e Linguagens" "https://www.youtube.com/watch?v=vPsn8FYmTKA" 13
+        , Lesson "Felipe Louza (UFU)" "Aula 2.1 - Autômatos Finitos Determinísticos (AFDs)" "https://www.youtube.com/watch?v=0jC59NBgyxU" 8
+        , Lesson "Felipe Louza (UFU)" "Aula 2.2 - Definição formal de um AFD" "https://www.youtube.com/watch?v=X54H61tIATw" 8
+        , Lesson "Felipe Louza (UFU)" "Aula 2.3 - Exemplos de Autômatos Finitos Determinísticos" "https://www.youtube.com/watch?v=rWwajoDjPa0" 20
+        , Lesson "Felipe Louza (UFU)" "Aula 2.6 - Introdução aos Autômatos Finitos Não-determinísticos (AFNs)" "https://www.youtube.com/watch?v=69pu-0Nr6RE" 15
+        , Lesson "Felipe Louza (UFU)" "Aula 2.7 - Definição formal de um AFN" "https://www.youtube.com/watch?v=2lok-m5ogKc" 8
+        , Lesson "Felipe Louza (UFU)" "Aula 2.8 - Convertendo AFNs para AFDs" "https://www.youtube.com/watch?v=koC9UzULrtg" 29
+        , Lesson "Felipe Louza (UFU)" "Aula 3.1 - Autômatos Finitos com Movimentos Vazios (AFNe)" "https://www.youtube.com/watch?v=dDKpUkovwEU" 6
+        , Lesson "Felipe Louza (UFU)" "Aula 3.4 - Expressões Regulares (ERs)" "https://www.youtube.com/watch?v=XLgXzfCE88Q" 11
+        , Lesson "Felipe Louza (UFU)" "Aula 3.6 - Convertendo ER para AFNe" "https://www.youtube.com/watch?v=b3_ahe49pas" 14
+        , Lesson "Felipe Louza (UFU)" "Aula 4.1 - Limitações dos AFs" "https://www.youtube.com/watch?v=n0ZCdLZsSHs" 13
+        , Lesson "Felipe Louza (UFU)" "Aula 4.2 - Lema do Bombeamento para Linguagens Regulares" "https://www.youtube.com/watch?v=DesSk8lDFQs" 23
+        , Lesson "Felipe Louza (UFU)" "Aula 4.4 - Lema do Bombeamento (Exemplo 1)" "https://www.youtube.com/watch?v=B78qlHymW-0" 15
+        , Lesson "Felipe Louza (UFU)" "Aula 4.6 - Operações Regulares" "https://www.youtube.com/watch?v=wlRFlqgTWKs" 21
+        , Lesson "Felipe Louza (UFU)" "Aula 5.1 - Gramáticas e Linguagens" "https://www.youtube.com/watch?v=CMVkufkjSko" 8
+        , Lesson "Felipe Louza (UFU)" "Aula 5.2 - Definição formal de uma Gramática" "https://www.youtube.com/watch?v=NvL3qRQLMVI" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 5.4 - Hierarquia de Chomsky" "https://www.youtube.com/watch?v=ATq4ut2bO9Y" 8
+        , Lesson "Felipe Louza (UFU)" "Aula 5.5 - Gramáticas Lineares" "https://www.youtube.com/watch?v=rUcpMRQar_c" 22
+        , Lesson "Felipe Louza (UFU)" "Aula 6.1 - Gramáticas Livres de Contexto (GLC)" "https://www.youtube.com/watch?v=_KKTzrwsgxk" 14
+        , Lesson "Felipe Louza (UFU)" "Aula 6.2 - Linguagens Livres de Contexto (LLC)" "https://www.youtube.com/watch?v=F31f2D6HlTE" 15
+        , Lesson "Felipe Louza (UFU)" "Aula 6.4 - Árvore de Derivação (ou árvore sintática)" "https://www.youtube.com/watch?v=5y03GaQpiAg" 14
+        , Lesson "Felipe Louza (UFU)" "Aula 6.5 - Ambiguidade em GLCs" "https://www.youtube.com/watch?v=gM6_X-zedyQ" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 7.1 - Introdução aos Autômatos de Pilha (AP)" "https://www.youtube.com/watch?v=Y6A-Q15ge6Q" 20
+        , Lesson "Felipe Louza (UFU)" "Aula 7.2 - Autômato de Pilha (Exemplo a^nb^n)" "https://www.youtube.com/watch?v=wkpK4oxElsg" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 7.3 - Definição formal de um Autômato de Pilha" "https://www.youtube.com/watch?v=O8YFw0PfiSQ" 14
+        , Lesson "Felipe Louza (UFU)" "Aula 7.6 - Aceitação por Estado Final e por Pilha Vazia" "https://www.youtube.com/watch?v=IgL-1oPX2Mw" 6
+        , Lesson "Felipe Louza (UFU)" "Aula 8.2 - Convertendo uma GLC para um AP" "https://www.youtube.com/watch?v=wjSwFbGnmHM" 11
+        , Lesson "Felipe Louza (UFU)" "Aula 8.6 - Lema do Bombeamento para as LLCs" "https://www.youtube.com/watch?v=dgY9dufVUgM" 18
+        , Lesson "Felipe Louza (UFU)" "Aula 9.1 - Máquinas de Turing" "https://www.youtube.com/watch?v=jaygKjE4dZc" 10
+        , Lesson "Felipe Louza (UFU)" "Aula 9.2 - Exemplo de Máquina de Turing (descrição de alto nível)" "https://www.youtube.com/watch?v=6a1mUjBYbiU" 13
+        , Lesson "Felipe Louza (UFU)" "Aula 9.3 - Formalização da Máquina de Turing" "https://www.youtube.com/watch?v=2pk1esl1G2I" 10
+        , Lesson "Felipe Louza (UFU)" "Aula 9.6 - Linguagem Recursivamente Enumerável (Turing-reconhecível)" "https://www.youtube.com/watch?v=fZLvEDODwOw" 9
+        , Lesson "Felipe Louza (UFU)" "Aula 10.2 - Máquinas de Turing multifita" "https://www.youtube.com/watch?v=knKY-a7EbzQ" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 10.3 - Máquinas de Turing não-determinísticas" "https://www.youtube.com/watch?v=-6zyI9WNM70" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 10.6 - A tese de Church-Turing" "https://www.youtube.com/watch?v=3KzeEazHeF4" 11
+        , Lesson "Felipe Louza (UFU)" "Aula 11.1 - Decidibilidade e o Método da Diagonalização de Cantor" "https://www.youtube.com/watch?v=Xj5On32iNl0" 16
+        , Lesson "Felipe Louza (UFU)" "Aula 11.3 - O problema da aceitação para MTs e a Máquina de Turing Universal" "https://www.youtube.com/watch?v=i2PA-vQLL58" 19
+        , Lesson "Felipe Louza (UFU)" "Aula 11.4 - Redutibilidade e o Problema da Parada" "https://www.youtube.com/watch?v=i4oJe0PAVxk" 9
+        , Lesson "Felipe Louza (UFU)" "Aula 12.1 - Teoria de Complexidade" "https://www.youtube.com/watch?v=LtPQgRxgyE4" 26
+        , Lesson "Felipe Louza (UFU)" "Aula 12.2 - A Classe P" "https://www.youtube.com/watch?v=FjjTnXOyY_E" 12
+        , Lesson "Felipe Louza (UFU)" "Aula 12.3 - A classe NP" "https://www.youtube.com/watch?v=6s2uDRyh7bM" 11
+        , Lesson "Felipe Louza (UFU)" "Aula 12.4 - A questão P versus NP" "https://www.youtube.com/watch?v=3dYYaRDCQYw" 6
+        , Lesson "Felipe Louza (UFU)" "Aula 12.5 - NP-completude e o problema da satisfabilidade (SAT)" "https://www.youtube.com/watch?v=lG6dcDy66gM" 18
         ]
       )
-    , ( "processamento-de-linguagem-natural"
-      , [ Lesson "UNIVESP" "Processamento de Linguagem Natural - Introdução ao Processamento de Linguagem Natural" "https://www.youtube.com/watch?v=-TD6g2jffpI" 21
-        , Lesson "Curso em Vídeo" "Tokens: A Base da Linguagem para a IA - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=JfJJIrOhWwQ" 19
-        , Lesson "UNIVESP" "Processamento de Linguagem Natural - Embeddings" "https://www.youtube.com/watch?v=oMT1ohKN238" 20
-        , Lesson "UNIVESP" "Processamento de Linguagem Natural - Prática: Classificação de textos" "https://www.youtube.com/watch?v=RB3vG8fcDX0" 23
-        , Lesson "Aprendiz do Futuro" "O que são modelos Sequence-to-Sequence? | Deep Learning | NLP | Leonardo Ribeiro" "https://www.youtube.com/watch?v=1g2dG8L8Igc" 10
-        , Lesson "Aprendiz do Futuro" "Modelo Transformer | Mecanismo de atenção: Self-Attention | Deep Learning e NLP | Leonardo Ribeiro" "https://www.youtube.com/watch?v=9pEUkg_VHqg" 18
+    , ( "servicos-web"
+      , [ Lesson "Lucas Souza Dev" "Aula 00 - Apresentação do curso, tecnologias usadas e muito mais" "https://www.youtube.com/watch?v=SVepTuBK4V0" 21
+        , Lesson "Lucas Souza Dev" "Aula 01 - Apresentando projeto em NodeJS funcionando" "https://www.youtube.com/watch?v=DiwCBNiSLrk" 19
+        , Lesson "Lucas Souza Dev" "Aula 02 - Setup inicial do projeto em NodeJS com Typescript" "https://www.youtube.com/watch?v=LtFGFhzh11s" 26
+        , Lesson "Lucas Souza Dev" "Aula 03 - Setup inicial do ESLINT no Node JS com Typescript" "https://www.youtube.com/watch?v=IplYklyQPAo" 18
+        , Lesson "Lucas Souza Dev" "Aula 04 - Métodos HTTP e ferramentas para testar API Rest" "https://www.youtube.com/watch?v=vznHPfLma6U" 22
+        , Lesson "Lucas Souza Dev" "Aula 05 - Endpoints e status codes" "https://www.youtube.com/watch?v=ZGzyIN474vI" 28
+        , Lesson "Lucas Souza Dev" "Aula 06 - Variáveis ambiente e build" "https://www.youtube.com/watch?v=W4SlAHajAeA" 24
+        , Lesson "Lucas Souza Dev" "Aula 07 - Estrutura de pastas no NodeJS e Typescript" "https://www.youtube.com/watch?v=0NCnwiXCks4" 22
+        , Lesson "Lucas Souza Dev" "Aula 08 - Criando controller, tipando entrada de dados e melhoria no ESLINT" "https://www.youtube.com/watch?v=xyjvNhoyVkI" 30
+        , Lesson "Lucas Souza Dev" "Aula 09 - Validação do body, query, params e headers com YUP e express" "https://www.youtube.com/watch?v=W-k7h_Ypk6o" 27
+        , Lesson "Lucas Souza Dev" "Aula 10 - Tradução do Yup e validação de múltiplos erros" "https://www.youtube.com/watch?v=BpdwZNIyt4o" 22
+        , Lesson "Lucas Souza Dev" "Aula 11 - Middleware de validação com Yup" "https://www.youtube.com/watch?v=0qLDbXV7Y1w" 22
+        , Lesson "Lucas Souza Dev" "Aula 12 - Melhorando a construção das validações" "https://www.youtube.com/watch?v=dC3ID_Zu2nI" 56
+        , Lesson "Lucas Souza Dev" "Aula 13 - Criando o método de GetAll" "https://www.youtube.com/watch?v=QAXwzIfW6Rk" 19
+        , Lesson "Lucas Souza Dev" "Aula 14 - Finalizando controller de cidades" "https://www.youtube.com/watch?v=Hkt_5QGnMw0" 22
+        , Lesson "Lucas Souza Dev" "Aula 15 - Setup completo do Jest com NodeJS e Typescript" "https://www.youtube.com/watch?v=G6Lo8wk4Y5w" 23
+        , Lesson "Lucas Souza Dev" "Aula 16 - Criando primeiro teste para cidades" "https://www.youtube.com/watch?v=rNhK8hZncGw" 33
+        , Lesson "Lucas Souza Dev" "Aula 17 - Adicionando todos os testes para controller de cidades" "https://www.youtube.com/watch?v=fsAR3dPBOg0" 20
+        , Lesson "Lucas Souza Dev" "Aula 18 - Deploy do NODEJS no HEROKU" "https://www.youtube.com/watch?v=nR1h_G0HzOk" 38
+        , Lesson "Lucas Souza Dev" "Aula 19 - Configuração inicial do Knex" "https://www.youtube.com/watch?v=5O76dkLXR14" 43
+        , Lesson "Lucas Souza Dev" "Aula 20 - Como criar MIGRATIONS com KNEX, NODE e TYPESCRIPT" "https://www.youtube.com/watch?v=STy5rhev-6U" 32
+        , Lesson "Lucas Souza Dev" "Aula 21 - Como criar um model de cidades no NodeJS e Typescript" "https://www.youtube.com/watch?v=7_14b9ABFDk" 15
+        , Lesson "Lucas Souza Dev" "Aula 22 - Criando provider para cidade" "https://www.youtube.com/watch?v=m3O3VF_VVpw" 29
+        , Lesson "Lucas Souza Dev" "Aula 23 - Knex em memória para jest" "https://www.youtube.com/watch?v=-BM826QDIXE" 10
+        , Lesson "Lucas Souza Dev" "Aula 24 - Finalizando provider de cidade" "https://www.youtube.com/watch?v=9eothz8c9N8" 26
+        , Lesson "Lucas Souza Dev" "Aula 25 - Refatorando a controller de cidade" "https://www.youtube.com/watch?v=YQvsI9xJEO8" 20
+        , Lesson "Lucas Souza Dev" "Aula 26 - Bugs em produção? Como resolvemos" "https://www.youtube.com/watch?v=lPsQc5ZioZc" 21
+        , Lesson "Lucas Souza Dev" "Aula 27 - Adicionar seed para cidades" "https://www.youtube.com/watch?v=zR8KkhfROqk" 23
+        , Lesson "Lucas Souza Dev" "Aula 28 - Adicionar model e migration de pessoas" "https://www.youtube.com/watch?v=EGx-WQ_n6jU" 24
+        , Lesson "Lucas Souza Dev" "Aula 29 - Criando provider de pessoas" "https://www.youtube.com/watch?v=E5D9f-3WSxo" 24
+        , Lesson "Lucas Souza Dev" "Aula 30 - Criando controller de pessoas" "https://www.youtube.com/watch?v=zO-O7V2RFYQ" 23
+        , Lesson "Lucas Souza Dev" "Aula 31 - Criando testes de pessoas" "https://www.youtube.com/watch?v=C62gHKtBNsM" 33
+        , Lesson "Lucas Souza Dev" "Aula 32 - Criando controle de usuário no NodeJS e Typescript" "https://www.youtube.com/watch?v=M-V5Ht-GeFo" 20
+        , Lesson "Lucas Souza Dev" "Aula 33 - Criando providers para usuários" "https://www.youtube.com/watch?v=-nP9rclMUxM" 12
+        , Lesson "Lucas Souza Dev" "Aula 34 - Criando providers para usuários" "https://www.youtube.com/watch?v=1DzA0_HVIlg" 36
+        , Lesson "Lucas Souza Dev" "Aula 35 - Criando testes para usuários e controle de usuários" "https://www.youtube.com/watch?v=ZyklT3szO2U" 17
+        , Lesson "Lucas Souza Dev" "Aula 36 - Como criptografar senhas" "https://www.youtube.com/watch?v=rTGgrRqfjN4" 31
+        , Lesson "Lucas Souza Dev" "Aula 37 - Adicionar autenticação em rotas com express" "https://www.youtube.com/watch?v=Hyua4gGlaKk" 26
+        , Lesson "Lucas Souza Dev" "Aula 38 - Como gerar JWT válido em NodeJS" "https://www.youtube.com/watch?v=JDUhym0iEkY" 45
+        , Lesson "Lucas Souza Dev" "Aula 39 - Adicionando autenticação nos testes" "https://www.youtube.com/watch?v=-dQjGp553qw" 19
+        , Lesson "Lucas Souza Dev" "Aula 40 - Redeploy para produção" "https://www.youtube.com/watch?v=BHkcXQti8TI" 10
+        , Lesson "Lucas Souza Dev" "Aula 41 - PostgreSQL em produção" "https://www.youtube.com/watch?v=drRnlp3sKBw" 43
+        , Lesson "Lucas Souza Dev" "Aula 42 - Configurando o CORS" "https://www.youtube.com/watch?v=tGMJCnv8hls" 16
+        , Lesson "Lucas Souza Dev" "Aula 43 - Conectando com o frontend" "https://www.youtube.com/watch?v=avfnIOtV5tA" 30
+        , Lesson "Lucas Souza Dev" "Aula 44 - Dicas extras, recomendações e no mais, foi um prazer" "https://www.youtube.com/watch?v=cbmy2eFd3W4" 16
         ]
       )
-    , ( "aprendizado-por-reforco"
-      , [ Lesson "UNIVESP" "Aprendizado Profundo - Aprendizado por Reforço" "https://www.youtube.com/watch?v=5TIxUEqWc2A" 19
-        , Lesson "Data ICMC" "Aula 1 - Introdução ao Aprendizado por Reforço" "https://www.youtube.com/watch?v=2uXUK_4_JH4" 28
-        , Lesson "ufabc_hal" "9.3 - Inteligência Artificial - Processo de Decisão de Markov" "https://www.youtube.com/watch?v=GiPXPvk3OKc" 24
-        , Lesson "Born to be AI" "Introdução ao Aprendizado por Reforço - Q-learning - algoritmo e exemplo" "https://www.youtube.com/watch?v=_gszQfBHid0" 26
-        , Lesson "UNIVESP" "Aprendizado Profundo - Aprendizado por Reforço e as redes neurais" "https://www.youtube.com/watch?v=H5cBWL94y3c" 15
-        , Lesson "Arxiv Insights" "An introduction to Policy Gradient methods - Deep Reinforcement Learning (em inglês)" "https://www.youtube.com/watch?v=5P7I-xPq8u8" 20
+    , ( "interacao-humano-computador"
+      , [ Lesson "UNIVESP" "Fundamentos de IHC" "https://www.youtube.com/watch?v=cMdbD7PKCqc" 17
+        , Lesson "UNIVESP" "Histórico de IHC" "https://www.youtube.com/watch?v=FQymNVFnx6w" 16
+        , Lesson "UNIVESP" "Exemplos bons e ruins" "https://www.youtube.com/watch?v=OdhH0jW-_VI" 17
+        , Lesson "UNIVESP" "Fatores humanos para IHC - Parte 1" "https://www.youtube.com/watch?v=TjHbnkA7_oA" 32
+        , Lesson "UNIVESP" "Fatores humanos para IHC - Parte 2" "https://www.youtube.com/watch?v=uFp2hkiFA-E" 25
+        , Lesson "UNIVESP" "Uso de Informações de usuários" "https://www.youtube.com/watch?v=EHm_C-zZo_M" 19
+        , Lesson "UNIVESP" "Processos e Modelos de Design de Sistemas Interativos" "https://www.youtube.com/watch?v=Rzlx9WQ98c8" 24
+        , Lesson "UNIVESP" "Design Centrado no Humano: Concepção e Prototipação" "https://www.youtube.com/watch?v=Go7-wtGCFbE" 18
+        , Lesson "UNIVESP" "Prototipagem em Design de Sistemas Interativos" "https://www.youtube.com/watch?v=MBIm1UNFVwc" 34
+        , Lesson "UNIVESP" "Qualidade e desenvolvimento de sistemas interativos" "https://www.youtube.com/watch?v=no5v7odffic" 18
+        , Lesson "UNIVESP" "Acessibilidade" "https://www.youtube.com/watch?v=dYym2_dPgUg" 15
+        , Lesson "UNIVESP" "Aceitabilidade e Usabilidade" "https://www.youtube.com/watch?v=3VDx5UBQoQA" 20
+        , Lesson "UNIVESP" "Modelos e paradigmas de design" "https://www.youtube.com/watch?v=CtsXslWEyB0" 19
+        , Lesson "UNIVESP" "Regras de design" "https://www.youtube.com/watch?v=n06vdWNHWgI" 23
+        , Lesson "UNIVESP" "Regras de Design para aplicativo móvel" "https://www.youtube.com/watch?v=sJ7CFmcc9m0" 20
+        , Lesson "UNIVESP" "Aplicações web e aplicações ricas para a internet" "https://www.youtube.com/watch?v=yc_xPsViBYE" 28
+        , Lesson "UNIVESP" "Projetando a interação de aplicações ricas para a internet" "https://www.youtube.com/watch?v=ni3GBruiI1U" 29
+        , Lesson "UNIVESP" "Aplicações web e aplicações ricas para a internet - Demonstração" "https://www.youtube.com/watch?v=eOq8OYPreps" 16
+        , Lesson "UNIVESP" "Avaliação em IHC" "https://www.youtube.com/watch?v=06zOoBS3HLY" 22
+        , Lesson "UNIVESP" "Avaliação Heurística" "https://www.youtube.com/watch?v=I2qzdRpBEc4" 24
+        , Lesson "UNIVESP" "Teste de usabilidade" "https://www.youtube.com/watch?v=Gx7bmh6OIE4" 24
         ]
       )
-    , ( "modelos-de-linguagem"
-      , [ Lesson "Curso em Vídeo" "LLM: A tecnologia por trás da IA textual - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=dqTZCknuctk" 19
-        , Lesson "Rocketseat" "Como um LLM realmente funciona (pra você não esquecer)" "https://www.youtube.com/watch?v=_cLTcLQN88Q" 24
-        , Lesson "Curso em Vídeo" "Design de Prompt: Introdução a Engenharia de Prompt - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=ATp4Q4UD-c8" 15
-        , Lesson "Código Fonte TV" "Engenharia de Prompt (Além da Tentativa e Erro) // Dicionário do Programador" "https://www.youtube.com/watch?v=abJe_kV1cJU" 16
-        , Lesson "Código Fonte TV" "RAG (Retrieval-Augmented Generation) // Dicionário do Programador" "https://www.youtube.com/watch?v=CuPKOGdA46Q" 15
+    , ( "paradigmas-de-programacao"
+      , [ Lesson "João Paulo Leite" "Aula 1 - Introdução aos Paradigmas de Programação - Parte 1" "https://www.youtube.com/watch?v=LsOZixsZ0ZM" 39
+        , Lesson "João Paulo Leite" "Aula 2 - Introdução aos Paradigmas de Programação - Parte 2" "https://www.youtube.com/watch?v=3HCZCP-HY1c" 46
+        , Lesson "João Paulo Leite" "Aula 3 - Programação Imperativa" "https://www.youtube.com/watch?v=gRYNq5E8g5E" 38
+        , Lesson "João Paulo Leite" "Aula 4 - Python - Parte 1" "https://www.youtube.com/watch?v=l4OzEX6vNdA" 53
+        , Lesson "João Paulo Leite" "Aula 5 - Programação Orientada a Objetos" "https://www.youtube.com/watch?v=sCOkwTdM1Wk" 48
+        , Lesson "João Paulo Leite" "Aula 6 - Python - Parte 2" "https://www.youtube.com/watch?v=BxsiWwbzbnY" 52
+        , Lesson "João Paulo Leite" "Aula 7 - Programação Funcional - Parte 1" "https://www.youtube.com/watch?v=uoDKPw9MV0c" 49
+        , Lesson "João Paulo Leite" "Aula 8 - Programação Funcional - Parte 2" "https://www.youtube.com/watch?v=UaGUfG2UHnY" 51
+        , Lesson "João Paulo Leite" "Aula 9 - Programação Lógica" "https://www.youtube.com/watch?v=l-sgCBjuuxI" 8
+        , Lesson "João Paulo Leite" "Aula 10 - Programação Orientada a Eventos" "https://www.youtube.com/watch?v=hkVF-t50oi0" 32
         ]
       )
-    , ( "integracao-continua"
-      , [ Lesson "UNIVESP" "Engenharia de Software - Integração contínua" "https://www.youtube.com/watch?v=d_-GPwL7Ckw" 18
-        , Lesson "Fabio Akita" "Entendendo \"Devops\" para Iniciantes em Programação (Parte 1) | Série \"Começando aos 40\"" "https://www.youtube.com/watch?v=bwO8EZf0gLI" 48
-        , Lesson "Fernanda Kipper" "Criando um Workflow AUTOMATIZADO de CI com o Github Actions" "https://www.youtube.com/watch?v=F51HlrEeedw" 15
-        , Lesson "Código Fonte TV" "Containers // Dicionário do Programador" "https://www.youtube.com/watch?v=-pUZBovqRcU" 7
-        , Lesson "Código Fonte TV" "Canary Deployment (Implantando Mudanças aos Poucos em Produção) // Dicionário do Programador" "https://www.youtube.com/watch?v=nGXZmqovUmg" 10
+    , ( "compiladores"
+      , [ Lesson "Wilson Castello" "Aula 1 - Introdução à Compilação" "https://www.youtube.com/watch?v=D60k4gxc9oI" 19
+        , Lesson "Wilson Castello" "Aula 2 - Etapas do Compilador" "https://www.youtube.com/watch?v=IJIhExim8JQ" 19
+        , Lesson "Wilson Castello" "Aula 3 - Introdução à Análise Léxica" "https://www.youtube.com/watch?v=QMCNsBCgvWw" 29
+        , Lesson "Wilson Castello" "Aula 4 - Lista de Tokens e Tabela de Símbolos" "https://www.youtube.com/watch?v=jQBQDhnT4XM" 14
+        , Lesson "Wilson Castello" "Aula 5 - Especificação de Tokens - Parte 1" "https://www.youtube.com/watch?v=ljTZprGdkVo" 11
+        , Lesson "Wilson Castello" "Aula 5 - Especificação de Tokens - Parte 2" "https://www.youtube.com/watch?v=u6MenCD2P0Y" 11
+        , Lesson "Wilson Castello" "Aula 6 - Reconhecimento de Tokens e Implementação de Analisadores Léxicos" "https://www.youtube.com/watch?v=wePpRg2B86Y" 32
+        , Lesson "Wilson Castello" "Aula 7 - Introdução à Análise Sintática" "https://www.youtube.com/watch?v=PUHu9hX3o0g" 13
+        , Lesson "Wilson Castello" "Aula 8 - Gramáticas Livres de Contexto" "https://www.youtube.com/watch?v=xY6woD0pk2E" 20
+        , Lesson "Wilson Castello" "Aula 9 - Classes de Gramáticas Livres de Contexto" "https://www.youtube.com/watch?v=87aWmBC9cww" 26
+        , Lesson "Wilson Castello" "Aula 10 - Análise Sintática Descendente" "https://www.youtube.com/watch?v=pYb6lIO4p8o" 22
+        , Lesson "Wilson Castello" "Aula 11 - Exemplos de Análise Preditiva com Erro" "https://www.youtube.com/watch?v=iTILle-nMzY" 12
+        , Lesson "Wilson Castello" "Aula 12 - First, Follow e Tabela de Análise" "https://www.youtube.com/watch?v=9y95etb7_e0" 24
+        , Lesson "Wilson Castello" "Aula 13 - Análise Sintática Ascendente" "https://www.youtube.com/watch?v=U5TlpXnwCgA" 18
+        , Lesson "Wilson Castello" "Aula 13 - Análise Ascendente - Exemplo 1" "https://www.youtube.com/watch?v=ZPRQS9-DVLM" 7
+        , Lesson "Wilson Castello" "Aula 13 - Análise Ascendente - Exemplo 2 - Parte 1" "https://www.youtube.com/watch?v=4AvPjsVXGdc" 12
+        , Lesson "Wilson Castello" "Aula 13 - Análise Ascendente - Exemplo 2 - Parte 2" "https://www.youtube.com/watch?v=gXiElYuCeAM" 13
+        , Lesson "Wilson Castello" "Aula 14 - Análise Sintática Ascendente LR e SLR" "https://www.youtube.com/watch?v=z_28lcS2RWw" 17
+        , Lesson "Wilson Castello" "Aula 15 - Exemplo de Análise SLR com Erro" "https://www.youtube.com/watch?v=o2W9pHO_9FI" 9
+        , Lesson "Wilson Castello" "Aula 16 - Tradução Dirigida pela Sintaxe - Introdução" "https://www.youtube.com/watch?v=XbqDehOADZ8" 22
+        , Lesson "Wilson Castello" "Aula 16 - Tradução Dirigida pela Sintaxe - Exemplos 1 e 2" "https://www.youtube.com/watch?v=yE6I_5B1u18" 18
+        , Lesson "Wilson Castello" "Aula 17 - Atributos e Tipos de SDD e SDT" "https://www.youtube.com/watch?v=KJYAQ5ie8rI" 11
+        , Lesson "Wilson Castello" "Aula 18 - Análise Semântica" "https://www.youtube.com/watch?v=V1ywblw97Do" 19
+        , Lesson "Wilson Castello" "Aula 19 - Geração de Código Intermediário" "https://www.youtube.com/watch?v=gtpkCNBZfZk" 42
+        , Lesson "Wilson Castello" "Aula 19 - Geração de Código Intermediário - Exemplo Parte 1" "https://www.youtube.com/watch?v=l78ytODoI8Y" 25
+        , Lesson "Wilson Castello" "Aula 19 - Geração de Código Intermediário - Exemplo Parte 2" "https://www.youtube.com/watch?v=ll634qbCwpo" 25
+        , Lesson "Wilson Castello" "Aula 19 - Geração de Código Intermediário - Exemplo Parte 3" "https://www.youtube.com/watch?v=9FNCafxiHrI" 29
+        , Lesson "Wilson Castello" "Aula 20 - Otimização de Código" "https://www.youtube.com/watch?v=0jX0Ahojo1Y" 44
+        , Lesson "Wilson Castello" "Aula 21 - Ambientes em Tempo de Execução" "https://www.youtube.com/watch?v=VBwc28pd4Z0" 56
+        , Lesson "Wilson Castello" "Aula 22 - Geração de Código" "https://www.youtube.com/watch?v=TSzoELWXUns" 41
         ]
       )
-    , ( "aplicacoes-front-end"
-      , [ Lesson "Rocketseat" "Simplificando o conceito de componentes e propriedades no React" "https://www.youtube.com/watch?v=00nfvN2UTZc" 9
-        , Lesson "Matheus Battisti - Hora de Codar" "Curso React: Trabalhando com props - #05" "https://www.youtube.com/watch?v=ZLtBdpwg8tI" 12
-        , Lesson "Matheus Battisti - Hora de Codar" "Curso React: useState na prática - #10" "https://www.youtube.com/watch?v=keEUn64Ceig" 10
-        , Lesson "Rocketseat" "React básico: o useEffect p/ chamada de API" "https://www.youtube.com/watch?v=L6raE_UfweY" 6
-        , Lesson "Matheus Battisti - Hora de Codar" "React Router: O guia completo para navegação em aplicativos React" "https://www.youtube.com/watch?v=7b42lVMdEjE" 25
-        , Lesson "Matheus Battisti - Hora de Codar" "Deploy de projeto React na Vercel - React, Vite e Vercel" "https://www.youtube.com/watch?v=e_92Fz99q18" 13
+    , ( "seguranca"
+      , [ Lesson "UNIVESP" "Apresentação" "https://www.youtube.com/watch?v=cVb-3WnZo0k" 3
+        , Lesson "UNIVESP" "Introdução" "https://www.youtube.com/watch?v=y8bdRXbXE00" 22
+        , Lesson "UNIVESP" "Visões da Segurança" "https://www.youtube.com/watch?v=S8AnhPzkqgQ" 21
+        , Lesson "UNIVESP" "O que é criptografia?" "https://www.youtube.com/watch?v=hKlNCWDUaZ0" 21
+        , Lesson "UNIVESP" "Cifras simétricas" "https://www.youtube.com/watch?v=dM77yjDLGzk" 21
+        , Lesson "UNIVESP" "Códigos de autenticação de mensagens e funções Hash" "https://www.youtube.com/watch?v=3WDK9HGUr7s" 22
+        , Lesson "UNIVESP" "Criptografia Assimétrica" "https://www.youtube.com/watch?v=cArwsknvFgM" 17
+        , Lesson "UNIVESP" "Certificados e Assinaturas Digitais" "https://www.youtube.com/watch?v=HmacIyU6Wmg" 21
+        , Lesson "UNIVESP" "Mecanismos de Autenticação" "https://www.youtube.com/watch?v=oflB6OqccbY" 22
+        , Lesson "UNIVESP" "Softwares Maliciosos" "https://www.youtube.com/watch?v=SdxQ3txtHnQ" 21
+        , Lesson "UNIVESP" "Firewalls" "https://www.youtube.com/watch?v=TbjhWIhLQDU" 20
+        , Lesson "UNIVESP" "IDS e Honeypot" "https://www.youtube.com/watch?v=U6O5nuWkIkk" 16
+        , Lesson "UNIVESP" "Segurança em Nuvem" "https://www.youtube.com/watch?v=3sVoaU03ANI" 23
+        , Lesson "UNIVESP" "Segurança em IoT" "https://www.youtube.com/watch?v=8oFcjJi7mp8" 19
         ]
       )
-    , ( "apps-para-celular"
-      , [ Lesson "Rodrigo Gonçalves" "ANTES DE CRIAR UM APP REACT NATIVE: TUDO QUE VOCÊ PRECISA SABER SOBRE O EXPO EM 5 MINUTOS" "https://www.youtube.com/watch?v=2xIpIwil3-I" 5
-        , Lesson "Coffstack" "React Native (Expo) para Iniciantes - Seu Primeiro App do Zero!" "https://www.youtube.com/watch?v=FULK2o5TRiM" 42
-        , Lesson "Filipe Deschamps" "A Primeira Aula de Flutter Que Todo Mundo Deveria Ter" "https://www.youtube.com/watch?v=J4BVaXkwmM8" 40
-        , Lesson "Tiago Aguiar" "Como Criar Um Aplicativo Android Compose do Zero - Jetpack Compose Para Iniciantes Tutorial" "https://www.youtube.com/watch?v=WKz8SpPxZKk" 20
-        , Lesson "Desvendando o Código" "Gerando APK no React Native com Expo Go (Funcionando em 2026)" "https://www.youtube.com/watch?v=9yhYKiq8RW4" 14
-        , Lesson "Prof. Rogério Napoleão Jr." "COMO PUBLICAR UM APLICATIVO NA GOOGLE PLAY - PASSO-A-PASSO" "https://www.youtube.com/watch?v=9wNp4CUJAGk" 23
+    , ( "inteligencia-artificial"
+      , [ Lesson "AlgoritmoZ" "Aula 1 - Introdução" "https://www.youtube.com/watch?v=ucoFLlasfIo" 10
+        , Lesson "AlgoritmoZ" "Aula 2 - Agentes e Racionalidade" "https://www.youtube.com/watch?v=z173gTz8GWI" 7
+        , Lesson "AlgoritmoZ" "Aula 3 - Ambiente de Tarefas e PEAS" "https://www.youtube.com/watch?v=VTvwxylnOPo" 10
+        , Lesson "AlgoritmoZ" "Aula 4 - Propriedades de Ambientes de Tarefa" "https://www.youtube.com/watch?v=Ia4vG61TDOI" 11
+        , Lesson "AlgoritmoZ" "Aula 5 - Tipos Básicos de Agentes" "https://www.youtube.com/watch?v=HLiUGes6_gw" 12
+        , Lesson "AlgoritmoZ" "Aula 6 - Agentes de Resolução de Problemas" "https://www.youtube.com/watch?v=v_BsEpQ46do" 16
+        , Lesson "AlgoritmoZ" "Aula 7 - Introdução à Busca Sem Informação" "https://www.youtube.com/watch?v=flvL6LS1wK0" 6
+        , Lesson "AlgoritmoZ" "Aula 8 - Busca em Extensão" "https://www.youtube.com/watch?v=t6H3Djp2c2k" 8
+        , Lesson "AlgoritmoZ" "Aula 9 - Busca em Profundidade" "https://www.youtube.com/watch?v=zbwWd_gfRiE" 9
+        , Lesson "AlgoritmoZ" "Aula 10 - Busca em Profundidade Limitada" "https://www.youtube.com/watch?v=UItr20UWd48" 3
+        , Lesson "AlgoritmoZ" "Aula 11 - Busca de Aprofundamento Iterativo" "https://www.youtube.com/watch?v=AkdCKN2YAPU" 8
+        , Lesson "AlgoritmoZ" "Aula 12 - Busca de Custo Uniforme" "https://www.youtube.com/watch?v=KgHq64w0jVI" 12
+        , Lesson "AlgoritmoZ" "Aula 13 - Introdução à Busca Com Informação" "https://www.youtube.com/watch?v=yq8Itg-dFhU" 4
+        , Lesson "AlgoritmoZ" "Aula 14 - Busca Gulosa pela Melhor Escolha" "https://www.youtube.com/watch?v=BYKgG_5-aJ0" 8
+        , Lesson "AlgoritmoZ" "Aula 15 - Busca A*" "https://www.youtube.com/watch?v=Wg-8mG6q9gE" 10
+        , Lesson "AlgoritmoZ" "Aula 16 - Busca de Subida de Encosta" "https://www.youtube.com/watch?v=esimOd-lKN4" 8
+        , Lesson "AlgoritmoZ" "Aula 17 - Busca de Têmpera Simulada" "https://www.youtube.com/watch?v=ieILSPm1MSo" 6
+        , Lesson "AlgoritmoZ" "Aula 18 - Busca Competitiva" "https://www.youtube.com/watch?v=_zvWrOaxC8Q" 9
+        , Lesson "AlgoritmoZ" "Aula 19 - Minimax, Poda Alfa-Beta e Decisões Imperfeitas" "https://www.youtube.com/watch?v=s4bMDrH_zKU" 24
+        , Lesson "AlgoritmoZ" "Prática - Jogo da Velha com Minimax em Python" "https://www.youtube.com/watch?v=yki9DpPCXCQ" 10
+        , Lesson "AlgoritmoZ" "Aula 20 - Introdução a Agentes Lógicos" "https://www.youtube.com/watch?v=4RJGzTrGj80" 3
+        , Lesson "AlgoritmoZ" "Aula 21 - Agente Lógico Genérico" "https://www.youtube.com/watch?v=ycJoMXXtsRo" 4
+        , Lesson "AlgoritmoZ" "Aula 22 - Níveis de Descrição de Agentes Lógicos" "https://www.youtube.com/watch?v=GXpuasDo8mo" 3
+        , Lesson "AlgoritmoZ" "Aula 23 - O Mundo do Wumpus" "https://www.youtube.com/watch?v=t_bTU7OqmnA" 10
+        , Lesson "AlgoritmoZ" "Aula 24 - Representação de Conhecimento" "https://www.youtube.com/watch?v=R3t-8ZG6Ubs" 11
+        , Lesson "AlgoritmoZ" "Aula 25 - Inferência no Mundo do Wumpus" "https://www.youtube.com/watch?v=PjM4aPmOaUo" 6
+        , Lesson "AlgoritmoZ" "Aula 26 - Lógica Proposicional" "https://www.youtube.com/watch?v=JuFlUOUSv9s" 9
+        , Lesson "AlgoritmoZ" "Aula 27 - Lógica Proposicional no Mundo do Wumpus" "https://www.youtube.com/watch?v=0LyUnu-_3qQ" 10
+        , Lesson "AlgoritmoZ" "Aula 28 - Introdução à Incerteza" "https://www.youtube.com/watch?v=v016hvX8DHw" 7
+        , Lesson "AlgoritmoZ" "Aula 29 - Probabilidade" "https://www.youtube.com/watch?v=AH5S4YASeh0" 9
+        , Lesson "AlgoritmoZ" "Aula 30 - Inferência Probabilística" "https://www.youtube.com/watch?v=wZhz1xSsRCw" 6
+        , Lesson "AlgoritmoZ" "Aula 31 - Introdução a Redes Bayesianas" "https://www.youtube.com/watch?v=aDlp4JloXbM" 7
+        , Lesson "AlgoritmoZ" "Prática - Naive Bayes em Python no Colab" "https://www.youtube.com/watch?v=BjzX5LZCBmg" 9
+        , Lesson "AlgoritmoZ" "Aula 33 - Introdução às Redes Neurais Artificiais" "https://www.youtube.com/watch?v=q06j-AQVfBU" 12
+        , Lesson "AlgoritmoZ" "Aula 34 - Arquiteturas e Topologias" "https://www.youtube.com/watch?v=ix36Pr0yqaM" 6
+        , Lesson "AlgoritmoZ" "Aula 35 - Multilayer Perceptron" "https://www.youtube.com/watch?v=qHb6OujugkE" 18
+        , Lesson "AlgoritmoZ" "Prática - Multilayer Perceptron para Classificação em Python no Colab" "https://www.youtube.com/watch?v=YNaAKmUy9FI" 13
+        , Lesson "AlgoritmoZ" "Prática - Lógica Fuzzy em Python" "https://www.youtube.com/watch?v=EnfSJZU4MCU" 20
+        , Lesson "AlgoritmoZ" "Prática - Multilayer Perceptron para Regressão em Python no Colab" "https://www.youtube.com/watch?v=buUX9xyQdGY" 9
+        , Lesson "AlgoritmoZ" "Prática - Algoritmos Genéticos em Python" "https://www.youtube.com/watch?v=Trbjlxma_PE" 23
         ]
       )
-    , ( "rust"
-      , [ Lesson "Antonio Souza" "Aula 01 - Introdução ao Rust | Curso Rust do Zero ao Avançado" "https://www.youtube.com/watch?v=FCuL3BrVdds" 23
-        , Lesson "Rustando" "Curso de Rust #4 (Parte 2): Ownership, Referências e Slices - Entenda o sistema de memória do Rust" "https://www.youtube.com/watch?v=0gmJARCCPO8" 19
-        , Lesson "Antonio Souza" "Aula 31 - Lifetimes | Curso Rust do Zero ao Avançado" "https://www.youtube.com/watch?v=fOkW1sl8-zs" 15
-        , Lesson "Rustando" "Curso de Rust #10: Tratamento de Erros - panic!, Result e o operador ?" "https://www.youtube.com/watch?v=IgOrxvzHmGE" 41
-        , Lesson "Rustando" "Traits em Rust do zero (e por que generics não deixam o código lento) | Curso de Rust #11, Parte 3" "https://www.youtube.com/watch?v=1DJVTUTz9JM" 13
+    , ( "machine-learning"
+      , [ Lesson "Rafael Izbicki" "Introdução" "https://www.youtube.com/watch?v=DayjLIje9to" 21
+        , Lesson "Rafael Izbicki" "Elementos de um problema de predição" "https://www.youtube.com/watch?v=q2wb4tvEwpw" 50
+        , Lesson "Rafael Izbicki" "Overfitting" "https://www.youtube.com/watch?v=QfpW4ZEiGLg" 19
+        , Lesson "Rafael Izbicki" "Seleção de modelos de predição" "https://www.youtube.com/watch?v=_UaAxnzkRkA" 34
+        , Lesson "Rafael Izbicki" "Mais sobre data-splitting" "https://www.youtube.com/watch?v=J6J2eQWIYYI" 22
+        , Lesson "Rafael Izbicki" "Lasso e seleção de variáveis" "https://www.youtube.com/watch?v=NP9mVewUVSw" 47
+        , Lesson "Rafael Izbicki" "KNN, Nadaraya Watson, Regressão polinomial" "https://www.youtube.com/watch?v=p7tQ_cqfLBk" 29
+        , Lesson "Rafael Izbicki" "Árvores de regressão, Bagging e Florestas Aleatórias" "https://www.youtube.com/watch?v=80hT0_8LTGU" 50
+        , Lesson "Rafael Izbicki" "Redes neurais e Deep learning" "https://www.youtube.com/watch?v=b73pxvFvTV0" 37
+        , Lesson "Rafael Izbicki" "Interpretabilidade/ExplainableML" "https://www.youtube.com/watch?v=12OkqR9FdA8" 40
+        , Lesson "Rafael Izbicki" "Introdução à classificação" "https://www.youtube.com/watch?v=8Gz7Bz_Cs5E" 30
+        , Lesson "Rafael Izbicki" "Seleção de modelos de classificação e desbalanceamento" "https://www.youtube.com/watch?v=hIrJAG9hp0g" 47
+        , Lesson "Rafael Izbicki" "Naive Bayes e Análise Discriminante" "https://www.youtube.com/watch?v=LUtkIamL6sw" 32
+        , Lesson "Rafael Izbicki" "Classificação: KNN, árvores, florestas e redes neurais" "https://www.youtube.com/watch?v=1UQ6jhH10Iw" 25
+        , Lesson "Rafael Izbicki" "Manipulando textos e Imagens" "https://www.youtube.com/watch?v=hS8yMYS36ko" 34
+        , Lesson "Rafael Izbicki" "Truque do Kernel" "https://www.youtube.com/watch?v=97b3vLMBcuc" 32
+        , Lesson "Rafael Izbicki" "Regras de associação" "https://www.youtube.com/watch?v=S1Jey3_SmfU" 25
+        , Lesson "Rafael Izbicki" "Redução de dimensionalidade e mudança de representação" "https://www.youtube.com/watch?v=X3qpViqVs6I" 44
+        , Lesson "Rafael Izbicki" "Análise de agrupamento (kmédias, clustering espectral e métodos hierárquicos)" "https://www.youtube.com/watch?v=1PFlutsdjGM" 65
+        , Lesson "Rafael Izbicki" "Mais sobre penalização" "https://www.youtube.com/watch?v=CVwVTJ3JW7c" 25
+        , Lesson "Rafael Izbicki" "Reproducing Kernel Hilbert Spaces (RKHS)" "https://www.youtube.com/watch?v=vhXfUj0Wy3k" 47
         ]
       )
-    , ( "programacao-logica"
-      , [ Lesson "UNIVESP" "Fundamentos Matemáticos para Computação - Programação Lógica" "https://www.youtube.com/watch?v=kX0UKwoD-cM" 18
-        , Lesson "Bruno Ferreira" "02 - Prolog - Fatos e Regras" "https://www.youtube.com/watch?v=Qn1KKsaPD80" 23
-        , Lesson "Edson Alves" "Paradigmas de Programação #14 - Paradigma Lógico: Unificação" "https://www.youtube.com/watch?v=aY_a61HUJhg" 26
-        , Lesson "Bruno Ferreira" "06 - Prolog - Recursão" "https://www.youtube.com/watch?v=wXUOCDTWR9A" 27
-        , Lesson "Bruno Ferreira" "09 - Prolog - Listas" "https://www.youtube.com/watch?v=1KfhlylEcLI" 26
-        , Lesson "Bruno Ferreira" "07 - Prolog - Comando de corte" "https://www.youtube.com/watch?v=IjrSlcYZZqU" 30
+    , ( "sistemas-distribuidos"
+      , [ Lesson "Marcus Carvalho (UFPB)" "1.1 Introdução: O que é um sistema distribuído?" "https://www.youtube.com/watch?v=hE9ksH4kOlQ" 14
+        , Lesson "Marcus Carvalho (UFPB)" "1.2 Introdução: Objetivos de projeto" "https://www.youtube.com/watch?v=7_xbEjy7p7k" 12
+        , Lesson "Marcus Carvalho (UFPB)" "1.3 Introdução: Desafios e soluções - parte 1" "https://www.youtube.com/watch?v=I1ASeoh3TeU" 13
+        , Lesson "Marcus Carvalho (UFPB)" "1.4 Introdução: Desafios e soluções - parte 2" "https://www.youtube.com/watch?v=Hmj7cIu63p4" 17
+        , Lesson "Marcus Carvalho (UFPB)" "2.1 Arquitetura: tipos de sistemas distribuídos" "https://www.youtube.com/watch?v=ObauyAwmz4I" 27
+        , Lesson "Marcus Carvalho (UFPB)" "2.2 Arquitetura: estilos de arquitetura de sistemas distribuídos" "https://www.youtube.com/watch?v=s-KtV8WsxDE" 27
+        , Lesson "Marcus Carvalho (UFPB)" "2.3 Arquitetura: organização de sistemas distribuídos" "https://www.youtube.com/watch?v=jebtzqza-oM" 22
+        , Lesson "Marcus Carvalho (UFPB)" "3.1 Comunicação: fundamentos da comunicação entre processos" "https://www.youtube.com/watch?v=ZPuvCrSL4_E" 30
+        , Lesson "Marcus Carvalho (UFPB)" "3.2 Comunicação: chamada remota de procedimentos (RPC)" "https://www.youtube.com/watch?v=ud34nSwkXaw" 33
+        , Lesson "Marcus Carvalho (UFPB)" "4.1 Nomeação: tipos de sistemas de nomes" "https://www.youtube.com/watch?v=WG054hAjMsU" 21
+        , Lesson "Marcus Carvalho (UFPB)" "4.2 Nomeação: Distributed Hash Table (DHT)" "https://www.youtube.com/watch?v=GQFRJdruWQ0" 23
+        , Lesson "Marcus Carvalho (UFPB)" "4.3 Nomeação: Domain Name System (DNS)" "https://www.youtube.com/watch?v=-ZkdcdrrSh8" 24
+        , Lesson "Marcus Carvalho (UFPB)" "5.1 Sincronização de relógios" "https://www.youtube.com/watch?v=PvHdCDzr-LA" 41
+        , Lesson "Marcus Carvalho (UFPB)" "5.2 Relógios lógicos" "https://www.youtube.com/watch?v=xK0K3RY5xco" 44
+        , Lesson "Marcus Carvalho (UFPB)" "6.1 Coordenação: exclusão mútua distribuída" "https://www.youtube.com/watch?v=d8a7852TUsw" 50
+        , Lesson "Marcus Carvalho (UFPB)" "6.2 Coordenação: eleição de líder" "https://www.youtube.com/watch?v=hVdBOhJtEzI" 38
+        , Lesson "Marcus Carvalho (UFPB)" "7.1 Replicação e consistência" "https://www.youtube.com/watch?v=totXTVGvlzM" 51
         ]
       )
-    , ( "computacao-quantica"
-      , [ Lesson "Código Fonte TV" "​ Computação Quântica do Zero // Dicionário do Programador" "https://www.youtube.com/watch?v=SUTKLyJ-5bo" 14
-        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Bits Quânticos" "https://www.youtube.com/watch?v=n1wQxA68Cws" 37
-        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Teletransporte Quântico" "https://www.youtube.com/watch?v=1nBTY_f-KAA" 25
-        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Algoritmo de Deutsch" "https://www.youtube.com/watch?v=Sb5WRs8XUuU" 39
-        , Lesson "3Blue1Brown" "But what is quantum computing? (Grover's Algorithm)" "https://www.youtube.com/watch?v=RQWpF2Gb-gU" 37
-        , Lesson "Minuto da Física" "Como computadores quânticos quebram a criptografia (Algoritmo de Shor Explicado)" "https://www.youtube.com/watch?v=jA2FxG95iU8" 20
+    , ( "metodos-numericos"
+      , [ Lesson "UNIVESP" "Aula 01 - Introdução: motivação e exemplos iniciais" "https://www.youtube.com/watch?v=OXPKrTqAXuw" 19
+        , Lesson "UNIVESP" "Aula 02 - Aritmética de ponto flutuante" "https://www.youtube.com/watch?v=FeTKNRqsPbc" 21
+        , Lesson "UNIVESP" "Aula 03 - Aritmética de ponto flutuante" "https://www.youtube.com/watch?v=ZKc78kanK40" 18
+        , Lesson "UNIVESP" "Aula 04 - Aritmética de ponto flutuante" "https://www.youtube.com/watch?v=lqcJtfXK62o" 18
+        , Lesson "UNIVESP" "Aula 05 - Zeros de funções reais" "https://www.youtube.com/watch?v=8al9UeWF8j4" 23
+        , Lesson "UNIVESP" "Aula 06 - Zeros de funções reais" "https://www.youtube.com/watch?v=sGXFOT1S3eo" 13
+        , Lesson "UNIVESP" "Aula 07 - Zeros de funções reais" "https://www.youtube.com/watch?v=Lgmul9a5AMI" 22
+        , Lesson "UNIVESP" "Aula 08 - Zeros de funções reais" "https://www.youtube.com/watch?v=TvQJFWf0Qww" 19
+        , Lesson "UNIVESP" "Aula 09 - Zeros de funções reais" "https://www.youtube.com/watch?v=CqcxBdBBujQ" 18
+        , Lesson "UNIVESP" "Aula 10 - Introdução: colocando a \"mão na massa\"" "https://www.youtube.com/watch?v=vRJayykAagY" 24
+        , Lesson "UNIVESP" "Aula 11 - Sistemas lineares" "https://www.youtube.com/watch?v=23bb6z0HvT4" 22
+        , Lesson "UNIVESP" "Aula 12 - Sistemas lineares" "https://www.youtube.com/watch?v=dK83KQ3rtFY" 20
+        , Lesson "UNIVESP" "Aula 13 - Sistemas lineares" "https://www.youtube.com/watch?v=MV7aJ6o5M_M" 15
+        , Lesson "UNIVESP" "Aula 14 - Sistemas lineares" "https://www.youtube.com/watch?v=VaesZaja8JM" 25
+        , Lesson "UNIVESP" "Aula 15 - Sistemas lineares" "https://www.youtube.com/watch?v=Hq98guOul60" 21
+        , Lesson "UNIVESP" "Aula 16 - Interpolação" "https://www.youtube.com/watch?v=jER8-xIKdfQ" 26
+        , Lesson "UNIVESP" "Aula 17 - Interpolação" "https://www.youtube.com/watch?v=QJOqYGBSniM" 25
+        , Lesson "UNIVESP" "Aula 18 - Interpolação e quadrados mínimos" "https://www.youtube.com/watch?v=sod4AcGrMN0" 25
+        , Lesson "UNIVESP" "Aula 19 - Interpolação" "https://www.youtube.com/watch?v=OJnHtKFjZcw" 24
+        , Lesson "UNIVESP" "Aula 20 - Interpolação" "https://www.youtube.com/watch?v=7OYA1bTlpxI" 24
+        , Lesson "UNIVESP" "Aula 21 - Interpolação" "https://www.youtube.com/watch?v=v5XnTUSBmBs" 27
+        , Lesson "UNIVESP" "Aula 22 - Quadrados mínimos" "https://www.youtube.com/watch?v=zcfurWjNnWI" 22
+        , Lesson "UNIVESP" "Aula 23 - Quadrados mínimos" "https://www.youtube.com/watch?v=ts3PhGfLTXA" 24
+        , Lesson "UNIVESP" "Aula 24 - Quadrados mínimos" "https://www.youtube.com/watch?v=p27B2fszXIk" 22
+        , Lesson "UNIVESP" "Aula 25 - Integração numérica" "https://www.youtube.com/watch?v=DJjr6t8nKaE" 25
+        , Lesson "UNIVESP" "Aula 26 - Integração numérica" "https://www.youtube.com/watch?v=oCoRt4p717M" 20
+        , Lesson "UNIVESP" "Aula 27 - Integração numérica" "https://www.youtube.com/watch?v=la-F_w5v2t0" 19
+        , Lesson "UNIVESP" "Aula 28 - Revisando alguns conceitos" "https://www.youtube.com/watch?v=xZ9KmTdUQhk" 20
         ]
       )
-    , ( "codigo-aberto"
-      , [ Lesson "Emilio Heinzmann" "Como começar a contribuir para projetos open source" "https://www.youtube.com/watch?v=TZN8aYmbLdA" 19
-        , Lesson "Tiago Matos" "Curso gratuito Git e Github #15 - Fazendo Fork de um repositório" "https://www.youtube.com/watch?v=n_GEGPuNNRA" 8
-        , Lesson "Dias de Dev" "Contribuindo para projetos open source - Criando um pull request real no GitHub | Dias de Dev" "https://www.youtube.com/watch?v=cdL_F3FiSWI" 10
-        , Lesson "Código Fonte TV" "CODE REVIEW (Como Essa Prática Funciona?) // Dicionário do Programador" "https://www.youtube.com/watch?v=_7W9pqWPyfc" 14
-        , Lesson "Código Fonte TV" "Licenças de Software (Você sabe diferenciar GNU, MIT e outros tipos?) // Dicionário do Programador" "https://www.youtube.com/watch?v=fPfzp6ov2bQ" 14
+    , ( "etica-e-privacidade"
+      , [ Lesson "UNIVESP" "A Formação em Computação" "https://www.youtube.com/watch?v=p0vktBZdzao" 21
+        , Lesson "UNIVESP" "Regulamentação da Profissão" "https://www.youtube.com/watch?v=NF1rFr1gpd0" 21
+        , Lesson "UNIVESP" "A Ética profissional em Computação" "https://www.youtube.com/watch?v=gtO20bGQgbY" 21
+        , Lesson "UNIVESP" "Gênero e Tecnologias" "https://www.youtube.com/watch?v=YiOpkj_pMws" 21
+        , Lesson "UNIVESP" "Mulheres na Computação" "https://www.youtube.com/watch?v=zbMXPXeCPG8" 20
+        , Lesson "UNIVESP" "Impactos sociais das novas tecnologias" "https://www.youtube.com/watch?v=wWslvRe-mR0" 23
+        , Lesson "UNIVESP" "As cidades do futuro e a computação" "https://www.youtube.com/watch?v=tYCJwMB5dHk" 20
+        , Lesson "UNIVESP" "Sustentabilidade e computação" "https://www.youtube.com/watch?v=qnlEBlXi1v0" 17
+        , Lesson "UNIVESP" "Lixo Eletrônico" "https://www.youtube.com/watch?v=TwnbBJPce5g" 21
+        , Lesson "UNIVESP" "Lixo Eletrônico - Entrevista" "https://www.youtube.com/watch?v=hAhFaKvw4e4" 26
+        , Lesson "UNIVESP" "Acessibilidade" "https://www.youtube.com/watch?v=Av71Ixmk_KI" 23
+        , Lesson "UNIVESP" "Tecnologias computacionais e acessibilidade" "https://www.youtube.com/watch?v=Wn961Gr0deY" 23
+        , Lesson "UNIVESP" "Direitos Autorais, Licenças e Patentes" "https://www.youtube.com/watch?v=NmUEXqVEZDs" 21
+        , Lesson "UNIVESP" "Propriedade Intelectual (Entrevista)" "https://www.youtube.com/watch?v=CMWMtD8JV4E" 26
+        , Lesson "UNIVESP" "Software livre" "https://www.youtube.com/watch?v=ys0bTJFrccI" 21
+        , Lesson "UNIVESP" "Software livre no mundo e no Brasil" "https://www.youtube.com/watch?v=E8a6avKhZgA" 19
+        , Lesson "UNIVESP" "Ética e Inteligência Artificial" "https://www.youtube.com/watch?v=p4QwU2Y5JGE" 22
+        , Lesson "UNIVESP" "Ética e Inteligência Artificial (Entrevista)" "https://www.youtube.com/watch?v=Y-Dz8z3CgEQ" 25
+        ]
+      )
+    , ( "projeto-final"
+      , [ Lesson "UNIVESP" "Aula 1 - Introdução" "https://www.youtube.com/watch?v=7uFgLMqYMj0" 12
+        , Lesson "UNIVESP" "Aula 2 - Princípios da Pesquisa Científica" "https://www.youtube.com/watch?v=ddgIon2LEVQ" 16
+        , Lesson "UNIVESP" "Aula 3 - Definindo o Problema de Pesquisa e o Planejamento do Projeto" "https://www.youtube.com/watch?v=qb-GWBrZ0XA" 20
+        , Lesson "UNIVESP" "Aula 4 - Encontrando e utilizando a teoria" "https://www.youtube.com/watch?v=_Y6orSalq80" 18
+        , Lesson "UNIVESP" "Aula 5 - Levantando dados e informações" "https://www.youtube.com/watch?v=IuRvyMKwR9w" 14
+        , Lesson "UNIVESP" "Aula 6 - Interpretando dados e informações" "https://www.youtube.com/watch?v=6ieulJ6V4xQ" 16
+        , Lesson "UNIVESP" "Aula 7 - Concluindo o projeto de pesquisa" "https://www.youtube.com/watch?v=ypEOLAGsqs0" 15
         ]
       )
     , ( "carreira-e-entrevistas"
-      , [ Lesson "Larissa Kich" "Como colocar seu SITE no AR de GRAÇA com o GitHub Pages" "https://www.youtube.com/watch?v=q3vsAtijvgA" 6
-        , Lesson "Dev Magro | Carrilho" "O currículo PERFEITO para ESTAGIÁRIO/JÚNIOR em programação (Passo a passo)" "https://www.youtube.com/watch?v=Gx1H330JOgQ" 9
-        , Lesson "Augusto Galego" "LINKEDIN PARA DEVS (o mínimo pra conseguir vagas)" "https://www.youtube.com/watch?v=1VArcBQGTZw" 10
-        , Lesson "João Piccinin" "Como eu tentaria conseguir um estágio na programação hoje" "https://www.youtube.com/watch?v=_OULi2CrSh4" 18
-        , Lesson "Attekita Dev" "Leetcode para iniciantes (Como praticar algoritmos para passar nas melhores vagas)" "https://www.youtube.com/watch?v=koD6CbitGrY" 17
-        , Lesson "Attekita Dev" "Dicas para ENTREVISTA TÉCNICA de programação ( Guia programador )" "https://www.youtube.com/watch?v=9qo7Gu1mfvM" 10
+      , [ Lesson "Daniel Carneiro" "O plano completo para conseguir sua vaga dev" "https://www.youtube.com/watch?v=tgunKT1M3sI" 13
+        , Lesson "Daniel Carneiro" "Se eu quisesse minha primeira vaga em TI, faria isso" "https://www.youtube.com/watch?v=PaNoWNgwnd0" 13
+        , Lesson "Daniel Carneiro" "Como conseguir emprego em TI em 4 passos" "https://www.youtube.com/watch?v=SV7hAHihfEM" 11
+        , Lesson "Daniel Carneiro" "Encontre o seu diferencial em programação" "https://www.youtube.com/watch?v=StrqrGbMVGk" 10
+        , Lesson "Daniel Carneiro" "Como ser um programador destaque" "https://www.youtube.com/watch?v=5XG4fiV2Aq0" 7
+        , Lesson "Daniel Carneiro" "Como conseguir uma vaga sem experiência" "https://www.youtube.com/watch?v=yVk4pLC4V5Q" 11
+        , Lesson "Daniel Carneiro" "Como fazer um currículo de TI (com modelo grátis)" "https://www.youtube.com/watch?v=ZoX1b6FoOLQ" 11
+        , Lesson "Daniel Carneiro" "LinkedIn para devs: como melhorar seu perfil" "https://www.youtube.com/watch?v=Swxq_vQ27rQ" 18
+        , Lesson "Daniel Carneiro" "Como encontrar as melhores vagas dev no LinkedIn" "https://www.youtube.com/watch?v=rYav_NmD7zc" 14
+        , Lesson "Daniel Carneiro" "Como conseguir estágio em TI" "https://www.youtube.com/watch?v=EPyL87qLh60" 10
+        , Lesson "Daniel Carneiro" "Como conquistei estágio em empresa grande em 6 meses" "https://www.youtube.com/watch?v=yb8ZBxfOrzg" 10
+        , Lesson "Daniel Carneiro" "Como passar na entrevista com RH em TI" "https://www.youtube.com/watch?v=AeXPEwszHEo" 16
+        , Lesson "Daniel Carneiro" "Entrevista técnica de estágio em TI" "https://www.youtube.com/watch?v=RPdia_6mM1c" 13
+        , Lesson "Daniel Carneiro" "7 sinais que fazem a empresa te escolher" "https://www.youtube.com/watch?v=TVhUVT5iSFA" 12
         ]
       )
-    , ( "iniciacao-cientifica"
-      , [ Lesson "Programação Dinâmica" "Como funciona INICIAÇÃO CIENTÍFICA + Como escolher ORIENTADOR? | Diário de Pesquisa #10" "https://www.youtube.com/watch?v=2j33N2u3NAA" 16
-        , Lesson "Igor Eckert" "Como ler artigos científicos do ZERO (passo a passo ilustrado)" "https://www.youtube.com/watch?v=AX7nQt-eLZY" 11
-        , Lesson "Lucas Picanço" "Como usar o Google Acadêmico para fazer uma Revisão de Literatura." "https://www.youtube.com/watch?v=B8bw8gWvOGM" 9
-        , Lesson "Além do Lattes" "Problema de pesquisa - como definir" "https://www.youtube.com/watch?v=hCg8qfqXQOM" 8
-        , Lesson "Matemática com Profa Jaqueline Silva" "[LaTeX] Introdução ao LaTeX e ao Overleaf | Aula 01" "https://www.youtube.com/watch?v=Y1vdXYttLSA" 10
-        , Lesson "Além do Lattes" "Como ARRASAR na APRESENTAÇÃO de trabalho em EVENTO acadêmico" "https://www.youtube.com/watch?v=QgZc-zmKAzY" 9
+    , ( "haskell-basico"
+      , [ Lesson "UFABC" "1.1 - Paradigmas de Programação" "https://www.youtube.com/watch?v=CzGSaXbPFRA" 27
+        , Lesson "UFABC" "1.2 - Paradigma de Programação Funcional" "https://www.youtube.com/watch?v=T980iXAlWAY" 29
+        , Lesson "UFABC" "2.1 - Cálculo λ - Parte 1 - Uma (Brevíssima) Introdução" "https://www.youtube.com/watch?v=AG0LtzDQrZ0" 45
+        , Lesson "UFABC" "2.2 - Cálculo λ - Parte 2 - Programando com Lambdas" "https://www.youtube.com/watch?v=a32y4ma10x4" 34
+        , Lesson "UFABC" "2.3 - Cálculo λ - Parte 3 - O combinador Y" "https://www.youtube.com/watch?v=yHDdRy2bWZE" 31
+        , Lesson "UFABC" "3.1 - Haskell Básico - Parte 1" "https://www.youtube.com/watch?v=rrBMYho3frs" 22
+        , Lesson "UFABC" "3.2 - Haskell Básico - Parte 2 - Tipos Básicos" "https://www.youtube.com/watch?v=WUGlBL9Fagw" 21
+        , Lesson "UFABC" "4.1 - Assinaturas de Funções e Cláusula Where" "https://www.youtube.com/watch?v=dS5qmvxI7Us" 21
+        , Lesson "UFABC" "4.2 - Condicionais, Guards e Pattern Matching" "https://www.youtube.com/watch?v=u5b75ENDpdY" 20
+        , Lesson "UFABC" "4.3 - Listas" "https://www.youtube.com/watch?v=SNgTSnYjQHo" 18
+        , Lesson "UFABC" "4.4 - Compreensão de Listas" "https://www.youtube.com/watch?v=B7OcmmL4ous" 18
+        , Lesson "UFABC" "4.5 - Recursão simples e em listas" "https://www.youtube.com/watch?v=bJg0fkvGdNQ" 12
+        , Lesson "UFABC" "5.1 - Testes de Propriedades - QuickCheck" "https://www.youtube.com/watch?v=w1N9ecrABBA" 39
+        , Lesson "UFABC" "6.1 - Funções de Alta Ordem" "https://www.youtube.com/watch?v=TqLtexmxdko" 32
+        , Lesson "UFABC" "6.2 - Dobrando sua lista: foldr, foldl, foldl'" "https://www.youtube.com/watch?v=tO-F4hYX7lg" 32
+        , Lesson "UFABC" "6.3 - Composição de Funções" "https://www.youtube.com/watch?v=nQoEbUpXIG4" 8
+        , Lesson "UFABC" "7.1 - Criando apelidos de tipos com type" "https://www.youtube.com/watch?v=Ii5uQ74daQI" 20
+        , Lesson "UFABC" "7.2 - Tipos de Dados Algébricos" "https://www.youtube.com/watch?v=u3TRRMQKnf8" 40
+        , Lesson "UFABC" "7.3 - Tipos de Dados Recursivos" "https://www.youtube.com/watch?v=xADDRW7LPgY" 15
+        , Lesson "UFABC" "7.4 - A Álgebra dos Tipos" "https://www.youtube.com/watch?v=uAaIoauk7Jk" 43
+        , Lesson "UFABC" "7.5 - Estrutura Zipper" "https://www.youtube.com/watch?v=ir_qrcjVXEU" 46
+        , Lesson "UFABC" "7.6 - Classe de Tipos" "https://www.youtube.com/watch?v=7HosJvLdeY0" 24
+        , Lesson "UFABC" "8.1 - Classe de Tipos Monoid" "https://www.youtube.com/watch?v=E_ng7pVl3SE" 53
+        , Lesson "UFABC" "8.2 - Tipo de Dado Fold" "https://www.youtube.com/watch?v=6e-C6ESOgg8" 32
+        , Lesson "UFABC" "9.1 - Classe Functor" "https://www.youtube.com/watch?v=7SuH3ymEG9M" 21
+        , Lesson "UFABC" "9.2 - Receita para criar instâncias de Functor" "https://www.youtube.com/watch?v=HgQ8p4V-53U" 13
+        , Lesson "UFABC" "9.3 - Estudo de caso: Functor SafeNum" "https://www.youtube.com/watch?v=nowE1MWZcu8" 34
+        , Lesson "UFABC" "10.1 - Classe Functor Applicative" "https://www.youtube.com/watch?v=DUmGOabTgnc" 21
+        , Lesson "UFABC" "10.2 - Estudo de caso: Applicative SafeNum" "https://www.youtube.com/watch?v=Rq1TOaROXnA" 5
+        , Lesson "UFABC" "10.3 - Classe Traversable" "https://www.youtube.com/watch?v=lqyaWEHBmiw" 14
+        , Lesson "UFABC" "10.4 - Exemplo de uso do Traversable" "https://www.youtube.com/watch?v=H7CatTDfyO0" 21
+        , Lesson "UFABC" "10.5 - Instância de Applicative para a ADT Folds" "https://www.youtube.com/watch?v=3EneadBLko8" 18
+        , Lesson "UFABC" "11.1 - Classe Monad" "https://www.youtube.com/watch?v=GTWZbeuOwb8" 22
+        , Lesson "UFABC" "11.2 - Estudo de Caso: Monad SafeNum" "https://www.youtube.com/watch?v=DTj0bFdo7Us" 6
+        , Lesson "UFABC" "11.3 - Monad Lista" "https://www.youtube.com/watch?v=LUOvVPXvA9k" 16
+        , Lesson "UFABC" "11.4 - Monad Either" "https://www.youtube.com/watch?v=3CRqf13q7p4" 9
+        , Lesson "UFABC" "11.5 - Monad Reader" "https://www.youtube.com/watch?v=JGPz38LoOwQ" 25
+        , Lesson "UFABC" "11.6 - Monad Writer" "https://www.youtube.com/watch?v=rLkYB8Y2f-E" 18
+        , Lesson "UFABC" "11.7 - Monad State" "https://www.youtube.com/watch?v=_yKJ2ft9Lg4" 30
+        , Lesson "UFABC" "11.8 - Monad IO" "https://www.youtube.com/watch?v=zsOFMbNPryM" 18
+        , Lesson "UFABC" "11.9 - Funções de Alta Ordem para Monads" "https://www.youtube.com/watch?v=1KKehjj4D1w" 16
+        , Lesson "UFABC" "12.1 - Laziness" "https://www.youtube.com/watch?v=YjeLCT9h4Rk" 21
+        , Lesson "UFABC" "12.2 - Primo Folgado" "https://www.youtube.com/watch?v=YS1VH4fB2lY" 18
+        , Lesson "UFABC" "12.3 - Fibonacci Preguiçoso" "https://www.youtube.com/watch?v=A_x_gtdS6f0" 8
+        ]
+      )
+    , ( "redes-neurais"
+      , [ Lesson "João Guilherme Madeira Araújo" "Apresentação do Curso" "https://www.youtube.com/watch?v=bFKf3t15pJs" 18
+        , Lesson "João Guilherme Madeira Araújo" "Aula 0 Parte 1: O Que é IA? e ML?" "https://www.youtube.com/watch?v=kjjwbYCjkpQ" 25
+        , Lesson "João Guilherme Madeira Araújo" "Aula 0 Parte 2: Deep Learning" "https://www.youtube.com/watch?v=CDpHsSa3L8o" 25
+        , Lesson "João Guilherme Madeira Araújo" "Aula 0 Parte 3: Regressões" "https://www.youtube.com/watch?v=vkkBINLcVhw" 22
+        , Lesson "João Guilherme Madeira Araújo" "Aula 0 Parte Prática: Google Colab" "https://www.youtube.com/watch?v=SMm76L7TfKk" 13
+        , Lesson "João Guilherme Madeira Araújo" "Aula 1 Parte 1: Redes Neurais" "https://www.youtube.com/watch?v=Q0A0d4Gx7QM" 24
+        , Lesson "João Guilherme Madeira Araújo" "Aula 1 Parte 2: Treinamento" "https://www.youtube.com/watch?v=10jgK7IY_xM" 26
+        , Lesson "João Guilherme Madeira Araújo" "Aula 1 Parte 3: Grafos Computacionais" "https://www.youtube.com/watch?v=TnYtcfKi7cg" 26
+        , Lesson "João Guilherme Madeira Araújo" "Aula 1 Parte Prática: Regressão e MLP" "https://www.youtube.com/watch?v=KjPs2CsgVuc" 21
+        , Lesson "João Guilherme Madeira Araújo" "Aula 2 Parte 1: Convolução e Pooling" "https://www.youtube.com/watch?v=ozx5JcUFGTE" 25
+        , Lesson "João Guilherme Madeira Araújo" "Aula 2 Parte 2: Arquiteturas Famosas" "https://www.youtube.com/watch?v=w0yPt2cxN0s" 24
+        , Lesson "João Guilherme Madeira Araújo" "Aula 2 Parte 3: Visualizando CNNs" "https://www.youtube.com/watch?v=Rv0QY_Vlxjg" 23
+        , Lesson "João Guilherme Madeira Araújo" "Aula 2 Parte Prática: Redes Convolucionais" "https://www.youtube.com/watch?v=DY8dSO1NUvU" 22
+        , Lesson "João Guilherme Madeira Araújo" "Aula 3 Parte 1: Otimizadores" "https://www.youtube.com/watch?v=7hBYv8jcees" 26
+        , Lesson "João Guilherme Madeira Araújo" "Aula 3 Parte 2: Regularização" "https://www.youtube.com/watch?v=xnStaZlRvIo" 25
+        , Lesson "João Guilherme Madeira Araújo" "Aula 3 Parte 3: Normalização e Transferência" "https://www.youtube.com/watch?v=krlRNK7PQYE" 28
+        , Lesson "João Guilherme Madeira Araújo" "Aula 3 Parte Prática: Treinando Redes Neurais" "https://www.youtube.com/watch?v=ZkH6xpQy_Ro" 18
+        , Lesson "João Guilherme Madeira Araújo" "Aula 4 Parte 1: Redes Neurais Recorrentes" "https://www.youtube.com/watch?v=RD35po6Ph1c" 21
+        , Lesson "João Guilherme Madeira Araújo" "Aula 4 Parte 2: LSTMs e GRUs" "https://www.youtube.com/watch?v=i2GGEt8tt7k" 18
+        , Lesson "João Guilherme Madeira Araújo" "Aula 4 Parte 3: Seq2Seq" "https://www.youtube.com/watch?v=8M6Qnjyb3AY" 23
+        , Lesson "João Guilherme Madeira Araújo" "Aula 4 Parte Prática: Classificando Resenhas de Filmes" "https://www.youtube.com/watch?v=wK8eSa091oA" 15
+        , Lesson "João Guilherme Madeira Araújo" "Aula 5 Parte 1: Atenção" "https://www.youtube.com/watch?v=M6EUq9kxEBM" 30
+        , Lesson "João Guilherme Madeira Araújo" "Aula 5 Parte 2: Transformers" "https://www.youtube.com/watch?v=WEGbtANJF4Q" 27
+        , Lesson "João Guilherme Madeira Araújo" "Aula 5 Parte 3: Aplicações de Atenção" "https://www.youtube.com/watch?v=MkvYK9mq_2s" 22
+        ]
+      )
+    , ( "computacao-grafica"
+      , [ Lesson "Eduardo Gastal (UFRGS)" "Aula 02 - Fundamentos Matemáticos" "https://www.youtube.com/watch?v=AVSAesOiKYY" 45
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 03 - Rendering - Pipeline Gráfico" "https://www.youtube.com/watch?v=bC4vTYlxxpY" 28
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 04 - Modelagem Geométrica 3D" "https://www.youtube.com/watch?v=wH9qoJ5iRzg" 20
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 05 - Laboratório 1 - OpenGL" "https://www.youtube.com/watch?v=pfuGQBVkb3M" 5
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 06 - Transformações Geométricas 2D" "https://www.youtube.com/watch?v=h_8jQjdlQQE" 37
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 07 - Transformações Geométricas 3D" "https://www.youtube.com/watch?v=jdnPOs0ztyM" 34
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 08 - Sistemas de Coordenadas" "https://www.youtube.com/watch?v=6_AQD8fwN-o" 41
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 09 - Projeções" "https://www.youtube.com/watch?v=Cd-jmrEKW4k" 31
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 10 - Laboratório 2 - Biblioteca GLM, Divisão por w" "https://www.youtube.com/watch?v=uyYLdDXoVCI" 7
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 11 - Rasterização de Linhas" "https://www.youtube.com/watch?v=NuKhTpC3rLQ" 26
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 12 - Rasterização de Triângulos" "https://www.youtube.com/watch?v=0NOFJnn3IMk" 26
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 13 - Clipping e Culling" "https://www.youtube.com/watch?v=Wdm47oB0UKw" 36
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 16 - Curvas e Superficies" "https://www.youtube.com/watch?v=e1g_z696aG8" 25
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 17 - Cor" "https://www.youtube.com/watch?v=g7Byl6pWlzE" 9
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 18 - Modelos de Iluminação" "https://www.youtube.com/watch?v=44cTddXlc2s" 31
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 20 - Mapeamento de Texturas" "https://www.youtube.com/watch?v=89TyBovmIZU" 29
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 21 - Mapeamento de Texturas - Aplicações" "https://www.youtube.com/watch?v=BsAOnFGJ2OA" 18
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 24 - Animação" "https://www.youtube.com/watch?v=GdbzqEFF3G4" 6
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 25 - Iluminação Global (Parte 1)" "https://www.youtube.com/watch?v=4vhUoQs9Cwg" 28
+        , Lesson "Eduardo Gastal (UFRGS)" "Aula 26 - Iluminação Global (parte 2)" "https://www.youtube.com/watch?v=82P0sHxxIrI" 31
+        ]
+      )
+    , ( "jogos-digitais"
+      , [ Lesson "Rafael Forbeck" "#1 - Instalando a Engine e Preparando o Projeto" "https://www.youtube.com/watch?v=O7R87B_xCs8" 7
+        , Lesson "Rafael Forbeck" "#2 - Movimentação Básica do Jogador - Andar e Pular" "https://www.youtube.com/watch?v=S_SygFSQRE8" 17
+        , Lesson "Rafael Forbeck" "#3 - Criando Animações para o Jogador - Andando e Pulando" "https://www.youtube.com/watch?v=Tk-pI6yO1Fw" 18
+        , Lesson "Rafael Forbeck" "#4 - Animações via Código com AnimatedSprite2D" "https://www.youtube.com/watch?v=IftDRm7PiYY" 14
+        , Lesson "Rafael Forbeck" "#5 - Câmera Seguindo o Jogador" "https://www.youtube.com/watch?v=EUvb_WsarDY" 11
+        , Lesson "Rafael Forbeck" "#6 - Como Configurar as Teclas de Controle do Jogador" "https://www.youtube.com/watch?v=HOpf2jmSHYc" 4
+        , Lesson "Rafael Forbeck" "#7 - Princípios de Tile Map - Criando o Mapa da Fase Usando Tiles" "https://www.youtube.com/watch?v=cdLzd30vXmA" 10
+        , Lesson "Rafael Forbeck" "#8 - Colisores do Tile Map - Mapa da Fase com Colisão nas Plataformas" "https://www.youtube.com/watch?v=C_inHtA5P_U" 9
+        , Lesson "Rafael Forbeck" "#9 - Decoração do Cenário com Tile Maps - A Estética da Fase" "https://www.youtube.com/watch?v=UY-S2_wEVvY" 12
+        , Lesson "Rafael Forbeck" "#10 - Salvando e Reutilizando Tile Map Layer" "https://www.youtube.com/watch?v=RquxWcmRPg8" 4
+        , Lesson "Rafael Forbeck" "#11 - Background com Paralaxe - Cenário com Efeito de Profundidade" "https://www.youtube.com/watch?v=Q-4Y1EaAlp8" 16
+        , Lesson "Rafael Forbeck" "#12 - Correção de Bug na Renderização de Sprites com Paralaxe" "https://www.youtube.com/watch?v=yrIgnn89bhU" 6
+        , Lesson "Rafael Forbeck" "#13 - Tiles Map com Animação" "https://www.youtube.com/watch?v=xrUNAy-EEP0" 11
+        , Lesson "Rafael Forbeck" "#14 - Background com Paralaxe Vertical e Animação" "https://www.youtube.com/watch?v=rQZE9GYvklI" 14
+        , Lesson "Rafael Forbeck" "#15 - Câmera com Script e Grupos (seguindo o player)" "https://www.youtube.com/watch?v=pJguv5-fCWc" 30
+        , Lesson "Rafael Forbeck" "#15.1 - Como Fazer uma Passagem Secreta" "https://www.youtube.com/watch?v=3zlAFfaw0KM" 9
+        , Lesson "Rafael Forbeck" "#16 - Preparando a Cena para Passar de Fase" "https://www.youtube.com/watch?v=hrB6jLU14cc" 7
+        , Lesson "Rafael Forbeck" "#17 - Detectando quando o Player chega no Final da Fase" "https://www.youtube.com/watch?v=2iP-SJ8bh4o" 14
+        , Lesson "Rafael Forbeck" "#18 - Fazendo o Player Passar de Fase" "https://www.youtube.com/watch?v=TrO8LbGT_jA" 12
+        , Lesson "Rafael Forbeck" "#19 - Como Implementar uma Máquina de Estados Simples para o Player" "https://www.youtube.com/watch?v=CU-0wcJpuxA" 31
+        , Lesson "Rafael Forbeck" "#20 - Novo Estado: Agachar com Animação e Lógica" "https://www.youtube.com/watch?v=5t4LwaE5q6o" 11
+        , Lesson "Rafael Forbeck" "#21 - Alterando o Colisor do Player Via Código quando Agachado" "https://www.youtube.com/watch?v=RnOuFTQBrQY" 12
+        , Lesson "Rafael Forbeck" "#22 - Pulo Duplo com Máquina de Estados" "https://www.youtube.com/watch?v=R8F9iIipI3I" 6
+        , Lesson "Rafael Forbeck" "#23 - Criando o Estado de Queda (Fall) na Máquina de Estados" "https://www.youtube.com/watch?v=BX3JpVAADvk" 14
+        , Lesson "Rafael Forbeck" "#24 - Movimentação Suave - Acelerando e Desacelerando o Personagem" "https://www.youtube.com/watch?v=xtkLuvVqQRc" 14
+        , Lesson "Rafael Forbeck" "#25 - Criando o Estado de Deslizar (Slide) para o Jogador" "https://www.youtube.com/watch?v=kKH2LRUKcXo" 16
+        , Lesson "Rafael Forbeck" "#26 - Primeiro Inimigo! A Lógica da Colisão e a Primeira Batalha" "https://www.youtube.com/watch?v=Hkg5-y0AOiY" 17
+        , Lesson "Rafael Forbeck" "#27 - Máquina de Estados para o Inimigo" "https://www.youtube.com/watch?v=cwTIynVpKzA" 14
+        , Lesson "Rafael Forbeck" "#28 - Inteligência Simples para Inimigos com RayCast2D" "https://www.youtube.com/watch?v=sHpY8OPdndE" 18
+        , Lesson "Rafael Forbeck" "#29 - Reload da Cena e Ajustes Importantes Antes do Ataque do Inimigo" "https://www.youtube.com/watch?v=2eAQsPM_GsY" 9
+        , Lesson "Rafael Forbeck" "#30 - Criando o Projétil dos Inimigos e Usando o Delta Corretamente" "https://www.youtube.com/watch?v=FzCXKg-pXAM" 10
+        , Lesson "Rafael Forbeck" "#31 - Como Atirar ou Arremessar Projéteis ou Dropar Itens com Precisão" "https://www.youtube.com/watch?v=pJoPh9DWZSs" 35
+        , Lesson "Rafael Forbeck" "#32 - Colisão de Projéteis com o Player e Ajuste Dinâmico da Hitbox" "https://www.youtube.com/watch?v=Ysi9BxRsQNc" 21
+        , Lesson "Rafael Forbeck" "#33 - Como Criar Tiles de Lava com Colisão e Dano ao Tocar" "https://www.youtube.com/watch?v=N-fVOegoTVo" 11
+        , Lesson "Rafael Forbeck" "#34 - Polindo o Jogo: Animação, Movimento e Limites de Fase" "https://www.youtube.com/watch?v=ajOXlGimU3A" 8
+        , Lesson "Rafael Forbeck" "#35 - Fazer o Player Agarrar, Deslizar e Pular de Paredes (Wall Jump)" "https://www.youtube.com/watch?v=m1jf80ez24s" 31
+        , Lesson "Rafael Forbeck" "#36 - De Volta! Correção na Mecânica de Parede + Atualização Godot 4.5" "https://www.youtube.com/watch?v=dbcszxhurPk" 5
+        , Lesson "Rafael Forbeck" "#37 - Preparando o Cenário para Mecânica de Nadar" "https://www.youtube.com/watch?v=ZWQ0w47demA" 6
+        , Lesson "Rafael Forbeck" "#38 - Ajustando o Cenário para o Ambiente Subaquático" "https://www.youtube.com/watch?v=_k7trVZRsBw" 10
+        , Lesson "Rafael Forbeck" "#39 - Mecânica de Nadar: Estado Swimming e Colisão com a Água" "https://www.youtube.com/watch?v=Ea6ezXauloU" 9
+        , Lesson "Rafael Forbeck" "#40 - Controle e Física de Nado: Movimento Suave Debaixo da Água" "https://www.youtube.com/watch?v=3kgZoJWs32Q" 17
+        , Lesson "Rafael Forbeck" "#40.1 - Nado estilo Mario!" "https://www.youtube.com/watch?v=1f1lULBF2e4" 7
+        , Lesson "Rafael Forbeck" "#41 - O jeito PRO de Fazer Plataformas Móveis (Simples e Visual!)" "https://www.youtube.com/watch?v=WRsu17Yeet4" 23
+        , Lesson "Rafael Forbeck" "#42 - Aprenda Como Fazer Plataformas que Quebram ao Pisar" "https://www.youtube.com/watch?v=vrS1drLwXRU" 30
+        ]
+      )
+    , ( "aplicacoes-front-end"
+      , [ Lesson "Matheus Battisti - Hora de Codar" "#01 - Introdução" "https://www.youtube.com/watch?v=FXqX7oof0I4" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#02 - Instalando o React (create-react-app)" "https://www.youtube.com/watch?v=Jg6JaEjovJk" 15
+        , Lesson "Matheus Battisti - Hora de Codar" "#03 - Entendendo o JSX" "https://www.youtube.com/watch?v=9iKNxnFJY_Q" 13
+        , Lesson "Matheus Battisti - Hora de Codar" "#04 - Criando componentes no React" "https://www.youtube.com/watch?v=-wrsG0IGc-M" 13
+        , Lesson "Matheus Battisti - Hora de Codar" "#05 - Trabalhando com props" "https://www.youtube.com/watch?v=ZLtBdpwg8tI" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#06 - Inserindo CSS no React (CSS modules)" "https://www.youtube.com/watch?v=20hlPRPVMoU" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#07 - Utilizando React fragments" "https://www.youtube.com/watch?v=2cNLJlbudPU" 9
+        , Lesson "Matheus Battisti - Hora de Codar" "#08 - Avançando em props" "https://www.youtube.com/watch?v=hcp1LqP2OCE" 9
+        , Lesson "Matheus Battisti - Hora de Codar" "#09 - Eventos no React (onClick, onChange e onSubmit)" "https://www.youtube.com/watch?v=uqmRi4JXk3s" 11
+        , Lesson "Matheus Battisti - Hora de Codar" "#10 - useState na prática" "https://www.youtube.com/watch?v=keEUn64Ceig" 10
+        , Lesson "Matheus Battisti - Hora de Codar" "#11 - Passar eventos por props" "https://www.youtube.com/watch?v=obUEByaiwtY" 10
+        , Lesson "Matheus Battisti - Hora de Codar" "#12 - Renderização condicional (if)" "https://www.youtube.com/watch?v=7ewepbLCvHc" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#13 - Renderização de listas" "https://www.youtube.com/watch?v=yEhuRXccoGE" 11
+        , Lesson "Matheus Battisti - Hora de Codar" "#14 - State Lift" "https://www.youtube.com/watch?v=01Gj6i2wlS4" 11
+        , Lesson "Matheus Battisti - Hora de Codar" "#15 - Implementando o React Router" "https://www.youtube.com/watch?v=eJ8W3l371Jg" 15
+        , Lesson "Matheus Battisti - Hora de Codar" "#16 - React Icons" "https://www.youtube.com/watch?v=ZC8Bqa2AKyY" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#16.5 - Apresentação do projeto do curso" "https://www.youtube.com/watch?v=OinwLJg8k88" 5
+        , Lesson "Matheus Battisti - Hora de Codar" "#17 - Criando o projeto do curso" "https://www.youtube.com/watch?v=QGoAigY0y54" 9
+        , Lesson "Matheus Battisti - Hora de Codar" "#18 - Estruturando o projeto" "https://www.youtube.com/watch?v=yBWOIq_1i_Y" 16
+        , Lesson "Matheus Battisti - Hora de Codar" "#19 - Navbar e footer" "https://www.youtube.com/watch?v=WzLEISV2wa0" 17
+        , Lesson "Matheus Battisti - Hora de Codar" "#20 - Criando a home" "https://www.youtube.com/watch?v=IO5cQagjhYk" 10
+        , Lesson "Matheus Battisti - Hora de Codar" "#21 - Página para o formulário de projeto" "https://www.youtube.com/watch?v=jMmnXL64kqs" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#22 - Componentização de formulário" "https://www.youtube.com/watch?v=dZtuJ2Ns7q8" 17
+        , Lesson "Matheus Battisti - Hora de Codar" "#23 - Conectando com API pelo React" "https://www.youtube.com/watch?v=KCcSzv1RmuI" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#24 - Inserindo dados no banco via API" "https://www.youtube.com/watch?v=gIWmB3EV4Bo" 18
+        , Lesson "Matheus Battisti - Hora de Codar" "#25 - Mensagens do Sistema" "https://www.youtube.com/watch?v=UihbmA0pTCE" 14
+        , Lesson "Matheus Battisti - Hora de Codar" "#26 - Criando Dashboard" "https://www.youtube.com/watch?v=p9sXaDSOJ5k" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#27 - Resgatando projetos do banco de dados" "https://www.youtube.com/watch?v=bTIncEaBvEY" 20
+        , Lesson "Matheus Battisti - Hora de Codar" "#28 - Criando componente de loader" "https://www.youtube.com/watch?v=CG_rFXX1o98" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#29 - Removendo projetos" "https://www.youtube.com/watch?v=614dYjgtjMM" 9
+        , Lesson "Matheus Battisti - Hora de Codar" "#30 - Página de edição de dados" "https://www.youtube.com/watch?v=fKJlHy81JCE" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#31 - Exibindo detalhes do projeto" "https://www.youtube.com/watch?v=aeXMIq8t4AM" 15
+        , Lesson "Matheus Battisti - Hora de Codar" "#32 - Atualização do projeto" "https://www.youtube.com/watch?v=SqdiaUamYX8" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "#33 - Criando área de serviços" "https://www.youtube.com/watch?v=M18rC4ceYsM" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#34 - Adicionando novos serviços" "https://www.youtube.com/watch?v=2HN9n8lrfQk" 20
+        , Lesson "Matheus Battisti - Hora de Codar" "#35 - Exibindo os serviços" "https://www.youtube.com/watch?v=B9fGJ8EY-Ow" 11
+        , Lesson "Matheus Battisti - Hora de Codar" "#36 - Removendo serviços" "https://www.youtube.com/watch?v=tiQ1hH8i6OQ" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "#37 - Conclusão do curso" "https://www.youtube.com/watch?v=fg_RYCSi288" 6
+        , Lesson "Matheus Battisti - Hora de Codar" "Ajustando o projeto para o React Router 6" "https://www.youtube.com/watch?v=q-xNgSgIoFA" 8
+        , Lesson "Matheus Battisti - Hora de Codar" "React Router 6: como atualizar e novos recursos" "https://www.youtube.com/watch?v=IC71Y214Xcc" 13
+        ]
+      )
+    , ( "apps-para-celular"
+      , [ Lesson "Lucas Souza Dev" "#00 - Crie Seu Primeiro App em Minutos" "https://www.youtube.com/watch?v=6hEX0VUtslk" 21
+        , Lesson "Lucas Souza Dev" "#01 - Apresentação do protótipo do aplicativo que será feito" "https://www.youtube.com/watch?v=VWPsC-JgKVM" 4
+        , Lesson "Lucas Souza Dev" "#02 - Devo utilizar o EXPO ou React Native puro?" "https://www.youtube.com/watch?v=xNJ__Y32ZOk" 10
+        , Lesson "Lucas Souza Dev" "#03 - Diferença entre Bare Flow e Managed Flow" "https://www.youtube.com/watch?v=ZIqWv146MBM" 12
+        , Lesson "Lucas Souza Dev" "#04 - Diferença entre apps nativos e híbridos" "https://www.youtube.com/watch?v=ngPsgNmYi1I" 16
+        , Lesson "Lucas Souza Dev" "#05 - Criando o projeto do humor-tracker" "https://www.youtube.com/watch?v=z-UsP24WZ1E" 12
+        , Lesson "Lucas Souza Dev" "#06 - Estrutura de arquivos inicial do projeto" "https://www.youtube.com/watch?v=3iXMMCEKGKY" 12
+        , Lesson "Lucas Souza Dev" "#07 - Diferença entre hooks, componentes e funções simples" "https://www.youtube.com/watch?v=n2oEfYm09mc" 18
+        , Lesson "Lucas Souza Dev" "#08 - Criando o primeiro componente" "https://www.youtube.com/watch?v=KCKV7oDazJ0" 19
+        , Lesson "Lucas Souza Dev" "#09 - Entendendo tudo sobre props, eventos e filhos nos componentes" "https://www.youtube.com/watch?v=XVAM7kL0Cz4" 11
+        , Lesson "Lucas Souza Dev" "#10 - Interface dinâmica com useState" "https://www.youtube.com/watch?v=W_J_koT32Z8" 17
+        , Lesson "Lucas Souza Dev" "#11 - Renderização condicional" "https://www.youtube.com/watch?v=mPqf_pDcaK4" 8
+        , Lesson "Lucas Souza Dev" "#12 - Renderizando listas com ScrollView" "https://www.youtube.com/watch?v=WtnfJq3MjT0" 9
+        , Lesson "Lucas Souza Dev" "#13 - Trabalhando com o Flatlist" "https://www.youtube.com/watch?v=052p4J0EnXw" 8
+        , Lesson "Lucas Souza Dev" "#14 - Estilização no React Native, Styles, NativeWind e NativeBase" "https://www.youtube.com/watch?v=IUsM7nl89Bo" 16
+        , Lesson "Lucas Souza Dev" "#15 - Tipos de navegação e React Navigation" "https://www.youtube.com/watch?v=537gG65zVus" 19
+        , Lesson "Lucas Souza Dev" "#16 - Navegando entre telas e passando parâmetros" "https://www.youtube.com/watch?v=6fwBdwm27ls" 10
+        , Lesson "Lucas Souza Dev" "#17 - Tipando os parâmetros do React Navigation" "https://www.youtube.com/watch?v=6cO-7bBTYiE" 10
+        , Lesson "Lucas Souza Dev" "#18 - Alterando a navegação entre telas com o FormSheet" "https://www.youtube.com/watch?v=0DPP8qfZf4o" 10
+        , Lesson "Lucas Souza Dev" "#19 - Configurando tokens de cores" "https://www.youtube.com/watch?v=qVwX1y62NG0" 11
+        , Lesson "Lucas Souza Dev" "#20 - Configurando fontes customizadas no aplicativo" "https://www.youtube.com/watch?v=cUEIm-yKUUw" 16
+        , Lesson "Lucas Souza Dev" "#21 - Criando o componente de header" "https://www.youtube.com/watch?v=1fxL6lhxz1Y" 15
+        , Lesson "Lucas Souza Dev" "#22 - Criando o componente de footer" "https://www.youtube.com/watch?v=YEQLvAo86P0" 16
+        , Lesson "Lucas Souza Dev" "#23 - Criando o componente de base input" "https://www.youtube.com/watch?v=TvsfX1rRsxA" 22
+        , Lesson "Lucas Souza Dev" "#24 - Criando o componente de TextInput" "https://www.youtube.com/watch?v=APBMUTQC_4o" 21
+        , Lesson "Lucas Souza Dev" "#25 - Criando o componente de Botão" "https://www.youtube.com/watch?v=yDTEEe1FdoQ" 22
+        , Lesson "Lucas Souza Dev" "#26 - Passar parâmetro de volta para tela anterior React Navigation" "https://www.youtube.com/watch?v=z7dOojTckYY" 21
+        , Lesson "Lucas Souza Dev" "#27 - Como salvar dados no async storage" "https://www.youtube.com/watch?v=2lD2Vef4aOE" 19
+        , Lesson "Lucas Souza Dev" "#28 - Finalizando tela inicial do app e adicionar ícones no EXPO" "https://www.youtube.com/watch?v=KtWaatX-OxQ" 17
+        , Lesson "Lucas Souza Dev" "#29 - Criando formulários no React Native" "https://www.youtube.com/watch?v=GPlSSSpxy3c" 15
+        , Lesson "Lucas Souza Dev" "#30 - Criando variantes de botões" "https://www.youtube.com/watch?v=F4Gkg4-jPzA" 17
+        , Lesson "Lucas Souza Dev" "#31 - Configurando STATES no FORMULÁRIO" "https://www.youtube.com/watch?v=tRdtmUZO9_A" 8
+        , Lesson "Lucas Souza Dev" "#32 - Como adicionar um DATE TIMER PICKER no REACT NATIVE com Expo" "https://www.youtube.com/watch?v=I3EufflAVxU" 17
+        , Lesson "Lucas Souza Dev" "#33 - Criando COMPONENTE de LISTA para listagem de HUMORES" "https://www.youtube.com/watch?v=JLJNbE3oOg4" 32
+        , Lesson "Lucas Souza Dev" "#34 - Configurando a LISTAGEM dinâmica com FLATLIST" "https://www.youtube.com/watch?v=0U76_CfSTEI" 16
+        , Lesson "Lucas Souza Dev" "#35 - Retornando o item cadastrado para a tela inicial" "https://www.youtube.com/watch?v=1HHQ4ly8BFk" 25
+        , Lesson "Lucas Souza Dev" "#36 - SALVANDO a lista de ITENS no ASYNC STORAGE" "https://www.youtube.com/watch?v=86R7cswQy_k" 10
+        , Lesson "Lucas Souza Dev" "#37 - Editando e excluindo registros" "https://www.youtube.com/watch?v=18JPM_hTIJI" 17
+        , Lesson "Lucas Souza Dev" "#38 - Finalizando ajuste na listagem e formatação de datas" "https://www.youtube.com/watch?v=M6-eDFOsAyQ" 8
+        ]
+      )
+    , ( "nuvem-e-conteineres"
+      , [ Lesson "Lucas Santos" "Módulo 0 - Aula 1: Introdução" "https://www.youtube.com/watch?v=jTHQPdUkG8g" 2
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 2: Objetivos do curso e agenda" "https://www.youtube.com/watch?v=YAFtP3I2BTE" 6
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 3: Pré-requisitos" "https://www.youtube.com/watch?v=q3i-BTz45qs" 4
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 4 Containers" "https://www.youtube.com/watch?v=1gUqvN-POlU" 5
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 5: Docker" "https://www.youtube.com/watch?v=YsVzeGZLXn8" 6
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 6: Imagens" "https://www.youtube.com/watch?v=T8_dWFxXJKA" 6
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 7: Criando uma imagem interativamente" "https://www.youtube.com/watch?v=fXNuf1s9rTQ" 16
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 8: Criando uma imagem declarativamente" "https://www.youtube.com/watch?v=q7Zgw8V181Q" 10
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 9: Container Registries" "https://www.youtube.com/watch?v=YqpLNSLJDyE" 5
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 10: Enviando imagens para o Docker Hub" "https://www.youtube.com/watch?v=hZJjTsjBSQs" 8
+        , Lesson "Lucas Santos" "Módulo 0 - Aula 11: Criando e utilizando o ACR" "https://www.youtube.com/watch?v=Y4ycVGlVusE" 15
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 1: O que é kubernetes" "https://www.youtube.com/watch?v=ODgkqYy0UK0" 12
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 2: Criando um cluster AKS" "https://www.youtube.com/watch?v=lXwlYr5PfDk" 11
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 3: O que são workloads" "https://www.youtube.com/watch?v=uxDThDcrciA" 19
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 4: Criando nossas imagens para o Kubernetes" "https://www.youtube.com/watch?v=etitTcondhg" 19
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 5: Criando os manifestos" "https://www.youtube.com/watch?v=nwoLxty6HYc" 11
+        , Lesson "Lucas Santos" "Módulo 1 - Aula 6: publicando a nossa aplicação" "https://www.youtube.com/watch?v=2i0W1mb_B1U" 5
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 2: Conceitos e arquitetura de rede" "https://www.youtube.com/watch?v=yRt_PwsakgY" 6
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 3: Services" "https://www.youtube.com/watch?v=_3xanq7DJ68" 9
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 4: Ingresses" "https://www.youtube.com/watch?v=N2mNmBbSVjE" 4
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 5: Ingress Controllers" "https://www.youtube.com/watch?v=mhvXo8P-oh4" 6
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 6: Exercício Expondo o IP para a Internet" "https://www.youtube.com/watch?v=jD4kVTD-bus" 8
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 7: Testando localmente com o port forward" "https://www.youtube.com/watch?v=wIBBmBDXQHg" 3
+        , Lesson "Lucas Santos" "Módulo 2 - Aula 8: Exercício Substituindo IPs por domínios" "https://www.youtube.com/watch?v=mKYpENhmQm4" 13
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 2: Namespaces" "https://www.youtube.com/watch?v=uFuWAD-pAj0" 5
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 3: Roles e RBAC" "https://www.youtube.com/watch?v=VoGUBm02W5s" 5
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 4: Secrets" "https://www.youtube.com/watch?v=2Z2o_v2t_iQ" 8
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 5: Configmaps" "https://www.youtube.com/watch?v=E3UtndXcdGI" 5
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 6: Exercicio Secrets" "https://www.youtube.com/watch?v=Dq-Ea4hdGvk" 4
+        , Lesson "Lucas Santos" "Módulo 3 - Aula 7: Exercício Configmaps" "https://www.youtube.com/watch?v=qp8rIqL1tMg" 11
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 2: O que é Helm" "https://www.youtube.com/watch?v=HdY-4usu1GE" 5
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 3: Helm Charts" "https://www.youtube.com/watch?v=cICoBOtVZ_E" 6
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 4: Instalando o Helm" "https://www.youtube.com/watch?v=ZVW8ItlhbAg" 7
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 5: Criando um chart" "https://www.youtube.com/watch?v=xWA8AXQdCcQ" 9
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 6: Criando uma release" "https://www.youtube.com/watch?v=TCv-bCpHvZY" 8
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 7: Aplicando templates no backend" "https://www.youtube.com/watch?v=l2Z1Qt2cnv0" 16
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 8: Aplicando templates no frontend" "https://www.youtube.com/watch?v=Mo_l6iuHQeg" 10
+        , Lesson "Lucas Santos" "Módulo 4 - Aula 9: Criando um repositório Helm" "https://www.youtube.com/watch?v=TyJtaf2mx8M" 11
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 2: O que é escalabilidade" "https://www.youtube.com/watch?v=bRT6Obpx818" 8
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 3: Escalabilidade manual" "https://www.youtube.com/watch?v=_pA3A1dTGIw" 6
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 4: Autoscaling interativo" "https://www.youtube.com/watch?v=RYmNuQskFOs" 7
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 5: Autoscaling declarativo" "https://www.youtube.com/watch?v=A9C1cTd0Jxg" 6
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 6: Escalabilidade avançada" "https://www.youtube.com/watch?v=cmHjhIYHl74" 8
+        , Lesson "Lucas Santos" "Módulo 5 - Aula 7: Cluster autoscaling" "https://www.youtube.com/watch?v=AnOZLFLqViA" 13
+        ]
+      )
+    , ( "criptografia"
+      , [ Lesson "Criptografia e Segurança da Informação" "Introdução à Criptografia e à Segurança da Informação: Conceitos Fundamentais" "https://www.youtube.com/watch?v=KZC7vQOTuEw" 32
+        , Lesson "Criptografia e Segurança da Informação" "Princípios de Criptografia - Motivação, Definições e Sistemas Criptográficos" "https://www.youtube.com/watch?v=WQs6Ik-vZCU" 40
+        , Lesson "Criptografia e Segurança da Informação" "Ataques aos Sistemas Criptográficos: Criptoanálise e Força-Bruta" "https://www.youtube.com/watch?v=G--UzTMvtzw" 26
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: Técnicas Clássicas: Substituição, Transposição e Rotor" "https://www.youtube.com/watch?v=w69FbXiiA-c" 50
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: Cifras de Bloco e Estrutura de Feistel" "https://www.youtube.com/watch?v=CPJCP8L-oNo" 55
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: DES (Parte 1): Estrutura Geral e Função F" "https://www.youtube.com/watch?v=vG0K2j9eZRU" 53
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: DES (Parte 2): Segurança, Decifragem e Princípios das Cifras de Bloco" "https://www.youtube.com/watch?v=B7jTXVCtX08" 32
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: AES (Parte 1): Histórico e Estrutura Básica" "https://www.youtube.com/watch?v=BxNBHs0mxns" 36
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: AES (Parte 2): Estrutura, Decifragem e Subchaves" "https://www.youtube.com/watch?v=4eXqr-w0PbU" 48
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Simétrica: Modos de Cifra de Bloco: ECB, CBC e CFB" "https://www.youtube.com/watch?v=B2iZRg33jcA" 62
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Assimétrica: Motivação, Princípios e Aplicações" "https://www.youtube.com/watch?v=MsoqnWQHtiM" 66
+        , Lesson "Criptografia e Segurança da Informação" "Criptografia Assimétrica: RSA: Ideia e Descrição do Algoritmo" "https://www.youtube.com/watch?v=T6f1QH5lh6A" 65
+        , Lesson "Criptografia e Segurança da Informação" "Funções de Hash Criptográficas: Ideia, Propriedades e Aplicações" "https://www.youtube.com/watch?v=nUAWSGy4_2E" 53
+        , Lesson "Criptografia e Segurança da Informação" "Integridade, Autenticação e Não Repúdio: Funções Hash e MAC" "https://www.youtube.com/watch?v=2bdzy5M9H4Q" 42
+        , Lesson "Criptografia e Segurança da Informação" "Infraestrutura de Chaves Públicas: Assinaturas Digitais e Certificados" "https://www.youtube.com/watch?v=lOnqq-H9VYI" 60
+        , Lesson "Criptografia e Segurança da Informação" "Segurança na Camada de Transporte: SSL/TLS: Funcionamento e Protocolos" "https://www.youtube.com/watch?v=BFRLrfej9T0" 78
+        ]
+      )
+    , ( "calculo-varias-variaveis"
+      , [ Lesson "UNIVESP" "Aula 1 - Funções reais com valores vetoriais e curvas em Rn" "https://www.youtube.com/watch?v=BGRQtzMd0CY" 21
+        , Lesson "UNIVESP" "Aula 2 - Funções reais com valores vetoriais" "https://www.youtube.com/watch?v=JXN9hLF1W3A" 23
+        , Lesson "UNIVESP" "Aula 3 - Comprimento de arco e curvatura de uma curva" "https://www.youtube.com/watch?v=NcpjX0PIm7c" 26
+        , Lesson "UNIVESP" "Aula 4 - Limites e Continuidade de Funções de Várias Variáveis com Valores Re" "https://www.youtube.com/watch?v=mcPWBJt08XM" 21
+        , Lesson "UNIVESP" "Aula 5 - Limites e Continuidade de Funções de Várias Variáveis com Valores Re" "https://www.youtube.com/watch?v=m3DYHcwn9-4" 20
+        , Lesson "UNIVESP" "Aula 6 - Derivadas Parciais de Funções de Várias Variáveis com Valores Reais" "https://www.youtube.com/watch?v=6_A6VNV-GiA" 19
+        , Lesson "UNIVESP" "Aula 7 - Plano Tangente e Aproximação Linear" "https://www.youtube.com/watch?v=RRdNroVGdGU" 22
+        , Lesson "UNIVESP" "Aula 8 - Regra da cadeia" "https://www.youtube.com/watch?v=qILe9VGy0Fw" 23
+        , Lesson "UNIVESP" "Aula 9 - Derivada direcionada e vetor gradiente" "https://www.youtube.com/watch?v=WxDPItNIxdE" 25
+        , Lesson "UNIVESP" "Aula 10 - Máximos e mínimos de funções reais de várias variáveis reais" "https://www.youtube.com/watch?v=wZsR9L9Enkg" 23
+        , Lesson "UNIVESP" "Aula 11 - Multiplicadores de Lagrange" "https://www.youtube.com/watch?v=RuJHsfYPIg4" 24
+        , Lesson "UNIVESP" "Aula 12 - Integrais duplas sobre retângulos: volumes" "https://www.youtube.com/watch?v=72EPlBkWs1s" 24
+        , Lesson "UNIVESP" "Aula 13 - Integrais Iteradas e o Teorema de Fubini" "https://www.youtube.com/watch?v=y7meUg_p_WY" 19
+        , Lesson "UNIVESP" "Aula 14 - Integrais duplas sobre regiões genéricas" "https://www.youtube.com/watch?v=-U6sepMMWZw" 19
+        , Lesson "UNIVESP" "Aula 15 - Integrais duplas no sistema de coordenadas polares" "https://www.youtube.com/watch?v=pinYTq14afw" 22
+        , Lesson "UNIVESP" "Aula 16 - Aplicações de Integrais Duplas" "https://www.youtube.com/watch?v=MEkKuM0ZsVA" 12
+        , Lesson "UNIVESP" "Aula 17 - Integrais triplas" "https://www.youtube.com/watch?v=NDUD3a0T1dg" 23
+        , Lesson "UNIVESP" "Aula 18 - Integrais triplas em coordenadas cilíndricas e esféricas" "https://www.youtube.com/watch?v=gmqsGla37z0" 23
+        , Lesson "UNIVESP" "Aula 19 - Mudança de variáveis em integrais múltiplas" "https://www.youtube.com/watch?v=kbLDuhvGmzk" 25
+        , Lesson "UNIVESP" "Aula 20 - Campos Vetoriais" "https://www.youtube.com/watch?v=1s7Fh86dOM0" 22
+        , Lesson "UNIVESP" "Aula 21 - Integrais de Linha" "https://www.youtube.com/watch?v=WAgNalGNoc8" 23
+        , Lesson "UNIVESP" "Aula 22 - Teorema Fundamental das Integrais de Linha" "https://www.youtube.com/watch?v=iRhuT1YflI0" 25
+        , Lesson "UNIVESP" "Aula 23 - O Teorema de Green" "https://www.youtube.com/watch?v=_OC_yjX2MpM" 18
+        , Lesson "UNIVESP" "Aula 24 - Rotacional e Divergência de um Campo Vetorial" "https://www.youtube.com/watch?v=yAEf3QQQ6bw" 26
+        , Lesson "UNIVESP" "Aula 25 - Superfícies paramétricas" "https://www.youtube.com/watch?v=kJWZvWogVns" 18
+        , Lesson "UNIVESP" "Aula 26 - Integrais de superfície" "https://www.youtube.com/watch?v=Oq7xjvXc7sY" 25
+        , Lesson "UNIVESP" "Aula 27 - Teoremas de Stokes" "https://www.youtube.com/watch?v=dkZ9UntbdL8" 31
+        , Lesson "UNIVESP" "Aula 28 - Teorema de divergência" "https://www.youtube.com/watch?v=FbaHinL0oHQ" 26
+        ]
+      )
+    , ( "ciencia-de-dados"
+      , [ Lesson "UNIVESP" "Introdução à Ciência de Dados" "https://www.youtube.com/watch?v=z6jbqkmshig" 23
+        , Lesson "UNIVESP" "Ciência de Dados e a Indústria 4.0" "https://www.youtube.com/watch?v=mHKgXOJZgAw" 23
+        , Lesson "UNIVESP" "Mercado Profissional para Ciência de Dados" "https://www.youtube.com/watch?v=NT8Ygf_Q1KQ" 21
+        , Lesson "UNIVESP" "Jupyter Notebook e o Google Colab" "https://www.youtube.com/watch?v=ZC8bfSZLl80" 25
+        , Lesson "UNIVESP" "Biblioteca NumPy" "https://www.youtube.com/watch?v=N0J4Cqn43t8" 30
+        , Lesson "UNIVESP" "Biblioteca Pandas" "https://www.youtube.com/watch?v=zHlJY0xuu8M" 33
+        , Lesson "UNIVESP" "Introdução às Bibliotecas Scikit-Learn, MatPlotLib e Seaborn" "https://www.youtube.com/watch?v=J4iwm0r2iwo" 26
+        , Lesson "UNIVESP" "Introdução Web Scraping" "https://www.youtube.com/watch?v=WUOgfssS1cg" 21
+        , Lesson "UNIVESP" "Arquivos" "https://www.youtube.com/watch?v=a8naV01S8ho" 27
+        , Lesson "UNIVESP" "KDD e Análise de Dados" "https://www.youtube.com/watch?v=pNT304aI4uU" 29
+        , Lesson "UNIVESP" "Preparação e Pré-Processamento de Dados - Parte 1" "https://www.youtube.com/watch?v=pbksL5cpeSk" 22
+        , Lesson "UNIVESP" "Preparação e Pré-Processamento de Dados - Parte 2" "https://www.youtube.com/watch?v=8VwLb7M-5-g" 30
+        , Lesson "UNIVESP" "Introdução à Machine Learning" "https://www.youtube.com/watch?v=tKx8E8pW0P0" 18
+        , Lesson "UNIVESP" "Machine Learning: Ética e Privacidade" "https://www.youtube.com/watch?v=LkaAk5z12fU" 23
+        , Lesson "UNIVESP" "Predição de Dados" "https://www.youtube.com/watch?v=wZ4XDI4PQ2E" 20
+        , Lesson "UNIVESP" "Algoritmo KNN (K-Nearest Neighbors) e Avaliação de Modelos" "https://www.youtube.com/watch?v=4Dpf76AB9Js" 21
+        , Lesson "UNIVESP" "Ciência de Dados na Prática - Projeto de Predição - Parte 1" "https://www.youtube.com/watch?v=KNs2FHvqjHc" 14
+        , Lesson "UNIVESP" "Ciência de Dados na Prática - Projeto de Predição - Parte 2" "https://www.youtube.com/watch?v=DRFQYeyFu3c" 18
+        , Lesson "UNIVESP" "Ciência de Dados na Prática - Projeto de Predição - Parte 3" "https://www.youtube.com/watch?v=o_DYoaC-wxA" 19
         ]
       )
     ]
