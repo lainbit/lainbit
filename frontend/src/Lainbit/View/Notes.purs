@@ -845,11 +845,11 @@ mkNotes = do
           | Array.length cards > 1 || contains (Pattern "{{") row.text = "Lacuna"
           | otherwise = "Cartão"
         label
-          | Array.null cards = "Falta a resposta"
+          | Array.null cards = "sem resposta"
           | isDue = kind <> " · hoje"
           | otherwise = kind
         hint
-          | Array.null cards = "Escreva a resposta numa linha dentro desta. Clique para criar a linha"
+          | Array.null cards = "Escreva a resposta na linha de dentro, ou selecione palavras e toque em Lacuna. Clique para criar a linha"
           | isDue = "Está na revisão de hoje. Clique para revisar"
           | otherwise = "Já está nos seus cartões. Clique para abrir Revisar"
 
