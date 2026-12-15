@@ -48,6 +48,7 @@ mkGroup = do
       isAt corner = case route, corner of
         Exam (EssayOn _), Essays -> true
         Exam (Questions _), Questions _ -> true
+        Exam (Sitting _), Mocks -> true
         Exam Setup, Today | not desk.plan.ready -> true
         Exam here, _ -> here == corner
         _, _ -> false
@@ -90,6 +91,7 @@ mkGroup = do
                   , { corner: Subjects, label: "Matérias", mark: "is-book" }
                   , { corner: Essays, label: "Redação", mark: "is-pencil" }
                   , { corner: Mocks, label: "Simulados", mark: "is-pie" }
+                  , { corner: Sisu, label: "Sisu", mark: "is-cap" }
                   , { corner: Questions "", label: "Questões", mark: "is-sheet" }
                   ]
               )
