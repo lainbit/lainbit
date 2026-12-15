@@ -5,15 +5,14 @@
 <h1 align="center">lainbit</h1>
 
 <p align="center">
-  Study computer science like a degree, one free course at a time.<br>
+  A computer science course you take on your own, built from free university lectures.<br>
   <a href="https://lainbit.vercel.app"><b>lainbit.vercel.app</b></a> · <a href="README.pt-BR.md">Leia em português</a>
 </p>
 
 <p align="center"><img src="docs/banner.webp" alt="lainbit"></p>
 
-Free CS lectures are everywhere, but they come in pieces. lainbit puts whole
-university courses in order, so you can study computer science the way a degree
-would teach it.
+lainbit is a study app for computer science. It lines up complete free
+university courses into 8 semesters, in the order a degree would teach them.
 
 There are 8 semesters. The first one starts with Python and some math, the
 fourth gets to algorithms, C and databases, and the last ones cover compilers,

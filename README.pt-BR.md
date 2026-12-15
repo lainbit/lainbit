@@ -5,15 +5,15 @@
 <h1 align="center">lainbit</h1>
 
 <p align="center">
-  Estude computação como numa faculdade, um curso gratuito de cada vez.<br>
+  Um curso de computação para estudar sozinho, feito de aulas gratuitas de universidades.<br>
   <a href="https://lainbit.vercel.app"><b>lainbit.vercel.app</b></a> · <a href="README.md">Read in English</a>
 </p>
 
 <p align="center"><img src="docs/banner.webp" alt="lainbit"></p>
 
-Tem aula de computação de graça por todo canto, só que picada. O lainbit
-coloca cursos universitários inteiros em ordem, para você estudar computação do
-jeito que uma graduação ensinaria.
+O lainbit é um app para estudar computação. Ele organiza cursos completos e
+gratuitos de universidades em 8 semestres, na ordem em que uma graduação
+ensinaria.
 
 São 8 semestres. O primeiro começa com Python e um pouco de matemática, o quarto
 chega em algoritmos, C e banco de dados, e os últimos passam por compiladores,
