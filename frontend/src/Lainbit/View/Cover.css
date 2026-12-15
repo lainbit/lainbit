@@ -591,12 +591,16 @@
   }
 
   & .banner-title {
-    margin-top: 20px;
+    margin-top: 44px;
+
+    @media (max-width: 760px) {
+      margin-top: 28px;
+    }
   }
 
   & .banner-tools {
     @media (min-width: 761px) {
-      top: 96px;
+      top: 120px;
     }
   }
 
