@@ -230,6 +230,33 @@
     opacity: 1;
   }
 
+  &:has(.banner-run) {
+    opacity: 1;
+
+    & > :not(.banner-run) {
+      opacity: 0;
+      transition: opacity 150ms ease-out;
+    }
+
+    .banner:hover & > *, .banner:focus-within & > * {
+      opacity: 1;
+    }
+  }
+
+  & .banner-run {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    & .icon {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      stroke: currentColor;
+      stroke-width: 1.6;
+    }
+  }
+
   & button {
     padding: 7px 12px;
     border-radius: 12px;

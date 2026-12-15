@@ -42,6 +42,8 @@ type Words =
   , moveOut :: String
   , moveIn :: String
   , customize :: String
+  , runAll :: String
+  , runAllHint :: String
   , color :: String
   , icon :: String
   , none :: String
@@ -94,6 +96,8 @@ pt =
   , moveOut: "Tirar de dentro"
   , moveIn: "Pôr dentro da página de cima"
   , customize: "Personalizar"
+  , runAll: "Rodar tudo"
+  , runAllHint: "Roda todos os blocos de código da página, de cima para baixo"
   , color: "Cor"
   , icon: "Ícone"
   , none: "Nenhum"
@@ -164,6 +168,8 @@ en =
   , moveOut: "Move out"
   , moveIn: "Move into the page above"
   , customize: "Customize"
+  , runAll: "Run all"
+  , runAllHint: "Runs every code block on the page, top to bottom"
   , color: "Color"
   , icon: "Icon"
   , none: "None"

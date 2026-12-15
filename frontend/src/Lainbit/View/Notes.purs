@@ -83,6 +83,7 @@ type Header =
   , rename :: String -> Effect Unit
   , remove :: Effect Unit
   , write :: Effect Unit
+  , runAll :: Maybe (Effect Unit)
   }
 
 type Live = Ref (Object LiveNote)
@@ -801,7 +802,9 @@ mkNotes = do
         , focused: isFocused row
         , atEnd: maybe false (\c -> c.offset > 0) caret
         , onEscape: select row.id
-        , onChange: \new -> typeIn row.id (Outline.setText row.id (Code.toText new) doc)
+        , onChange: \new -> do
+            when (new.language /= snippet.language) (setOutputs (Map.delete row.id))
+            typeIn row.id (Outline.setText row.id (Code.toText new) doc)
         , onFocus: unless (isFocused row) (moveTo { id: row.id, offset: 0 })
         , onLeaveUp: for_ (Outline.caretAbove row.id visibleDoc) moveTo
         , onLeaveDown: case Outline.caretBelow row.id visibleDoc of
@@ -821,26 +824,34 @@ mkNotes = do
         }
         where
         end = String.length row.text
-        notebook = Array.mapMaybe (\other -> { id: other.id, snippet: _ } <$> Code.fromText other.text) doc.rows
-          # Array.filter (\cell -> cell.snippet.language == snippet.language)
+        notebook = notebookOf snippet.language
         cells = maybe [] (\index -> Array.take (index + 1) notebook) (Array.findIndex (\cell -> cell.id == row.id) notebook)
-        runCells chosen language = do
-          let
-            ids = map _.id chosen
-            shape index reshape = for_ (Array.index ids index) \id -> setOutputs (Map.update (Just <<< reshape) id)
-          Run.start language (map _.snippet.code chosen)
-            { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
-            , start: \index -> shape index _ { phase = Run.Running, items = [] }
-            , output: \index items -> shape index _ { items = items }
-            , finish: \index -> shape index _ { phase = Run.Ran }
-            , end: \phase -> setOutputs \current -> foldl (\kept id -> Map.update (settle phase) id kept) current ids
-            }
-          setOutputs \current -> foldl (\kept id -> Map.insert id { phase: Run.Queued, items: [] } kept) current ids
-        settle phase outcome
-          | outcome.phase == Run.Running = Just outcome { phase = phase }
-          | outcome.phase == Run.Queued && phase == Run.Offline = Nothing
-          | Array.elem outcome.phase [ Run.Queued, Run.Loading ] = Just outcome { phase = if phase == Run.Ran then Run.Skipped else phase }
-          | otherwise = Just outcome
+
+      notebookOf language = Array.mapMaybe (\other -> { id: other.id, snippet: _ } <$> Code.fromText other.text) doc.rows
+        # Array.filter (\cell -> cell.snippet.language == language)
+
+      runnables = Array.nub (Array.mapMaybe (\row -> Code.fromText row.text >>= \snippet -> snippet.language <$ Run.runnable snippet.language) doc.rows)
+
+      runAll = for_ runnables \name -> for_ (Run.runnable name) (runCells (notebookOf name))
+
+      runCells chosen language = do
+        let
+          ids = map _.id chosen
+          shape index reshape = for_ (Array.index ids index) \id -> setOutputs (Map.update (Just <<< reshape) id)
+        Run.start language (map _.snippet.code chosen)
+          { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
+          , start: \index -> shape index _ { phase = Run.Running, items = [] }
+          , output: \index items -> shape index _ { items = items }
+          , finish: \index -> shape index _ { phase = Run.Ran }
+          , end: \phase -> setOutputs \current -> foldl (\kept id -> Map.update (settle phase) id kept) current ids
+          }
+        setOutputs \current -> foldl (\kept id -> Map.insert id { phase: Run.Queued, items: [] } kept) current ids
+
+      settle phase outcome
+        | outcome.phase == Run.Running = Just outcome { phase = phase }
+        | outcome.phase == Run.Queued && phase == Run.Offline = Nothing
+        | Array.elem outcome.phase [ Run.Queued, Run.Loading ] = Just outcome { phase = if phase == Run.Ran then Run.Skipped else phase }
+        | otherwise = Just outcome
 
       tableView row table = tableEditor
         { area: rowId row.id
@@ -1311,6 +1322,7 @@ mkNotes = do
                 , rename
                 , remove
                 , write: writeFirst
+                , runAll: if Array.null runnables then Nothing else Just runAll
                 }
             , if tools then toolbar (saveLabel saveState) actions else empty
             , R.div

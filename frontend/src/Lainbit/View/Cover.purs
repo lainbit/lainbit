@@ -24,7 +24,7 @@ import React.Basic.Hooks as React
 type Props = { name :: String, topic :: Maybe Topic, detail :: JSX, header :: Header }
 
 mkCover :: Component Props
-mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, rename, remove, write } } -> React.do
+mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, rename, remove, write, runAll } } -> React.do
   open /\ setOpen <- useState' false
 
   title /\ setTitle <- useState' (if isUntitled name then "" else name)
@@ -96,7 +96,16 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
         , R.div
             { className: "banner-tools"
             , children:
-                [ R.button
+                [ case runAll of
+                    Just effect -> R.button
+                      { type: "button"
+                      , className: "banner-run"
+                      , title: words.runAllHint
+                      , onClick: handler_ effect
+                      , children: [ Icon.play, R.text words.runAll ]
+                      }
+                    Nothing -> empty
+                , R.button
                     { type: "button"
                     , title: if pinned then words.unpin else words.pinToSidebar
                     , className: if pinned then "is-active" else ""
