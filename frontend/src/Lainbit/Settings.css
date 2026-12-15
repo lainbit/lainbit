@@ -339,24 +339,50 @@
 }
 
 [data-bullets="nenhum"] .handle.has-children .bullet {
-  width: 0;
-  height: 0;
-  border: 5px solid transparent;
-  border-top-color: var(--muted);
-  border-bottom-width: 0;
-  border-radius: 0;
+  width: 7px;
+  height: 7px;
+  margin-top: -3px;
+  border: solid var(--muted);
+  border-width: 0 2.2px 2.2px 0;
+  border-radius: 0 0 2px 0;
   background: none;
+  transform: rotate(45deg);
+  transition: transform 260ms cubic-bezier(0.3, 1.7, 0.5, 1), border-color 150ms;
 }
 
 [data-bullets="nenhum"] .has-children:hover .bullet {
-  border-top-color: var(--text);
+  border-color: var(--text);
 }
 
 [data-bullets="nenhum"] .has-children.is-collapsed .bullet {
-  border: 5px solid transparent;
-  border-right-width: 0;
-  border-left-color: var(--accent);
+  margin: 0 0 0 -3px;
+  border-color: var(--tone);
   outline: none;
+  transform: rotate(-45deg);
+}
+
+[data-bullets="nenhum"] .outline .block > :is(.list-mark, input.task) {
+  width: 24px;
+  min-width: 24px;
+  margin-left: -29px;
+}
+
+[data-bullets="nenhum"] .outline .block > .list-number {
+  justify-items: end;
+}
+
+[data-bullets="nenhum"] .outline .block:has(> :is(.list-mark, input.task)) {
+  & > .grip {
+    left: -71px;
+  }
+
+  & > .adder {
+    left: -93px;
+  }
+
+  & > .has-children {
+    left: -50px;
+  }
 }
 
 [data-bullets="traco"] .bullet {

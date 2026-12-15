@@ -706,12 +706,12 @@ mkNotes = do
         _ -> "list-dot"
 
       folder row = R.button
-        { className: if isOpen row then "list-mark fold is-open" else "list-mark fold"
+        { className: "list-mark fold" <> (if isOpen row then " is-open" else "") <> (if Outline.hasChildren row.id doc then "" else " is-empty")
         , type: "button"
         , title: if isOpen row then words.closeToggle else words.openToggle
         , onMouseDown: handler preventDefault \_ -> pure unit
         , onClick: handler_ (if Outline.hasChildren row.id doc then toggle row.id else apply (Outline.addChild row.id doc))
-        , children: [ Icon.triangle ]
+        , children: [ Icon.caret ]
         }
 
       isOpen row = Outline.hasChildren row.id doc && not (Array.elem row.id collapsed)

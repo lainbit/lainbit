@@ -36,6 +36,7 @@ module Lainbit.View.Icon
   , task
   , card
   , flashcard
+  , caret
   , formula
   , link
   , unlink
@@ -293,6 +294,23 @@ swap = icon [ "M7 4L3.500 7.500 7 11", "M3.500 7.500H16a4 4 0 014 4v.5", "M17 20
 
 paint :: JSX
 paint = icon [ "M6.500 4h9A1.500 1.500 0 0117 5.500v3a1.500 1.500 0 01-1.500 1.500h-9A1.500 1.500 0 015 8.500v-3A1.500 1.500 0 016.500 4z", "M17 7h1.500A1.500 1.500 0 0120 8.500v2a2 2 0 01-2 2h-5a1.500 1.500 0 00-1.500 1.500v1", "M11.500 15v5" ]
+
+caret :: JSX
+caret = SVG.svg
+  { className: "icon caret"
+  , viewBox: "0 0 24 24"
+  , children:
+      [ SVG.g
+          { className: "head"
+          , children:
+              [ SVG.circle { cx: "6.300", cy: "6.800", r: "3.300" }
+              , SVG.circle { cx: "17.700", cy: "6.800", r: "3.300" }
+              , SVG.rect { x: "2", y: "5", width: "20", height: "17", rx: "8" }
+              ]
+          }
+      , SVG.path { className: "arrow", d: "M10.600 10.300l3.200 3.200-3.200 3.200" }
+      ]
+  }
 
 triangle :: JSX
 triangle = SVG.svg

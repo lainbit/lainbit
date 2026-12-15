@@ -33,6 +33,37 @@
   color: var(--code-type);
 }
 
+.card-art {
+  --card-tone: #ffa6d3;
+  overflow: visible;
+  stroke-width: 1.7;
+  transition: transform 160ms;
+
+  & .back {
+    fill: color-mix(in srgb, var(--card-tone) 38%, var(--bg));
+    stroke: color-mix(in srgb, var(--card-tone) 70%, transparent);
+  }
+
+  & .front {
+    fill: color-mix(in srgb, var(--card-tone) 16%, var(--bg));
+    stroke: var(--card-tone);
+  }
+
+  & .line {
+    stroke: color-mix(in srgb, var(--card-tone) 85%, #fff);
+    stroke-width: 1.6;
+  }
+
+  & .line.is-short {
+    opacity: 0.6;
+  }
+
+  & .spark {
+    fill: #ffe08a;
+    stroke: none;
+  }
+}
+
 .card-tag {
   display: inline-flex;
   gap: 4px;
@@ -60,37 +91,6 @@
   & .icon {
     width: 1.35em;
     height: 1.35em;
-  }
-
-  & .card-art {
-    --card-tone: #ffa6d3;
-    overflow: visible;
-    stroke-width: 1.7;
-    transition: transform 160ms;
-
-    & .back {
-      fill: color-mix(in srgb, var(--card-tone) 38%, var(--bg));
-      stroke: color-mix(in srgb, var(--card-tone) 70%, transparent);
-    }
-
-    & .front {
-      fill: color-mix(in srgb, var(--card-tone) 16%, var(--bg));
-      stroke: var(--card-tone);
-    }
-
-    & .line {
-      stroke: color-mix(in srgb, var(--card-tone) 85%, #fff);
-      stroke-width: 1.6;
-    }
-
-    & .line.is-short {
-      opacity: 0.6;
-    }
-
-    & .spark {
-      fill: #ffe08a;
-      stroke: none;
-    }
   }
 
   &:hover .card-art {
@@ -139,6 +139,21 @@
   background: color-mix(in srgb, var(--muted) 16%, transparent);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--muted) 16%, transparent);
   color: var(--muted);
+}
+
+.live-tag.is-card {
+  position: relative;
+  background: none;
+  box-shadow: none;
+  color: transparent;
+
+  & .card-art {
+    position: absolute;
+    inset: 0;
+    width: 1.35em;
+    height: 1.35em;
+    margin: auto;
+  }
 }
 
 .math-block {

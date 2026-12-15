@@ -64,7 +64,7 @@ livePlain :: String -> Array JSX
 livePlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
   where
   word w
-    | w == "#card" = R.span { className: "live-tag", children: [ R.text w ] }
+    | w == "#card" = R.span { className: "live-tag is-card", children: [ R.text w, Icon.flashcard ] }
     | otherwise = R.text w
 
 liveClass :: Mark -> String
@@ -179,7 +179,7 @@ renderOutline blocks = R.div { className: "outline", children: map row blocks }
   lead text = case kindOf text of
     Bullet -> mark "" [ R.span { className: "list-dot" } ]
     Number number -> mark " list-number" [ R.text (trim number) ]
-    Toggle -> mark " fold is-open" [ Icon.triangle ]
+    Toggle -> mark " fold is-open" [ Icon.caret ]
     Task -> box false
     Done -> box true
     Callout -> R.span { className: "callout-icon", children: [ R.text "💡" ] }
