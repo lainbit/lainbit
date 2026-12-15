@@ -33,7 +33,7 @@ import Lainbit.Words.Settings (words)
 
 type Settings = Object String
 
-data Preview = Label | Theme | Color | Font | Switch
+data Preview = Label | Theme | Color | Font | Speech | Switch
 
 derive instance Eq Preview
 
@@ -132,7 +132,7 @@ sections =
   , { id: "text"
     , title: words.sections.text
     , settings:
-        [ { key: "language", label: words.language, preview: Label, standard: Language.code, choices: [ choice "pt" "Português", choice "en" "English" ] }
+        [ { key: "language", label: words.language, preview: Speech, standard: Language.code, choices: [ choice "pt" "Português", choice "en" "English" ] }
         , { key: "titles", label: words.titles, preview: Font, standard: "gabarito", choices: fonts }
         , { key: "body", label: words.body, preview: Font, standard: "onest", choices: fonts }
         , { key: "size", label: words.size, preview: Label, standard: "medio", choices: [ choice "pequeno" words.sizes.small, choice "medio" words.sizes.medium, choice "grande" words.sizes.large, choice "enorme" words.sizes.huge ] }

@@ -137,6 +137,7 @@ control settings choose setting = case setting.preview of
     , className: "setting"
     , role: "group"
     , _aria: Object.singleton "label" setting.label
+    , _data: Object.singleton "key" setting.key
     , children:
         [ R.h3_ [ R.text setting.label ]
         , maybe empty (\text -> R.p { className: "setting-hint", children: [ R.text text ] }) (hintOf setting.key)
@@ -145,6 +146,7 @@ control settings choose setting = case setting.preview of
                 Theme -> "themes"
                 Color -> "swatches"
                 Font -> "fonts"
+                Speech -> "tongues"
                 _ -> "segmented"
             , children: map option setting.choices
             }
@@ -166,6 +168,7 @@ control settings choose setting = case setting.preview of
         Color -> if choice.value == current then [ Icon.check ] else []
         Theme -> [ miniature choice.value, R.text choice.label ]
         Font -> [ R.span { className: "letters", _data: Object.singleton "titles" choice.value, children: [ R.strong_ [ R.text "Aa" ] ] }, R.text choice.label ]
+        Speech -> [ tongue choice.value, R.text choice.label ]
         _ -> [ R.text choice.label ]
     }
 
@@ -231,6 +234,20 @@ preview = R.div
       , R.span { className: "preview-card", children: [ Icon.card, R.text words.preview.card ] }
       ]
   }
+
+tongue :: String -> JSX
+tongue code = R.span
+  { className: "tongue"
+  , lang: code
+  , children:
+      [ R.span { className: "tongue-bubble", children: [ R.text (greeting code) ] }
+      , R.img { className: "tongue-bear", src: "art/bit.webp", alt: "", draggable: false }
+      ]
+  }
+  where
+  greeting = case _ of
+    "pt" -> "Olá!"
+    _ -> "Hi!"
 
 miniature :: String -> JSX
 miniature theme = R.span
