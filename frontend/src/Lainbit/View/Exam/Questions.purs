@@ -12,7 +12,7 @@ import Effect.Aff (Aff)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
-import Lainbit.Exam (areas, weakest)
+import Lainbit.Exam (areas, roster, weakest)
 import Lainbit.Exam.Days (toIso)
 import Lainbit.Exam.Questions (Answers, Figure, Piece, Question, Shelf)
 import Lainbit.Exam.Questions as Bank
@@ -21,6 +21,7 @@ import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
 import Lainbit.Types (Topic)
 import Lainbit.View.Exam.Desk (Desk, strip)
+import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -34,7 +35,7 @@ mkQuestions :: Component Props
 mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
   shelves /\ setShelves <- useState' ([] :: Array Shelf)
   chosenArea /\ setChosenArea <- useState' Nothing
-  loaded /\ setLoaded <- useState' { area: "", questions: [] :: Array Question }
+  loaded /\ setLoaded <- useState' { key: "", questions: [] :: Array Question }
   answers /\ setAnswers <- useState' (Object.empty :: Answers)
   onlyWrong /\ setOnlyWrong <- useState' false
   order /\ setOrder <- useState' ([] :: Array String)
@@ -43,12 +44,22 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
   saving /\ setSaving <- useState' false
   language /\ setLanguage <- useState' "en"
   chosenYear /\ setChosenYear <- useState' Nothing
+  chosenExam /\ setChosenExam <- useState' Nothing
 
   let
-    areaOfTopic = _.area <$> Array.find (\shelf -> Object.member topic shelf.topics) shelves
-    area = fromMaybe (fromMaybe "languages" (weakest desk.plan)) (chosenArea <|> areaOfTopic)
+    examIds = Array.filter (\id -> Array.any (\shelf -> shelf.exam == id) shelves) (map _.id roster)
+    hasTopic id = Array.any (\shelf -> shelf.exam == id && Object.member topic shelf.topics) shelves
+    preferred = Array.filter (\id -> Array.elem id examIds) (map _.id desk.plan.exams) <> examIds
+    examFallback = fromMaybe "enem" (Array.find (\id -> topic == "" || hasTopic id) preferred <|> Array.head preferred)
+    exam = fromMaybe examFallback (Array.find (\id -> Array.elem id examIds) (Array.fromFoldable chosenExam))
+    shelvesOfExam = Array.filter (\shelf -> shelf.exam == exam) shelves
+    areaIds = Array.filter (\id -> Array.any (\shelf -> shelf.area == id) shelvesOfExam) (map _.id areas)
+    areaOfTopic = _.area <$> Array.find (\shelf -> Object.member topic shelf.topics) shelvesOfExam
+    wanted = fromMaybe (fromMaybe "languages" (weakest desk.plan)) (chosenArea <|> areaOfTopic)
+    area = if Array.elem wanted areaIds || Array.null areaIds then wanted else fromMaybe wanted (Array.head areaIds)
     look = fromMaybe { id: area, name: "", tone: "tone-blue", tracks: [] } (Array.find (\a -> a.id == area) areas)
-    shelvesHere = Array.filter (\shelf -> shelf.area == area) shelves
+    shelvesHere = Array.filter (\shelf -> shelf.area == area) shelvesOfExam
+    here = exam <> ":" <> area
 
     titleOf slug = maybe slug _.title (topicOf slug)
     topicOf slug = Array.find (\t -> t.slug == slug) desk.catalog
@@ -58,7 +69,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       && maybe true (_ == q.year) chosenYear
       && (not onlyWrong || maybe false (not <<< _.right) (Object.lookup q.id answers))
 
-    pool = if loaded.area == area then Array.filter fits loaded.questions else []
+    pool = if loaded.key == here then Array.filter fits loaded.questions else []
 
     fresh = Array.filter (\q -> not (Object.member q.id answers)) pool
     queue = map _.id (fresh <> Array.filter (\q -> Object.member q.id answers) pool)
@@ -100,6 +111,13 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       setPicked Nothing
       when (topic /= "") (navigate (Exam (Questions "")))
 
+    pickExam id = do
+      setChosenExam (Just id)
+      setChosenYear Nothing
+      setCurrent Nothing
+      setPicked Nothing
+      when (topic /= "" && not (hasTopic id)) (navigate (Exam (Questions "")))
+
     pickTopic slug = do
       setCurrent Nothing
       setPicked Nothing
@@ -111,13 +129,13 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
     Api.run desk.onError Bank.shelves setShelves
     pure (pure unit)
 
-  useEffect (Array.length shelvesHere /\ area) do
-    when (loaded.area /= area && not (Array.null shelvesHere)) do
+  useEffect (Array.length shelvesHere /\ here) do
+    when (loaded.key /= here && not (Array.null shelvesHere)) do
       Api.run desk.onError (Array.concat <$> traverse Bank.questionsIn shelvesHere) \questions ->
-        setLoaded { area, questions: Array.sortBy (\a b -> compare b.year a.year <> compare a.number b.number) questions }
+        setLoaded { key: here, questions: Array.sortBy (\a b -> compare b.year a.year <> compare a.number b.number) questions }
     pure (pure unit)
 
-  useEffect (loaded.area /\ Array.length loaded.questions /\ topic /\ onlyWrong /\ language /\ chosenYear) do
+  useEffect (loaded.key /\ Array.length loaded.questions /\ topic /\ onlyWrong /\ language /\ chosenYear) do
     begin
     pure (pure unit)
 
@@ -128,7 +146,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
     weak = Array.take 3 (Array.filter (\s -> s.total >= 2 && s.right * 10 < s.total * 7) scores)
 
     summary =
-      if total == 0 then R.p_ [ R.text "Questões de verdade do Enem, com o gabarito oficial do Inep. Errou? Vira cartão com um toque." ]
+      if total == 0 then R.p_ [ R.text "Questões de verdade do Enem e de vestibulares, com o gabarito oficial. Errou? Vira cartão com um toque." ]
       else R.p_ [ R.text ("Você já respondeu " <> counted total "questão" "questões" <> " e acertou " <> show rights <> ".") ]
 
     weakSection =
@@ -151,7 +169,23 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
 
     areaChips = R.div
       { className: "exam-chips"
-      , children: map areaChip (Array.filter (\a -> Array.any (\shelf -> shelf.area == a.id) shelves) areas)
+      , children: map areaChip (Array.filter (\a -> Array.elem a.id areaIds) areas)
+      }
+
+    examChips =
+      if Array.length examIds > 1 then R.div
+        { className: "exam-chips question-exams"
+        , children: map examChip (Array.filter (\one -> Array.elem one.id examIds) roster)
+        }
+      else empty
+
+    examChip one = R.button
+      { key: one.id
+      , type: "button"
+      , className: "exam-chip exam-tab" <> (if one.id == exam then " is-active" else "")
+      , _aria: Object.singleton "pressed" (if one.id == exam then "true" else "false")
+      , onClick: handler_ (pickExam one.id)
+      , children: [ logo one.id, R.text (Bank.examName one.id) ]
       }
 
     areaChip a = R.button
@@ -203,7 +237,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       }
 
     languageChoice =
-      if hasForeign && loaded.area == area then R.div
+      if hasForeign && loaded.key == here then R.div
         { className: "question-language"
         , role: "group"
         , _aria: Object.singleton "label" "Língua estrangeira"
@@ -211,7 +245,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
         }
       else empty
 
-    allYears = Array.reverse (Array.sort (Array.nub (map _.year shelves)))
+    allYears = Array.reverse (Array.sort (Array.nub (map _.year shelvesOfExam)))
 
     pickYear year = do
       setChosenYear year
@@ -235,7 +269,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
 
     filters = R.div
       { className: "question-filters"
-      , children: [ areaChips, yearChoice, R.div { className: "question-more", children: [ topicChoice, wrongToggle ] }, languageChoice ]
+      , children: [ examChips, areaChips, yearChoice, R.div { className: "question-more", children: [ topicChoice, wrongToggle ] }, languageChoice ]
       }
 
     years = maybe (Array.reverse (Array.sort (Array.nub (map _.year shelvesHere)))) pure chosenYear
@@ -244,7 +278,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       { className: "muted"
       , children:
           [ R.text
-              ( "Enem " <> joinYears years <> ". "
+              ( Bank.examName exam <> " " <> joinYears years <> ". "
                   <> show (Array.length (Array.filter (\q -> Object.member q.id answers) pool))
                   <> " de "
                   <> counted (Array.length pool) "questão respondida" "questões respondidas"
@@ -254,14 +288,14 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       }
 
     body = case question of
-      _ | Array.null shelves || loaded.area /= area -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
+      _ | Array.null shelves || loaded.key /= here -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
       Nothing -> R.p_ [ R.text "Ainda não temos questões desse jeito. Tente outro assunto ou outro ano." ]
       Just q -> R.article
         { key: q.id
         , className: "question"
         , children:
-            [ R.p { className: "question-origin", children: [ R.text ("Enem " <> show q.year <> " · questão " <> show q.number <> languageName q.language <> " · caderno " <> q.booklet) ] }
+            [ R.p { className: "question-origin", children: [ R.text (Bank.examName q.exam <> " " <> show q.year <> " · questão " <> show q.number <> languageName q.language <> " · " <> Bank.paperName q) ] }
             , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.support) }
             , R.p { className: "question-statement", children: lined q.statement }
             , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.below) }
@@ -349,7 +383,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
             , children:
                 [ weakSection
                 , R.section_ [ filters, progressLine, body ]
-                , R.p { className: "muted question-credit", children: [ R.text "Textos, figuras e gabaritos: Inep." ] }
+                , R.p { className: "muted question-credit", children: [ R.text ("Textos, figuras e gabaritos: " <> creditOf exam <> ".") ] }
                 ]
             }
         ]
@@ -376,6 +410,14 @@ figureOf className figure = R.img
 
 lined :: String -> Array JSX
 lined text = intercalate [ R.br {} ] (map Markup.render (split (Pattern "\n") text))
+
+creditOf :: String -> String
+creditOf = case _ of
+  "enem" -> "Inep"
+  "fuvest" -> "Fuvest"
+  "unicamp" -> "Comvest, Unicamp"
+  "unesp" -> "Vunesp, Unesp"
+  other -> Bank.examName other
 
 languageName :: Maybe String -> String
 languageName = case _ of

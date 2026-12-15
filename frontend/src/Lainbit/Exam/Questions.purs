@@ -22,6 +22,9 @@ module Lainbit.Exam.Questions
   , loadLanguage
   , saveLanguage
   , hasFigureOptions
+  , examName
+  , keyOwner
+  , paperName
   ) where
 
 import Prelude
@@ -156,7 +159,7 @@ cardOf :: Question -> Array Block
 cardOf question =
   [ { indent: 0, text: joinWith "\n\n" ([ originOf question ] <> context <> figureNote <> [ question.statement ] <> after) <> " #card" } ]
     <> Array.mapWithIndex option question.options
-    <> [ { indent: 1, text: "Gabarito oficial do Inep: " <> question.answer } ]
+    <> [ { indent: 1, text: "Gabarito oficial " <> keyOwner question.exam <> ": " <> question.answer } ]
   where
   textsOf pieces = Array.mapMaybe _.text (Array.filter (\piece -> piece.kind /= Just "source") pieces)
   texts = textsOf (fromMaybe [] question.support)
@@ -167,7 +170,7 @@ cardOf question =
   option index text = { indent: 1, text: (if letterAt index == question.answer then "DONE " else "TODO ") <> text }
 
 originOf :: Question -> String
-originOf question = "[Enem " <> show question.year <> ", questão " <> show question.number <> "](" <> question.source <> ")"
+originOf question = "[" <> examName question.exam <> " " <> show question.year <> ", questão " <> show question.number <> "](" <> question.source <> ")"
 
 isCarded :: Question -> Array Block -> Boolean
 isCarded question = Array.any (\block -> String.contains (Pattern (originOf question)) block.text)
@@ -180,6 +183,27 @@ letters = [ "A", "B", "C", "D", "E" ]
 
 answersKey :: String
 answersKey = "lainbit.answers"
+
+examName :: String -> String
+examName = case _ of
+  "enem" -> "Enem"
+  "fuvest" -> "Fuvest"
+  "unicamp" -> "Unicamp"
+  "unesp" -> "Unesp"
+  other -> String.toUpper other
+
+keyOwner :: String -> String
+keyOwner = case _ of
+  "enem" -> "do Inep"
+  "fuvest" -> "da Fuvest"
+  "unicamp" -> "da Comvest"
+  "unesp" -> "da Vunesp"
+  other -> "da " <> examName other
+
+paperName :: Question -> String
+paperName question = case question.exam of
+  "enem" -> "caderno " <> question.booklet
+  _ -> "prova " <> question.booklet
 
 hasFigureOptions :: Question -> Boolean
 hasFigureOptions question = Array.any isJust (fromMaybe [] question.optionImages)

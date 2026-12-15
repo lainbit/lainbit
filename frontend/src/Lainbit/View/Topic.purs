@@ -113,7 +113,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
         , R.p_
             [ R.a
                 { href: href (Exam (Questions topic.slug))
-                , children: [ R.text (if questions == 1 then "Responder 1 questão do Enem" else "Responder " <> show questions <> " questões do Enem") ]
+                , children: [ R.text (if questions == 1 then "Responder 1 questão de prova anterior" else "Responder " <> show questions <> " questões de provas anteriores") ]
                 }
             ]
         ]
