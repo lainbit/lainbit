@@ -24,6 +24,10 @@ library
                       Lainbit.Curriculum
                       Lainbit.Document
                       Lainbit.Editor
+                      Lainbit.English.Books
+                      Lainbit.English.Curriculum
+                      Lainbit.English.Lessons
+                      Lainbit.English.Parts
                       Lainbit.Enem
                       Lainbit.Entry
                       Lainbit.Format
