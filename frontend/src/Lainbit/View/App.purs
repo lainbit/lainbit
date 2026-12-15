@@ -6,6 +6,7 @@ import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Either (Either(..))
 import Data.Foldable (fold, for_, traverse_)
+import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), joinWith, split)
 import Effect (Effect)
@@ -383,11 +384,11 @@ mkApp = do
 
       screen = case route of
         Exam corner -> exam corner desk
-        Journal -> journal { today, sky, course, stats: waiting, workspace }
+        Journal -> journal { today, sky, course, stats: waiting, workspace, visits }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
-        Path -> path plan
+        Path -> path { plan, visits, today, pace: fromMaybe 5 (Object.lookup "ritmo" settings >>= Int.fromString), setPace: \hours -> changeSettings (Object.insert "ritmo" (show hours) settings) }
         Projects -> projects plan
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)

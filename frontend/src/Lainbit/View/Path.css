@@ -354,3 +354,29 @@
   font-weight: 600;
   opacity: 0.85;
 }
+
+.pace {
+  max-width: 720px;
+  margin-bottom: 40px;
+  padding: 16px 20px;
+  border-radius: min(18px, var(--radius));
+  background: var(--panel);
+  line-height: 1.9;
+
+  & p {
+    margin: 0;
+  }
+
+  & .pace-choice {
+    display: inline-block;
+    vertical-align: baseline;
+  }
+
+  & .pace-choice > .select-trigger {
+    padding: 2px 8px 2px 10px;
+    border-radius: min(10px, var(--radius));
+    background: var(--raised);
+    color: var(--text);
+    font-weight: 700;
+  }
+}

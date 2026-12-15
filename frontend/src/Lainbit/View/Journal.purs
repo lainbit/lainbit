@@ -10,9 +10,12 @@ import Lainbit.Art (edge)
 import Lainbit.Dom (journalDay, lastDays, pageTitle, weekday)
 import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
-import Lainbit.Types (Course, Stats, Status(..), Topic)
+import Lainbit.Lessons (Visits)
+import Lainbit.Types (Course(..), Lesson, Stats, Status(..), Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Page (Workspace)
+import Lainbit.View.Lectures (roomOf)
+import Lainbit.View.Path (nextLesson, nextOnPath)
 import Lainbit.View.Topic (courseTopics)
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
@@ -20,10 +23,10 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState, (/\))
 import React.Basic.Hooks as React
 
-type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace }
+type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits }
 
 mkJournal :: Component Props
-mkJournal = component "Journal" \{ today, sky, course, stats, workspace } -> React.do
+mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits } -> React.do
   shown /\ setShown <- useState 5
   gusts /\ setGusts <- useState 0
 
@@ -60,8 +63,11 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace } -> Rea
     due = maybe 0 _.dueCards stats
     topics = courseTopics course plan
     withStatus status = Array.find (\t -> t.status == status) topics
-    next = withStatus Learning <|> withStatus Available
-    action = if due > 0 then Just { target: Review, label: if due == 1 then "Revisar 1 cartão" else "Revisar " <> show due <> " cartões" } else study <$> next
+    next = if course == Computing then nextOnPath plan else withStatus Learning <|> withStatus Available
+    lecture = if course == Computing then nextLesson visits plan else Nothing
+    action
+      | due > 0 = Just { target: Review, label: if due == 1 then "Revisar 1 cartão" else "Revisar " <> show due <> " cartões" }
+      | otherwise = map watch lecture <|> map study next
 
   pure $ R.div
     { className: "journal"
@@ -85,7 +91,9 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace } -> Rea
                     { className: "today"
                     , children:
                         [ R.nav { className: "week", children: map weekDay (lastDays 7 today) }
-                        , if due > 0 then maybe empty nextStep next else empty
+                        , case lecture of
+                            Just found -> lectureStep found
+                            Nothing -> if due > 0 then maybe empty nextStep next else empty
                         ]
                     }
                 , day true today
@@ -112,6 +120,28 @@ study topic = { target: Topic topic.slug, label: (if topic.status == Learning th
 
 link :: Action -> JSX
 link { target, label } = R.a { href: href target, children: [ R.text label ] }
+
+watch :: { topic :: Topic, lesson :: Lesson, number :: Int } -> Action
+watch { topic, lesson, number } = { target: roomOf topic lesson, label: "Assistir a aula " <> show number <> " de " <> topic.title }
+
+lectureStep :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
+lectureStep { topic, lesson, number } = R.a
+  { className: "next-step " <> look.tone
+  , href: href (roomOf topic lesson)
+  , children:
+      [ R.span { className: "next-step-art", children: [ look.art ] }
+      , R.span
+          { className: "next-step-text"
+          , children:
+              [ R.small_ [ R.text ("Próxima aula · " <> topic.title <> " · " <> show number <> " de " <> show (Array.length topic.lessons) <> " · " <> show lesson.minutes <> " min") ]
+              , R.strong_ [ R.text lesson.title ]
+              ]
+          }
+      , Icon.play
+      ]
+  }
+  where
+  look = Look.track topic.track
 
 nextStep :: Topic -> JSX
 nextStep topic = R.a

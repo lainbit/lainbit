@@ -14,10 +14,10 @@ import Lainbit.Player as Player
 import Lainbit.Route (Corner(..), Route(..), href)
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
-import Lainbit.Types (Course(..), Lesson, Topic)
+import Lainbit.Types (Course(..), Lesson, Status(..), Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, duration, markButtons, roomOf)
-import Lainbit.View.Parts (Update, goalList, looseLessons, slices)
+import Lainbit.View.Parts (Update, goalList, goalsDone, looseLessons, slices)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault)
@@ -113,7 +113,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
                           }
                       ]
                   }
-              , R.div { className: "room-marks", children: [ markButtons classroom topic lesson, maybe empty onward next ] }
+              , R.div { className: "room-marks", children: [ markButtons classroom topic lesson, maybe finish onward next ] }
               ]
           }
       , R.section
@@ -167,6 +167,15 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
     , title: other.title
     , children: [ R.span_ [ R.text "Próxima: ", R.text other.title ], Icon.chevron ]
     }
+
+  finish
+    | topic.status == Learned || isNothing (markOf classroom.visits lesson) = empty
+    | otherwise = R.button
+        { type: "button"
+        , className: "button is-next is-ready"
+        , onClick: handler_ (Stage.shower *> update topic.slug { mark: Just "Done", doneGoals: goalsDone topic })
+        , children: [ R.span_ [ R.text "Concluir ", R.text topic.title ], Icon.chevron ]
+        }
 
   covered slice = R.section
     { className: "room-goals"

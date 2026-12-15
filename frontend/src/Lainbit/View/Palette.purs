@@ -13,6 +13,7 @@ import Lainbit.Route as Route
 import Lainbit.Search (finds)
 import Lainbit.Tree as Tree
 import Lainbit.Types (PageInfo, Topic)
+import Lainbit.View.Lectures (roomOf)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (handler, handler_)
@@ -54,12 +55,14 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
       , run: Route.navigate (Page page.name)
       }
 
+    lectures = if length wanted < 3 then [] else topics >>= \topic -> map (\lesson -> { label: lesson.title, hint: "aula de " <> topic.title, run: Route.navigate (roomOf topic lesson) }) topic.lessons
+
     details = if length wanted < 3 then [] else topics >>= \topic -> map (\goal -> { label: goal.text, hint: topic.title, run: Route.navigate (Topic topic.slug) }) topic.goals
 
     isNew = wanted /= "" && not (Array.any (\page -> toLower page.name == toLower wanted) pages)
 
     choices :: Array Choice
-    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> details <> [ { label: "Seu progresso", hint: "dias seguidos e trilhas", run: Route.navigate Route.Progress }, { label: "Personalizar", hint: "tema, fontes e formato", run: onCustomize } ]) <> map _.choice (Array.filter called commands))
+    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> lectures <> details <> [ { label: "Seu progresso", hint: "dias seguidos e trilhas", run: Route.navigate Route.Progress }, { label: "Personalizar", hint: "tema, fontes e formato", run: onCustomize } ]) <> map _.choice (Array.filter called commands))
       <> if isNew then [ { label: wanted, hint: "criar página", run: onCreate wanted } ] else []
 
     open choice = do
