@@ -51,8 +51,8 @@ type Focus = { focus :: String, choose :: String -> Effect Unit }
 
 focusOptions :: Array { value :: String, title :: String, hint :: String, marks :: Array String }
 focusOptions =
-  [ { value: "vestibular", title: "Vestibular", hint: "Enem, Fuvest e outras provas", marks: [ "is-flame" ] }
-  , { value: "computacao", title: "Computação", hint: "Um curso de faculdade inteiro", marks: [ "is-laptop" ] }
+  [ { value: "vestibular", title: "Vestibular", hint: "Enem, Fuvest e outras", marks: [ "is-flame" ] }
+  , { value: "computacao", title: "Computação", hint: "Curso de faculdade", marks: [ "is-laptop" ] }
   ]
 
 toggled :: String -> String -> String
@@ -75,7 +75,7 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
   isOpen /\ setOpen <- useState' false
 
   let
-    current = fromMaybe { value: "ambos", title: "Vestibular e Computação", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> o.value == focus) focusOptions)
+    current = fromMaybe { value: "ambos", title: "As duas áreas", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> o.value == focus) focusOptions)
 
     isOn o = studies focus o.value
 
@@ -121,7 +121,7 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
         , if isOpen then R.div
             { className: "focus-options"
             , children:
-                [ R.p { className: "focus-hint", children: [ R.text "Marque uma ou as duas. O que ficar desmarcado some da barra." ] }
+                [ R.p { className: "focus-hint", children: [ R.text "Pode marcar as duas." ] }
                 , R.ul { role: "menu", children: map option focusOptions }
                 , R.button { type: "button", className: "focus-done", onClick: handler_ (setOpen false), children: [ R.text "Pronto" ] }
                 ]
