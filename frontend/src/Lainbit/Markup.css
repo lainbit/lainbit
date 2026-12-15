@@ -58,8 +58,43 @@
   }
 
   & .icon {
-    width: 1.15em;
-    height: 1.15em;
+    width: 1.35em;
+    height: 1.35em;
+  }
+
+  & .card-art {
+    --card-tone: #ffa6d3;
+    overflow: visible;
+    stroke-width: 1.7;
+    transition: transform 160ms;
+
+    & .back {
+      fill: color-mix(in srgb, var(--card-tone) 38%, var(--bg));
+      stroke: color-mix(in srgb, var(--card-tone) 70%, transparent);
+    }
+
+    & .front {
+      fill: color-mix(in srgb, var(--card-tone) 16%, var(--bg));
+      stroke: var(--card-tone);
+    }
+
+    & .line {
+      stroke: color-mix(in srgb, var(--card-tone) 85%, #fff);
+      stroke-width: 1.6;
+    }
+
+    & .line.is-short {
+      opacity: 0.6;
+    }
+
+    & .spark {
+      fill: #ffe08a;
+      stroke: none;
+    }
+  }
+
+  &:hover .card-art {
+    transform: rotate(-6deg) scale(1.08);
   }
 
   &:hover {
@@ -80,6 +115,18 @@
 
 .card-tag.is-due::after {
   order: 3;
+}
+
+.card-tag.is-due .card-art {
+  --card-tone: #84dfb8;
+}
+
+.card-tag.is-empty .card-art {
+  --card-tone: color-mix(in srgb, var(--muted) 80%, transparent);
+
+  & .spark {
+    display: none;
+  }
 }
 
 .card-tag.is-empty {

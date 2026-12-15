@@ -82,7 +82,7 @@ type Look = { tag :: JSX, link :: String -> Array JSX -> JSX }
 
 plainLook :: Look
 plainLook =
-  { tag: R.span { className: "card-tag", title: words.cardTag, _data: Object.singleton "label" words.card, children: [ Icon.card ] }
+  { tag: R.span { className: "card-tag", title: words.cardTag, _data: Object.singleton "label" words.card, children: [ Icon.flashcard ] }
   , link: \url children -> R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children }
   }
 

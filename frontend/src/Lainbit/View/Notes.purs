@@ -920,7 +920,7 @@ mkNotes = do
         , onClick: handler stopPropagation \_ ->
             if Array.null cards then apply (Outline.addChild row.id doc)
             else navigate Review
-        , children: [ Icon.card ]
+        , children: [ Icon.flashcard ]
         }
         where
         family = Array.takeWhile (\other -> other.indent > row.indent) (Array.drop 1 (Array.dropWhile (\other -> other.id /= row.id) doc.rows))

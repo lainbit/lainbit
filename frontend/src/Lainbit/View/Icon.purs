@@ -35,6 +35,7 @@ module Lainbit.View.Icon
   , code
   , task
   , card
+  , flashcard
   , formula
   , link
   , unlink
@@ -97,6 +98,24 @@ task = icon [ "M6.500 4h11a2.500 2.500 0 012.500 2.500v11a2.500 2.500 0 01-2.500
 
 card :: JSX
 card = icon [ "M6 8.500h7.500a2 2 0 012 2V18a2 2 0 01-2 2H6a2 2 0 01-2-2v-7.500a2 2 0 012-2z", "M8.500 5.200A2 2 0 0110.300 4H18a2 2 0 012 2v7.700a2 2 0 01-1.200 1.800" ]
+
+flashcard :: JSX
+flashcard = SVG.svg
+  { className: "icon card-art"
+  , viewBox: "0 0 24 24"
+  , children:
+      [ SVG.rect { className: "back", x: "9", y: "2.500", width: "11", height: "14.500", rx: "2.600", transform: "rotate(14 14.500 9.750)" }
+      , SVG.g
+          { transform: "rotate(-7 10 14)"
+          , children:
+              [ SVG.rect { className: "front", x: "4", y: "6.500", width: "12", height: "15", rx: "2.600" }
+              , SVG.path { className: "line", d: "M7.200 11h5.600" }
+              , SVG.path { className: "line is-short", d: "M7.200 14.300h3.400" }
+              , SVG.path { className: "spark", d: "M12.600 17.200l.5 1.100 1.100.5-1.100.5-.5 1.100-.5-1.100-1.100-.5 1.100-.5z" }
+              ]
+          }
+      ]
+  }
 
 formula :: JSX
 formula = icon [ "M17 5H7l6 7-6 7h10" ]
