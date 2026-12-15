@@ -110,13 +110,21 @@ script cells =
   parts = map part cells
   part source =
     let
-      found = chunks source
+      found = withMain (chunks source)
     in
       { inputs: [ mark cellMark ] <> Array.concatMap input found, starts: map _.line found }
   input chunk = [ mark chunkMark ] <> case Array.head chunk.lines of
     Just first | chunk.kind == Alone && Array.length chunk.lines == 1 && String.take 1 first == ":" -> chunk.lines
     _ -> [ ":{" ] <> chunk.lines <> [ ":}" ]
   mark code = "putStr \"\\" <> show code <> "\""
+
+withMain :: Array Chunk -> Array Chunk
+withMain found = case Array.find defines found of
+  Just chunk | not (Array.any calls found) -> Array.snoc found { line: chunk.line, lines: [ "main" ], kind: Alone }
+  _ -> found
+  where
+  defines chunk = chunk.kind == Declaration && Array.any (test (regex "^main\\s*(::|=)")) chunk.lines
+  calls chunk = chunk.kind == Alone && map trim chunk.lines == [ "main" ]
 
 decode :: Array Int -> Effect String
 decode bytes = do
