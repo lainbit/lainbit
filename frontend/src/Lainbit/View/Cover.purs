@@ -113,7 +113,7 @@ mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties,
                 , R.button
                     { type: "button"
                     , title: if pinned then words.unpin else words.pinToSidebar
-                    , className: if pinned then "is-active" else ""
+                    , className: if pinned then "banner-icon is-active" else "banner-icon"
                     , onClick: handler_ (set "fixada" (if pinned then Nothing else Just "sim"))
                     , children: [ Icon.pin ]
                     }
