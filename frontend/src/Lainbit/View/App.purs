@@ -28,6 +28,7 @@ import Lainbit.Route (Corner(..), Route(..))
 import Lainbit.Route as Route
 import Lainbit.Outline as Outline
 import Lainbit.Properties as Properties
+import Lainbit.Focus as Focus
 import Lainbit.Settings as Settings
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
@@ -356,13 +357,14 @@ mkApp = do
           , notes: roomNotes workspace topic
           }
 
-      focus = fromMaybe "ambos" (Object.lookup "foco" settings)
-      studies wanted = focus == "ambos" || focus == wanted
+      longtimeComputing = savedCourse == Just "computacao"
+      newcomerFocus = if longtimeComputing then Focus.Both else Focus.Only Enem
+      focus = fromMaybe newcomerFocus (Object.lookup Focus.settingKey settings >>= Focus.decode)
+      studies = Focus.studies focus
       studied = case focus of
-        "vestibular" -> Enem
-        "computacao" -> Computing
-        _ -> course
-      setFocus chosen = changeSettings (Object.insert "foco" chosen settings)
+        Focus.Only only -> only
+        Focus.Both -> course
+      setFocus chosen = changeSettings (Object.insert Focus.settingKey (Focus.encode chosen) settings)
 
       inExam = case route of
         Exam _ -> true
@@ -464,8 +466,8 @@ mkApp = do
               , fixed: fold
                   [ focusSwitch { focus, choose: setFocus }
                   , places { route, stats: waiting }
-                  , if studies "vestibular" then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
-                  , if not (studies "computacao") then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
+                  , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
+                  , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
               , foot: if Device.active then copyRow ownCopies else empty
               }
@@ -522,7 +524,7 @@ customizeButton = "open-customize"
 type TopBar =
   { route :: Route
   , shownCourse :: Maybe Course
-  , studies :: String -> Boolean
+  , studies :: Course -> Boolean
   , stats :: Maybe Stats
   , hidden :: Boolean
   , onSidebar :: Effect Unit
@@ -549,12 +551,12 @@ topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, custom
               [ tab (route == Journal) Journal "Diário" empty
               , tab inPages Library "Páginas" empty
               , tab (route == Review) Review "Revisar" (due stats)
-              , if not (studies "vestibular") then empty else R.a
+              , if not (studies Enem) then empty else R.a
                   { className: if shownCourse == Just Enem then "tab is-active" else "tab"
                   , href: Route.href (Exam Today)
                   , children: [ R.text "Prova" ]
                   }
-              , if not (studies "computacao") then empty else R.a
+              , if not (studies Computing) then empty else R.a
                   { className: if shownCourse == Just Computing then "tab is-active" else "tab"
                   , href: Route.href Path
                   , children: [ R.text "Computação" ]

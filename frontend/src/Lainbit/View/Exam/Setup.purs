@@ -14,7 +14,9 @@ import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, hourChoice)
 import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Icon as Icon
-import Lainbit.View.Places (focusMarks, focusOptions, studies, toggled)
+import Lainbit.Focus (studies, toggle)
+import Lainbit.Types (Course(..))
+import Lainbit.View.Places (focusMarks, focusOptions)
 import Lainbit.View.Select (Align(..), select)
 import Foreign.Object as Object
 import React.Basic (empty, fragment)
@@ -106,12 +108,12 @@ mkSetup = component "ExamSetup" \desk -> React.do
       }
 
     area o = R.button
-      { key: o.value
+      { key: o.title
       , type: "button"
       , role: "checkbox"
-      , _aria: Object.singleton "checked" (if studies desk.focus o.value then "true" else "false")
-      , className: "area-choice" <> if studies desk.focus o.value then " is-chosen" else ""
-      , onClick: handler_ (desk.setFocus (toggled desk.focus o.value))
+      , _aria: Object.singleton "checked" (if studies desk.focus o.course then "true" else "false")
+      , className: "area-choice" <> if studies desk.focus o.course then " is-chosen" else ""
+      , onClick: handler_ (desk.setFocus (toggle o.course desk.focus))
       , children:
           [ focusMarks o.marks
           , R.span { className: "focus-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text o.hint ] ] }
@@ -119,7 +121,7 @@ mkSetup = component "ExamSetup" \desk -> React.do
           ]
       }
 
-    onlyComputing = not (studies desk.focus "vestibular")
+    onlyComputing = not (studies desk.focus Enem)
 
     begin edit = do
       desk.revise \now -> wake desk.day desk.topics desk.topics (edit now) { ready = true, started = toIso desk.day }

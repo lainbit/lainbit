@@ -1,9 +1,11 @@
-module Lainbit.View.Places (Focus, focusOptions, focusMarks, mkFocusSwitch, places, studies, toggled) where
+module Lainbit.View.Places (focusOptions, focusMarks, mkFocusSwitch, places) where
 
 import Prelude
 
 import Data.Array as Array
 import Data.Maybe (Maybe(..), fromMaybe)
+import Lainbit.Focus (Focus(..), studies, toggle)
+import Lainbit.Types (Course(..), Stats)
 import Lainbit.View.Icon as Icon
 import React.Basic.Hooks (Component, component, useState', (/\))
 import React.Basic.Hooks as React
@@ -11,7 +13,6 @@ import Effect (Effect)
 import Foreign.Object as Object
 import React.Basic.Events (handler_)
 import Lainbit.Route (Route(..), href)
-import Lainbit.Types (Stats)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
@@ -47,22 +48,15 @@ places { route, stats } = R.nav
         ]
     }
 
-type Focus = { focus :: String, choose :: String -> Effect Unit }
+type SwitchProps = { focus :: Focus, choose :: Focus -> Effect Unit }
 
-focusOptions :: Array { value :: String, title :: String, hint :: String, marks :: Array String }
+type Option = { course :: Course, title :: String, hint :: String, marks :: Array String }
+
+focusOptions :: Array Option
 focusOptions =
-  [ { value: "vestibular", title: "Vestibular", hint: "Enem, Fuvest e outras", marks: [ "is-flame" ] }
-  , { value: "computacao", title: "Computação", hint: "Curso de faculdade", marks: [ "is-laptop" ] }
+  [ { course: Enem, title: "Vestibular", hint: "Enem, Fuvest e outras", marks: [ "is-flame" ] }
+  , { course: Computing, title: "Computação", hint: "Curso de faculdade", marks: [ "is-laptop" ] }
   ]
-
-toggled :: String -> String -> String
-toggled focus own
-  | focus == "ambos" = if own == "vestibular" then "computacao" else "vestibular"
-  | focus == own = own
-  | otherwise = "ambos"
-
-studies :: String -> String -> Boolean
-studies focus own = focus == "ambos" || focus == own
 
 focusMarks :: Array String -> JSX
 focusMarks marks = R.span
@@ -70,19 +64,19 @@ focusMarks marks = R.span
   , children: map (\mark -> R.span { key: mark, className: "focus-mark " <> mark, children: [] }) marks
   }
 
-mkFocusSwitch :: Component Focus
+mkFocusSwitch :: Component SwitchProps
 mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
   isOpen /\ setOpen <- useState' false
 
   let
-    current = fromMaybe { value: "ambos", title: "As duas áreas", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> o.value == focus) focusOptions)
+    current = fromMaybe { course: Enem, title: "As duas áreas", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> focus == Only o.course) focusOptions)
 
-    isOn o = studies focus o.value
+    isOn o = studies focus o.course
 
-    isLast o = focus == o.value
+    isLast o = focus == Only o.course
 
     option o = R.li
-      { key: o.value
+      { key: o.title
       , children:
           [ R.button
               { type: "button"
@@ -90,7 +84,7 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
               , role: "menuitemcheckbox"
               , _aria: Object.singleton "checked" (if isOn o then "true" else "false")
               , title: if isLast o then "Pelo menos uma fica marcada" else ""
-              , onClick: handler_ (choose (toggled focus o.value))
+              , onClick: handler_ (choose (toggle o.course focus))
               , children:
                   [ focusMarks o.marks
                   , R.span { className: "focus-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text o.hint ] ] }

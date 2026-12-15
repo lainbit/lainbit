@@ -156,7 +156,7 @@ hintOf = case _ of
   "width" -> Just "Linhas mais curtas ajudam a não se perder no texto."
   "guides" -> Just "Liga os itens de uma lista aos itens de dentro."
   "dock" -> Just "Barra de formatação fixa embaixo, também no computador."
-  "foco" -> Just "O app mostra só o que você estuda. Dá para trocar na barra lateral."
+  "focus" -> Just "O app mostra só o que você estuda. Dá para trocar na barra lateral."
   "start" -> Just "A primeira tela quando você abre o lainbit."
   "week" -> Just "Os últimos 7 dias no topo do Diário."
   "today" -> Just "O próximo assunto para estudar."
