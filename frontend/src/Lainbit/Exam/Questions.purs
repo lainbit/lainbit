@@ -25,6 +25,7 @@ module Lainbit.Exam.Questions
   , examName
   , keyOwner
   , paperName
+  , fetchJson
   ) where
 
 import Prelude
