@@ -109,6 +109,7 @@ type Words =
       , working :: String
       , failed :: String
       , edited :: String
+      , blocked :: String
       }
   }
 
@@ -219,6 +220,7 @@ pt =
       , working: "Rodando"
       , failed: "Deu erro"
       , edited: "Editado"
+      , blocked: "Não rodou: o programa não compilou por causa de um bloco aqui embaixo."
       }
   }
 
@@ -326,6 +328,7 @@ en =
       , working: "Running"
       , failed: "Failed"
       , edited: "Edited"
+      , blocked: "Did not run: the program did not compile because of a block below."
       }
   }
 

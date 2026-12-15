@@ -843,7 +843,7 @@ mkNotes = do
           { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
           , start: \index -> do
               moment <- Run.now
-              shape index _ { phase = Run.Running, items = [], started = moment, took = Nothing }
+              shape index \outcome -> outcome { phase = Run.Running, items = [], started = if outcome.phase == Run.Running then outcome.started else moment, took = Nothing }
           , output: \index items -> shape index _ { items = items }
           , finish: \index -> do
               moment <- Run.now

@@ -28,7 +28,7 @@ import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
 import Lainbit.Code.Worker as Worker
 
-data Language = JavaScript | TypeScript | Python | Sql | Lua | Haskell
+data Language = JavaScript | TypeScript | Python | Sql | Lua | Haskell | Rust
 
 derive instance Eq Language
 
@@ -43,6 +43,7 @@ data Item
   | Failure { text :: String, line :: Maybe Int }
   | Changed Int
   | Cut
+  | Blocked
 
 data Phase = Queued | Loading | Running | Ran | Skipped | Halted | TooSlow | Offline
 
@@ -73,6 +74,7 @@ engine = case _ of
   Sql -> { file: "sql", keep: true, limit: 5000, typescript: false, module: false }
   Lua -> { file: "lua", keep: true, limit: 5000, typescript: false, module: false }
   Haskell -> { file: "haskell", keep: false, limit: 10000, typescript: false, module: false }
+  Rust -> { file: "rust", keep: true, limit: 30000, typescript: false, module: true }
 
 lives :: Ref (Map String Live)
 lives = unsafePerformEffect (Ref.new Map.empty)
@@ -88,6 +90,7 @@ runnable = case _ of
   "sql" -> Just Sql
   "lua" -> Just Lua
   "haskell" -> Just Haskell
+  "rust" -> Just Rust
   _ -> Nothing
 
 key :: Language -> String
@@ -98,6 +101,7 @@ key = case _ of
   Sql -> "sql"
   Lua -> "lua"
   Haskell -> "haskell"
+  Rust -> "rust"
 
 start :: Language -> Array String -> Events -> Effect Unit
 start language cells events = do
@@ -185,4 +189,5 @@ item raw = case raw.kind of
   "error" -> Failure { text: raw.text, line: if raw.line > 0 then Just raw.line else Nothing }
   "changed" -> Changed raw.count
   "cut" -> Cut
+  "blocked" -> Blocked
   _ -> Printed Plain raw.text

@@ -46,6 +46,7 @@ status outcome = case outcome.phase of
   Loading -> Preparing
   Running -> Working
   Ran | Array.any isFailure outcome.items -> Failed
+  Ran | Array.any isBlocked outcome.items -> Stopped
   Ran -> Done outcome.took
   TooSlow -> Failed
   Offline -> Failed
@@ -54,6 +55,9 @@ status outcome = case outcome.phase of
   where
   isFailure = case _ of
     Failure _ -> true
+    _ -> false
+  isBlocked = case _ of
+    Blocked -> true
     _ -> false
 
 engine :: Language -> String
@@ -64,6 +68,7 @@ engine = case _ of
   Sql -> "SQLite"
   Lua -> "Lua"
   Haskell -> "Haskell (MicroHs)"
+  Rust -> "Rust (Miri)"
 
 plainText :: Outcome -> String
 plainText outcome = joinWith "\n" (Array.mapMaybe text outcome.items)
@@ -205,6 +210,7 @@ item onLine index = case _ of
     }
   Changed amount -> R.p { key, className: "output-note is-ok", children: [ R.text (words.code.changed amount) ] }
   Cut -> R.p { key, className: "output-note is-muted", children: [ R.text words.code.cut ] }
+  Blocked -> R.p { key, className: "output-note is-muted", children: [ R.text words.code.blocked ] }
   where
   key = show index
   row at cells = R.tr
