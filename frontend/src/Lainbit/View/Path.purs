@@ -28,6 +28,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Topic (courseTopics, lectureTime)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
+import Lainbit.Words.Study (words)
 
 type Chapter = { number :: Int, stage :: Stage, topics :: Array Topic }
 
@@ -73,16 +74,13 @@ type Props =
 paces :: Array Int
 paces = [ 2, 3, 5, 8, 12, 20 ]
 
-monthNames :: Array String
-monthNames = [ "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro" ]
-
 finishing :: String -> Int -> String
 finishing today days = case map Int.fromString (split (Pattern "-") today) of
   [ Just year, Just month, _ ] ->
     let
       total = year * 12 + month - 1 + Int.round (Int.toNumber days / 30.44)
     in
-      fromMaybe "" (Array.index monthNames (total `mod` 12)) <> " de " <> show (total / 12)
+      words.path.month { month: total `mod` 12, year: total / 12 }
   _ -> ""
 
 isDone :: Chapter -> Boolean
@@ -97,7 +95,7 @@ path { plan, visits, today, pace, setPace } = R.div
           , children:
               [ edge
               , art "Algorithms"
-              , R.h1_ [ R.text "Computação" ]
+              , R.h1_ [ R.text words.computing ]
               , if Array.null chapters then empty else R.p_ [ R.text lead ]
               , case nextLesson visits plan of
                   Just next -> watch next
@@ -108,17 +106,17 @@ path { plan, visits, today, pace, setPace } = R.div
           { className: "pace"
           , children:
               [ R.p_
-                  [ R.text ("Faltam " <> hours remaining <> " de aula. Estudando ")
+                  [ R.text (words.path.remaining (hours remaining))
                   , select
                       { id: ""
                       , className: "pace-choice"
-                      , label: "Horas de estudo por semana"
+                      , label: words.path.pace
                       , align: Start
                       , value: show pace
-                      , options: map (\h -> { value: show h, label: show h <> " h por semana", hint: "" }) paces
+                      , options: map (\h -> { value: show h, label: words.path.perWeek h, hint: "" }) paces
                       , onChange: \value -> setPace (fromMaybe pace (Int.fromString value))
                       }
-                  , R.text (", você termina o curso em " <> finishing today (weeks * 7) <> ".")
+                  , R.text (words.path.finishIn (finishing today (weeks * 7)))
                   ]
               ]
           }
@@ -126,10 +124,10 @@ path { plan, visits, today, pace, setPace } = R.div
       , if Array.null chapters then empty else R.p
           { className: "path-more"
           , children:
-              [ R.text ("Além do curso, há " <> show (Array.length optional) <> " disciplinas optativas para quando der vontade. ")
-              , R.a { href: href (Trail ""), children: [ R.text "Ver todas as áreas" ] }
-              , R.text " ou "
-              , R.a { href: href Projects, children: [ R.text "escolher um projeto" ] }
+              [ R.text (words.path.electives (Array.length optional))
+              , R.a { href: href (Trail ""), children: [ R.text words.path.allAreas ] }
+              , R.text words.path.or
+              , R.a { href: href Projects, children: [ R.text words.path.pickProject ] }
               , R.text "."
               ]
           }
@@ -155,20 +153,20 @@ path { plan, visits, today, pace, setPace } = R.div
             { className: "button primary"
             , href: href (roomOf topic lesson)
             , title: lesson.title
-            , children: [ Icon.play, R.text ((if Lessons.resumeAt visits lesson == Nothing then "Assistir a aula " else "Continuar a aula ") <> show number <> " de " <> topic.title) ]
+            , children: [ Icon.play, R.text ((if Lessons.resumeAt visits lesson == Nothing then words.path.watch else words.path.resume) number topic.title) ]
             }
-        , R.a { className: "button", href: href (Topic topic.slug), children: [ R.text "Ver a disciplina" ] }
+        , R.a { className: "button", href: href (Topic topic.slug), children: [ R.text words.path.openSubject ] }
         ]
     }
 
   lead = case current of
-    Nothing | not (Array.null chapters) -> "Você terminou os " <> show (Array.length chapters) <> " semestres. Agora é escolher as optativas e aprofundar."
-    Just chapter | learned > 0 -> "Você está no " <> show chapter.number <> "º semestre, " <> chapter.stage.name <> ". " <> show learned <> " de " <> show (Array.length onPath) <> " disciplinas concluídas."
-    _ -> "Um curso completo para estudar sozinho: " <> show (Array.length onPath) <> " disciplinas em " <> show (Array.length chapters) <> " semestres, cada uma com aulas inteiras de universidade, de graça. Nunca programou? Comece pela primeira."
+    Nothing | not (Array.null chapters) -> words.path.finished (Array.length chapters)
+    Just chapter | learned > 0 -> words.path.current { number: chapter.number, name: chapter.stage.name, learned, total: Array.length onPath }
+    _ -> words.path.welcome { subjects: Array.length onPath, semesters: Array.length chapters }
 
   begin topic = R.div
     { className: "actions"
-    , children: [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then "Continuar " else "Começar por ") <> topic.title) ] } ]
+    , children: [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then words.path.continue else words.path.startWith) topic.title) ] } ]
     }
 
   chapterView chapter =
@@ -189,8 +187,8 @@ path { plan, visits, today, pace, setPace } = R.div
                 { className: "stage-body"
                 , children:
                     [ R.header_
-                        [ R.h2_ [ R.small_ [ R.text (show chapter.number <> "º semestre") ], R.text chapter.stage.name ]
-                        , R.span { className: "stage-count", children: [ R.text (show count <> " de " <> show (Array.length chapter.topics) <> lectureTime chapter.topics) ] }
+                        [ R.h2_ [ R.small_ [ R.text (words.path.semester chapter.number) ], R.text chapter.stage.name ]
+                        , R.span { className: "stage-count", children: [ R.text (words.outOf count (Array.length chapter.topics) <> lectureTime chapter.topics) ] }
                         ]
                     , R.p { className: "stage-summary", children: [ R.text chapter.stage.summary ] }
                     , R.ul { className: "stage-topics", children: map topicRow chapter.topics }
@@ -225,9 +223,9 @@ path { plan, visits, today, pace, setPace } = R.div
         }
 
   stateWord topic = case topic.status of
-    Learned -> "aprendido"
-    Learning -> "estudando"
-    Available -> "liberado"
+    Learned -> words.path.state.learned
+    Learning -> words.path.state.learning
+    Available -> words.path.state.available
     Locked -> case Array.find (\t -> Array.elem t.slug topic.prereqs && t.status /= Learned) plan.topics of
-      Just missing -> "depois de " <> missing.title
-      Nothing -> "mais adiante"
+      Just missing -> words.path.state.after missing.title
+      Nothing -> words.path.state.later

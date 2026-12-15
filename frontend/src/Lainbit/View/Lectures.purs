@@ -19,6 +19,7 @@ import Lainbit.View.Icon as Icon
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
+import Lainbit.Words.Study (words)
 
 type Classroom = { visits :: Visits, mark :: Topic -> Lesson -> Maybe Mark -> Effect Unit }
 
@@ -34,7 +35,7 @@ lectureList classroom topic lessons = R.ul { className: "lectures", children: ma
             { className: "lecture-text"
             , children:
                 [ R.a { href: href (roomOf topic lesson), children: [ R.text lesson.title ] }
-                , R.p_ [ R.text (lesson.teacher <> maybe "" (\seconds -> ", parou em " <> clock seconds) (resumeAt classroom.visits lesson)) ]
+                , R.p_ [ R.text (lesson.teacher <> maybe "" (words.lectures.stoppedAt <<< clock) (resumeAt classroom.visits lesson)) ]
                 ]
             }
         , markButtons classroom topic lesson
@@ -60,23 +61,23 @@ markButtons :: Classroom -> Topic -> Lesson -> JSX
 markButtons { visits, mark } topic lesson = R.div
   { className: "marks"
   , role: "group"
-  , _aria: Object.singleton "label" ("Como foi a aula: " <> lesson.title)
+  , _aria: Object.singleton "label" (words.lectures.howWas lesson.title)
   , children: map button (maybe choices (\chosen -> Array.filter (\choice -> choice.mark == chosen) choices) current)
   }
   where
   current = markOf visits lesson
 
   choices =
-    [ { mark: Watched, label: "Assisti", icon: Icon.check }
-    , { mark: Skipped, label: "Não precisei", icon: Icon.skip }
-    , { mark: Unhelpful, label: "Não ajudou", icon: Icon.thumbDown }
+    [ { mark: Watched, label: words.lectures.watched, icon: Icon.check }
+    , { mark: Skipped, label: words.lectures.skipped, icon: Icon.skip }
+    , { mark: Unhelpful, label: words.lectures.unhelpful, icon: Icon.thumbDown }
     ]
 
   button choice = R.button
     { key: markName choice.mark
     , type: "button"
     , className: "mark is-" <> markName choice.mark <> (if isChosen then " is-chosen" else "")
-    , title: if isChosen then "Desmarcar" else ""
+    , title: if isChosen then words.lectures.unmark else ""
     , _aria: Object.singleton "pressed" (if isChosen then "true" else "false")
     , onClick: handler_ (mark topic lesson (if isChosen then Nothing else Just choice.mark))
     , children: [ choice.icon, R.text choice.label ]

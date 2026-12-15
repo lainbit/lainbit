@@ -13,6 +13,7 @@ import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
 import React.Basic.Hooks as React
+import Lainbit.Words.Study (words)
 
 data Corner = OnPath | InAreas | InProjects
 
@@ -40,7 +41,7 @@ mkAreas = do
         | total == 0 = empty
         | otherwise = R.span
             { className: "area-count"
-            , title: show learned <> " de " <> show total <> " disciplinas do curso concluídas"
+            , title: words.areas.done learned total
             , children: [ R.text (show learned <> "/" <> show total) ]
             }
 
@@ -70,15 +71,15 @@ mkAreas = do
                       , className: if folded then "exam-fold" else "exam-fold is-open"
                       , _aria: Object.singleton "expanded" (if folded then "false" else "true")
                       , onClick: handler_ fold
-                      , children: [ R.text "Computação", Icon.chevron ]
+                      , children: [ R.text words.computing, Icon.chevron ]
                       }
                   ]
               }
           , if folded then empty
             else R.ul_
-              [ entry { corner: OnPath, target: Path, label: "Curso", mark: "Algorithms", extra: count }
-              , entry { corner: InAreas, target: Trail "", label: "Áreas", mark: "Foundations", extra: empty }
-              , entry { corner: InProjects, target: Projects, label: "Projetos", mark: "Software", extra: empty }
+              [ entry { corner: OnPath, target: Path, label: words.areas.course, mark: "Algorithms", extra: count }
+              , entry { corner: InAreas, target: Trail "", label: words.areas.areas, mark: "Foundations", extra: empty }
+              , entry { corner: InProjects, target: Projects, label: words.areas.projects, mark: "Software", extra: empty }
               ]
           ]
       }

@@ -20,6 +20,7 @@ import Lainbit.View.Icon as Icon
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
+import Lainbit.Words.Review (words)
 
 type Schedule = { plan :: Plan, day :: Day, revise :: (Plan -> Plan) -> Effect Unit }
 
@@ -33,16 +34,16 @@ topicFinish { schedule: { plan, day, revise }, next, close } topic = R.section
       , R.div
           { className: "finish-body"
           , children:
-              [ R.h2_ [ R.text ("Terminou " <> topic.title) ]
-              , R.p_ [ R.text "Como foi? Isso decide quando ele volta em Revisar." ]
+              [ R.h2_ [ R.text (words.finish.finished topic.title) ]
+              , R.p_ [ R.text words.finish.how ]
               , R.div
                   { className: "finish-choices"
                   , role: "group"
                   , children: map choice
-                      [ { label: "Foi difícil", grade: Just Hard }
-                      , { label: "Foi bem", grade: Just Good }
-                      , { label: "Já sabia", grade: Just Easy }
-                      , { label: "Não voltar", grade: Nothing }
+                      [ { label: words.finish.hard, grade: Just Hard }
+                      , { label: words.finish.good, grade: Just Good }
+                      , { label: words.finish.easy, grade: Just Easy }
+                      , { label: words.finish.never, grade: Nothing }
                       ]
                   }
               , maybe empty onward next
@@ -67,7 +68,7 @@ topicFinish { schedule: { plan, day, revise }, next, close } topic = R.section
         , children: [ R.span_ [ R.text label ], maybe empty (\days -> R.small_ [ R.text (Memory.wait days) ]) (waitFor day topic.slug settled) ]
         }
 
-  onward other = R.a { className: "button", href: href (Topic other.slug), children: [ R.text ("Próximo: " <> other.title) ] }
+  onward other = R.a { className: "button", href: href (Topic other.slug), children: [ R.text (words.finish.next other.title) ] }
 
 listFinish :: { count :: Int, kept :: Boolean, keep :: Effect Unit, close :: Effect Unit } -> JSX
 listFinish { count, kept, keep, close } = R.section
@@ -75,16 +76,16 @@ listFinish { count, kept, keep, close } = R.section
   , role: "status"
   , children:
       [ R.p_
-          if kept then [ R.strong_ [ R.text "Guardada em Revisar" ], R.span_ [ R.text "A lista virou um cartão." ] ]
-          else [ R.strong_ [ R.text "Lista terminada" ], R.span_ [ R.text (show count <> " itens feitos") ] ]
-      , if kept then R.a { className: "button", href: href Review, children: [ R.text "Ver" ] }
-        else R.button { type: "button", className: "primary", onClick: handler_ keep, children: [ R.text "Revisar depois" ] }
+          if kept then [ R.strong_ [ R.text words.finish.kept ], R.span_ [ R.text words.finish.keptNote ] ]
+          else [ R.strong_ [ R.text words.finish.listDone ], R.span_ [ R.text (words.finish.items count) ] ]
+      , if kept then R.a { className: "button", href: href Review, children: [ R.text words.finish.see ] }
+        else R.button { type: "button", className: "primary", onClick: handler_ keep, children: [ R.text words.finish.later ] }
       , closeButton close
       ]
   }
 
 closeButton :: Effect Unit -> JSX
-closeButton close = R.button { type: "button", className: "finish-close", title: "Fechar", onClick: handler_ close, children: [ Icon.close ] }
+closeButton close = R.button { type: "button", className: "finish-close", title: words.finish.close, onClick: handler_ close, children: [ Icon.close ] }
 
 returning :: Schedule -> Topic -> JSX
 returning { plan, day, revise } topic = case waitFor day topic.slug plan of
@@ -92,10 +93,10 @@ returning { plan, day, revise } topic = case waitFor day topic.slug plan of
   Nothing -> R.p
     { className: "returning"
     , children:
-        [ R.text "Fora da revisão. "
-        , R.button { type: "button", onClick: handler_ (revise (settleAs (Just Good) day topic.slug)), children: [ R.text "Voltar a revisar" ] }
+        [ R.text words.finish.out
+        , R.button { type: "button", onClick: handler_ (revise (settleAs (Just Good) day topic.slug)), children: [ R.text words.finish.again ] }
         ]
     }
   Just days
-    | days <= 0 -> R.p { className: "returning", children: [ R.a { href: href Review, children: [ R.text "Está na hora de revisar" ] } ] }
-    | otherwise -> R.p { className: "returning", children: [ R.text (if days == 1 then "Volta em Revisar amanhã" else "Volta em Revisar em " <> Memory.wait days) ] }
+    | days <= 0 -> R.p { className: "returning", children: [ R.a { href: href Review, children: [ R.text words.finish.due ] } ] }
+    | otherwise -> R.p { className: "returning", children: [ R.text (if days == 1 then words.finish.tomorrow else words.finish.returns (Memory.wait days)) ] }

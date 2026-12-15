@@ -33,6 +33,7 @@ import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useState', (/\))
 import React.Basic.Hooks as React
+import Lainbit.Words.Review (words)
 
 type Props =
   { onError :: String -> Effect Unit
@@ -153,7 +154,7 @@ mkReview = component "Review" \{ onError, plan, onAnswered, recalls, schedule, t
     pure (pure unit)
 
   pure case loaded of
-    Nothing -> R.p { className: "muted", children: [ R.text "Carregando..." ] }
+    Nothing -> R.p { className: "muted", children: [ R.text words.loading ] }
     Just session -> case current session of
       Nothing -> finished
         { past: session.past
@@ -267,12 +268,12 @@ finished { past, ahead, others, undo, everything, more } = R.div
               , R.h1_ [ R.text title ]
               , if answered > 0 then R.p_ [ R.text (score <> tomorrow) ] else empty
               , if answered > 0 then tally past else empty
-              , if waiting > 0 && answered == 0 then R.p_ [ R.text "Os cartões novos de hoje acabaram, mas tem mais esperando." ] else empty
+              , if waiting > 0 && answered == 0 then R.p_ [ R.text words.waiting ] else empty
               , R.div
                   { className: "done-actions"
                   , children:
-                      [ if others > 0 then R.button { className: "primary", type: "button", onClick: handler_ everything, children: [ R.text ("Continuar com o resto (" <> show others <> ")") ] } else empty
-                      , if others == 0 && waiting > 0 then R.button { className: "primary", type: "button", onClick: handler_ more, children: [ R.text ("Aprender mais " <> show (min 10 waiting)) ] } else empty
+                      [ if others > 0 then R.button { className: "primary", type: "button", onClick: handler_ everything, children: [ R.text (words.rest others) ] } else empty
+                      , if others == 0 && waiting > 0 then R.button { className: "primary", type: "button", onClick: handler_ more, children: [ R.text (words.learnMore (min 10 waiting)) ] } else empty
                       , maybe empty undoButton undo
                       ]
                   }
@@ -288,24 +289,20 @@ finished { past, ahead, others, undo, everything, more } = R.div
   missed = Array.nubByEq (\a b -> a.cardId == b.cardId) (map _.card (Array.filter (not <<< isRight) (Array.reverse past)))
   waiting = maybe 0 _.waiting ahead
   title
-    | others > 0 = "Esta parte acabou"
-    | answered == 0 = "Nada para revisar hoje"
-    | otherwise = "Revisão de hoje concluída"
-  score = "Você lembrou " <> show right <> " de " <> show answered <> "."
-  tomorrow = case ahead of
-    Just { tomorrow: 0 } -> " Amanhã nenhum volta."
-    Just { tomorrow: 1 } -> " Amanhã volta 1."
-    Just { tomorrow: count } -> " Amanhã voltam " <> show count <> "."
-    Nothing -> ""
+    | others > 0 = words.partDone
+    | answered == 0 = words.nothing
+    | otherwise = words.allDone
+  score = words.score right answered
+  tomorrow = maybe "" (words.tomorrow <<< _.tomorrow) ahead
 
 tally :: Array Answered -> JSX
 tally past = R.ul { className: "tally", children: Array.mapMaybe count grades }
   where
   grades =
-    [ { grade: Again, kind: "again", label: "Errei" }
-    , { grade: Hard, kind: "hard", label: "Difícil" }
-    , { grade: Good, kind: "good", label: "Bom" }
-    , { grade: Easy, kind: "easy", label: "Fácil" }
+    [ { grade: Again, kind: "again", label: words.grades.again }
+    , { grade: Hard, kind: "hard", label: words.grades.hard }
+    , { grade: Good, kind: "good", label: words.grades.good }
+    , { grade: Easy, kind: "easy", label: words.grades.easy }
     ]
 
   count { grade, kind, label } = case Array.length (Array.filter (\answer -> answer.grade == grade) past) of
@@ -321,7 +318,7 @@ missedList :: Array Card -> JSX
 missedList cards = R.section
   { className: "missed"
   , children:
-      [ R.h2_ [ R.text "Vale reler" ]
+      [ R.h2_ [ R.text words.reread ]
       , R.ul_ (map missed cards)
       ]
   }
@@ -338,34 +335,34 @@ recipes :: Int -> JSX
 recipes cards = R.section
   { className: "recipes"
   , children:
-      [ R.h2_ [ R.text (if cards == 0 then "Crie seu primeiro cartão" else "Crie mais cartões") ]
+      [ R.h2_ [ R.text (if cards == 0 then words.firstCard else words.moreCards) ]
       , R.div
           { className: "recipe-list"
           , children:
-              [ recipe Icon.card "Pergunta" "tone-yellow" "/cartão" "A resposta vai dentro, na linha de baixo."
-                  [ R.text "O que é um gene?" ]
-              , recipe Icon.blank "Lacuna" "tone-green" "/lacuna" "Depois selecione a palavra e toque em Lacuna."
-                  (Markup.render "A {{?}} respira")
-              , recipe Icon.choices "Questão" "tone-pink" "/questão" "Alternativas, com uma certa."
-                  [ R.span { className: "option-letter", children: [ Icon.check ] }, R.text "Caatinga" ]
+              [ recipe Icon.card words.question "tone-yellow"
+                  [ R.text words.question.example ]
+              , recipe Icon.blank words.blank "tone-green"
+                  (Markup.render words.blank.example)
+              , recipe Icon.choices words.choice "tone-pink"
+                  [ R.span { className: "option-letter", children: [ Icon.check ] }, R.text words.choice.example ]
               ]
           }
-      , R.a { className: "button", href: href Journal, children: [ Icon.pencil, R.text "Escrever no diário" ] }
+      , R.a { className: "button", href: href Journal, children: [ Icon.pencil, R.text words.journal ] }
       ]
   }
   where
-  recipe icon name tone command how example = R.article
+  recipe icon { name, command, how } tone example = R.article
     { className: "recipe " <> tone
     , children:
         [ R.div { className: "recipe-example", children: example }
         , R.h3_ [ icon, R.text name ]
-        , R.p_ [ R.text "Digite ", R.code_ [ R.text command ], R.text (". " <> how) ]
+        , R.p_ [ R.text words.typing, R.code_ [ R.text command ], R.text (". " <> how) ]
         ]
     }
 
 undoButton :: Effect Unit -> JSX
 undoButton undo = R.button
-  { className: "quiet", type: "button", title: "Desfazer a última resposta (Z)", onClick: handler_ undo, children: [ Icon.undo, R.text "Desfazer" ] }
+  { className: "quiet", type: "button", title: words.undoHint, onClick: handler_ undo, children: [ Icon.undo, R.text words.undo ] }
 
 cardView :: Roadmap -> Schedule -> Session -> Card -> Actions -> JSX
 cardView plan schedule session card actions = R.div
@@ -386,7 +383,7 @@ cardView plan schedule session card actions = R.div
               , R.a
                   { className: "card-source"
                   , href: href (maybe (Page card.page) (Topic <<< _.slug) topic)
-                  , children: [ Icon.page, R.text (maybe (pageTitle card.page) (const "Assunto terminado") topic) ]
+                  , children: [ Icon.page, R.text (maybe (pageTitle card.page) (const words.topicDone) topic) ]
                   }
               , R.div { className: if String.length shownFront > 90 then "card-front is-long" else "card-front", children: Markup.render (body shownFront) }
               , maybe empty recallGoals topic
@@ -399,7 +396,7 @@ cardView plan schedule session card actions = R.div
           { className: "primary"
           , type: "button"
           , onClick: handler_ actions.reveal
-          , children: [ R.text (if isJust topic then "Já tentei, conferir" else "Mostrar resposta"), R.kbd_ [ R.text "espaço" ] ]
+          , children: [ R.text (if isJust topic then words.tried else words.showAnswer), R.kbd_ [ R.text words.space ] ]
           }
       ]
   }
@@ -421,15 +418,15 @@ cardView plan schedule session card actions = R.div
   topicWait grade slug = fromMaybe 1 (waitFor schedule.day slug (recordRecall grade schedule.day slug schedule.plan))
 
   recallGoals t = React.fragment
-    [ R.p_ [ R.text "Explique cada ponto em voz alta, sem olhar." ]
+    [ R.p_ [ R.text words.aloud ]
     , R.ul { className: "recall-goals", children: map (\goal -> R.li { key: goal.text, children: [ R.text goal.text ] }) t.goals }
     ]
 
   withoutNotes t = R.p
     { className: "muted"
     , children:
-        [ R.text "Você ainda não tem notas deste assunto. "
-        , R.a { href: href (Topic t.slug), children: [ R.text "Conferir nas aulas" ] }
+        [ R.text words.noNotes
+        , R.a { href: href (Topic t.slug), children: [ R.text words.lectures ] }
         ]
     }
 
@@ -440,18 +437,18 @@ cardView plan schedule session card actions = R.div
         [ if Array.null card.back then maybe empty withoutNotes topic
           else if Array.null answerLines then empty
           else Markup.renderOutline answerLines
-        , if lapses < 4 then empty else R.p { className: "stubborn", children: [ R.text ("Você já esqueceu este " <> show lapses <> " vezes. Reescrever mais curto costuma resolver.") ] }
+        , if lapses < 4 then empty else R.p { className: "stubborn", children: [ R.text (words.stubborn lapses) ] }
         , R.div { className: if missed then "grades is-single" else "grades", children: grades }
         ]
     }
 
   grades
-    | missed = [ gradeButton "again" Icon.back "Ver de novo daqui a pouco" "1" Again 0 ]
+    | missed = [ gradeButton "again" Icon.back words.againSoon "1" Again 0 ]
     | otherwise =
-        (if isJust card.options then [] else [ gradeButton "again" (bearOf Again) "Errei" "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
-          [ gradeButton "hard" (bearOf Hard) "Difícil" "2" Hard days.hard
-          , gradeButton "good" (bearOf Good) "Bom" "3" Good days.good
-          , gradeButton "easy" (bearOf Easy) "Fácil" "4" Easy days.easy
+        (if isJust card.options then [] else [ gradeButton "again" (bearOf Again) words.grades.again "1" Again (maybe 0 (topicWait Again) card.topic) ]) <>
+          [ gradeButton "hard" (bearOf Hard) words.grades.hard "2" Hard days.hard
+          , gradeButton "good" (bearOf Good) words.grades.good "3" Good days.good
+          , gradeButton "easy" (bearOf Easy) words.grades.easy "4" Easy days.easy
           ]
 
   gradeButton kind icon label key grade wait = R.button
@@ -495,13 +492,13 @@ progressBar done total = R.div
   { id: "review-progress"
   , className: "review-progress"
   , role: "img"
-  , title: show done <> " de " <> show total
+  , title: words.outOf done total
   , children:
       [ R.span
           { className: "review-track"
           , children: [ R.span { className: "is-filled", style: R.css { width: show (if total == 0 then 100 else done * 100 / total) <> "%" } } ]
           }
-      , R.span { className: "review-count", children: [ R.text (show (min total (done + 1)) <> " de " <> show total) ] }
+      , R.span { className: "review-count", children: [ R.text (words.outOf (min total (done + 1)) total) ] }
       ]
   }
 
@@ -511,10 +508,10 @@ subjectChoice plan session choose =
   else select
       { id: "deck-choice"
       , className: "deck-choice"
-      , label: "O que revisar agora"
+      , label: words.what
       , align: Start
       , value: session.only
-      , options: [ choice "" "Tudo" (Array.length session.queue) ] <> map subjectOption tracks <> map pageOption pages
+      , options: [ choice "" words.everything (Array.length session.queue) ] <> map subjectOption tracks <> map pageOption pages
       , onChange: \value -> choose value *> blur "deck-choice"
       }
   where

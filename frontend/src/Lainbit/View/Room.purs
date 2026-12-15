@@ -24,6 +24,7 @@ import React.Basic.DOM.Events (preventDefault)
 import React.Basic.Events (EventHandler, handler, handler_)
 import React.Basic.Hooks (Component, component, readRef, useEffect, useEffectAlways, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
+import Lainbit.Words.Study (words)
 
 type Props =
   { topic :: Topic
@@ -107,7 +108,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
                       , R.button
                           { type: "button"
                           , className: if isFavourite then "is-favourite" else ""
-                          , title: (if isFavourite then "Não preferir mais " else "Preferir ") <> lesson.teacher <> " nesta matéria"
+                          , title: (if isFavourite then words.room.unprefer else words.room.prefer) lesson.teacher
                           , onClick: handler_ (prefer (if isFavourite then Nothing else Just lesson.teacher))
                           , children: [ Icon.heart ]
                           }
@@ -120,16 +121,16 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
           { className: "room-notes"
           , children:
               [ R.header_
-                  [ R.h2_ [ R.text "Notas" ]
-                  , tool "Voltar 10 segundos (Alt+J)" Icon.back (Player.skip (-10))
-                  , tool (if playing then "Pausar (Alt+K)" else "Tocar (Alt+K)") (if playing then Icon.pause else Icon.play) Player.toggle
+                  [ R.h2_ [ R.text words.room.notes ]
+                  , tool words.room.back Icon.back (Player.skip (-10))
+                  , tool (if playing then words.room.pause else words.room.play) (if playing then Icon.pause else Icon.play) Player.toggle
                   , R.button
                       { type: "button"
                       , className: "room-stamp"
-                      , title: "Anotar neste minuto da aula (Alt+M)"
+                      , title: words.room.stampHint
                       , onMouseDown: keepFocus
                       , onClick: handler_ stamp
-                      , children: [ Icon.pencil, R.text ("Anotar " <> clock seconds) ]
+                      , children: [ Icon.pencil, R.text (words.room.stamp (clock seconds)) ]
                       }
                   ]
               , R.div { className: "room-paper", children: [ notes ] }
@@ -142,7 +143,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
               , R.section
                   { className: "room-queue"
                   , children:
-                      [ R.h2_ [ R.text ("Aulas de " <> topic.title), R.span_ [ R.text (show (Lessons.seen classroom.visits queue) <> "/" <> show (Array.length queue)) ] ]
+                      [ R.h2_ [ R.text (words.room.lectures topic.title), R.span_ [ R.text (show (Lessons.seen classroom.visits queue) <> "/" <> show (Array.length queue)) ] ]
                       , R.ol_ (map queued queue)
                       ]
                   }
@@ -165,7 +166,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
     { className: if ended then "button is-next is-ready" else "button is-next"
     , href: href (roomOf topic other)
     , title: other.title
-    , children: [ R.span_ [ R.text "Próxima: ", R.text other.title ], Icon.chevron ]
+    , children: [ R.span_ [ R.text words.room.next, R.text other.title ], Icon.chevron ]
     }
 
   finish
@@ -174,7 +175,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
         { type: "button"
         , className: "button is-next is-ready"
         , onClick: handler_ (Stage.shower *> update topic.slug { mark: Just "Done", doneGoals: goalsDone topic })
-        , children: [ R.span_ [ R.text "Concluir ", R.text topic.title ], Icon.chevron ]
+        , children: [ R.span_ [ R.text words.room.finish, R.text topic.title ], Icon.chevron ]
         }
 
   covered slice = R.section
@@ -210,9 +211,9 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
   failure isBlocked = R.div
     { className: "room-failure"
     , children:
-        [ R.p_ [ R.text (if isBlocked then "Esse vídeo não deixa assistir por aqui." else "O vídeo travou.") ]
-        , if isBlocked then empty else R.button { type: "button", className: "primary", onClick: handler_ retry, children: [ R.text "Tentar de novo" ] }
-        , R.a { className: "button", href: lesson.url, target: "_blank", rel: "noreferrer", children: [ R.text "Abrir no YouTube" ] }
+        [ R.p_ [ R.text (if isBlocked then words.room.blocked else words.room.stuck) ]
+        , if isBlocked then empty else R.button { type: "button", className: "primary", onClick: handler_ retry, children: [ R.text words.room.retry ] }
+        , R.a { className: "button", href: lesson.url, target: "_blank", rel: "noreferrer", children: [ R.text words.room.youtube ] }
         ]
     }
 
@@ -220,12 +221,12 @@ lostRoom :: Course -> String -> JSX
 lostRoom course video = R.article
   { className: "room is-lost"
   , children:
-      [ R.h1_ [ R.text "Não achei essa aula" ]
+      [ R.h1_ [ R.text words.room.lost ]
       , R.div
           { className: "actions"
           , children:
-              [ R.a { className: "button", href: "https://www.youtube.com/watch?v=" <> video, target: "_blank", rel: "noreferrer", children: [ R.text "Abrir no YouTube" ] }
-              , R.a { className: "button", href: href (if course == Enem then Exam Subjects else Path), children: [ R.text (if course == Enem then "Ver as matérias" else "Ver o curso") ] }
+              [ R.a { className: "button", href: "https://www.youtube.com/watch?v=" <> video, target: "_blank", rel: "noreferrer", children: [ R.text words.room.youtube ] }
+              , R.a { className: "button", href: href (if course == Enem then Exam Subjects else Path), children: [ R.text (if course == Enem then words.room.subjects else words.room.course) ] }
               ]
           }
       ]

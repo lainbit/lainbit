@@ -12,6 +12,7 @@ import Lainbit.View.Lectures (Classroom, lectureList)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
+import Lainbit.Words.Study (words)
 
 type Update = String -> TopicUpdate -> Effect Unit
 
@@ -36,7 +37,7 @@ partList { update, favourite, classroom } topic = R.div { className: "parts", ch
     others -> R.section
       { key: "loose-lessons"
       , className: "part"
-      , children: [ R.h3_ [ R.text (if Array.length others == Array.length topic.lessons then "Aulas" else "Mais aulas") ], lectures others ]
+      , children: [ R.h3_ [ R.text (if Array.length others == Array.length topic.lessons then words.parts.lectures else words.parts.more) ], lectures others ]
       }
 
   lectures lessons
@@ -68,7 +69,7 @@ goalList update topic goals = R.ul { className: "goals", children: map goal goal
     }
 
 slices :: Topic -> Array Slice
-slices topic = map fromPart topic.parts <> if Array.null practice then [] else [ { name: "Na prática", goals: practice, lessons: [] } ]
+slices topic = map fromPart topic.parts <> if Array.null practice then [] else [ { name: words.parts.practice, goals: practice, lessons: [] } ]
   where
   fromPart part =
     { name: part.name

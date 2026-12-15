@@ -23,6 +23,7 @@ import Lainbit.Types (Book, Course(..), Resource, Roadmap, Status(..), Topic, co
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
+import Lainbit.Words.Study (words)
 
 courseTopics :: Course -> Roadmap -> Array Topic
 courseTopics course plan = Array.filter (\t -> Array.elem t.track inCourse) plan.topics
@@ -58,7 +59,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
               , kicker
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
-              , if course == Computing && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (show (Array.length topic.lessons) <> " aulas" <> lectureTime [ topic ] <> courseTeacher) ] } else empty
+              , if course == Computing && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (words.topic.lectures (Array.length topic.lessons) <> lectureTime [ topic ] <> courseTeacher) ] } else empty
               , R.div { className: "actions", children: actions }
               , if topic.status == Learned then returning topic else empty
               , look.art
@@ -68,17 +69,17 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
           { className: "topic-body"
           , children:
               [ partList { update, favourite, classroom } topic
-              , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text "Suas notas" ], notes ] }
+              , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text words.topic.notes ], notes ] }
               , practice
               , R.section
                   { className: "panel"
                   , children:
-                      [ R.h2_ [ R.text "Projeto" ]
+                      [ R.h2_ [ R.text words.topic.project ]
                       , R.p_ [ R.text topic.project ]
                       ] <> reading
                   }
-              , neighbours "Antes deste" (Array.filter (\t -> Array.elem t.slug topic.prereqs) plan.topics)
-              , neighbours "Depois deste" (Array.filter (\t -> Array.elem topic.slug t.prereqs) plan.topics)
+              , neighbours words.topic.before (Array.filter (\t -> Array.elem t.slug topic.prereqs) plan.topics)
+              , neighbours words.topic.after (Array.filter (\t -> Array.elem topic.slug t.prereqs) plan.topics)
               ]
           }
       ]
@@ -87,7 +88,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
   look = Look.track topic.track
 
   courseTeacher = case Array.head topic.lessons of
-    Just first | Array.all (\l -> l.teacher == first.teacher) topic.lessons -> " com " <> first.teacher
+    Just first | Array.all (\l -> l.teacher == first.teacher) topic.lessons -> words.topic.with first.teacher
     _ -> ""
 
   kicker
@@ -96,8 +97,8 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
         { className: "topic-kicker"
         , children:
             [ case topic.stage of
-                Just number -> R.a { href: href Path, children: [ R.text (show number <> "º semestre") ] }
-                Nothing -> R.span_ [ R.text "Optativa" ]
+                Just number -> R.a { href: href Path, children: [ R.text (words.path.semester number) ] }
+                Nothing -> R.span_ [ R.text words.topic.elective ]
             , R.a { href: href (Trail topic.track), children: [ R.text (maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)) ] }
             ]
         }
@@ -109,11 +110,11 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
   practice
     | questions == 0 || course /= Enem = empty
     | otherwise = R.section_
-        [ R.h2_ [ R.text "Questões deste tópico" ]
+        [ R.h2_ [ R.text words.topic.practice ]
         , R.p_
             [ R.a
                 { href: href (Exam (Questions topic.slug))
-                , children: [ R.text (if questions == 1 then "Responder 1 questão de prova anterior" else "Responder " <> show questions <> " questões de provas anteriores") ]
+                , children: [ R.text (words.topic.answer questions) ]
                 }
             ]
         ]
@@ -123,14 +124,14 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
   shelf
     | Array.null topic.books = []
     | otherwise =
-        [ R.h2_ [ R.text "Livros" ]
+        [ R.h2_ [ R.text words.topic.books ]
         , R.ul { className: "books", children: map book topic.books }
         ]
 
   links
     | Array.null topic.resources = []
     | otherwise =
-        [ R.h2_ [ R.text "Para ler" ]
+        [ R.h2_ [ R.text words.topic.reading ]
         , R.ul { className: "resources", children: map resource topic.resources }
         ]
 
@@ -143,12 +144,12 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
         , R.span
             { className: "book-text"
             , children:
-                [ R.a { href: b.url, target: "_blank", rel: "noreferrer", title: "Procurar na Amazon", children: [ R.text b.title ] }
+                [ R.a { href: b.url, target: "_blank", rel: "noreferrer", title: words.topic.amazon, children: [ R.text b.title ] }
                 , R.small_ [ R.text b.author ]
                 ]
             }
         , case b.free of
-            Just url -> R.a { className: "book-free", href: url, target: "_blank", rel: "noreferrer", children: [ R.text "Ler grátis" ] }
+            Just url -> R.a { className: "book-free", href: url, target: "_blank", rel: "noreferrer", children: [ R.text words.topic.free ] }
             Nothing -> empty
         ]
     }
@@ -178,25 +179,25 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
     , title: lesson.title
     , children:
         [ Icon.play
-        , R.text (if Lessons.resumeAt classroom.visits lesson == Nothing then "Assistir" else "Continuar a aula")
+        , R.text (if Lessons.resumeAt classroom.visits lesson == Nothing then words.topic.watch else words.topic.resume)
         , R.small_ [ R.text (show (Lessons.seen classroom.visits ordered) <> "/" <> show (Array.length ordered)) ]
         ]
     }
 
   actions = statusActions <> Array.fromFoldable (watch <$> Lessons.upcoming classroom.visits ordered) <>
-    [ button "Anotar" "" (startWriting notesId) ]
+    [ button words.topic.jot "" (startWriting notesId) ]
 
   notesId = "topic-notes"
 
   statusActions = case topic.status of
-    Learned -> [ button "Voltar a estudar" "" (mark (Just "Studying")) ]
+    Learned -> [ button words.topic.studyAgain "" (mark (Just "Studying")) ]
     Learning ->
-      [ button "Marcar como aprendido" "primary" learn
-      , button "Recomeçar" "" (update topic.slug { mark: Nothing, doneGoals: [] })
+      [ button words.topic.markLearned "primary" learn
+      , button words.topic.restart "" (update topic.slug { mark: Nothing, doneGoals: [] })
       ]
     _ ->
-      [ button "Começar a estudar" "primary" (mark (Just "Studying"))
-      , button "Já sei isso" "" learn
+      [ button words.topic.start "primary" (mark (Just "Studying"))
+      , button words.topic.known "" learn
       ]
 
   button label kind effect = R.button

@@ -33,6 +33,7 @@ import Foreign.Object as Object
 import Lainbit.Browser (call, get, page, thing)
 import Lainbit.Device.Progress (Progress, markOf)
 import Lainbit.Types (Status(..))
+import Lainbit.Words.Study (words)
 
 type Subject = { slug :: String, title :: String, summary :: String, track :: String, prereqs :: Array String, goals :: Array String }
 
@@ -53,7 +54,7 @@ load = liftEffect started >>= toAff
     pure promise
   failed = do
     liftEffect (Ref.write Nothing loading)
-    throwError (error "A trilha não carregou. Confira a internet e recarregue a página.")
+    throwError (error words.errors.roadmap)
 
 fetched :: Aff Curriculum
 fetched = do

@@ -6,6 +6,7 @@ import Data.Argonaut.Decode (class DecodeJson, JsonDecodeError(..), decodeJson)
 import Data.Either (Either(..))
 import Data.Maybe (Maybe)
 import Lainbit.Properties (Properties)
+import Lainbit.Words.Study (words)
 
 data Course = Computing | Enem
 
@@ -19,7 +20,7 @@ instance DecodeJson Course where
 
 courseName :: Course -> String
 courseName = case _ of
-  Computing -> "Computação"
+  Computing -> words.computing
   Enem -> "ENEM"
 
 data Status = Locked | Available | Learning | Learned
@@ -36,10 +37,10 @@ instance DecodeJson Status where
 
 statusLabel :: Status -> String
 statusLabel = case _ of
-  Locked -> "Bloqueado"
-  Available -> "Liberado"
-  Learning -> "Estudando"
-  Learned -> "Aprendido"
+  Locked -> words.status.locked
+  Available -> words.status.available
+  Learning -> words.status.learning
+  Learned -> words.status.learned
 
 statusClass :: Status -> String
 statusClass = case _ of
