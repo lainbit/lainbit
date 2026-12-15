@@ -11,6 +11,12 @@
     background-size: 45.5px auto;
     clip-path: inset(0 0 0 3px);
   }
+
+  &.is-map {
+    background-image: url(art/Intelligence.webp);
+    background-position: -22.9px -8.3px;
+    background-size: 48px auto;
+  }
 }
 
 .focus {

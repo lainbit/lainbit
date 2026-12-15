@@ -8,6 +8,7 @@ type Words =
   { journal :: String
   , pages :: String
   , review :: String
+  , overview :: String
   , computing :: String
   , showPages :: String
   , hidePages :: String
@@ -26,8 +27,8 @@ type Words =
       , journal :: String
       , lectureOf :: String -> String
       , topic :: String
-      , progress :: String
-      , progressHint :: String
+      , overview :: String
+      , overviewHint :: String
       , customizeHint :: String
       , create :: String
       , allPages :: String
@@ -63,6 +64,7 @@ pt =
   { journal: "Diário"
   , pages: "Páginas"
   , review: "Revisar"
+  , overview: "Panorama"
   , computing: "Computação"
   , showPages: "Mostrar páginas"
   , hidePages: "Esconder páginas"
@@ -81,8 +83,8 @@ pt =
       , journal: "diário"
       , lectureOf: \topic -> "aula de " <> topic
       , topic: "assunto"
-      , progress: "Seu progresso"
-      , progressHint: "dias seguidos e trilhas"
+      , overview: "Panorama"
+      , overviewHint: "seus números de estudo"
       , customizeHint: "tema, fontes e formato"
       , create: "criar página"
       , allPages: "Todas as páginas"
@@ -115,6 +117,7 @@ en =
   { journal: "Journal"
   , pages: "Pages"
   , review: "Review"
+  , overview: "Overview"
   , computing: "Computing"
   , showPages: "Show pages"
   , hidePages: "Hide pages"
@@ -133,8 +136,8 @@ en =
       , journal: "journal"
       , lectureOf: \topic -> "lecture in " <> topic
       , topic: "topic"
-      , progress: "Your progress"
-      , progressHint: "streak and tracks"
+      , overview: "Overview"
+      , overviewHint: "your study numbers"
       , customizeHint: "theme, fonts and layout"
       , create: "create page"
       , allPages: "All pages"

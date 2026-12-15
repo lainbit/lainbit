@@ -64,7 +64,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     isNew = wanted /= "" && not (Array.any (\page -> toLower page.name == toLower wanted) pages)
 
     choices :: Array Choice
-    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> lectures <> details <> [ { label: words.palette.progress, hint: words.palette.progressHint, run: Route.navigate Route.Progress }, { label: words.customize, hint: words.palette.customizeHint, run: onCustomize } ]) <> map _.choice (Array.filter called commands))
+    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> lectures <> details <> [ { label: words.palette.overview, hint: words.palette.overviewHint, run: Route.navigate Route.Overview }, { label: words.customize, hint: words.palette.customizeHint, run: onCustomize } ]) <> map _.choice (Array.filter called commands))
       <> if isNew then [ { label: wanted, hint: words.palette.create, run: onCreate wanted } ] else []
 
     open choice = do

@@ -108,7 +108,7 @@ type Words =
       , doneNote :: String
       , later :: Int -> String
       }
-  , progress ::
+  , overview ::
       { level :: Int -> Int -> String
       , reviews :: String
       , due :: String
@@ -122,6 +122,33 @@ type Words =
       , more :: String
       , streak :: Int -> String
       , activity :: Int -> String
+      , week :: String
+      , weekDays :: String
+      , weekActs :: String
+      , ofSeven :: Int -> String
+      , versus :: Int -> String
+      , memory :: String
+      , memoryLead :: String
+      , retention :: String
+      , retentionNote :: String
+      , noRetention :: String
+      , unseen :: String
+      , young :: String
+      , mature :: String
+      , lapses :: Int -> String
+      , forecast :: String
+      , today :: String
+      , inDays :: Int -> String
+      , cardsOn :: String -> Int -> String
+      , exam :: String
+      , answered :: String
+      , hitRate :: String
+      , lastMock :: String
+      , essays :: String
+      , focusOn :: String
+      , focusLead :: String
+      , hits :: Int -> Int -> String
+      , noQuestions :: String
       }
   }
 
@@ -247,7 +274,7 @@ pt =
       , doneNote: "Cada um destes já pode ir para o seu portfólio."
       , later: \amount -> "Mais adiante (" <> show amount <> ")"
       }
-  , progress:
+  , overview:
       { level: \level left -> "Nível " <> show level <> ". Faltam " <> show left <> " XP para o próximo."
       , reviews: "Revisões feitas"
       , due: "Cartões para hoje"
@@ -267,6 +294,41 @@ pt =
           0 -> "sem atividade"
           1 -> "1 atividade"
           n -> show n <> " atividades"
+      , week: "Esta semana"
+      , weekDays: "Dias estudados"
+      , weekActs: "Atividades"
+      , ofSeven: \days -> show days <> " de 7"
+      , versus: case _ of
+          0 -> "igual à semana passada"
+          n | n > 0 -> show n <> " a mais que a semana passada"
+          n -> show (negate n) <> " a menos que a semana passada"
+      , memory: "Sua memória"
+      , memoryLead: "O que os seus cartões dizem sobre o que você guardou."
+      , retention: "de chance de lembrar hoje"
+      , retentionNote: "Média estimada entre os cartões que você já revisou."
+      , noRetention: "Revise alguns cartões para ver quanto você lembra."
+      , unseen: "Novos"
+      , young: "Fixando"
+      , mature: "Firmes"
+      , lapses: case _ of
+          0 -> "Nenhum esquecimento até agora"
+          1 -> "1 esquecimento até agora"
+          n -> show n <> " esquecimentos até agora"
+      , forecast: "Revisões das próximas 2 semanas"
+      , today: "hoje"
+      , inDays: case _ of
+          1 -> "amanhã"
+          n -> "em " <> show n <> " dias"
+      , cardsOn: \when amount -> when <> ": " <> counted amount "cartão" "cartões"
+      , exam: "Vestibular"
+      , answered: "Questões feitas"
+      , hitRate: "Taxa de acerto"
+      , lastMock: "Último simulado"
+      , essays: "Média na redação"
+      , focusOn: "Onde focar"
+      , focusLead: "Os assuntos em que você mais erra nas questões."
+      , hits: \right total -> show right <> " de " <> show total
+      , noQuestions: "Faça algumas questões para descobrir onde focar."
       }
   }
   where
@@ -388,7 +450,7 @@ en =
       , doneNote: "Each of these is ready for your portfolio."
       , later: \amount -> "Coming later (" <> show amount <> ")"
       }
-  , progress:
+  , overview:
       { level: \level left -> "Level " <> show level <> ". " <> show left <> " XP to the next one."
       , reviews: "Reviews done"
       , due: "Cards due today"
@@ -406,5 +468,39 @@ en =
       , activity: case _ of
           0 -> "no activity"
           n -> count n "activity" "activities"
+      , week: "This week"
+      , weekDays: "Days studied"
+      , weekActs: "Activities"
+      , ofSeven: \days -> show days <> " of 7"
+      , versus: case _ of
+          0 -> "same as last week"
+          n | n > 0 -> show n <> " more than last week"
+          n -> show (negate n) <> " fewer than last week"
+      , memory: "Your memory"
+      , memoryLead: "What your cards say about what you've kept."
+      , retention: "chance of recalling today"
+      , retentionNote: "Estimated average across the cards you've reviewed."
+      , noRetention: "Review a few cards to see how much you remember."
+      , unseen: "New"
+      , young: "Settling"
+      , mature: "Solid"
+      , lapses: case _ of
+          0 -> "No lapses so far"
+          n -> count n "lapse" "lapses" <> " so far"
+      , forecast: "Reviews over the next 2 weeks"
+      , today: "today"
+      , inDays: case _ of
+          1 -> "tomorrow"
+          n -> "in " <> show n <> " days"
+      , cardsOn: \when amount -> when <> ": " <> count amount "card" "cards"
+      , exam: "Entrance exams"
+      , answered: "Questions done"
+      , hitRate: "Hit rate"
+      , lastMock: "Latest mock"
+      , essays: "Essay average"
+      , focusOn: "Where to focus"
+      , focusLead: "The topics you miss most in questions."
+      , hits: \right total -> show right <> " of " <> show total
+      , noQuestions: "Answer a few questions to find where to focus."
       }
   }

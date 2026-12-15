@@ -26,6 +26,7 @@ places { route, stats } = R.nav
       [ R.ul_
           [ place { label: words.journal, target: Journal, mark: "is-bear", isHere: route == Journal, extra: empty }
           , place { label: words.review, target: Review, mark: "is-cards", isHere: route == Review, extra: due }
+          , place { label: words.overview, target: Overview, mark: "is-map", isHere: route == Overview, extra: empty }
           ]
       ]
   }

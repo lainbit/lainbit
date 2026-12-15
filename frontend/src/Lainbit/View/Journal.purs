@@ -203,7 +203,7 @@ petal index = R.span
 streak :: Int -> JSX
 streak days
   | days == 0 = empty
-  | otherwise = R.a { className: "streak", href: href Progress, children: [ R.text (words.day.streak days) ] }
+  | otherwise = R.a { className: "streak", href: href Overview, children: [ R.text (words.day.streak days) ] }
 
 monthOf :: String -> String
 monthOf = take 3 <<< fromMaybe "" <<< Array.last <<< Array.filter (isNothing <<< Int.fromString) <<< split (Pattern " ") <<< pageTitle

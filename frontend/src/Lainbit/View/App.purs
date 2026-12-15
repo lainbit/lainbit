@@ -52,7 +52,7 @@ import Lainbit.View.Places (mkFocusSwitch, places)
 import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
 import Lainbit.View.Parts (goalsDone)
-import Lainbit.View.Progress (mkProgress)
+import Lainbit.View.Overview (mkOverview)
 import Lainbit.View.Review (mkReview)
 import Lainbit.View.Room (lostRoom, mkRoom)
 import Lainbit.View.Shared (mkShared)
@@ -76,7 +76,7 @@ mkApp = do
   library <- mkLibrary
   review <- mkReview
   notes <- mkNotes
-  progress <- mkProgress
+  overview <- mkOverview
   palette <- mkPalette
   cover <- mkCover
   customize <- mkCustomize
@@ -435,7 +435,7 @@ mkApp = do
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
-        Progress -> keyed "progress" (progress { onError })
+        Overview -> keyed "overview" (overview { onError, studies, exam: examPlan, topics: plan.topics })
         Page name -> maybe (page workspace name) topicScreen (topicNamed name)
         Shared code -> sharedPage { code, pages, onError, onKept: refreshPages }
 
