@@ -36,9 +36,9 @@ import Lainbit.Types (Status(..))
 
 type Subject = { slug :: String, title :: String, summary :: String, track :: String, prereqs :: Array String, goals :: Array String }
 
-type Curriculum = { topics :: Array { saved :: Object Json, subject :: Subject }, tracks :: Array { saved :: Object Json, track :: String } }
+type Curriculum = { topics :: Array { saved :: Object Json, subject :: Subject }, tracks :: Array { saved :: Object Json, track :: String }, stages :: Array Json }
 
-type File = { topics :: Array (Object Json), tracks :: Array (Object Json) }
+type File = { topics :: Array (Object Json), tracks :: Array (Object Json), stages :: Array Json }
 
 loading :: Ref (Maybe (Promise Curriculum))
 loading = unsafePerformEffect (Ref.new Nothing)
@@ -65,7 +65,7 @@ fetched = do
     file :: File <- decodeJson json
     topics <- for file.topics \saved -> { saved, subject: _ } <$> decodeJson (Json.fromObject saved)
     courses <- for file.tracks \saved -> { saved, track: _ } <$> saved .: "track"
-    pure { topics, tracks: courses }
+    pure { topics, tracks: courses, stages: file.stages }
 
 statusOf :: Progress -> Subject -> Status
 statusOf progress { slug, prereqs } =
@@ -78,7 +78,7 @@ statusOf progress { slug, prereqs } =
   isLearned other = (markOf progress other).mark == Just "Done"
 
 roadmap :: Curriculum -> Progress -> Json
-roadmap curriculum progress = encodeJson { topics: map topic curriculum.topics, tracks: tracks curriculum progress }
+roadmap curriculum progress = encodeJson { topics: map topic curriculum.topics, tracks: tracks curriculum progress, stages: curriculum.stages }
   where
   topic { saved, subject } = Object.insert "status" (encodeJson (statusName (statusOf progress subject))) (Object.insert "goals" (encodeJson (goals subject)) saved)
   goals subject = map (\text -> { text, done: Array.elem text (markOf progress subject.slug).doneGoals }) subject.goals

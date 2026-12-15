@@ -68,12 +68,15 @@ type Topic =
   , lessons :: Array Lesson
   , project :: String
   , step :: Maybe Int
+  , stage :: Maybe Int
   , status :: Status
   }
 
 type Track = { track :: String, name :: String, course :: Course, learned :: Int, total :: Int }
 
-type Roadmap = { topics :: Array Topic, tracks :: Array Track }
+type Stage = { name :: String, summary :: String, slugs :: Array String }
+
+type Roadmap = { topics :: Array Topic, tracks :: Array Track, stages :: Array Stage }
 
 type TopicUpdate = { mark :: Maybe String, doneGoals :: Array String }
 

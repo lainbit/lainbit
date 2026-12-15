@@ -226,9 +226,14 @@
     color: var(--ink);
   }
 
-  @media (max-width: 380px) {
+  @media (max-width: 440px) {
+    gap: 5px;
     padding-inline: 3px;
     font-size: 14px;
+  }
+
+  @media (max-width: 380px) {
+    font-size: 13px;
   }
 }
 

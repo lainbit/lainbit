@@ -31,7 +31,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
-import Lainbit.View.Areas (mkAreas)
+import Lainbit.View.Areas (Corner(..), mkAreas)
 import Lainbit.View.Copies (copies, copyRow)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
@@ -53,6 +53,8 @@ import Lainbit.View.Room (lostRoom, mkRoom)
 import Lainbit.View.Sidebar (mkSidebar)
 import Lainbit.View.Topic (courseTopics, topicPage)
 import Lainbit.View.Trail (mkTrail)
+import Lainbit.View.Path (nextOnPath, path)
+import Lainbit.View.Projects (projects)
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -91,7 +93,7 @@ mkApp = do
   initial <- Route.opening case Object.lookup "start" savedSettings of
     Just "notas" -> Library
     Just "vestibular" -> Exam Today
-    Just "trilha" -> Trail ""
+    Just "trilha" -> Path
     _ -> Journal
   component "App" \_ -> React.do
     route /\ setRoute <- useState' initial
@@ -101,7 +103,7 @@ mkApp = do
     visits /\ setVisits <- useState' savedVisits
     customizing /\ setCustomizing <- useState false
     pages /\ setPages <- useState' []
-    plan /\ setPlan <- useState' { topics: [], tracks: [] }
+    plan /\ setPlan <- useState' { topics: [], tracks: [], stages: [] }
     stats /\ setStats <- useState' Nothing
     side /\ setSide <- useState' Nothing
     searching /\ setSearching <- useState' false
@@ -234,6 +236,8 @@ mkApp = do
       setFinishedTopic Nothing
       case route of
         Trail _ -> keepCourse Computing
+        Path -> keepCourse Computing
+        Projects -> keepCourse Computing
         Exam _ -> keepCourse Enem
         Page name -> do
           let names = Array.take 30 (Array.cons name (Array.delete name recent))
@@ -346,6 +350,8 @@ mkApp = do
       shownCourse = case route of
         Exam _ -> Just Enem
         Trail _ -> Just Computing
+        Path -> Just Computing
+        Projects -> Just Computing
         Topic slug -> courseOf (\t -> t.slug == slug)
         Room { slug, video } -> courseOf (\t -> t.slug == slug) <|> courseOf (\t -> Array.any (\l -> Lessons.videoOf l == video) t.lessons)
         _ -> Nothing
@@ -354,21 +360,23 @@ mkApp = do
         topic <- Array.find matches plan.topics
         _.course <$> Array.find (\t -> t.track == topic.track) plan.tracks
 
-      shownTrack = case route of
-        Trail track -> track
-        Topic slug -> trackOf (\t -> t.slug == slug)
-        Room { video } -> trackOf (\t -> Array.any (\l -> Lessons.videoOf l == video) t.lessons)
-        _ -> ""
-
-      trackOf matches = maybe "" _.track (Array.find matches plan.topics)
-
       frame = case route of
         Room _ -> "room"
         Trail _ -> "trail"
+        Path -> "path"
+        Projects -> "projects"
         _ -> Route.href route
+
+      computingCorner = case route of
+        Path -> Just OnPath
+        Trail _ -> Just InAreas
+        Projects -> Just InProjects
+        Topic slug | shownCourse == Just Computing -> Just (if Array.any (\t -> t.slug == slug && isJust t.step) plan.topics then OnPath else InAreas)
+        _ -> Nothing
 
       nextAfter topic = case route of
         Exam _ -> Nothing
+        _ | isJust topic.step -> nextOnPath plan
         _ -> Array.head (Array.filter isFree (Array.filter (\t -> Array.elem topic.slug t.prereqs) plan.topics <> Array.filter (\t -> t.track == topic.track) plan.topics))
 
       isFree topic = topic.status == Available || topic.status == Learning
@@ -379,6 +387,8 @@ mkApp = do
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
+        Path -> path plan
+        Projects -> projects plan
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
@@ -432,7 +442,7 @@ mkApp = do
               , fixed: fold
                   [ places { route, stats: waiting }
                   , examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route }
-                  , areas { tracks: Array.filter (\t -> t.course == Computing) plan.tracks, shown: if shownCourse == Just Computing then Just shownTrack else Nothing }
+                  , areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
               , foot: if Device.active then copyRow ownCopies else empty
               }
@@ -520,6 +530,11 @@ topBar { route, shownCourse, stats, hidden, onSidebar, onSearch, customizing, on
                   , href: Route.href (Exam Today)
                   , children: [ R.text "Prova" ]
                   }
+              , R.a
+                  { className: if shownCourse == Just Computing then "tab is-active" else "tab"
+                  , href: Route.href Path
+                  , children: [ R.text "Computação" ]
+                  }
               ]
           }
       , R.button { className: "search-button", type: "button", title: "Buscar (Ctrl+K)", onClick: handler_ onSearch, children: [ Icon.search ] }
@@ -557,7 +572,7 @@ breadcrumbs pages course = case _ of
     | isJust (journalDay name) -> trailTo [ { label: "Diário", target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Trail "" } ] "Assunto"
+  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Path } ] "Assunto"
   _ -> empty
   where
   library = { label: "Páginas", target: Library }

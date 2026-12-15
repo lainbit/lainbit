@@ -118,7 +118,9 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     , corner "Simulados" Mocks
     , corner "Seu plano" Setup
     , { label: "Todas as páginas", hint: "lista", run: Route.navigate Route.Library }
-    , { label: "Computação", hint: "trilha", run: Route.navigate (Route.Trail "") }
+    , { label: "Trilha de computação", hint: "computação", run: Route.navigate Route.Path }
+    , { label: "Áreas da computação", hint: "computação", run: Route.navigate (Route.Trail "") }
+    , { label: "Projetos", hint: "computação", run: Route.navigate Route.Projects }
     ]
   corner label place = { label, hint: "vestibular", run: Route.navigate (Route.Exam place) }
   topicChoice topic = { label: topic.title, hint: "assunto", run: Route.navigate (Route.Topic topic.slug) }

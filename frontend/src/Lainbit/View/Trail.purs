@@ -16,7 +16,7 @@ import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
 import Lainbit.Teachers (Teachers)
 import Lainbit.Teachers as Teachers
-import Lainbit.Types (Course(..), Roadmap, Status(..), Topic, Track, courseName, statusClass, statusLabel)
+import Lainbit.Types (Course(..), Roadmap, Status(..), Topic, Track, statusClass, statusLabel)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom)
 import Lainbit.View.Parts (Update, goalsDone, partList)
@@ -66,8 +66,8 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
           , children:
               [ edge
               , art "Foundations"
-              , R.h1_ [ R.text (courseName Computing) ]
-              , R.p_ [ R.text "Nunca programou? Comece no 1 e siga os números. O que é opcional espera até dar vontade." ]
+              , R.h1_ [ R.text "Áreas" ]
+              , R.p_ [ R.text ("A computação inteira em " <> show (Array.length own) <> " áreas. Os números são a ordem da trilha; o que é opcional espera até dar vontade.") ]
               , maybe empty begin next
               ]
           }

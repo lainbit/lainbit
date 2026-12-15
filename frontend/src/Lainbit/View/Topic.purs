@@ -45,7 +45,7 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
           { className: "cover"
           , children:
               [ edge
-              , R.a { href: href (if course == Enem then Exam Subjects else Trail topic.track), children: [ R.text (courseName course) ] }
+              , kicker
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
               , R.div { className: "actions", children: actions }
@@ -73,6 +73,19 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
   }
   where
   look = Look.track topic.track
+
+  kicker
+    | course == Enem = R.a { href: href (Exam Subjects), children: [ R.text (courseName course) ] }
+    | otherwise = R.div
+        { className: "topic-kicker"
+        , children:
+            [ case topic.stage of
+                Just number -> R.a { href: href Path, children: [ R.text ("Etapa " <> show number) ] }
+                Nothing -> R.span_ [ R.text "Opcional" ]
+            , R.a { href: href (Trail topic.track), children: [ R.text (maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)) ] }
+            ]
+        }
+
   course = maybe Computing _.course (Array.find (\t -> t.track == topic.track) plan.tracks)
   learn = Stage.shower *> mark (Just "Done")
   mark value = update topic.slug { mark: value, doneGoals: goalsDone topic }

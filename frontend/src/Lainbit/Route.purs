@@ -35,7 +35,9 @@ data Route
   = Journal
   | Library
   | Graph
+  | Path
   | Trail String
+  | Projects
   | Topic String
   | Room { slug :: String, video :: String }
   | Progress
@@ -91,6 +93,8 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "notas" ] -> Library
   [ "#", "mapa" ] -> Graph
   [ "#", "trilha", "enem" ] -> Exam Subjects
+  [ "#", "computacao" ] -> Path
+  [ "#", "computacao", "projetos" ] -> Projects
   [ "#", "trilha" ] -> Trail ""
   [ "#", "trilha", track ] -> Trail track
   [ "#", "assunto", slug ] -> Topic (decodeSegment slug)
@@ -113,6 +117,8 @@ href = case _ of
   Journal -> "#/"
   Library -> "#/notas"
   Graph -> "#/mapa"
+  Path -> "#/computacao"
+  Projects -> "#/computacao/projetos"
   Trail "" -> "#/trilha"
   Trail track -> "#/trilha/" <> track
   Topic slug -> "#/assunto/" <> encodeSegment slug
