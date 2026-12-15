@@ -179,7 +179,7 @@ panel { set, close, removal, icon, scene, color, painted, chooseCover } = R.div
     { key: label
     , type: "button"
     , className: if value == icon then "is-active" else ""
-    , title: label
+    , _aria: Object.singleton "label" label
     , onClick: handler_ (set "icone" value)
     , children: [ maybe Icon.close R.text value ]
     }
