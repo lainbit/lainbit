@@ -45,7 +45,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Journal (mkJournal)
 import Lainbit.View.Library (mkLibrary)
 import Lainbit.View.Notes (mkNotes)
-import Lainbit.View.Places (focusSwitch, places)
+import Lainbit.View.Places (mkFocusSwitch, places)
 import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
 import Lainbit.View.Parts (goalsDone)
@@ -78,6 +78,7 @@ mkApp = do
   room <- mkRoom
   exam <- mkExam
   examGroup <- mkGroup
+  focusSwitch <- mkFocusSwitch
   areas <- mkAreas
   savedExam <- ExamStore.load
   savedRecent <- stored recentKey
@@ -321,6 +322,8 @@ mkApp = do
         , touch
         , onError
         , onSaved: refreshPages
+        , focus
+        , setFocus
         }
 
       touch = when Device.active (Api.run onError Api.touch \_ -> refreshStats)
@@ -459,8 +462,8 @@ mkApp = do
               , onRemove: remove
               , onBeside: setSide <<< Just
               , fixed: fold
-                  [ places { route, stats: waiting }
-                  , focusSwitch { focus, choose: setFocus }
+                  [ focusSwitch { focus, choose: setFocus }
+                  , places { route, stats: waiting }
                   , if studies "vestibular" then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
                   , if not (studies "computacao") then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]

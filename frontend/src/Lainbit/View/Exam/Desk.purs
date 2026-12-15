@@ -44,6 +44,8 @@ type Desk =
   , touch :: Effect Unit
   , onError :: String -> Effect Unit
   , onSaved :: Effect Unit
+  , focus :: String
+  , setFocus :: String -> Effect Unit
   }
 
 type Face = { look :: Look.Look, title :: String, label :: String, lines :: Array String, target :: Route, act :: String }

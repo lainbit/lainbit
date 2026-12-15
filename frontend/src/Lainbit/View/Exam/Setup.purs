@@ -13,8 +13,11 @@ import Lainbit.Exam.Days (fromIso, fromParts, monthLength, monthNames, parts, to
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, hourChoice)
 import Lainbit.View.Exam.Logo (logo)
+import Lainbit.View.Icon as Icon
+import Lainbit.View.Places (focusMarks, focusOptions, studies, toggled)
 import Lainbit.View.Select (Align(..), select)
-import React.Basic (empty)
+import Foreign.Object as Object
+import React.Basic (empty, fragment)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component)
@@ -102,6 +105,22 @@ mkSetup = component "ExamSetup" \desk -> React.do
           ]
       }
 
+    area o = R.button
+      { key: o.value
+      , type: "button"
+      , role: "checkbox"
+      , _aria: Object.singleton "checked" (if studies desk.focus o.value then "true" else "false")
+      , className: "area-choice" <> if studies desk.focus o.value then " is-chosen" else ""
+      , onClick: handler_ (desk.setFocus (toggled desk.focus o.value))
+      , children:
+          [ focusMarks o.marks
+          , R.span { className: "focus-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text o.hint ] ] }
+          , R.span { className: "focus-check", children: [ Icon.check ] }
+          ]
+      }
+
+    onlyComputing = not (studies desk.focus "vestibular")
+
     begin edit = do
       desk.revise \now -> wake desk.day desk.topics desk.topics (edit now) { ready = true, started = toIso desk.day }
       navigate (Exam Today)
@@ -121,7 +140,17 @@ mkSetup = component "ExamSetup" \desk -> React.do
         , R.div
             { className: "sheet setup tone-green"
             , children:
-                [ R.section_ [ R.h2_ [ R.text "Qual prova?" ], R.div { className: "exam-choices", children: map chip roster } ]
+                [ R.section_
+                    [ R.h2_ [ R.text "O que você vai estudar?" ]
+                    , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois. Dá para mudar depois na barra lateral." ] }
+                    , R.div { className: "area-choices", children: map area focusOptions }
+                    ]
+                , if onlyComputing then R.div
+                    { className: "essay-tools"
+                    , children: [ R.a { className: "button primary", href: href Path, children: [ R.text "Ir para Computação" ] } ]
+                    }
+                  else fragment
+                    [ R.section_ [ R.h2_ [ R.text "Qual prova?" ], R.div { className: "exam-choices", children: map chip roster } ]
                 , R.section_ [ R.h2_ [ R.text "Quando é?" ], R.ul { className: "setup-dates", children: map dateRow plan.exams } ]
                 , R.section_
                     [ R.h2_ [ R.text "Quanto tempo por dia?" ]
@@ -145,6 +174,7 @@ mkSetup = component "ExamSetup" \desk -> React.do
                             else R.button { type: "button", className: "quiet", onClick: handler_ (begin identity), children: [ R.text "Pular" ] }
                           ]
                     }
+                    ]
                 ]
             }
         ]

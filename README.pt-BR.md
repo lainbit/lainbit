@@ -43,4 +43,4 @@ seu navegador. O servidor local salva tudo como arquivos Markdown.
   </tr>
 </table>
 
-Para rodar, testar e publicar, veja o [README em inglês](README.md#run).
+Para rodar, testar e publicar, veja o [README em inglês](README.md#run-locally).

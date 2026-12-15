@@ -1,91 +1,48 @@
 <p align="center">
-  <img src="frontend/public/logo.svg" width="96" alt="">
+  <img src="frontend/public/logo.svg" width="88" alt="lainbit logo">
 </p>
 
 <h1 align="center">lainbit</h1>
 
 <p align="center">
-  A computer science course you take on your own, built from free university lectures.<br>
-  <a href="https://lainbit.vercel.app"><b>lainbit.vercel.app</b></a> · <a href="README.pt-BR.md">Leia em português</a>
+  A free, self-taught computer science curriculum with notes and spaced repetition built in.<br>
+  <a href="https://lainbit.vercel.app"><b>Start studying</b></a> · <a href="README.pt-BR.md">Português</a>
 </p>
 
-<p align="center"><img src="docs/banner.webp" alt="lainbit"></p>
+<p align="center"><img src="docs/banner.webp" alt="lainbit, a computer science study app"></p>
 
-lainbit is a study app for computer science. It lines up complete free
-university courses into 8 semesters, in the order a degree would teach them.
+lainbit turns complete free university courses into an 8-semester computer
+science degree you can follow on your own. Python, discrete math, data
+structures, algorithms, operating systems, networks, compilers, machine learning:
+each discipline is one full course, in order, with a place to take notes and
+review what you learned.
 
-There are 8 semesters. The first one starts with Python and some math, the
-fourth gets to algorithms, C and databases, and the last ones cover compilers,
-operating systems, machine learning and distributed systems. Each of the 43
-disciplines (33 required, 10 electives) follows a single course from the first
-lecture to the last.
-
-You watch inside the app and write notes next to the video, stamped with the
-minute you were at. Each module has a few goals to tick off, and anything worth
-remembering can become a spaced repetition card. The course page tells you which
-lecture comes next and, once you say how many hours a week you have, about when
-you'd finish.
-
-Every discipline also lists two or three books (free ones link to the online
-edition) and a small project to build at the end.
-
-Notes are plain blocks with a daily journal, links and backlinks. On the website
-they stay in your browser. The local server saves them as Markdown files.
-
-The interface is in Portuguese.
+- 43 disciplines, 33 required and 10 electives, with prerequisites mapped
+- Lecture notes stamped with the minute of the video
+- Spaced repetition cards and goals for every module
+- Books and a hands-on project for each discipline
+- Block notes, daily journal and backlinks, saved in the browser or as Markdown
 
 <table>
   <tr>
-    <td><img src="docs/course.webp" alt="Course page with semesters, next lecture and finish date"></td>
-    <td><img src="docs/discipline.webp" alt="A discipline with its modules, goals and lectures"></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="docs/areas.webp" alt="Areas of computer science, each with its map of disciplines"></td>
+    <td><img src="docs/course.webp" alt="Computer science course page with semesters and the next lecture"></td>
+    <td><img src="docs/discipline.webp" alt="Data structures discipline with modules, goals and lectures"></td>
   </tr>
 </table>
 
-## Run
+## Run locally
 
-Needs GHC 9.6 or newer, Cabal and Node.
+Needs GHC 9.6+, Cabal and Node.
 
 ```sh
 cd frontend && npm install && npm run build && cd ..
 cabal run lainbit
 ```
 
-Open http://localhost:4747. Notes are Markdown files in `data/`. Set `PORT`,
-`LAINBIT_DATA` or `LAINBIT_STATIC` to change the port, the notes folder or the
-compiled frontend folder.
+Open http://localhost:4747. Notes are saved as Markdown in `data/`. Run the
+tests with `cabal test all`, or build the browser-only site with
+`npm run site` inside `frontend`.
 
-## Test
-
-```sh
-cabal test all
-```
-
-## Static site
-
-```sh
-cd frontend && npm install && npm run site
-```
-
-This writes `frontend/site`, which any static host can serve. Notes then stay in
-the browser. `frontend/public/roadmap.json` mirrors the roadmap in `core`, so
-change both together.
-
-## Desktop
-
-Work in progress, not compiled yet. Needs GHC 9.10 or newer, SDL3, SDL3_ttf and
-pkg-config.
-
-```sh
-cd desktop && LAINBIT_DATA=../data cabal run lainbit-desktop
-```
-
-## Layout
-
-- `core`: pure rules, roadmap content, editor model and tests
-- `storage`: reads and writes the notes on disk
-- `backend`: web server and HTTP API
-- `desktop`: native window
-- `frontend`: PureScript and React app, with the scripts that paint its art
+`core` holds the rules, the curriculum and the tests, `backend` the web server,
+`storage` the files on disk, `frontend` the PureScript app and `desktop` a
+native window that is still in progress.
