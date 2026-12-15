@@ -102,6 +102,10 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
       readRef handle >>= \current -> for_ current _.destroy
       writeRef handle Nothing
 
+  useEffect props.snippet.language do
+    for_ (Run.runnable props.snippet.language) Run.warm
+    pure (pure unit)
+
   useEffect props.snippet.code do
     readRef handle >>= \current -> for_ current \h -> h.sync props.snippet.code
     pure (pure unit)

@@ -8,6 +8,7 @@ module Lainbit.Code.Run
   , runnable
   , problemLine
   , start
+  , warm
   , stop
   , seconds
   , now
@@ -19,7 +20,7 @@ import Data.Array as Array
 import Data.Foldable (for_)
 import Data.Map (Map)
 import Data.Map as Map
-import Data.Maybe (Maybe(..), isJust)
+import Data.Maybe (Maybe(..), isJust, maybe)
 import Effect (Effect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
@@ -61,7 +62,7 @@ type Events =
   , end :: Phase -> Effect Unit
   }
 
-type Engine = { file :: String, keep :: Boolean, limit :: Int, typescript :: Boolean, module :: Boolean }
+type Engine = { file :: String, keep :: Boolean, limit :: Int, typescript :: Boolean, module :: Boolean, warm :: Boolean }
 
 type Live =
   { worker :: Thing
@@ -72,16 +73,32 @@ type Live =
 
 engine :: Language -> Engine
 engine = case _ of
-  JavaScript -> { file: "javascript", keep: false, limit: 5000, typescript: false, module: false }
-  TypeScript -> { file: "javascript", keep: false, limit: 5000, typescript: true, module: false }
-  Python -> { file: "python", keep: true, limit: 15000, typescript: false, module: true }
-  Sql -> { file: "sql", keep: true, limit: 5000, typescript: false, module: false }
-  Lua -> { file: "lua", keep: true, limit: 5000, typescript: false, module: false }
-  Haskell -> { file: "haskell", keep: false, limit: 10000, typescript: false, module: false }
-  Rust -> { file: "rust", keep: true, limit: 30000, typescript: false, module: true }
+  JavaScript -> { file: "javascript", keep: false, limit: 5000, typescript: false, module: false, warm: false }
+  TypeScript -> { file: "javascript", keep: false, limit: 5000, typescript: true, module: false, warm: false }
+  Python -> { file: "python", keep: true, limit: 15000, typescript: false, module: true, warm: false }
+  Sql -> { file: "sql", keep: true, limit: 5000, typescript: false, module: false, warm: false }
+  Lua -> { file: "lua", keep: true, limit: 5000, typescript: false, module: false, warm: false }
+  Haskell -> { file: "haskell", keep: true, limit: 10000, typescript: false, module: false, warm: true }
+  Rust -> { file: "rust", keep: true, limit: 30000, typescript: false, module: true, warm: false }
 
 lives :: Ref (Map String Live)
 lives = unsafePerformEffect (Ref.new Map.empty)
+
+spares :: Ref (Map String Thing)
+spares = unsafePerformEffect (Ref.new Map.empty)
+
+fresh :: Engine -> Effect Thing
+fresh setup = make "Worker" [ thing ("workers/" <> setup.file <> ".js"), thing { "type": if setup.module then "module" else "classic" } ]
+
+warm :: Language -> Effect Unit
+warm language = when setup.warm do
+  ready <- (||) <$> (Map.member name <$> Ref.read spares) <*> (Map.member name <$> Ref.read lives)
+  unless ready do
+    worker <- fresh setup
+    Ref.modify_ (Map.insert name worker) spares
+  where
+  name = key language
+  setup = engine language
 
 tokens :: Ref Int
 tokens = unsafePerformEffect (Ref.new 0)
@@ -114,7 +131,11 @@ start language cells events = do
   existing <- Map.lookup name <$> Ref.read lives
   worker <- case existing of
     Just found -> pure found.worker
-    Nothing -> make "Worker" [ thing ("workers/" <> setup.file <> ".js"), thing { "type": if setup.module then "module" else "classic" } ]
+    Nothing -> do
+      spare <- Map.lookup name <$> Ref.read spares
+      Ref.modify_ (Map.delete name) spares
+      maybe (fresh setup) pure spare
+  warm language
   Ref.modify_ (Map.insert name { worker, token, timer: Nothing, ending: Just (events.end <<< ending) }) lives
   let
     mine = do
@@ -160,6 +181,7 @@ end language reason = do
     if reason /= "finished" || not (engine language).keep then do
       run "terminate" [] found.worker
       Ref.modify_ (Map.delete name) lives
+      warm language
     else Ref.modify_ (Map.insert name found { timer = Nothing, ending = Nothing }) lives
     finishing reason
   where
