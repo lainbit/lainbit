@@ -8,6 +8,7 @@ import Lainbit.Art (art)
 import Lainbit.Copy.Save (Latest)
 import Lainbit.Exam.Days as Days
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Copy (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -31,23 +32,16 @@ copies { today, latest, file, save, bring } = R.div
               , R.p { className: "own-notes-when", role: "status", children: [ status ] }
               ]
           }
-      , R.p_
-          [ R.text "Suas notas ficam só neste navegador. "
-          , R.text "Se ele for limpo ou o aparelho trocar, elas somem. "
-          , R.text "Guarde uma cópia de vez em quando."
-          ]
+      , R.p_ (map R.text words.onlyHere)
       , R.button
           { type: "button"
           , className: "primary"
           , onClick: handler_ save
-          , children: [ Icon.down, R.text "Baixar minhas notas" ]
+          , children: [ Icon.down, R.text words.download ]
           }
-      , hint
-          [ "Vem um .zip com um arquivo para cada página, que abre em qualquer computador. "
-          , "No celular, mande o .zip para você por e-mail ou WhatsApp."
-          ]
-      , R.button { type: "button", onClick: handler_ bring, children: [ R.text "Trazer de uma cópia" ] }
-      , hint [ "Escolha o .zip que você baixou. Nada do que já está aqui é apagado." ]
+      , hint words.downloadHint
+      , R.button { type: "button", onClick: handler_ bring, children: [ R.text words.bring ] }
+      , hint [ words.bringHint ]
       ]
   }
   where
@@ -55,27 +49,27 @@ copies { today, latest, file, save, bring } = R.div
 
   status = case file, latest of
     Just name, _ -> R.span_
-      [ R.strong_ [ R.text "Pronto!" ]
-      , R.text " Procure "
+      [ R.strong_ [ R.text words.ready ]
+      , R.text words.lookFor
       , R.b_ [ R.text name ]
-      , R.text " nos seus downloads."
+      , R.text words.inDownloads
       ]
-    _, Just at -> R.span_ [ R.text "Última cópia ", R.strong_ [ R.text (moment at) ] ]
-    _, Nothing -> R.text "Você ainda não baixou nenhuma cópia"
+    _, Just at -> R.span_ [ R.text words.latest, R.strong_ [ R.text (moment at) ] ]
+    _, Nothing -> R.text words.never
 
-  moment { day, time } = case since today day of
-    "hoje" -> "hoje, às " <> time
-    other -> other
+  moment { day, time } = case Days.fromIso day of
+    Just found | today - found <= 0 -> words.todayAt time
+    _ -> since today day
 
 copyRow :: Props -> JSX
 copyRow { today, latest, file, save } = R.button
   { type: "button"
   , className: "copy-row"
-  , title: "Baixar um arquivo com todas as suas notas"
+  , title: words.rowTitle
   , onClick: handler_ save
   , children:
       [ R.span { className: "exam-mark is-parcel" }
-      , R.span { className: "tree-name", children: [ R.text "Baixar notas" ] }
+      , R.span { className: "tree-name", children: [ R.text words.rowLabel ] }
       , case file of
           Just _ -> fresh
           Nothing -> maybe empty age latest
@@ -85,7 +79,7 @@ copyRow { today, latest, file, save } = R.button
   fresh = R.span
     { className: "copy-when is-fresh"
     , role: "status"
-    , children: [ Icon.check, R.text "baixei" ]
+    , children: [ Icon.check, R.text words.done ]
     }
   age { day } = R.span { className: "copy-when", children: [ R.text (since today day) ] }
 
@@ -93,7 +87,7 @@ since :: Int -> String -> String
 since today = maybe "" (ago <<< (today - _)) <<< Days.fromIso
   where
   ago days
-    | days <= 0 = "hoje"
-    | days == 1 = "ontem"
-    | days < 60 = "há " <> show days <> " dias"
-    | otherwise = "há " <> show (days / 30) <> " meses"
+    | days <= 0 = words.today
+    | days == 1 = words.yesterday
+    | days < 60 = words.daysAgo days
+    | otherwise = words.monthsAgo (days / 30)

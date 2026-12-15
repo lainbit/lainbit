@@ -28,6 +28,7 @@ import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
 import Lainbit.Dom (store, stored)
 import Lainbit.Exam (Plan)
+import Lainbit.Words.Copy (words)
 
 type Latest = { day :: String, time :: String }
 
@@ -56,7 +57,7 @@ save = do
   orFail :: forall a. Maybe a -> Effect a
   orFail = maybe (throwError unreadable) pure
 
-  unreadable = error "Não deu para montar a cópia. Recarregue a página e tente de novo."
+  unreadable = error words.unreadable
 
 withKeeps :: Object String -> Json -> String
 withKeeps keeps source = stringify (maybe source (fromObject <<< withField) (toObject source))

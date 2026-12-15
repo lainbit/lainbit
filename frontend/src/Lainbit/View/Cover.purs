@@ -14,6 +14,7 @@ import Lainbit.Types (Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Notes (Header)
 import Lainbit.View.Swatches (swatches)
+import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -60,13 +61,13 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
       | renamable = R.h1
           { className: "title-edit"
           , children:
-              [ R.span { className: "title-mirror", children: [ R.text (if title == "" then "Sem título" else title) ] }
+              [ R.span { className: "title-mirror", children: [ R.text (if title == "" then words.untitled else title) ] }
               , R.textarea
                   { id: "page-title"
-                  , title: "Nome da página"
+                  , title: words.pageName
                   , rows: 1
                   , spellCheck: false
-                  , placeholder: "Sem título"
+                  , placeholder: words.untitled
                   , value: title
                   , onChange: onEdit \edit -> setTitle (replaceAll (Pattern "\n") (Replacement " ") edit.value)
                   , onBlur: handler_ commit
@@ -82,8 +83,8 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
 
     removal
       | not renamable = empty
-      | confirming = R.button { className: "danger", type: "button", onClick: handler_ remove, children: [ Icon.trash, R.text "Excluir mesmo" ] }
-      | otherwise = R.button { type: "button", onClick: handler_ (setConfirming true), children: [ Icon.trash, R.text "Excluir página" ] }
+      | confirming = R.button { className: "danger", type: "button", onClick: handler_ remove, children: [ Icon.trash, R.text words.reallyRemove ] }
+      | otherwise = R.button { type: "button", onClick: handler_ (setConfirming true), children: [ Icon.trash, R.text words.removePage ] }
 
   pure $ R.header
     { className: "banner"
@@ -97,12 +98,12 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
             , children:
                 [ R.button
                     { type: "button"
-                    , title: if pinned then "Desafixar" else "Fixar na lateral"
+                    , title: if pinned then words.unpin else words.pinToSidebar
                     , className: if pinned then "is-active" else ""
                     , onClick: handler_ (set "fixada" (if pinned then Nothing else Just "sim"))
                     , children: [ Icon.pin ]
                     }
-                , R.button { type: "button", onClick: handler_ (setOpen true), children: [ Icon.sliders, R.text "Personalizar" ] }
+                , R.button { type: "button", onClick: handler_ (setOpen true), children: [ Icon.sliders, R.text words.customize ] }
                 ]
             }
         , if open then panel set (setOpen false) removal icon scene (Object.lookup "cor" properties) else empty
@@ -123,18 +124,18 @@ panel set close removal icon scene color = R.div
           , role: "dialog"
           , tabIndex: -1
           , children:
-              [ R.h3_ [ R.text "Cor" ]
+              [ R.h3_ [ R.text words.color ]
               , swatches color (set "cor")
-              , R.h3_ [ R.text "Ícone" ]
-              , R.div { className: "emojis", children: [ emojiButton Nothing "Nenhum" ] <> map (\e -> emojiButton (Just e) e) emojis }
+              , R.h3_ [ R.text words.icon ]
+              , R.div { className: "emojis", children: [ emojiButton Nothing words.none ] <> map (\e -> emojiButton (Just e) e) emojis }
               , R.input
                   { value: maybe "" identity icon
-                  , placeholder: "Ou cole outro emoji"
+                  , placeholder: words.otherEmoji
                   , maxLength: 8
                   , onChange: onEdit \edit -> set "icone" (if trim edit.value == "" then Nothing else Just (trim edit.value))
                   }
-              , R.h3_ [ R.text "Desenho" ]
-              , R.div { className: "scenes", children: [ sceneButton "nenhuma" "Nenhum" (R.span { className: "no-scene" }) ] <> map (\s -> sceneButton s.name s.label (art s.name)) Look.scenes }
+              , R.h3_ [ R.text words.drawing ]
+              , R.div { className: "scenes", children: [ sceneButton "nenhuma" words.none (R.span { className: "no-scene" }) ] <> map (\s -> sceneButton s.name s.label (art s.name)) Look.scenes }
               , removal
               ]
           }

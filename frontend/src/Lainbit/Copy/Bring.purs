@@ -29,6 +29,7 @@ import Lainbit.Copy.Zip (Method(..), Packed)
 import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
 import Lainbit.Dom (store)
+import Lainbit.Words.Copy (words)
 
 bring :: Effect Unit -> (String -> Effect Unit) -> Effect Unit
 bring settle onError = do
@@ -83,17 +84,10 @@ data Flaw = Foreign | Broken | Locked | Unpackable
 
 explain :: Flaw -> String
 explain = case _ of
-  Foreign ->
-    "Esse arquivo não é uma cópia do lainbit."
-  Broken ->
-    "Esse arquivo veio incompleto ou estragado. Suas notas daqui continuam como estavam. "
-      <> "Baixe ou envie o arquivo de novo."
-  Locked ->
-    "Esse .zip tem senha. Abra no computador e " <> choose
-  Unpackable ->
-    "Este navegador não consegue abrir esse .zip. Abra você e " <> choose
-  where
-  choose = "escolha o arquivo " <> fullCopy <> " que está dentro dele."
+  Foreign -> words.notACopy
+  Broken -> words.broken
+  Locked -> words.locked fullCopy
+  Unpackable -> words.unpackable fullCopy
 
 fail :: forall a. Flaw -> Aff a
 fail = throwError <<< error <<< explain

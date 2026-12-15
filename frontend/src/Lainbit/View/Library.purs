@@ -16,6 +16,7 @@ import Lainbit.Properties (Properties)
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (PageInfo, Topic)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.SVG as SVG
@@ -47,13 +48,13 @@ mkLibrary = component "Library" \{ pages, topics, asGraph, onNew } -> React.do
             , children:
                 [ edge
                 , art "Portuguese"
-                , R.h1_ [ R.text "Páginas" ]
+                , R.h1_ [ R.text words.pages ]
                 , R.div
                     { className: "actions"
                     , children:
-                        [ R.button { type: "button", onClick: handler_ onNew, children: [ Icon.plus, R.text "Nova página" ] }
-                        , R.a { className: if asGraph then "choice" else "choice is-active", href: href Library, children: [ R.text "Galeria" ] }
-                        , R.a { className: if asGraph then "choice is-active" else "choice", href: href Graph, children: [ R.text "Mapa" ] }
+                        [ R.button { type: "button", onClick: handler_ onNew, children: [ Icon.plus, R.text words.newPage ] }
+                        , R.a { className: if asGraph then "choice" else "choice is-active", href: href Library, children: [ R.text words.gallery ] }
+                        , R.a { className: if asGraph then "choice is-active" else "choice", href: href Graph, children: [ R.text words.map ] }
                         ]
                     }
                 ]

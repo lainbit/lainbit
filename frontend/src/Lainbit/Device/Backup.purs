@@ -30,6 +30,7 @@ import Foreign.Object as Object
 import Lainbit.Device.Fields (list, number, record, text, value, whole)
 import Lainbit.Device.Page (checkName, keyOf, linesFrom)
 import Lainbit.Device.Progress as Progress
+import Lainbit.Words.Copy (words)
 import Lainbit.Device.Store (pageNames, readBlocks, readJson, readPage, readProgress, reviseProgress, writeBlocks, writeJson)
 
 type Copy = { pages :: Array { name :: String, blocks :: Json }, rest :: Object Json }
@@ -53,7 +54,7 @@ backup = do
 
 bringBack :: String -> Effect Unit
 bringBack file = case copyFrom file of
-  Nothing -> throw "Esse arquivo não é uma cópia do lainbit."
+  Nothing -> throw words.notACopy
   Just { pages, rest } -> do
     names <- pageNames
     void (foldM bringPage (Map.fromFoldable (map (\name -> Tuple (keyOf name) name) (Array.reverse names))) pages)
@@ -91,7 +92,7 @@ bringPage names { name, blocks } = do
   else beside 1
   where
   isSame other = stringify other == stringify blocks
-  base = name <> " (da cópia)"
+  base = words.fromCopy name
 
   beside number = case Map.lookup (keyOf candidate) names of
     Nothing -> write candidate

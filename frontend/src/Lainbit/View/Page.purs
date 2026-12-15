@@ -21,6 +21,7 @@ import Lainbit.Tree as Tree
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Notes as Notes
 import Lainbit.View.PageMark (pageMark)
+import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic (fragment) as React
 import React.Basic.DOM as R
@@ -94,7 +95,7 @@ context plan pages create name links = React.fragment
   subpages = R.section
     { className: "subpages"
     , children: map subpage (Tree.childrenOf pages name) <>
-        [ R.button { type: "button", onClick: handler_ (create (Just name)), children: [ Icon.plus, R.text "Página aqui dentro" ] } ]
+        [ R.button { type: "button", onClick: handler_ (create (Just name)), children: [ Icon.plus, R.text words.pageInside ] } ]
     }
 
   subpage child = R.a
@@ -109,7 +110,7 @@ beside { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, 
   , children:
       [ R.header_
           [ R.h2_ [ R.a { href: href (Page name), children: [ R.text (pageTitle name) ] } ]
-          , R.button { type: "button", title: "Fechar", onClick: handler_ close, children: [ Icon.close ] }
+          , R.button { type: "button", title: words.close, onClick: handler_ close, children: [ Icon.close ] }
           ]
       , keyed name $ notes
           { name
@@ -132,7 +133,7 @@ beside { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, 
 backlinks :: Array Backlink -> JSX
 backlinks links
   | Array.null links = empty
-  | otherwise = R.section { className: "panel", children: [ R.h2_ [ R.text "Citada em" ] ] <> map backlink links }
+  | otherwise = R.section { className: "panel", children: [ R.h2_ [ R.text words.mentionedIn ] ] <> map backlink links }
       where
       backlink link = R.div
         { className: "backlink"
