@@ -22,6 +22,7 @@
   --code-string: #84dfb8;
   --code-number: #ffa653;
   --code-function: var(--text);
+  --code-problem: #ff8f8f;
   --reach: 800px;
 
   @media (max-width: 760px) {
@@ -137,6 +138,7 @@
   --code-type: #1464a5;
   --code-string: #1b7347;
   --code-number: #a84c05;
+  --code-problem: #b3261e;
 }
 
 [data-accent="azul"] {

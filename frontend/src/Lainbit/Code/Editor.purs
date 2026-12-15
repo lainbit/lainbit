@@ -28,6 +28,8 @@ type Options =
   , onLeaveDown :: Effect Unit
   , onRemove :: Effect Unit
   , onEscape :: Effect Unit
+  , onRun :: Effect Boolean
+  , onRunAlone :: Effect Boolean
   }
 
 type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit }
@@ -118,6 +120,8 @@ mount parent options = do
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
     , binding "ArrowDown" (leave (\lines line -> line == lines) options.onLeaveDown)
     , binding "Escape" \_ -> true <$ options.onEscape
+    , binding "Shift-Enter" \_ -> options.onRun
+    , binding "Mod-Shift-Enter" \_ -> options.onRunAlone
     , binding "Mod-Enter" \_ -> true <$ options.onLeaveDown
     , binding "Backspace" \view -> do
         size <- docOf view >>= get "length"

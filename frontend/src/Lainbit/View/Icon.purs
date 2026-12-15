@@ -57,6 +57,7 @@ module Lainbit.View.Icon
   , down
   , pin
   , play
+  , stop
   , skip
   , thumbDown
   , pause
@@ -192,6 +193,9 @@ back = icon [ "M4.500 5v5h5", "M4.900 10a8 8 0 111 6.500" ]
 
 play :: JSX
 play = icon [ "M6.500 5l11 7-11 7z" ]
+
+stop :: JSX
+stop = icon [ "M7 7h10v10H7z" ]
 
 heart :: JSX
 heart = icon [ "M12 20C5 15 3 12 3 8.500a4.500 4.500 0 019-1 4.500 4.500 0 019 1c0 3.500-2 6.500-9 11.500z" ]

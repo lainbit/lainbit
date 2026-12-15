@@ -8,6 +8,8 @@ import Data.Array as Array
 import Data.Foldable (foldl, for_)
 import Data.Int (fromString)
 import Data.Int as Int
+import Data.Map (Map)
+import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), contains, split, stripPrefix, stripSuffix, toLower, toUpper, trim)
 import Data.String.CodeUnits (length, toCharArray)
@@ -21,6 +23,8 @@ import Lainbit.Api as Api
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
 import Lainbit.Code as Code
+import Lainbit.Code.Output (Outcome)
+import Lainbit.Code.Run as Run
 import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
 import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn, onMouseOver)
@@ -129,6 +133,7 @@ mkNotes = do
     lastSwap <- useRef (Nothing :: Maybe { id :: Int, without :: String, literal :: { text :: String, caret :: Int } })
     styles <- useRef ([] :: Array Mark)
     linkRequests /\ setLinkRequests <- useState 0
+    outputs /\ setOutputs <- useState (Map.empty :: Map Int Outcome)
 
     let
       doc = history.current
@@ -276,6 +281,10 @@ mkNotes = do
             setMathSpot (Just { id: c.id, value: Rich.shown source, caret: visibleAt end })
           OnFirstLine -> landOn (rowId c.id) false
           OnLastLine -> landOn (rowId c.id) true
+      pure (pure unit)
+
+    useEffect name do
+      setOutputs (const Map.empty)
       pure (pure unit)
 
     useEffect { isLoaded: isJust loaded, foldedTexts } do
@@ -799,9 +808,35 @@ mkNotes = do
         , onRemove: do
             change (Outline.setText row.id "" doc)
             moveIn (Outline.setText row.id "" doc) { id: row.id, offset: 0 }
+        , outcome: Map.lookup row.id outputs
+        , onRun: for_ (Run.runnable snippet.language) (runCells cells)
+        , onRunAlone: for_ (Run.runnable snippet.language) (runCells (Array.takeEnd 1 cells))
+        , alone: Array.length cells < 2
+        , onStop: for_ (Run.runnable snippet.language) Run.stop
+        , onClear: setOutputs (Map.delete row.id)
         }
         where
         end = String.length row.text
+        notebook = Array.mapMaybe (\other -> { id: other.id, snippet: _ } <$> Code.fromText other.text) doc.rows
+          # Array.filter (\cell -> cell.snippet.language == snippet.language)
+        cells = maybe [] (\index -> Array.take (index + 1) notebook) (Array.findIndex (\cell -> cell.id == row.id) notebook)
+        runCells chosen language = do
+          let
+            ids = map _.id chosen
+            shape index reshape = for_ (Array.index ids index) \id -> setOutputs (Map.update (Just <<< reshape) id)
+          Run.start language (map _.snippet.code chosen)
+            { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
+            , start: \index -> shape index _ { phase = Run.Running, items = [] }
+            , output: \index items -> shape index _ { items = items }
+            , finish: \index -> shape index _ { phase = Run.Ran }
+            , end: \phase -> setOutputs \current -> foldl (\kept id -> Map.update (settle phase) id kept) current ids
+            }
+          setOutputs \current -> foldl (\kept id -> Map.insert id { phase: Run.Queued, items: [] } kept) current ids
+        settle phase outcome
+          | outcome.phase == Run.Running = Just outcome { phase = phase }
+          | outcome.phase == Run.Queued && phase == Run.Offline = Nothing
+          | Array.elem outcome.phase [ Run.Queued, Run.Loading ] = Just outcome { phase = if phase == Run.Ran then Run.Skipped else phase }
+          | otherwise = Just outcome
 
       tableView row table = tableEditor
         { area: rowId row.id

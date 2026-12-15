@@ -10,16 +10,21 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (for_)
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), maybe)
 import Data.Nullable (Nullable, null)
 import Data.String (Pattern(..), stripPrefix, stripSuffix, trim)
 import Data.String.CodeUnits (drop, indexOf, take)
 import Effect (Effect)
 import Lainbit.Code.Editor (Handle, languages, mount)
+import Lainbit.Code.Output (Outcome, isBusy, output)
+import Lainbit.Code.Run as Run
+import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
 import Lainbit.Words.Editor (words)
+import React.Basic (empty)
 import React.Basic.DOM as R
-import React.Basic.Events (handler_)
+import React.Basic.DOM.Events (preventDefault)
+import React.Basic.Events (handler, handler_)
 import React.Basic.Hooks (Component, component, readRef, readRefMaybe, useEffect, useRef, writeRef)
 import React.Basic.Hooks as React
 import Web.DOM (Node)
@@ -51,6 +56,12 @@ type Props =
   , onLeaveUp :: Effect Unit
   , onLeaveDown :: Effect Unit
   , onRemove :: Effect Unit
+  , outcome :: Maybe Outcome
+  , onRun :: Effect Unit
+  , onRunAlone :: Effect Unit
+  , alone :: Boolean
+  , onStop :: Effect Unit
+  , onClear :: Effect Unit
   }
 
 mkCodeEditor :: Component Props
@@ -76,6 +87,8 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
         , onLeaveDown: readRef latest >>= _.onLeaveDown
         , onRemove: readRef latest >>= _.onRemove
         , onEscape: readRef latest >>= _.onEscape
+        , onRun: readRef latest >>= runWith _.onRun
+        , onRunAlone: readRef latest >>= runWith _.onRunAlone
         }
       writeRef handle (Just mounted)
     pure do
@@ -95,20 +108,59 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
     known = Array.elem props.snippet.language languages
     choices = if known || props.snippet.language == "" then languages else Array.cons props.snippet.language languages
     option name = { value: name, label: words.code.languageName name, hint: "" }
+    busy = maybe false isBusy props.outcome
+    runner = case Run.runnable props.snippet.language of
+      Nothing -> empty
+      Just _ -> R.button
+        { className: "code-run" <> if busy then " is-busy" else ""
+        , type: "button"
+        , title: if busy then words.code.stop else words.code.runHint
+        , onMouseDown: handler preventDefault \_ -> pure unit
+        , onClick: handler_ (if busy then props.onStop else props.onRun)
+        , children:
+            [ if busy then Icon.stop else Icon.play
+            , R.span_ [ R.text (if busy then words.code.stop else words.code.run) ]
+            ]
+        }
+    single = case Run.runnable props.snippet.language of
+      Just _ | not busy && not props.alone -> R.button
+        { className: "code-run is-quiet"
+        , type: "button"
+        , title: words.code.runAloneHint
+        , onMouseDown: handler preventDefault \_ -> pure unit
+        , onClick: handler_ props.onRunAlone
+        , children: [ R.span_ [ R.text words.code.runAlone ] ]
+        }
+      _ -> empty
 
   pure $ R.div
     { className: "code-block"
     , onFocus: handler_ props.onFocus
     , children:
-        [ select
-            { id: ""
-            , className: "code-language"
-            , label: words.code.language
-            , align: End
-            , value: if props.snippet.language == "" then "texto" else props.snippet.language
-            , options: map option choices
-            , onChange: \language -> props.onChange (props.snippet { language = language })
+        [ R.div
+            { className: "code-head"
+            , children:
+                [ single
+                , runner
+                , select
+                    { id: ""
+                    , className: "code-language"
+                    , label: words.code.language
+                    , align: End
+                    , value: if props.snippet.language == "" then "texto" else props.snippet.language
+                    , options: map option choices
+                    , onChange: \language -> props.onChange (props.snippet { language = language })
+                    }
+                ]
             }
         , R.div { className: "code-host", ref: host }
+        , case Run.runnable props.snippet.language, props.outcome of
+            Just language, Just outcome -> output { language, outcome, onClear: props.onClear }
+            _, _ -> empty
         ]
     }
+
+runWith :: (Props -> Effect Unit) -> Props -> Effect Boolean
+runWith pick props = case Run.runnable props.snippet.language of
+  Just _ -> true <$ pick props
+  Nothing -> pure false

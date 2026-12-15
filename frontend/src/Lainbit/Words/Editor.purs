@@ -3,7 +3,7 @@ module Lainbit.Words.Editor (Words, words) where
 import Prelude
 
 import Data.String (drop, take, toUpper)
-import Lainbit.Language (count, pick)
+import Lainbit.Language (count, number, pick)
 
 type Words =
   { marks ::
@@ -72,6 +72,26 @@ type Words =
       { language :: String
       , languageName :: String -> String
       , codeIn :: String -> String
+      , run :: String
+      , runHint :: String
+      , runAlone :: String
+      , runAloneHint :: String
+      , stop :: String
+      , clear :: String
+      , queued :: String
+      , loading :: String -> String
+      , running :: String
+      , quiet :: String
+      , skipped :: String
+      , halted :: String
+      , tooSlow :: Int -> String
+      , offline :: String -> String
+      , error :: String
+      , errorAt :: Int -> String
+      , changed :: Int -> String
+      , rows :: Int -> String
+      , someRows :: Int -> Int -> String
+      , cut :: String
       }
   }
 
@@ -146,6 +166,26 @@ pt =
       { language: "Linguagem"
       , languageName: identity
       , codeIn: \language -> "Código em " <> language
+      , run: "Rodar"
+      , runHint: "Rodar este bloco e os de cima (Shift+Enter)"
+      , runAlone: "Só este"
+      , runAloneHint: "Rodar só este bloco, sem os de cima (Ctrl+Shift+Enter)"
+      , stop: "Parar"
+      , clear: "Limpar saída"
+      , queued: "Esperando os blocos de cima…"
+      , loading: \engine -> "Baixando o " <> engine <> ", só na primeira vez…"
+      , running: "Rodando…"
+      , quiet: "Rodou, sem saída."
+      , skipped: "Não rodou: um bloco de cima deu erro."
+      , halted: "Parado."
+      , tooSlow: \seconds -> "Parei depois de " <> count seconds "segundo" "segundos" <> ". Tem algum laço infinito?"
+      , offline: \engine -> "Não consegui baixar o " <> engine <> ". Confira a internet."
+      , error: "Erro"
+      , errorAt: \line -> "Erro na linha " <> number line
+      , changed: \amount -> count amount "linha alterada" "linhas alteradas"
+      , rows: \amount -> if amount == 0 then "Nenhuma linha" else count amount "linha" "linhas"
+      , someRows: \shown total -> "Mostrando " <> number shown <> " de " <> count total "linha" "linhas"
+      , cut: "A saída ficou grande demais e foi cortada."
       }
   }
 
@@ -217,6 +257,26 @@ en =
       { language: "Language"
       , languageName: \language -> if language == "texto" then "text" else language
       , codeIn: \language -> if language == "" || language == "texto" then "Code" else "Code in " <> language
+      , run: "Run"
+      , runHint: "Run this block and the ones above (Shift+Enter)"
+      , runAlone: "Only this"
+      , runAloneHint: "Run only this block, without the ones above (Ctrl+Shift+Enter)"
+      , stop: "Stop"
+      , clear: "Clear output"
+      , queued: "Waiting for the blocks above…"
+      , loading: \engine -> "Downloading " <> engine <> ", only the first time…"
+      , running: "Running…"
+      , quiet: "Ran with no output."
+      , skipped: "Did not run: a block above failed."
+      , halted: "Stopped."
+      , tooSlow: \seconds -> "Stopped after " <> count seconds "second" "seconds" <> ". Is there an infinite loop?"
+      , offline: \engine -> "Could not download " <> engine <> ". Check your connection."
+      , error: "Error"
+      , errorAt: \line -> "Error on line " <> number line
+      , changed: \amount -> count amount "row changed" "rows changed"
+      , rows: \amount -> if amount == 0 then "No rows" else count amount "row" "rows"
+      , someRows: \shown total -> "Showing " <> number shown <> " of " <> count total "row" "rows"
+      , cut: "The output got too large and was cut."
       }
   }
 
