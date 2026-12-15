@@ -174,8 +174,8 @@ downloading name progress = R.div
               [ R.text
                   if progress.preparing then words.code.almost
                   else words.code.downloaded progress.done progress.total
-                    <> " · " <> show (Int.round share) <> "%"
-                    <> (if progress.left >= 0.0 then " · " <> words.code.left progress.left else "")
+                    <> " (" <> show (Int.round share) <> "%)"
+                    <> (if progress.left >= 0.0 then ", " <> words.code.left progress.left else "")
               ]
           }
       , R.p { className: "download-hint", children: [ R.text words.code.firstTime ] }
