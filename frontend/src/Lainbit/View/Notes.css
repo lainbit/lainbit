@@ -48,14 +48,15 @@
   padding: 4px 0 0 21px;
   border-radius: 0;
   background: none;
-  color: var(--muted);
+  color: transparent;
   font-size: inherit;
   font-weight: 400;
   cursor: text;
+  transition: color 150ms;
 
-  &:hover {
+  &:hover, &:focus-visible {
     background: none;
-    color: var(--text);
+    color: color-mix(in srgb, var(--muted) 70%, transparent);
   }
 
   .page & {
@@ -165,9 +166,10 @@
 
 .is-quote {
   & > :is(.block-text, .block-editor) {
-    padding-left: 18px;
-    border-left: 3px solid var(--tone);
-    color: var(--muted);
+    padding-left: 16px;
+    border-left: 3px solid color-mix(in srgb, var(--tone) 85%, transparent);
+    color: color-mix(in srgb, var(--text) 88%, var(--muted));
+    font-size: 1.04em;
   }
 }
 
@@ -314,11 +316,12 @@
 }
 
 .placeholder {
-  color: var(--muted);
+  color: color-mix(in srgb, var(--muted) 70%, transparent);
   opacity: 0;
+  transition: opacity 120ms;
 }
 
-.block-text:hover .placeholder, .block:last-child .placeholder {
+.block-text:hover .placeholder, .block:only-child .placeholder {
   opacity: 1;
 }
 
