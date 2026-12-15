@@ -14,9 +14,18 @@ module Lainbit.Code.Run
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..))
+import Data.Foldable (for_)
+import Data.Map (Map)
+import Data.Map as Map
+import Data.Maybe (Maybe(..), isJust)
 import Effect (Effect)
-import Effect.Uncurried (EffectFn1, EffectFn3, runEffectFn1, runEffectFn3)
+import Effect.Ref (Ref)
+import Effect.Ref as Ref
+import Effect.Timer (TimeoutId, clearTimeout, setTimeout)
+import Effect.Uncurried (mkEffectFn1)
+import Effect.Unsafe (unsafePerformEffect)
+import Lainbit.Browser (Thing, get, make, run, set, thing)
+import Lainbit.Code.Worker as Worker
 
 data Language = JavaScript | TypeScript | Python | Sql | Lua
 
@@ -46,27 +55,28 @@ type Events =
   , end :: Phase -> Effect Unit
   }
 
-type RawItem =
-  { kind :: String
-  , text :: String
-  , line :: Int
-  , columns :: Array String
-  , rows :: Array (Array String)
-  , total :: Int
-  , count :: Int
+type Engine = { file :: String, keep :: Boolean, limit :: Int, typescript :: Boolean, module :: Boolean }
+
+type Live =
+  { worker :: Thing
+  , token :: Int
+  , timer :: Maybe TimeoutId
+  , ending :: Maybe (String -> Effect Unit)
   }
 
-type RawEvents =
-  { loading :: Effect Unit
-  , start :: Int -> Effect Unit
-  , output :: Int -> Array RawItem -> Effect Unit
-  , finish :: Int -> Effect Unit
-  , end :: String -> Effect Unit
-  }
+engine :: Language -> Engine
+engine = case _ of
+  JavaScript -> { file: "javascript", keep: false, limit: 5000, typescript: false, module: false }
+  TypeScript -> { file: "javascript", keep: false, limit: 5000, typescript: true, module: false }
+  Python -> { file: "python", keep: true, limit: 15000, typescript: false, module: true }
+  Sql -> { file: "sql", keep: true, limit: 5000, typescript: false, module: false }
+  Lua -> { file: "lua", keep: true, limit: 5000, typescript: false, module: false }
 
-foreign import startImpl :: EffectFn3 String (Array String) RawEvents Unit
-foreign import stopImpl :: EffectFn1 String Unit
-foreign import secondsImpl :: String -> Int
+lives :: Ref (Map String Live)
+lives = unsafePerformEffect (Ref.new Map.empty)
+
+tokens :: Ref Int
+tokens = unsafePerformEffect (Ref.new 0)
 
 runnable :: String -> Maybe Language
 runnable = case _ of
@@ -86,19 +96,62 @@ key = case _ of
   Lua -> "lua"
 
 start :: Language -> Array String -> Events -> Effect Unit
-start language cells events = runEffectFn3 startImpl (key language) cells
-  { loading: events.loading
-  , start: events.start
-  , output: \cell raw -> events.output cell (map item raw)
-  , finish: events.finish
-  , end: events.end <<< ending
-  }
+start language cells events = do
+  end language "halted"
+  token <- Ref.modify (_ + 1) tokens
+  existing <- Map.lookup name <$> Ref.read lives
+  worker <- case existing of
+    Just found -> pure found.worker
+    Nothing -> make "Worker" [ thing ("workers/" <> setup.file <> ".js"), thing { "type": if setup.module then "module" else "classic" } ]
+  Ref.modify_ (Map.insert name { worker, token, timer: Nothing, ending: Just (events.end <<< ending) }) lives
+  let
+    mine = do
+      current <- Map.lookup name <$> Ref.read lives
+      pure case current of
+        Just found -> found.token == token && isJust found.ending
+        Nothing -> false
+    hearing event = mine >>= flip when do
+      message <- get "data" event
+      kind <- get "type" message
+      case kind of
+        "loading" -> events.loading
+        "running" -> do
+          timer <- setTimeout setup.limit (end language "slow")
+          Ref.modify_ (Map.update (Just <<< _ { timer = Just timer }) name) lives
+        "start" -> get "cell" message >>= events.start
+        "output" -> do
+          cell <- get "cell" message
+          items <- get "items" message
+          events.output cell (map item items)
+        "finish" -> get "cell" message >>= events.finish
+        "done" -> end language "finished"
+        "broken" -> end language "offline"
+        _ -> pure unit
+  set "onmessage" (mkEffectFn1 hearing) worker
+  set "onerror" (mkEffectFn1 \event -> run "preventDefault" [] event *> end language "offline") worker
+  run "postMessage" [ thing { cells, typescript: setup.typescript } ] worker
+  where
+  name = key language
+  setup = engine language
+
+end :: Language -> String -> Effect Unit
+end language reason = do
+  current <- Map.lookup name <$> Ref.read lives
+  for_ current \found -> for_ found.ending \finishing -> do
+    for_ found.timer clearTimeout
+    if reason /= "finished" || not (engine language).keep then do
+      run "terminate" [] found.worker
+      Ref.modify_ (Map.delete name) lives
+    else Ref.modify_ (Map.insert name found { timer = Nothing, ending = Nothing }) lives
+    finishing reason
+  where
+  name = key language
 
 stop :: Language -> Effect Unit
-stop = runEffectFn1 stopImpl <<< key
+stop language = end language "halted"
 
 seconds :: Language -> Int
-seconds = secondsImpl <<< key
+seconds language = (engine language).limit / 1000
 
 problemLine :: Array Item -> Maybe Int
 problemLine items = case Array.find isFailure items of
@@ -116,7 +169,7 @@ ending = case _ of
   "halted" -> Halted
   _ -> Ran
 
-item :: RawItem -> Item
+item :: Worker.Item -> Item
 item raw = case raw.kind of
   "warn" -> Printed Warning raw.text
   "err" -> Printed Problem raw.text

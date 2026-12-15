@@ -24,6 +24,7 @@ npm-debug.log*
 /frontend/public/style.css.map
 /frontend/public/fonts/
 /frontend/public/katex/
+/frontend/public/workers/
 /frontend/site/
 /frontend/tools/
 
