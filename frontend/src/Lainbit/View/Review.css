@@ -181,19 +181,43 @@
 .review-progress {
   scroll-margin-top: 96px;
   display: flex;
-  gap: 6px;
+  gap: 14px;
+  align-items: center;
   margin-bottom: 28px;
+}
 
-  & span {
-    flex: 1;
-    height: 12px;
-    border-radius: 6px;
-    background: var(--raised);
-  }
+.review-track {
+  flex: 1;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--raised);
 
   & .is-filled {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
     background: var(--accent);
+    transition: width 350ms cubic-bezier(0.2, 0.8, 0.3, 1);
   }
+}
+
+.review-count {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.flashcard .card-front .blank {
+  padding: 0 0.2em;
+  border-radius: 0.2em;
+  background: #84dfb8;
+  color: #17131f;
+}
+
+.card-back .outline {
+  font-size: 20px;
 }
 
 .review-tools {

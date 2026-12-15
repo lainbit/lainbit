@@ -4,7 +4,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.String (Pattern(..), stripPrefix)
+import Data.String (Pattern(..), contains, stripPrefix)
 import Data.Traversable (for_, traverse)
 import Data.String.CodeUnits (indexOf, singleton)
 import Data.String.CodeUnits as String
@@ -388,7 +388,7 @@ cardView plan schedule session card actions = R.div
                   , href: href (maybe (Page card.page) (Topic <<< _.slug) topic)
                   , children: [ Icon.page, R.text (maybe (pageTitle card.page) (const "Assunto terminado") topic) ]
                   }
-              , R.div { className: if String.length card.front > 90 then "card-front is-long" else "card-front", children: Markup.render (body card.front) }
+              , R.div { className: if String.length shownFront > 90 then "card-front is-long" else "card-front", children: Markup.render (body shownFront) }
               , maybe empty recallGoals topic
               ]
           }
@@ -404,6 +404,10 @@ cardView plan schedule session card actions = R.div
       ]
   }
   where
+  isBlank = contains (Pattern "{{?}}") card.front
+  filled = if isBlank then Array.head card.back else Nothing
+  shownFront = if session.revealed then maybe card.front _.text filled else card.front
+  answerLines = if isJust filled then Array.drop 1 card.back else card.back
   look = Look.page (Array.find (\t -> t.title == card.page) plan.topics) card.page Object.empty
   left = Array.length (selected plan session)
   answered = Array.length (Array.filter isRight session.past)
@@ -433,7 +437,9 @@ cardView plan schedule session card actions = R.div
     { id: "card-back"
     , className: "card-back"
     , children:
-        [ if Array.null card.back then maybe empty withoutNotes topic else Markup.renderOutline card.back
+        [ if Array.null card.back then maybe empty withoutNotes topic
+          else if Array.null answerLines then empty
+          else Markup.renderOutline answerLines
         , if lapses < 4 then empty else R.p { className: "stubborn", children: [ R.text ("Você já esqueceu este " <> show lapses <> " vezes. Reescrever mais curto costuma resolver.") ] }
         , R.div { className: if missed then "grades is-single" else "grades", children: grades }
         ]
@@ -491,11 +497,13 @@ progressBar done total = R.div
   , role: "img"
   , title: show done <> " de " <> show total
   , children:
-      if total <= 24 then map step (Array.range 1 total)
-      else [ R.span { className: "is-filled", style: R.css { flexGrow: done }, children: [] }, R.span { style: R.css { flexGrow: total - done }, children: [] } ]
+      [ R.span
+          { className: "review-track"
+          , children: [ R.span { className: "is-filled", style: R.css { width: show (if total == 0 then 100 else done * 100 / total) <> "%" } } ]
+          }
+      , R.span { className: "review-count", children: [ R.text (show (min total (done + 1)) <> " de " <> show total) ] }
+      ]
   }
-  where
-  step n = R.span { key: show n, className: if n <= done then "is-filled" else "", children: [] }
 
 subjectChoice :: Roadmap -> Session -> (String -> Effect Unit) -> JSX
 subjectChoice plan session choose =
