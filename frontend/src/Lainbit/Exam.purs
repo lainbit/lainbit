@@ -6,7 +6,6 @@ module Lainbit.Exam
   , Item
   , Essay
   , Mock
-  , Taken
   , Part
   , Sheet
   , Roster
@@ -41,7 +40,6 @@ module Lainbit.Exam
   , weakest
   , isMarked
   , duration
-  , scoreOf
   ) where
 
 import Prelude
@@ -110,18 +108,7 @@ type Essay =
 
 type Part = { area :: String, right :: Int, total :: Int }
 
-type Taken = { year :: Int, areas :: Array String, language :: Maybe String, chosen :: Object String }
-
-type Mock =
-  { id :: String
-  , day :: String
-  , exam :: String
-  , name :: String
-  , parts :: Array Part
-  , essay :: Maybe Int
-  , scores :: Maybe (Object Int)
-  , taken :: Maybe Taken
-  }
+type Mock = { id :: String, day :: String, exam :: String, name :: String, parts :: Array Part, essay :: Maybe Int }
 
 type Plan =
   { ready :: Boolean
@@ -461,7 +448,7 @@ accomplish day it { plan, topics } = case it.kind of
       }
   Recall -> { plan: remember day it.slug plan, topics }
   Writing -> { plan: plan { essays = [ imagined ] }, topics }
-  Rehearsal -> { plan: plan { mocks = Array.snoc plan.mocks { id: "", day: toIso day, exam: "", name: "", parts: [], essay: Nothing, scores: Nothing, taken: Nothing } }, topics }
+  Rehearsal -> { plan: plan { mocks = Array.snoc plan.mocks { id: "", day: toIso day, exam: "", name: "", parts: [], essay: Nothing } }, topics }
   Practice -> { plan, topics }
   where
   imagined = { id: "", day: "", exam: "", theme: "", source: "", answers: [], text: "", marks: [], finished: Just (toIso day) }
@@ -505,9 +492,3 @@ duration minutes
   | minutes < 60 = show minutes <> " min"
   | minutes `mod` 60 == 0 = show (minutes / 60) <> " h"
   | otherwise = show (minutes / 60) <> " h " <> show (minutes `mod` 60)
-
-scoreOf :: Mock -> Maybe Int
-scoreOf mock = do
-  scores <- mock.scores
-  let values = Object.values scores <> Array.fromFoldable mock.essay
-  if Object.size scores < 4 then Nothing else Just (sum values / Array.length values)

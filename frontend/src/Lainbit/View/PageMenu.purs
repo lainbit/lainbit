@@ -29,7 +29,6 @@ type Props =
   , onCreate :: Effect Unit
   , onRename :: Effect Unit
   , onDuplicate :: Effect Unit
-  , onShare :: Effect Unit
   , onRemove :: Effect Unit
   , onClose :: Effect Unit
   }
@@ -79,7 +78,6 @@ mkPageMenu = component "PageMenu" \props -> React.do
                         , action Icon.panel words.openBeside (closing props.onBeside)
                         , if props.isTopic then empty else action Icon.pencil words.rename (closing props.onRename)
                         , action Icon.copy words.duplicate (closing props.onDuplicate)
-                        , action Icon.link words.share (closing props.onShare)
                         , action Icon.pin (if pinned then words.unpin else words.pinToTop) (closing (props.onSet "fixada" (if pinned then Nothing else Just "sim")))
                         , removal confirming (setConfirming true) closing props action
                         ]

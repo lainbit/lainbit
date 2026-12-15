@@ -35,7 +35,6 @@ type Props =
   , onSet :: String -> String -> Maybe String -> Effect Unit
   , onRename :: String -> String -> Effect Unit
   , onDuplicate :: String -> Effect Unit
-  , onShare :: String -> Effect Unit
   , onRemove :: String -> Effect Unit
   , onBeside :: String -> Effect Unit
   , fixed :: JSX
@@ -152,7 +151,6 @@ mkSidebar = do
           , onCreate: create (Just name)
           , onRename: startRenaming page
           , onDuplicate: props.onDuplicate name
-          , onShare: props.onShare name
           , onRemove: props.onRemove name
           , onClose: setMenu Nothing
           }

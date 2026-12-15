@@ -13,7 +13,7 @@ import Effect (Effect)
 import Effect.Exception (message, try)
 import Foreign.Object as Object
 import Lainbit.Api as Api
-import Lainbit.Dom (copyText, hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
+import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
 import Lainbit.Copy.Bring (bring)
 import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
@@ -54,15 +54,12 @@ import Lainbit.View.Parts (goalsDone)
 import Lainbit.View.Progress (mkProgress)
 import Lainbit.View.Review (mkReview)
 import Lainbit.View.Room (lostRoom, mkRoom)
-import Lainbit.View.Shared (mkShared)
 import Lainbit.View.Sidebar (mkSidebar)
 import Lainbit.View.Topic (courseTopics, topicPage)
 import Lainbit.View.Trail (mkTrail)
 import Lainbit.View.Path (nextOnPath, path)
 import Lainbit.View.Projects (projects)
 import Lainbit.Words.App (words)
-import Lainbit.Words.Pages as PageWords
-import Lainbit.Share as Share
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -83,7 +80,6 @@ mkApp = do
   trail <- mkTrail
   room <- mkRoom
   exam <- mkExam
-  sharedPage <- mkShared
   examGroup <- mkGroup
   focusSwitch <- mkFocusSwitch
   areas <- mkAreas
@@ -123,7 +119,6 @@ mkApp = do
     examDay /\ setExamDay <- useState' (dayOf today)
     copied /\ setCopied <- useState' { file: Nothing, latest: savedCopy }
     shelves /\ setShelves <- useState' []
-    notice /\ setNotice <- useState' Nothing
 
     let
       onError = setProblem <<< Just
@@ -293,17 +288,6 @@ mkApp = do
 
       remove name = onNote name _.remove (Api.run onError (Api.removePage name) \_ -> onRemoved name)
 
-      share name = do
-        let
-          bare = Outline.setProperty "fixada" Nothing <<< Outline.setProperty "ordem" Nothing
-          packed = do
-            found <- Api.page name
-            Share.pack { name, blocks: Outline.toBlocks (bare (Outline.fromBlocks found.blocks)) }
-        Api.run onError packed \code -> do
-          link <- Share.linkTo code
-          copyText link
-          setNotice (Just PageWords.words.linkCopied)
-
       duplicate name = do
         let
           copy = Tree.fresh (words.copyOf name) pages
@@ -435,7 +419,6 @@ mkApp = do
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
         Progress -> keyed "progress" (progress { onError })
         Page name -> maybe (page workspace name) topicScreen (topicNamed name)
-        Shared code -> sharedPage { code, pages, onError, onKept: refreshPages }
 
       topicNamed name = Array.find (\t -> t.title == name) plan.topics
 
@@ -480,7 +463,6 @@ mkApp = do
               , onSet: setProperty
               , onRename: rename
               , onDuplicate: duplicate
-              , onShare: share
               , onRemove: remove
               , onBeside: setSide <<< Just
               , fixed: fold
@@ -517,7 +499,6 @@ mkApp = do
           , maybe empty (\topic -> keyed topic.slug (topicFinish { schedule, next: nextAfter topic, close: setFinishedTopic Nothing } topic))
               (finishedTopic >>= \slug -> Array.find (\t -> t.slug == slug) plan.topics)
           , errorBar problem (setProblem Nothing)
-          , noticeBar notice (setNotice Nothing)
           ]
       }
 
@@ -632,18 +613,6 @@ onTopic = case _ of
   Topic _ -> true
   Page _ -> true
   _ -> false
-
-noticeBar :: Maybe String -> Effect Unit -> JSX
-noticeBar notice dismiss = case notice of
-  Nothing -> empty
-  Just text -> R.div
-    { className: "error-bar is-calm"
-    , role: "status"
-    , children:
-        [ R.span_ [ R.text text ]
-        , R.button { type: "button", onClick: handler_ dismiss, children: [ R.text words.dismiss ] }
-        ]
-    }
 
 errorBar :: Maybe String -> Effect Unit -> JSX
 errorBar problem dismiss = case problem of
