@@ -45,7 +45,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Journal (mkJournal)
 import Lainbit.View.Library (mkLibrary)
 import Lainbit.View.Notes (mkNotes)
-import Lainbit.View.Places (places)
+import Lainbit.View.Places (focusSwitch, places)
 import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
 import Lainbit.View.Parts (goalsDone)
@@ -338,7 +338,7 @@ mkApp = do
                 (updateTopic topic.slug { mark: Just "Studying", doneGoals: goalsDone topic })
         }
 
-      lessonRoom { slug, video } = fromMaybe (if Array.null plan.topics then empty else lostRoom course video) do
+      lessonRoom { slug, video } = fromMaybe (if Array.null plan.topics then empty else lostRoom studied video) do
         let shows = \t -> Array.any (\l -> Lessons.videoOf l == video) t.lessons
         topic <- Array.find (\t -> t.slug == slug && shows t) plan.topics <|> Array.find shows plan.topics
         lesson <- Array.find (\l -> Lessons.videoOf l == video) topic.lessons
@@ -352,6 +352,14 @@ mkApp = do
           , jot: \moment -> onNote topic.title (\note -> note.insert (Moment.jot moment)) (pure unit)
           , notes: roomNotes workspace topic
           }
+
+      focus = fromMaybe "ambos" (Object.lookup "foco" settings)
+      studies wanted = focus == "ambos" || focus == wanted
+      studied = case focus of
+        "vestibular" -> Enem
+        "computacao" -> Computing
+        _ -> course
+      setFocus chosen = changeSettings (Object.insert "foco" chosen settings)
 
       inExam = case route of
         Exam _ -> true
@@ -393,7 +401,7 @@ mkApp = do
 
       screen = case route of
         Exam corner -> exam corner desk
-        Journal -> journal { today, sky, course, stats: waiting, workspace, visits }
+        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
@@ -428,6 +436,7 @@ mkApp = do
           [ topBar
               { route
               , shownCourse
+              , studies
               , stats: waiting
               , hidden
               , onSidebar: toggleSidebar
@@ -451,13 +460,14 @@ mkApp = do
               , onBeside: setSide <<< Just
               , fixed: fold
                   [ places { route, stats: waiting }
-                  , examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route }
-                  , areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
+                  , focusSwitch { focus, choose: setFocus }
+                  , if studies "vestibular" then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
+                  , if not (studies "computacao") then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
               , foot: if Device.active then copyRow ownCopies else empty
               }
           , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
-          , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe course shownCourse) route, screen ])
+          , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe studied shownCourse) route, screen ])
           , sidePage
           , customize
               { settings
@@ -509,6 +519,7 @@ customizeButton = "open-customize"
 type TopBar =
   { route :: Route
   , shownCourse :: Maybe Course
+  , studies :: String -> Boolean
   , stats :: Maybe Stats
   , hidden :: Boolean
   , onSidebar :: Effect Unit
@@ -518,7 +529,7 @@ type TopBar =
   }
 
 topBar :: TopBar -> JSX
-topBar { route, shownCourse, stats, hidden, onSidebar, onSearch, customizing, onCustomize } = R.header
+topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, customizing, onCustomize } = R.header
   { className: "top-bar"
   , children:
       [ R.a { className: "brand", href: Route.href Journal, title: "Diário", children: [ R.img { src: "logo.svg", alt: "lainbit" } ] }
@@ -535,12 +546,12 @@ topBar { route, shownCourse, stats, hidden, onSidebar, onSearch, customizing, on
               [ tab (route == Journal) Journal "Diário" empty
               , tab inPages Library "Páginas" empty
               , tab (route == Review) Review "Revisar" (due stats)
-              , R.a
+              , if not (studies "vestibular") then empty else R.a
                   { className: if shownCourse == Just Enem then "tab is-active" else "tab"
                   , href: Route.href (Exam Today)
                   , children: [ R.text "Prova" ]
                   }
-              , R.a
+              , if not (studies "computacao") then empty else R.a
                   { className: if shownCourse == Just Computing then "tab is-active" else "tab"
                   , href: Route.href Path
                   , children: [ R.text "Computação" ]

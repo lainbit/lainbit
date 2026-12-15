@@ -139,7 +139,8 @@ sections =
     }
   , { title: "Diário"
     , settings:
-        [ { key: "start", label: "Abrir o app em", preview: Label, standard: "diario", choices: [ choice "diario" "Diário", choice "notas" "Páginas", choice "trilha" "Computação", choice "vestibular" "Vestibular" ] }
+        [ { key: "foco", label: "O que você estuda", preview: Label, standard: "ambos", choices: [ choice "vestibular" "Vestibular", choice "computacao" "Computação", choice "ambos" "Os dois" ] }
+        , { key: "start", label: "Abrir o app em", preview: Label, standard: "diario", choices: [ choice "diario" "Diário", choice "notas" "Páginas", choice "trilha" "Computação", choice "vestibular" "Vestibular" ] }
         , toggle "week" "Semana"
         , toggle "today" "Sugestão de estudo"
         , toggle "streak" "Dias seguidos"
