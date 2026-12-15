@@ -15,6 +15,7 @@ import Data.Maybe (Maybe(..), isJust, isNothing)
 import Effect (Effect)
 import Effect.Aff (Aff, message, runAff_)
 import Effect.Timer (TimeoutId, clearTimeout, setTimeout)
+import Lainbit.Words.Syntax (words)
 import React.Basic (Ref)
 import React.Basic.Hooks (readRef, writeRef)
 
@@ -46,7 +47,7 @@ exclusively :: forall a b. Saver a -> a -> Aff b -> (b -> Effect Unit) -> Effect
 exclusively saver value action onDone = do
   readRef saver.refs.timer >>= traverse_ clearTimeout
   busy <- readRef saver.refs.saving
-  if busy then saver.onError "Ainda salvando. Tente de novo em um instante."
+  if busy then saver.onError words.stillSaving
   else do
     writeRef saver.refs.saving true
     writeRef saver.refs.pending Nothing

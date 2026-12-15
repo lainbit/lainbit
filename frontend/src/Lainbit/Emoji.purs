@@ -1,55 +1,69 @@
 module Lainbit.Emoji (Emoji, emojis) where
 
+import Prelude
+
+import Lainbit.Words.Emoji (Name, Words, aliases, words)
+
 type Emoji = { symbol :: String, name :: String, words :: String }
 
 emojis :: Array Emoji
 emojis =
-  [ { symbol: "💡", name: "Ideia", words: "lampada dica" }
-  , { symbol: "⭐", name: "Estrela", words: "importante favorito" }
-  , { symbol: "🔥", name: "Fogo", words: "quente sequencia" }
-  , { symbol: "⚠️", name: "Atenção", words: "cuidado aviso perigo" }
-  , { symbol: "❗", name: "Importante", words: "exclamacao" }
-  , { symbol: "❓", name: "Dúvida", words: "pergunta interrogacao" }
-  , { symbol: "✅", name: "Certo", words: "feito ok correto check" }
-  , { symbol: "❌", name: "Errado", words: "erro nao x" }
-  , { symbol: "📌", name: "Fixado", words: "alfinete lembrar" }
-  , { symbol: "🎯", name: "Meta", words: "alvo objetivo" }
-  , { symbol: "📚", name: "Livros", words: "estudo leitura" }
-  , { symbol: "📖", name: "Livro aberto", words: "ler leitura" }
-  , { symbol: "📝", name: "Anotação", words: "nota redacao escrever" }
-  , { symbol: "✏️", name: "Lápis", words: "escrever exercicio" }
-  , { symbol: "📅", name: "Calendário", words: "data dia prazo" }
-  , { symbol: "⏰", name: "Despertador", words: "hora relogio tempo" }
-  , { symbol: "⏳", name: "Ampulheta", words: "tempo espera" }
-  , { symbol: "🧠", name: "Cérebro", words: "memoria mente" }
-  , { symbol: "💻", name: "Computador", words: "programar codigo" }
-  , { symbol: "🧮", name: "Ábaco", words: "matematica conta" }
-  , { symbol: "📐", name: "Esquadro", words: "geometria matematica" }
-  , { symbol: "📊", name: "Gráfico", words: "dados estatistica" }
-  , { symbol: "🔬", name: "Microscópio", words: "biologia ciencia" }
-  , { symbol: "🧪", name: "Tubo de ensaio", words: "quimica ciencia" }
-  , { symbol: "🧬", name: "DNA", words: "genetica biologia" }
-  , { symbol: "⚛️", name: "Átomo", words: "fisica quimica" }
-  , { symbol: "🧲", name: "Ímã", words: "fisica magnetismo" }
-  , { symbol: "⚡", name: "Raio", words: "energia eletricidade rapido" }
-  , { symbol: "🌱", name: "Planta", words: "broto ecologia" }
-  , { symbol: "🌎", name: "Terra", words: "mundo geografia planeta" }
-  , { symbol: "🏛️", name: "Templo", words: "historia grecia roma" }
-  , { symbol: "⚖️", name: "Balança", words: "justica direito lei" }
-  , { symbol: "🎨", name: "Arte", words: "pintura cor" }
-  , { symbol: "🎵", name: "Música", words: "nota som" }
-  , { symbol: "💬", name: "Conversa", words: "fala balao" }
-  , { symbol: "🚀", name: "Foguete", words: "lancar espaco" }
-  , { symbol: "🎉", name: "Festa", words: "parabens comemorar" }
-  , { symbol: "👏", name: "Palmas", words: "parabens aplauso" }
-  , { symbol: "👍", name: "Joinha", words: "legal positivo" }
-  , { symbol: "👀", name: "Olhos", words: "ver olhar" }
-  , { symbol: "🙂", name: "Sorriso", words: "feliz contente" }
-  , { symbol: "😅", name: "Alívio", words: "suor riso" }
-  , { symbol: "😭", name: "Choro", words: "triste chorar" }
-  , { symbol: "🤔", name: "Pensando", words: "duvida hum" }
-  , { symbol: "🐻", name: "Urso", words: "ursinho" }
-  , { symbol: "❤️", name: "Coração", words: "amor" }
-  , { symbol: "☕", name: "Café", words: "pausa" }
-  , { symbol: "🏆", name: "Troféu", words: "vitoria premio" }
+  [ emoji "💡" _.idea
+  , emoji "⭐" _.star
+  , emoji "🔥" _.fire
+  , emoji "⚠️" _.warning
+  , emoji "❗" _.important
+  , emoji "❓" _.question
+  , emoji "✅" _.right
+  , emoji "❌" _.wrong
+  , emoji "📌" _.pin
+  , emoji "🎯" _.goal
+  , emoji "📚" _.books
+  , emoji "📖" _.openBook
+  , emoji "📝" _.note
+  , emoji "✏️" _.pencil
+  , emoji "📅" _.calendar
+  , emoji "⏰" _.alarm
+  , emoji "⏳" _.hourglass
+  , emoji "🧠" _.brain
+  , emoji "💻" _.computer
+  , emoji "🧮" _.abacus
+  , emoji "📐" _.setSquare
+  , emoji "📊" _.chart
+  , emoji "🔬" _.microscope
+  , emoji "🧪" _.testTube
+  , emoji "🧬" _.dna
+  , emoji "⚛️" _.atom
+  , emoji "🧲" _.magnet
+  , emoji "⚡" _.lightning
+  , emoji "🌱" _.plant
+  , emoji "🌎" _.earth
+  , emoji "🏛️" _.temple
+  , emoji "⚖️" _.scale
+  , emoji "🎨" _.art
+  , emoji "🎵" _.music
+  , emoji "💬" _.talk
+  , emoji "🚀" _.rocket
+  , emoji "🎉" _.party
+  , emoji "👏" _.clap
+  , emoji "👍" _.thumbsUp
+  , emoji "👀" _.eyes
+  , emoji "🙂" _.smile
+  , emoji "😅" _.relief
+  , emoji "😭" _.crying
+  , emoji "🤔" _.thinking
+  , emoji "🐻" _.bear
+  , emoji "❤️" _.heart
+  , emoji "☕" _.coffee
+  , emoji "🏆" _.trophy
   ]
+
+emoji :: String -> (Words -> Name) -> Emoji
+emoji symbol nameOf =
+  { symbol
+  , name: shown.name
+  , words: shown.words <> " " <> alias.name <> " " <> alias.words
+  }
+  where
+  shown = nameOf words
+  alias = nameOf aliases

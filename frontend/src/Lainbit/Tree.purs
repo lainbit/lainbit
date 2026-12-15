@@ -23,6 +23,7 @@ import Data.String (Pattern(..), stripPrefix, stripSuffix, toLower)
 import Foreign.Object as Object
 import Lainbit.Search (simplify)
 import Lainbit.Types (PageInfo)
+import Lainbit.Words.Syntax (words)
 
 inside :: String -> String
 inside parent = "[[" <> parent <> "]]"
@@ -93,7 +94,7 @@ canMove :: Array PageInfo -> String -> String -> Boolean
 canMove pages name target = name /= target && not (Array.any (\p -> p.name == name) (ancestors pages target))
 
 untitled :: Array PageInfo -> String
-untitled = fresh "Sem título"
+untitled = fresh words.untitled
 
 fresh :: String -> Array PageInfo -> String
 fresh base pages = fromMaybe base (Array.find (\name -> not (Array.any (\p -> simplify p.name == simplify name) pages)) names)

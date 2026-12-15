@@ -20,6 +20,7 @@ import Lainbit.Format (Kind(..), turnInto)
 import Lainbit.Look as Look
 import Lainbit.Search (finds, simplify)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Completion (aliases, words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 
@@ -68,7 +69,7 @@ items today pages match = case match.trigger of
   Symbol -> Array.take 8 (map emojiItem (Array.filter (\emoji -> finds match.query (emoji.name <> " " <> emoji.words)) emojis))
   Mention ->
     let
-      day = if finds query "Hoje" then [ { label: "Hoje", hint: "diário", icon: Icon.day, group: "", action: Insert ("[[" <> today <> "]] ") 0 } ] else []
+      day = if finds query (words.today <> " " <> aliases.today) then [ { label: words.today, hint: words.journal, icon: Icon.day, group: "", action: Insert ("[[" <> today <> "]] ") 0 } ] else []
     in
       day <> Array.take 7 (map (link " " "") (Array.filter matches pages))
   PageLink ->
@@ -76,7 +77,7 @@ items today pages match = case match.trigger of
       wanted = trim match.query
       existing = Array.filter matches pages
       isNew = wanted /= "" && not (Array.any (\page -> toLower page == toLower wanted) pages)
-      create = if isNew then [ link "" "Criar página" wanted ] else []
+      create = if isNew then [ link "" words.createPage wanted ] else []
     in
       Array.take 7 (map (link "" "") existing) <> create
   where
@@ -96,28 +97,28 @@ type Command = { group :: String, words :: String, item :: Item }
 
 commands :: String -> Array Command
 commands today =
-  [ basic "Texto" "" "paragrafo" Icon.text (TurnInto Text)
-  , basic "Título" "#" "h1 cabecalho" Icon.title (TurnInto Title)
-  , basic "Subtítulo" "##" "h2 cabecalho" Icon.subtitle (TurnInto Subtitle)
-  , basic "Tópico" "###" "h3 cabecalho subtitulo menor" Icon.heading (TurnInto Heading)
-  , basic "Tarefa" "[]" "todo checkbox marcar" Icon.task (TurnInto Task)
-  , basic "Lista" "-" "bullet marcador topico" Icon.list (TurnInto Bullet)
-  , basic "Lista numerada" "1." "ordem passos" Icon.numbers (TurnInto (Number "1. "))
-  , basic "Lista que abre e fecha" "+" "toggle alternante recolher esconder" Icon.triangle (TurnInto Toggle)
-  , basic "Destaque" "!" "callout aviso dica caixa frase" Icon.callout (TurnInto Callout)
-  , basic "Citação" ">" "quote" Icon.quote (TurnInto Quote)
-  , basic "Tabela" "linhas e colunas" "table planilha grade" Icon.table NewTable
-  , basic "Divisória" "---" "linha separador" Icon.divider (Insert "---" 0)
-  , basic "Índice" "títulos da página" "sumario toc conteudo" Icon.contents (Insert "[TOC]" 0)
-  , basic "Página" "dentro desta" "subpagina nova" Icon.page NewPage
-  , study "Cartão" "pergunta e resposta" "card flashcard revisar" Icon.card (Insert " #card" 6)
-  , study "Lacuna" "selecione o que esconder" "cloze card completar" Icon.blank (Insert " #card" 6)
-  , study "Questão" "com alternativas" "quiz prova multipla" Icon.choices Quiz
-  , insert "Link" "[[" "pagina ligar" Icon.link (Insert "[[" 0)
-  , insert "Hoje" "@" "data diario dia" Icon.day (Insert ("[[" <> today <> "]]") 0)
-  , insert "Marca-texto" "==" "destacar grifar highlight" Icon.highlight (Insert "====" 2)
-  , insert "Fórmula" "$" "latex matematica" Icon.formula (Insert "$$" 1)
-  , insert "Fórmula em destaque" "$$" "latex matematica bloco" Icon.formula (Insert "$$$$" 2)
+  [ basic _.text "" Icon.text (TurnInto Text)
+  , basic _.title "#" Icon.title (TurnInto Title)
+  , basic _.subtitle "##" Icon.subtitle (TurnInto Subtitle)
+  , basic _.heading "###" Icon.heading (TurnInto Heading)
+  , basic _.task "[]" Icon.task (TurnInto Task)
+  , basic _.bullet "-" Icon.list (TurnInto Bullet)
+  , basic _.numbered "1." Icon.numbers (TurnInto (Number "1. "))
+  , basic _.toggle "+" Icon.triangle (TurnInto Toggle)
+  , basic _.callout "!" Icon.callout (TurnInto Callout)
+  , basic _.quote ">" Icon.quote (TurnInto Quote)
+  , basic _.table words.hints.table Icon.table NewTable
+  , basic _.divider "---" Icon.divider (Insert "---" 0)
+  , basic _.contents words.hints.contents Icon.contents (Insert "[TOC]" 0)
+  , basic _.page words.hints.page Icon.page NewPage
+  , study _.card words.hints.card Icon.card (Insert " #card" 6)
+  , study _.blank words.hints.blank Icon.blank (Insert " #card" 6)
+  , study _.question words.hints.question Icon.choices Quiz
+  , insert _.link "[[" Icon.link (Insert "[[" 0)
+  , insert _.today "@" Icon.day (Insert ("[[" <> today <> "]]") 0)
+  , insert _.highlight "==" Icon.highlight (Insert "====" 2)
+  , insert _.formula "$" Icon.formula (Insert "$$" 1)
+  , insert _.formulaBlock "$$" Icon.formula (Insert "$$$$" 2)
   , snippet "Haskell" "haskell"
   , snippet "Python" "python"
   , snippet "C" "c"
@@ -127,22 +128,35 @@ commands today =
   , snippet "TypeScript" "typescript"
   , snippet "SQL" "sql"
   , snippet "Bash" "bash"
-  , block "Duplicar" "Ctrl D" "copiar repetir" Icon.copy Duplicate
-  , block "Excluir" "" "apagar remover deletar" Icon.trash Erase
-  , paint "Sem cor" "tirar padrao" "" Nothing
+  , block _.duplicate "Ctrl D" Icon.copy Duplicate
+  , block _.erase "" Icon.trash Erase
+  , paint (entry _.noColor) "" Nothing
   ] <> map filled Look.colors
     <> map inked Look.colors
   where
-  basic = command "Básico"
-  study = command "Para revisar"
-  insert = command "Inserir"
-  block = command "Este bloco"
-  filled { name, tone } = paint ("Fundo " <> name) "cor pintar" ("is-filled " <> tone) (Just name)
-  inked { name, tone } = paint ("Texto " <> name) "cor pintar letra" tone (Just (Look.inked name))
-  paint label words tone color =
-    command "Cor" label "" words (R.span { className: "paint-mark " <> tone, children: [ R.text "A" ] }) (Paint color)
-  snippet label language = command "Código" label "" "codigo programa" Icon.code (Insert ("```" <> language <> "\n\n```") 4)
-  command group label hint words icon action = { group, words, item: { label, hint, icon, group, action } }
+  basic = listed _.basic
+  study = listed _.study
+  insert = listed _.insert
+  block = listed _.block
+  listed groupOf entryOf hint icon action = command groupOf (entry entryOf) hint icon action
+  entry entryOf =
+    let
+      shown = entryOf words.commands
+      alias = entryOf aliases.commands
+    in
+      { label: shown.label, words: shown.words <> " " <> alias.label <> " " <> alias.words }
+  filled { name, tone, label, alias } =
+    paint { label: words.background label, words: words.paint <> " " <> aliases.paint <> " " <> aliases.background alias } ("is-filled " <> tone) (Just name)
+  inked { name, tone, label, alias } =
+    paint { label: words.ink label, words: words.paint <> " " <> words.lettering <> " " <> aliases.paint <> " " <> aliases.lettering <> " " <> aliases.ink alias } tone (Just (Look.inked name))
+  paint found tone color =
+    command _.color found "" (R.span { className: "paint-mark " <> tone, children: [ R.text "A" ] }) (Paint color)
+  snippet label language = command _.code { label, words: words.code <> " " <> aliases.code } "" Icon.code (Insert ("```" <> language <> "\n\n```") 4)
+  command groupOf { label, words: found } hint icon action =
+    let
+      group = groupOf words.groups
+    in
+      { group, words: found <> " " <> groupOf aliases.groups, item: { label, hint, icon, group, action } }
 
 accept :: String -> Match -> Item -> String -> { text :: String, caret :: Int }
 accept newPage match item text = case item.action of

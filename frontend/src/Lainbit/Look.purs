@@ -24,6 +24,7 @@ import Lainbit.Art (art)
 import Lainbit.Dom (journalDay)
 import Lainbit.Properties (Properties)
 import Lainbit.Types (Topic)
+import Lainbit.Words.Look (aliases, words)
 import React.Basic (JSX, empty)
 
 type Look = { tone :: String, art :: JSX }
@@ -83,48 +84,50 @@ paintOf name = case stripPrefix (Pattern "texto ") name of
 toneFor :: String -> String
 toneFor name = maybe "tone-purple" _.tone (Array.index colors (hash name `mod` Array.length colors))
 
-colors :: Array { name :: String, tone :: String }
+colors :: Array { name :: String, tone :: String, label :: String, alias :: String }
 colors =
-  [ { name: "azul", tone: "tone-blue" }
-  , { name: "amarelo", tone: "tone-yellow" }
-  , { name: "roxo", tone: "tone-purple" }
-  , { name: "coral", tone: "tone-coral" }
-  , { name: "verde", tone: "tone-green" }
-  , { name: "laranja", tone: "tone-orange" }
-  , { name: "rosa", tone: "tone-pink" }
-  , { name: "lima", tone: "tone-lime" }
-  , { name: "areia", tone: "tone-sand" }
+  [ color "azul" "tone-blue" _.azul
+  , color "amarelo" "tone-yellow" _.amarelo
+  , color "roxo" "tone-purple" _.roxo
+  , color "coral" "tone-coral" _.coral
+  , color "verde" "tone-green" _.verde
+  , color "laranja" "tone-orange" _.laranja
+  , color "rosa" "tone-pink" _.rosa
+  , color "lima" "tone-lime" _.lima
+  , color "areia" "tone-sand" _.areia
   ]
+  where
+  color name tone labelOf = { name, tone, label: labelOf words.colors, alias: labelOf aliases.colors }
 
 scenes :: Array { name :: String, label :: String }
 scenes =
-  [ { name: "sheet", label: "Folha" }
-  , { name: "Portuguese", label: "Livro" }
-  , { name: "Writing", label: "Lápis" }
-  , { name: "Foundations", label: "Notebook" }
-  , { name: "Mathematics", label: "Esquadro" }
-  , { name: "SchoolMath", label: "Gráfico" }
-  , { name: "Interfaces", label: "Janela" }
-  , { name: "Functional", label: "Lambda" }
-  , { name: "Algorithms", label: "Degraus" }
-  , { name: "Systems", label: "Servidor" }
-  , { name: "Software", label: "Blocos" }
-  , { name: "Languages", label: "Código" }
-  , { name: "Theory", label: "Fita" }
-  , { name: "Intelligence", label: "Rede" }
-  , { name: "Networks", label: "Cadeado" }
-  , { name: "Databases", label: "Tabelas" }
-  , { name: "Career", label: "Mochila" }
-  , { name: "Physics", label: "Pêndulo" }
-  , { name: "Chemistry", label: "Frasco" }
-  , { name: "Biology", label: "Planta" }
-  , { name: "History", label: "Templo" }
-  , { name: "Geography", label: "Globo" }
-  , { name: "Society", label: "Conversa" }
-  , { name: "journal", label: "Calendário" }
-  , { name: "cards", label: "Cartões" }
-  , { name: "flame", label: "Fogo" }
-  , { name: "sleep", label: "Dormindo" }
+  [ { name: "sheet", label: words.scenes.sheet }
+  , { name: "Portuguese", label: words.scenes.book }
+  , { name: "Writing", label: words.scenes.pencil }
+  , { name: "Foundations", label: words.scenes.notebook }
+  , { name: "Mathematics", label: words.scenes.setSquare }
+  , { name: "SchoolMath", label: words.scenes.chart }
+  , { name: "Interfaces", label: words.scenes.window }
+  , { name: "Functional", label: words.scenes.lambda }
+  , { name: "Algorithms", label: words.scenes.steps }
+  , { name: "Systems", label: words.scenes.server }
+  , { name: "Software", label: words.scenes.blocks }
+  , { name: "Languages", label: words.scenes.code }
+  , { name: "Theory", label: words.scenes.tape }
+  , { name: "Intelligence", label: words.scenes.network }
+  , { name: "Networks", label: words.scenes.padlock }
+  , { name: "Databases", label: words.scenes.tables }
+  , { name: "Career", label: words.scenes.backpack }
+  , { name: "Physics", label: words.scenes.pendulum }
+  , { name: "Chemistry", label: words.scenes.flask }
+  , { name: "Biology", label: words.scenes.plant }
+  , { name: "History", label: words.scenes.temple }
+  , { name: "Geography", label: words.scenes.globe }
+  , { name: "Society", label: words.scenes.chat }
+  , { name: "journal", label: words.scenes.calendar }
+  , { name: "cards", label: words.scenes.cards }
+  , { name: "flame", label: words.scenes.flame }
+  , { name: "sleep", label: words.scenes.sleeping }
   ]
 
 hash :: String -> Int
@@ -134,8 +137,8 @@ type Sky = { time :: String, greeting :: String }
 
 skyAt :: Int -> Sky
 skyAt hour
-  | hour < 5 = { time: "is-late", greeting: "Ainda por aqui?" }
-  | hour < 12 = { time: "is-morning", greeting: "Bom dia!" }
-  | hour < 18 = { time: "is-evening", greeting: "Boa tarde!" }
-  | hour < 23 = { time: "is-night", greeting: "Boa noite!" }
-  | otherwise = { time: "is-late", greeting: "Boa noite!" }
+  | hour < 5 = { time: "is-late", greeting: words.greetings.late }
+  | hour < 12 = { time: "is-morning", greeting: words.greetings.morning }
+  | hour < 18 = { time: "is-evening", greeting: words.greetings.afternoon }
+  | hour < 23 = { time: "is-night", greeting: words.greetings.evening }
+  | otherwise = { time: "is-late", greeting: words.greetings.evening }
