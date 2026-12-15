@@ -17,7 +17,7 @@ import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation, targetValue)
 import React.Basic.Events (handler, handler_)
-import React.Basic.Hooks (Component, component, useEffect, useLayoutEffect, useState', (/\))
+import React.Basic.Hooks (Component, component, readRef, useEffect, useLayoutEffect, useRef, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 
 type Props =
@@ -38,6 +38,7 @@ mkBubble :: Component Props
 mkBubble = component "Bubble" \props -> React.do
   highlight /\ setHighlight <- useState' (Nothing :: Maybe Highlight)
   linking /\ setLinking <- useState' (Nothing :: Maybe Linking)
+  handled <- useRef props.linkRequests
 
   let
     addressAt :: Highlight -> Maybe String
@@ -52,8 +53,12 @@ mkBubble = component "Bubble" \props -> React.do
     keepInView "bubble"
     pure (pure unit)
 
-  useEffect props.linkRequests do
-    when (props.linkRequests > 0) (for_ highlight startLinking)
+  useEffect { requests: props.linkRequests, isShown: isJust highlight } do
+    seen <- readRef handled
+    when (props.linkRequests > seen) do
+      for_ highlight \at -> do
+        writeRef handled props.linkRequests
+        startLinking at
     pure (pure unit)
 
   useEffect (isJust linking) do
