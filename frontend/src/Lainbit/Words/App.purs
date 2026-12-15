@@ -47,7 +47,7 @@ type Words =
       , start :: String -> String
       , watch :: Int -> String -> String
       , nextLecture :: String
-      , lectureOf :: Int -> Int -> String
+      , lectureTotal :: Int -> String
       , lectureMinutes :: Int -> String
       , pickUp :: String
       , nextTopic :: String
@@ -102,7 +102,7 @@ pt =
       , start: \topic -> "Começar " <> topic
       , watch: \number topic -> "Assistir a aula " <> show number <> " de " <> topic
       , nextLecture: "Próxima aula"
-      , lectureOf: \number total -> "aula " <> show number <> " de " <> show total
+      , lectureTotal: \total -> "de " <> show total
       , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Continue de onde parou"
       , nextTopic: "Próximo assunto"
@@ -154,7 +154,7 @@ en =
       , start: \topic -> "Start " <> topic
       , watch: \number topic -> "Watch lecture " <> show number <> " of " <> topic
       , nextLecture: "Next lecture"
-      , lectureOf: \number total -> "lecture " <> show number <> " of " <> show total
+      , lectureTotal: \total -> "of " <> show total
       , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Pick up where you left off"
       , nextTopic: "Next topic"

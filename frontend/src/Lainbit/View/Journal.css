@@ -440,46 +440,74 @@
   }
 }
 
-.next-step.is-lecture .next-step-text {
-  gap: 2px;
-
-  & strong {
-    color: var(--text);
-  }
-}
-
-.next-step-meta {
+.lecture-ticket {
   display: flex;
   min-width: 0;
+  max-width: 320px;
+  height: 66px;
   overflow: hidden;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
+  border-radius: 18px;
+  background: var(--panel);
+  color: var(--text);
+  transition: transform 150ms;
 
-  & > span + span::before {
-    margin: 0 5px;
-    content: "·";
+  &:hover {
+    text-decoration: none;
+    transform: translateY(-1px);
+  }
+
+  @media (max-width: 760px) {
+    max-width: none;
+    width: 100%;
   }
 }
 
-.next-step-kicker {
-  color: color-mix(in srgb, var(--tone) var(--vivid, 80%), var(--text));
-  font-weight: 700;
-}
+.lecture-ticket-stub {
+  display: grid;
+  flex: none;
+  place-content: center;
+  justify-items: center;
+  width: 66px;
+  border-right: 2px dashed var(--panel);
+  background: var(--tone);
+  color: var(--ink);
 
-.next-step-track {
-  height: 3px;
-  margin-top: 5px;
-  overflow: hidden;
-  border-radius: 99px;
-  background: var(--raised);
+  & strong {
+    font: 800 26px/1 var(--display);
+  }
 
   & span {
-    display: block;
-    height: 100%;
-    border-radius: inherit;
-    background: var(--tone);
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.7;
+  }
+}
+
+.lecture-ticket-body {
+  display: grid;
+  align-content: center;
+  gap: 1px;
+  min-width: 0;
+  padding: 0 18px 0 14px;
+
+  & small {
+    color: color-mix(in srgb, var(--tone) var(--vivid, 80%), var(--text));
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  & strong {
+    overflow: hidden;
+    color: var(--text);
+    font: 700 16px/1.2 var(--display);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  & span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
   }
 }
 

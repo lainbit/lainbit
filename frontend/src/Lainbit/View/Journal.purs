@@ -128,32 +128,29 @@ watch { topic, lesson, number } = { target: roomOf topic lesson, label: words.da
 
 lectureStep :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
 lectureStep { topic, lesson, number } = R.a
-  { className: "next-step is-lecture " <> look.tone
+  { className: "lecture-ticket " <> look.tone
   , href: href (roomOf topic lesson)
   , title: topic.title
   , children:
-      [ R.span { className: "next-step-art", children: [ look.art ] }
-      , R.span
-          { className: "next-step-text"
+      [ R.span
+          { className: "lecture-ticket-stub"
           , children:
-              [ R.span
-                  { className: "next-step-meta"
-                  , children:
-                      [ R.span { className: "next-step-kicker", children: [ R.text words.day.nextLecture ] }
-                      , R.span_ [ R.text (words.day.lectureOf number total) ]
-                      , R.span_ [ R.text (words.day.lectureMinutes lesson.minutes) ]
-                      ]
-                  }
-              , R.strong_ [ R.text lesson.title ]
-              , R.span { className: "next-step-track", children: [ R.span { style: R.css { width: show (max 4 ((number - 1) * 100 / max 1 total)) <> "%" } } ] }
+              [ R.strong_ [ R.text (show number) ]
+              , R.span_ [ R.text (words.day.lectureTotal (Array.length topic.lessons)) ]
               ]
           }
-      , Icon.play
+      , R.span
+          { className: "lecture-ticket-body"
+          , children:
+              [ R.small_ [ R.text words.day.nextLecture ]
+              , R.strong_ [ R.text lesson.title ]
+              , R.span_ [ R.text (words.day.lectureMinutes lesson.minutes) ]
+              ]
+          }
       ]
   }
   where
   look = Look.track topic.track
-  total = Array.length topic.lessons
 
 nextStep :: Topic -> JSX
 nextStep topic = R.a
