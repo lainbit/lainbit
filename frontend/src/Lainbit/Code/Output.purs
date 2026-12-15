@@ -29,6 +29,7 @@ engine = case _ of
   Python -> "Python"
   Sql -> "SQLite"
   Lua -> "Lua"
+  Haskell -> "Haskell (MicroHs)"
 
 output :: { language :: Language, outcome :: Outcome, onClear :: Effect Unit } -> JSX
 output { language, outcome, onClear } = R.div

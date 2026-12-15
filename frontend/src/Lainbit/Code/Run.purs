@@ -27,7 +27,7 @@ import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Browser (Thing, get, make, run, set, thing)
 import Lainbit.Code.Worker as Worker
 
-data Language = JavaScript | TypeScript | Python | Sql | Lua
+data Language = JavaScript | TypeScript | Python | Sql | Lua | Haskell
 
 derive instance Eq Language
 
@@ -71,6 +71,7 @@ engine = case _ of
   Python -> { file: "python", keep: true, limit: 15000, typescript: false, module: true }
   Sql -> { file: "sql", keep: true, limit: 5000, typescript: false, module: false }
   Lua -> { file: "lua", keep: true, limit: 5000, typescript: false, module: false }
+  Haskell -> { file: "haskell", keep: false, limit: 10000, typescript: false, module: false }
 
 lives :: Ref (Map String Live)
 lives = unsafePerformEffect (Ref.new Map.empty)
@@ -85,6 +86,7 @@ runnable = case _ of
   "python" -> Just Python
   "sql" -> Just Sql
   "lua" -> Just Lua
+  "haskell" -> Just Haskell
   _ -> Nothing
 
 key :: Language -> String
@@ -94,6 +96,7 @@ key = case _ of
   Python -> "python"
   Sql -> "sql"
   Lua -> "lua"
+  Haskell -> "haskell"
 
 start :: Language -> Array String -> Events -> Effect Unit
 start language cells events = do
