@@ -9,7 +9,8 @@ import Data.Array.NonEmpty as NonEmpty
 import Data.Either (Either(..))
 import Data.Foldable (for_)
 import Data.Int as Int
-import Data.Maybe (Maybe(..), fromMaybe, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
+import Data.Foldable (sum)
 import Data.Nullable (Nullable, toMaybe)
 import Data.String (Pattern(..), joinWith, split, trim)
 import Data.String as String
@@ -26,7 +27,7 @@ import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Effect.Uncurried (mkEffectFn1, mkEffectFn2)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, construct, get, make, page, the, thing)
+import Lainbit.Browser (Thing, call, construct, get, make, page, run, the, thing)
 import Lainbit.Code.Worker (begin, blank, emit, finish, importModule, listen, post)
 
 base :: String
@@ -35,30 +36,37 @@ base = "https://raw.githubusercontent.com/LyonSyonII/rubri/00de75bcec3d8cf5156ae
 shimUrl :: String
 shimUrl = "https://cdn.jsdelivr.net/npm/@bjorn3/browser_wasi_shim@0.4.2/+esm"
 
-libraries :: Array String
+type Piece = { name :: String, size :: Number }
+
+libraries :: Array Piece
 libraries =
-  [ "libaddr2line-b8754aeb03c02354"
-  , "libadler-05c3545f6cd12159"
-  , "liballoc-0dab879bc41cd6bd"
-  , "libcfg_if-c7fd2cef50341546"
-  , "libcompiler_builtins-a99947d020d809d6"
-  , "libcore-4b8e8a815d049db3"
-  , "libgimli-598847d27d7a3cbf"
-  , "libhashbrown-d2ff91fdf93cacb2"
-  , "liblibc-dc63949c664c3fce"
-  , "libmemchr-2d3a423be1a6cb96"
-  , "libminiz_oxide-b109506a0ccc4c6a"
-  , "libobject-7b48def7544c748b"
-  , "libpanic_abort-c93441899b93b849"
-  , "libpanic_unwind-11d9ba05b60bf694"
-  , "librustc_demangle-59342a335246393d"
-  , "librustc_std_workspace_alloc-552b185085090ff6"
-  , "librustc_std_workspace_core-5d8a121daa7eeaa9"
-  , "librustc_std_workspace_std-97f43841ce452f7d"
-  , "libstd-bdedb7706a556da2"
-  , "libstd_detect-cca21eebc4281add"
-  , "libunwind-747b693f90af9445"
+  [ { name: "libaddr2line-b8754aeb03c02354", size: 222678.0 }
+  , { name: "libadler-05c3545f6cd12159", size: 28501.0 }
+  , { name: "liballoc-0dab879bc41cd6bd", size: 2413042.0 }
+  , { name: "libcfg_if-c7fd2cef50341546", size: 5575.0 }
+  , { name: "libcompiler_builtins-a99947d020d809d6", size: 462202.0 }
+  , { name: "libcore-4b8e8a815d049db3", size: 16104772.0 }
+  , { name: "libgimli-598847d27d7a3cbf", size: 2720511.0 }
+  , { name: "libhashbrown-d2ff91fdf93cacb2", size: 648851.0 }
+  , { name: "liblibc-dc63949c664c3fce", size: 1129348.0 }
+  , { name: "libmemchr-2d3a423be1a6cb96", size: 445464.0 }
+  , { name: "libminiz_oxide-b109506a0ccc4c6a", size: 223230.0 }
+  , { name: "libobject-7b48def7544c748b", size: 3311493.0 }
+  , { name: "libpanic_abort-c93441899b93b849", size: 5947.0 }
+  , { name: "libpanic_unwind-11d9ba05b60bf694", size: 16866.0 }
+  , { name: "librustc_demangle-59342a335246393d", size: 331397.0 }
+  , { name: "librustc_std_workspace_alloc-552b185085090ff6", size: 3341.0 }
+  , { name: "librustc_std_workspace_core-5d8a121daa7eeaa9", size: 4473.0 }
+  , { name: "librustc_std_workspace_std-97f43841ce452f7d", size: 5723.0 }
+  , { name: "libstd-bdedb7706a556da2", size: 5635299.0 }
+  , { name: "libstd_detect-cca21eebc4281add", size: 168744.0 }
+  , { name: "libunwind-747b693f90af9445", size: 17685.0 }
   ]
+
+pieces :: Array { url :: String, size :: Number }
+pieces =
+  Array.cons { url: base <> "bin/miri.opt.1718474653.wasm.gz", size: 17386509.0 }
+    (map (\piece -> { url: base <> "lib/rustlib/x86_64-unknown-linux-gnu/lib/" <> piece.name <> ".rlib.gz", size: piece.size }) libraries)
 
 arguments :: Array String
 arguments =
@@ -89,38 +97,78 @@ type Engine = { shim :: Thing, miri :: Thing, libraries :: Array Thing }
 engine :: Ref (Maybe Engine)
 engine = unsafePerformEffect (Ref.new Nothing)
 
-fetched :: String -> Aff Thing
-fetched url = do
-  store <- toAffE (get "caches" page >>= call "open" [ thing "lainbit-rust-1" ])
+type Download = { done :: Ref Number, total :: Number, started :: Number, said :: Ref Number }
+
+now :: Effect Number
+now = get "Date" page >>= call "now" []
+
+report :: Download -> Boolean -> Effect Unit
+report download force = do
+  moment <- now
+  said <- Ref.read download.said
+  when (force || moment - said > 150.0) do
+    Ref.write moment download.said
+    done <- Ref.read download.done
+    let
+      elapsed = (moment - download.started) / 1000.0
+      left = if done > 0.0 && elapsed > 0.8 then (download.total - done) / (done / elapsed) else -1.0
+    post { "type": "progress", done, total: download.total, left, stage: "download" }
+
+counted :: Download -> Thing -> Effect Thing
+counted download body = do
+  counter <- make "TransformStream"
+    [ thing
+        { transform: mkEffectFn2 \chunk controller -> do
+            size <- get "byteLength" chunk
+            Ref.modify_ (_ + size) download.done
+            report download false
+            run "enqueue" [ chunk ] controller
+        }
+    ]
+  call "pipeThrough" [ counter ] body
+
+gzipped :: Thing -> Download -> String -> Aff Thing
+gzipped store download url = do
   kept <- toAffE (call "match" [ thing url ] store)
   case toMaybe (the kept :: Nullable Thing) of
-    Just response -> pure response
+    Just response -> toAffE (call "arrayBuffer" [] response)
     Nothing -> do
       response <- toAffE (call "fetch" [ thing url ] page)
       ok <- liftEffect (get "ok" response)
-      if ok then do
-        copy <- liftEffect (call "clone" [] response)
-        _ <- toAffE (call "put" [ thing url, copy ] store :: Effect (Promise Thing))
-        pure response
-      else throwError (error url)
+      unless ok (throwError (error url))
+      bytes <- toAffE do
+        body <- get "body" response >>= counted download
+        make "Response" [ body ] >>= call "arrayBuffer" []
+      _ <- toAffE (make "Response" [ bytes ] >>= \copy -> call "put" [ thing url, copy ] store :: Effect (Promise Thing))
+      pure bytes
 
-unzipped :: String -> Aff Thing
-unzipped url = do
-  response <- fetched url
-  bytes <- toAffE do
-    body <- get "body" response
+unzipped :: Thing -> Download -> String -> Aff Thing
+unzipped store download url = do
+  bytes <- gzipped store download url
+  plain <- toAffE do
+    body <- make "Response" [ bytes ] >>= get "body"
     stream <- make "DecompressionStream" [ thing "gzip" ]
     piped <- call "pipeThrough" [ stream ] body
-    call "arrayBuffer" [] =<< make "Response" [ piped ]
-  liftEffect (make "Uint8Array" [ bytes ])
+    make "Response" [ piped ] >>= call "arrayBuffer" []
+  liftEffect (make "Uint8Array" [ plain ])
 
 load :: Aff Engine
 load = liftEffect (Ref.read engine) >>= case _ of
   Just ready -> pure ready
   Nothing -> do
-    liftEffect (post { "type": "loading" })
+    store <- toAffE (get "caches" page >>= call "open" [ thing "lainbit-rust-1" ])
+    missing <- parTraverse (\piece -> toAffE (call "match" [ thing piece.url ] store) <#> \kept -> if isNothing (toMaybe (the kept :: Nullable Thing)) then piece.size else 0.0) pieces
+    download <- liftEffect do
+      done <- Ref.new 0.0
+      said <- Ref.new 0.0
+      started <- now
+      pure { done, said, started, total: sum missing }
+    liftEffect do
+      post { "type": "loading" }
+      when (download.total > 0.0) (report download true)
     shim <- importModule shimUrl
-    found <- parTraverse unzipped (Array.cons (base <> "bin/miri.opt.1718474653.wasm.gz") (map (\name -> base <> "lib/rustlib/x86_64-unknown-linux-gnu/lib/" <> name <> ".rlib.gz") libraries))
+    found <- parTraverse (unzipped store download <<< _.url) pieces
+    liftEffect (post { "type": "progress", done: download.total, total: download.total, left: 0.0, stage: "prepare" })
     case Array.uncons found of
       Nothing -> throwError (error "empty")
       Just { head, tail } -> do
@@ -159,7 +207,7 @@ execute ready source = do
       kind <- classOf shim "ConsoleStdout"
       construct kind [ thing (mkEffectFn1 \bytes -> call "decode" [ bytes ] decoder >>= \text -> Ref.modify_ (flip Array.snoc text) into) ]
   wasi <- liftEffect do
-    libs <- Array.zipWithA (\name bytes -> file shim bytes <#> \made -> [ thing (name <> ".rlib"), made ]) libraries ready.libraries
+    libs <- Array.zipWithA (\piece bytes -> file shim bytes <#> \made -> [ thing (piece.name <> ".rlib"), made ]) libraries ready.libraries
     libFolder <- directory shim libs
     target <- directory shim [ [ thing "lib", libFolder ] ]
     rustlib <- directory shim [ [ thing "x86_64-unknown-linux-gnu", target ] ]

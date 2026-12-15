@@ -840,9 +840,11 @@ mkNotes = do
           ids = map _.id chosen
           shape index reshape = for_ (Array.index ids index) \id -> setOutputs (Map.update (Just <<< reshape) id)
         Run.start language (map _.snippet.code chosen)
-          { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
+          { loading: setOutputs \current -> foldl (\kept id -> Map.update (Just <<< _ { phase = Run.Loading }) id kept) current ids
+          , progress: \progress -> for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading, progress = Just progress }) id)
           , start: \index -> do
               moment <- Run.now
+              setOutputs \current -> foldl (\kept id -> Map.update (\outcome -> Just if outcome.phase == Run.Loading then outcome { phase = Run.Queued, progress = Nothing } else outcome) id kept) current ids
               shape index \outcome -> outcome { phase = Run.Running, items = [], started = if outcome.phase == Run.Running then outcome.started else moment, took = Nothing }
           , output: \index items -> shape index _ { items = items }
           , finish: \index -> do

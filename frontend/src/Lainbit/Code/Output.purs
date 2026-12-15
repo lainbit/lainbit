@@ -11,10 +11,11 @@ module Lainbit.Code.Output
 import Prelude
 
 import Data.Array as Array
+import Data.Int as Int
 import Data.Maybe (Maybe(..))
 import Data.String (joinWith)
 import Effect (Effect)
-import Lainbit.Code.Run (Item(..), Language(..), Phase(..), Tone(..))
+import Lainbit.Code.Run (Item(..), Language(..), Phase(..), Progress, Tone(..))
 import Lainbit.Code.Run as Run
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
@@ -28,6 +29,7 @@ type Outcome =
   , source :: String
   , started :: Number
   , took :: Maybe Number
+  , progress :: Maybe Progress
   }
 
 data Status = Waiting | Preparing | Working | Done (Maybe Number) | Failed | Stopped
@@ -35,7 +37,7 @@ data Status = Waiting | Preparing | Working | Done (Maybe Number) | Failed | Sto
 derive instance Eq Status
 
 queued :: String -> Outcome
-queued source = { phase: Queued, items: [], source, started: 0.0, took: Nothing }
+queued source = { phase: Queued, items: [], source, started: 0.0, took: Nothing, progress: Nothing }
 
 isBusy :: Outcome -> Boolean
 isBusy { phase } = Array.elem phase [ Queued, Loading, Running ]
@@ -144,6 +146,7 @@ output props = R.div
   line className text = R.p { className: "output-note " <> className, children: [ R.text text ] }
   note = case outcome.phase of
     Queued -> line "is-muted" words.code.queued
+    Loading | Just progress <- outcome.progress -> downloading (engine props.language) progress
     Loading -> line "is-muted" (words.code.loading (engine props.language))
     Running | Array.null outcome.items -> line "is-muted" words.code.running
     Ran | Array.null outcome.items -> line "is-ok" words.code.quiet
@@ -152,6 +155,34 @@ output props = R.div
     TooSlow -> line "is-problem" (words.code.tooSlow (Run.seconds props.language))
     Offline -> line "is-problem" (words.code.offline (engine props.language))
     _ -> empty
+
+downloading :: String -> Progress -> JSX
+downloading name progress = R.div
+  { className: "output-download" <> if progress.preparing then " is-preparing" else ""
+  , children:
+      [ R.p
+          { className: "download-title"
+          , children: [ R.text if progress.preparing then words.code.preparingEngine name else words.code.downloading name ]
+          }
+      , R.div
+          { className: "download-track"
+          , children: [ R.span { className: "download-fill", style: R.css { width: show share <> "%" } } ]
+          }
+      , R.p
+          { className: "download-numbers"
+          , children:
+              [ R.text
+                  if progress.preparing then words.code.almost
+                  else words.code.downloaded progress.done progress.total
+                    <> " · " <> show (Int.round share) <> "%"
+                    <> (if progress.left >= 0.0 then " · " <> words.code.left progress.left else "")
+              ]
+          }
+      , R.p { className: "download-hint", children: [ R.text words.code.firstTime ] }
+      ]
+  }
+  where
+  share = if progress.preparing || progress.total <= 0.0 then 100.0 else min 100.0 (progress.done / progress.total * 100.0)
 
 item :: (Int -> Effect Unit) -> Int -> Item -> JSX
 item onLine index = case _ of

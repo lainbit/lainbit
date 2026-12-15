@@ -110,6 +110,13 @@ type Words =
       , failed :: String
       , edited :: String
       , blocked :: String
+      , downloading :: String -> String
+      , preparingEngine :: String -> String
+      , downloaded :: Number -> Number -> String
+      , left :: Number -> String
+      , almost :: String
+      , firstTime :: String
+      , downloadingShort :: Int -> String
       }
   }
 
@@ -221,6 +228,13 @@ pt =
       , failed: "Deu erro"
       , edited: "Editado"
       , blocked: "Não rodou: o programa não compilou por causa de um bloco aqui embaixo."
+      , downloading: \engine -> "Baixando o " <> engine
+      , preparingEngine: \engine -> "Preparando o " <> engine <> "…"
+      , downloaded: \done total -> megabytes done <> " de " <> megabytes total
+      , left: \seconds -> "falta " <> remaining seconds
+      , almost: "Quase lá, só mais alguns segundos."
+      , firstTime: "Só na primeira vez. Depois fica guardado neste navegador e abre na hora."
+      , downloadingShort: \percent -> "Baixando " <> show percent <> "%"
       }
   }
 
@@ -329,6 +343,13 @@ en =
       , failed: "Failed"
       , edited: "Edited"
       , blocked: "Did not run: the program did not compile because of a block below."
+      , downloading: \engine -> "Downloading " <> engine
+      , preparingEngine: \engine -> "Getting " <> engine <> " ready…"
+      , downloaded: \done total -> megabytes done <> " of " <> megabytes total
+      , left: \seconds -> remaining seconds <> " left"
+      , almost: "Almost there, just a few more seconds."
+      , firstTime: "Only the first time. After that it stays in this browser and opens right away."
+      , downloadingShort: \percent -> "Downloading " <> show percent <> "%"
       }
   }
 
@@ -353,3 +374,11 @@ elapsed :: Number -> String
 elapsed milliseconds
   | milliseconds < 1000.0 = show (max 1 (round milliseconds)) <> " ms"
   | otherwise = decimal (toNumber (round (milliseconds / 100.0)) / 10.0) <> " s"
+
+megabytes :: Number -> String
+megabytes bytes = decimal (toNumber (round (bytes / 100000.0)) / 10.0) <> " MB"
+
+remaining :: Number -> String
+remaining seconds
+  | seconds < 60.0 = "~" <> show (max 1 (round seconds)) <> " s"
+  | otherwise = "~" <> show (round (seconds / 60.0)) <> " min"

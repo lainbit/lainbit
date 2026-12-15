@@ -575,3 +575,69 @@
     opacity: 1;
   }
 }
+
+.output-download {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 0 2px;
+  animation: code-pop 0.2s ease-out;
+}
+
+.download-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.download-track {
+  position: relative;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+}
+
+.download-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: inherit;
+  background: var(--tone);
+  transition: width 0.3s ease-out;
+
+  .is-preparing & {
+    animation: download-pulse 1.2s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    .is-preparing & {
+      animation: none;
+    }
+  }
+}
+
+@keyframes download-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.code-output.is-loading:has(.output-download)::before {
+  display: none;
+}
+
+.download-numbers {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.download-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}

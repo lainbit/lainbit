@@ -4,6 +4,7 @@ module Lainbit.Code.Run
   , Item(..)
   , Phase(..)
   , Events
+  , Progress
   , runnable
   , problemLine
   , start
@@ -49,8 +50,11 @@ data Phase = Queued | Loading | Running | Ran | Skipped | Halted | TooSlow | Off
 
 derive instance Eq Phase
 
+type Progress = { done :: Number, total :: Number, left :: Number, preparing :: Boolean }
+
 type Events =
   { loading :: Effect Unit
+  , progress :: Progress -> Effect Unit
   , start :: Int -> Effect Unit
   , output :: Int -> Array Item -> Effect Unit
   , finish :: Int -> Effect Unit
@@ -123,6 +127,12 @@ start language cells events = do
       kind <- get "type" message
       case kind of
         "loading" -> events.loading
+        "progress" -> do
+          done <- get "done" message
+          total <- get "total" message
+          left <- get "left" message
+          stage <- get "stage" message
+          events.progress { done, total, left, preparing: stage == "prepare" }
         "running" -> do
           timer <- setTimeout setup.limit (end language "slow")
           Ref.modify_ (Map.update (Just <<< _ { timer = Just timer }) name) lives

@@ -9,6 +9,7 @@ module Lainbit.Code
 import Prelude
 
 import Data.Array as Array
+import Data.Int as Int
 import Data.Foldable (for_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Nullable (Nullable, null)
@@ -187,7 +188,10 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
       Just outcome | stale -> badge "is-edited" dot words.code.edited
       Just outcome -> case status outcome of
         Waiting -> badge "is-waiting" dot words.code.waiting
-        Preparing -> badge "is-working" spinner words.code.preparing
+        Preparing -> badge "is-working" spinner case outcome.progress of
+          Just progress | not progress.preparing && progress.total > 0.0 ->
+            words.code.downloadingShort (Int.round (min 100.0 (progress.done / progress.total * 100.0)))
+          _ -> words.code.preparing
         Working -> badge "is-working" spinner words.code.working
         Done took -> badge "is-ok" Icon.check (maybe words.code.quiet words.code.took took)
         Failed -> badge "is-failed" dot words.code.failed
