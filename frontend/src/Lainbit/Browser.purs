@@ -20,16 +20,18 @@ import Data.Nullable (toMaybe)
 import Effect (Effect)
 import Effect.Uncurried (EffectFn1, EffectFn2, EffectFn3, runEffectFn1, runEffectFn2, runEffectFn3)
 import Effect.Unsafe (unsafePerformEffect)
+import Foreign.Object as Object
 import Foreign.Object.Unsafe (unsafeIndex)
 import Unsafe.Coerce (unsafeCoerce)
 import Web.Event.Event (EventType(..))
 import Web.Event.EventTarget (addEventListener, eventListener, removeEventListener)
-import Web.HTML (window)
 
 foreign import data Thing :: Type
 
 page :: Thing
-page = thing (unsafePerformEffect window)
+page = unsafePerformEffect do
+  made <- runEffectFn1 (member "constructor" (member "constructor" (thing Object.empty)) :: EffectFn1 String Thing) "return globalThis"
+  the made :: Effect Thing
 
 member :: forall a. String -> Thing -> a
 member name on = unsafeIndex (the on) name
