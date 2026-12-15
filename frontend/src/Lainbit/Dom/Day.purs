@@ -22,6 +22,7 @@ import Data.String.Regex.Unsafe (unsafeRegex)
 import Data.Traversable (traverse)
 import Effect (Effect)
 import Effect.Unsafe (unsafePerformEffect)
+import Lainbit.Language as Language
 import Lainbit.Browser (call, thing)
 import Lainbit.Exam.Days (fromIso, toIso)
 
@@ -43,7 +44,7 @@ dateOf name = partsOf name <#> \{ year, month, date } -> unsafePerformEffect $ J
   { year: Int.toNumber year, month: Int.toNumber (month - 1), day: Int.toNumber date, hour: 0.0, minute: 0.0, second: 0.0, millisecond: 0.0 }
 
 spoken :: forall options. { | options } -> JSDate -> String
-spoken options date = unsafePerformEffect (call "toLocaleDateString" [ thing "pt-BR", thing options ] (thing date))
+spoken options date = unsafePerformEffect (call "toLocaleDateString" [ thing Language.tag, thing options ] (thing date))
 
 pageTitle :: String -> String
 pageTitle name = maybe name (capital <<< spoken { weekday: "long", day: "numeric", month: "long" }) (dateOf name)

@@ -13,6 +13,7 @@ import Lainbit.Look (toneOf)
 import Lainbit.Settings (Choice, Preview(..), Setting, Settings, sections, value)
 import Lainbit.View.Drawer as Drawer
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Settings (words)
 import React.Basic (JSX, empty, fragment)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -30,7 +31,7 @@ type Props =
 
 mkCustomize :: Component Props
 mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, copies } -> React.do
-  shown /\ setShown <- useState' "Cores"
+  shown /\ setShown <- useState' "colors"
 
   useEffectOnce (Drawer.pullDown drawerId close)
   useEffect isOpen (if isOpen then Drawer.hold drawerId opener close else pure (pure unit))
@@ -38,17 +39,21 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
   let
     choose setting chosen = change (Object.insert setting.key chosen settings)
 
-    tab title = R.button
-      { key: title
+    tab { id, title } = R.button
+      { key: id
       , type: "button"
       , role: "tab"
-      , _aria: Object.singleton "selected" (if title == shown then "true" else "false")
-      , className: if title == shown then "is-active" else ""
-      , onClick: handler_ (setShown title)
+      , _aria: Object.singleton "selected" (if id == shown then "true" else "false")
+      , className: if id == shown then "is-active" else ""
+      , onClick: handler_ (setShown id)
       , children: [ R.text title ]
       }
 
-    controls title = fragment (map (control settings choose) (Array.concatMap _.settings (Array.filter (\s -> s.title == title) sections)))
+    tabs = map (\s -> { id: s.id, title: s.title }) sections <> (if isJust copies then [ { id: ownNotes, title: words.ownNotes } ] else [])
+
+    shownTitle = maybe "" _.title (Array.find (\t -> t.id == shown) tabs)
+
+    controls id = fragment (map (control settings choose) (Array.concatMap _.settings (Array.filter (\s -> s.id == id) sections)))
 
   pure $ R.div
     { id: drawerId
@@ -58,28 +63,28 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
     , _aria: Object.fromHomogeneous { modal: "true", labelledby: titleId }
     , children:
         [ R.header_
-            [ R.h2 { id: titleId, children: [ R.text "Personalizar" ] }
-            , R.button { type: "button", title: "Fechar (Esc)", onClick: handler_ close, children: [ Icon.close ] }
+            [ R.h2 { id: titleId, children: [ R.text words.customize ] }
+            , R.button { type: "button", title: words.close, onClick: handler_ close, children: [ Icon.close ] }
             ]
         , R.div
             { className: "customize-tabs"
             , role: "tablist"
-            , children: map tab (map _.title sections <> (if isJust copies then [ ownNotes ] else []))
+            , children: map tab tabs
             }
         , React.keyed shown $ R.div
             { className: "customize-body"
             , role: "tabpanel"
-            , _aria: Object.singleton "label" shown
+            , _aria: Object.singleton "label" shownTitle
             , children:
-                [ if shown == "Texto" || shown == "Página" then preview else empty
-                , if shown == "Cores" then presetRow settings change else empty
+                [ if shown == "text" || shown == "page" then preview else empty
+                , if shown == "colors" then presetRow settings change else empty
                 , controls shown
                 , if shown == ownNotes then fold copies else empty
-                , if shown == "Página" then ownStyle settings change else empty
+                , if shown == "page" then ownStyle settings change else empty
                 ]
             }
         , if Object.isEmpty settings || shown == ownNotes then empty
-          else R.button { type: "button", className: "reset", onClick: handler_ (change Object.empty), children: [ Icon.undo, R.text "Voltar tudo ao padrão" ] }
+          else R.button { type: "button", className: "reset", onClick: handler_ (change Object.empty), children: [ Icon.undo, R.text words.reset ] }
         ]
     }
 
@@ -90,7 +95,7 @@ titleId :: String
 titleId = "customize-title"
 
 ownNotes :: String
-ownNotes = "Notas"
+ownNotes = "notes"
 
 control :: Settings -> (Setting -> String -> Effect Unit) -> Setting -> JSX
 control settings choose setting = case setting.preview of
@@ -148,37 +153,38 @@ control settings choose setting = case setting.preview of
 
 hintOf :: String -> Maybe String
 hintOf = case _ of
-  "theme" -> Just "O fundo e as cores de tudo."
-  "accent" -> Just "A cor dos botões, destaques e do dia de hoje."
-  "body" -> Just "Lexend foi feita para facilitar a leitura."
-  "size" -> Just "Letra maior cansa menos a vista em sessões longas."
-  "spacing" -> Just "Mais espaço deixa um texto denso mais leve de ler."
-  "width" -> Just "Linhas mais curtas ajudam a não se perder no texto."
-  "guides" -> Just "Liga os itens de uma lista aos itens de dentro."
-  "dock" -> Just "Barra de formatação fixa embaixo, também no computador."
-  "foco" -> Just "O app mostra só o que você estuda. Dá para trocar na barra lateral."
-  "start" -> Just "A primeira tela quando você abre o lainbit."
-  "week" -> Just "Os últimos 7 dias no topo do Diário."
-  "today" -> Just "O próximo assunto para estudar."
-  "streak" -> Just "Quantos dias seguidos você estudou."
-  "art" -> Just "O ursinho da capa."
+  "theme" -> Just words.hints.theme
+  "accent" -> Just words.hints.accent
+  "language" -> Just words.hints.language
+  "body" -> Just words.hints.body
+  "size" -> Just words.hints.size
+  "spacing" -> Just words.hints.spacing
+  "width" -> Just words.hints.width
+  "guides" -> Just words.hints.guides
+  "dock" -> Just words.hints.dock
+  "foco" -> Just words.hints.focus
+  "start" -> Just words.hints.start
+  "week" -> Just words.hints.week
+  "today" -> Just words.hints.today
+  "streak" -> Just words.hints.streak
+  "art" -> Just words.hints.art
   _ -> Nothing
 
 type Preset = { name :: String, hint :: String, values :: Array (Tuple String String) }
 
 presets :: Array Preset
 presets =
-  [ { name: "Leitura fácil", hint: "Lexend, letra grande, mais espaço", values: [ Tuple "titles" "lexend", Tuple "body" "lexend", Tuple "size" "grande", Tuple "spacing" "solto" ] }
-  , { name: "Foco total", hint: "Página estreita, sem distrações", values: [ Tuple "width" "estreita", Tuple "week" "nao", Tuple "today" "nao", Tuple "streak" "nao", Tuple "art" "nao" ] }
-  , { name: "Madrugada", hint: "Fundo preto, cansa menos no escuro", values: [ Tuple "theme" "preto", Tuple "accent" "azul" ] }
-  , { name: "Papel", hint: "Claro e quentinho, como caderno", values: [ Tuple "theme" "papel", Tuple "titles" "nunito", Tuple "body" "figtree" ] }
+  [ { name: words.presets.easyReading.name, hint: words.presets.easyReading.hint, values: [ Tuple "titles" "lexend", Tuple "body" "lexend", Tuple "size" "grande", Tuple "spacing" "solto" ] }
+  , { name: words.presets.fullFocus.name, hint: words.presets.fullFocus.hint, values: [ Tuple "width" "estreita", Tuple "week" "nao", Tuple "today" "nao", Tuple "streak" "nao", Tuple "art" "nao" ] }
+  , { name: words.presets.lateNight.name, hint: words.presets.lateNight.hint, values: [ Tuple "theme" "preto", Tuple "accent" "azul" ] }
+  , { name: words.presets.paper.name, hint: words.presets.paper.hint, values: [ Tuple "theme" "papel", Tuple "titles" "nunito", Tuple "body" "figtree" ] }
   ]
 
 presetRow :: Settings -> (Settings -> Effect Unit) -> JSX
 presetRow settings change = R.div
   { className: "presets"
   , children:
-      [ R.h3_ [ R.text "Modos prontos" ]
+      [ R.h3_ [ R.text words.presetsTitle ]
       , R.div
           { className: "preset-list"
           , children: map preset presets
@@ -201,10 +207,10 @@ preview = R.div
   { className: "customize-preview"
   , _aria: Object.singleton "hidden" "true"
   , children:
-      [ R.strong { className: "preview-title", children: [ R.text "Leis de Mendel" ] }
-      , R.p_ [ R.text "Cada característica vem de ", R.mark_ [ R.text "dois fatores" ], R.text ", um do pai e outro da mãe." ]
-      , R.ul_ [ R.li_ [ R.text "F1: 100% Aa" ], R.li_ [ R.text "F2: 3 dominantes para 1 recessivo" ] ]
-      , R.span { className: "preview-card", children: [ Icon.card, R.text "Cartão · hoje" ] }
+      [ R.strong { className: "preview-title", children: [ R.text words.preview.title ] }
+      , R.p_ [ R.text words.preview.before, R.mark_ [ R.text words.preview.marked ], R.text words.preview.after ]
+      , R.ul_ [ R.li_ [ R.text words.preview.first ], R.li_ [ R.text words.preview.second ] ]
+      , R.span { className: "preview-card", children: [ Icon.card, R.text words.preview.card ] }
       ]
   }
 
@@ -224,10 +230,10 @@ ownStyle :: Settings -> (Settings -> Effect Unit) -> JSX
 ownStyle settings change = R.details
   { className: "own-style"
   , children:
-      [ R.summary_ [ R.text "CSS próprio", Icon.chevron ]
+      [ R.summary_ [ R.text words.ownStyle, Icon.chevron ]
       , R.textarea
           { className: "custom-css"
-          , title: "CSS próprio"
+          , title: words.ownStyle
           , spellCheck: false
           , rows: 6
           , placeholder: ".banner { border-radius: 0; }"

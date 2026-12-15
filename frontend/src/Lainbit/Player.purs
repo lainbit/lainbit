@@ -21,6 +21,7 @@ import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Language as Language
 import Lainbit.Browser (Thing, call, find, get, hear, page, run, set, thing)
 import Lainbit.Route (encodeSegment, setHash)
 import React.Basic.Events (EventHandler)
@@ -113,7 +114,7 @@ frameFor { video, title } start = do
       , "start=" <> show start
       , "rel=0"
       , "playsinline=1"
-      , "hl=pt-BR"
+      , "hl=" <> Language.tag
       , "origin=" <> encodeSegment site
       ]
   set "title" title frame

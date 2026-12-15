@@ -1,5 +1,6 @@
 module Lainbit.Settings
   ( Settings
+  , Section
   , Setting
   , Choice
   , Preview(..)
@@ -14,9 +15,10 @@ import Prelude
 import Data.Argonaut.Core (stringify)
 import Data.Argonaut.Decode (decodeJson, parseJson)
 import Data.Argonaut.Encode (encodeJson)
+import Data.Array as Array
 import Data.Either (hush)
 import Data.FoldableWithIndex (forWithIndex_)
-import Data.Maybe (fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Nullable (toMaybe)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
@@ -24,7 +26,10 @@ import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, find, get, page, run, set, thing)
 import Lainbit.Dom (store, stored)
+import Lainbit.Language (isBrazilian)
+import Lainbit.Language as Language
 import Lainbit.Stage as Stage
+import Lainbit.Words.Settings (words)
 
 type Settings = Object String
 
@@ -33,6 +38,8 @@ data Preview = Label | Theme | Color | Font | Switch
 derive instance Eq Preview
 
 type Choice = { value :: String, label :: String }
+
+type Section = { id :: String, title :: String, settings :: Array Setting }
 
 type Setting = { key :: String, label :: String, preview :: Preview, standard :: String, choices :: Array Choice }
 
@@ -78,6 +85,7 @@ save :: Settings -> Effect Unit
 save settings = do
   store storageKey (stringify (encodeJson settings))
   apply (withDefaults settings)
+  Language.follow
 
 withDefaults :: Settings -> Settings
 withDefaults settings = Object.union settings (Object.fromFoldable (map (\s -> Tuple s.key (value settings s)) (sections >>= _.settings)))
@@ -85,72 +93,78 @@ withDefaults settings = Object.union settings (Object.fromFoldable (map (\s -> T
 storageKey :: String
 storageKey = "lainbit.settings"
 
-sections :: Array { title :: String, settings :: Array Setting }
+sections :: Array Section
 sections =
-  [ { title: "Cores"
+  [ { id: "colors"
+    , title: words.sections.colors
     , settings:
         [ { key: "theme"
-          , label: "Tema"
+          , label: words.theme
           , preview: Theme, standard: "noite"
           , choices:
-              [ choice "noite" "Noite"
-              , choice "preto" "Preto"
-              , choice "grafite" "Grafite"
-              , choice "oceano" "Oceano"
-              , choice "floresta" "Floresta"
-              , choice "vinho" "Vinho"
-              , choice "claro" "Claro"
-              , choice "papel" "Papel"
+              [ choice "noite" words.themes.noite
+              , choice "preto" words.themes.preto
+              , choice "grafite" words.themes.grafite
+              , choice "oceano" words.themes.oceano
+              , choice "floresta" words.themes.floresta
+              , choice "vinho" words.themes.vinho
+              , choice "claro" words.themes.claro
+              , choice "papel" words.themes.papel
               ]
           }
         , { key: "accent"
-          , label: "Cor principal"
+          , label: words.accent
           , preview: Color, standard: "amarelo"
           , choices:
-              [ choice "amarelo" "Amarelo"
-              , choice "azul" "Azul"
-              , choice "roxo" "Roxo"
-              , choice "coral" "Coral"
-              , choice "verde" "Verde"
-              , choice "laranja" "Laranja"
-              , choice "rosa" "Rosa"
-              , choice "lima" "Lima"
-              , choice "areia" "Areia"
+              [ choice "amarelo" words.accents.amarelo
+              , choice "azul" words.accents.azul
+              , choice "roxo" words.accents.roxo
+              , choice "coral" words.accents.coral
+              , choice "verde" words.accents.verde
+              , choice "laranja" words.accents.laranja
+              , choice "rosa" words.accents.rosa
+              , choice "lima" words.accents.lima
+              , choice "areia" words.accents.areia
               ]
           }
         ]
     }
-  , { title: "Texto"
+  , { id: "text"
+    , title: words.sections.text
     , settings:
-        [ { key: "titles", label: "Títulos", preview: Font, standard: "gabarito", choices: fonts }
-        , { key: "body", label: "Texto", preview: Font, standard: "onest", choices: fonts }
-        , { key: "size", label: "Tamanho", preview: Label, standard: "medio", choices: [ choice "pequeno" "Pequeno", choice "medio" "Médio", choice "grande" "Grande", choice "enorme" "Enorme" ] }
-        , { key: "spacing", label: "Espaço entre linhas", preview: Label, standard: "normal", choices: [ choice "junto" "Junto", choice "normal" "Normal", choice "solto" "Solto" ] }
+        [ { key: "language", label: words.language, preview: Label, standard: Language.code, choices: [ choice "pt" "Português", choice "en" "English" ] }
+        , { key: "titles", label: words.titles, preview: Font, standard: "gabarito", choices: fonts }
+        , { key: "body", label: words.body, preview: Font, standard: "onest", choices: fonts }
+        , { key: "size", label: words.size, preview: Label, standard: "medio", choices: [ choice "pequeno" words.sizes.small, choice "medio" words.sizes.medium, choice "grande" words.sizes.large, choice "enorme" words.sizes.huge ] }
+        , { key: "spacing", label: words.spacing, preview: Label, standard: "normal", choices: [ choice "junto" words.spacings.tight, choice "normal" words.spacings.normal, choice "solto" words.spacings.loose ] }
         ]
     }
-  , { title: "Página"
+  , { id: "page"
+    , title: words.sections.page
     , settings:
-        [ { key: "width", label: "Largura", preview: Label, standard: "normal", choices: [ choice "estreita" "Estreita", choice "normal" "Normal", choice "cheia" "Tela cheia" ] }
-        , { key: "corners", label: "Cantos", preview: Label, standard: "redondos", choices: [ choice "redondos" "Redondos", choice "suaves" "Suaves", choice "retos" "Retos" ] }
-        , { key: "bullets", label: "Marcador das linhas", preview: Label, standard: "nenhum", choices: [ choice "nenhum" "Nenhum", choice "ponto" "Ponto", choice "traco" "Traço" ] }
-        , toggle "guides" "Linhas de nível"
-        , { key: "dock", label: "Barra fixa de escrita", preview: Switch, standard: "nao", choices: [ choice "sim" "Mostrar", choice "nao" "Esconder" ] }
+        [ { key: "width", label: words.width, preview: Label, standard: "normal", choices: [ choice "estreita" words.widths.narrow, choice "normal" words.widths.normal, choice "cheia" words.widths.full ] }
+        , { key: "corners", label: words.corners, preview: Label, standard: "redondos", choices: [ choice "redondos" words.cornerShapes.round, choice "suaves" words.cornerShapes.soft, choice "retos" words.cornerShapes.square ] }
+        , { key: "bullets", label: words.bullets, preview: Label, standard: "nenhum", choices: [ choice "nenhum" words.bulletShapes.none, choice "ponto" words.bulletShapes.dot, choice "traco" words.bulletShapes.dash ] }
+        , toggle "guides" words.guides
+        , { key: "dock", label: words.dock, preview: Switch, standard: "nao", choices: [ choice "sim" words.show, choice "nao" words.hide ] }
         ]
     }
-  , { title: "Diário"
-    , settings:
-        [ { key: "foco", label: "O que você estuda", preview: Label, standard: "ambos", choices: [ choice "vestibular" "Vestibular", choice "computacao" "Computação", choice "ambos" "Os dois" ] }
-        , { key: "start", label: "Abrir o app em", preview: Label, standard: "diario", choices: [ choice "diario" "Diário", choice "notas" "Páginas", choice "trilha" "Computação", choice "vestibular" "Vestibular" ] }
-        , toggle "week" "Semana"
-        , toggle "today" "Sugestão de estudo"
-        , toggle "streak" "Dias seguidos"
-        , toggle "art" "Urso"
+  , { id: "journal"
+    , title: words.sections.journal
+    , settings: Array.catMaybes
+        [ brazilian { key: "foco", label: words.focus, preview: Label, standard: "ambos", choices: [ choice "vestibular" words.focusChoices.exam, choice "computacao" words.focusChoices.computing, choice "ambos" words.focusChoices.both ] }
+        , Just { key: "start", label: words.start, preview: Label, standard: "diario", choices: [ choice "diario" words.startChoices.journal, choice "notas" words.startChoices.pages, choice "trilha" words.startChoices.computing ] <> (if isBrazilian then [ choice "vestibular" words.startChoices.exam ] else []) }
+        , Just (toggle "week" words.week)
+        , Just (toggle "today" words.today)
+        , Just (toggle "streak" words.streak)
+        , Just (toggle "art" words.art)
         ]
     }
   ]
   where
   choice v label = { value: v, label }
-  toggle key label = { key, label, preview: Switch, standard: "sim", choices: [ choice "sim" "Mostrar", choice "nao" "Esconder" ] }
+  toggle key label = { key, label, preview: Switch, standard: "sim", choices: [ choice "sim" words.show, choice "nao" words.hide ] }
+  brazilian setting = if isBrazilian then Just setting else Nothing
   fonts =
     [ choice "gabarito" "Gabarito"
     , choice "figtree" "Figtree"
