@@ -380,7 +380,7 @@ cardView plan schedule session card actions = R.div
               ]
           }
       , R.div
-          { className: "flashcard" <> (if left > 1 then " has-more" else "") <> (if session.revealed || isJust card.options then " is-compact" else "")
+          { className: "flashcard" <> (if session.revealed || isJust card.options then " is-compact" else "")
           , children:
               [ look.art
               , R.a

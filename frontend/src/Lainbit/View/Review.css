@@ -54,22 +54,6 @@
     height: 200px;
   }
 
-  &.has-more {
-    margin-bottom: 28px;
-  }
-
-  &.has-more::after {
-    position: absolute;
-    right: 28px;
-    bottom: -10px;
-    left: 28px;
-    z-index: -1;
-    height: 60px;
-    border-radius: 0 0 30px 30px;
-    background: color-mix(in srgb, var(--ground) 30%, var(--bg));
-    content: "";
-  }
-
   & > a.card-source {
     display: inline-flex;
     gap: 6px;
