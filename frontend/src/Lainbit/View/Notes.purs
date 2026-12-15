@@ -3,6 +3,7 @@ module Lainbit.View.Notes (Props, Header, Live, LiveNote, mkNotes) where
 import Prelude
 
 import Control.Alt ((<|>))
+import Control.Alternative (guard)
 import Data.Array as Array
 import Data.Foldable (foldl, for_)
 import Data.Int (fromString)
@@ -25,6 +26,8 @@ import Lainbit.Completion as Completion
 import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn, onMouseOver)
 import Lainbit.Device.Cards (cardsIn)
 import Lainbit.Format as Format
+import Lainbit.Formula as Formula
+import Lainbit.Katex (mathHtml)
 import Lainbit.Numbered as Numbered
 import Lainbit.History as History
 import Lainbit.Look as Look
@@ -105,6 +108,7 @@ mkNotes = do
     moves /\ setMoves <- useState 0
     typingIn /\ setTypingIn <- useState' (Nothing :: Maybe Int)
     dueIds /\ setDueIds <- useState' ([] :: Array String)
+    mathSpot /\ setMathSpot <- useState' (Nothing :: Maybe { id :: Int, value :: String, caret :: Int })
     collapsed /\ setCollapsed <- useState ([] :: Array Int)
     menu /\ setMenu <- useState' (Nothing :: Maybe Menu)
     saveState /\ setSaveState <- useState' Saved
@@ -264,9 +268,11 @@ mkNotes = do
           Shown start end -> do
             writeRef resting Nothing
             selectAt (rowId c.id) start end
+            setMathSpot (Just { id: c.id, value: Rich.shown source, caret: end })
           At start end -> do
             writeRef resting (if start == end then Just { id: c.id, offset: start } else Nothing)
             selectAt (rowId c.id) (visibleAt start) (visibleAt end)
+            setMathSpot (Just { id: c.id, value: Rich.shown source, caret: visibleAt end })
           OnFirstLine -> landOn (rowId c.id) false
           OnLastLine -> landOn (rowId c.id) true
       pure (pure unit)
@@ -914,6 +920,37 @@ mkNotes = do
         , children: [ R.text (Rich.shown (Format.body row.text)) ]
         }
 
+      mathPanel row = fromMaybe empty do
+        spot <- mathSpot
+        guard (spot.id == row.id && spot.value == Rich.shown (Format.body row.text))
+        found <- Formula.formulaAt spot.value spot.caret
+        pure $ R.div
+          { className: "math-panel" <> if found.isBlock then " is-block" else ""
+          , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
+          , children:
+              [ if trim found.inner == "" then R.div { className: "math-hint", children: [ R.text "Escreva a fórmula. Ex.: x^2 + 1" ] }
+                else R.div { className: "math-preview", dangerouslySetInnerHTML: { __html: mathHtml true found.inner } }
+              , R.div
+                  { className: "math-snippets"
+                  , children: map (snippetButton row spot) Formula.snippets
+                  }
+              ]
+          }
+
+      snippetButton row spot snippet = R.button
+        { type: "button"
+        , tabIndex: -1
+        , title: snippet.name
+        , onClick: handler_ do
+            let
+              value = String.take spot.caret spot.value <> snippet.text <> String.drop spot.caret spot.value
+              landing' = spot.caret + snippet.back
+            edited row { value, caret: spot.caret + String.length snippet.text }
+            setMathSpot (Just { id: row.id, value, caret: landing' })
+            void (setTimeout 0 (selectAt (rowId row.id) landing' landing'))
+        , dangerouslySetInnerHTML: { __html: mathHtml false snippet.shown }
+        }
+
       checkbox row checked = R.input
         { type: "checkbox"
         , className: "task"
@@ -926,6 +963,7 @@ mkNotes = do
         { className: "block-editor"
         , children:
             [ R.div { className: "block-mirror", children: Markup.live (Format.body row.text) <> [ R.text " " ] }
+            , mathPanel row
             , R.textarea
                 { id: rowId row.id
                 , value: Rich.shown (Format.body row.text)
@@ -945,7 +983,10 @@ mkNotes = do
                     Format.Toggle -> "Abre e fecha"
                     Format.Callout -> "Escreva uma dica ou um aviso"
                     _ -> "Escreva, ou aperte / para ver os comandos"
-                , onChange: onEdit (edited row)
+                , onChange: onEdit \typed -> do
+                    edited row typed
+                    setMathSpot (Just { id: row.id, value: typed.value, caret: typed.caret })
+                , onSelect: onEdit \{ value, caret: at } -> setMathSpot (Just { id: row.id, value, caret: at })
                 , onKeyDown: keyHandler \press -> onKey row press
                 , onFocus: handler_ (setCaret \c -> if map _.id c == Just row.id then c else Just { id: row.id, offset: 0 })
                 , onBlur: onLeave do
@@ -1040,6 +1081,7 @@ mkNotes = do
             _ | press.shift, Just kind <- Format.kindFor press.code -> Just (turnHere kind row)
             "b" -> Just (decorate Bold)
             "i" -> Just (decorate Italic)
+            "e" | press.shift -> Just (format Format.formula)
             "e" -> Just (decorate Code)
             "s" | press.shift -> Just (decorate Strike)
             "h" | press.shift -> Just (decorate Highlight)
