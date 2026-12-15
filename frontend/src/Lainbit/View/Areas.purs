@@ -40,7 +40,7 @@ mkAreas = do
         | total == 0 = empty
         | otherwise = R.span
             { className: "area-count"
-            , title: show learned <> " de " <> show total <> " assuntos da trilha aprendidos"
+            , title: show learned <> " de " <> show total <> " disciplinas do curso concluídas"
             , children: [ R.text (show learned <> "/" <> show total) ]
             }
 
@@ -76,7 +76,7 @@ mkAreas = do
               }
           , if folded then empty
             else R.ul_
-              [ entry { corner: OnPath, target: Path, label: "Trilha", mark: "Algorithms", extra: count }
+              [ entry { corner: OnPath, target: Path, label: "Curso", mark: "Algorithms", extra: count }
               , entry { corner: InAreas, target: Trail "", label: "Áreas", mark: "Foundations", extra: empty }
               , entry { corner: InProjects, target: Projects, label: "Projetos", mark: "Software", extra: empty }
               ]

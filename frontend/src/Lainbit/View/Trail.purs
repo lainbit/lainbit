@@ -67,7 +67,7 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
               [ edge
               , art "Foundations"
               , R.h1_ [ R.text "Áreas" ]
-              , R.p_ [ R.text ("A computação inteira em " <> show (Array.length own) <> " áreas. Os números são a ordem da trilha; o que é opcional espera até dar vontade.") ]
+              , R.p_ [ R.text ("A computação inteira em " <> show (Array.length own) <> " áreas. Os números são a ordem do curso; as optativas esperam até dar vontade.") ]
               , maybe empty begin next
               ]
           }
@@ -155,7 +155,7 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
 
   numbered step = R.span { className: "stop-step", children: [ R.text (show step) ] }
 
-  optional topic = if isNothing topic.step then R.small_ [ R.text "opcional" ] else empty
+  optional topic = if isNothing topic.step then R.small_ [ R.text "optativa" ] else empty
 
   badge = case _ of
     Learned -> R.span { className: "stop-check", children: [ Icon.check ] }
@@ -190,9 +190,9 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
 
 counted :: Array Topic -> String
 counted topics = case Array.length topics, Array.length (Array.filter (isNothing <<< _.step) topics) of
-  total, optional | optional == total -> amount total "assunto opcional" "assuntos opcionais"
-  total, 0 -> amount total "assunto" "assuntos"
-  total, optional -> amount total "assunto" "assuntos" <> ", " <> amount optional "opcional" "opcionais"
+  total, optional | optional == total -> amount total "disciplina optativa" "disciplinas optativas"
+  total, 0 -> amount total "disciplina" "disciplinas"
+  total, optional -> amount total "disciplina" "disciplinas" <> ", " <> amount optional "optativa" "optativas"
 
 amount :: Int -> String -> String -> String
 amount count one many = show count <> " " <> if count == 1 then one else many

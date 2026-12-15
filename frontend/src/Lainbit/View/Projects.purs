@@ -27,7 +27,7 @@ projects plan = R.div
               , R.p_ [ R.text lead ]
               ]
           }
-      , group "Dá para fazer agora" "Os assuntos que você está estudando ou que já estão liberados." ready
+      , group "Dá para fazer agora" "As disciplinas que você está cursando ou que já estão liberadas." ready
       , group "Feitos" "Cada um destes já pode ir para o seu portfólio." done
       , if Array.null later then empty
         else R.details
@@ -47,8 +47,8 @@ projects plan = R.div
   later = withStatus [ Locked ]
 
   lead
-    | Array.null done = "Cada assunto termina com algo para construir. Feitos, eles viram o seu portfólio."
-    | otherwise = show (Array.length done) <> " de " <> show (Array.length own) <> " projetos prontos para mostrar. Cada assunto termina com algo para construir."
+    | Array.null done = "Cada disciplina termina com algo para construir. Feitos, eles viram o seu portfólio."
+    | otherwise = show (Array.length done) <> " de " <> show (Array.length own) <> " projetos prontos para mostrar. Cada disciplina termina com algo para construir."
 
   group title note topics
     | Array.null topics = empty

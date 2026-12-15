@@ -1,6 +1,7 @@
 module Lainbit.View.Topic
   ( topicPage
   , courseTopics
+  , lectureTime
   ) where
 
 import Prelude
@@ -28,6 +29,14 @@ courseTopics course plan = Array.filter (\t -> Array.elem t.track inCourse) plan
   where
   inCourse = map _.track (Array.filter (\t -> t.course == course) plan.tracks)
 
+lectureTime :: Array Topic -> String
+lectureTime topics = spoken (Array.foldl (\total topic -> Array.foldl (\sum lesson -> sum + lesson.minutes) total topic.lessons) 0 topics)
+  where
+  spoken minutes
+    | minutes == 0 = ""
+    | minutes < 60 = " · " <> show minutes <> " min"
+    | otherwise = " · " <> show ((minutes + 30) / 60) <> " h"
+
 type Props =
   { plan :: Roadmap
   , update :: Update
@@ -48,6 +57,7 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
               , kicker
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
+              , if course == Computing && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (show (Array.length topic.lessons) <> " aulas" <> lectureTime [ topic ] <> courseTeacher) ] } else empty
               , R.div { className: "actions", children: actions }
               , if topic.status == Learned then returning topic else empty
               , look.art
@@ -74,14 +84,18 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
   where
   look = Look.track topic.track
 
+  courseTeacher = case Array.head topic.lessons of
+    Just first | Array.all (\l -> l.teacher == first.teacher) topic.lessons -> " com " <> first.teacher
+    _ -> ""
+
   kicker
     | course == Enem = R.a { href: href (Exam Subjects), children: [ R.text (courseName course) ] }
     | otherwise = R.div
         { className: "topic-kicker"
         , children:
             [ case topic.stage of
-                Just number -> R.a { href: href Path, children: [ R.text ("Etapa " <> show number) ] }
-                Nothing -> R.span_ [ R.text "Opcional" ]
+                Just number -> R.a { href: href Path, children: [ R.text (show number <> "º semestre") ] }
+                Nothing -> R.span_ [ R.text "Optativa" ]
             , R.a { href: href (Trail topic.track), children: [ R.text (maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)) ] }
             ]
         }

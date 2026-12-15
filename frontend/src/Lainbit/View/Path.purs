@@ -16,7 +16,7 @@ import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (Course(..), Roadmap, Stage, Status(..), Topic, statusClass)
 import Lainbit.View.Icon as Icon
-import Lainbit.View.Topic (courseTopics)
+import Lainbit.View.Topic (courseTopics, lectureTime)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
@@ -67,7 +67,7 @@ path plan = R.div
       , if Array.null chapters then empty else R.p
           { className: "path-more"
           , children:
-              [ R.text ("Fora da trilha há mais " <> show (Array.length optional) <> " assuntos opcionais para quando der vontade. ")
+              [ R.text ("Além do curso, há " <> show (Array.length optional) <> " disciplinas optativas para quando der vontade. ")
               , R.a { href: href (Trail ""), children: [ R.text "Ver todas as áreas" ] }
               , R.text " ou "
               , R.a { href: href Projects, children: [ R.text "escolher um projeto" ] }
@@ -85,9 +85,9 @@ path plan = R.div
   learned = Array.length (Array.filter (\t -> t.status == Learned) onPath)
 
   lead = case current of
-    Nothing | not (Array.null chapters) -> "Você terminou as " <> show (Array.length chapters) <> " etapas. Agora é escolher o que aprofundar nas áreas."
-    Just chapter | learned > 0 -> "Você está na etapa " <> show chapter.number <> ", " <> chapter.stage.name <> ". " <> show learned <> " de " <> show (Array.length onPath) <> " assuntos da trilha aprendidos."
-    _ -> show (Array.length chapters) <> " etapas, na ordem de uma graduação. Nunca programou? Comece pela primeira e siga em frente."
+    Nothing | not (Array.null chapters) -> "Você terminou os " <> show (Array.length chapters) <> " semestres. Agora é escolher as optativas e aprofundar."
+    Just chapter | learned > 0 -> "Você está no " <> show chapter.number <> "º semestre, " <> chapter.stage.name <> ". " <> show learned <> " de " <> show (Array.length onPath) <> " disciplinas concluídas."
+    _ -> "Um curso completo para estudar sozinho: " <> show (Array.length onPath) <> " disciplinas em " <> show (Array.length chapters) <> " semestres, cada uma com aulas inteiras de universidade, de graça. Nunca programou? Comece pela primeira."
 
   begin topic = R.div
     { className: "actions"
@@ -112,8 +112,8 @@ path plan = R.div
                 { className: "stage-body"
                 , children:
                     [ R.header_
-                        [ R.h2_ [ R.small_ [ R.text ("Etapa " <> show chapter.number) ], R.text chapter.stage.name ]
-                        , R.span { className: "stage-count", children: [ R.text (show count <> " de " <> show (Array.length chapter.topics)) ] }
+                        [ R.h2_ [ R.small_ [ R.text (show chapter.number <> "º semestre") ], R.text chapter.stage.name ]
+                        , R.span { className: "stage-count", children: [ R.text (show count <> " de " <> show (Array.length chapter.topics) <> lectureTime chapter.topics) ] }
                         ]
                     , R.p { className: "stage-summary", children: [ R.text chapter.stage.summary ] }
                     , R.ul { className: "stage-topics", children: map topicRow chapter.topics }
@@ -138,7 +138,7 @@ path plan = R.div
                         { className: "stage-name"
                         , children:
                             [ R.strong_ [ R.text topic.title ]
-                            , R.small_ [ R.text (trackNameOf plan topic <> " · " <> stateWord topic) ]
+                            , R.small_ [ R.text (trackNameOf plan topic <> lectureTime [ topic ] <> " · " <> stateWord topic) ]
                             ]
                         }
                     , R.span { className: "bear " <> bearState topic }

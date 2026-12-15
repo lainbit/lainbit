@@ -347,3 +347,10 @@
     margin-top: 14px;
   }
 }
+
+.topic-course {
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  opacity: 0.85;
+}

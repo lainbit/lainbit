@@ -572,7 +572,7 @@ breadcrumbs pages course = case _ of
     | isJust (journalDay name) -> trailTo [ { label: "Diário", target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Path } ] "Assunto"
+  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Path } ] (if course == Enem then "Assunto" else "Disciplina")
   _ -> empty
   where
   library = { label: "Páginas", target: Library }
