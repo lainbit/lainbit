@@ -8,12 +8,13 @@ module Lainbit.Code.Editor
 import Prelude
 
 import Data.Array as Array
+import Data.Foldable (foldM)
 import Data.Maybe (Maybe(..))
 import Data.Nullable (toMaybe)
 import Data.Traversable (sequence, traverse)
 import Data.Tuple (Tuple(..), fst, snd)
 import Effect (Effect)
-import Effect.Uncurried (EffectFn1, EffectFn2, mkEffectFn1, runEffectFn1, runEffectFn2)
+import Effect.Uncurried (EffectFn1, mkEffectFn1, mkEffectFn2, runEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, construct, get, run, thing)
@@ -61,8 +62,9 @@ foreign import keymap :: Thing
 foreign import lineNumbers :: Effect Thing
 foreign import tags :: Thing
 foreign import lua :: Thing
-foreign import problemField :: Thing
-foreign import markProblemImpl :: EffectFn2 Thing Int Unit
+foreign import stateEffect :: Thing
+foreign import stateField :: Thing
+foreign import decoration :: Thing
 
 grammars :: Array (Tuple String (Effect Thing))
 grammars =
@@ -102,6 +104,42 @@ colors = unsafePerformEffect do
   tagNamed name = get name tags :: Effect Thing
   painted { names, color } = (\tag -> thing { tag, color }) <$> traverse tagNamed names
 
+problem :: Thing
+problem = unsafePerformEffect (call "define" [] stateEffect)
+
+problemField :: Thing
+problemField = unsafePerformEffect do
+  none :: Thing <- get "none" decoration
+  decorations <- get "decorations" editorView
+  call "define"
+    [ thing
+        { create: \(_ :: Thing) -> none
+        , update: mkEffectFn2 \marks transaction -> do
+            changed <- get "docChanged" transaction
+            effects :: Array Thing <- get "effects" transaction
+            foldM pick (if changed then none else marks) effects
+        , provide: mkEffectFn1 \field -> call "from" [ field ] decorations :: Effect Thing
+        }
+    ]
+    stateField
+  where
+  pick current effect = do
+    isProblem <- call "is" [ problem ] effect
+    if isProblem then get "value" effect else pure current
+
+markProblem :: Thing -> Int -> Effect Unit
+markProblem view line = do
+  doc <- docOf view
+  lines <- get "lines" doc
+  marks <-
+    if line > 0 && line <= lines then do
+      from :: Thing <- call "line" [ thing line ] doc >>= get "from"
+      range <- call "line" [ thing { "class": "cm-problem-line" } ] decoration >>= call "range" [ from ]
+      call "set" [ thing [ range :: Thing ] ] decoration
+    else get "none" decoration
+  effect <- call "of" [ marks :: Thing ] problem
+  run "dispatch" [ thing { effects: effect :: Thing } ] view
+
 fromOutside :: Thing
 fromOutside = unsafePerformEffect (call "define" [] annotation)
 
@@ -118,7 +156,7 @@ mount parent options = do
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
   state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener, problemField ] <> grammar } ] editorState
   view <- construct editorView [ thing { parent, state: state :: Thing } ]
-  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: runEffectFn2 markProblemImpl view }
+  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: markProblem view }
   where
   own =
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
