@@ -53,8 +53,8 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace } -> Rea
       { key: name
       , className: "week-day" <> (if name == today then " is-today" else "") <> (if Array.elem name earlier then " is-written" else "")
       , href: href (if name == today then Journal else Page name)
-      , title: pageTitle name
-      , children: [ R.span_ [ R.text (weekday name) ], R.strong_ [ R.text (fromMaybe "" (journalDay name)) ] ]
+      , title: pageTitle name <> (if Array.elem name earlier then " · você escreveu" else "")
+      , children: [ R.span_ [ R.text (if name == today then "hoje" else weekday name) ], R.strong_ [ R.text (fromMaybe "" (journalDay name)) ] ]
       }
 
     due = maybe 0 _.dueCards stats
