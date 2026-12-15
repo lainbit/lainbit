@@ -17,6 +17,7 @@ import Effect.Uncurried (EffectFn1, mkEffectFn1, runEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, construct, get, run, thing)
+import Lainbit.Words.Editor (words)
 import Web.DOM (Node)
 
 type Options =
@@ -106,7 +107,7 @@ mount parent options = do
   keys <- call "of" [ thing (own <> closeBracketsKeymap <> defaultKeymap <> historyKeymap <> [ indentWithTab ]) ] keymap
   basics <- sequence
     [ lineNumbers, history, drawSelection, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
-  label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" ("Código em " <> options.language)) ]
+  label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" (words.code.codeIn options.language)) ]
   listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
   state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener ] <> grammar } ] editorState

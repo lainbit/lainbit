@@ -49,6 +49,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Swatches (swatches)
 import Lainbit.View.Table (mkTable)
 import Lainbit.View.Toolbar (toolbar)
+import Lainbit.Words.Notes (words)
 import React.Basic (JSX, Ref, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
@@ -321,10 +322,10 @@ mkNotes = do
 
       writeHere = R.button
         { className: "write-here"
-        , title: "Escrever no fim"
+        , title: words.writeAtEnd
         , type: "button"
         , onClick: handler_ writeAtEnd
-        , children: [ R.text (if endsBlank then "" else "Escreva aqui") ]
+        , children: [ R.text (if endsBlank then "" else words.writeHere) ]
         }
 
       place = case caret >>= \c -> Array.find (\row -> row.id == c.id) doc.rows of
@@ -608,19 +609,19 @@ mkNotes = do
           { className: "selection-bar"
           , onMouseDown: handler preventDefault \_ -> pure unit
           , children:
-              [ R.strong_ [ R.text (counted (Array.length chosenIds) "bloco" "blocos") ]
-              , R.span { className: "selection-count", children: [ R.text (counted (wordsIn chosen) "palavra" "palavras") ] }
+              [ R.strong_ [ R.text (words.blocks (Array.length chosenIds)) ]
+              , R.span { className: "selection-count", children: [ R.text (words.wordCount (wordsIn chosen)) ] }
               , swatches Nothing (recolor chosen)
-              , R.button { type: "button", title: "Duplicar (Ctrl+D)", onClick: handler_ (change (Outline.duplicate chosen doc)), children: [ Icon.copy ] }
+              , R.button { type: "button", title: words.duplicate, onClick: handler_ (change (Outline.duplicate chosen doc)), children: [ Icon.copy ] }
               , R.button
                   { type: "button"
-                  , title: "Excluir (Delete)"
+                  , title: words.remove
                   , onClick: handler_ do
                       change (Outline.remove chosen doc)
                       unselect
                   , children: [ Icon.trash ]
                   }
-              , R.button { type: "button", title: "Fechar (Esc)", onClick: handler_ unselect, children: [ Icon.close ] }
+              , R.button { type: "button", title: words.close, onClick: handler_ unselect, children: [ Icon.close ] }
               ]
           }
 
@@ -639,7 +640,7 @@ mkNotes = do
           { count: maybe 0 (\list -> Array.length list.items) (Outline.finishedList id doc)
           , kept
           , keep: for_ (Outline.finishedList id doc) \list -> do
-              change (Outline.recallList ("O que tinha na lista de " <> pageTitle name <> "?") list doc)
+              change (Outline.recallList (words.recall (pageTitle name)) list doc)
               setFinished (Just { id, kept: true })
           , close: setFinished Nothing
           }
@@ -696,7 +697,7 @@ mkNotes = do
       folder row = R.button
         { className: if isOpen row then "list-mark fold is-open" else "list-mark fold"
         , type: "button"
-        , title: if isOpen row then "Fechar" else "Abrir"
+        , title: if isOpen row then words.closeToggle else words.openToggle
         , onMouseDown: handler preventDefault \_ -> pure unit
         , onClick: handler_ (if Outline.hasChildren row.id doc then toggle row.id else apply (Outline.addChild row.id doc))
         , children: [ Icon.triangle ]
@@ -733,7 +734,7 @@ mkNotes = do
       grip row = R.button
         { className: "grip"
         , type: "button"
-        , title: "Arraste para mover, clique para opções (Ctrl+/)"
+        , title: words.handle
         , draggable: true
         , onMouseDown: handler stopPropagation \_ -> pure unit
         , onDragStart: handler_ (setDragged (Just (spanOf row.id)))
@@ -747,7 +748,7 @@ mkNotes = do
       adder row = R.button
         { className: "adder"
         , type: "button"
-        , title: "Adicionar embaixo"
+        , title: words.addBelow
         , tabIndex: -1
         , onMouseDown: handler (preventDefault <<< stopPropagation) \_ -> pure unit
         , onClick: handler_ (openCommands (if row.text == "" then { doc, caret: { id: row.id, offset: 0 } } else Outline.insertAfter row.id "" doc))
@@ -778,7 +779,7 @@ mkNotes = do
         | Outline.hasChildren row.id doc && Format.kindOf row.text /= Format.Toggle = R.button
             { className: if Array.elem row.id collapsed then "handle has-children is-collapsed" else "handle has-children"
             , type: "button"
-            , title: if Array.elem row.id collapsed then "Expandir" else "Recolher"
+            , title: if Array.elem row.id collapsed then words.expand else words.collapse
             , onClick: handler_ (toggle row.id)
             , children: [ R.span { className: "bullet", children: [] } ]
             }
@@ -834,7 +835,7 @@ mkNotes = do
         }
 
       rowContent row
-        | row.text == "" = [ R.span { className: "placeholder", children: [ R.text "Escreva aqui" ] } ]
+        | row.text == "" = [ R.span { className: "placeholder", children: [ R.text words.writeHere ] } ]
         | row.text == "---" = [ R.hr {} ]
         | row.text == "[TOC]" = [ contents ]
         | otherwise = Markup.renderWith { tag: if Outline.isCard row then cardTag row else Markup.plainLook.tag, link: linkCard row } (Format.body row.text)
@@ -849,9 +850,9 @@ mkNotes = do
                 , onClick: handler stopPropagation (const (pure unit))
                 , children:
                     [ R.span { className: "link-url", _data: Object.singleton "url" (shortUrl url) }
-                    , linkAction "Copiar link" Icon.copy (copyText url)
-                    , linkAction "Editar link" Icon.pencil (editLink row url)
-                    , linkAction "Tirar o link" Icon.unlink (for_ (unlinked url row.text) \text -> change (Outline.setText row.id text doc))
+                    , linkAction words.copyLink Icon.copy (copyText url)
+                    , linkAction words.editLink Icon.pencil (editLink row url)
+                    , linkAction words.unlink Icon.unlink (for_ (unlinked url row.text) \text -> change (Outline.setText row.id text doc))
                     ]
                 }
             ]
@@ -887,22 +888,22 @@ mkNotes = do
         cards = cardsIn { name, lines: map (\line -> { indent: Int.toNumber line.indent, text: line.text }) (Array.cons row family) }
         isDue = Array.any (\card -> Array.elem card.cardId dueIds) cards
         kind
-          | Array.any (isJust <<< _.options) cards = "Questão"
-          | Array.length cards > 1 || contains (Pattern "{{") row.text = "Lacuna"
-          | otherwise = "Cartão"
+          | Array.any (isJust <<< _.options) cards = words.cards.question
+          | Array.length cards > 1 || contains (Pattern "{{") row.text = words.cards.blank
+          | otherwise = words.cards.card
         label
-          | Array.null cards = "sem resposta"
-          | isDue = kind <> " · hoje"
+          | Array.null cards = words.cards.unanswered
+          | isDue = words.cards.due kind
           | otherwise = kind
         hint
-          | Array.null cards = "Escreva a resposta na linha de dentro, ou selecione palavras e toque em Lacuna. Clique para criar a linha"
-          | isDue = "Está na revisão de hoje. Clique para revisar"
-          | otherwise = "Já está nos seus cartões. Clique para abrir Revisar"
+          | Array.null cards = words.cards.unansweredHint
+          | isDue = words.cards.dueHint
+          | otherwise = words.cards.savedHint
 
       contents = R.nav
         { className: "contents"
         , children: case Array.mapMaybe entry doc.rows of
-            [] -> [ R.span { className: "muted", children: [ R.text "Os títulos desta página vão aparecer aqui." ] } ]
+            [] -> [ R.span { className: "muted", children: [ R.text words.contentsEmpty ] } ]
             entries -> entries
         }
 
@@ -931,7 +932,7 @@ mkNotes = do
           { className: "math-panel" <> if found.isBlock then " is-block" else ""
           , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
           , children:
-              [ if trim found.inner == "" then R.div { className: "math-hint", children: [ R.text "Escreva a fórmula. Ex.: x^2 + 1" ] }
+              [ if trim found.inner == "" then R.div { className: "math-hint", children: [ R.text words.formulaHint ] }
                 else R.div { className: "math-preview", dangerouslySetInnerHTML: { __html: mathHtml true found.inner } }
               , R.div
                   { className: "math-snippets"
@@ -963,7 +964,7 @@ mkNotes = do
                 { className: "equation-shown"
                 , onClick: handler_ (moveTo { id: row.id, offset: 2 + String.length inner })
                 , children:
-                    [ if trim inner == "" then R.span { className: "equation-empty", children: [ Icon.formula, R.text "Adicionar uma equação" ] }
+                    [ if trim inner == "" then R.span { className: "equation-empty", children: [ Icon.formula, R.text words.addEquation ] }
                       else R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } }
                     ]
                 }
@@ -981,7 +982,7 @@ mkNotes = do
                 , value: inner
                 , rows: max 1 (Array.length (split (Pattern "\n") inner))
                 , spellCheck: false
-                , placeholder: "Escreva em TeX. Ex.: \\frac{a}{b}"
+                , placeholder: words.texPlaceholder
                 , onChange: onEdit \{ value, caret: at } -> do
                     change (Outline.setText row.id ("$$" <> value <> "$$") doc)
                     setMathSpot (Just { id: row.id, value, caret: at })
@@ -1003,13 +1004,13 @@ mkNotes = do
             , R.div
                 { className: "math-actions"
                 , children:
-                    [ R.span { className: "math-tip", children: [ R.text "Shift+Enter quebra a linha" ] }
+                    [ R.span { className: "math-tip", children: [ R.text words.newLine ] }
                     , R.button
                         { type: "button"
                         , className: "math-done"
                         , onMouseDown: handler preventDefault (const (pure unit))
                         , onClick: handler_ (select row.id)
-                        , children: [ R.text "Concluído" ]
+                        , children: [ R.text words.done ]
                         }
                     ]
                 }
@@ -1053,16 +1054,16 @@ mkNotes = do
                 , rows: 1
                 , spellCheck: false
                 , placeholder: case Format.kindOf row.text of
-                    Format.Title -> "Título"
-                    Format.Subtitle -> "Subtítulo"
-                    Format.Heading -> "Tópico"
-                    Format.Task -> "Tarefa"
-                    Format.Bullet -> "Lista"
-                    Format.Number _ -> "Lista"
-                    Format.Quote -> "Citação"
-                    Format.Toggle -> "Abre e fecha"
-                    Format.Callout -> "Escreva uma dica ou um aviso"
-                    _ -> "Escreva, ou aperte / para ver os comandos"
+                    Format.Title -> words.placeholders.title
+                    Format.Subtitle -> words.placeholders.subtitle
+                    Format.Heading -> words.placeholders.heading
+                    Format.Task -> words.placeholders.task
+                    Format.Bullet -> words.placeholders.list
+                    Format.Number _ -> words.placeholders.list
+                    Format.Quote -> words.placeholders.quote
+                    Format.Toggle -> words.placeholders.toggle
+                    Format.Callout -> words.placeholders.callout
+                    _ -> words.placeholders.text
                 , onChange: onEdit \typed -> do
                     edited row typed
                     setMathSpot (Just { id: row.id, value: typed.value, caret: typed.caret })
@@ -1100,7 +1101,7 @@ mkNotes = do
                   { key: "foot"
                   , className: "menu-foot"
                   , onMouseDown: handler preventDefault \_ -> setMenu Nothing
-                  , children: [ R.span_ [ R.text "Fechar menu" ], R.span_ [ R.text "esc" ] ]
+                  , children: [ R.span_ [ R.text words.closeMenu ], R.span_ [ R.text "esc" ] ]
                   }
               ]
           }
@@ -1330,9 +1331,6 @@ nesting row doc
       parents = Array.filter (\other -> Array.elem other.id above) doc.rows
       isAlike other = Format.isSameKind (Format.kindOf other.text) (Format.kindOf row.text)
 
-counted :: Int -> String -> String -> String
-counted total one many = show total <> " " <> if total == 1 then one else many
-
 isLetter :: Char -> Boolean
 isLetter letter = (letter >= '0' && letter <= '9') || toLower text /= toUpper text
   where
@@ -1343,9 +1341,9 @@ flipTask text = Format.turnInto (if Format.kindOf text == Format.Done then Forma
 
 saveLabel :: SaveState -> String
 saveLabel = case _ of
-  Saved -> "Salvo"
-  Unsaved -> "Salvando..."
-  Failed -> "Não salvo"
+  Saved -> words.saved
+  Unsaved -> words.saving
+  Failed -> words.unsaved
 
 insideFence :: KeyPress -> Boolean
 insideFence press =

@@ -17,6 +17,7 @@ import Data.String.CodeUnits (drop, indexOf, take)
 import Effect (Effect)
 import Lainbit.Code.Editor (Handle, languages, mount)
 import Lainbit.View.Select (Align(..), select)
+import Lainbit.Words.Editor (words)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, readRef, readRefMaybe, useEffect, useRef, writeRef)
@@ -93,7 +94,7 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
   let
     known = Array.elem props.snippet.language languages
     choices = if known || props.snippet.language == "" then languages else Array.cons props.snippet.language languages
-    option name = { value: name, label: name, hint: "" }
+    option name = { value: name, label: words.code.languageName name, hint: "" }
 
   pure $ R.div
     { className: "code-block"
@@ -102,7 +103,7 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
         [ select
             { id: ""
             , className: "code-language"
-            , label: "Linguagem"
+            , label: words.code.language
             , align: End
             , value: if props.snippet.language == "" then "texto" else props.snippet.language
             , options: map option choices

@@ -10,6 +10,7 @@ import Lainbit.Format (Kind(..), isSameKind, label)
 import Lainbit.Look as Look
 import Lainbit.Search (finds)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Editor (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (stopPropagation, targetValue)
@@ -151,13 +152,13 @@ mkBlockMenu = component "BlockMenu" \props -> React.do
                             { id: "block-search"
                             , type: "text"
                             , value: query
-                            , placeholder: "Buscar ações"
+                            , placeholder: words.menu.search
                             , autoComplete: "off"
                             , spellCheck: false
                             , onChange: handler targetValue \typed -> search (fromMaybe "" typed)
                             }
                         , if isSearching then empty
-                          else R.div { className: "menu-group", children: [ R.text (maybe "Bloco" label props.kind) ] }
+                          else R.div { className: "menu-group", children: [ R.text (maybe words.menu.block label props.kind) ] }
                         ]
                           <> (if isSearching then grouped rootRow main else Array.mapWithIndex rootRow main)
                           <> [ if Array.null main then nothingFound else footer props.size ]
@@ -184,27 +185,27 @@ door panel =
 
 nameOf :: Panel -> String
 nameOf = case _ of
-  Kinds -> "Transformar em"
-  Paints -> "Cor"
+  Kinds -> words.menu.turnInto
+  Paints -> words.menu.color
 
 kindEntries :: (Kind -> Effect Unit) -> Kind -> Array Entry
 kindEntries choose current =
-  [ kind Text Icon.text "normal paragrafo"
-  , kind Title Icon.title "titulo 1 h1"
-  , kind Subtitle Icon.subtitle "titulo 2 h2"
-  , kind Heading Icon.heading "titulo 3 h3"
-  , kind Bullet Icon.list "marcadores pontos"
-  , kind (Number "1. ") Icon.numbers "lista numeros"
-  , kind Task Icon.task "lista checkbox fazer"
-  , kind Toggle Icon.triangle "lista alternante esconder"
-  , kind Quote Icon.quote "frase"
-  , kind Callout Icon.callout "dica aviso caixa"
+  [ kind Text Icon.text "normal paragrafo text paragraph plain"
+  , kind Title Icon.title "titulo 1 h1 title heading"
+  , kind Subtitle Icon.subtitle "titulo 2 h2 subtitle heading"
+  , kind Heading Icon.heading "titulo 3 h3 topic heading"
+  , kind Bullet Icon.list "marcadores pontos bullet list dots"
+  , kind (Number "1. ") Icon.numbers "lista numeros numbered list numbers"
+  , kind Task Icon.task "lista checkbox fazer task todo to-do"
+  , kind Toggle Icon.triangle "lista alternante esconder toggle list hide collapse"
+  , kind Quote Icon.quote "frase quote"
+  , kind Callout Icon.callout "dica aviso caixa callout tip note box"
   ]
   where
-  kind value icon words =
+  kind value icon aliases =
     { icon
     , name: label value
-    , words
+    , words: aliases
     , keys: ""
     , group: ""
     , isOn: isSameKind current value
@@ -213,17 +214,30 @@ kindEntries choose current =
 
 paintEntries :: (Maybe String -> Effect Unit) -> Maybe String -> Array Entry
 paintEntries choose current =
-  [ paint "Cor do texto" "Texto padrão" "paint-mark" Nothing ]
+  [ paint words.menu.textColor words.menu.defaultText "" "paint-mark" Nothing ]
     <> map inked Look.colors
     <> map filled Look.colors
   where
-  inked { name, tone } = paint "Cor do texto" ("Texto " <> name) ("paint-mark " <> tone) (Just (Look.inked name))
-  filled { name, tone } = paint "Cor de fundo" ("Fundo " <> name) ("paint-mark is-filled " <> tone) (Just name)
+  inked { name, tone } = paint words.menu.textColor (words.menu.inked (words.colorName name)) (aliasesOf name) ("paint-mark " <> tone) (Just (Look.inked name))
+  filled { name, tone } = paint words.menu.backgroundColor (words.menu.filled (words.colorName name)) (aliasesOf name) ("paint-mark is-filled " <> tone) (Just name)
 
-  paint group name className value =
+  aliasesOf name = name <> " " <> englishOf name
+
+  englishOf name = case name of
+    "azul" -> "blue"
+    "amarelo" -> "yellow"
+    "roxo" -> "purple"
+    "verde" -> "green"
+    "laranja" -> "orange"
+    "rosa" -> "pink"
+    "lima" -> "lime"
+    "areia" -> "sand"
+    _ -> ""
+
+  paint group name aliases className value =
     { icon: R.span { className, children: [ R.text "A" ] }
     , name
-    , words: "cor pintar"
+    , words: "cor pintar texto fundo color paint text background " <> aliases
     , keys: ""
     , group
     , isOn: value == current
@@ -232,14 +246,14 @@ paintEntries choose current =
 
 actionEntries :: Props -> Array Entry
 actionEntries props =
-  [ action Icon.copy "Duplicar" "copiar repetir" "Ctrl+D" props.onDuplicate
-  , action Icon.up "Mover para cima" "subir" "Alt+↑" props.onUp
-  , action Icon.down "Mover para baixo" "descer" "Alt+↓" props.onDown
-  , action Icon.trash "Excluir" "apagar deletar remover" "Del" props.onRemove
+  [ action Icon.copy words.menu.duplicate "duplicar copiar repetir duplicate copy repeat" "Ctrl+D" props.onDuplicate
+  , action Icon.up words.menu.moveUp "mover para cima subir move up" "Alt+↑" props.onUp
+  , action Icon.down words.menu.moveDown "mover para baixo descer move down" "Alt+↓" props.onDown
+  , action Icon.trash words.menu.remove "excluir apagar deletar remover delete remove erase" "Del" props.onRemove
   ]
   where
-  action icon name words keys effect =
-    { icon, name, words, keys, group: "", isOn: false, act: Run effect }
+  action icon name aliases keys effect =
+    { icon, name, words: aliases, keys, group: "", isOn: false, act: Run effect }
 
 grouped :: (Int -> Entry -> JSX) -> Array Entry -> Array JSX
 grouped draw entries = Array.concat (Array.mapWithIndex withHeading entries)
@@ -275,12 +289,10 @@ entryRow { isActive, isCurrent } { onHover, onPick } entry = R.button
       | otherwise -> R.span { className: "keys", children: [ R.text entry.keys ] }
 
 nothingFound :: JSX
-nothingFound = R.p { className: "muted", children: [ R.text "Nada com esse nome" ] }
+nothingFound = R.p { className: "muted", children: [ R.text words.menu.nothingFound ] }
 
 footer :: { words :: Int, letters :: Int } -> JSX
-footer { words, letters } = R.p
+footer size = R.p
   { className: "block-size"
-  , children: [ R.text (counted words "palavra" "palavras" <> ", " <> counted letters "letra" "letras") ]
+  , children: [ R.text (words.menu.size size.words size.letters) ]
   }
-  where
-  counted total one many = show total <> " " <> if total == 1 then one else many

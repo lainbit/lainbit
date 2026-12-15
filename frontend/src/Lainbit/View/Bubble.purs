@@ -13,6 +13,7 @@ import Lainbit.Format as Format
 import Lainbit.Rich (Mark(..), Range)
 import Lainbit.Rich as Rich
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Editor (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation, targetValue)
@@ -82,26 +83,26 @@ mkBubble = component "Bubble" \props -> React.do
           [ R.button
               { type: "button"
               , className: "named"
-              , title: "Tipo e cor do bloco (Ctrl+/)"
+              , title: words.bubble.kindAndColor
               , onClick: handler_ props.onMore
               , children: [ R.text props.kind, Icon.chevron ]
               }
           , R.span { className: "toolbar-divider" }
-          , mark Bold Icon.bold "Negrito (Ctrl+B)"
-          , mark Italic Icon.italic "Itálico (Ctrl+I)"
-          , mark Strike Icon.strike "Riscado (Ctrl+Shift+S)"
-          , mark Highlight Icon.highlight "Marca-texto (Ctrl+Shift+H)"
-          , mark Code Icon.code "Código (Ctrl+E)"
-          , button (Format.isFormula { text: props.source, start: source.start, end: source.end }) Icon.formula "Fórmula" props.onFormula
+          , mark Bold Icon.bold words.marks.bold
+          , mark Italic Icon.italic words.marks.italic
+          , mark Strike Icon.strike words.marks.strike
+          , mark Highlight Icon.highlight words.marks.highlight
+          , mark Code Icon.code words.marks.code
+          , button (Format.isFormula { text: props.source, start: source.start, end: source.end }) Icon.formula words.marks.formula props.onFormula
           , R.span { className: "toolbar-divider" }
-          , button (isJust (addressAt at)) Icon.link "Link (Ctrl+K)" (startLinking at)
-          , button false Icon.page "Ligar a uma página" props.onPage
+          , button (isJust (addressAt at)) Icon.link words.marks.link (startLinking at)
+          , button false Icon.page words.bubble.linkPage props.onPage
           , R.button
               { type: "button"
               , className: if Array.elem Blank marks then "named is-active" else "named"
-              , title: "Esconder este pedaço num cartão"
+              , title: words.bubble.blankHint
               , onClick: handler_ (props.onMark Blank)
-              , children: [ Icon.blank, R.text "Lacuna" ]
+              , children: [ Icon.blank, R.text words.bubble.blank ]
               }
           ]
       }
@@ -130,7 +131,7 @@ mkBubble = component "Bubble" \props -> React.do
               { id: "bubble-link"
               , type: "text"
               , value: url
-              , placeholder: "Cole o endereço do link"
+              , placeholder: words.bubble.linkPlaceholder
               , autoComplete: "off"
               , spellCheck: false
               , onMouseDown: handler stopPropagation \_ -> pure unit
@@ -138,7 +139,7 @@ mkBubble = component "Bubble" \props -> React.do
               , onBlur: handler_ (setLinking Nothing)
               , onKeyDown: fieldKeys { onEnter: save, onEscape: back }
               }
-          , if known then button false Icon.trash "Tirar o link" (finish Nothing) else empty
+          , if known then button false Icon.trash words.bubble.unlink (finish Nothing) else empty
           ]
       }
       where

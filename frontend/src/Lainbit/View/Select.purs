@@ -21,6 +21,7 @@ import Lainbit.Browser (get, set, thing)
 import Lainbit.Dom.Event (Press, isComposing, pressOf, prevent, stop, target)
 import Lainbit.Search (fold)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Editor (words)
 import Lainbit.View.Select.Panel (focusTrigger, present, showActive)
 import Lainbit.View.Select.Typing (pendingText, remember)
 import React.Basic (JSX, empty)
@@ -174,12 +175,12 @@ mkSelect = component "Select" \props -> React.do
               { type: "text"
               , role: "combobox"
               , value: state.query
-              , placeholder: "Buscar"
+              , placeholder: words.select.search
               , autoComplete: "off"
               , spellCheck: false
               , onChange: handler targetValue (maybe (pure unit) search)
               , _aria: Object.fromHomogeneous
-                  { label: "Buscar em " <> props.label
+                  { label: words.select.searchIn props.label
                   , expanded: "true"
                   , autocomplete: "list"
                   , controls: listId
@@ -243,7 +244,7 @@ mkSelect = component "Select" \props -> React.do
                       , _aria: Object.fromHomogeneous { label: props.label, activedescendant: activeId }
                       , children: Array.mapWithIndex optionView shown
                       }
-                  , if Array.null shown then R.p { className: "select-nothing", children: [ R.text "Nada encontrado" ] } else empty
+                  , if Array.null shown then R.p { className: "select-nothing", children: [ R.text words.select.nothingFound ] } else empty
                   ]
             }
         ]
