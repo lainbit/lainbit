@@ -60,14 +60,38 @@
 
   &.has-more::after {
     position: absolute;
-    right: 24px;
-    bottom: -16px;
-    left: 24px;
+    right: 28px;
+    bottom: -10px;
+    left: 28px;
     z-index: -1;
-    height: 80px;
-    border-radius: 0 0 36px 36px;
-    background: color-mix(in srgb, var(--ground) 60%, var(--bg));
+    height: 60px;
+    border-radius: 0 0 30px 30px;
+    background: color-mix(in srgb, var(--ground) 30%, var(--bg));
     content: "";
+  }
+
+  & > a.card-source {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 5px 12px 5px 9px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--paper) 12%, transparent);
+    color: color-mix(in srgb, var(--paper) 85%, transparent);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 150ms;
+
+    &:hover {
+      background: color-mix(in srgb, var(--paper) 20%, transparent);
+      text-decoration: none;
+    }
+
+    & .icon {
+      width: 16px;
+      height: 16px;
+    }
   }
 
   & code {

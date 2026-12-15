@@ -384,8 +384,9 @@ cardView plan schedule session card actions = R.div
           , children:
               [ look.art
               , R.a
-                  { href: href (maybe (Page card.page) (Topic <<< _.slug) topic)
-                  , children: [ R.text (maybe (pageTitle card.page) (const "Assunto terminado") topic) ]
+                  { className: "card-source"
+                  , href: href (maybe (Page card.page) (Topic <<< _.slug) topic)
+                  , children: [ Icon.page, R.text (maybe (pageTitle card.page) (const "Assunto terminado") topic) ]
                   }
               , R.div { className: if String.length card.front > 90 then "card-front is-long" else "card-front", children: Markup.render (body card.front) }
               , maybe empty recallGoals topic
