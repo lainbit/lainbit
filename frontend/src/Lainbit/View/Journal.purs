@@ -130,30 +130,25 @@ lectureStep :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
 lectureStep { topic, lesson, number } = R.a
   { className: "next-step is-lecture " <> look.tone
   , href: href (roomOf topic lesson)
+  , title: topic.title
   , children:
       [ R.span { className: "next-step-art", children: [ look.art ] }
       , R.span
           { className: "next-step-text"
           , children:
               [ R.span
-                  { className: "next-step-top"
-                  , children:
-                      [ R.span { className: "next-step-kicker", children: [ R.text words.day.nextLecture ] }
-                      , R.span { className: "next-step-course", children: [ R.text topic.title ] }
-                      ]
-                  }
-              , R.strong_ [ R.text lesson.title ]
-              , R.span
                   { className: "next-step-meta"
                   , children:
-                      [ R.span_ [ R.text (words.day.lectureOf number total) ]
+                      [ R.span { className: "next-step-kicker", children: [ R.text words.day.nextLecture ] }
+                      , R.span_ [ R.text (words.day.lectureOf number total) ]
                       , R.span_ [ R.text (words.day.lectureMinutes lesson.minutes) ]
                       ]
                   }
+              , R.strong_ [ R.text lesson.title ]
               , R.span { className: "next-step-track", children: [ R.span { style: R.css { width: show (max 4 ((number - 1) * 100 / max 1 total)) <> "%" } } ] }
               ]
           }
-      , R.span { className: "next-step-play", children: [ Icon.play ] }
+      , Icon.play
       ]
   }
   where
