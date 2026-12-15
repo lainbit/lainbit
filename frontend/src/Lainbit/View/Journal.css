@@ -296,77 +296,75 @@
 
 .week {
   display: flex;
-  gap: 2px;
-  padding: 5px;
-  border-radius: 20px;
+  gap: 4px;
+  padding: 8px 10px;
+  border-radius: 22px;
   background: var(--panel);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 6%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 5%, transparent);
   font-weight: 400;
 
   @media (max-width: 760px) {
     justify-content: space-between;
     width: 100%;
+    padding: 8px 6px;
   }
 }
 
 .week-day {
-  position: relative;
   display: grid;
-  gap: 2px;
-  width: 48px;
-  padding: 8px 0 15px;
-  border-radius: 15px;
+  gap: 5px;
+  justify-items: center;
+  width: 44px;
+  padding: 2px 0;
+  border-radius: 14px;
   color: var(--muted);
   text-align: center;
-  transition: background 150ms, color 150ms, transform 150ms;
 
   & span {
-    font-size: 12px;
-    line-height: 1.3;
-    letter-spacing: 0.02em;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
   }
 
   & strong {
-    color: var(--text);
-    font-size: 18px;
-    font-weight: 650;
-    line-height: 1.15;
-    font-variant-numeric: tabular-nums;
-  }
-
-  &.is-written::after {
-    position: absolute;
-    bottom: 6px;
-    left: 50%;
-    width: 5px;
-    height: 5px;
-    margin-left: -2.5px;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
     border-radius: 50%;
-    background: var(--accent);
-    content: "";
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 650;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    transition: background 150ms, color 150ms, transform 150ms;
   }
 
-  &.is-today {
-    background: var(--accent);
-    box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent);
-    color: color-mix(in srgb, var(--ink) 75%, transparent);
+  &.is-written strong {
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    color: color-mix(in srgb, var(--accent) 45%, var(--text));
+  }
+
+  &.is-today span {
+    color: var(--text);
+    font-weight: 700;
   }
 
   &.is-today strong {
+    background: var(--accent);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 40%, transparent);
     color: var(--ink);
-  }
-
-  &.is-today::after {
-    background: var(--ink);
   }
 
   &:hover {
     text-decoration: none;
   }
 
-  &:not(.is-today):hover {
-    background: color-mix(in srgb, var(--text) 8%, transparent);
-    color: var(--text);
+  &:not(.is-today):hover strong {
+    background: color-mix(in srgb, var(--text) 10%, transparent);
+    transform: scale(1.06);
   }
 
   @media (max-width: 760px) {
