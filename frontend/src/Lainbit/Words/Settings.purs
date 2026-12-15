@@ -4,6 +4,7 @@ import Lainbit.Language (pick)
 
 type Words =
   { customize :: String
+  , tagline :: String
   , close :: String
   , reset :: String
   , ownNotes :: String
@@ -103,6 +104,7 @@ words = pick { pt, en }
 pt :: Words
 pt =
   { customize: "Personalizar"
+  , tagline: "Deixe o lainbit com a sua cara"
   , close: "Fechar (Esc)"
   , reset: "Voltar tudo ao padrão"
   , ownNotes: "Notas"
@@ -175,6 +177,7 @@ pt =
 en :: Words
 en =
   { customize: "Customize"
+  , tagline: "Make lainbit feel like yours"
   , close: "Close (Esc)"
   , reset: "Reset everything"
   , ownNotes: "Notes"

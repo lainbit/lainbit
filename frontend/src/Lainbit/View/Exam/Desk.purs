@@ -26,6 +26,7 @@ import Lainbit.Look as Look
 import Lainbit.Memory as Memory
 import Lainbit.Route (Corner(..), Route(..), href)
 import Lainbit.Stage as Stage
+import Lainbit.Focus (Focus)
 import Lainbit.Types (Topic, TopicUpdate, Track)
 import Lainbit.View.Select (Align(..), select)
 import Foreign.Object as Object
@@ -44,6 +45,8 @@ type Desk =
   , touch :: Effect Unit
   , onError :: String -> Effect Unit
   , onSaved :: Effect Unit
+  , focus :: Focus
+  , setFocus :: Focus -> Effect Unit
   }
 
 type Face = { look :: Look.Look, title :: String, label :: String, lines :: Array String, target :: Route, act :: String }

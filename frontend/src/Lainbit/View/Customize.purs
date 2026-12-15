@@ -46,7 +46,7 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
       , _aria: Object.singleton "selected" (if id == shown then "true" else "false")
       , className: if id == shown then "is-active" else ""
       , onClick: handler_ (setShown id)
-      , children: [ R.text title ]
+      , children: [ tabIcon id, R.span_ [ R.text title ] ]
       }
 
     tabs = map (\s -> { id: s.id, title: s.title }) sections <> (if isJust copies then [ { id: ownNotes, title: words.ownNotes } ] else [])
@@ -62,10 +62,20 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
     , tabIndex: -1
     , _aria: Object.fromHomogeneous { modal: "true", labelledby: titleId }
     , children:
-        [ R.header_
-            [ R.h2 { id: titleId, children: [ R.text words.customize ] }
-            , R.button { type: "button", title: words.close, onClick: handler_ close, children: [ Icon.close ] }
-            ]
+        [ R.header
+            { className: "customize-banner"
+            , children:
+                [ R.div
+                    { className: "customize-heading"
+                    , children:
+                        [ R.h2 { id: titleId, children: [ R.text words.customize ] }
+                        , R.p_ [ R.text words.tagline ]
+                        ]
+                    }
+                , R.img { className: "customize-bear", src: "art/bit.webp", alt: "", draggable: false }
+                , R.button { type: "button", className: "customize-close", title: words.close, onClick: handler_ close, children: [ Icon.close ] }
+                ]
+            }
         , R.div
             { className: "customize-tabs"
             , role: "tablist"
@@ -87,6 +97,14 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
           else R.button { type: "button", className: "reset", onClick: handler_ (change Object.empty), children: [ Icon.undo, R.text words.reset ] }
         ]
     }
+
+tabIcon :: String -> JSX
+tabIcon = case _ of
+  "colors" -> Icon.paint
+  "text" -> Icon.text
+  "page" -> Icon.page
+  "journal" -> Icon.day
+  _ -> Icon.copy
 
 drawerId :: String
 drawerId = "customize"
@@ -162,7 +180,7 @@ hintOf = case _ of
   "width" -> Just words.hints.width
   "guides" -> Just words.hints.guides
   "dock" -> Just words.hints.dock
-  "foco" -> Just words.hints.focus
+  "focus" -> Just words.hints.focus
   "start" -> Just words.hints.start
   "week" -> Just words.hints.week
   "today" -> Just words.hints.today

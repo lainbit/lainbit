@@ -152,7 +152,7 @@ sections =
   , { id: "journal"
     , title: words.sections.journal
     , settings: Array.catMaybes
-        [ brazilian { key: "foco", label: words.focus, preview: Label, standard: "ambos", choices: [ choice "vestibular" words.focusChoices.exam, choice "computacao" words.focusChoices.computing, choice "ambos" words.focusChoices.both ] }
+        [ brazilian { key: "focus", label: words.focus, preview: Label, standard: "exam", choices: [ choice "exam" words.focusChoices.exam, choice "computing" words.focusChoices.computing, choice "both" words.focusChoices.both ] }
         , Just { key: "start", label: words.start, preview: Label, standard: "diario", choices: [ choice "diario" words.startChoices.journal, choice "notas" words.startChoices.pages, choice "trilha" words.startChoices.computing ] <> (if isBrazilian then [ choice "vestibular" words.startChoices.exam ] else []) }
         , Just (toggle "week" words.week)
         , Just (toggle "today" words.today)
