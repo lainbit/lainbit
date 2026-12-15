@@ -5,30 +5,33 @@
 <h1 align="center">lainbit</h1>
 
 <p align="center">
-  Uma graduação em ciência da computação para estudar sozinho, um curso gratuito de cada vez.<br>
+  Estude computação como numa faculdade, um curso gratuito de cada vez.<br>
   <a href="https://lainbit.vercel.app"><b>lainbit.vercel.app</b></a> · <a href="README.md">Read in English</a>
 </p>
 
 <p align="center"><img src="docs/banner.webp" alt="lainbit"></p>
 
-O Lainbit junta as aulas gratuitas que as universidades já publicam numa
-graduação completa de ciência da computação: 8 semestres, 33 disciplinas
-obrigatórias e 10 optativas. Cada disciplina segue um curso inteiro, do começo
-ao fim, quase sempre de universidades públicas brasileiras como UNIVESP, UFABC,
-UFSCar e UFU. Nada de vídeo solto.
+Tem aula de computação de graça por todo canto, só que picada. O lainbit
+coloca cursos universitários inteiros em ordem, para você estudar computação do
+jeito que uma graduação ensinaria.
 
-- **Uma grade de verdade.** Cerca de 1.070 aulas e 350 horas, em uma ordem em
-  que os pré-requisitos sempre vêm antes: do primeiro programa a compiladores,
-  sistemas operacionais, aprendizado de máquina e sistemas distribuídos.
-- **Assista, anote, revise.** Cada aula abre numa sala com notas marcadas no
-  tempo do vídeo, objetivos para marcar em cada módulo e cartões de revisão
-  espaçada.
-- **Saiba onde você está.** A página do curso mostra seu semestre, a próxima
-  aula e o mês em que você termina no ritmo que escolher.
-- **Livros e projetos.** Dois ou três livros clássicos por disciplina, com os
-  gratuitos marcados, e um projeto prático para fechar cada uma.
-- **Suas notas, do seu jeito.** Notas em blocos, diário, links e backlinks,
-  guardados no navegador ou como arquivos Markdown no seu computador.
+São 8 semestres. O primeiro começa com Python e um pouco de matemática, o quarto
+chega em algoritmos, C e banco de dados, e os últimos passam por compiladores,
+sistemas operacionais, aprendizado de máquina e sistemas distribuídos. Cada uma
+das 43 disciplinas (33 obrigatórias e 10 optativas) segue um único curso, da
+primeira aula à última. A maioria foi gravada em universidades públicas, como
+UNIVESP, UFABC, UFSCar e UFU. Dá umas 1.070 aulas, perto de 350 horas.
+
+Você assiste dentro do app e anota do lado do vídeo, com o minuto em que estava.
+Cada módulo tem alguns objetivos para ir marcando, e o que valer a pena lembrar
+vira cartão de revisão espaçada. A página do curso mostra qual é a próxima aula
+e, quando você diz quantas horas por semana tem, mais ou menos quando termina.
+
+Toda disciplina também tem dois ou três livros (os gratuitos têm link para a
+versão online) e um projetinho para fazer no final.
+
+As notas são blocos simples, com diário, links e backlinks. No site elas ficam no
+seu navegador. O servidor local salva tudo como arquivos Markdown.
 
 <table>
   <tr>
