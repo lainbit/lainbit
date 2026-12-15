@@ -136,6 +136,46 @@
 <rect x="128" y="38" width="80" height="42" rx="7" fill="var(--tone)"/>
 </g></g>
 </symbol>
+<symbol id="Networks" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(70 188) rotate(0)"/>
+<path d="M150 104V80q0-26 24-26t24 26v24" stroke-width="10"/>
+<rect x="132" y="102" width="84" height="86" rx="14" fill="var(--outline)"/>
+<circle cx="174" cy="136" r="11" fill="#fff8ea" stroke="none"/>
+<path d="M174 140v24" stroke="#fff8ea" stroke-width="9"/>
+<path d="M40 40L84 24L120 46" stroke-width="5"/>
+<circle cx="40" cy="40" r="9" fill="var(--tone)"/>
+<circle cx="84" cy="24" r="9" fill="#fff8ea"/>
+<circle cx="120" cy="46" r="9" fill="var(--tone)"/>
+</g>
+</symbol>
+
+<symbol id="Databases" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#think" transform="translate(68 188) rotate(0)"/>
+<path d="M130 158v20q0 12 44 12t44-12v-20" fill="#fff8ea"/>
+<ellipse cx="174" cy="158" rx="44" ry="12" fill="#fff8ea"/>
+<path d="M130 116v26q0 12 44 12t44-12v-26" fill="var(--outline)"/>
+<ellipse cx="174" cy="116" rx="44" ry="12" fill="var(--outline)"/>
+<path d="M130 74v26q0 12 44 12t44-12v-26" fill="var(--tone)"/>
+<ellipse cx="174" cy="74" rx="44" ry="12" fill="var(--tone)"/>
+<circle cx="200" cy="140" r="4" fill="#fff8ea" stroke="none"/>
+<circle cx="200" cy="99" r="4" fill="var(--outline)" stroke="none"/>
+</g>
+</symbol>
+
+<symbol id="Career" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(70 188) rotate(0)"/>
+<path d="M158 70v-12q0-14 16-14t16 14v12" stroke-width="8"/>
+<rect x="128" y="68" width="92" height="120" rx="30" fill="var(--outline)"/>
+<path d="M128 112q46 22 92 0v-14q0-30-30-30h-32q-30 0-30 30z" fill="var(--tone)"/>
+<rect x="146" y="138" width="56" height="38" rx="12" fill="#fff8ea"/>
+<path d="M164 152h20" stroke-width="5"/>
+<circle cx="174" cy="114" r="6" fill="#fff8ea"/>
+</g>
+</symbol>
+
 <symbol id="Writing" viewBox="0 0 240 200">
 <g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
 <use href="#bear" transform="translate(80 188) rotate(0)"/>

@@ -6,6 +6,7 @@ module Lainbit.Roadmap
   , trackName
   , trackCourse
   , Topic (..)
+  , Stage (..)
   , Resource (..)
   , Lesson (..)
   , Status (..)
@@ -39,14 +40,17 @@ courseName = \case
 data Track
   = Foundations
   | Mathematics
-  | Interfaces
   | Algorithms
   | Systems
-  | Software
+  | Networks
+  | Databases
   | Intelligence
+  | Software
+  | Interfaces
   | Languages
   | Theory
   | Functional
+  | Career
   | Writing
   | Portuguese
   | SchoolMath
@@ -61,16 +65,19 @@ data Track
 
 trackName :: Track -> Text
 trackName = \case
-  Foundations -> "Fundamentos"
+  Foundations -> "Programação"
   Mathematics -> "Matemática"
-  Interfaces -> "Web e interfaces"
   Algorithms -> "Algoritmos"
-  Systems -> "Sistemas"
-  Software -> "Construir software"
-  Intelligence -> "Dados e IA"
-  Languages -> "Linguagens"
-  Theory -> "Teoria"
-  Functional -> "Haskell"
+  Systems -> "Computadores e sistemas"
+  Networks -> "Redes e segurança"
+  Databases -> "Dados"
+  Intelligence -> "Inteligência artificial"
+  Software -> "Engenharia de software"
+  Interfaces -> "Web, apps e jogos"
+  Languages -> "Linguagens e compiladores"
+  Theory -> "Teoria da computação"
+  Functional -> "Programação funcional"
+  Career -> "Profissão"
   Writing -> "Redação"
   Portuguese -> "Linguagens"
   SchoolMath -> "Matemática"
@@ -113,6 +120,14 @@ data Topic = Topic
   , project :: Text
   }
   deriving stock (Show, Eq)
+
+data Stage = Stage
+  { name :: Text
+  , summary :: Text
+  , slugs :: [Slug]
+  }
+  deriving stock (Show, Eq, Generic)
+  deriving anyclass (ToJSON)
 
 data Status = Locked | Available | Learning | Learned
   deriving stock (Show, Eq, Ord, Generic)

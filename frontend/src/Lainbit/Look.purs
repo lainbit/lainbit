@@ -37,11 +37,14 @@ track name = { tone: "tone-" <> tone, art: art name }
     "Interfaces" -> "purple"
     "Algorithms" -> "coral"
     "Systems" -> "green"
+    "Networks" -> "pink"
+    "Databases" -> "orange"
     "Software" -> "sand"
     "Intelligence" -> "lime"
     "Languages" -> "orange"
     "Theory" -> "pink"
     "Functional" -> "purple"
+    "Career" -> "yellow"
     "Writing" -> "coral"
     "Portuguese" -> "yellow"
     "SchoolMath" -> "blue"
@@ -109,6 +112,9 @@ scenes =
   , { name: "Languages", label: "Código" }
   , { name: "Theory", label: "Fita" }
   , { name: "Intelligence", label: "Rede" }
+  , { name: "Networks", label: "Cadeado" }
+  , { name: "Databases", label: "Tabelas" }
+  , { name: "Career", label: "Mochila" }
   , { name: "Physics", label: "Pêndulo" }
   , { name: "Chemistry", label: "Frasco" }
   , { name: "Biology", label: "Planta" }

@@ -123,6 +123,9 @@ scenes =
   , ("Languages", "Código")
   , ("Theory", "Fita")
   , ("Intelligence", "Rede")
+  , ("Networks", "Cadeado")
+  , ("Databases", "Tabelas")
+  , ("Career", "Mochila")
   , ("Physics", "Pêndulo")
   , ("Chemistry", "Frasco")
   , ("Biology", "Planta")
@@ -172,11 +175,14 @@ trackLook track = Look chosen (Just (T.pack (show track)))
       Interfaces -> purple
       Algorithms -> coral
       Systems -> green
+      Networks -> pink
+      Databases -> orange
       Software -> sand
       Intelligence -> lime
       Languages -> orange
       Theory -> pink
       Functional -> purple
+      Career -> yellow
       Writing -> coral
       Portuguese -> yellow
       SchoolMath -> blue
