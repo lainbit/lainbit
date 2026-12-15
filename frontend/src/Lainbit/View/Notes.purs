@@ -670,7 +670,10 @@ mkNotes = do
             , case Code.fromText row.text, Table.fromText row.text of
                 Just snippet, _ -> codeView row snippet
                 _, Just table -> tableView row table
-                _, _ -> if isFocused row then editor row else display row
+                _, _
+                  | Just inner <- equationOf row -> equationView row inner
+                  | isFocused row -> editor row
+                  | otherwise -> display row
             , if opened == Just row.id then menuFor row else empty
             ]
         }
@@ -946,6 +949,83 @@ mkNotes = do
               value = String.take spot.caret spot.value <> snippet.text <> String.drop spot.caret spot.value
               landing' = spot.caret + snippet.back
             edited row { value, caret: spot.caret + String.length snippet.text }
+            setMathSpot (Just { id: row.id, value, caret: landing' })
+            void (setTimeout 0 (selectAt (rowId row.id) landing' landing'))
+        , dangerouslySetInnerHTML: { __html: mathHtml false snippet.shown }
+        }
+
+      equationOf row = if Format.kindOf row.text == Format.Text then Formula.blockOf row.text else Nothing
+
+      equationView row inner = R.div
+        { className: "equation" <> if isFocused row then " is-editing" else ""
+        , children:
+            [ R.div
+                { className: "equation-shown"
+                , onClick: handler_ (moveTo { id: row.id, offset: 2 + String.length inner })
+                , children:
+                    [ if trim inner == "" then R.span { className: "equation-empty", children: [ Icon.formula, R.text "Adicionar uma equação" ] }
+                      else R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } }
+                    ]
+                }
+            , if isFocused row then equationPanel row inner else empty
+            ]
+        }
+
+      equationPanel row inner = R.div
+        { className: "math-panel is-block"
+        , onMouseDown: handler stopPropagation (const (pure unit))
+        , children:
+            [ R.textarea
+                { id: rowId row.id
+                , className: "equation-source"
+                , value: inner
+                , rows: max 1 (Array.length (split (Pattern "\n") inner))
+                , spellCheck: false
+                , placeholder: "Escreva em TeX. Ex.: \\frac{a}{b}"
+                , onChange: onEdit \{ value, caret: at } -> do
+                    change (Outline.setText row.id ("$$" <> value <> "$$") doc)
+                    setMathSpot (Just { id: row.id, value, caret: at })
+                , onSelect: onEdit \{ value, caret: at } -> setMathSpot (Just { id: row.id, value, caret: at })
+                , onKeyDown: keyHandler \press -> case press.key of
+                    "Escape" -> Just (select row.id)
+                    "Enter" | not press.shift -> Just (select row.id)
+                    "ArrowUp" | press.start == 0 && press.end == 0 -> moveTo <$> Outline.caretAbove row.id visibleDoc
+                    "ArrowDown" | press.start == String.length press.value -> moveTo <$> Outline.caretBelow row.id visibleDoc
+                    "Backspace" | press.value == "" -> Just (apply { doc: Outline.setText row.id "" doc, caret: { id: row.id, offset: 0 } })
+                    _ -> Nothing
+                , onBlur: onLeave (setCaret \c -> if map _.id c == Just row.id then Nothing else c)
+                }
+            , R.div
+                { className: "math-snippets"
+                , onMouseDown: handler preventDefault (const (pure unit))
+                , children: map (equationSnippet row inner) Formula.snippets
+                }
+            , R.div
+                { className: "math-actions"
+                , children:
+                    [ R.span { className: "math-tip", children: [ R.text "Shift+Enter quebra a linha" ] }
+                    , R.button
+                        { type: "button"
+                        , className: "math-done"
+                        , onMouseDown: handler preventDefault (const (pure unit))
+                        , onClick: handler_ (select row.id)
+                        , children: [ R.text "Concluído" ]
+                        }
+                    ]
+                }
+            ]
+        }
+
+      equationSnippet row inner snippet = R.button
+        { type: "button"
+        , tabIndex: -1
+        , title: snippet.name
+        , onClick: handler_ do
+            let
+              at = maybe (String.length inner) (\spot -> if spot.id == row.id then min spot.caret (String.length inner) else String.length inner) mathSpot
+              value = String.take at inner <> snippet.text <> String.drop at inner
+              landing' = at + snippet.back
+            change (Outline.setText row.id ("$$" <> value <> "$$") doc)
             setMathSpot (Just { id: row.id, value, caret: landing' })
             void (setTimeout 0 (selectAt (rowId row.id) landing' landing'))
         , dangerouslySetInnerHTML: { __html: mathHtml false snippet.shown }
