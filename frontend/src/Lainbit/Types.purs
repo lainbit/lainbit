@@ -154,4 +154,15 @@ type Stats =
   , heatmap :: Array DayCount
   , next :: Array Suggestion
   , tracks :: Array Track
+  , deck :: Maybe Deck
+  }
+
+type Deck =
+  { total :: Int
+  , unseen :: Int
+  , young :: Int
+  , mature :: Int
+  , retention :: Maybe Int
+  , lapses :: Int
+  , forecast :: Array Int
   }

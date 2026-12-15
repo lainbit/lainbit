@@ -3,6 +3,7 @@ module Lainbit.Memory
   , review
   , intervals
   , wait
+  , recall
   ) where
 
 import Prelude

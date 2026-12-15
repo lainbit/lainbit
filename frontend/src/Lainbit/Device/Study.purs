@@ -18,6 +18,7 @@ import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
 import Data.Foldable (sum)
 import Data.Int (floor, toNumber)
+import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.Number (sqrt)
 import Effect (Effect)
@@ -34,7 +35,7 @@ import Lainbit.Device.Store (readPages, readProgress, readProgressWith, revisePr
 import Lainbit.Exam.Days (Day, fromIso, toIso)
 import Lainbit.Memory as Memory
 import Lainbit.Route (todayIso)
-import Lainbit.Types (Ahead, Grade, Status(..), TopicUpdate)
+import Lainbit.Types (Ahead, Deck, Grade, Status(..), TopicUpdate)
 import Lainbit.Words.Study (words)
 
 type Plan =
@@ -157,6 +158,7 @@ stats curriculum = do
   today <- getToday
   progress <- readProgressWith [ "topics", "activity" ]
   cards <- dueCount
+  plan <- planFor today
   let
     subjects = map (\{ subject } -> { subject, status: statusOf progress subject }) curriculum.topics
     withStatus status = map _.subject (Array.filter (\subject -> subject.status == status) subjects)
@@ -180,7 +182,30 @@ stats curriculum = do
     , heatmap: heatmap today progress
     , next: map suggestion (Array.take 4 (withStatus Learning <> free))
     , tracks: tracks curriculum progress
+    , deck: deckOf today plan
     }
+
+deckOf :: Day -> Plan -> Deck
+deckOf today { known, total } =
+  { total
+  , unseen: total - Array.length known
+  , young: Array.length known - mature
+  , mature
+  , retention: if Array.null chances then Nothing else Just (Int.round (100.0 * sum chances / toNumber (Array.length chances)))
+  , lapses: sum (map _.remembered.memory.lapses known)
+  , forecast: map (\offset -> Array.length (Array.filter (\day -> day == offset) waits)) (Array.range 0 (forecastDays - 1))
+  }
+  where
+  memories = map _.remembered known
+  mature = Array.length (Array.filter (\r -> r.memory.stability >= matureDays) memories)
+  chances = Array.mapMaybe (\r -> (\elapsed -> Memory.recall (max 0 elapsed) r.memory.stability) <$> elapsedAt today r) memories
+  waits = Array.mapMaybe (\r -> (\day -> max 0 (day - today)) <$> fromIso r.due) memories
+
+matureDays :: Number
+matureDays = 21.0
+
+forecastDays :: Int
+forecastDays = 14
 
 newPerDay :: Int
 newPerDay = 15
