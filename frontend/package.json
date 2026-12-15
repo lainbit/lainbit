@@ -19,6 +19,7 @@
     "@codemirror/lang-sql": "^6.0.0",
     "@codemirror/language": "^6.0.0",
     "@codemirror/legacy-modes": "^6.0.0",
+    "@codemirror/search": "^6.7.3",
     "@codemirror/state": "^6.0.0",
     "@codemirror/view": "^6.0.0",
     "@fontsource-variable/figtree": "^5.0.0",

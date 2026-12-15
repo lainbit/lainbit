@@ -118,6 +118,25 @@ type Words =
       , firstTime :: String
       , downloadingShort :: Int -> String
       }
+  , find ::
+      { find :: String
+      , replace :: String
+      , next :: String
+      , previous :: String
+      , all :: String
+      , matchCase :: String
+      , regexp :: String
+      , byWord :: String
+      , replaceOne :: String
+      , replaceAll :: String
+      , close :: String
+      , goToLine :: String
+      , go :: String
+      , currentMatch :: String
+      , onLine :: String
+      , replacedOnLine :: String
+      , replacedMany :: String
+      }
   }
 
 words :: Words
@@ -236,6 +255,25 @@ pt =
       , firstTime: "Só na primeira vez. Depois fica guardado neste navegador e abre na hora."
       , downloadingShort: \percent -> "Baixando " <> show percent <> "%"
       }
+  , find:
+      { find: "Buscar"
+      , replace: "Substituir"
+      , next: "próximo"
+      , previous: "anterior"
+      , all: "todos"
+      , matchCase: "maiúsculas"
+      , regexp: "regex"
+      , byWord: "palavra inteira"
+      , replaceOne: "substituir"
+      , replaceAll: "substituir todos"
+      , close: "fechar"
+      , goToLine: "Ir para a linha"
+      , go: "ir"
+      , currentMatch: "ocorrência atual"
+      , onLine: "na linha"
+      , replacedOnLine: "ocorrência substituída na linha $"
+      , replacedMany: "$ ocorrências substituídas"
+      }
   }
 
 en :: Words
@@ -350,6 +388,25 @@ en =
       , almost: "Almost there, just a few more seconds."
       , firstTime: "Only the first time. After that it stays in this browser and opens right away."
       , downloadingShort: \percent -> "Downloading " <> show percent <> "%"
+      }
+  , find:
+      { find: "Find"
+      , replace: "Replace"
+      , next: "next"
+      , previous: "previous"
+      , all: "all"
+      , matchCase: "match case"
+      , regexp: "regexp"
+      , byWord: "by word"
+      , replaceOne: "replace"
+      , replaceAll: "replace all"
+      , close: "close"
+      , goToLine: "Go to line"
+      , go: "go"
+      , currentMatch: "current match"
+      , onLine: "on line"
+      , replacedOnLine: "replaced match on line $"
+      , replacedMany: "replaced $ matches"
       }
   }
 

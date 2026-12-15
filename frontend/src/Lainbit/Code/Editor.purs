@@ -83,6 +83,11 @@ foreign import lua :: Thing
 foreign import stateEffect :: Thing
 foreign import stateField :: Thing
 foreign import decoration :: Thing
+foreign import search :: EffectFn1 { top :: Boolean } Thing
+foreign import searchKeymap :: Array Thing
+foreign import openSearchPanel :: EffectFn1 Thing Boolean
+foreign import closeSearchPanel :: EffectFn1 Thing Boolean
+foreign import searchPanelOpen :: EffectFn1 Thing Boolean
 
 grammars :: Array (Tuple String (Effect Thing))
 grammars =
@@ -166,9 +171,11 @@ binding key command = thing { key, run: mkEffectFn1 command }
 
 mount :: Node -> Options -> Effect Handle
 mount parent options = do
-  keys <- call "of" [ thing (own <> closeBracketsKeymap <> defaultKeymap <> historyKeymap <> [ indentWithTab ]) ] keymap
+  keys <- call "of" [ thing (own <> searchKeymap <> closeBracketsKeymap <> defaultKeymap <> historyKeymap <> [ indentWithTab ]) ] keymap
   basics <- sequence
     [ lineNumbers, highlightActiveLineGutter, highlightSpecialChars, history, drawSelection, dropCursor, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
+  finder <- runEffectFn1 search { top: true }
+  translated <- get "phrases" editorState >>= call "of" [ thing phrases ]
   many <- get "allowMultipleSelections" editorState >>= call "of" [ thing true ]
   altClick <- get "clickAddsSelectionRange" editorView >>= call "of" [ thing (\event -> unsafeAltKey event) ]
   columns <- runEffectFn1 rectangularSelection (thing { eventFilter: \event -> unsafeAltKey event && unsafeShiftKey event })
@@ -176,7 +183,7 @@ mount parent options = do
   listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
   hinted <- if options.hint == "" then pure [] else Array.singleton <$> runEffectFn1 placeholder options.hint
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
-  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ many, altClick, columns, matches, label, listener, problemField ] <> hinted <> grammar } ] editorState
+  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ finder, translated, many, altClick, columns, matches, label, listener, problemField ] <> hinted <> grammar } ] editorState
   view <- construct editorView [ thing { parent, state: state :: Thing } ]
   pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: markProblem view, goTo: goTo view }
   where
@@ -184,10 +191,15 @@ mount parent options = do
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
     , binding "ArrowDown" (leave (\lines line -> line == lines) options.onLeaveDown)
     , binding "Escape" \view -> do
-        ranges :: Array Thing <- get "state" view >>= get "selection" >>= get "ranges"
-        if Array.length ranges > 1 then pure false else true <$ options.onEscape
+        state <- get "state" view
+        isSearching <- runEffectFn1 searchPanelOpen state
+        ranges :: Array Thing <- get "selection" state >>= get "ranges"
+        if isSearching then runEffectFn1 closeSearchPanel view
+        else if Array.length ranges > 1 then pure false
+        else true <$ options.onEscape
     , binding "Mod-d" nextOccurrence
     , binding "Mod-Shift-l" allOccurrences
+    , binding "Mod-h" openReplace
     , thing { key: "Mod-l", run: selectLine }
     , binding "Shift-Enter" \_ -> options.onRun
     , binding "Mod-Shift-Enter" \_ -> options.onRunAlone
@@ -196,6 +208,38 @@ mount parent options = do
         size <- docOf view >>= get "length"
         if size == 0 then true <$ options.onRemove else pure false
     ]
+
+phrases :: Object.Object String
+phrases = Object.fromFoldable
+  [ Tuple "Find" words.find.find
+  , Tuple "Replace" words.find.replace
+  , Tuple "next" words.find.next
+  , Tuple "previous" words.find.previous
+  , Tuple "all" words.find.all
+  , Tuple "match case" words.find.matchCase
+  , Tuple "regexp" words.find.regexp
+  , Tuple "by word" words.find.byWord
+  , Tuple "replace" words.find.replaceOne
+  , Tuple "replace all" words.find.replaceAll
+  , Tuple "close" words.find.close
+  , Tuple "Go to line" words.find.goToLine
+  , Tuple "go" words.find.go
+  , Tuple "current match" words.find.currentMatch
+  , Tuple "on line" words.find.onLine
+  , Tuple "replaced match on line $" words.find.replacedOnLine
+  , Tuple "replaced $ matches" words.find.replacedMany
+  ]
+
+openReplace :: Thing -> Effect Boolean
+openReplace view = do
+  _ <- runEffectFn1 openSearchPanel view
+  field <- get "dom" view >>= call "querySelector" [ thing ".cm-search [name=replace]" ]
+  case toMaybe field of
+    Just input -> do
+      run "focus" [] input
+      run "select" [] (input :: Thing)
+    Nothing -> pure unit
+  pure true
 
 unsafeAltKey :: Thing -> Boolean
 unsafeAltKey event = unsafePerformEffect (get "altKey" event)
