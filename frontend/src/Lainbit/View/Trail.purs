@@ -4,13 +4,10 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
-import Data.Foldable (for_)
 import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
-import Data.Nullable (toMaybe)
 import Data.String (joinWith)
 import Effect (Effect)
 import Lainbit.Art (art, edge)
-import Lainbit.Browser (Thing, call, get, page, run, thing)
 import Lainbit.Dom (reveal)
 import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
@@ -46,19 +43,13 @@ mkTrail = component "Trail" \props -> React.do
     when (unfolded /= "") (reveal unfoldedId)
     pure (pure unit)
 
-  useEffect { track: props.track, isReady: not (Array.null props.plan.tracks) } do
-    when (props.track /= "") do
-      found <- toMaybe <$> (get "document" page >>= call "getElementById" [ thing (areaId props.track) ])
-      for_ (found :: Maybe Thing) (run "scrollIntoView" [ thing { block: "start", behavior: "smooth" } ])
-    pure (pure unit)
-
   pure (trail props unfolded \slug -> setUnfolded \current -> if current == slug then "" else slug)
 
 unfoldedId :: String
 unfoldedId = "unfolded-topic"
 
 trail :: Props -> String -> (String -> Effect Unit) -> JSX
-trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
+trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
   { className: "trail"
   , children:
       [ R.header
@@ -71,7 +62,8 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
               , maybe empty begin next
               ]
           }
-      , R.div { className: "subjects", children: map subject own }
+      , R.nav { className: "area-tiles", _aria: Object.singleton "label" "Áreas", children: map tile own }
+      , R.div { className: "subjects", children: map subject (Array.filter (\t -> t.track == chosen) own) }
       ]
   }
   where
@@ -79,6 +71,31 @@ trail { plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded
   ours = own >>= \t -> Array.filter (\topic -> topic.track == t.track) topics
   inOrder = Array.sortWith (fromMaybe top <<< _.step) ours
   next = Array.find (\t -> t.status == Learning) inOrder <|> Array.find (\t -> t.status == Available) inOrder
+  chosen
+    | Array.any (\t -> t.track == wanted) own = wanted
+    | otherwise = fromMaybe "" (map _.track next <|> map _.track (Array.head own))
+
+  tile :: Track -> JSX
+  tile track = R.a
+    { key: track.track
+    , className: "area-tile " <> look.tone <> (if track.track == chosen then " is-chosen" else "")
+    , href: href (Trail track.track)
+    , _aria: if track.track == chosen then Object.singleton "current" "page" else Object.empty
+    , children:
+        [ R.span { className: "area-tile-art", children: [ look.art ] }
+        , R.span
+            { className: "area-tile-text"
+            , children:
+                [ R.strong_ [ R.text track.name ]
+                , R.small_ [ R.text (show track.learned <> " de " <> show (Array.length inTrack)) ]
+                , R.span { className: "area-tile-bar", style: R.css { "--done": show (track.learned * 100 / max 1 (Array.length inTrack)) <> "%" } }
+                ]
+            }
+        ]
+    }
+    where
+    look = Look.track track.track
+    inTrack = Array.filter (\t -> t.track == track.track) topics
 
   begin topic = R.div
     { className: "actions"
