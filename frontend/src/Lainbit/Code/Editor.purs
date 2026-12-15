@@ -9,15 +9,18 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (foldM)
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), fromMaybe)
+import Data.String as String
 import Data.Nullable (toMaybe)
+import Data.String.CodeUnits (indexOf', length) as Text
+import Data.String.Pattern (Pattern(..))
 import Data.Traversable (sequence, traverse)
 import Data.Tuple (Tuple(..), fst, snd)
 import Effect (Effect)
 import Effect.Uncurried (EffectFn1, mkEffectFn1, mkEffectFn2, runEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
-import Lainbit.Browser (Thing, call, construct, get, run, thing)
+import Lainbit.Browser (Thing, call, construct, get, run, set, thing)
 import Lainbit.Words.Editor (words)
 import Web.DOM (Node)
 
@@ -48,6 +51,7 @@ foreign import defaultKeymap :: Array Thing
 foreign import history :: Effect Thing
 foreign import historyKeymap :: Array Thing
 foreign import indentWithTab :: Thing
+foreign import selectLine :: Thing
 foreign import cpp :: Effect Thing
 foreign import javascript :: EffectFn1 { typescript :: Boolean } Thing
 foreign import python :: Effect Thing
@@ -62,9 +66,15 @@ foreign import haskell :: Thing
 foreign import shell :: Thing
 foreign import annotation :: Thing
 foreign import editorState :: Thing
+foreign import editorSelection :: Thing
 foreign import editorView :: Thing
 foreign import drawSelection :: Effect Thing
+foreign import dropCursor :: Effect Thing
 foreign import highlightActiveLine :: Effect Thing
+foreign import highlightActiveLineGutter :: Effect Thing
+foreign import highlightSpecialChars :: Effect Thing
+foreign import rectangularSelection :: EffectFn1 Thing Thing
+foreign import viewPlugin :: Thing
 foreign import keymap :: Thing
 foreign import lineNumbers :: Effect Thing
 foreign import placeholder :: EffectFn1 String Thing
@@ -158,19 +168,27 @@ mount :: Node -> Options -> Effect Handle
 mount parent options = do
   keys <- call "of" [ thing (own <> closeBracketsKeymap <> defaultKeymap <> historyKeymap <> [ indentWithTab ]) ] keymap
   basics <- sequence
-    [ lineNumbers, history, drawSelection, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
+    [ lineNumbers, highlightActiveLineGutter, highlightSpecialChars, history, drawSelection, dropCursor, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
+  many <- get "allowMultipleSelections" editorState >>= call "of" [ thing true ]
+  altClick <- get "clickAddsSelectionRange" editorView >>= call "of" [ thing (\event -> unsafeAltKey event) ]
+  columns <- runEffectFn1 rectangularSelection (thing { eventFilter: \event -> unsafeAltKey event && unsafeShiftKey event })
   label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" (words.code.codeIn options.language)) ]
   listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
   hinted <- if options.hint == "" then pure [] else Array.singleton <$> runEffectFn1 placeholder options.hint
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
-  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener, problemField ] <> hinted <> grammar } ] editorState
+  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ many, altClick, columns, matches, label, listener, problemField ] <> hinted <> grammar } ] editorState
   view <- construct editorView [ thing { parent, state: state :: Thing } ]
   pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: markProblem view, goTo: goTo view }
   where
   own =
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
     , binding "ArrowDown" (leave (\lines line -> line == lines) options.onLeaveDown)
-    , binding "Escape" \_ -> true <$ options.onEscape
+    , binding "Escape" \view -> do
+        ranges :: Array Thing <- get "state" view >>= get "selection" >>= get "ranges"
+        if Array.length ranges > 1 then pure false else true <$ options.onEscape
+    , binding "Mod-d" nextOccurrence
+    , binding "Mod-Shift-l" allOccurrences
+    , thing { key: "Mod-l", run: selectLine }
     , binding "Shift-Enter" \_ -> options.onRun
     , binding "Mod-Shift-Enter" \_ -> options.onRunAlone
     , binding "Mod-Enter" \_ -> true <$ options.onLeaveDown
@@ -178,6 +196,116 @@ mount parent options = do
         size <- docOf view >>= get "length"
         if size == 0 then true <$ options.onRemove else pure false
     ]
+
+unsafeAltKey :: Thing -> Boolean
+unsafeAltKey event = unsafePerformEffect (get "altKey" event)
+
+unsafeShiftKey :: Thing -> Boolean
+unsafeShiftKey event = unsafePerformEffect (get "shiftKey" event)
+
+type Span = { from :: Int, to :: Int }
+
+spanOf :: Thing -> Effect Span
+spanOf range = { from: _, to: _ } <$> get "from" range <*> get "to" range
+
+occurrences :: String -> String -> Array Int
+occurrences needle text
+  | needle == "" = []
+  | otherwise = go 0 []
+      where
+      go start found = case Text.indexOf' (Pattern needle) start text of
+        Just at -> go (at + Text.length needle) (Array.snoc found at)
+        Nothing -> found
+
+wordOrSelection :: Thing -> Effect (Maybe Span)
+wordOrSelection view = do
+  state <- get "state" view
+  main <- get "selection" state >>= get "main"
+  isEmpty <- get "empty" main
+  if isEmpty then do
+    head :: Int <- get "head" main
+    word <- toMaybe <$> call "wordAt" [ thing head ] state
+    traverse spanOf word
+  else Just <$> spanOf main
+
+nextOccurrence :: Thing -> Effect Boolean
+nextOccurrence view = do
+  state <- get "state" view
+  selection <- get "selection" state
+  main <- get "selection" state >>= get "main"
+  isEmpty <- get "empty" main
+  if isEmpty then do
+    picked <- wordOrSelection view
+    case picked of
+      Just { from, to } -> do
+        run "dispatch" [ thing { selection: { anchor: from, head: to } } ] view
+        pure true
+      Nothing -> pure false
+  else do
+    { from, to } <- spanOf main
+    text <- textOf view
+    needle <- docOf view >>= call "sliceString" [ thing from, thing to ]
+    ranges <- get "ranges" selection >>= traverse spanOf
+    let
+      taken at = Array.any (\r -> r.from == at) ranges
+      found = occurrences needle text
+      after = Array.filter (\at -> at >= to && not (taken at)) found
+      before = Array.filter (\at -> at < to && not (taken at)) found
+    case Array.head (after <> before) of
+      Just at -> do
+        range <- call "range" [ thing at, thing (at + Text.length needle) ] editorSelection
+        grown <- call "addRange" [ range :: Thing ] selection
+        scroll <- call "scrollIntoView" [ thing at ] editorView
+        run "dispatch" [ thing { selection: grown :: Thing, effects: scroll :: Thing } ] view
+        pure true
+      Nothing -> pure true
+
+allOccurrences :: Thing -> Effect Boolean
+allOccurrences view = do
+  picked <- wordOrSelection view
+  case picked of
+    Nothing -> pure false
+    Just { from, to } -> do
+      text <- textOf view
+      needle <- docOf view >>= call "sliceString" [ thing from, thing to ]
+      ranges <- traverse (\at -> call "range" [ thing at, thing (at + Text.length needle) ] editorSelection) (occurrences needle text)
+      let main = fromMaybe 0 (Array.findIndex (_ == from) (occurrences needle text))
+      chosen <- call "create" [ thing (ranges :: Array Thing), thing main ] editorSelection
+      run "dispatch" [ thing { selection: chosen :: Thing } ] view
+      pure true
+
+matchesIn :: Thing -> Effect Thing
+matchesIn view = do
+  none :: Thing <- get "none" decoration
+  main <- get "state" view >>= get "selection" >>= get "main"
+  { from, to } <- spanOf main
+  text <- textOf view
+  needle <- docOf view >>= call "sliceString" [ thing from, thing to ]
+  let
+    worth = to > from && to - from <= 200 && not (String.contains (Pattern "\n") needle) && String.trim needle /= ""
+    spots = Array.filter (_ /= from) (if worth then occurrences needle text else [])
+  if Array.null spots then pure none
+  else do
+    mark <- call "mark" [ thing { "class": "cm-selectionMatch" } ] decoration
+    ranges <- traverse (\at -> call "range" [ thing at, thing (at + Text.length needle) ] mark) spots
+    call "set" [ thing (ranges :: Array Thing) ] decoration
+
+matches :: Thing
+matches = unsafePerformEffect do
+  call "define"
+    [ thing $ mkEffectFn1 \view -> do
+        first <- matchesIn view
+        let box = thing { decorations: first }
+        set "update" (mkEffectFn1 \update -> do
+            changed <- (||) <$> get "docChanged" update <*> get "selectionSet" update
+            when changed do
+              current <- get "view" update
+              matchesIn current >>= \marks -> set "decorations" marks box
+          ) box
+        pure box
+    , thing { decorations: \plugin -> unsafePerformEffect (get "decorations" plugin) :: Thing }
+    ]
+    viewPlugin
 
 docOf :: Thing -> Effect Thing
 docOf holder = get "state" holder >>= get "doc"

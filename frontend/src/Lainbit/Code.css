@@ -310,6 +310,24 @@
     background: color-mix(in srgb, var(--select) 42%, transparent) !important;
   }
 
+  & .cm-selectionMatch {
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--select) 16%, transparent);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--select) 45%, transparent);
+  }
+
+  & .cm-cursor-primary, & .cm-cursor-secondary {
+    border-left-color: var(--tone);
+  }
+
+  & .cm-dropCursor {
+    border-left: 2px solid var(--select);
+  }
+
+  & .cm-specialChar {
+    color: var(--code-problem);
+  }
+
   & .cm-placeholder {
     color: color-mix(in srgb, var(--muted) 70%, transparent);
     font-style: italic;
