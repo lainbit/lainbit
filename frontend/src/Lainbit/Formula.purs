@@ -2,6 +2,7 @@ module Lainbit.Formula
   ( Spot
   , Snippet
   , formulaAt
+  , blockOf
   , snippets
   ) where
 
@@ -10,7 +11,7 @@ import Prelude
 import Control.Alt ((<|>))
 import Control.Alternative (guard)
 import Data.Maybe (Maybe(..))
-import Data.String (Pattern(..))
+import Data.String (Pattern(..), contains, stripPrefix, stripSuffix, trim)
 import Data.String.CodeUnits (drop, indexOf', length, slice, take)
 
 type Spot = { start :: Int, end :: Int, inner :: String, isBlock :: Boolean }
@@ -34,6 +35,13 @@ formulaAt value caret = go 0
       pure { start: open, end, inner: slice (open + found.mark) found.close value, isBlock: found.isBlock }
     else if open >= caret then Nothing
     else go end
+
+blockOf :: String -> Maybe String
+blockOf text = do
+  let whole = trim text
+  inner <- stripPrefix (Pattern "$$") whole >>= stripSuffix (Pattern "$$")
+  guard (not (contains (Pattern "$$") inner))
+  pure inner
 
 snippets :: Array Snippet
 snippets =
