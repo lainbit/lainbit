@@ -31,6 +31,7 @@ import Lainbit.Table (Table)
 import Lainbit.Table as Table
 import Lainbit.Types (Block)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Syntax (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
@@ -81,7 +82,7 @@ type Look = { tag :: JSX, link :: String -> Array JSX -> JSX }
 
 plainLook :: Look
 plainLook =
-  { tag: R.span { className: "card-tag", title: "Vira cartão em Revisar", _data: Object.singleton "label" "Cartão", children: [ Icon.card ] }
+  { tag: R.span { className: "card-tag", title: words.cardTag, _data: Object.singleton "label" words.card, children: [ Icon.card ] }
   , link: \url children -> R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children }
   }
 
@@ -108,7 +109,7 @@ renderMark look mark inside = case mark of
   Highlight -> [ R.mark { className: "highlight", children } ]
   Code -> [ R.code_ [ R.text text ] ]
   Blank
-    | text == "?" -> [ R.span { className: "hole", title: "Lacuna", children: [ R.text "?" ] } ]
+    | text == "?" -> [ R.span { className: "hole", title: words.blank, children: [ R.text "?" ] } ]
     | otherwise -> [ R.mark { className: "blank", children } ]
   Web url
     | Just found <- Moment.read ("[" <> text <> "](" <> url <> ")") -> [ moment found ]
@@ -126,7 +127,7 @@ pageLink :: String -> JSX
 pageLink name = R.a
   { className: "page-link"
   , href: href (Route.Page name)
-  , title: "Shift+clique abre ao lado"
+  , title: words.openBeside
   , onClick: keepClick
   , children: [ R.text name ]
   }
@@ -135,7 +136,7 @@ moment :: Moment.Moment -> JSX
 moment { label, video, seconds, prefix } = R.a
   { className: "moment"
   , href: fromMaybe "" (Array.head (split (Pattern ")") (drop (length label + 3) prefix)))
-  , title: "Ir para " <> label <> " da aula"
+  , title: words.jumpTo label
   , onMouseDown: keepPress
   , onClick: Player.visit video seconds
   , children: [ Icon.play, R.text label ]

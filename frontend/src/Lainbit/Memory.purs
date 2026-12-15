@@ -11,6 +11,7 @@ import Data.Int (round, toNumber)
 import Data.Maybe (Maybe(..))
 import Data.Number (exp, pow)
 import Lainbit.Types (Grade(..), Memory)
+import Lainbit.Words.Syntax (words)
 
 type Outcome = { memory :: Memory, days :: Int }
 
@@ -34,14 +35,11 @@ intervals elapsed memory = { hard, good, easy }
 
 wait :: Int -> String
 wait days
-  | days <= 0 = "hoje"
-  | days == 1 = "amanhã"
-  | days < 31 = show days <> " dias"
-  | days < 365 = counted (round (toNumber days / 30.4)) "mês" "meses"
-  | otherwise = counted (round (toNumber days / 365.0)) "ano" "anos"
-
-counted :: Int -> String -> String -> String
-counted count one many = if count == 1 then "1 " <> one else show count <> " " <> many
+  | days <= 0 = words.today
+  | days == 1 = words.tomorrow
+  | days < 31 = words.days days
+  | days < 365 = words.months (round (toNumber days / 30.4))
+  | otherwise = words.years (round (toNumber days / 365.0))
 
 after :: Grade -> Int -> Maybe Memory -> Memory
 after grade elapsed = case _ of

@@ -38,6 +38,7 @@ import Data.Tuple (Tuple(..))
 import Lainbit.Moment as Moment
 import Lainbit.Numbered as Numbered
 import Lainbit.Outline (cycleTask)
+import Lainbit.Words.Format (words)
 
 type Span = { text :: String, start :: Int, end :: Int }
 
@@ -87,18 +88,18 @@ isItem = case _ of
 
 label :: Kind -> String
 label = case _ of
-  Text -> "Texto"
-  Bullet -> "Lista"
-  Number _ -> "Numerada"
-  Toggle -> "Abre e fecha"
-  Title -> "Título"
-  Subtitle -> "Subtítulo"
-  Heading -> "Tópico"
-  Quote -> "Citação"
-  Callout -> "Destaque"
-  Task -> "Tarefa"
-  Done -> "Tarefa"
-  Moment _ -> "Aula"
+  Text -> words.text
+  Bullet -> words.bullet
+  Number _ -> words.numbered
+  Toggle -> words.toggle
+  Title -> words.title
+  Subtitle -> words.subtitle
+  Heading -> words.heading
+  Quote -> words.quote
+  Callout -> words.callout
+  Task -> words.task
+  Done -> words.task
+  Moment _ -> words.lesson
 
 kindFor :: String -> Maybe Kind
 kindFor code = lookup code
