@@ -2,6 +2,7 @@ module Lainbit.Words.Editor (Words, words) where
 
 import Prelude
 
+import Data.String (drop, take, toUpper)
 import Lainbit.Language (count, pick)
 
 type Words =
@@ -67,7 +68,6 @@ type Words =
       { color :: String
       , defaultColor :: String
       }
-  , colorName :: String -> String
   , code ::
       { language :: String
       , languageName :: String -> String
@@ -142,7 +142,6 @@ pt =
       { color: "Cor"
       , defaultColor: "Cor padrão"
       }
-  , colorName: identity
   , code:
       { language: "Linguagem"
       , languageName: identity
@@ -188,8 +187,8 @@ en =
       , textColor: "Text color"
       , backgroundColor: "Background color"
       , defaultText: "Default text"
-      , inked: \name -> englishColor name <> " text"
-      , filled: \name -> englishColor name <> " background"
+      , inked: \name -> capital name <> " text"
+      , filled: \name -> capital name <> " background"
       , duplicate: "Duplicate"
       , moveUp: "Move up"
       , moveDown: "Move down"
@@ -214,7 +213,6 @@ en =
       { color: "Color"
       , defaultColor: "Default color"
       }
-  , colorName: englishColor
   , code:
       { language: "Language"
       , languageName: \language -> if language == "texto" then "text" else language
@@ -222,15 +220,5 @@ en =
       }
   }
 
-englishColor :: String -> String
-englishColor = case _ of
-  "azul" -> "Blue"
-  "amarelo" -> "Yellow"
-  "roxo" -> "Purple"
-  "coral" -> "Coral"
-  "verde" -> "Green"
-  "laranja" -> "Orange"
-  "rosa" -> "Pink"
-  "lima" -> "Lime"
-  "areia" -> "Sand"
-  name -> name
+capital :: String -> String
+capital text = toUpper (take 1 text) <> drop 1 text

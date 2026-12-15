@@ -16,7 +16,7 @@ swatches current choose = R.div
   { className: "swatches paints"
   , role: "group"
   , _aria: Object.singleton "label" words.swatches.color
-  , children: [ swatch Nothing "" words.swatches.defaultColor ] <> map (\color -> swatch (Just color.name) color.tone (words.colorName color.name)) colors
+  , children: [ swatch Nothing "" words.swatches.defaultColor ] <> map (\color -> swatch (Just color.name) color.tone color.label) colors
   }
   where
   swatch value tone label = R.button

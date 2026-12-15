@@ -218,8 +218,8 @@ paintEntries choose current =
     <> map inked Look.colors
     <> map filled Look.colors
   where
-  inked { name, tone } = paint words.menu.textColor (words.menu.inked (words.colorName name)) (aliasesOf name) ("paint-mark " <> tone) (Just (Look.inked name))
-  filled { name, tone } = paint words.menu.backgroundColor (words.menu.filled (words.colorName name)) (aliasesOf name) ("paint-mark is-filled " <> tone) (Just name)
+  inked { name, tone, label } = paint words.menu.textColor (words.menu.inked label) (aliasesOf name) ("paint-mark " <> tone) (Just (Look.inked name))
+  filled { name, tone, label } = paint words.menu.backgroundColor (words.menu.filled label) (aliasesOf name) ("paint-mark is-filled " <> tone) (Just name)
 
   aliasesOf name = name <> " " <> englishOf name
 
