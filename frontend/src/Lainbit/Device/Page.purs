@@ -129,7 +129,7 @@ welcome =
       , top "Marque `#card` numa pergunta e escreva a resposta dentro dela. Ela aparece em Revisar"
       , top "Quanto é $2^{10}$? #card"
       , inner "$1024$"
-      , top "Para esconder um pedaço da frase, use chaves duplas"
+      , top "Para esconder um pedaço da frase, selecione as palavras e toque em Lacuna"
       , top "A {{mitocôndria}} faz a respiração celular #card"
       , top "Para treinar como na prova, escreva as alternativas como tarefas e marque a certa"
       , top "Qual destes biomas só existe no Brasil? #card"

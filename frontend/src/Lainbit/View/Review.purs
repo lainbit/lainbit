@@ -344,7 +344,7 @@ recipes cards = R.section
           , children:
               [ recipe Icon.card "Pergunta" "tone-yellow" "/cartão" "A resposta vai dentro, na linha de baixo."
                   [ R.text "O que é um gene?" ]
-              , recipe Icon.blank "Lacuna" "tone-green" "/lacuna" "Esconde uma palavra da frase."
+              , recipe Icon.blank "Lacuna" "tone-green" "/lacuna" "Depois selecione a palavra e toque em Lacuna."
                   (Markup.render "A {{?}} respira")
               , recipe Icon.choices "Questão" "tone-pink" "/questão" "Alternativas, com uma certa."
                   [ R.span { className: "option-letter", children: [ Icon.check ] }, R.text "Caatinga" ]

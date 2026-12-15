@@ -111,7 +111,7 @@ commands today =
   , basic "Índice" "títulos da página" "sumario toc conteudo" Icon.contents (Insert "[TOC]" 0)
   , basic "Página" "dentro desta" "subpagina nova" Icon.page NewPage
   , study "Cartão" "pergunta e resposta" "card flashcard revisar" Icon.card (Insert " #card" 6)
-  , study "Lacuna" "esconde um pedaço" "cloze card completar" Icon.blank (Insert "{{}} #card" 8)
+  , study "Lacuna" "selecione o que esconder" "cloze card completar" Icon.blank (Insert " #card" 6)
   , study "Questão" "com alternativas" "quiz prova multipla" Icon.choices Quiz
   , insert "Link" "[[" "pagina ligar" Icon.link (Insert "[[" 0)
   , insert "Hoje" "@" "data diario dia" Icon.day (Insert ("[[" <> today <> "]]") 0)
