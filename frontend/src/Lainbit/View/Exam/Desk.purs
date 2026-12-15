@@ -36,11 +36,14 @@ type Desk =
   { plan :: Plan
   , day :: Day
   , topics :: Array Topic
+  , catalog :: Array Topic
   , tracks :: Array Track
   , due :: Int
   , revise :: (Plan -> Plan) -> Effect Unit
   , update :: String -> TopicUpdate -> Effect Unit
   , touch :: Effect Unit
+  , onError :: String -> Effect Unit
+  , onSaved :: Effect Unit
   }
 
 type Face = { look :: Look.Look, title :: String, label :: String, lines :: Array String, target :: Route, act :: String }
@@ -57,7 +60,7 @@ faceOf desk item = case item.kind of
   Recall -> { look: Look.track item.track, title: named, label: "Revisão", lines: [ recallLine ], target: Topic item.slug, act: "Revisar" }
   Writing -> { look: { tone: "tone-coral", art: art "Writing" }, title: "Redação da semana", label: "Redação", lines: [ "Um tema, uma hora, sem parar." ], target: Exam Essays, act: "Escolher o tema" }
   Rehearsal -> { look: { tone: "tone-orange", art: art "flame" }, title: "Uma prova antiga", label: "Simulado", lines: [ "Com tempo marcado e sem consulta. Depois anote os acertos." ], target: Exam Mocks, act: "Escolher a prova" }
-  Practice -> { look: Look.track item.track, title: "Questões de " <> trackName desk item.track, label: "Treino", lines: [ "De provas antigas, refazendo as que errar." ], target: Exam Mocks, act: "Achar questões" }
+  Practice -> { look: Look.track item.track, title: "Questões de " <> trackName desk item.track, label: "Treino", lines: [ "De provas antigas, refazendo as que errar." ], target: Exam (Questions ""), act: "Achar questões" }
   where
   named = maybe item.slug _.title (topicNamed desk item.slug)
   recallLine = case maybe 0 _.times (Object.lookup item.slug desk.plan.kept) of
@@ -128,12 +131,17 @@ strip here = R.nav
       , { corner: Subjects, label: "Matérias" }
       , { corner: Essays, label: "Redação" }
       , { corner: Mocks, label: "Simulados" }
+      , { corner: Questions "", label: "Questões" }
       ]
   }
   where
+  isHere corner = case corner, here of
+    Questions _, Questions _ -> true
+    _, _ -> corner == here
+
   link { corner, label } = R.a
     { key: label
-    , className: if corner == here then "is-active" else ""
+    , className: if isHere corner then "is-active" else ""
     , href: href (Exam corner)
     , children: [ R.text label ]
     }

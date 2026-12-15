@@ -1,0 +1,153 @@
+.question-filters {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.question-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+
+  & .question-topic {
+    flex: 1 1 220px;
+    max-width: 360px;
+  }
+}
+
+.question-weak {
+  display: grid;
+  gap: 4px;
+
+  & li {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    min-height: 36px;
+  }
+
+  & a {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  & .muted {
+    margin-left: auto;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+
+.question {
+  display: grid;
+  gap: 14px;
+  margin-top: 26px;
+  font-size: 17px;
+  line-height: 1.6;
+
+  & p {
+    margin: 0;
+  }
+
+  & .options-list {
+    margin-top: 4px;
+  }
+
+  & .option {
+    min-height: 54px;
+    font-size: 16px;
+  }
+}
+
+.question-origin {
+  color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.question-support {
+  display: grid;
+  gap: 12px;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.question-title {
+  font-weight: 700;
+}
+
+.question-source {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.question-statement {
+  font-weight: 600;
+}
+
+.question-verdict {
+  display: grid;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.question-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+}
+
+.question-link {
+  font-weight: 600;
+}
+
+.question-credit {
+  font-size: 13px;
+}
+
+.question-years,
+.question-language {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.question-years .exam-chip,
+.question-language .exam-chip {
+  padding: 7px 14px;
+  font-size: 15px;
+}
+
+.question-figure {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2px auto;
+  padding: 6px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.option-figure {
+  display: block;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  padding: 4px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.option-body {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
