@@ -1,5 +1,6 @@
 module Lainbit.Markup
   ( render
+  , renderTagged
   , live
   , renderOutline
   , moment
@@ -15,6 +16,7 @@ import Data.Foldable (intercalate)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), Replacement(..), replaceAll, split, stripPrefix, trim)
 import Data.String.CodeUnits (drop, indexOf, length)
+import Foreign.Object as Object
 import Lainbit.Katex (mathHtml)
 import Lainbit.Format (Kind(..), body, isItem, kindOf)
 import Lainbit.Moment as Moment
@@ -51,9 +53,16 @@ live :: String -> Array JSX
 live = Rich.parse >>> map piece
   where
   piece = case _ of
-    Rich.Plain { text } -> R.text text
+    Rich.Plain { text } -> R.span_ (livePlain text)
     Rich.Solid { solid, text } -> R.span { className: if solid == Rich.Fence then "live-code" else "live-math", children: [ R.text text ] }
     Rich.Marked { mark, inside } -> R.span { className: liveClass mark, children: map piece inside }
+
+livePlain :: String -> Array JSX
+livePlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
+  where
+  word w
+    | w == "#card" = R.span { className: "live-tag", children: [ R.text w ] }
+    | otherwise = R.text w
 
 liveClass :: Mark -> String
 liveClass = case _ of
@@ -67,19 +76,22 @@ liveClass = case _ of
   Code -> "live-code"
 
 render :: String -> Array JSX
-render = Rich.parse >=> renderNode
+render = renderTagged (R.span { className: "card-tag", title: "Vira cartão em Revisar", _data: Object.singleton "label" "Cartão", children: [ Icon.card ] })
 
-renderNode :: Node -> Array JSX
-renderNode = case _ of
-  Rich.Plain { text } -> renderPlain text
+renderTagged :: JSX -> String -> Array JSX
+renderTagged tag = Rich.parse >=> renderNode tag
+
+renderNode :: JSX -> Node -> Array JSX
+renderNode tag = case _ of
+  Rich.Plain { text } -> renderPlain tag text
   Rich.Solid { solid: Rich.Fence, inner } -> [ R.pre_ [ R.code_ [ R.text (dropLanguage inner) ] ] ]
   Rich.Solid { solid: Rich.Math, inner } -> [ R.span { dangerouslySetInnerHTML: { __html: mathHtml false inner } } ]
   Rich.Solid { solid: Rich.MathBlock, inner } ->
     [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } } ]
-  Rich.Marked { mark, inside } -> renderMark mark inside
+  Rich.Marked { mark, inside } -> renderMark tag mark inside
 
-renderMark :: Mark -> Array Node -> Array JSX
-renderMark mark inside = case mark of
+renderMark :: JSX -> Mark -> Array Node -> Array JSX
+renderMark tag mark inside = case mark of
   Bold -> [ R.strong_ children ]
   Italic -> [ R.em_ children ]
   Strike -> [ R.s_ children ]
@@ -93,7 +105,7 @@ renderMark mark inside = case mark of
     | otherwise -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children } ]
   Page -> [ pageLink (trim text) ]
   where
-  children = inside >>= renderNode
+  children = inside >>= renderNode tag
   text = intercalate "" (map wordsOf inside)
   wordsOf = case _ of
     Rich.Plain node -> node.text
@@ -119,11 +131,11 @@ moment { label, video, seconds, prefix } = R.a
   , children: [ Icon.play, R.text label ]
   }
 
-renderPlain :: String -> Array JSX
-renderPlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
+renderPlain :: JSX -> String -> Array JSX
+renderPlain tag text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
   where
   word w
-    | w == "#card" = R.span { className: "card-tag", children: [ R.text "#card" ] }
+    | w == "#card" = tag
     | isUrl w = R.a { href: w, target: "_blank", rel: "noreferrer", onClick: keepClick, children: [ R.text w ] }
     | otherwise = R.text w
 
