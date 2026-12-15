@@ -8,12 +8,12 @@ import Data.Foldable (foldl, for_)
 import Data.Int (fromString)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.String (Pattern(..), contains, split, stripPrefix, toLower, toUpper, trim)
+import Data.String (Pattern(..), contains, split, stripPrefix, stripSuffix, toLower, toUpper, trim)
 import Data.String.CodeUnits (length, toCharArray)
 import Data.String.CodeUnits as String
 import Effect (Effect)
 import Effect.Class (liftEffect)
-import Effect.Timer (TimeoutId)
+import Effect.Timer (TimeoutId, setTimeout)
 import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Api as Api
@@ -828,8 +828,38 @@ mkNotes = do
         | row.text == "" = [ R.span { className: "placeholder", children: [ R.text "Escreva aqui" ] } ]
         | row.text == "---" = [ R.hr {} ]
         | row.text == "[TOC]" = [ contents ]
-        | Outline.isCard row = Markup.renderTagged (cardTag row) (Format.body row.text)
-        | otherwise = Markup.render (Format.body row.text)
+        | otherwise = Markup.renderWith { tag: if Outline.isCard row then cardTag row else Markup.plainLook.tag, link: linkCard row } (Format.body row.text)
+
+      linkCard row url children = R.span
+        { className: "link-wrap"
+        , children:
+            [ R.a { href: url, target: "_blank", rel: "noreferrer", onClick: handler stopPropagation (const (pure unit)), children }
+            , R.span
+                { className: "link-card"
+                , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
+                , onClick: handler stopPropagation (const (pure unit))
+                , children:
+                    [ R.span { className: "link-url", _data: Object.singleton "url" (shortUrl url) }
+                    , linkAction "Copiar link" Icon.copy (copyText url)
+                    , linkAction "Editar link" Icon.pencil (editLink row url)
+                    , linkAction "Tirar o link" Icon.unlink (for_ (unlinked url row.text) \text -> change (Outline.setText row.id text doc))
+                    ]
+                }
+            ]
+        }
+
+      linkAction label icon effect = R.button
+        { type: "button"
+        , tabIndex: -1
+        , title: label
+        , onClick: handler_ effect
+        , children: [ icon ]
+        }
+
+      editLink row url = for_ (linkSpan url row.text) \{ start, end } -> do
+        let lead = prefixLength row.text
+        land (At (start - lead) (end - lead)) row.id end
+        void (setTimeout 60 (setLinkRequests (_ + 1)))
 
       cardTag row = R.button
         { className: "card-tag" <> if isDue then " is-due" else if Array.null cards then " is-empty" else ""
@@ -1143,6 +1173,22 @@ opening doc = case Array.head doc.rows of
     { doc: doc { rows = Array.cons { id: doc.nextId, indent: 0, text: "", color: Nothing } doc.rows, nextId = doc.nextId + 1 }
     , caret: { id: doc.nextId, offset: 0 }
     }
+
+linkSpan :: String -> String -> Maybe { start :: Int, end :: Int }
+linkSpan url text = do
+  middle <- String.indexOf (Pattern ("](" <> url <> ")")) text
+  at <- String.lastIndexOf (Pattern "[") (String.take middle text)
+  pure { start: at + 1, end: middle }
+
+unlinked :: String -> String -> Maybe String
+unlinked url text = linkSpan url text <#> \{ start, end } ->
+  String.take (start - 1) text <> String.slice start end text <> String.drop (end + String.length ("](" <> url <> ")")) text
+
+shortUrl :: String -> String
+shortUrl url = fromMaybe trimmed (stripSuffix (Pattern "/") trimmed)
+  where
+  bare = fromMaybe url (stripPrefix (Pattern "https://") url <|> stripPrefix (Pattern "http://") url)
+  trimmed = fromMaybe bare (stripPrefix (Pattern "www.") bare)
 
 prefixLength :: String -> Int
 prefixLength = String.length <<< Format.prefix <<< Format.kindOf

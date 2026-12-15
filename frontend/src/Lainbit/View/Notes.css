@@ -612,3 +612,79 @@
   width: 22px;
   text-align: center;
 }
+
+.link-wrap {
+  position: relative;
+}
+
+.link-card {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 30;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  margin-top: 6px;
+  padding: 3px 3px 3px 10px;
+  border-radius: 8px;
+  background: var(--raised);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 9%, transparent), 0 8px 24px rgb(0 0 0 / 35%);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-3px);
+  transition: opacity 120ms, transform 120ms, visibility 0s 120ms;
+
+  &::before {
+    position: absolute;
+    inset: -8px 0 100%;
+    content: "";
+  }
+
+  & button {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border-radius: 6px;
+    background: none;
+    color: var(--muted);
+
+    &:hover {
+      background: color-mix(in srgb, var(--text) 9%, transparent);
+      color: var(--text);
+    }
+  }
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.link-url {
+  max-width: 220px;
+  margin-right: 6px;
+  overflow: hidden;
+  color: var(--muted);
+  text-overflow: ellipsis;
+
+  &::before {
+    content: attr(data-url);
+  }
+}
+
+@media (hover: hover) {
+  .link-wrap:hover .link-card {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity 140ms 350ms, transform 140ms 350ms, visibility 0s 350ms;
+  }
+}
