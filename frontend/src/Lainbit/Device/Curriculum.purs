@@ -32,6 +32,7 @@ import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Browser (call, get, page, thing)
 import Lainbit.Device.Progress (Progress, markOf)
+import Lainbit.Language (pick)
 import Lainbit.Types (Status(..))
 import Lainbit.Words.Study (words)
 
@@ -58,7 +59,7 @@ load = liftEffect started >>= toAff
 
 fetched :: Aff Curriculum
 fetched = do
-  response <- toAffE (call "fetch" [ thing "roadmap.json" ] page)
+  response <- toAffE (call "fetch" [ thing source ] page)
   isOk <- liftEffect (get "ok" response)
   unless isOk (throwError (error "The roadmap is missing"))
   json <- toAffE (call "json" [] response)
@@ -67,6 +68,8 @@ fetched = do
     topics <- for file.topics \saved -> { saved, subject: _ } <$> decodeJson (Json.fromObject saved)
     courses <- for file.tracks \saved -> { saved, track: _ } <$> saved .: "track"
     pure { topics, tracks: courses, stages: file.stages }
+  where
+  source = pick { pt: "roadmap.json", en: "roadmap.en.json" }
 
 statusOf :: Progress -> Subject -> Status
 statusOf progress { slug, prereqs } =
