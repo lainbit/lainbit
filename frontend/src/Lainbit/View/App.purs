@@ -19,6 +19,7 @@ import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
 import Lainbit.Exam as Exam
 import Lainbit.Exam.Days as Days
+import Lainbit.Exam.Questions as Bank
 import Lainbit.Exam.Store as ExamStore
 import Lainbit.Lessons as Lessons
 import Lainbit.Look as Look
@@ -113,6 +114,7 @@ mkApp = do
     examPlan /\ setExamPlan <- useState' savedExam
     examDay /\ setExamDay <- useState' (dayOf today)
     copied /\ setCopied <- useState' { file: Nothing, latest: savedCopy }
+    shelves /\ setShelves <- useState' []
 
     let
       onError = setProblem <<< Just
@@ -211,6 +213,10 @@ mkApp = do
       Api.run onError Api.roadmap setPlan
       Route.listen (Stage.travel <<< setRoute)
 
+    useEffect (onTopic route) do
+      when (onTopic route && Array.null shelves) (Api.run (const (pure unit)) Bank.shelves setShelves)
+      pure (pure unit)
+
     useEffect (map (\t -> { slug: t.slug, finished: Exam.isFinished t }) plan.topics) do
       wakeExam
       ExamStore.onReturn wakeExam
@@ -307,11 +313,14 @@ mkApp = do
         { plan: examPlan
         , day: examDay
         , topics: examTopics
+        , catalog: plan.topics
         , tracks: Array.filter (\t -> t.course == Enem) plan.tracks
         , due: maybe 0 _.dueCards stats
         , revise: reviseExam
         , update: updateTopic
         , touch
+        , onError
+        , onSaved: refreshPages
         }
 
       touch = when Device.active (Api.run onError Api.touch \_ -> refreshStats)
@@ -399,7 +408,7 @@ mkApp = do
       topicNamed name = Array.find (\t -> t.title == name) plan.topics
 
       topicScreen topic = topicPage
-        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, notes: topicNotes workspace topic }
+        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, notes: topicNotes workspace topic, questions: Bank.countFor topic.slug shelves }
         topic
 
       isOpen name = case route of
@@ -580,6 +589,12 @@ breadcrumbs pages course = case _ of
   ancestor p = { label: pageTitle p.name, target: Page p.name }
   trailTo path here = R.nav { className: "breadcrumbs", children: map crumb path <> [ R.span_ [ R.text here ] ] }
   crumb { label, target } = R.a { key: label, href: Route.href target, children: [ R.text label ] }
+
+onTopic :: Route -> Boolean
+onTopic = case _ of
+  Topic _ -> true
+  Page _ -> true
+  _ -> false
 
 errorBar :: Maybe String -> Effect Unit -> JSX
 errorBar problem dismiss = case problem of

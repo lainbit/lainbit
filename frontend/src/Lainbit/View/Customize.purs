@@ -4,7 +4,8 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (fold)
-import Data.Maybe (Maybe, fromMaybe, isJust)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (onEdit)
@@ -70,7 +71,9 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
             , role: "tabpanel"
             , _aria: Object.singleton "label" shown
             , children:
-                [ controls shown
+                [ if shown == "Texto" || shown == "Página" then preview else empty
+                , if shown == "Cores" then presetRow settings change else empty
+                , controls shown
                 , if shown == ownNotes then fold copies else empty
                 , if shown == "Página" then ownStyle settings change else empty
                 ]
@@ -98,7 +101,13 @@ control settings choose setting = case setting.preview of
     , _aria: Object.singleton "checked" (if isOn then "true" else "false")
     , className: if isOn then "switch is-on" else "switch"
     , onClick: handler_ (choose setting (if isOn then "nao" else "sim"))
-    , children: [ R.text setting.label, R.span { className: "switch-track", children: [] } ]
+    , children:
+        [ R.span
+            { className: "switch-text"
+            , children: [ R.span_ [ R.text setting.label ], maybe empty (\text -> R.small_ [ R.text text ]) (hintOf setting.key) ]
+            }
+        , R.span { className: "switch-track", children: [] }
+        ]
     }
   _ -> R.div
     { key: setting.key
@@ -107,6 +116,7 @@ control settings choose setting = case setting.preview of
     , _aria: Object.singleton "label" setting.label
     , children:
         [ R.h3_ [ R.text setting.label ]
+        , maybe empty (\text -> R.p { className: "setting-hint", children: [ R.text text ] }) (hintOf setting.key)
         , R.div
             { className: case setting.preview of
                 Theme -> "themes"
@@ -130,11 +140,72 @@ control settings choose setting = case setting.preview of
     , className: (if setting.preview == Color then "swatch " <> toneOf choice.value else "") <> (if choice.value == current then " is-active" else "")
     , onClick: handler_ (choose setting choice.value)
     , children: case setting.preview of
-        Color -> []
+        Color -> if choice.value == current then [ Icon.check ] else []
         Theme -> [ miniature choice.value, R.text choice.label ]
         Font -> [ R.span { className: "letters", _data: Object.singleton "titles" choice.value, children: [ R.strong_ [ R.text "Aa" ] ] }, R.text choice.label ]
         _ -> [ R.text choice.label ]
     }
+
+hintOf :: String -> Maybe String
+hintOf = case _ of
+  "theme" -> Just "O fundo e as cores de tudo."
+  "accent" -> Just "A cor dos botões, destaques e do dia de hoje."
+  "body" -> Just "Lexend foi feita para facilitar a leitura."
+  "size" -> Just "Letra maior cansa menos a vista em sessões longas."
+  "spacing" -> Just "Mais espaço deixa um texto denso mais leve de ler."
+  "width" -> Just "Linhas mais curtas ajudam a não se perder no texto."
+  "guides" -> Just "Liga os itens de uma lista aos itens de dentro."
+  "dock" -> Just "Barra de formatação fixa embaixo, também no computador."
+  "start" -> Just "A primeira tela quando você abre o lainbit."
+  "week" -> Just "Os últimos 7 dias no topo do Diário."
+  "today" -> Just "O próximo assunto para estudar."
+  "streak" -> Just "Quantos dias seguidos você estudou."
+  "art" -> Just "O ursinho da capa."
+  _ -> Nothing
+
+type Preset = { name :: String, hint :: String, values :: Array (Tuple String String) }
+
+presets :: Array Preset
+presets =
+  [ { name: "Leitura fácil", hint: "Lexend, letra grande, mais espaço", values: [ Tuple "titles" "lexend", Tuple "body" "lexend", Tuple "size" "grande", Tuple "spacing" "solto" ] }
+  , { name: "Foco total", hint: "Página estreita, sem distrações", values: [ Tuple "width" "estreita", Tuple "week" "nao", Tuple "today" "nao", Tuple "streak" "nao", Tuple "art" "nao" ] }
+  , { name: "Madrugada", hint: "Fundo preto, cansa menos no escuro", values: [ Tuple "theme" "preto", Tuple "accent" "azul" ] }
+  , { name: "Papel", hint: "Claro e quentinho, como caderno", values: [ Tuple "theme" "papel", Tuple "titles" "nunito", Tuple "body" "figtree" ] }
+  ]
+
+presetRow :: Settings -> (Settings -> Effect Unit) -> JSX
+presetRow settings change = R.div
+  { className: "presets"
+  , children:
+      [ R.h3_ [ R.text "Modos prontos" ]
+      , R.div
+          { className: "preset-list"
+          , children: map preset presets
+          }
+      ]
+  }
+  where
+  isOn p = Array.all (\(Tuple key chosen) -> Object.lookup key settings == Just chosen) p.values
+  preset p = R.button
+    { key: p.name
+    , type: "button"
+    , className: if isOn p then "preset is-active" else "preset"
+    , _aria: Object.singleton "pressed" (if isOn p then "true" else "false")
+    , onClick: handler_ (change (if isOn p then Array.foldr (\(Tuple key _) -> Object.delete key) settings p.values else Array.foldr (\(Tuple key chosen) -> Object.insert key chosen) settings p.values))
+    , children: [ R.strong_ [ R.text p.name ], R.small_ [ R.text p.hint ] ]
+    }
+
+preview :: JSX
+preview = R.div
+  { className: "customize-preview"
+  , _aria: Object.singleton "hidden" "true"
+  , children:
+      [ R.strong { className: "preview-title", children: [ R.text "Leis de Mendel" ] }
+      , R.p_ [ R.text "Cada característica vem de ", R.mark_ [ R.text "dois fatores" ], R.text ", um do pai e outro da mãe." ]
+      , R.ul_ [ R.li_ [ R.text "F1: 100% Aa" ], R.li_ [ R.text "F2: 3 dominantes para 1 recessivo" ] ]
+      , R.span { className: "preview-card", children: [ Icon.card, R.text "Cartão · hoje" ] }
+      ]
+  }
 
 miniature :: String -> JSX
 miniature theme = R.span

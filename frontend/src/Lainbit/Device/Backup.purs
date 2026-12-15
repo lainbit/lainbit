@@ -41,12 +41,14 @@ backup = do
   progress <- readProgress
   exam <- readJson examKey
   lessons <- readJson lessonsKey
+  answers <- readJson answersKey
   pure $ stringify $ record
     [ Tuple "format" (encodeJson format)
     , Tuple "pages" (encodeJson pages)
     , Tuple "progress" (Progress.toJson progress)
     , Tuple "exam" (fromMaybe jsonNull exam)
     , Tuple "lessons" (fromMaybe (Json.fromObject Object.empty) lessons)
+    , Tuple "answers" (fromMaybe (Json.fromObject Object.empty) answers)
     ]
 
 bringBack :: String -> Effect Unit
@@ -58,6 +60,7 @@ bringBack file = case copyFrom file of
     for_ (value "progress" rest >>= Progress.fromCopy) (reviseProgress [ "topics", "activity" ] <<< Progress.merge)
     for_ (value "exam" rest >>= examFrom) joinExam
     for_ (value "lessons" rest >>= toObject) joinLessons
+    for_ (value "answers" rest >>= toObject) joinAnswers
 
 copyFrom :: String -> Maybe Copy
 copyFrom file = do
@@ -176,6 +179,22 @@ joinLessons copy = do
       , Tuple "seconds" (encodeJson (if reached == 0.0 then toNumber seconds else reached))
       ]
 
+joinAnswers :: Object Json -> Effect Unit
+joinAnswers copy = do
+  saved <- readJson answersKey
+  let own = fromMaybe Object.empty (saved >>= toObject)
+  writeJson answersKey (Json.fromObject (Object.unionWith joined own (Object.filter isAnswer copy)))
+  where
+  isAnswer json = isJust (toObject json >>= text "chosen")
+  joined mine theirs = fromMaybe mine do
+    own <- toObject mine
+    other <- toObject theirs
+    let
+      newer = if fromMaybe "" (text "day" other) > fromMaybe "" (text "day" own) then other else own
+      carded = isCarded own || isCarded other
+    pure (Json.fromObject (Object.insert "carded" (encodeJson carded) newer))
+  isCarded answer = (Object.lookup "carded" answer >>= toBoolean) == Just true
+
 format :: String
 format = "lainbit-1"
 
@@ -184,3 +203,6 @@ examKey = "lainbit.exam"
 
 lessonsKey :: String
 lessonsKey = "lainbit.lessons"
+
+answersKey :: String
+answersKey = "lainbit.answers"
