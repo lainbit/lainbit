@@ -336,7 +336,7 @@
   }
 }
 
-[data-bullets="nenhum"] .has-children .bullet {
+[data-bullets="nenhum"] .handle.has-children .bullet {
   width: 0;
   height: 0;
   border: 5px solid transparent;
