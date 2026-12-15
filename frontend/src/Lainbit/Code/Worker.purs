@@ -12,6 +12,11 @@ module Lainbit.Code.Worker
   , loadScript
   , importModule
   , rowLimit
+  , now
+  , Download
+  , report
+  , counted
+  , stored
   ) where
 
 import Prelude
@@ -25,10 +30,13 @@ import Effect.Aff (Aff)
 import Effect.Class (liftEffect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (EffectFn1, mkEffectFn1, runEffectFn1)
+import Effect.Uncurried (EffectFn1, mkEffectFn1, mkEffectFn2, runEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Control.Promise (Promise, toAffE)
-import Lainbit.Browser (Thing, construct, call, get, page, run, set, the, thing)
+import Control.Monad.Error.Class (throwError)
+import Data.Nullable (Nullable, toMaybe)
+import Effect.Exception (error)
+import Lainbit.Browser (Thing, construct, call, get, make, page, run, set, the, thing)
 
 type Item =
   { kind :: String
@@ -115,3 +123,45 @@ importModule url = do
 
 loadScript :: String -> Effect Unit
 loadScript url = run "importScripts" [ thing url ] page
+
+type Download = { done :: Ref Number, total :: Number, started :: Number, said :: Ref Number }
+
+report :: Download -> Boolean -> Effect Unit
+report download force = do
+  moment <- now
+  said <- Ref.read download.said
+  when (force || moment - said > 150.0) do
+    Ref.write moment download.said
+    done <- Ref.read download.done
+    let
+      elapsed = (moment - download.started) / 1000.0
+      left = if done > 0.0 && elapsed > 0.8 then (download.total - done) / (done / elapsed) else -1.0
+    post { "type": "progress", done, total: download.total, left, stage: "download" }
+
+counted :: Download -> Thing -> Effect Thing
+counted download body = do
+  counter <- make "TransformStream"
+    [ thing
+        { transform: mkEffectFn2 \chunk controller -> do
+            size <- get "byteLength" chunk
+            Ref.modify_ (_ + size) download.done
+            report download false
+            run "enqueue" [ chunk ] controller
+        }
+    ]
+  call "pipeThrough" [ counter ] body
+
+stored :: Thing -> Download -> String -> Aff Thing
+stored store download url = do
+  kept <- toAffE (call "match" [ thing url ] store)
+  case toMaybe (the kept :: Nullable Thing) of
+    Just response -> toAffE (call "arrayBuffer" [] response)
+    Nothing -> do
+      response <- toAffE (call "fetch" [ thing url ] page)
+      ok <- liftEffect (get "ok" response)
+      unless ok (throwError (error url))
+      bytes <- toAffE do
+        body <- get "body" response >>= counted download
+        make "Response" [ body ] >>= call "arrayBuffer" []
+      _ <- toAffE (make "Response" [ bytes ] >>= \copy -> call "put" [ thing url, copy ] store :: Effect (Promise Thing))
+      pure bytes

@@ -4,8 +4,8 @@ import Prelude
 
 import Data.Array as Array
 import Data.Either (Either(..))
-import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), fromMaybe)
+import Data.Foldable (for_, sum)
+import Data.Maybe (Maybe(..), fromMaybe, isNothing)
 import Data.Nullable (Nullable, toMaybe, toNullable)
 import Data.String (Pattern(..), joinWith, split, stripPrefix, trim)
 import Data.String as String
@@ -14,13 +14,20 @@ import Data.String.Regex (Regex, replace, test)
 import Data.String.Regex.Flags (global, noFlags)
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
-import Effect.Exception (try)
+import Effect.Aff (Aff, attempt, launchAff_)
+import Effect.Class (liftEffect)
+import Effect.Exception (error, try)
+import Control.Monad.Error.Class (throwError)
+import Control.Parallel (parTraverse)
+import Control.Promise (toAffE)
+import Data.Traversable (for)
+import Data.Tuple (Tuple(..))
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, get, make, page, set, thing)
-import Lainbit.Code.Worker (begin, blank, emit, finish, listen, loadScript, post)
+import Lainbit.Browser (Thing, call, get, make, page, set, the, thing)
+import Lainbit.Code.Worker (Message, begin, blank, emit, finish, listen, loadScript, now, post, report, stored)
 
 base :: String
 base = "https://cdn.jsdelivr.net/gh/augustss/MicroHs@0.18.0.1/web-mhs/"
@@ -199,9 +206,43 @@ unlessOver effect = do
   current <- Ref.read reading
   unless current.over effect
 
+pieces :: Array { url :: String, size :: Number }
+pieces =
+  [ { url: base <> "mhs-embed.js", size: 112203.0 }
+  , { url: base <> "mhs-embed.wasm", size: 1864641.0 }
+  ]
+
+engine :: Aff { script :: String, assembly :: String }
+engine = do
+  store <- toAffE (get "caches" page >>= call "open" [ thing "lainbit-haskell-1" ])
+  missing <- parTraverse (\piece -> toAffE (call "match" [ thing piece.url ] store) <#> \kept -> if isNothing (toMaybe (the kept :: Nullable Thing)) then piece.size else 0.0) pieces
+  download <- liftEffect do
+    done <- Ref.new 0.0
+    said <- Ref.new 0.0
+    started <- now
+    pure { done, said, started, total: sum missing }
+  liftEffect do
+    post { "type": "loading" }
+    when (download.total > 0.0) (report download true)
+  found <- parTraverse (stored store download <<< _.url) pieces
+  when (download.total > 0.0) do
+    liftEffect (post { "type": "progress", done: download.total, total: download.total, left: 0.0, stage: "prepare" })
+  urls <- liftEffect $ for (Array.zip found [ "text/javascript", "application/wasm" ]) \(Tuple bytes kind) -> do
+    blob <- make "Blob" [ thing [ bytes ], thing { "type": kind } ]
+    get "URL" page >>= call "createObjectURL" [ blob ]
+  case urls of
+    [ code, assembly ] -> pure { script: code, assembly }
+    _ -> throwError (error "haskell")
+
 main :: Effect Unit
-main = listen \message -> do
-  post { "type": "loading" }
+main = listen \message -> launchAff_ do
+  ready <- attempt engine
+  case ready of
+    Left _ -> liftEffect (post { "type": "broken" })
+    Right files -> liftEffect (start message files)
+
+start :: Message -> { script :: String, assembly :: String } -> Effect Unit
+start message files = do
   let built = script message.cells
   Ref.write built.lines chunkLines
   input <- make "TextEncoder" [] >>= call "encode" [ thing built.text ]
@@ -215,18 +256,18 @@ main = listen \message -> do
       else Just <$> get (show (position - 1)) input <#> toNullable
     stdout = mkEffectFn1 \(code :: Nullable Int) -> for_ (toMaybe code) (hear total)
     setup = mkEffectFn1 \(_ :: Thing) -> do
-      files <- get "Module" page >>= get "FS"
-      _ <- call "init" [ thing stdin, thing stdout, thing stdout ] files :: Effect Thing
+      system <- get "Module" page >>= get "FS"
+      _ <- call "init" [ thing stdin, thing stdout, thing stdout ] system :: Effect Thing
       pure unit
   set "Module"
     { arguments: [ "--stdin" ]
-    , locateFile: mkEffectFn1 \file -> pure (base <> file) :: Effect String
+    , locateFile: mkEffectFn1 \file -> pure (if String.contains (Pattern ".wasm") file then files.assembly else base <> file) :: Effect String
     , preRun: [ setup ]
     , printErr: mkEffectFn1 \text -> emit blank { kind = "err", text = text <> "\n" }
     , onAbort: mkEffectFn1 \(_ :: Thing) -> post { "type": "broken" }
     }
     page
-  loaded <- try (loadScript (base <> "mhs-embed.js"))
+  loaded <- try (loadScript files.script)
   case loaded of
     Left _ -> post { "type": "broken" }
     Right _ -> pure unit

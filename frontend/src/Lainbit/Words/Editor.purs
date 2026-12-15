@@ -220,7 +220,7 @@ pt =
       , stop: "Parar"
       , clear: "Limpar saída"
       , queued: "Esperando os blocos de cima…"
-      , loading: \engine -> "Baixando o " <> engine <> ", só na primeira vez…"
+      , loading: \engine -> "Ligando o " <> engine <> "…"
       , running: "Rodando…"
       , quiet: "Rodou sem erros"
       , quietHint: \language -> case language of
@@ -361,7 +361,7 @@ en =
       , stop: "Stop"
       , clear: "Clear output"
       , queued: "Waiting for the blocks above…"
-      , loading: \engine -> "Downloading " <> engine <> ", only the first time…"
+      , loading: \engine -> "Starting " <> engine <> "…"
       , running: "Running…"
       , quiet: "Ran without errors"
       , quietHint: \language -> case language of

@@ -3,14 +3,13 @@ module Lainbit.Code.Worker.Rust (main) where
 import Prelude
 
 import Control.Parallel (parTraverse)
-import Control.Promise (Promise, toAffE)
+import Control.Promise (toAffE)
 import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
 import Data.Either (Either(..))
-import Data.Foldable (for_)
+import Data.Foldable (for_, sum)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
-import Data.Foldable (sum)
 import Data.Nullable (Nullable, toMaybe)
 import Data.String (Pattern(..), joinWith, split, trim)
 import Data.String as String
@@ -25,10 +24,10 @@ import Effect.Exception (error, try)
 import Control.Monad.Error.Class (throwError)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (mkEffectFn1, mkEffectFn2)
+import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, construct, get, make, page, run, the, thing)
-import Lainbit.Code.Worker (begin, blank, emit, finish, importModule, listen, post)
+import Lainbit.Browser (Thing, call, construct, get, make, page, the, thing)
+import Lainbit.Code.Worker (Download, begin, blank, emit, finish, importModule, listen, now, post, report, stored)
 
 base :: String
 base = "https://raw.githubusercontent.com/LyonSyonII/rubri/00de75bcec3d8cf5156aef2382c738cbfe069986/example/public/wasm-rustc/"
@@ -97,54 +96,9 @@ type Engine = { shim :: Thing, miri :: Thing, libraries :: Array Thing }
 engine :: Ref (Maybe Engine)
 engine = unsafePerformEffect (Ref.new Nothing)
 
-type Download = { done :: Ref Number, total :: Number, started :: Number, said :: Ref Number }
-
-now :: Effect Number
-now = get "Date" page >>= call "now" []
-
-report :: Download -> Boolean -> Effect Unit
-report download force = do
-  moment <- now
-  said <- Ref.read download.said
-  when (force || moment - said > 150.0) do
-    Ref.write moment download.said
-    done <- Ref.read download.done
-    let
-      elapsed = (moment - download.started) / 1000.0
-      left = if done > 0.0 && elapsed > 0.8 then (download.total - done) / (done / elapsed) else -1.0
-    post { "type": "progress", done, total: download.total, left, stage: "download" }
-
-counted :: Download -> Thing -> Effect Thing
-counted download body = do
-  counter <- make "TransformStream"
-    [ thing
-        { transform: mkEffectFn2 \chunk controller -> do
-            size <- get "byteLength" chunk
-            Ref.modify_ (_ + size) download.done
-            report download false
-            run "enqueue" [ chunk ] controller
-        }
-    ]
-  call "pipeThrough" [ counter ] body
-
-gzipped :: Thing -> Download -> String -> Aff Thing
-gzipped store download url = do
-  kept <- toAffE (call "match" [ thing url ] store)
-  case toMaybe (the kept :: Nullable Thing) of
-    Just response -> toAffE (call "arrayBuffer" [] response)
-    Nothing -> do
-      response <- toAffE (call "fetch" [ thing url ] page)
-      ok <- liftEffect (get "ok" response)
-      unless ok (throwError (error url))
-      bytes <- toAffE do
-        body <- get "body" response >>= counted download
-        make "Response" [ body ] >>= call "arrayBuffer" []
-      _ <- toAffE (make "Response" [ bytes ] >>= \copy -> call "put" [ thing url, copy ] store :: Effect (Promise Thing))
-      pure bytes
-
 unzipped :: Thing -> Download -> String -> Aff Thing
 unzipped store download url = do
-  bytes <- gzipped store download url
+  bytes <- stored store download url
   plain <- toAffE do
     body <- make "Response" [ bytes ] >>= get "body"
     stream <- make "DecompressionStream" [ thing "gzip" ]
