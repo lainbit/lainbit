@@ -44,6 +44,7 @@ data Route
   | Progress
   | Review
   | Page String
+  | Shared String
   | Exam Corner
 
 derive instance Eq Route
@@ -104,6 +105,7 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "revisao" ] -> Review
   [ "#", "progresso" ] -> Progress
   [ "#", "pagina", name ] | name /= "" -> Page (decodeSegment name)
+  [ "#", "compartilhada", code ] | code /= "" -> Shared code
   [ "#", "vestibular" ] -> Exam Today
   [ "#", "vestibular", "semana" ] -> Exam Week
   [ "#", "vestibular", "materias" ] -> Exam Subjects
@@ -133,6 +135,7 @@ href = case _ of
   Review -> "#/revisao"
   Progress -> "#/progresso"
   Page name -> "#/pagina/" <> encodeSegment name
+  Shared code -> "#/compartilhada/" <> code
   Exam corner -> "#/vestibular" <> case corner of
     Today -> ""
     Week -> "/semana"
