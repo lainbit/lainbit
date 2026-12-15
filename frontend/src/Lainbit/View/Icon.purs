@@ -37,6 +37,7 @@ module Lainbit.View.Icon
   , card
   , formula
   , link
+  , unlink
   , outdent
   , indent
   , undo
@@ -98,6 +99,9 @@ card = icon [ "M6 8.500h7.500a2 2 0 012 2V18a2 2 0 01-2 2H6a2 2 0 01-2-2v-7.500a
 
 formula :: JSX
 formula = icon [ "M17 5H7l6 7-6 7h10" ]
+
+unlink :: JSX
+unlink = icon [ "M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1", "M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1", "M4 4l16 16" ]
 
 link :: JSX
 link = icon [ "M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1", "M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1" ]

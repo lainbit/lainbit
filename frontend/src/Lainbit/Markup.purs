@@ -1,6 +1,8 @@
 module Lainbit.Markup
   ( render
-  , renderTagged
+  , renderWith
+  , Look
+  , plainLook
   , live
   , renderOutline
   , moment
@@ -75,23 +77,31 @@ liveClass = case _ of
   Page -> "live-link"
   Code -> "live-code"
 
+type Look = { tag :: JSX, link :: String -> Array JSX -> JSX }
+
+plainLook :: Look
+plainLook =
+  { tag: R.span { className: "card-tag", title: "Vira cartão em Revisar", _data: Object.singleton "label" "Cartão", children: [ Icon.card ] }
+  , link: \url children -> R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children }
+  }
+
 render :: String -> Array JSX
-render = renderTagged (R.span { className: "card-tag", title: "Vira cartão em Revisar", _data: Object.singleton "label" "Cartão", children: [ Icon.card ] })
+render = renderWith plainLook
 
-renderTagged :: JSX -> String -> Array JSX
-renderTagged tag = Rich.parse >=> renderNode tag
+renderWith :: Look -> String -> Array JSX
+renderWith look = Rich.parse >=> renderNode look
 
-renderNode :: JSX -> Node -> Array JSX
-renderNode tag = case _ of
-  Rich.Plain { text } -> renderPlain tag text
+renderNode :: Look -> Node -> Array JSX
+renderNode look = case _ of
+  Rich.Plain { text } -> renderPlain look text
   Rich.Solid { solid: Rich.Fence, inner } -> [ R.pre_ [ R.code_ [ R.text (dropLanguage inner) ] ] ]
   Rich.Solid { solid: Rich.Math, inner } -> [ R.span { dangerouslySetInnerHTML: { __html: mathHtml false inner } } ]
   Rich.Solid { solid: Rich.MathBlock, inner } ->
     [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } } ]
-  Rich.Marked { mark, inside } -> renderMark tag mark inside
+  Rich.Marked { mark, inside } -> renderMark look mark inside
 
-renderMark :: JSX -> Mark -> Array Node -> Array JSX
-renderMark tag mark inside = case mark of
+renderMark :: Look -> Mark -> Array Node -> Array JSX
+renderMark look mark inside = case mark of
   Bold -> [ R.strong_ children ]
   Italic -> [ R.em_ children ]
   Strike -> [ R.s_ children ]
@@ -102,10 +112,10 @@ renderMark tag mark inside = case mark of
     | otherwise -> [ R.mark { className: "blank", children } ]
   Web url
     | Just found <- Moment.read ("[" <> text <> "](" <> url <> ")") -> [ moment found ]
-    | otherwise -> [ R.a { href: url, target: "_blank", rel: "noreferrer", title: url, onClick: keepClick, children } ]
+    | otherwise -> [ look.link url children ]
   Page -> [ pageLink (trim text) ]
   where
-  children = inside >>= renderNode tag
+  children = inside >>= renderNode look
   text = intercalate "" (map wordsOf inside)
   wordsOf = case _ of
     Rich.Plain node -> node.text
@@ -131,11 +141,11 @@ moment { label, video, seconds, prefix } = R.a
   , children: [ Icon.play, R.text label ]
   }
 
-renderPlain :: JSX -> String -> Array JSX
-renderPlain tag text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
+renderPlain :: Look -> String -> Array JSX
+renderPlain look text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (split (Pattern " ") text))
   where
   word w
-    | w == "#card" = tag
+    | w == "#card" = look.tag
     | isUrl w = R.a { href: w, target: "_blank", rel: "noreferrer", onClick: keepClick, children: [ R.text w ] }
     | otherwise = R.text w
 
