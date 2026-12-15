@@ -33,77 +33,65 @@
   color: var(--code-type);
 }
 
-.card-tag, button.card-tag {
-  border: 0;
-  font-family: inherit;
-  cursor: pointer;
-  transition: background 120ms, color 120ms;
-
-  &:hover {
-    --tag: color-mix(in srgb, var(--accent) 26%, transparent);
-  }
-}
-
-.card-tag.is-due {
-  --fresh: #84dfb8;
-
-  --tag: color-mix(in srgb, var(--fresh) 18%, transparent);
-
-  color: color-mix(in srgb, var(--fresh) 85%, var(--text));
-
-  &:hover {
-    --tag: color-mix(in srgb, var(--fresh) 28%, transparent);
-  }
-}
-
-.card-tag.is-empty {
-  --tag: transparent;
-
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--muted) 55%, transparent);
-  color: var(--muted);
-  font-weight: 500;
-
-  &:hover {
-    --tag: color-mix(in srgb, var(--text) 7%, transparent);
-
-    color: var(--text);
-  }
-}
-
-.live-tag {
-  --tag: color-mix(in srgb, var(--accent) 16%, transparent);
-
-  border-radius: 6px;
-  background: var(--tag);
-  color: color-mix(in srgb, var(--accent) 80%, var(--text));
-}
-
 .card-tag {
   display: inline-flex;
   gap: 4px;
   align-items: center;
-  height: 1.5em;
-  margin-left: 2px;
-  padding: 0 7px 0 5px;
-  font-size: 0.78em;
-  font-weight: 600;
+  height: 1.55em;
+  margin-left: 4px;
+  padding: 0 6px 0 4px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: color-mix(in srgb, var(--muted) 80%, transparent);
+  font-family: inherit;
+  font-size: 0.8em;
+  font-weight: 500;
   line-height: 1;
   vertical-align: -0.17em;
+  cursor: pointer;
   user-select: none;
+  transition: background 120ms, color 120ms;
 
   &::after {
     content: attr(data-label);
   }
 
   & .icon {
-    width: 1.2em;
-    height: 1.2em;
-    stroke-width: 1.8;
+    width: 1.15em;
+    height: 1.15em;
+  }
+
+  &:hover {
+    background: color-mix(in srgb, var(--text) 8%, transparent);
+    color: var(--text);
   }
 }
 
+.card-tag.is-due::before {
+  order: 2;
+  width: 6px;
+  height: 6px;
+  margin-left: 1px;
+  border-radius: 50%;
+  background: #84dfb8;
+  content: "";
+}
+
+.card-tag.is-due::after {
+  order: 3;
+}
+
+.card-tag.is-empty {
+  color: color-mix(in srgb, var(--muted) 60%, transparent);
+  font-style: italic;
+}
+
 .live-tag {
-  box-shadow: 0 0 0 2px var(--tag);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--muted) 16%, transparent);
+  color: var(--muted);
 }
 
 .math-block {
