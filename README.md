@@ -18,9 +18,7 @@ There are 8 semesters. The first one starts with Python and some math, the
 fourth gets to algorithms, C and databases, and the last ones cover compilers,
 operating systems, machine learning and distributed systems. Each of the 43
 disciplines (33 required, 10 electives) follows a single course from the first
-lecture to the last. Most were recorded at Brazilian public universities like
-UNIVESP, UFABC, UFSCar and UFU. That adds up to around 1,070 lectures, roughly
-350 hours.
+lecture to the last.
 
 You watch inside the app and write notes next to the video, stamped with the
 minute you were at. Each module has a few goals to tick off, and anything worth
