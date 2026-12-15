@@ -121,6 +121,7 @@ mkNotes = do
     pressed <- useRef (Nothing :: Maybe Int)
     lastTyped <- useRef 0.0
     resting <- useRef (Nothing :: Maybe Caret)
+    lastSwap <- useRef (Nothing :: Maybe { id :: Int, without :: String, literal :: { text :: String, caret :: Int } })
     styles <- useRef ([] :: Array Mark)
     linkRequests /\ setLinkRequests <- useState 0
 
@@ -473,21 +474,27 @@ mkNotes = do
 
       edited row { value, caret: at } = do
         rested <- readRef resting
+        swapped <- readRef lastSwap
         pendingStyles <- readRef styles
         let
           before = Format.prefix (Format.kindOf row.text)
-          result = Rich.retype
+          retyped = Rich.retype
             { source: Format.body row.text
             , value
             , caret: at
             , resting: rested >>= \spot -> if spot.id == row.id then Just spot.offset else Nothing
             , styles: pendingStyles
             }
+          isTyping = String.length value == String.length (Rich.shown (Format.body row.text)) + 1
+          swap = if isTyping then Format.typography retyped else Nothing
+          restored = swapped >>= \last -> if last.id == row.id && retyped.text == last.without then Just last.literal else Nothing
+          result = fromMaybe (maybe retyped (\found -> { text: found.text, caret: found.caret }) swap) restored
           typed = before <> result.text
           text = Format.autoformat typed
           offset = length before + result.caret + length text - length typed
           new = Outline.setText row.id text doc
         typeIn row.id new
+        writeRef lastSwap (swap <#> \found -> { id: row.id, without: found.without, literal: retyped })
         writeRef styles []
         writeRef resting (Just { id: row.id, offset: offset - prefixLength text })
         if prefixLength text == length before && Rich.shown (Format.body text) == value then

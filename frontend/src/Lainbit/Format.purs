@@ -21,11 +21,13 @@ module Lainbit.Format
   , body
   , continuing
   , autoformat
+  , typography
   ) where
 
 import Prelude
 
 import Control.Alt ((<|>))
+import Control.Alternative (guard)
 import Data.Array as Array
 import Data.Foldable (lookup)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
@@ -146,6 +148,33 @@ autoformat text = fromMaybe text (Array.findMap translate marks)
     , { from: "\" ", to: "> " }
     , { from: ">> ", to: "+ " }
     , { from: "! ", to: "> [!note] " }
+    ]
+
+typography :: { text :: String, caret :: Int } -> Maybe { text :: String, caret :: Int, without :: String }
+typography { text, caret } = Array.findMap swap symbols
+  where
+  head = String.take caret text
+  isPlain = even (count "`" head) && even (count "$" head)
+  even n = n `mod` 2 == 0
+  count mark = Array.length <<< Array.filter (_ == mark) <<< map String.singleton <<< String.toCharArray
+
+  swap (Tuple from to) = do
+    kept <- stripSuffix (Pattern from) head
+    guard (isPlain && not (endsWithAny kept))
+    pure { text: kept <> to <> drop caret text, caret: length kept + length to, without: kept <> drop caret text }
+
+  endsWithAny kept = String.takeRight 1 kept == "-" || String.takeRight 1 kept == "<"
+
+  symbols =
+    [ Tuple "←>" "↔"
+    , Tuple "≤>" "⇔"
+    , Tuple "->" "→"
+    , Tuple "<-" "←"
+    , Tuple "=>" "⇒"
+    , Tuple ">=" "≥"
+    , Tuple "<=" "≤"
+    , Tuple "!=" "≠"
+    , Tuple "+-" "±"
     ]
 
 tagged :: String -> String
