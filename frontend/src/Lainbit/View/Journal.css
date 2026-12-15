@@ -518,8 +518,8 @@
   & h2 {
     position: absolute;
     top: 62px;
-    left: -112px;
-    width: 84px;
+    left: -184px;
+    width: 100px;
 
     @container (max-width: 1000px) {
       position: static;
