@@ -35,10 +35,11 @@ type Props =
   , classroom :: Classroom
   , returning :: Topic -> JSX
   , notes :: JSX
+  , questions :: Int
   }
 
 topicPage :: Props -> Topic -> JSX
-topicPage { plan, update, teachers, classroom, returning, notes } topic = R.article
+topicPage { plan, update, teachers, classroom, returning, notes, questions } topic = R.article
   { className: "topic " <> look.tone
   , children:
       [ R.header
@@ -58,6 +59,7 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
           , children:
               [ partList { update, favourite, classroom } topic
               , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text "Suas notas" ], notes ] }
+              , practice
               , R.section
                   { className: "panel"
                   , children:
@@ -76,6 +78,18 @@ topicPage { plan, update, teachers, classroom, returning, notes } topic = R.arti
   course = maybe Computing _.course (Array.find (\t -> t.track == topic.track) plan.tracks)
   learn = Stage.shower *> mark (Just "Done")
   mark value = update topic.slug { mark: value, doneGoals: goalsDone topic }
+
+  practice
+    | questions == 0 || course /= Enem = empty
+    | otherwise = R.section_
+        [ R.h2_ [ R.text "Questões deste tópico" ]
+        , R.p_
+            [ R.a
+                { href: href (Exam (Questions topic.slug))
+                , children: [ R.text (if questions == 1 then "Responder 1 questão do Enem" else "Responder " <> show questions <> " questões do Enem") ]
+                }
+            ]
+        ]
 
   reading
     | Array.null topic.resources = []
