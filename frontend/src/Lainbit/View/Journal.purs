@@ -11,6 +11,7 @@ import Lainbit.Dom (journalDay, lastDays, pageTitle, weekday)
 import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (Course, Stats, Status(..), Topic)
+import Lainbit.View.Icon as Icon
 import Lainbit.View.Page (Workspace)
 import Lainbit.View.Topic (courseTopics)
 import React.Basic (JSX, empty, keyed)
@@ -84,7 +85,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace } -> Rea
                     { className: "today"
                     , children:
                         [ R.nav { className: "week", children: map weekDay (lastDays 7 today) }
-                        , if due > 0 then maybe empty (link <<< study) next else empty
+                        , if due > 0 then maybe empty nextStep next else empty
                         ]
                     }
                 , day true today
@@ -111,6 +112,25 @@ study topic = { target: Topic topic.slug, label: (if topic.status == Learning th
 
 link :: Action -> JSX
 link { target, label } = R.a { href: href target, children: [ R.text label ] }
+
+nextStep :: Topic -> JSX
+nextStep topic = R.a
+  { className: "next-step " <> look.tone
+  , href: href (Topic topic.slug)
+  , children:
+      [ R.span { className: "next-step-art", children: [ look.art ] }
+      , R.span
+          { className: "next-step-text"
+          , children:
+              [ R.small_ [ R.text (if topic.status == Learning then "Continue de onde parou" else "Próximo assunto") ]
+              , R.strong_ [ R.text topic.title ]
+              ]
+          }
+      , Icon.arrow
+      ]
+  }
+  where
+  look = Look.track topic.track
 
 invite :: Action -> JSX
 invite action = R.div { className: "speech", children: [ link action ] }
