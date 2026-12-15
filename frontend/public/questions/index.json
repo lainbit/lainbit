@@ -801,5 +801,900 @@
    "geometria-analitica": 1,
    "contagem-probabilidade": 2
   }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2027,
+  "area": "languages",
+  "file": "fuvest/2027/languages.json",
+  "count": 23,
+  "topics": {
+   "variacao-linguistica": 2,
+   "literatura-brasileira": 9,
+   "artes-vanguardas": 2,
+   "funcoes-figuras": 2,
+   "lingua-estrangeira": 6,
+   "praticas-corporais": 2
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2027,
+  "area": "humanities",
+  "file": "fuvest/2027/humanities.json",
+  "count": 16,
+  "topics": {
+   "brasil-republica": 1,
+   "brasil-imperio": 2,
+   "trabalho-desigualdade": 1,
+   "brasil-colonia": 1,
+   "revolucoes": 1,
+   "globalizacao": 2,
+   "africa-indigenas": 1,
+   "antiguidade-media": 1,
+   "cartografia-clima": 1,
+   "clima-vegetacao": 2,
+   "mundo-contemporaneo": 1,
+   "urbanizacao": 1,
+   "relevo-solo": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2027,
+  "area": "sciences",
+  "file": "fuvest/2027/sciences.json",
+  "count": 24,
+  "topics": {
+   "misturas": 1,
+   "ecologia": 1,
+   "atomos-ligacoes": 5,
+   "energia-trabalho": 2,
+   "estequiometria": 1,
+   "termoquimica": 2,
+   "impactos-ambientais": 1,
+   "celulas": 2,
+   "doencas": 1,
+   "optica": 1,
+   "evolucao": 2,
+   "dna-biotecnologia": 1,
+   "genetica": 1,
+   "corpo-saude": 2,
+   "leis-newton": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2027,
+  "area": "math",
+  "file": "fuvest/2027/math.json",
+  "count": 5,
+  "topics": {
+   "razao-porcentagem": 1,
+   "sequencias": 1,
+   "matrizes-sistemas": 1,
+   "contagem-probabilidade": 2
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2026,
+  "area": "languages",
+  "file": "fuvest/2026/languages.json",
+  "count": 24,
+  "topics": {
+   "interpretacao-textos": 1,
+   "funcoes-figuras": 1,
+   "variacao-linguistica": 1,
+   "literatura-brasileira": 7,
+   "artes-vanguardas": 5,
+   "generos-textuais": 1,
+   "lingua-estrangeira": 8
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2026,
+  "area": "humanities",
+  "file": "fuvest/2026/humanities.json",
+  "count": 22,
+  "topics": {
+   "trabalho-desigualdade": 4,
+   "populacao": 1,
+   "africa-indigenas": 1,
+   "brasil-colonia": 1,
+   "relevo-solo": 1,
+   "agua-energia": 1,
+   "urbanizacao": 1,
+   "brasil-republica": 1,
+   "sociologia-classica": 1,
+   "cidadania-direitos": 1,
+   "filosofia-moderna": 2,
+   "antiguidade-media": 3,
+   "globalizacao": 3,
+   "brasil-imperio": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2026,
+  "area": "sciences",
+  "file": "fuvest/2026/sciences.json",
+  "count": 25,
+  "topics": {
+   "impactos-ambientais": 4,
+   "acidos-bases": 1,
+   "cinetica-equilibrio": 1,
+   "evolucao": 1,
+   "dna-biotecnologia": 1,
+   "fisica-moderna": 1,
+   "termoquimica": 1,
+   "seres-vivos": 2,
+   "doencas": 1,
+   "atomos-ligacoes": 2,
+   "corpo-saude": 1,
+   "mecanica": 2,
+   "equilibrio-corpos": 1,
+   "ondas-optica": 1,
+   "celulas": 1,
+   "quimica-ambiental": 1,
+   "solucoes-equilibrio": 1,
+   "plantas": 1,
+   "ecologia": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2026,
+  "area": "math",
+  "file": "fuvest/2026/math.json",
+  "count": 3,
+  "topics": {
+   "geometria-espacial": 2,
+   "funcoes-graficos": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2025,
+  "area": "languages",
+  "file": "fuvest/2025/languages.json",
+  "count": 20,
+  "topics": {
+   "gramatica": 3,
+   "interpretacao-textos": 3,
+   "lingua-estrangeira": 5,
+   "literatura-brasileira": 6,
+   "funcoes-figuras": 1,
+   "praticas-corporais": 1,
+   "artes-vanguardas": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2025,
+  "area": "humanities",
+  "file": "fuvest/2025/humanities.json",
+  "count": 26,
+  "topics": {
+   "africa-indigenas": 3,
+   "brasil-colonia": 3,
+   "filosofia-moderna": 1,
+   "filosofia-antiga": 2,
+   "antiguidade-media": 2,
+   "sociologia-cultura-trabalho": 1,
+   "globalizacao": 4,
+   "brasil-imperio": 1,
+   "cartografia-clima": 1,
+   "mundo-contemporaneo": 1,
+   "campo-ambiente": 1,
+   "clima-vegetacao": 2,
+   "urbanizacao": 2,
+   "sociologia-classica": 1,
+   "era-vargas": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2025,
+  "area": "sciences",
+  "file": "fuvest/2025/sciences.json",
+  "count": 25,
+  "topics": {
+   "impactos-ambientais": 1,
+   "atomos-ligacoes": 3,
+   "magnetismo": 1,
+   "misturas": 1,
+   "evolucao": 3,
+   "ondas-optica": 1,
+   "mecanica": 2,
+   "corpo-saude": 1,
+   "plantas": 1,
+   "doencas": 2,
+   "seres-vivos": 1,
+   "termoquimica": 1,
+   "solucoes-equilibrio": 1,
+   "energia-trabalho": 1,
+   "quimica-ambiental": 2,
+   "estequiometria": 1,
+   "dna-biotecnologia": 1,
+   "cinetica-equilibrio": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2025,
+  "area": "math",
+  "file": "fuvest/2025/math.json",
+  "count": 3,
+  "topics": {
+   "razao-porcentagem": 1,
+   "estatistica-probabilidade": 1,
+   "geometria-espacial": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2024,
+  "area": "languages",
+  "file": "fuvest/2024/languages.json",
+  "count": 20,
+  "topics": {
+   "funcoes-figuras": 2,
+   "interpretacao-textos": 1,
+   "lingua-estrangeira": 7,
+   "literatura-brasileira": 6,
+   "generos-textuais": 2,
+   "praticas-corporais": 1,
+   "variacao-linguistica": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2024,
+  "area": "humanities",
+  "file": "fuvest/2024/humanities.json",
+  "count": 25,
+  "topics": {
+   "brasil-colonia": 2,
+   "sociologia-cultura-trabalho": 1,
+   "mundo-contemporaneo": 4,
+   "cidadania-direitos": 1,
+   "revolucoes": 1,
+   "filosofia-antiga": 1,
+   "clima-vegetacao": 4,
+   "brasil-republica": 1,
+   "campo-ambiente": 1,
+   "globalizacao": 3,
+   "relevo-solo": 2,
+   "africa-indigenas": 2,
+   "trabalho-desigualdade": 2
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2024,
+  "area": "sciences",
+  "file": "fuvest/2024/sciences.json",
+  "count": 18,
+  "topics": {
+   "genetica": 1,
+   "dna-biotecnologia": 2,
+   "quimica-organica": 1,
+   "corpo-saude": 1,
+   "cinetica-equilibrio": 2,
+   "fisica-moderna": 1,
+   "atomos-ligacoes": 2,
+   "termoquimica": 2,
+   "estequiometria": 1,
+   "ecologia": 2,
+   "magnetismo": 1,
+   "impactos-ambientais": 1,
+   "evolucao": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2024,
+  "area": "math",
+  "file": "fuvest/2024/math.json",
+  "count": 6,
+  "topics": {
+   "geometria-espacial": 1,
+   "estatistica-probabilidade": 2,
+   "contagem-probabilidade": 1,
+   "geometria": 1,
+   "sequencias": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2023,
+  "area": "languages",
+  "file": "fuvest/2023/languages.json",
+  "count": 18,
+  "topics": {
+   "literatura-brasileira": 5,
+   "gramatica": 1,
+   "variacao-linguistica": 1,
+   "interpretacao-textos": 1,
+   "lingua-estrangeira": 7,
+   "funcoes-figuras": 3
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2023,
+  "area": "humanities",
+  "file": "fuvest/2023/humanities.json",
+  "count": 24,
+  "topics": {
+   "trabalho-desigualdade": 2,
+   "cidadania-direitos": 1,
+   "brasil-republica": 4,
+   "relevo-solo": 2,
+   "globalizacao": 3,
+   "agua-energia": 1,
+   "campo-ambiente": 1,
+   "clima-vegetacao": 1,
+   "filosofia-moderna": 1,
+   "africa-indigenas": 1,
+   "brasil-colonia": 1,
+   "revolucoes": 2,
+   "antiguidade-media": 1,
+   "mundo-contemporaneo": 1,
+   "cartografia-clima": 1,
+   "filosofia-antiga": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2023,
+  "area": "sciences",
+  "file": "fuvest/2023/sciences.json",
+  "count": 22,
+  "topics": {
+   "quimica-organica": 1,
+   "atomos-ligacoes": 2,
+   "acidos-bases": 1,
+   "evolucao": 1,
+   "quimica-ambiental": 1,
+   "dna-biotecnologia": 1,
+   "estequiometria": 1,
+   "ecologia": 5,
+   "plantas": 1,
+   "leis-newton": 2,
+   "cinetica-equilibrio": 2,
+   "eletricidade": 1,
+   "fisica-moderna": 1,
+   "corpo-saude": 1,
+   "genetica": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2023,
+  "area": "math",
+  "file": "fuvest/2023/math.json",
+  "count": 5,
+  "topics": {
+   "sequencias": 1,
+   "razao-porcentagem": 1,
+   "estatistica-probabilidade": 1,
+   "contagem-probabilidade": 1,
+   "geometria": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2022,
+  "area": "languages",
+  "file": "fuvest/2022/languages.json",
+  "count": 24,
+  "topics": {
+   "interpretacao-textos": 4,
+   "gramatica": 3,
+   "literatura-brasileira": 7,
+   "lingua-estrangeira": 7,
+   "artes-vanguardas": 3
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2022,
+  "area": "humanities",
+  "file": "fuvest/2022/humanities.json",
+  "count": 18,
+  "topics": {
+   "filosofia-moderna": 1,
+   "cartografia-clima": 2,
+   "urbanizacao": 1,
+   "clima-vegetacao": 2,
+   "trabalho-desigualdade": 2,
+   "globalizacao": 2,
+   "brasil-republica": 1,
+   "brasil-colonia": 1,
+   "brasil-imperio": 1,
+   "antiguidade-media": 1,
+   "mundo-contemporaneo": 2,
+   "filosofia-etica-politica": 1,
+   "africa-indigenas": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2022,
+  "area": "sciences",
+  "file": "fuvest/2022/sciences.json",
+  "count": 18,
+  "topics": {
+   "genetica": 2,
+   "doencas": 1,
+   "ecologia": 1,
+   "celulas": 2,
+   "impactos-ambientais": 1,
+   "corpo-saude": 1,
+   "energia-trabalho": 1,
+   "eletricidade": 1,
+   "gravitacao": 1,
+   "mecanica": 1,
+   "atomos-ligacoes": 1,
+   "fisica-moderna": 1,
+   "cinetica-equilibrio": 2,
+   "radioatividade": 1,
+   "solucoes-equilibrio": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2022,
+  "area": "math",
+  "file": "fuvest/2022/math.json",
+  "count": 9,
+  "topics": {
+   "estatistica-probabilidade": 1,
+   "contagem-probabilidade": 1,
+   "matematica-basica": 3,
+   "razao-porcentagem": 1,
+   "sequencias": 1,
+   "geometria-espacial": 1,
+   "geometria": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2020,
+  "area": "languages",
+  "file": "fuvest/2020/languages.json",
+  "count": 22,
+  "topics": {
+   "lingua-estrangeira": 7,
+   "literatura-brasileira": 8,
+   "interpretacao-textos": 3,
+   "gramatica": 4
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2020,
+  "area": "humanities",
+  "file": "fuvest/2020/humanities.json",
+  "count": 19,
+  "topics": {
+   "africa-indigenas": 2,
+   "antiguidade-media": 2,
+   "era-vargas": 1,
+   "cartografia-clima": 2,
+   "brasil-colonia": 1,
+   "ditadura-militar": 2,
+   "revolucoes": 1,
+   "mundo-contemporaneo": 1,
+   "clima-vegetacao": 3,
+   "campo-ambiente": 1,
+   "globalizacao": 1,
+   "urbanizacao": 1,
+   "relevo-solo": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2020,
+  "area": "sciences",
+  "file": "fuvest/2020/sciences.json",
+  "count": 19,
+  "topics": {
+   "atomos-ligacoes": 2,
+   "radioatividade": 1,
+   "quimica-organica": 1,
+   "misturas": 1,
+   "doencas": 2,
+   "seres-vivos": 2,
+   "celulas": 2,
+   "genetica": 1,
+   "dna-biotecnologia": 2,
+   "impactos-ambientais": 2,
+   "mecanica": 1,
+   "gravitacao": 1,
+   "optica": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2020,
+  "area": "math",
+  "file": "fuvest/2020/math.json",
+  "count": 8,
+  "topics": {
+   "contagem-probabilidade": 2,
+   "razao-porcentagem": 1,
+   "geometria-espacial": 1,
+   "funcoes-graficos": 2,
+   "matrizes-sistemas": 1,
+   "estatistica-probabilidade": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2019,
+  "area": "languages",
+  "file": "fuvest/2019/languages.json",
+  "count": 22,
+  "topics": {
+   "interpretacao-textos": 4,
+   "gramatica": 3,
+   "variacao-linguistica": 1,
+   "literatura-brasileira": 6,
+   "lingua-estrangeira": 7,
+   "artes-vanguardas": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2019,
+  "area": "humanities",
+  "file": "fuvest/2019/humanities.json",
+  "count": 18,
+  "topics": {
+   "globalizacao": 2,
+   "clima-vegetacao": 2,
+   "populacao": 1,
+   "relevo-solo": 1,
+   "campo-ambiente": 1,
+   "urbanizacao": 1,
+   "antiguidade-media": 2,
+   "mundo-contemporaneo": 2,
+   "ditadura-militar": 1,
+   "revolucoes": 3,
+   "brasil-republica": 1,
+   "brasil-imperio": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2019,
+  "area": "sciences",
+  "file": "fuvest/2019/sciences.json",
+  "count": 12,
+  "topics": {
+   "radioatividade": 1,
+   "hidrostatica": 1,
+   "mecanica": 1,
+   "optica": 1,
+   "eletricidade": 1,
+   "ecologia": 2,
+   "plantas": 1,
+   "doencas": 1,
+   "cinetica-equilibrio": 1,
+   "genetica": 1,
+   "misturas": 1
+  }
+ },
+ {
+  "exam": "fuvest",
+  "year": 2019,
+  "area": "math",
+  "file": "fuvest/2019/math.json",
+  "count": 4,
+  "topics": {
+   "razao-porcentagem": 1,
+   "matrizes-sistemas": 1,
+   "funcoes-graficos": 1,
+   "sequencias": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2027,
+  "area": "languages",
+  "file": "unicamp/2027/languages.json",
+  "count": 16,
+  "topics": {
+   "interpretacao-textos": 5,
+   "gramatica": 1,
+   "literatura-brasileira": 5,
+   "lingua-estrangeira": 5
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2027,
+  "area": "humanities",
+  "file": "unicamp/2027/humanities.json",
+  "count": 18,
+  "topics": {
+   "antiguidade-media": 1,
+   "africa-indigenas": 2,
+   "brasil-imperio": 1,
+   "mundo-contemporaneo": 1,
+   "ditadura-militar": 1,
+   "sociologia-cultura-trabalho": 2,
+   "cidadania-direitos": 1,
+   "globalizacao": 2,
+   "campo-ambiente": 1,
+   "clima-vegetacao": 1,
+   "agua-energia": 1,
+   "cartografia-clima": 1,
+   "filosofia-etica-politica": 2,
+   "filosofia-moderna": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2027,
+  "area": "sciences",
+  "file": "unicamp/2027/sciences.json",
+  "count": 15,
+  "topics": {
+   "atomos-ligacoes": 1,
+   "cinetica-equilibrio": 2,
+   "dna-biotecnologia": 1,
+   "evolucao": 1,
+   "seres-vivos": 1,
+   "ecologia": 1,
+   "doencas": 1,
+   "corpo-saude": 1,
+   "gravitacao": 2,
+   "equilibrio-corpos": 1,
+   "leis-newton": 1,
+   "eletricidade": 2
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2027,
+  "area": "math",
+  "file": "unicamp/2027/math.json",
+  "count": 4,
+  "topics": {
+   "matrizes-sistemas": 1,
+   "polinomios-complexos": 1,
+   "geometria-analitica": 1,
+   "contagem-probabilidade": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2026,
+  "area": "languages",
+  "file": "unicamp/2026/languages.json",
+  "count": 18,
+  "topics": {
+   "lingua-estrangeira": 6,
+   "variacao-linguistica": 3,
+   "gramatica": 1,
+   "generos-textuais": 2,
+   "literatura-brasileira": 6
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2026,
+  "area": "humanities",
+  "file": "unicamp/2026/humanities.json",
+  "count": 18,
+  "topics": {
+   "globalizacao": 3,
+   "clima-vegetacao": 1,
+   "agua-energia": 1,
+   "campo-ambiente": 1,
+   "urbanizacao": 1,
+   "sociologia-cultura-trabalho": 4,
+   "filosofia-etica-politica": 1,
+   "filosofia-antiga": 1,
+   "brasil-colonia": 1,
+   "antiguidade-media": 1,
+   "revolucoes": 1,
+   "era-vargas": 1,
+   "ditadura-militar": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2026,
+  "area": "sciences",
+  "file": "unicamp/2026/sciences.json",
+  "count": 18,
+  "topics": {
+   "termologia": 1,
+   "eletricidade": 2,
+   "energia-trabalho": 1,
+   "optica": 1,
+   "leis-newton": 1,
+   "doencas": 1,
+   "plantas": 1,
+   "genetica": 1,
+   "ecologia": 1,
+   "seres-vivos": 1,
+   "evolucao": 1,
+   "misturas": 1,
+   "termoquimica": 1,
+   "estequiometria": 3,
+   "solucoes-equilibrio": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2026,
+  "area": "math",
+  "file": "unicamp/2026/math.json",
+  "count": 8,
+  "topics": {
+   "estatistica-probabilidade": 1,
+   "razao-porcentagem": 1,
+   "polinomios-complexos": 1,
+   "geometria-analitica": 1,
+   "matematica-basica": 1,
+   "contagem-probabilidade": 1,
+   "matrizes-sistemas": 1,
+   "geometria": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2025,
+  "area": "languages",
+  "file": "unicamp/2025/languages.json",
+  "count": 16,
+  "topics": {
+   "lingua-estrangeira": 4,
+   "gramatica": 2,
+   "funcoes-figuras": 2,
+   "interpretacao-textos": 2,
+   "literatura-brasileira": 6
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2025,
+  "area": "humanities",
+  "file": "unicamp/2025/humanities.json",
+  "count": 19,
+  "topics": {
+   "cartografia-clima": 1,
+   "globalizacao": 2,
+   "campo-ambiente": 1,
+   "relevo-solo": 1,
+   "clima-vegetacao": 1,
+   "urbanizacao": 1,
+   "filosofia-antiga": 1,
+   "filosofia-etica-politica": 2,
+   "antiguidade-media": 1,
+   "africa-indigenas": 3,
+   "brasil-colonia": 1,
+   "revolucoes": 1,
+   "sociologia-cultura-trabalho": 2,
+   "cidadania-direitos": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2025,
+  "area": "sciences",
+  "file": "unicamp/2025/sciences.json",
+  "count": 14,
+  "topics": {
+   "mecanica": 1,
+   "optica": 1,
+   "eletricidade": 1,
+   "energia-trabalho": 1,
+   "impactos-ambientais": 1,
+   "quimica-ambiental": 1,
+   "eletroquimica": 1,
+   "estequiometria": 1,
+   "ecologia": 1,
+   "genetica": 2,
+   "celulas": 1,
+   "evolucao": 1,
+   "seres-vivos": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2025,
+  "area": "math",
+  "file": "unicamp/2025/math.json",
+  "count": 4,
+  "topics": {
+   "estatistica-probabilidade": 1,
+   "razao-porcentagem": 1,
+   "contagem-probabilidade": 1,
+   "geometria": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2024,
+  "area": "languages",
+  "file": "unicamp/2024/languages.json",
+  "count": 17,
+  "topics": {
+   "funcoes-figuras": 2,
+   "gramatica": 2,
+   "interpretacao-textos": 1,
+   "literatura-brasileira": 6,
+   "lingua-estrangeira": 6
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2024,
+  "area": "humanities",
+  "file": "unicamp/2024/humanities.json",
+  "count": 18,
+  "topics": {
+   "antiguidade-media": 1,
+   "africa-indigenas": 1,
+   "brasil-imperio": 1,
+   "revolucoes": 1,
+   "ditadura-militar": 1,
+   "campo-ambiente": 1,
+   "relevo-solo": 2,
+   "urbanizacao": 1,
+   "populacao": 1,
+   "globalizacao": 1,
+   "cartografia-clima": 1,
+   "sociologia-classica": 1,
+   "cidadania-direitos": 1,
+   "trabalho-desigualdade": 1,
+   "sociologia-cultura-trabalho": 1,
+   "filosofia-antiga": 1,
+   "filosofia-etica-politica": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2024,
+  "area": "sciences",
+  "file": "unicamp/2024/sciences.json",
+  "count": 13,
+  "topics": {
+   "solucoes-equilibrio": 1,
+   "corpo-saude": 2,
+   "cinetica-equilibrio": 1,
+   "quimica-ambiental": 1,
+   "estequiometria": 1,
+   "eletroquimica": 1,
+   "seres-vivos": 1,
+   "evolucao": 1,
+   "celulas": 1,
+   "genetica": 1,
+   "ecologia": 1,
+   "plantas": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2024,
+  "area": "math",
+  "file": "unicamp/2024/math.json",
+  "count": 10,
+  "topics": {
+   "geometria": 3,
+   "matematica-basica": 1,
+   "matrizes-sistemas": 1,
+   "funcoes-graficos": 2,
+   "contagem-probabilidade": 2,
+   "sequencias": 1
+  }
  }
 ]
