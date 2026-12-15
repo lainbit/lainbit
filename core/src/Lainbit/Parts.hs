@@ -96,7 +96,6 @@ parts =
     , ( "algoritmos"
       , [ Part "Ordenar e buscar" ["Busca binária", "Merge sort e quicksort", "Limite n log n"] []
         , Part "Dividir e conquistar" ["Recorrências", "Teorema mestre"] []
-        , Part "Grafos" ["Busca em largura", "Busca em profundidade", "Dijkstra", "Árvore geradora mínima"] []
         , Part "Técnicas" ["Programação dinâmica", "Algoritmos gulosos", "Backtracking"] []
         ]
       )
@@ -893,6 +892,174 @@ parts =
         , Part "Números primos" ["Aritmética modular e inverso", "Troca de chaves Diffie-Hellman", "RSA e por que fatorar é difícil"] ["https://www.youtube.com/watch?v=y4v8tdU7nmk", "https://www.youtube.com/watch?v=yqo3Xa06tZc"]
         , Part "Curvas e assinaturas" ["Soma de pontos em uma curva elíptica", "Assinatura digital", "Certificados e cadeia de confiança"] ["https://www.youtube.com/watch?v=AEVrpvaObdI"]
         , Part "Provar sem revelar" ["Definição de segurança como jogo", "Prova de conhecimento zero", "Criptografia resistente a computador quântico"] []
+        ]
+      )
+    , ( "orientacao-a-objetos"
+      , [ Part "Classes e objetos" ["Classe, objeto e instância", "Atributos e métodos", "Construtores"] ["https://www.youtube.com/watch?v=yhEqroz32Nk", "https://www.youtube.com/watch?v=GHLFEhdk7Ys", "https://www.youtube.com/watch?v=BQsv_BkoBCU"]
+        , Part "Encapsulamento" ["Visibilidade pública e privada", "Getters, setters e invariantes", "Responsabilidade de cada classe"] []
+        , Part "Herança e polimorfismo" ["Herança e sobrescrita de métodos", "Polimorfismo na prática", "Classes abstratas"] ["https://www.youtube.com/watch?v=cmxIBX44Uws"]
+        , Part "Interfaces e composição" ["Interfaces como contrato", "Composição em vez de herança", "Quando não usar classes"] ["https://www.youtube.com/watch?v=r1lGZiuys3Y"]
+        ]
+      )
+    , ( "logica-para-computacao"
+      , [ Part "Proposições" ["Conectivos e fórmulas", "Tabela-verdade", "Tautologia e contradição", "Equivalências lógicas"] ["https://www.youtube.com/watch?v=_yMyiFxJ10U", "https://www.youtube.com/watch?v=Ln2pvEPVTK0"]
+        , Part "Predicados" ["Predicados e variáveis", "Quantificadores universal e existencial", "Negação de quantificadores"] ["https://www.youtube.com/watch?v=StciiySWah4"]
+        , Part "Dedução natural" ["Regras de introdução e eliminação", "Prova por contradição", "Correção e completude"] ["https://www.youtube.com/watch?v=NeZvpg2ek4o"]
+        , Part "SAT" ["Forma normal conjuntiva", "Problema SAT e NP-completude", "Resolvedores SAT"] ["https://www.youtube.com/watch?v=lG6dcDy66gM"]
+        ]
+      )
+    , ( "teoria-dos-numeros"
+      , [ Part "Divisibilidade" ["Algoritmo da divisão", "Máximo divisor comum", "Algoritmo de Euclides estendido"] ["https://www.youtube.com/watch?v=dEq81ItGcKg"]
+        , Part "Primos" ["Teorema fundamental da aritmética", "Crivo de Eratóstenes", "Infinitude dos primos"] ["https://www.youtube.com/watch?v=krJI7EC9KqA"]
+        , Part "Aritmética modular" ["Congruências e suas propriedades", "Inverso modular", "Exponenciação rápida", "Pequeno teorema de Fermat"] ["https://www.youtube.com/watch?v=Xqwix_DePvA", "https://www.youtube.com/watch?v=aXAMQ8ASEhI"]
+        , Part "Criptografia" ["Função phi de Euler", "Chaves do RSA", "Cifrar e decifrar com RSA"] ["https://www.youtube.com/watch?v=MKK0mib7H2w"]
+        ]
+      )
+    , ( "calculo-varias-variaveis"
+      , [ Part "Funções" ["Domínio e gráfico", "Curvas de nível"] ["https://www.youtube.com/watch?v=v90QbOma17I"]
+        , Part "Derivadas parciais" ["Derivada parcial", "Regra da cadeia com várias variáveis", "Plano tangente"] ["https://www.youtube.com/watch?v=BVLf9XjKC2U", "https://www.youtube.com/watch?v=DOgVKMGQ_Jg"]
+        , Part "Gradiente e otimização" ["Derivada direcional e gradiente", "Máximos e mínimos locais", "Multiplicadores de Lagrange"] ["https://www.youtube.com/watch?v=3ktGwOYFwQk", "https://www.youtube.com/watch?v=wRsfMnbxH2A"]
+        , Part "Integrais múltiplas" ["Integral dupla", "Teorema de Fubini", "Integral tripla e volume"] ["https://www.youtube.com/watch?v=8mBTfk7s63s"]
+        ]
+      )
+    , ( "otimizacao"
+      , [ Part "Modelagem" ["Variáveis de decisão", "Função objetivo e restrições", "Método gráfico"] ["https://www.youtube.com/watch?v=cq5DKvDEBzE", "https://www.youtube.com/watch?v=jG9SNO8aKjk"]
+        , Part "Programação linear" ["Método simplex", "Dualidade", "Resolvedores de PL"] ["https://www.youtube.com/watch?v=qf1mAyDv61E"]
+        , Part "Programação inteira" ["Variáveis inteiras e binárias", "Relaxação linear", "Branch and bound"] ["https://www.youtube.com/watch?v=FKFdCXNWJis", "https://www.youtube.com/watch?v=SpaYPsKXbEA"]
+        , Part "Heurísticas" ["Heurísticas construtivas", "Busca local", "Metaheurísticas"] ["https://www.youtube.com/watch?v=cmlJnxPAuKw"]
+        ]
+      )
+    , ( "algoritmos-em-grafos"
+      , [ Part "Buscas" ["Representação por lista de adjacência", "Busca em largura", "Busca em profundidade", "Ordenação topológica"] ["https://www.youtube.com/watch?v=RNJxSV3BmcI", "https://www.youtube.com/watch?v=5ifa_TgUVh0"]
+        , Part "Caminhos mínimos" ["Algoritmo de Dijkstra", "Bellman-Ford e pesos negativos", "Floyd-Warshall"] ["https://www.youtube.com/watch?v=ovkITlgyJ2s"]
+        , Part "Árvores geradoras" ["Algoritmo de Kruskal", "Algoritmo de Prim", "Union-find"] ["https://www.youtube.com/watch?v=OUAf-RmK59g", "https://www.youtube.com/watch?v=I9cc2NTBs60"]
+        , Part "Fluxo" ["Rede de fluxo e capacidade", "Ford-Fulkerson", "Corte mínimo"] ["https://www.youtube.com/watch?v=XjacgrrGZNQ"]
+        ]
+      )
+    , ( "desempenho"
+      , [ Part "Medir" ["Medir antes de otimizar", "Benchmark com aquecimento e repetições", "Média, mediana e variação"] ["https://www.youtube.com/watch?v=HtVfT4_7rME"]
+        , Part "Profiling" ["Profiler por amostragem e por instrumentação", "cProfile e timeit no Python", "Leitura de flame graph"] ["https://www.youtube.com/watch?v=JZSY64PMybI", "https://www.youtube.com/watch?v=VMpTU15rIZY"]
+        , Part "Memória e cache" ["Hierarquia de memória", "Localidade espacial e temporal", "Percorrer matriz por linha ou coluna"] ["https://www.youtube.com/watch?v=7j7A88izk8E"]
+        , Part "Otimizar" ["Trocar o algoritmo antes do código", "Cache de resultados", "Menos idas ao disco e à rede"] ["https://www.youtube.com/watch?v=KyqFXVVgvIs"]
+        ]
+      )
+    , ( "seguranca-web"
+      , [ Part "Mapa de riscos" ["OWASP Top 10", "Modelagem de ameaças simples", "Nunca confiar na entrada do usuário"] ["https://www.youtube.com/watch?v=n8nI_IsH7rM"]
+        , Part "Injeção" ["SQL injection", "Consultas parametrizadas", "Injeção de comandos no sistema"] ["https://www.youtube.com/watch?v=jN8QGOxdhvM"]
+        , Part "Navegador" ["XSS e escape de saída", "CSRF e cookies SameSite", "Content Security Policy"] ["https://www.youtube.com/watch?v=2LYPyUk-L0k", "https://www.youtube.com/watch?v=H5mU_TX7THQ"]
+        , Part "Contas e sessões" ["Hash de senhas com bcrypt ou Argon2", "Cookies de sessão seguros", "Controle de acesso e IDOR"] ["https://www.youtube.com/watch?v=dJ_ve06Y3ow", "https://www.youtube.com/watch?v=WfFr0vbDUys"]
+        ]
+      )
+    , ( "hacking-etico"
+      , [ Part "Ética e CTF" ["Autorização e escopo antes de tudo", "Categorias de CTF", "Divulgação responsável de falhas"] ["https://www.youtube.com/watch?v=lx7qJWwrBKo"]
+        , Part "Linha de comando" ["Wargame Bandit do OverTheWire", "Ferramentas file, strings e grep", "Permissões e processos no Linux"] ["https://www.youtube.com/watch?v=ff2Au8BIy_A"]
+        , Part "Engenharia reversa" ["Formato de executáveis ELF", "Assembly x86 básico", "Depuração com GDB"] ["https://www.youtube.com/watch?v=IkUfXfnnKH4", "https://www.youtube.com/watch?v=b-oFTSZo-jY"]
+        , Part "Exploração" ["Estouro de buffer na pilha", "Canary, NX e ASLR", "Como corrigir o código vulnerável"] ["https://www.youtube.com/watch?v=0kS-EpPOX7c"]
+        ]
+      )
+    , ( "engenharia-de-dados"
+      , [ Part "Pipelines" ["ETL e ELT", "Ingestão de APIs e arquivos CSV", "Checagens de qualidade de dados"] ["https://www.youtube.com/watch?v=wyFOVkQaHtI"]
+        , Part "Armazenamento" ["Data warehouse e data lake", "Modelo estrela com fatos e dimensões", "Formato colunar Parquet"] ["https://www.youtube.com/watch?v=V07Pk4de-5M", "https://www.youtube.com/watch?v=Osgqqt-VOV0"]
+        , Part "Orquestração" ["DAGs no Airflow", "Tarefas idempotentes", "Agendamento e reprocessamento"] ["https://www.youtube.com/watch?v=4DGRqMoyrPk"]
+        , Part "Lote e fluxo" ["Processamento em lote com Spark", "Eventos e tópicos no Kafka", "Quando usar lote ou fluxo"] ["https://www.youtube.com/watch?v=4TE6AGQ0IzI", "https://www.youtube.com/watch?v=qOqXz5Qv_-8"]
+        ]
+      )
+    , ( "visualizacao-de-dados"
+      , [ Part "Escolher o gráfico" ["Tipos de variáveis e de gráficos", "Codificação por posição, cor e tamanho"] ["https://www.youtube.com/watch?v=4g2rBbexgpU"]
+        , Part "Percepção" ["Atributos pré-atentivos", "Paletas acessíveis para daltonismo"] ["https://www.youtube.com/watch?v=rLVyiLUOMGY"]
+        , Part "Honestidade" ["Eixo truncado e escala enganosa", "Proporção de áreas e volumes", "Contexto e fonte dos dados"] ["https://www.youtube.com/watch?v=gdVimBJswak"]
+        , Part "Contar e publicar" ["Título que diz a conclusão", "Destaque e anotação", "Gráficos com Matplotlib", "Gráficos na web com Chart.js"] ["https://www.youtube.com/watch?v=1pp6Ycpuuyg", "https://www.youtube.com/watch?v=unEdvkCjL8U", "https://www.youtube.com/watch?v=chWW55Y85Rs"]
+        ]
+      )
+    , ( "visao-computacional"
+      , [ Part "Pixels" ["Imagem como matriz", "Canais de cor RGB", "Brilho e contraste"] ["https://www.youtube.com/watch?v=T9V_axU6jU8", "https://www.youtube.com/watch?v=xumhbN3bOb8"]
+        , Part "Filtros" ["Convolução com kernel", "Desfoque e nitidez", "Detecção de bordas"] ["https://www.youtube.com/watch?v=YVAM_xzVknA"]
+        , Part "Redes convolucionais" ["Camadas de convolução", "Pooling", "Classificação de imagens"] ["https://www.youtube.com/watch?v=jYmwMKAXrB8"]
+        , Part "Detecção e segmentação" ["Caixas delimitadoras", "Detecção com YOLO", "Segmentação por limiar", "Segmentação semântica"] ["https://www.youtube.com/watch?v=eOrBkDDWpIA", "https://www.youtube.com/watch?v=sH-zuu-RVKo"]
+        ]
+      )
+    , ( "processamento-de-linguagem-natural"
+      , [ Part "Texto e tokens" ["Limpeza de texto", "Tokenização", "Stemming e lematização"] ["https://www.youtube.com/watch?v=-TD6g2jffpI", "https://www.youtube.com/watch?v=JfJJIrOhWwQ"]
+        , Part "Representação" ["Saco de palavras", "TF-IDF", "Word embeddings", "Similaridade de cosseno"] ["https://www.youtube.com/watch?v=oMT1ohKN238"]
+        , Part "Classificação" ["Análise de sentimento", "Treino e teste", "Precisão e revocação"] ["https://www.youtube.com/watch?v=RB3vG8fcDX0"]
+        , Part "Tradução e atenção" ["Modelos sequência a sequência", "Mecanismo de atenção", "Transformers"] ["https://www.youtube.com/watch?v=1g2dG8L8Igc", "https://www.youtube.com/watch?v=9pEUkg_VHqg"]
+        ]
+      )
+    , ( "aprendizado-por-reforco"
+      , [ Part "Agente e ambiente" ["Estado, ação e recompensa", "Episódios e retorno", "Exploração e aproveitamento"] ["https://www.youtube.com/watch?v=5TIxUEqWc2A", "https://www.youtube.com/watch?v=2uXUK_4_JH4"]
+        , Part "MDPs" ["Processo de decisão de Markov", "Fator de desconto", "Equação de Bellman", "Iteração de valor"] ["https://www.youtube.com/watch?v=GiPXPvk3OKc"]
+        , Part "Q-learning" ["Tabela Q", "Política epsilon-gulosa", "Taxa de aprendizado"] ["https://www.youtube.com/watch?v=_gszQfBHid0"]
+        , Part "Políticas e redes" ["Deep Q-Network", "Gradiente de política"] ["https://www.youtube.com/watch?v=H5cBWL94y3c", "https://www.youtube.com/watch?v=5P7I-xPq8u8"]
+        ]
+      )
+    , ( "modelos-de-linguagem"
+      , [ Part "Como funcionam" ["Tokens e janela de contexto", "Previsão da próxima palavra", "Temperatura e amostragem"] ["https://www.youtube.com/watch?v=dqTZCknuctk", "https://www.youtube.com/watch?v=_cLTcLQN88Q"]
+        , Part "Prompts" ["Instruções claras", "Exemplos no prompt", "Saída estruturada em JSON"] ["https://www.youtube.com/watch?v=ATp4Q4UD-c8", "https://www.youtube.com/watch?v=abJe_kV1cJU"]
+        , Part "RAG" ["Embeddings de documentos", "Busca por similaridade", "Montagem do contexto"] ["https://www.youtube.com/watch?v=CuPKOGdA46Q"]
+        , Part "Avaliação e limites" ["Alucinações", "Conjunto de testes", "Custo e privacidade"] []
+        ]
+      )
+    , ( "integracao-continua"
+      , [ Part "Fundamentos" ["Integrar pouco e com frequência", "Testes automáticos a cada commit", "Branch principal sempre verde"] ["https://www.youtube.com/watch?v=d_-GPwL7Ckw", "https://www.youtube.com/watch?v=bwO8EZf0gLI"]
+        , Part "Pipeline" ["Workflow no GitHub Actions", "Etapas de lint, teste e build", "Cache de dependências"] ["https://www.youtube.com/watch?v=F51HlrEeedw"]
+        , Part "Builds reproduzíveis" ["Versões travadas com lockfile", "Containers com Docker", "Artefatos versionados"] ["https://www.youtube.com/watch?v=-pUZBovqRcU"]
+        , Part "Entrega" ["Ambientes de homologação e produção", "Deploy canary e blue-green", "Rollback rápido", "Segredos fora do código"] ["https://www.youtube.com/watch?v=nGXZmqovUmg"]
+        ]
+      )
+    , ( "aplicacoes-front-end"
+      , [ Part "Componentes" ["JSX", "Props", "Listas e chaves"] ["https://www.youtube.com/watch?v=00nfvN2UTZc", "https://www.youtube.com/watch?v=ZLtBdpwg8tI"]
+        , Part "Estado e efeitos" ["useState", "Eventos e formulários", "useEffect e busca de dados"] ["https://www.youtube.com/watch?v=keEUn64Ceig", "https://www.youtube.com/watch?v=L6raE_UfweY"]
+        , Part "Rotas" ["Páginas com React Router", "Parâmetros na URL", "Links e navegação"] ["https://www.youtube.com/watch?v=7b42lVMdEjE"]
+        , Part "Publicação" ["Build com Vite", "Deploy gratuito"] ["https://www.youtube.com/watch?v=e_92Fz99q18"]
+        ]
+      )
+    , ( "apps-para-celular"
+      , [ Part "Primeiros passos" ["Nativo ou multiplataforma", "Ambiente com Expo", "Primeiro app rodando"] ["https://www.youtube.com/watch?v=2xIpIwil3-I", "https://www.youtube.com/watch?v=FULK2o5TRiM"]
+        , Part "Telas e layout" ["Componentes de tela", "Navegação entre telas", "Layout com flexbox"] ["https://www.youtube.com/watch?v=J4BVaXkwmM8", "https://www.youtube.com/watch?v=WKz8SpPxZKk"]
+        , Part "Testes no aparelho" ["Teste no celular real", "Geração do APK"] ["https://www.youtube.com/watch?v=9yhYKiq8RW4"]
+        , Part "Publicação" ["Ícone e nome do app", "Conta na Google Play", "Envio para revisão"] ["https://www.youtube.com/watch?v=9wNp4CUJAGk"]
+        ]
+      )
+    , ( "rust"
+      , [ Part "Primeiros passos" ["Cargo e projeto novo", "Variáveis imutáveis e mut", "Structs e enums", "Match e padrões"] ["https://www.youtube.com/watch?v=FCuL3BrVdds"]
+        , Part "Posse" ["Regras de ownership", "Move e Copy", "Referências e empréstimo", "Slices"] ["https://www.youtube.com/watch?v=0gmJARCCPO8"]
+        , Part "Tempos de vida" ["Anotações de lifetime", "Referências pendentes", "Elisão de lifetimes"] ["https://www.youtube.com/watch?v=fOkW1sl8-zs"]
+        , Part "Erros e traits" ["Option e Result", "Operador ?", "Traits e generics"] ["https://www.youtube.com/watch?v=IgOrxvzHmGE", "https://www.youtube.com/watch?v=1DJVTUTz9JM"]
+        ]
+      )
+    , ( "programacao-logica"
+      , [ Part "Fatos e regras" ["Fatos, regras e consultas", "Variáveis lógicas", "Instalar o SWI-Prolog"] ["https://www.youtube.com/watch?v=kX0UKwoD-cM", "https://www.youtube.com/watch?v=Qn1KKsaPD80"]
+        , Part "Unificação" ["Unificação de termos", "Busca com retrocesso", "Árvore de prova"] ["https://www.youtube.com/watch?v=aY_a61HUJhg"]
+        , Part "Recursão e listas" ["Predicados recursivos", "Cabeça e cauda de lista", "Append e member"] ["https://www.youtube.com/watch?v=wXUOCDTWR9A", "https://www.youtube.com/watch?v=1KfhlylEcLI"]
+        , Part "Controle" ["Corte (!)", "Negação por falha", "Ordem das cláusulas"] ["https://www.youtube.com/watch?v=IjrSlcYZZqU"]
+        ]
+      )
+    , ( "computacao-quantica"
+      , [ Part "Qubits" ["Superposição", "Esfera de Bloch", "Medição e probabilidade"] ["https://www.youtube.com/watch?v=SUTKLyJ-5bo", "https://www.youtube.com/watch?v=n1wQxA68Cws"]
+        , Part "Portas e emaranhamento" ["Portas de Pauli e Hadamard", "Porta CNOT", "Estados de Bell", "Teletransporte quântico"] ["https://www.youtube.com/watch?v=1nBTY_f-KAA"]
+        , Part "Primeiros algoritmos" ["Oráculo quântico", "Algoritmo de Deutsch", "Busca de Grover"] ["https://www.youtube.com/watch?v=Sb5WRs8XUuU", "https://www.youtube.com/watch?v=RQWpF2Gb-gU"]
+        , Part "Shor" ["Achar o período de uma função", "Transformada quântica de Fourier", "Ameaça ao RSA"] ["https://www.youtube.com/watch?v=jA2FxG95iU8"]
+        ]
+      )
+    , ( "codigo-aberto"
+      , [ Part "Achar projeto" ["README e CONTRIBUTING", "Issues good first issue", "Comunicação na issue"] ["https://www.youtube.com/watch?v=TZN8aYmbLdA"]
+        , Part "Fork e PR" ["Fork e clone", "Branch por mudança", "Abrir pull request", "Sincronizar com o upstream"] ["https://www.youtube.com/watch?v=n_GEGPuNNRA", "https://www.youtube.com/watch?v=cdL_F3FiSWI"]
+        , Part "Revisão" ["Responder comentários de revisão", "Revisar código de outra pessoa", "Mensagens de commit claras"] ["https://www.youtube.com/watch?v=_7W9pqWPyfc"]
+        , Part "Licenças" ["MIT e Apache", "GPL e copyleft", "Escolher licença para seu projeto"] ["https://www.youtube.com/watch?v=fPfzp6ov2bQ"]
+        ]
+      )
+    , ( "carreira-e-entrevistas"
+      , [ Part "Portfólio" ["GitHub com README de perfil", "Site grátis no GitHub Pages", "Projetos que resolvem problemas reais"] ["https://www.youtube.com/watch?v=q3vsAtijvgA"]
+        , Part "Currículo e LinkedIn" ["Currículo de uma página", "Perfil do LinkedIn", "Descrever projetos com resultados"] ["https://www.youtube.com/watch?v=Gx1H330JOgQ", "https://www.youtube.com/watch?v=1VArcBQGTZw"]
+        , Part "Estágio" ["Onde achar vagas de estágio", "Programas de estágio e bolsas", "Contato com recrutadores"] ["https://www.youtube.com/watch?v=_OULi2CrSh4"]
+        , Part "Entrevistas" ["Treino no LeetCode e Beecrowd", "Pensar em voz alta", "Perguntas comportamentais", "Entrevista simulada com colegas"] ["https://www.youtube.com/watch?v=koD6CbitGrY", "https://www.youtube.com/watch?v=9qo7Gu1mfvM"]
+        ]
+      )
+    , ( "iniciacao-cientifica"
+      , [ Part "Ler artigos" ["Bolsa PIBIC e orientador", "Busca no Google Acadêmico", "Leitura em três passadas", "Fichamento de leitura"] ["https://www.youtube.com/watch?v=2j33N2u3NAA", "https://www.youtube.com/watch?v=AX7nQt-eLZY", "https://www.youtube.com/watch?v=B8bw8gWvOGM"]
+        , Part "Pergunta e método" ["Pergunta de pesquisa testável", "Hipótese e variáveis", "Experimento reproduzível"] ["https://www.youtube.com/watch?v=hCg8qfqXQOM"]
+        , Part "LaTeX" ["Documento no Overleaf", "Seções, figuras e tabelas", "Equações", "Referências com BibTeX"] ["https://www.youtube.com/watch?v=Y1vdXYttLSA"]
+        , Part "Apresentar" ["Slides de apresentação", "Pôster para evento", "Resumo para congresso"] ["https://www.youtube.com/watch?v=QgZc-zmKAzY"]
         ]
       )
     ]

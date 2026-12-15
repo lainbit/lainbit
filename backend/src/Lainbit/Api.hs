@@ -23,7 +23,7 @@ import Lainbit.Notes (Backlink, Card, PageInfo, PageName)
 import Lainbit.Outline (Block)
 import Lainbit.Parts (Part)
 import Lainbit.Progress (TopicProgress)
-import Lainbit.Roadmap (Course, Lesson, Resource, Slug, Status, Track)
+import Lainbit.Roadmap (Course, Lesson, Resource, Slug, Stage, Status, Track)
 import Lainbit.Srs (Grade)
 import Servant.API
 
@@ -64,6 +64,7 @@ data TopicView = TopicView
   , lessons :: [Lesson]
   , project :: Text
   , step :: Maybe Int
+  , stage :: Maybe Int
   , status :: Status
   }
   deriving stock (Show, Generic)
@@ -82,6 +83,7 @@ data TrackView = TrackView
 data RoadmapView = RoadmapView
   { topics :: [TopicView]
   , tracks :: [TrackView]
+  , stages :: [Stage]
   }
   deriving stock (Show, Generic)
   deriving anyclass (ToJSON)

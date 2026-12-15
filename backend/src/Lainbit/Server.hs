@@ -11,7 +11,7 @@ import Data.Text.Encoding (encodeUtf8)
 import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (getZonedTime, localDay, zonedTimeToLocalTime)
 import Lainbit.Api
-import Lainbit.Curriculum (curriculum, stepOf)
+import Lainbit.Curriculum (curriculum, stageOf, stages, stepOf)
 import Lainbit.Lessons (lessonsOf)
 import Lainbit.Notes (Card (..), Page (..), PageInfo, PageName, allCards, pageInfo)
 import Lainbit.Notes qualified as Notes
@@ -59,7 +59,7 @@ putTopic store slug update =
 
 roadmapView :: Progress -> RoadmapView
 roadmapView progress =
-  RoadmapView {topics = map topicView curriculum, tracks = trackViews progress}
+  RoadmapView {topics = map topicView curriculum, tracks = trackViews progress, stages = stages}
   where
     statusOf = Study.statusIn progress
 
@@ -78,6 +78,7 @@ roadmapView progress =
             , lessons = lessonsOf t.slug
             , project = t.project
             , step = stepOf t.slug
+            , stage = stageOf t.slug
             , status = statusOf t
             }
 

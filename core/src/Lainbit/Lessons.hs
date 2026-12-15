@@ -1119,7 +1119,6 @@ lessons =
     , ( "algoritmos"
       , [ Lesson "UNIVESP" "Projeto e Análise de Algoritmos: Introdução à programação dinâmica" "https://www.youtube.com/watch?v=G3pJMPqWeVw" 18
         , Lesson "Carla Quem Disse" "Algoritmos gulosos e problema das tarefas compatíveis" "https://www.youtube.com/watch?v=PCMcGPknMwk" 30
-        , Lesson "UNIVESP" "Grafos: Algoritmo de Dijkstra" "https://www.youtube.com/watch?v=ovkITlgyJ2s" 24
         , Lesson "Carla Quem Disse" "Método mestre (resolvendo recorrências)" "https://www.youtube.com/watch?v=6FcHxGcZnIQ" 24
         ]
       )
@@ -1538,6 +1537,213 @@ lessons =
       , [ Lesson "Professor Paiva" "Protocolo criptográfico Diffie-Hellman explicado" "https://www.youtube.com/watch?v=y4v8tdU7nmk" 11
         , Lesson "Gean Marques" "Algoritmo RSA: Como funciona" "https://www.youtube.com/watch?v=yqo3Xa06tZc" 14
         , Lesson "LSEC ICMC USP" "Criptografia de curvas elípticas (ECC)" "https://www.youtube.com/watch?v=AEVrpvaObdI" 21
+        ]
+      )
+    , ( "orientacao-a-objetos"
+      , [ Lesson "UNIVESP" "Programação Orientada a Objetos - Aula 01 - Introdução à orientação a objetos" "https://www.youtube.com/watch?v=yhEqroz32Nk" 23
+        , Lesson "UNIVESP" "Programação Orientada a Objetos - Classes e Objetos" "https://www.youtube.com/watch?v=GHLFEhdk7Ys" 16
+        , Lesson "Curso em Vídeo" "POO para Iniciantes: Guia Definitivo - Classes, Objetos, Atributos, etc - Curso Python POO: Aula 03" "https://www.youtube.com/watch?v=BQsv_BkoBCU" 26
+        , Lesson "UNIVESP" "Programação Orientada a Objetos - Herança e Polimorfismo - Parte 1" "https://www.youtube.com/watch?v=cmxIBX44Uws" 18
+        , Lesson "Fernando Magno Quintao Pereira" "Composição vs Herança - Interfaces" "https://www.youtube.com/watch?v=r1lGZiuys3Y" 10
+        ]
+      )
+    , ( "logica-para-computacao"
+      , [ Lesson "Felippe Loureiro" "Proposições Lógicas - Aula 1" "https://www.youtube.com/watch?v=_yMyiFxJ10U" 17
+        , Lesson "Felippe Loureiro" "Entenda Tabela Verdade de uma vez por TODAS!" "https://www.youtube.com/watch?v=Ln2pvEPVTK0" 27
+        , Lesson "João Sarubbi" "Lógica dos Predicados - Parte 1 - Quantificadores - EP 20" "https://www.youtube.com/watch?v=StciiySWah4" 16
+        , Lesson "Computação - UFC Crateús" "Videoaula 5 - Sistemas Dedutivos - Dedução Natural" "https://www.youtube.com/watch?v=NeZvpg2ek4o" 27
+        , Lesson "Prof. Felipe Louza - Engenharia de Computação UFU" "[TCOMP] Aula 12.5 - NP-completude e o problema da satisfabilidade (SAT)" "https://www.youtube.com/watch?v=lG6dcDy66gM" 18
+        ]
+      )
+    , ( "teoria-dos-numeros"
+      , [ Lesson "UNIVESP" "Teoria dos Números - Aula 05 - Divisibilidade - Máximo Divisor Comum" "https://www.youtube.com/watch?v=dEq81ItGcKg" 13
+        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 10 - Números primos - Teorema Fundamental da Aritmética" "https://www.youtube.com/watch?v=krJI7EC9KqA" 59
+        , Lesson "UNIVESP" "Teoria dos Números - Aula 09 - Teorias das congruências, propriedades e aplicações" "https://www.youtube.com/watch?v=Xqwix_DePvA" 16
+        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 54 - Pequeno Teorema de Fermat" "https://www.youtube.com/watch?v=aXAMQ8ASEhI" 14
+        , Lesson "Programa de Iniciação Cientifica da OBMEP" "Aritmética - Aula 69 - Por que o método de criptografia RSA funciona - Legendado" "https://www.youtube.com/watch?v=MKK0mib7H2w" 15
+        ]
+      )
+    , ( "calculo-varias-variaveis"
+      , [ Lesson "UNIVESP" "Cálculo II - Aula 01 - Apresentação da disciplina - Funções de várias variáveis" "https://www.youtube.com/watch?v=v90QbOma17I" 24
+        , Lesson "UNIVESP" "Cálculo II - Aula 03 - Derivadas parciais" "https://www.youtube.com/watch?v=BVLf9XjKC2U" 23
+        , Lesson "UNIVESP" "Cálculo II - Aula 04 - Regra da Cadeia" "https://www.youtube.com/watch?v=DOgVKMGQ_Jg" 23
+        , Lesson "UNIVESP" "Cálculo II - Aula 11 - Derivada direcional e gradiente" "https://www.youtube.com/watch?v=3ktGwOYFwQk" 21
+        , Lesson "Matemateca - Ester Velasquez" "Multiplicadores de Lagrange: Extremos com Restrição | Cálculo" "https://www.youtube.com/watch?v=wRsfMnbxH2A" 24
+        , Lesson "Canal USP" "Integrais Duplas: Introdução (Tópico 1, parte 1)" "https://www.youtube.com/watch?v=8mBTfk7s63s" 22
+        ]
+      )
+    , ( "otimizacao"
+      , [ Lesson "UNIVESP" "Pesquisa Operacional I - Aula 1 - Introdução à Pesquisa Operacional (PO)" "https://www.youtube.com/watch?v=cq5DKvDEBzE" 13
+        , Lesson "UNIVESP" "Pesquisa Operacional I - Modelos de otimização Linear: Problema de planejamento da Produção" "https://www.youtube.com/watch?v=jG9SNO8aKjk" 21
+        , Lesson "UNIVESP" "Pesquisa Operacional I - Aula 7 - Algoritmo Simplex" "https://www.youtube.com/watch?v=qf1mAyDv61E" 19
+        , Lesson "UNIVESP" "Pesquisa Operacional II - Aula 01 - Programação Inteira" "https://www.youtube.com/watch?v=FKFdCXNWJis" 19
+        , Lesson "Pedro Munari" "Relaxação linear, arredondamento e introdução ao método branch-and-bound - Programação Inteira" "https://www.youtube.com/watch?v=SpaYPsKXbEA" 20
+        , Lesson "Pedro Munari" "Heurísticas: O que são? Heurísticas construtivas e de melhoria, Otimização, Pesquisa Operacional" "https://www.youtube.com/watch?v=cmlJnxPAuKw" 39
+        ]
+      )
+    , ( "algoritmos-em-grafos"
+      , [ Lesson "UNIVESP" "Estrutura de Dados - Aula 27 - Grafos - Busca em largura" "https://www.youtube.com/watch?v=RNJxSV3BmcI" 19
+        , Lesson "Luiz Alberto do Carmo Viana" "Algoritmos em Grafos - Buscas em Largura e Profundidade" "https://www.youtube.com/watch?v=5ifa_TgUVh0" 20
+        , Lesson "UNIVESP" "Estrutura de Dados - Aula 28 - Grafos - Algoritmo de Dijkstra" "https://www.youtube.com/watch?v=ovkITlgyJ2s" 24
+        , Lesson "Carla Quem Disse" "Problema da árvore geradora mínima" "https://www.youtube.com/watch?v=OUAf-RmK59g" 26
+        , Lesson "PROTIVA UNESP" "Árvore Geradora Mínima (MST) - Prim e Kruskal - LPC I 2021" "https://www.youtube.com/watch?v=I9cc2NTBs60" 34
+        , Lesson "João Sarubbi" "Problema de Fluxo Máximo - Parte 3 - Algoritmo Ford-Fulkerson" "https://www.youtube.com/watch?v=XjacgrrGZNQ" 10
+        ]
+      )
+    , ( "desempenho"
+      , [ Lesson "Augusto Galego" "Otimização Prematura É Ruim Mas é Bom" "https://www.youtube.com/watch?v=HtVfT4_7rME" 15
+        , Lesson "pythonbrazil" "Profiling de aplicações Python" "https://www.youtube.com/watch?v=JZSY64PMybI" 30
+        , Lesson "GOTO Conferences" "Visualizing Performance - The Developers’ Guide to Flame Graphs • Brendan Gregg • YOW! 2022 (em inglês)" "https://www.youtube.com/watch?v=VMpTU15rIZY" 50
+        , Lesson "UNIVESP" "Organização de Computadores - Aula 12 - Memória Cache" "https://www.youtube.com/watch?v=7j7A88izk8E" 24
+        , Lesson "Fabio Akita" "Tornando sua App Web Mais Rápida! | 4 Técnicas de Otimização" "https://www.youtube.com/watch?v=KyqFXVVgvIs" 49
+        ]
+      )
+    , ( "seguranca-web"
+      , [ Lesson "HackStation" "OWASP TOP 10: As Falhas MAIS CRÍTICAS em Aplicações Web" "https://www.youtube.com/watch?v=n8nI_IsH7rM" 14
+        , Lesson "Código Fonte TV" "SQL Injection (Do Ataque a Prevenção) // Dicionário do Programador" "https://www.youtube.com/watch?v=jN8QGOxdhvM" 16
+        , Lesson "Código Fonte TV" "XSS Attack (Como Funciona e Como Prevenir Ataques) // Dicionário do Programador" "https://www.youtube.com/watch?v=2LYPyUk-L0k" 9
+        , Lesson "GRIS - UFRJ" "PENSEC - Vulnerabilidades Web - CSRF" "https://www.youtube.com/watch?v=H5mU_TX7THQ" 7
+        , Lesson "Bits Conceituais" "Cookies, JWT e Sessões Server-Side: Como o gerenciamento de sessão funciona" "https://www.youtube.com/watch?v=dJ_ve06Y3ow" 5
+        , Lesson "GRIS - UFRJ" "PENSEC - Vulnerabilidades Web - IDOR" "https://www.youtube.com/watch?v=WfFr0vbDUys" 14
+        ]
+      )
+    , ( "hacking-etico"
+      , [ Lesson "Mente Binária" "Por que jogar CTF?" "https://www.youtube.com/watch?v=lx7qJWwrBKo" 19
+        , Lesson "HackerSploit" "OverTheWire Bandit Walkthrough - Level 0 - 6 (em inglês)" "https://www.youtube.com/watch?v=ff2Au8BIy_A" 11
+        , Lesson "Mente Binária" "Curso de Engenharia Reversa Online - Aula 0 - Como funciona a Engenharia Reversa" "https://www.youtube.com/watch?v=IkUfXfnnKH4" 35
+        , Lesson "Mente Binária" "Curso de Engenharia Reversa Online - Aula 3 - Arquivos binários" "https://www.youtube.com/watch?v=b-oFTSZo-jY" 31
+        , Lesson "Mente Binária" "Curso de Exploração de Binários - Aula 02 - Simples Buffer Overflow" "https://www.youtube.com/watch?v=0kS-EpPOX7c" 29
+        ]
+      )
+    , ( "engenharia-de-dados"
+      , [ Lesson "Matheus Gentil" "O que é um pipeline de dados? (ETL e ELT) | engenharia de dados" "https://www.youtube.com/watch?v=wyFOVkQaHtI" 13
+        , Lesson "Código Fonte TV" "Data Warehouse / Data Lake / Data Lakehouse // Dicionário do Programador" "https://www.youtube.com/watch?v=V07Pk4de-5M" 15
+        , Lesson "Victor Bertoldo" "Aprenda Modelagem dimensional em MENOS de 15 MINUTOS!!!" "https://www.youtube.com/watch?v=Osgqqt-VOV0" 17
+        , Lesson "Codifike" "Aprenda Airflow RÁPIDO para Engenharia de Dados" "https://www.youtube.com/watch?v=4DGRqMoyrPk" 26
+        , Lesson "Código Fonte TV" "Apache Spark (Data Analytics poderoso) // Dicionário do Programador" "https://www.youtube.com/watch?v=4TE6AGQ0IzI" 11
+        , Lesson "Código Fonte TV" "Kafka (Plataforma de Mensageria e Streaming) // Dicionário do Programador" "https://www.youtube.com/watch?v=qOqXz5Qv_-8" 11
+        ]
+      )
+    , ( "visualizacao-de-dados"
+      , [ Lesson "UNIVESP" "Visualização Computacional - Introdução à Visualização Computacional" "https://www.youtube.com/watch?v=4g2rBbexgpU" 21
+        , Lesson "UNIVESP" "Visualização Computacional - Padrões cognitivos para apresentação dos dados" "https://www.youtube.com/watch?v=rLVyiLUOMGY" 23
+        , Lesson "ProjetoSigma" "Estatística 11 - Como mentir com gráficos!" "https://www.youtube.com/watch?v=gdVimBJswak" 19
+        , Lesson "Base dos Dados" "Aula Aberta: Storytelling com dados | Aprenda a Transformar Dados em Narrativas Visuais" "https://www.youtube.com/watch?v=1pp6Ycpuuyg" 45
+        , Lesson "Asimov Dados" "Te ensino TUDO sobre criar gráficos com Python e Matplotlib" "https://www.youtube.com/watch?v=unEdvkCjL8U" 27
+        , Lesson "Bóson Treinamentos" "Introdução ao Chart.js: Como Criar Gráficos para Web com HTML e JavaScript" "https://www.youtube.com/watch?v=chWW55Y85Rs" 25
+        ]
+      )
+    , ( "visao-computacional"
+      , [ Lesson "Programação Dinâmica" "O QUE É uma IMAGEM? | Processamento de Imagens #1" "https://www.youtube.com/watch?v=T9V_axU6jU8" 15
+        , Lesson "UNIVESP" "Visão Computacional - Fundamentos de Imagens Digitais" "https://www.youtube.com/watch?v=xumhbN3bOb8" 22
+        , Lesson "UNIVESP" "Visão Computacional - Filtragem espacial" "https://www.youtube.com/watch?v=YVAM_xzVknA" 18
+        , Lesson "UNIVESP" "Visão Computacional - Redes Neurais Convolucionais" "https://www.youtube.com/watch?v=jYmwMKAXrB8" 21
+        , Lesson "UNIVESP" "Visão Computacional - Segmentação de Imagens" "https://www.youtube.com/watch?v=eOrBkDDWpIA" 19
+        , Lesson "IA Expert Academy" "Introdução teórica ao YOLO para detecção de objetos" "https://www.youtube.com/watch?v=sH-zuu-RVKo" 12
+        ]
+      )
+    , ( "processamento-de-linguagem-natural"
+      , [ Lesson "UNIVESP" "Processamento de Linguagem Natural - Introdução ao Processamento de Linguagem Natural" "https://www.youtube.com/watch?v=-TD6g2jffpI" 21
+        , Lesson "Curso em Vídeo" "Tokens: A Base da Linguagem para a IA - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=JfJJIrOhWwQ" 19
+        , Lesson "UNIVESP" "Processamento de Linguagem Natural - Embeddings" "https://www.youtube.com/watch?v=oMT1ohKN238" 20
+        , Lesson "UNIVESP" "Processamento de Linguagem Natural - Prática: Classificação de textos" "https://www.youtube.com/watch?v=RB3vG8fcDX0" 23
+        , Lesson "Aprendiz do Futuro" "O que são modelos Sequence-to-Sequence? | Deep Learning | NLP | Leonardo Ribeiro" "https://www.youtube.com/watch?v=1g2dG8L8Igc" 10
+        , Lesson "Aprendiz do Futuro" "Modelo Transformer | Mecanismo de atenção: Self-Attention | Deep Learning e NLP | Leonardo Ribeiro" "https://www.youtube.com/watch?v=9pEUkg_VHqg" 18
+        ]
+      )
+    , ( "aprendizado-por-reforco"
+      , [ Lesson "UNIVESP" "Aprendizado Profundo - Aprendizado por Reforço" "https://www.youtube.com/watch?v=5TIxUEqWc2A" 19
+        , Lesson "Data ICMC" "Aula 1 - Introdução ao Aprendizado por Reforço" "https://www.youtube.com/watch?v=2uXUK_4_JH4" 28
+        , Lesson "ufabc_hal" "9.3 - Inteligência Artificial - Processo de Decisão de Markov" "https://www.youtube.com/watch?v=GiPXPvk3OKc" 24
+        , Lesson "Born to be AI" "Introdução ao Aprendizado por Reforço - Q-learning - algoritmo e exemplo" "https://www.youtube.com/watch?v=_gszQfBHid0" 26
+        , Lesson "UNIVESP" "Aprendizado Profundo - Aprendizado por Reforço e as redes neurais" "https://www.youtube.com/watch?v=H5cBWL94y3c" 15
+        , Lesson "Arxiv Insights" "An introduction to Policy Gradient methods - Deep Reinforcement Learning (em inglês)" "https://www.youtube.com/watch?v=5P7I-xPq8u8" 20
+        ]
+      )
+    , ( "modelos-de-linguagem"
+      , [ Lesson "Curso em Vídeo" "LLM: A tecnologia por trás da IA textual - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=dqTZCknuctk" 19
+        , Lesson "Rocketseat" "Como um LLM realmente funciona (pra você não esquecer)" "https://www.youtube.com/watch?v=_cLTcLQN88Q" 24
+        , Lesson "Curso em Vídeo" "Design de Prompt: Introdução a Engenharia de Prompt - @CursoemVideo Inteligência Artificial" "https://www.youtube.com/watch?v=ATp4Q4UD-c8" 15
+        , Lesson "Código Fonte TV" "Engenharia de Prompt (Além da Tentativa e Erro) // Dicionário do Programador" "https://www.youtube.com/watch?v=abJe_kV1cJU" 16
+        , Lesson "Código Fonte TV" "RAG (Retrieval-Augmented Generation) // Dicionário do Programador" "https://www.youtube.com/watch?v=CuPKOGdA46Q" 15
+        ]
+      )
+    , ( "integracao-continua"
+      , [ Lesson "UNIVESP" "Engenharia de Software - Integração contínua" "https://www.youtube.com/watch?v=d_-GPwL7Ckw" 18
+        , Lesson "Fabio Akita" "Entendendo \"Devops\" para Iniciantes em Programação (Parte 1) | Série \"Começando aos 40\"" "https://www.youtube.com/watch?v=bwO8EZf0gLI" 48
+        , Lesson "Fernanda Kipper" "Criando um Workflow AUTOMATIZADO de CI com o Github Actions" "https://www.youtube.com/watch?v=F51HlrEeedw" 15
+        , Lesson "Código Fonte TV" "Containers // Dicionário do Programador" "https://www.youtube.com/watch?v=-pUZBovqRcU" 7
+        , Lesson "Código Fonte TV" "Canary Deployment (Implantando Mudanças aos Poucos em Produção) // Dicionário do Programador" "https://www.youtube.com/watch?v=nGXZmqovUmg" 10
+        ]
+      )
+    , ( "aplicacoes-front-end"
+      , [ Lesson "Rocketseat" "Simplificando o conceito de componentes e propriedades no React" "https://www.youtube.com/watch?v=00nfvN2UTZc" 9
+        , Lesson "Matheus Battisti - Hora de Codar" "Curso React: Trabalhando com props - #05" "https://www.youtube.com/watch?v=ZLtBdpwg8tI" 12
+        , Lesson "Matheus Battisti - Hora de Codar" "Curso React: useState na prática - #10" "https://www.youtube.com/watch?v=keEUn64Ceig" 10
+        , Lesson "Rocketseat" "React básico: o useEffect p/ chamada de API" "https://www.youtube.com/watch?v=L6raE_UfweY" 6
+        , Lesson "Matheus Battisti - Hora de Codar" "React Router: O guia completo para navegação em aplicativos React" "https://www.youtube.com/watch?v=7b42lVMdEjE" 25
+        , Lesson "Matheus Battisti - Hora de Codar" "Deploy de projeto React na Vercel - React, Vite e Vercel" "https://www.youtube.com/watch?v=e_92Fz99q18" 13
+        ]
+      )
+    , ( "apps-para-celular"
+      , [ Lesson "Rodrigo Gonçalves" "ANTES DE CRIAR UM APP REACT NATIVE: TUDO QUE VOCÊ PRECISA SABER SOBRE O EXPO EM 5 MINUTOS" "https://www.youtube.com/watch?v=2xIpIwil3-I" 5
+        , Lesson "Coffstack" "React Native (Expo) para Iniciantes - Seu Primeiro App do Zero!" "https://www.youtube.com/watch?v=FULK2o5TRiM" 42
+        , Lesson "Filipe Deschamps" "A Primeira Aula de Flutter Que Todo Mundo Deveria Ter" "https://www.youtube.com/watch?v=J4BVaXkwmM8" 40
+        , Lesson "Tiago Aguiar" "Como Criar Um Aplicativo Android Compose do Zero - Jetpack Compose Para Iniciantes Tutorial" "https://www.youtube.com/watch?v=WKz8SpPxZKk" 20
+        , Lesson "Desvendando o Código" "Gerando APK no React Native com Expo Go (Funcionando em 2026)" "https://www.youtube.com/watch?v=9yhYKiq8RW4" 14
+        , Lesson "Prof. Rogério Napoleão Jr." "COMO PUBLICAR UM APLICATIVO NA GOOGLE PLAY - PASSO-A-PASSO" "https://www.youtube.com/watch?v=9wNp4CUJAGk" 23
+        ]
+      )
+    , ( "rust"
+      , [ Lesson "Antonio Souza" "Aula 01 - Introdução ao Rust | Curso Rust do Zero ao Avançado" "https://www.youtube.com/watch?v=FCuL3BrVdds" 23
+        , Lesson "Rustando" "Curso de Rust #4 (Parte 2): Ownership, Referências e Slices - Entenda o sistema de memória do Rust" "https://www.youtube.com/watch?v=0gmJARCCPO8" 19
+        , Lesson "Antonio Souza" "Aula 31 - Lifetimes | Curso Rust do Zero ao Avançado" "https://www.youtube.com/watch?v=fOkW1sl8-zs" 15
+        , Lesson "Rustando" "Curso de Rust #10: Tratamento de Erros - panic!, Result e o operador ?" "https://www.youtube.com/watch?v=IgOrxvzHmGE" 41
+        , Lesson "Rustando" "Traits em Rust do zero (e por que generics não deixam o código lento) | Curso de Rust #11, Parte 3" "https://www.youtube.com/watch?v=1DJVTUTz9JM" 13
+        ]
+      )
+    , ( "programacao-logica"
+      , [ Lesson "UNIVESP" "Fundamentos Matemáticos para Computação - Programação Lógica" "https://www.youtube.com/watch?v=kX0UKwoD-cM" 18
+        , Lesson "Bruno Ferreira" "02 - Prolog - Fatos e Regras" "https://www.youtube.com/watch?v=Qn1KKsaPD80" 23
+        , Lesson "Edson Alves" "Paradigmas de Programação #14 - Paradigma Lógico: Unificação" "https://www.youtube.com/watch?v=aY_a61HUJhg" 26
+        , Lesson "Bruno Ferreira" "06 - Prolog - Recursão" "https://www.youtube.com/watch?v=wXUOCDTWR9A" 27
+        , Lesson "Bruno Ferreira" "09 - Prolog - Listas" "https://www.youtube.com/watch?v=1KfhlylEcLI" 26
+        , Lesson "Bruno Ferreira" "07 - Prolog - Comando de corte" "https://www.youtube.com/watch?v=IjrSlcYZZqU" 30
+        ]
+      )
+    , ( "computacao-quantica"
+      , [ Lesson "Código Fonte TV" "​ Computação Quântica do Zero // Dicionário do Programador" "https://www.youtube.com/watch?v=SUTKLyJ-5bo" 14
+        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Bits Quânticos" "https://www.youtube.com/watch?v=n1wQxA68Cws" 37
+        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Teletransporte Quântico" "https://www.youtube.com/watch?v=1nBTY_f-KAA" 25
+        , Lesson "Física com Precisão - Prof. Felipe Fanchini" "Algoritmo de Deutsch" "https://www.youtube.com/watch?v=Sb5WRs8XUuU" 39
+        , Lesson "3Blue1Brown" "But what is quantum computing? (Grover's Algorithm)" "https://www.youtube.com/watch?v=RQWpF2Gb-gU" 37
+        , Lesson "Minuto da Física" "Como computadores quânticos quebram a criptografia (Algoritmo de Shor Explicado)" "https://www.youtube.com/watch?v=jA2FxG95iU8" 20
+        ]
+      )
+    , ( "codigo-aberto"
+      , [ Lesson "Emilio Heinzmann" "Como começar a contribuir para projetos open source" "https://www.youtube.com/watch?v=TZN8aYmbLdA" 19
+        , Lesson "Tiago Matos" "Curso gratuito Git e Github #15 - Fazendo Fork de um repositório" "https://www.youtube.com/watch?v=n_GEGPuNNRA" 8
+        , Lesson "Dias de Dev" "Contribuindo para projetos open source - Criando um pull request real no GitHub | Dias de Dev" "https://www.youtube.com/watch?v=cdL_F3FiSWI" 10
+        , Lesson "Código Fonte TV" "CODE REVIEW (Como Essa Prática Funciona?) // Dicionário do Programador" "https://www.youtube.com/watch?v=_7W9pqWPyfc" 14
+        , Lesson "Código Fonte TV" "Licenças de Software (Você sabe diferenciar GNU, MIT e outros tipos?) // Dicionário do Programador" "https://www.youtube.com/watch?v=fPfzp6ov2bQ" 14
+        ]
+      )
+    , ( "carreira-e-entrevistas"
+      , [ Lesson "Larissa Kich" "Como colocar seu SITE no AR de GRAÇA com o GitHub Pages" "https://www.youtube.com/watch?v=q3vsAtijvgA" 6
+        , Lesson "Dev Magro | Carrilho" "O currículo PERFEITO para ESTAGIÁRIO/JÚNIOR em programação (Passo a passo)" "https://www.youtube.com/watch?v=Gx1H330JOgQ" 9
+        , Lesson "Augusto Galego" "LINKEDIN PARA DEVS (o mínimo pra conseguir vagas)" "https://www.youtube.com/watch?v=1VArcBQGTZw" 10
+        , Lesson "João Piccinin" "Como eu tentaria conseguir um estágio na programação hoje" "https://www.youtube.com/watch?v=_OULi2CrSh4" 18
+        , Lesson "Attekita Dev" "Leetcode para iniciantes (Como praticar algoritmos para passar nas melhores vagas)" "https://www.youtube.com/watch?v=koD6CbitGrY" 17
+        , Lesson "Attekita Dev" "Dicas para ENTREVISTA TÉCNICA de programação ( Guia programador )" "https://www.youtube.com/watch?v=9qo7Gu1mfvM" 10
+        ]
+      )
+    , ( "iniciacao-cientifica"
+      , [ Lesson "Programação Dinâmica" "Como funciona INICIAÇÃO CIENTÍFICA + Como escolher ORIENTADOR? | Diário de Pesquisa #10" "https://www.youtube.com/watch?v=2j33N2u3NAA" 16
+        , Lesson "Igor Eckert" "Como ler artigos científicos do ZERO (passo a passo ilustrado)" "https://www.youtube.com/watch?v=AX7nQt-eLZY" 11
+        , Lesson "Lucas Picanço" "Como usar o Google Acadêmico para fazer uma Revisão de Literatura." "https://www.youtube.com/watch?v=B8bw8gWvOGM" 9
+        , Lesson "Além do Lattes" "Problema de pesquisa - como definir" "https://www.youtube.com/watch?v=hCg8qfqXQOM" 8
+        , Lesson "Matemática com Profa Jaqueline Silva" "[LaTeX] Introdução ao LaTeX e ao Overleaf | Aula 01" "https://www.youtube.com/watch?v=Y1vdXYttLSA" 10
+        , Lesson "Além do Lattes" "Como ARRASAR na APRESENTAÇÃO de trabalho em EVENTO acadêmico" "https://www.youtube.com/watch?v=QgZc-zmKAzY" 9
         ]
       )
     ]
