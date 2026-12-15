@@ -39,7 +39,7 @@ The interface is in Portuguese.
 <table>
   <tr>
     <td><img src="docs/course.webp" alt="Course page with semesters, next lecture and finish date"></td>
-    <td><img src="docs/disciplina.webp" alt="A discipline with its modules, goals and lectures"></td>
+    <td><img src="docs/discipline.webp" alt="A discipline with its modules, goals and lectures"></td>
   </tr>
   <tr>
     <td colspan="2"><img src="docs/areas.webp" alt="Areas of computer science, each with its map of disciplines"></td>

@@ -36,7 +36,7 @@ seu navegador. O servidor local salva tudo como arquivos Markdown.
 <table>
   <tr>
     <td><img src="docs/course.webp" alt="Página do curso com semestres, próxima aula e data de término"></td>
-    <td><img src="docs/disciplina.webp" alt="Uma disciplina com módulos, objetivos e aulas"></td>
+    <td><img src="docs/discipline.webp" alt="Uma disciplina com módulos, objetivos e aulas"></td>
   </tr>
   <tr>
     <td colspan="2"><img src="docs/areas.webp" alt="Áreas da computação, cada uma com seu mapa de disciplinas"></td>
