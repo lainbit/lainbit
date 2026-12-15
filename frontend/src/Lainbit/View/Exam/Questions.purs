@@ -14,14 +14,14 @@ import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
 import Lainbit.Exam (areas, roster, weakest)
 import Lainbit.Exam.Days (toIso)
-import Lainbit.Exam.Questions (Answers, Figure, Piece, Question, Shelf)
+import Lainbit.Exam.Questions (Answers, Question, Shelf)
 import Lainbit.Exam.Questions as Bank
-import Lainbit.Markup as Markup
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
 import Lainbit.Types (Topic)
 import Lainbit.View.Exam.Desk (Desk, strip)
 import Lainbit.View.Exam.Logo (logo)
+import Lainbit.View.Exam.Paper (Mark(..), paper)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -292,53 +292,13 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       _ | Array.null shelves || loaded.key /= here -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
       Nothing -> R.p_ [ R.text "Ainda não temos questões desse jeito. Tente outro assunto ou outro ano." ]
-      Just q -> R.article
-        { key: q.id
-        , className: "question"
-        , children:
-            [ R.p { className: "question-origin", children: [ R.text (Bank.examName q.exam <> " " <> show q.year <> " · questão " <> show q.number <> languageName q.language <> " · " <> Bank.paperName q) ] }
-            , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.support) }
-            , R.p { className: "question-statement", children: lined q.statement }
-            , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.below) }
-            , R.div { className: "options-list", children: Array.mapWithIndex (optionOf q) q.options }
-            , verdict q
-            ]
-        }
+      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, after: verdict q }
 
-    pieceOf :: Piece -> JSX
-    pieceOf piece = case piece.image, piece.kind of
-      Just image, _ -> figureOf "question-figure" { image, alt: fromMaybe "" piece.alt, width: fromMaybe 0 piece.width, height: fromMaybe 0 piece.height }
-      _, Just "title" -> R.p { className: "question-title", children: lined text }
-      _, Just "source" -> R.p { className: "question-source", children: lined text }
-      _, _ -> R.p_ (lined text)
-      where
-      text = fromMaybe "" piece.text
-
-    imageOf q index = join (Array.index (fromMaybe [] q.optionImages) index)
-
-    optionOf q index text =
-      let
-        letter = Bank.letterAt index
-        state
-          | picked == Nothing = ""
-          | letter == q.answer = " is-right"
-          | picked == Just letter = " is-wrong"
-          | otherwise = " is-faded"
-      in
-        R.button
-          { key: letter
-          , type: "button"
-          , className: "option" <> state
-          , disabled: isJust picked
-          , onClick: handler_ (choose q letter)
-          , children:
-              [ R.span { className: "option-letter", children: [ R.text letter ] }
-              , case imageOf q index of
-                  Just figure | text == "" -> figureOf "option-figure" figure
-                  Just figure -> R.span { className: "option-body", children: [ R.span_ (lined text), figureOf "option-figure" figure ] }
-                  Nothing -> R.span_ (lined text)
-              ]
-          }
+    markOf q letter
+      | picked == Nothing = Open
+      | letter == q.answer = Right
+      | picked == Just letter = Wrong
+      | otherwise = Faded
 
     verdict q = case picked of
       Nothing -> empty
@@ -398,20 +358,6 @@ addCard owner q = do
   where
   withoutBlank blocks = if Array.all (\b -> b.text == "") blocks then [] else blocks
 
-figureOf :: String -> Figure -> JSX
-figureOf className figure = R.img
-  { className
-  , src: "questions/" <> figure.image
-  , alt: figure.alt
-  , width: show (figure.width * 2 / 3)
-  , height: show (figure.height * 2 / 3)
-  , loading: "lazy"
-  , draggable: false
-  }
-
-lined :: String -> Array JSX
-lined text = intercalate [ R.br {} ] (map Markup.render (split (Pattern "\n") text))
-
 creditOf :: String -> String
 creditOf = case _ of
   "enem" -> "Inep"
@@ -419,12 +365,6 @@ creditOf = case _ of
   "unicamp" -> "Comvest, Unicamp"
   "unesp" -> "Vunesp, Unesp"
   other -> Bank.examName other
-
-languageName :: Maybe String -> String
-languageName = case _ of
-  Just "en" -> " · inglês"
-  Just "es" -> " · espanhol"
-  _ -> ""
 
 counted :: Int -> String -> String -> String
 counted n one many = show n <> " " <> (if n == 1 then one else many)

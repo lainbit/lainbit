@@ -8,6 +8,11 @@
   background: var(--deep);
 }
 
+.code-block.is-marked {
+  outline: 2px solid color-mix(in srgb, var(--tone) 70%, transparent);
+  outline-offset: 2px;
+}
+
 .code-head {
   display: flex;
   align-items: center;

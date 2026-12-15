@@ -21,6 +21,15 @@ type Words =
   , openBeside :: String
   , rename :: String
   , duplicate :: String
+  , share :: String
+  , linkCopied :: String
+  , linkShown :: String
+  , sharedWithYou :: String
+  , sharedHint :: Int -> String
+  , keepCopy :: String
+  , keeping :: String
+  , badLink :: String
+  , opening :: String
   , pinToTop :: String
   , pinToSidebar :: String
   , unpin :: String
@@ -64,6 +73,15 @@ pt =
   , openBeside: "Abrir ao lado"
   , rename: "Renomear"
   , duplicate: "Duplicar"
+  , share: "Copiar link para compartilhar"
+  , linkCopied: "Link copiado. Quem abrir vê uma cópia desta página e pode guardar nas notas."
+  , linkShown: "Não deu para copiar sozinho. Copie o link da barra de endereço."
+  , sharedWithYou: "Página compartilhada com você"
+  , sharedHint: \cards -> "Isto é uma cópia. Guarde nas suas notas para editar" <> (if cards == 0 then "." else if cards == 1 then " e revisar o cartão." else " e revisar os " <> show cards <> " cartões.")
+  , keepCopy: "Guardar nas minhas notas"
+  , keeping: "Guardando…"
+  , badLink: "Este link está quebrado ou incompleto."
+  , opening: "Abrindo a página…"
   , pinToTop: "Fixar no topo"
   , pinToSidebar: "Fixar na lateral"
   , unpin: "Desafixar"
@@ -125,6 +143,15 @@ en =
   , openBeside: "Open on the side"
   , rename: "Rename"
   , duplicate: "Duplicate"
+  , share: "Copy link to share"
+  , linkCopied: "Link copied. Anyone who opens it sees a copy of this page and can keep it."
+  , linkShown: "Couldn't copy it for you. Copy the link from the address bar."
+  , sharedWithYou: "A page shared with you"
+  , sharedHint: \cards -> "This is a copy. Keep it in your notes to edit it" <> (if cards == 0 then "." else if cards == 1 then " and review its card." else " and review its " <> show cards <> " cards.")
+  , keepCopy: "Keep in my notes"
+  , keeping: "Keeping…"
+  , badLink: "This link is broken or incomplete."
+  , opening: "Opening the page…"
   , pinToTop: "Pin to top"
   , pinToSidebar: "Pin to sidebar"
   , unpin: "Unpin"

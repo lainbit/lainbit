@@ -9,6 +9,8 @@ import Lainbit.View.Exam.Essays (mkEssays)
 import Lainbit.View.Exam.Mocks (mkMocks)
 import Lainbit.View.Exam.Questions (mkQuestions)
 import Lainbit.View.Exam.Setup (mkSetup)
+import Lainbit.View.Exam.Sisu (mkSisu)
+import Lainbit.View.Exam.Sitting (mkSitting)
 import Lainbit.View.Exam.Subjects (mkSubjects)
 import Lainbit.View.Exam.Timer (mkTimer)
 import Lainbit.View.Exam.Today (today)
@@ -25,6 +27,8 @@ mkExam = do
   mocks <- mkMocks
   questions <- mkQuestions
   setup <- mkSetup
+  sitting <- mkSitting
+  sisu <- mkSisu
   timer <- mkTimer
   pure \corner desk -> case corner of
     Today | desk.plan.ready -> today (timer unit) desk
@@ -33,5 +37,7 @@ mkExam = do
     Essays -> essays desk
     EssayOn id -> essay { timer: timer unit, desk, id }
     Mocks -> mocks desk
+    Sitting id -> sitting { desk, timer: timer unit, id }
+    Sisu -> sisu desk
     Questions topic -> questions { desk, topic }
     _ -> setup desk

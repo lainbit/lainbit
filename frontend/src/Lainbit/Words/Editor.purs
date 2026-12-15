@@ -74,6 +74,8 @@ type Words =
       , codeIn :: String -> String
       , run :: String
       , runHint :: String
+      , runMany :: Int -> String
+      , runManyHint :: Int -> String
       , runAlone :: String
       , runAloneHint :: String
       , stop :: String
@@ -167,9 +169,11 @@ pt =
       , languageName: identity
       , codeIn: \language -> "Código em " <> language
       , run: "Rodar"
-      , runHint: "Rodar este bloco e os de cima (Shift+Enter)"
+      , runHint: "Rodar este bloco (Shift+Enter)"
+      , runMany: \amount -> "Rodar " <> count amount "bloco" "blocos"
+      , runManyHint: \amount -> "Roda em ordem os " <> number amount <> " blocos desta linguagem, do primeiro da página até este. O que um define, o de baixo usa. (Shift+Enter)"
       , runAlone: "Só este"
-      , runAloneHint: "Rodar só este bloco, sem os de cima (Ctrl+Shift+Enter)"
+      , runAloneHint: "Roda só este bloco, sem os de cima. Nomes definidos lá em cima não existem aqui. (Ctrl+Shift+Enter)"
       , stop: "Parar"
       , clear: "Limpar saída"
       , queued: "Esperando os blocos de cima…"
@@ -258,9 +262,11 @@ en =
       , languageName: \language -> if language == "texto" then "text" else language
       , codeIn: \language -> if language == "" || language == "texto" then "Code" else "Code in " <> language
       , run: "Run"
-      , runHint: "Run this block and the ones above (Shift+Enter)"
+      , runHint: "Run this block (Shift+Enter)"
+      , runMany: \amount -> "Run " <> count amount "block" "blocks"
+      , runManyHint: \amount -> "Runs the " <> number amount <> " blocks in this language in order, from the first on the page down to this one. What one defines, the next can use. (Shift+Enter)"
       , runAlone: "Only this"
-      , runAloneHint: "Run only this block, without the ones above (Ctrl+Shift+Enter)"
+      , runAloneHint: "Runs only this block, without the ones above. Names defined up there do not exist here. (Ctrl+Shift+Enter)"
       , stop: "Stop"
       , clear: "Clear output"
       , queued: "Waiting for the blocks above…"

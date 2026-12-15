@@ -59,7 +59,9 @@ type Props =
   , outcome :: Maybe Outcome
   , onRun :: Effect Unit
   , onRunAlone :: Effect Unit
-  , alone :: Boolean
+  , count :: Int
+  , marked :: Boolean
+  , onPreview :: Int -> Effect Unit
   , onStop :: Effect Unit
   , onClear :: Effect Unit
   }
@@ -109,32 +111,45 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
     choices = if known || props.snippet.language == "" then languages else Array.cons props.snippet.language languages
     option name = { value: name, label: words.code.languageName name, hint: "" }
     busy = maybe false isBusy props.outcome
+    many = props.count > 1
     runner = case Run.runnable props.snippet.language of
       Nothing -> empty
       Just _ -> R.button
         { className: "code-run" <> if busy then " is-busy" else ""
         , type: "button"
-        , title: if busy then words.code.stop else words.code.runHint
+        , title:
+            if busy then words.code.stop
+            else if many then words.code.runManyHint props.count
+            else words.code.runHint
         , onMouseDown: handler preventDefault \_ -> pure unit
+        , onMouseEnter: handler_ (props.onPreview props.count)
+        , onMouseLeave: handler_ (props.onPreview 0)
         , onClick: handler_ (if busy then props.onStop else props.onRun)
         , children:
             [ if busy then Icon.stop else Icon.play
-            , R.span_ [ R.text (if busy then words.code.stop else words.code.run) ]
+            , R.span_
+                [ R.text
+                    if busy then words.code.stop
+                    else if many then words.code.runMany props.count
+                    else words.code.run
+                ]
             ]
         }
     single = case Run.runnable props.snippet.language of
-      Just _ | not busy && not props.alone -> R.button
+      Just _ | not busy && many -> R.button
         { className: "code-run is-quiet"
         , type: "button"
         , title: words.code.runAloneHint
         , onMouseDown: handler preventDefault \_ -> pure unit
+        , onMouseEnter: handler_ (props.onPreview 1)
+        , onMouseLeave: handler_ (props.onPreview 0)
         , onClick: handler_ props.onRunAlone
-        , children: [ R.span_ [ R.text words.code.runAlone ] ]
+        , children: [ Icon.play, R.span_ [ R.text words.code.runAlone ] ]
         }
       _ -> empty
 
   pure $ R.div
-    { className: "code-block"
+    { className: if props.marked then "code-block is-marked" else "code-block"
     , onFocus: handler_ props.onFocus
     , children:
         [ R.div

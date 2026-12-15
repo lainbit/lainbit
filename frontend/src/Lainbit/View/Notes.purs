@@ -134,6 +134,7 @@ mkNotes = do
     styles <- useRef ([] :: Array Mark)
     linkRequests /\ setLinkRequests <- useState 0
     outputs /\ setOutputs <- useState (Map.empty :: Map Int Outcome)
+    preview /\ setPreview <- useState' ([] :: Array Int)
 
     let
       doc = history.current
@@ -285,6 +286,7 @@ mkNotes = do
 
     useEffect name do
       setOutputs (const Map.empty)
+      setPreview []
       pure (pure unit)
 
     useEffect { isLoaded: isJust loaded, foldedTexts } do
@@ -811,7 +813,9 @@ mkNotes = do
         , outcome: Map.lookup row.id outputs
         , onRun: for_ (Run.runnable snippet.language) (runCells cells)
         , onRunAlone: for_ (Run.runnable snippet.language) (runCells (Array.takeEnd 1 cells))
-        , alone: Array.length cells < 2
+        , count: Array.length cells
+        , marked: Array.elem row.id preview
+        , onPreview: \amount -> setPreview (map _.id (Array.takeEnd amount cells))
         , onStop: for_ (Run.runnable snippet.language) Run.stop
         , onClear: setOutputs (Map.delete row.id)
         }

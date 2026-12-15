@@ -135,11 +135,13 @@ strip here = R.nav
       , { corner: Essays, label: "Redação" }
       , { corner: Mocks, label: "Simulados" }
       , { corner: Questions "", label: "Questões" }
+      , { corner: Sisu, label: "Sisu" }
       ]
   }
   where
   isHere corner = case corner, here of
     Questions _, Questions _ -> true
+    Mocks, Sitting _ -> true
     _, _ -> corner == here
 
   link { corner, label } = R.a

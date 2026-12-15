@@ -44,11 +44,12 @@ data Route
   | Progress
   | Review
   | Page String
+  | Shared String
   | Exam Corner
 
 derive instance Eq Route
 
-data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Questions String | Setup
+data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Sitting String | Sisu | Questions String | Setup
 
 derive instance Eq Corner
 
@@ -104,12 +105,16 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "revisao" ] -> Review
   [ "#", "progresso" ] -> Progress
   [ "#", "pagina", name ] | name /= "" -> Page (decodeSegment name)
+  [ "#", "compartilhada", code ] | code /= "" -> Shared code
   [ "#", "vestibular" ] -> Exam Today
   [ "#", "vestibular", "semana" ] -> Exam Week
   [ "#", "vestibular", "materias" ] -> Exam Subjects
   [ "#", "vestibular", "redacao" ] -> Exam Essays
   [ "#", "vestibular", "redacao", id ] -> Exam (EssayOn (decodeSegment id))
   [ "#", "vestibular", "simulados" ] -> Exam Mocks
+  [ "#", "vestibular", "prova" ] -> Exam (Sitting "")
+  [ "#", "vestibular", "prova", id ] -> Exam (Sitting (decodeSegment id))
+  [ "#", "vestibular", "sisu" ] -> Exam Sisu
   [ "#", "vestibular", "questoes" ] -> Exam (Questions "")
   [ "#", "vestibular", "questoes", slug ] -> Exam (Questions (decodeSegment slug))
   [ "#", "vestibular", "ajustes" ] -> Exam Setup
@@ -130,6 +135,7 @@ href = case _ of
   Review -> "#/revisao"
   Progress -> "#/progresso"
   Page name -> "#/pagina/" <> encodeSegment name
+  Shared code -> "#/compartilhada/" <> code
   Exam corner -> "#/vestibular" <> case corner of
     Today -> ""
     Week -> "/semana"
@@ -137,6 +143,9 @@ href = case _ of
     Essays -> "/redacao"
     EssayOn id -> "/redacao/" <> encodeSegment id
     Mocks -> "/simulados"
+    Sitting "" -> "/prova"
+    Sitting id -> "/prova/" <> encodeSegment id
+    Sisu -> "/sisu"
     Questions "" -> "/questoes"
     Questions slug -> "/questoes/" <> encodeSegment slug
     Setup -> "/ajustes"
