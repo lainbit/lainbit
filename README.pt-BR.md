@@ -19,7 +19,8 @@ São 8 semestres. O primeiro começa com Python e um pouco de matemática, o qua
 chega em algoritmos, C e banco de dados, e os últimos passam por compiladores,
 sistemas operacionais, aprendizado de máquina e sistemas distribuídos. Cada uma
 das 43 disciplinas (33 obrigatórias e 10 optativas) segue um único curso, da
-primeira aula à última.
+primeira aula à última. A maioria foi gravada em universidades públicas, como
+UNIVESP, UFABC, UFSCar e UFU. Dá umas 1.070 aulas, perto de 350 horas.
 
 Você assiste dentro do app e anota do lado do vídeo, com o minuto em que estava.
 Cada módulo tem alguns objetivos para ir marcando, e o que valer a pena lembrar
