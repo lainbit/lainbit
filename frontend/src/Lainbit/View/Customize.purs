@@ -45,7 +45,7 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
       , _aria: Object.singleton "selected" (if title == shown then "true" else "false")
       , className: if title == shown then "is-active" else ""
       , onClick: handler_ (setShown title)
-      , children: [ R.text title ]
+      , children: [ tabIcon title, R.span_ [ R.text title ] ]
       }
 
     controls title = fragment (map (control settings choose) (Array.concatMap _.settings (Array.filter (\s -> s.title == title) sections)))
@@ -57,10 +57,20 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
     , tabIndex: -1
     , _aria: Object.fromHomogeneous { modal: "true", labelledby: titleId }
     , children:
-        [ R.header_
-            [ R.h2 { id: titleId, children: [ R.text "Personalizar" ] }
-            , R.button { type: "button", title: "Fechar (Esc)", onClick: handler_ close, children: [ Icon.close ] }
-            ]
+        [ R.header
+            { className: "customize-banner"
+            , children:
+                [ R.div
+                    { className: "customize-heading"
+                    , children:
+                        [ R.h2 { id: titleId, children: [ R.text "Personalizar" ] }
+                        , R.p_ [ R.text "Deixe o lainbit com a sua cara" ]
+                        ]
+                    }
+                , R.img { className: "customize-bear", src: "art/bit.webp", alt: "", draggable: false }
+                , R.button { type: "button", className: "customize-close", title: "Fechar (Esc)", onClick: handler_ close, children: [ Icon.close ] }
+                ]
+            }
         , R.div
             { className: "customize-tabs"
             , role: "tablist"
@@ -82,6 +92,14 @@ mkCustomize = component "Customize" \{ settings, change, isOpen, opener, close, 
           else R.button { type: "button", className: "reset", onClick: handler_ (change Object.empty), children: [ Icon.undo, R.text "Voltar tudo ao padrão" ] }
         ]
     }
+
+tabIcon :: String -> JSX
+tabIcon = case _ of
+  "Cores" -> Icon.paint
+  "Texto" -> Icon.text
+  "Página" -> Icon.page
+  "Diário" -> Icon.day
+  _ -> Icon.copy
 
 drawerId :: String
 drawerId = "customize"
