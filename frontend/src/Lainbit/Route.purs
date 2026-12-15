@@ -25,6 +25,7 @@ import Effect (Effect)
 import Effect.Exception (try)
 import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Browser (call, find, get, hear, page, run, thing)
+import Lainbit.Language (isBrazilian)
 import Web.DOM.Element as Element
 import Web.DOM.ParentNode (QuerySelector(..))
 import Web.HTML (window)
@@ -141,7 +142,11 @@ href = case _ of
     Setup -> "/ajustes"
 
 current :: Effect Route
-current = parse <$> currentHash
+current = reachable <<< parse <$> currentHash
+  where
+  reachable = case _ of
+    Exam _ | not isBrazilian -> Journal
+    route -> route
 
 opening :: Route -> Effect Route
 opening start = do

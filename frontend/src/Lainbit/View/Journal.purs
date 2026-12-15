@@ -4,7 +4,8 @@ import Prelude
 
 import Control.Alternative ((<|>))
 import Data.Array as Array
-import Data.Maybe (Maybe(..), fromMaybe, maybe)
+import Data.Int as Int
+import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Data.String (Pattern(..), split, stripSuffix, take)
 import Lainbit.Art (edge)
 import Lainbit.Dom (journalDay, lastDays, pageTitle, weekday)
@@ -17,6 +18,7 @@ import Lainbit.View.Page (Workspace)
 import Lainbit.View.Lectures (roomOf)
 import Lainbit.View.Path (nextLesson, nextOnPath)
 import Lainbit.View.Topic (courseTopics)
+import Lainbit.Words.App (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -56,8 +58,8 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
       { key: name
       , className: "week-day" <> (if name == today then " is-today" else "") <> (if Array.elem name earlier then " is-written" else "")
       , href: href (if name == today then Journal else Page name)
-      , title: pageTitle name <> (if Array.elem name earlier then " · você escreveu" else "")
-      , children: [ R.span_ [ R.text (if name == today then "hoje" else weekday name) ], R.strong_ [ R.text (fromMaybe "" (journalDay name)) ] ]
+      , title: pageTitle name <> (if Array.elem name earlier then words.day.written else "")
+      , children: [ R.span_ [ R.text (if name == today then words.day.today else weekday name) ], R.strong_ [ R.text (fromMaybe "" (journalDay name)) ] ]
       }
 
     due = maybe 0 _.dueCards stats
@@ -66,7 +68,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
     next = if course == Computing then nextOnPath plan else withStatus Learning <|> withStatus Available
     lecture = if course == Computing then nextLesson visits plan else Nothing
     action
-      | due > 0 = Just { target: Review, label: if due == 1 then "Revisar 1 cartão" else "Revisar " <> show due <> " cartões" }
+      | due > 0 = Just { target: Review, label: words.day.reviewCards due }
       | otherwise = map watch lecture <|> map study next
 
   pure $ R.div
@@ -81,7 +83,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
                 , maybe empty invite action
                 , breeze (Array.length (Array.filter (\t -> t.status == Learned) plan.topics))
                 , if gusts == 0 then empty else keyed (show gusts) gust
-                , R.button { type: "button", className: "tree-shake", title: "Balançar a árvore", onClick: handler_ (setGusts (_ + 1)) }
+                , R.button { type: "button", className: "tree-shake", title: words.day.shake, onClick: handler_ (setGusts (_ + 1)) }
                 ]
             }
         , R.div
@@ -101,7 +103,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
                   <> map pastDay (Array.take shown earlier)
                   <>
                     [ if Array.length earlier > shown then R.button
-                        { type: "button", onClick: handler_ (setShown (_ + 10)), children: [ R.text "Dias anteriores" ] }
+                        { type: "button", onClick: handler_ (setShown (_ + 10)), children: [ R.text words.day.earlier ] }
                       else empty
                     ]
             }
@@ -116,13 +118,13 @@ dateTitle today extra = case split (Pattern ", ") (pageTitle today) of
 type Action = { target :: Route, label :: String }
 
 study :: Topic -> Action
-study topic = { target: Topic topic.slug, label: (if topic.status == Learning then "Continuar " else "Começar ") <> topic.title }
+study topic = { target: Topic topic.slug, label: (if topic.status == Learning then words.day.continue else words.day.start) topic.title }
 
 link :: Action -> JSX
 link { target, label } = R.a { href: href target, children: [ R.text label ] }
 
 watch :: { topic :: Topic, lesson :: Lesson, number :: Int } -> Action
-watch { topic, lesson, number } = { target: roomOf topic lesson, label: "Assistir a aula " <> show number <> " de " <> topic.title }
+watch { topic, lesson, number } = { target: roomOf topic lesson, label: words.day.watch number topic.title }
 
 lectureStep :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
 lectureStep { topic, lesson, number } = R.a
@@ -133,7 +135,7 @@ lectureStep { topic, lesson, number } = R.a
       , R.span
           { className: "next-step-text"
           , children:
-              [ R.small_ [ R.text ("Próxima aula · " <> topic.title <> " · " <> show number <> " de " <> show (Array.length topic.lessons) <> " · " <> show lesson.minutes <> " min") ]
+              [ R.small_ [ R.text (words.day.nextLecture { topic: topic.title, number, total: Array.length topic.lessons, minutes: lesson.minutes }) ]
               , R.strong_ [ R.text lesson.title ]
               ]
           }
@@ -152,7 +154,7 @@ nextStep topic = R.a
       , R.span
           { className: "next-step-text"
           , children:
-              [ R.small_ [ R.text (if topic.status == Learning then "Continue de onde parou" else "Próximo assunto") ]
+              [ R.small_ [ R.text (if topic.status == Learning then words.day.pickUp else words.day.nextTopic) ]
               , R.strong_ [ R.text topic.title ]
               ]
           }
@@ -194,7 +196,7 @@ petal index = R.span
 streak :: Int -> JSX
 streak days
   | days == 0 = empty
-  | otherwise = R.a { className: "streak", href: href Progress, children: [ R.text (if days == 1 then "1 dia seguido" else show days <> " dias seguidos") ] }
+  | otherwise = R.a { className: "streak", href: href Progress, children: [ R.text (words.day.streak days) ] }
 
 monthOf :: String -> String
-monthOf = take 3 <<< fromMaybe "" <<< Array.last <<< split (Pattern " ") <<< pageTitle
+monthOf = take 3 <<< fromMaybe "" <<< Array.last <<< Array.filter (isNothing <<< Int.fromString) <<< split (Pattern " ") <<< pageTitle

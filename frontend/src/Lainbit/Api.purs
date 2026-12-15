@@ -35,6 +35,7 @@ import Lainbit.Route (encodeSegment)
 import Foreign.Object as Object
 import Web.File.Blob as Blob
 import Lainbit.Types (Ahead, Block, Card, Grade, Page, PageInfo, Roadmap, Stats, TopicUpdate, gradeName)
+import Lainbit.Words.App (words)
 
 run :: forall a. (String -> Effect Unit) -> Aff a -> (a -> Effect Unit) -> Effect Unit
 run onError request onSuccess = runAff_ finish request
@@ -106,7 +107,7 @@ fetched method path body = do
   isOk <- liftEffect (Browser.get "ok" response)
   status <- liftEffect (Browser.get "status" response)
   if isOk then pure text
-  else throwError (error (if text == "" then "Erro HTTP " <> show (status :: Int) else text))
+  else throwError (error (if text == "" then words.httpError status else text))
 
 keepaliveLimit :: Number
 keepaliveLimit = 60000.0
