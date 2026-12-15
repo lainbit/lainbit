@@ -67,7 +67,9 @@
   &::after {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgb(12 9 20 / 62%), rgb(12 9 20 / 0%) 75%);
+    background:
+      radial-gradient(ellipse 70% 90% at 0% 100%, rgb(12 9 20 / 55%), rgb(12 9 20 / 0%) 70%),
+      linear-gradient(to top, rgb(12 9 20 / 78%), rgb(12 9 20 / 30%) 55%, rgb(12 9 20 / 0%) 90%);
     content: "";
   }
 
@@ -80,14 +82,15 @@
     margin: 0;
     font-size: 26px;
     letter-spacing: -0.01em;
-    text-shadow: 0 1px 2px rgb(0 0 0 / 30%);
+    text-shadow: 0 1px 2px rgb(0 0 0 / 55%), 0 2px 12px rgb(0 0 0 / 35%);
   }
 
   & p {
     margin: 2px 0 0;
-    color: rgb(255 248 234 / 88%);
+    color: #fff8ea;
     font-size: 14.5px;
-    font-weight: 500;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 60%), 0 1px 10px rgb(0 0 0 / 40%);
   }
 }
 
@@ -123,12 +126,12 @@
   right: 12px;
   padding: 8px;
   border-radius: 12px;
-  background: rgb(12 9 20 / 30%);
+  background: rgb(12 9 20 / 50%);
   color: #fff8ea;
   backdrop-filter: none;
 
   &:hover {
-    background: rgb(12 9 20 / 50%);
+    background: rgb(12 9 20 / 68%);
   }
 }
 
