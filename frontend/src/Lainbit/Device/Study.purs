@@ -35,6 +35,7 @@ import Lainbit.Exam.Days (Day, fromIso, toIso)
 import Lainbit.Memory as Memory
 import Lainbit.Route (todayIso)
 import Lainbit.Types (Ahead, Grade, Status(..), TopicUpdate)
+import Lainbit.Words.Study (words)
 
 type Plan =
   { known :: Array { card :: Card, remembered :: Remembered }
@@ -112,7 +113,7 @@ answered = unsafePerformEffect (Ref.new [])
 review :: { cardId :: String, grade :: Grade } -> Effect Int
 review { cardId, grade } = do
   alive <- allCards <$> readPages
-  unless (Array.any (\card -> card.cardId == cardId) alive) (throw "Esse cartão não existe mais nas suas notas.")
+  unless (Array.any (\card -> card.cardId == cardId) alive) (throw words.errors.cardGone)
   today <- getToday
   progress <- readProgressWith [ "activity" ]
   let
@@ -134,11 +135,11 @@ takeBack cardId = do
       reviseProgress [ "activity" ] \progress -> act last.day (-1) progress
         { cards = Object.alter (const last.before) cardId progress.cards, reviews = progress.reviews - 1 }
       dueCount
-    _ -> throw "Não dá mais para desfazer essa resposta."
+    _ -> throw words.errors.cantUndo
 
 updateTopic :: String -> TopicUpdate -> Curriculum -> Effect Unit
 updateTopic slug update curriculum = case Array.find (\{ subject } -> subject.slug == slug) curriculum.topics of
-  Nothing -> throw "Esse tópico não existe."
+  Nothing -> throw words.errors.noTopic
   Just { subject } -> do
     today <- getToday
     reviseProgress [ "topics" ] \progress ->

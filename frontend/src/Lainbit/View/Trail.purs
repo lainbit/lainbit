@@ -25,6 +25,7 @@ import React.Basic.DOM.SVG as SVG
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useState, (/\))
 import React.Basic.Hooks as React
+import Lainbit.Words.Study (words)
 
 type Props =
   { track :: String
@@ -57,12 +58,12 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
           , children:
               [ edge
               , art "Foundations"
-              , R.h1_ [ R.text "Áreas" ]
-              , R.p_ [ R.text ("A computação inteira em " <> show (Array.length own) <> " áreas. Os números são a ordem do curso; as optativas esperam até dar vontade.") ]
+              , R.h1_ [ R.text words.trail.areas ]
+              , R.p_ [ R.text (words.trail.lead (Array.length own)) ]
               , maybe empty begin next
               ]
           }
-      , R.nav { className: "area-tiles", _aria: Object.singleton "label" "Áreas", children: map tile own }
+      , R.nav { className: "area-tiles", _aria: Object.singleton "label" words.trail.areas, children: map tile own }
       , R.div { className: "subjects", children: map subject (Array.filter (\t -> t.track == chosen) own) }
       ]
   }
@@ -87,7 +88,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
             { className: "area-tile-text"
             , children:
                 [ R.strong_ [ R.text track.name ]
-                , R.small_ [ R.text (show track.learned <> " de " <> show (Array.length inTrack)) ]
+                , R.small_ [ R.text (words.outOf track.learned (Array.length inTrack)) ]
                 , R.span { className: "area-tile-bar", style: R.css { "--done": show (track.learned * 100 / max 1 (Array.length inTrack)) <> "%" } }
                 ]
             }
@@ -99,7 +100,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
 
   begin topic = R.div
     { className: "actions"
-    , children: [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then "Continuar " else "Começar por ") <> topic.title) ] } ]
+    , children: [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then words.path.continue else words.path.startWith) topic.title) ] } ]
     }
 
   subject :: Track -> JSX
@@ -113,7 +114,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
             , children:
                 [ R.header_
                     [ R.h2_ [ R.text track.name ]
-                    , R.p_ [ R.text (if track.learned == 0 then counted inTrack else show track.learned <> " de " <> show track.total <> " aprendidos") ]
+                    , R.p_ [ R.text (if track.learned == 0 then counted inTrack else words.trail.learned track.learned track.total) ]
                     , teacherChoice track (Teachers.available inTrack)
                     ]
                 , R.div
@@ -142,8 +143,8 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
     , children:
         [ R.header_
             [ R.h3_ [ R.text topic.title ]
-            , R.a { className: "button", href: href (Topic topic.slug), children: [ R.text "Abrir com notas" ] }
-            , R.button { type: "button", title: "Fechar", onClick: handler_ (unfold topic.slug), children: [ Icon.close ] }
+            , R.a { className: "button", href: href (Topic topic.slug), children: [ R.text words.trail.open ] }
+            , R.button { type: "button", title: words.close, onClick: handler_ (unfold topic.slug), children: [ Icon.close ] }
             , R.p_ [ R.text topic.summary ]
             , before topic
             ]
@@ -172,7 +173,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
 
   numbered step = R.span { className: "stop-step", children: [ R.text (show step) ] }
 
-  optional topic = if isNothing topic.step then R.small_ [ R.text "optativa" ] else empty
+  optional topic = if isNothing topic.step then R.small_ [ R.text words.trail.elective ] else empty
 
   badge = case _ of
     Learned -> R.span { className: "stop-check", children: [ Icon.check ] }
@@ -185,34 +186,28 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
 
   progressOf topic
     | topic.status == Learned || Array.null (goalsDone topic) = empty
-    | otherwise = R.small_ [ R.text (show (Array.length (goalsDone topic)) <> " de " <> show (Array.length topic.goals)) ]
+    | otherwise = R.small_ [ R.text (words.outOf (Array.length (goalsDone topic)) (Array.length topic.goals)) ]
 
   before topic = case Array.filter (\t -> Array.elem t.slug topic.prereqs && t.status /= Learned) topics of
     [] -> empty
-    missing -> R.p { className: "unfolded-before", children: [ R.text "Fica mais fácil depois de " ] <> Array.intercalate [ R.text ", " ] (map (\t -> [ R.a { key: t.slug, href: href (Topic t.slug), children: [ R.text t.title ] } ]) missing) }
+    missing -> R.p { className: "unfolded-before", children: [ R.text words.trail.easierAfter ] <> Array.intercalate [ R.text ", " ] (map (\t -> [ R.a { key: t.slug, href: href (Topic t.slug), children: [ R.text t.title ] } ]) missing) }
 
   teacherChoice track names
     | Array.null names = empty
     | otherwise = select
         { id: ""
         , className: "teacher-choice"
-        , label: "Professor preferido em " <> track.name
+        , label: words.trail.teacher track.name
         , align: Start
         , value: fromMaybe "" (Teachers.preferred teachers track.track)
-        , options: [ { value: "", label: "Qualquer professor", hint: "" } ] <> map teacherOption names
+        , options: [ { value: "", label: words.trail.anyTeacher, hint: "" } ] <> map teacherOption names
         , onChange: \name -> prefer track.track (if name == "" then Nothing else Just name)
         }
 
   teacherOption name = { value: name, label: name, hint: "" }
 
 counted :: Array Topic -> String
-counted topics = case Array.length topics, Array.length (Array.filter (isNothing <<< _.step) topics) of
-  total, optional | optional == total -> amount total "disciplina optativa" "disciplinas optativas"
-  total, 0 -> amount total "disciplina" "disciplinas"
-  total, optional -> amount total "disciplina" "disciplinas" <> ", " <> amount optional "optativa" "optativas"
-
-amount :: Int -> String -> String -> String
-amount count one many = show count <> " " <> if count == 1 then one else many
+counted topics = words.trail.subjects { total: Array.length topics, optional: Array.length (Array.filter (isNothing <<< _.step) topics) }
 
 areaId :: String -> String
 areaId track = "area-" <> track

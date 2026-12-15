@@ -3,7 +3,8 @@ module Lainbit.View.Progress (mkProgress) where
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..))
+import Data.Int as Int
+import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String.CodeUnits as String
 import Effect (Effect)
 import Lainbit.Api as Api
@@ -14,6 +15,7 @@ import React.Basic (JSX)
 import React.Basic.DOM as R
 import React.Basic.Hooks (Component, component, useEffectOnce, useState', (/\))
 import React.Basic.Hooks as React
+import Lainbit.Words.Study (words)
 
 mkProgress :: Component { onError :: String -> Effect Unit }
 mkProgress = component "Progress" \{ onError } -> React.do
@@ -24,7 +26,7 @@ mkProgress = component "Progress" \{ onError } -> React.do
     pure (pure unit)
 
   pure case loaded of
-    Nothing -> R.p { className: "muted", children: [ R.text "Carregando..." ] }
+    Nothing -> R.p { className: "muted", children: [ R.text words.loading ] }
     Just stats -> view stats
 
 view :: Stats -> JSX
@@ -36,8 +38,8 @@ view stats = R.div
           , children:
               [ edge
               , art "flame"
-              , R.h1_ [ R.text (streakTitle stats.streak) ]
-              , R.p_ [ R.text ("Nível " <> show stats.level <> ". Faltam " <> show (stats.levelEnd - stats.xp) <> " XP para o próximo.") ]
+              , R.h1_ [ R.text (words.progress.streak stats.streak) ]
+              , R.p_ [ R.text (words.progress.level stats.level (stats.levelEnd - stats.xp)) ]
               , R.div
                   { className: "level-bar"
                   , role: "img"
@@ -49,10 +51,10 @@ view stats = R.div
       , R.div
           { className: "stat-cards"
           , children:
-              [ statCard "Revisões feitas" stats.reviews
-              , statCard "Cartões para hoje" stats.dueCards
-              , statCard "Assuntos estudando" stats.learning
-              , statCard "Assuntos aprendidos" stats.learned
+              [ statCard words.progress.reviews stats.reviews
+              , statCard words.progress.due stats.dueCards
+              , statCard words.progress.learning stats.learning
+              , statCard words.progress.learned stats.learned
               ]
           }
       , calendar stats.heatmap
@@ -84,8 +86,8 @@ calendar days = R.section
       [ R.div
           { className: "calendar-head"
           , children:
-              [ R.h2_ [ R.text "Seus dias de estudo" ]
-              , R.span { className: "muted", children: [ R.text (studied <> " nos últimos 6 meses") ] }
+              [ R.h2_ [ R.text words.progress.days ]
+              , R.span { className: "muted", children: [ R.text (words.progress.studied active) ] }
               ]
           }
       , R.div
@@ -97,7 +99,7 @@ calendar days = R.section
                   , children:
               [ R.div
                   { className: "weekdays"
-                  , children: map (\name -> R.span_ [ R.text name ]) [ "", "seg", "", "qua", "", "sex", "" ]
+                  , children: map (\name -> R.span_ [ R.text name ]) words.progress.weekdays
                   }
               , R.div
                   { className: "calendar-grid"
@@ -112,13 +114,12 @@ calendar days = R.section
           }
       , R.div
           { className: "legend"
-          , children: [ R.span_ [ R.text "Menos" ] ] <> map (\heat -> R.span { className: "cell heat-" <> show heat }) [ 0, 1, 2, 3, 4 ] <> [ R.span_ [ R.text "Mais" ] ]
+          , children: [ R.span_ [ R.text words.progress.less ] ] <> map (\heat -> R.span { className: "cell heat-" <> show heat }) [ 0, 1, 2, 3, 4 ] <> [ R.span_ [ R.text words.progress.more ] ]
           }
       ]
   }
   where
   active = Array.length (Array.filter (\d -> d.count > 0) days)
-  studied = if active == 1 then "1 dia estudado" else show active <> " dias estudados"
   weeks = Array.mapWithIndex (\index d -> { index, d }) (everyWeek days)
   month { index, d } =
     let
@@ -128,38 +129,14 @@ calendar days = R.section
       R.span_ [ R.text (if previous == Just current || index == 0 && String.slice 8 10 d.day > "07" then "" else monthName current) ]
   cell index d = R.div
     { className: "cell heat-" <> show (heatOf d.count) <> if index == Array.length days - 1 then " is-today" else ""
-    , title: d.day <> ": " <> amount d.count
+    , title: d.day <> ": " <> words.progress.activity d.count
     }
 
 everyWeek :: Array DayCount -> Array DayCount
 everyWeek days = Array.mapMaybe (\week -> Array.index days (week * 7)) (Array.range 0 ((Array.length days - 1) / 7))
 
 monthName :: String -> String
-monthName = case _ of
-  "01" -> "jan"
-  "02" -> "fev"
-  "03" -> "mar"
-  "04" -> "abr"
-  "05" -> "mai"
-  "06" -> "jun"
-  "07" -> "jul"
-  "08" -> "ago"
-  "09" -> "set"
-  "10" -> "out"
-  "11" -> "nov"
-  _ -> "dez"
-
-streakTitle :: Int -> String
-streakTitle = case _ of
-  0 -> "Comece hoje"
-  1 -> "1 dia seguido"
-  days -> show days <> " dias seguidos"
-
-amount :: Int -> String
-amount = case _ of
-  0 -> "sem atividade"
-  1 -> "1 atividade"
-  n -> show n <> " atividades"
+monthName number = fromMaybe "" (Array.index words.progress.months (fromMaybe 12 (Int.fromString number) - 1))
 
 heatOf :: Int -> Int
 heatOf count
@@ -185,5 +162,5 @@ trackRow t = R.div
       ]
   }
   where
-  count = show t.learned <> " de " <> show t.total
+  count = words.outOf t.learned t.total
   segment n = R.span { className: if n <= t.learned then "segment is-filled" else "segment", children: [] }
