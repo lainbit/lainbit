@@ -4,6 +4,7 @@ module Lainbit.Dom.Day
   , weekday
   , lastDays
   , hour
+  , spell
   ) where
 
 import Prelude
@@ -62,3 +63,6 @@ lastDays count today = maybe [] (\day -> map toIso (Array.range (day - count + 1
 
 hour :: Effect Int
 hour = Int.floor <$> (JSDate.now >>= JSDate.getHours)
+
+spell :: forall options. { | options } -> String -> String
+spell options name = maybe name (spoken options) (dateOf name)

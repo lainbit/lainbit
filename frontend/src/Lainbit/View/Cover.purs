@@ -111,7 +111,7 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
     }
 
 isUntitled :: String -> Boolean
-isUntitled name = stripPrefix (Pattern "Sem título") name /= Nothing
+isUntitled name = Array.any (\start -> stripPrefix (Pattern start) name /= Nothing) [ "Sem título", "Untitled" ]
 
 panel :: (String -> Maybe String -> Effect Unit) -> Effect Unit -> JSX -> Maybe String -> Maybe String -> Maybe String -> JSX
 panel set close removal icon scene color = R.div

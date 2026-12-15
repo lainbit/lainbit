@@ -28,6 +28,7 @@ import Lainbit.Exam.Days as Days
 import Lainbit.Exam.Themes (steps)
 import Lainbit.Properties as Properties
 import Lainbit.Types (Block)
+import Lainbit.Words.Copy (words)
 
 type Note = { name :: String, blocks :: Array Block }
 
@@ -42,7 +43,7 @@ type Family = Map String { name :: String, parent :: Maybe String }
 files :: String -> Source -> Array File
 files day { notes, essays, backup } =
   Array.concat
-    [ [ { path: "LEIA-ME.txt", text: guide day } ]
+    [ [ { path: words.archive.readme, text: guide day } ]
     , Array.zipWith written drafts paths
     , [ { path: fullCopy, text: backup } ]
     ]
@@ -86,15 +87,15 @@ linkTo homes name = fromMaybe name do
 noteDraft :: Family -> Note -> Draft
 noteDraft family { name, blocks } = case dayOf name of
   Just day ->
-    { wanted: { root: "Diário", folders: [], name }
+    { wanted: { root: words.archive.journal, folders: [], name }
     , write: \retarget -> Markdown.document retarget { title: dayTitle day, icon: Nothing } blocks
     }
   Nothing ->
-    { wanted: { root: "Páginas", folders: above family name, name }
+    { wanted: { root: words.archive.pages, folders: above family name, name }
     , write: \retarget -> Markdown.document retarget { title: name, icon } blocks
     }
   where
-  dayTitle day = Days.weekdayName (Days.weekdayOf day) <> ", " <> dated day
+  dayTitle = words.archive.dayTitle
   icon = Array.head blocks >>= (Properties.fromText <<< _.text) >>= Object.lookup "icone"
 
 essayDraft :: Essay -> Draft
@@ -128,29 +129,4 @@ dated :: Day -> String
 dated day = Days.spoken day <> " de " <> show (Days.parts day).year
 
 guide :: String -> String
-guide day = "\xfeff" <> joinWith "\r\n"
-  [ "SUAS NOTAS DO LAINBIT"
-  , "Cópia salva em " <> fromMaybe day (dated <$> dayOf day) <> "."
-  , ""
-  , "O QUE TEM AQUI"
-  , "Páginas: suas páginas, uma em cada arquivo."
-  , "Diário: um arquivo para cada dia."
-  , "Redações: seus textos, se você escreveu algum."
-  , fullCopy <> ": tudo junto, para trazer de volta ao lainbit."
-  , ""
-  , "PARA LER"
-  , "Os arquivos terminados em .md são texto comum. Abra com o Bloco de Notas ou outro editor de texto."
-  , "Eles também abrem no Obsidian e no Logseq: escolha esta pasta lá dentro."
-  , ""
-  , "PARA TRAZER DE VOLTA"
-  , "1. Abra o lainbit no navegador."
-  , "2. Toque em Personalizar e depois em Notas."
-  , "3. Escolha Trazer de uma cópia e aponte para o arquivo .zip que você baixou. O "
-      <> fullCopy
-      <> " também serve."
-  , "Nada do que já estiver lá é apagado."
-  , ""
-  , "Mudar um arquivo .md aqui não muda o que está no lainbit."
-  , "Guarde esta cópia em mais de um lugar, como um pendrive ou seu e-mail."
-  , ""
-  ]
+guide day = "\xfeff" <> joinWith "\r\n" (words.archive.guide { saved: fromMaybe day (words.archive.dated <$> dayOf day), full: fullCopy })

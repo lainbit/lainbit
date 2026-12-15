@@ -2,10 +2,21 @@ module Lainbit.Words.Copy (Words, words) where
 
 import Prelude
 
+import Lainbit.Dom.Day (spell)
+import Lainbit.Exam.Days (Day)
+import Lainbit.Exam.Days as Days
 import Lainbit.Language (pick)
 
 type Words =
-  { onlyHere :: Array String
+  { archive ::
+      { readme :: String
+      , journal :: String
+      , pages :: String
+      , dated :: Day -> String
+      , dayTitle :: Day -> String
+      , guide :: { saved :: String, full :: String } -> Array String
+      }
+  , onlyHere :: Array String
   , download :: String
   , downloadHint :: Array String
   , bring :: String
@@ -37,7 +48,38 @@ words = pick { pt, en }
 
 pt :: Words
 pt =
-  { onlyHere:
+  { archive:
+      { readme: "LEIA-ME.txt"
+      , journal: "Diário"
+      , pages: "Páginas"
+      , dated: portugueseDate
+      , dayTitle: \day -> Days.weekdayName (Days.weekdayOf day) <> ", " <> portugueseDate day
+      , guide: \{ saved, full } ->
+          [ "SUAS NOTAS DO LAINBIT"
+          , "Cópia salva em " <> saved <> "."
+          , ""
+          , "O QUE TEM AQUI"
+          , "Páginas: suas páginas, uma em cada arquivo."
+          , "Diário: um arquivo para cada dia."
+          , "Redações: seus textos, se você escreveu algum."
+          , full <> ": tudo junto, para trazer de volta ao lainbit."
+          , ""
+          , "PARA LER"
+          , "Os arquivos terminados em .md são texto comum. Abra com o Bloco de Notas ou outro editor de texto."
+          , "Eles também abrem no Obsidian e no Logseq: escolha esta pasta lá dentro."
+          , ""
+          , "PARA TRAZER DE VOLTA"
+          , "1. Abra o lainbit no navegador."
+          , "2. Toque em Personalizar e depois em Notas."
+          , "3. Escolha Trazer de uma cópia e aponte para o arquivo .zip que você baixou. O " <> full <> " também serve."
+          , "Nada do que já estiver lá é apagado."
+          , ""
+          , "Mudar um arquivo .md aqui não muda o que está no lainbit."
+          , "Guarde esta cópia em mais de um lugar, como um pendrive ou seu e-mail."
+          , ""
+          ]
+      }
+  , onlyHere:
       [ "Suas notas ficam só neste navegador. "
       , "Se ele for limpo ou o aparelho trocar, elas somem. "
       , "Guarde uma cópia de vez em quando."
@@ -73,7 +115,37 @@ pt =
 
 en :: Words
 en =
-  { onlyHere:
+  { archive:
+      { readme: "README.txt"
+      , journal: "Journal"
+      , pages: "Pages"
+      , dated: englishDate { month: "long", day: "numeric", year: "numeric" }
+      , dayTitle: englishDate { weekday: "long", month: "long", day: "numeric", year: "numeric" }
+      , guide: \{ saved, full } ->
+          [ "YOUR LAINBIT NOTES"
+          , "Backup saved on " <> saved <> "."
+          , ""
+          , "WHAT'S INSIDE"
+          , "Pages: your pages, one file each."
+          , "Journal: one file for each day."
+          , full <> ": everything together, to bring back into lainbit."
+          , ""
+          , "TO READ"
+          , "Files ending in .md are plain text. Open them with Notepad or any text editor."
+          , "They also open in Obsidian and Logseq: just pick this folder there."
+          , ""
+          , "TO BRING IT BACK"
+          , "1. Open lainbit in your browser."
+          , "2. Tap Customize, then Notes."
+          , "3. Choose Restore from a backup and pick the .zip you downloaded. The " <> full <> " file works too."
+          , "Nothing already there gets deleted."
+          , ""
+          , "Changing a .md file here doesn't change anything in lainbit."
+          , "Keep this backup in more than one place, like a USB drive or your email."
+          , ""
+          ]
+      }
+  , onlyHere:
       [ "Your notes live only in this browser. "
       , "If it gets cleared or you switch devices, they're gone. "
       , "Download a backup every now and then."
@@ -106,3 +178,9 @@ en =
   , unreadable: "Couldn't put the backup together. Reload the page and try again."
   , full: "This browser wouldn't save, maybe because it's out of space. Download a backup of your notes in Customize."
   }
+
+portugueseDate :: Day -> String
+portugueseDate day = Days.spoken day <> " de " <> show (Days.parts day).year
+
+englishDate :: forall options. { | options } -> Day -> String
+englishDate options = spell options <<< Days.toIso
