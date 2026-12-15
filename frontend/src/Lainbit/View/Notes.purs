@@ -6,6 +6,7 @@ import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Foldable (foldl, for_)
 import Data.Int (fromString)
+import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), contains, split, stripPrefix, toLower, toUpper, trim)
 import Data.String.CodeUnits (length, toCharArray)
@@ -22,6 +23,7 @@ import Lainbit.Code as Code
 import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
 import Lainbit.Dom (KeyPress, copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, pageTitle, onPressOutside, onSweep, placeMenu, reveal, selectAt, selectionIn, onMouseOver)
+import Lainbit.Device.Cards (cardsIn)
 import Lainbit.Format as Format
 import Lainbit.Numbered as Numbered
 import Lainbit.History as History
@@ -33,7 +35,7 @@ import Lainbit.Outline as Outline
 import Lainbit.Properties (Properties)
 import Lainbit.Rich (Mark(..))
 import Lainbit.Rich as Rich
-import Lainbit.Route (todayIso)
+import Lainbit.Route (Route(..), navigate, todayIso)
 import Lainbit.Stage as Stage
 import Lainbit.Table as Table
 import Lainbit.Types (Backlink)
@@ -102,6 +104,7 @@ mkNotes = do
     caret /\ setCaret <- useState (Nothing :: Maybe Caret)
     moves /\ setMoves <- useState 0
     typingIn /\ setTypingIn <- useState' (Nothing :: Maybe Int)
+    dueIds /\ setDueIds <- useState' ([] :: Array String)
     collapsed /\ setCollapsed <- useState ([] :: Array Int)
     menu /\ setMenu <- useState' (Nothing :: Maybe Menu)
     saveState /\ setSaveState <- useState' Saved
@@ -132,6 +135,7 @@ mkNotes = do
         , save: \saved -> do
             current <- liftEffect (readRef target)
             void (Api.savePage current (Outline.toBlocks saved))
+            when (Array.any Outline.isCard saved.rows) (Api.dueCards >>= liftEffect <<< setDueIds <<< map _.cardId)
         , setSaveState
         , onError
         , onSaved
@@ -219,6 +223,10 @@ mkNotes = do
         for_ (Outline.changedAt doc moved.current) \place -> do
           unfoldTo place.id moved.current
           moveIn moved.current place
+
+    useEffectOnce do
+      Api.run (const (pure unit)) Api.dueCards (setDueIds <<< map _.cardId)
+      pure (pure unit)
 
     useEffectOnce do
       Api.run onError (Api.page name) \page -> do
@@ -813,7 +821,37 @@ mkNotes = do
         | row.text == "" = [ R.span { className: "placeholder", children: [ R.text "Escreva aqui" ] } ]
         | row.text == "---" = [ R.hr {} ]
         | row.text == "[TOC]" = [ contents ]
+        | Outline.isCard row = Markup.renderTagged (cardTag row) (Format.body row.text)
         | otherwise = Markup.render (Format.body row.text)
+
+      cardTag row = R.button
+        { className: "card-tag" <> if isDue then " is-due" else if Array.null cards then " is-empty" else ""
+        , type: "button"
+        , tabIndex: -1
+        , title: hint
+        , _data: Object.singleton "label" label
+        , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
+        , onClick: handler stopPropagation \_ ->
+            if Array.null cards then apply (Outline.addChild row.id doc)
+            else navigate Review
+        , children: [ Icon.card ]
+        }
+        where
+        family = Array.takeWhile (\other -> other.indent > row.indent) (Array.drop 1 (Array.dropWhile (\other -> other.id /= row.id) doc.rows))
+        cards = cardsIn { name, lines: map (\line -> { indent: Int.toNumber line.indent, text: line.text }) (Array.cons row family) }
+        isDue = Array.any (\card -> Array.elem card.cardId dueIds) cards
+        kind
+          | Array.any (isJust <<< _.options) cards = "Questão"
+          | Array.length cards > 1 || contains (Pattern "{{") row.text = "Lacuna"
+          | otherwise = "Cartão"
+        label
+          | Array.null cards = "Falta a resposta"
+          | isDue = kind <> " · hoje"
+          | otherwise = kind
+        hint
+          | Array.null cards = "Escreva a resposta numa linha dentro desta. Clique para criar a linha"
+          | isDue = "Está na revisão de hoje. Clique para revisar"
+          | otherwise = "Já está nos seus cartões. Clique para abrir Revisar"
 
       contents = R.nav
         { className: "contents"

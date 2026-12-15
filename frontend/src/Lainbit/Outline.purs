@@ -26,6 +26,7 @@ module Lainbit.Outline
   , moveUp
   , moveDown
   , hasChildren
+  , isCard
   , visibleRows
   , cycleTask
   , setColor
