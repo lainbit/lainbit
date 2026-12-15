@@ -112,12 +112,12 @@ mkSisu = component "ExamSisu" \desk -> React.do
         let
           college = Sisu.shortOf found offer
         in
-          college.short <> " · " <> offer.city <> " (" <> college.state <> ")" <> (if offer.campus == "" then "" else " · " <> offer.campus)
+          college.short <> ", " <> offer.city <> " (" <> college.state <> ")" <> (if offer.campus == "" then "" else ", " <> offer.campus)
       Nothing -> ""
 
-    courseLine offer = offer.course <> " · " <> offer.degree <> " · " <> offer.shift
+    courseLine offer = offer.course <> ", " <> offer.degree <> ", " <> offer.shift
 
-    weightsLine offer = "pesos " <> String.joinWith " · " (Array.zipWith (\name w -> name <> " " <> number w) [ "L", "H", "N", "M", "R" ] offer.weights)
+    weightsLine offer = "pesos " <> String.joinWith ", " (Array.zipWith (\name w -> name <> " " <> number w) [ "L", "H", "N", "M", "R" ] offer.weights)
 
     targetCard one = R.li
       { key: one.key
@@ -141,7 +141,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
                   ]
               }
           , if hasScores then meter one.offer else empty
-          , R.span { className: "muted sisu-weights", children: [ R.text (weightsLine one.offer <> " · " <> show one.offer.seats <> " vagas na ampla") ] }
+          , R.span { className: "muted sisu-weights", children: [ R.text (weightsLine one.offer <> ", " <> show one.offer.seats <> " vagas na ampla") ] }
           ]
       }
 

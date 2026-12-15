@@ -35,8 +35,8 @@ lectureTime topics = spoken (Array.foldl (\total topic -> Array.foldl (\sum less
   where
   spoken minutes
     | minutes == 0 = ""
-    | minutes < 60 = " · " <> show minutes <> " min"
-    | otherwise = " · " <> show ((minutes + 30) / 60) <> " h"
+    | minutes < 60 = ", " <> show minutes <> " min"
+    | otherwise = ", " <> show ((minutes + 30) / 60) <> " h"
 
 type Props =
   { plan :: Roadmap

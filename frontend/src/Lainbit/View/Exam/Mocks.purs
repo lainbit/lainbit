@@ -118,7 +118,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
               , onClick: handler_ (begin choice)
               , children:
                   [ R.strong_ [ R.text choice.label ]
-                  , R.span { className: "muted", children: [ R.text (choice.hint <> (if choice.hint == "" then "" else " · ") <> show choice.count <> " questões · " <> duration choice.minutes) ] }
+                  , R.span { className: "muted", children: [ R.text (choice.hint <> (if choice.hint == "" then "" else ", ") <> show choice.count <> " questões, " <> duration choice.minutes) ] }
                   ]
               }
           ]

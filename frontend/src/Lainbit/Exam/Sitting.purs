@@ -72,7 +72,7 @@ nameOf :: String -> String
 nameOf id = maybe id _.name (Array.find (\area -> area.id == id) areas)
 
 titleOf :: { exam :: String, year :: Int, areas :: Array String } -> String
-titleOf { exam, year, areas: wanted } = Bank.examName exam <> " " <> show year <> " · " <> part
+titleOf { exam, year, areas: wanted } = Bank.examName exam <> " " <> show year <> ", " <> part
   where
   part
     | exam == "enem" && wanted == [ "languages", "humanities" ] = "1º dia"

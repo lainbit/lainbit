@@ -169,7 +169,7 @@ pt =
       , after: ", um do pai e outro da mãe."
       , first: "F1: 100% Aa"
       , second: "F2: 3 dominantes para 1 recessivo"
-      , card: "Cartão · hoje"
+      , card: "Cartão para hoje"
       }
   , ownStyle: "CSS próprio"
   }
@@ -242,7 +242,7 @@ en =
       , after: ", one from each parent."
       , first: "F1: 100% Aa"
       , second: "F2: 3 dominant to 1 recessive"
-      , card: "Card · today"
+      , card: "Card for today"
       }
   , ownStyle: "Custom CSS"
   }

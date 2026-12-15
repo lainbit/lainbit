@@ -95,7 +95,7 @@ pt =
       , computing: "computação"
       }
   , day:
-      { written: " · você escreveu"
+      { written: ", você escreveu"
       , today: "hoje"
       , shake: "Balançar a árvore"
       , earlier: "Dias anteriores"
@@ -148,7 +148,7 @@ en =
       , computing: "computing"
       }
   , day:
-      { written: " · you wrote"
+      { written: ", you wrote"
       , today: "today"
       , shake: "Shake the tree"
       , earlier: "Earlier days"

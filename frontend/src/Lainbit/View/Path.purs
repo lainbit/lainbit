@@ -213,7 +213,7 @@ path { plan, visits, today, pace, setPace } = R.div
                         { className: "stage-name"
                         , children:
                             [ R.strong_ [ R.text topic.title ]
-                            , R.small_ [ R.text (trackNameOf plan topic <> lectureTime [ topic ] <> " · " <> stateWord topic) ]
+                            , R.small_ [ R.text (trackNameOf plan topic <> lectureTime [ topic ] <> ", " <> stateWord topic) ]
                             ]
                         }
                     , R.span { className: "bear " <> bearState topic }

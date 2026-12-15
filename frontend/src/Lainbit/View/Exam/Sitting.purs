@@ -168,7 +168,7 @@ taking { timer, now, questions, revise, ask, setAsk, hand, leave } = R.div
   total = Array.length questions
   answeredCount = Array.length (Array.filter (\q -> Object.member q.id now.chosen) questions)
   flaggedCount = Array.length now.flagged
-  flaggedLine = if flaggedCount == 0 then "" else " · " <> show flaggedCount <> " para revisar"
+  flaggedLine = if flaggedCount == 0 then "" else ", " <> show flaggedCount <> " para revisar"
   at = clamp 0 (max 0 (total - 1)) now.at
   current = Array.index questions at
   blank = total - answeredCount
