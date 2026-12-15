@@ -10,6 +10,7 @@ import Lainbit.Tree (Steps, Target)
 import Lainbit.Types (PageInfo)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Swatches (swatches)
+import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -73,22 +74,22 @@ mkPageMenu = component "PageMenu" \props -> React.do
                 , R.div
                     { className: "options"
                     , children:
-                        [ action Icon.plus "Página aqui dentro" (closing props.onCreate)
-                        , action Icon.panel "Abrir ao lado" (closing props.onBeside)
-                        , if props.isTopic then empty else action Icon.pencil "Renomear" (closing props.onRename)
-                        , action Icon.copy "Duplicar" (closing props.onDuplicate)
-                        , action Icon.pin (if pinned then "Desafixar" else "Fixar no topo") (closing (props.onSet "fixada" (if pinned then Nothing else Just "sim")))
+                        [ action Icon.plus words.pageInside (closing props.onCreate)
+                        , action Icon.panel words.openBeside (closing props.onBeside)
+                        , if props.isTopic then empty else action Icon.pencil words.rename (closing props.onRename)
+                        , action Icon.copy words.duplicate (closing props.onDuplicate)
+                        , action Icon.pin (if pinned then words.unpin else words.pinToTop) (closing (props.onSet "fixada" (if pinned then Nothing else Just "sim")))
                         , removal confirming (setConfirming true) closing props action
                         ]
                     }
                 , R.div
                     { className: "steps"
                     , children:
-                        [ R.span_ [ R.text "Mover" ]
-                        , step Icon.up "Para cima" steps.up
-                        , step Icon.down "Para baixo" steps.down
-                        , step Icon.outdent "Tirar de dentro" steps.outward
-                        , step Icon.indent "Pôr dentro da página de cima" steps.inward
+                        [ R.span_ [ R.text words.move ]
+                        , step Icon.up words.moveUp steps.up
+                        , step Icon.down words.moveDown steps.down
+                        , step Icon.outdent words.moveOut steps.outward
+                        , step Icon.indent words.moveIn steps.inward
                         ]
                     }
                 ]
@@ -99,5 +100,5 @@ mkPageMenu = component "PageMenu" \props -> React.do
 removal :: Boolean -> Effect Unit -> (Effect Unit -> Effect Unit) -> Props -> (JSX -> String -> Effect Unit -> JSX) -> JSX
 removal confirming ask closing props action
   | props.isTopic = empty
-  | confirming = R.button { className: "danger", type: "button", onClick: handler_ (closing props.onRemove), children: [ Icon.trash, R.text "Excluir mesmo" ] }
-  | otherwise = action Icon.trash "Excluir" ask
+  | confirming = R.button { className: "danger", type: "button", onClick: handler_ (closing props.onRemove), children: [ Icon.trash, R.text words.reallyRemove ] }
+  | otherwise = action Icon.trash words.remove ask

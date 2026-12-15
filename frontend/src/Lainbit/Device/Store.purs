@@ -31,6 +31,7 @@ import Effect.Exception (throw, try)
 import Lainbit.Device.Page (Page, fromLines, keyOf, linesFrom)
 import Lainbit.Device.Progress (Progress)
 import Lainbit.Device.Progress as Progress
+import Lainbit.Words.Copy (words)
 import Web.HTML (window)
 import Web.HTML.Window (localStorage)
 import Web.Storage.Storage (Storage)
@@ -46,7 +47,7 @@ writeJson :: String -> Json -> Effect Unit
 writeJson key json = do
   written <- try (storage >>= Storage.setItem key (stringify json))
   case written of
-    Left _ -> throw "Este navegador não deixou salvar, talvez por falta de espaço. Baixe uma cópia das suas notas em Personalizar."
+    Left _ -> throw words.full
     Right _ -> pure unit
 
 isMissing :: String -> Effect Boolean

@@ -16,6 +16,7 @@ import Lainbit.Types (PageInfo, Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.PageMenu (mkPageMenu)
 import Lainbit.View.PageMark (pageMark, pageTone)
+import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
@@ -118,7 +119,7 @@ mkSidebar = do
       renameField r = R.input
         { id: "rename-page"
         , className: "rename-page"
-        , title: "Nome da página"
+        , title: words.pageName
         , value: r.text
         , onChange: onEdit \edit -> setRenaming (Just (r { text = edit.value }))
         , onBlur: handler_ (commit r)
@@ -131,7 +132,7 @@ mkSidebar = do
       moreButton page = R.button
         { className: "tree-more"
         , type: "button"
-        , title: "Opções de " <> page.name
+        , title: words.optionsFor page.name
         , onClick: openMenu page
         , children: [ Icon.more ]
         }
@@ -157,7 +158,7 @@ mkSidebar = do
       addButton page = R.button
         { className: "tree-add"
         , type: "button"
-        , title: "Criar página dentro de " <> page.name
+        , title: words.newPageIn page.name
         , onClick: handler_ (create (Just page.name))
         , children: [ Icon.plus ]
         }
@@ -195,7 +196,7 @@ mkSidebar = do
                         [ if isParent then R.button
                             { className: if isOpen then "tree-toggle is-open" else "tree-toggle"
                             , type: "button"
-                            , title: if isOpen then "Recolher" else "Expandir"
+                            , title: if isOpen then words.collapse else words.expand
                             , onClick: handler_ (toggle page.name)
                             , children: [ mark, Icon.chevron ]
                             }
@@ -233,7 +234,7 @@ mkSidebar = do
                       { className: if over == Just Tree.End then "pages drop-end" else "pages"
                       , children: map pageRow (Tree.roots pages)
                       }
-                  , R.button { className: "new-page", type: "button", title: "Alt+N", onClick: handler_ (create Nothing), children: [ Icon.plus, R.text "Nova página" ] }
+                  , R.button { className: "new-page", type: "button", title: "Alt+N", onClick: handler_ (create Nothing), children: [ Icon.plus, R.text words.newPage ] }
                   ]
               }
           , props.foot

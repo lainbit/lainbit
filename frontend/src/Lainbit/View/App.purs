@@ -21,6 +21,7 @@ import Lainbit.Exam as Exam
 import Lainbit.Exam.Days as Days
 import Lainbit.Exam.Questions as Bank
 import Lainbit.Exam.Store as ExamStore
+import Lainbit.Language (isBrazilian)
 import Lainbit.Lessons as Lessons
 import Lainbit.Look as Look
 import Lainbit.Moment as Moment
@@ -57,6 +58,7 @@ import Lainbit.View.Topic (courseTopics, topicPage)
 import Lainbit.View.Trail (mkTrail)
 import Lainbit.View.Path (nextOnPath, path)
 import Lainbit.View.Projects (projects)
+import Lainbit.Words.App (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -91,10 +93,10 @@ mkApp = do
   sky <- Look.skyAt <$> hour
   savedCourse <- stored courseKey
   savedCopy <- Copy.latest
-  let firstCourse = if savedCourse == Just "computacao" then Computing else Enem
+  let firstCourse = if not isBrazilian || savedCourse == Just "computacao" then Computing else Enem
   initial <- Route.opening case Object.lookup "start" savedSettings of
     Just "notas" -> Library
-    Just "vestibular" -> Exam Today
+    Just "vestibular" | isBrazilian -> Exam Today
     Just "trilha" -> Path
     _ -> Journal
   component "App" \_ -> React.do
@@ -200,11 +202,11 @@ mkApp = do
         }
 
       copyCommands =
-        [ { words: "salvar exportar copia backup computador zip"
-          , choice: { label: "Baixar minhas notas", hint: "cópia em .zip", run: ownCopies.save }
+        [ { words: words.commands.save.words
+          , choice: { label: words.commands.save.label, hint: words.commands.save.hint, run: ownCopies.save }
           }
-        , { words: "importar restaurar copia backup zip"
-          , choice: { label: "Trazer de uma cópia", hint: "abrir um .zip", run: ownCopies.bring }
+        , { words: words.commands.bring.words
+          , choice: { label: words.commands.bring.label, hint: words.commands.bring.hint, run: ownCopies.bring }
           }
         ]
 
@@ -286,7 +288,7 @@ mkApp = do
 
       duplicate name = do
         let
-          copy = Tree.fresh (name <> " (cópia)") pages
+          copy = Tree.fresh (words.copyOf name) pages
           bare = Outline.setProperty "fixada" Nothing <<< Outline.setProperty "ordem" Nothing
           save = do
             found <- Api.page name
@@ -353,7 +355,7 @@ mkApp = do
           , notes: roomNotes workspace topic
           }
 
-      focus = fromMaybe "ambos" (Object.lookup "foco" settings)
+      focus = if isBrazilian then fromMaybe "ambos" (Object.lookup "foco" settings) else "computacao"
       studies wanted = focus == "ambos" || focus == wanted
       studied = case focus of
         "vestibular" -> Enem
@@ -460,7 +462,7 @@ mkApp = do
               , onBeside: setSide <<< Just
               , fixed: fold
                   [ places { route, stats: waiting }
-                  , focusSwitch { focus, choose: setFocus }
+                  , if isBrazilian then focusSwitch { focus, choose: setFocus } else empty
                   , if studies "vestibular" then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
                   , if not (studies "computacao") then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
@@ -479,7 +481,7 @@ mkApp = do
               }
           , if searching then palette
               { pages
-              , topics: plan.topics
+              , topics: if isBrazilian then plan.topics else courseTopics Computing plan
               , recent: case route of
                   Page name -> Array.delete name recent
                   _ -> recent
@@ -532,20 +534,20 @@ topBar :: TopBar -> JSX
 topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, customizing, onCustomize } = R.header
   { className: "top-bar"
   , children:
-      [ R.a { className: "brand", href: Route.href Journal, title: "Diário", children: [ R.img { src: "logo.svg", alt: "lainbit" } ] }
+      [ R.a { className: "brand", href: Route.href Journal, title: words.journal, children: [ R.img { src: "logo.svg", alt: "lainbit" } ] }
       , R.button
           { type: "button"
           , className: "sidebar-toggle"
-          , title: (if hidden then "Mostrar páginas" else "Esconder páginas") <> " (Ctrl+\\)"
+          , title: (if hidden then words.showPages else words.hidePages) <> " (Ctrl+\\)"
           , onClick: handler_ onSidebar
           , children: [ Icon.panel ]
           }
       , R.nav
           { className: "tabs"
           , children:
-              [ tab (route == Journal) Journal "Diário" empty
-              , tab inPages Library "Páginas" empty
-              , tab (route == Review) Review "Revisar" (due stats)
+              [ tab (route == Journal) Journal words.journal empty
+              , tab inPages Library words.pages empty
+              , tab (route == Review) Review words.review (due stats)
               , if not (studies "vestibular") then empty else R.a
                   { className: if shownCourse == Just Enem then "tab is-active" else "tab"
                   , href: Route.href (Exam Today)
@@ -554,15 +556,15 @@ topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, custom
               , if not (studies "computacao") then empty else R.a
                   { className: if shownCourse == Just Computing then "tab is-active" else "tab"
                   , href: Route.href Path
-                  , children: [ R.text "Computação" ]
+                  , children: [ R.text words.computing ]
                   }
               ]
           }
-      , R.button { className: "search-button", type: "button", title: "Buscar (Ctrl+K)", onClick: handler_ onSearch, children: [ Icon.search ] }
+      , R.button { className: "search-button", type: "button", title: words.search <> " (Ctrl+K)", onClick: handler_ onSearch, children: [ Icon.search ] }
       , R.button
           { id: customizeButton
           , type: "button"
-          , title: "Personalizar (Ctrl+,)"
+          , title: words.customize <> " (Ctrl+,)"
           , _aria: Object.fromHomogeneous { haspopup: "dialog", expanded: if customizing then "true" else "false" }
           , onClick: handler_ onCustomize
           , children: [ Icon.sliders ]
@@ -590,13 +592,13 @@ due = case _ of
 breadcrumbs :: Array PageInfo -> Course -> Route -> JSX
 breadcrumbs pages course = case _ of
   Page name
-    | isJust (journalDay name) -> trailTo [ { label: "Diário", target: Journal } ] (pageTitle name)
+    | isJust (journalDay name) -> trailTo [ { label: words.journal, target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: "Computação", target: Path } ] (if course == Enem then "Assunto" else "Disciplina")
+  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: words.computing, target: Path } ] (if course == Enem then "Assunto" else words.course)
   _ -> empty
   where
-  library = { label: "Páginas", target: Library }
+  library = { label: words.pages, target: Library }
   ancestor p = { label: pageTitle p.name, target: Page p.name }
   trailTo path here = R.nav { className: "breadcrumbs", children: map crumb path <> [ R.span_ [ R.text here ] ] }
   crumb { label, target } = R.a { key: label, href: Route.href target, children: [ R.text label ] }
@@ -615,6 +617,6 @@ errorBar problem dismiss = case problem of
     , role: "alert"
     , children:
         [ R.span_ [ R.text text ]
-        , R.button { type: "button", onClick: handler_ dismiss, children: [ R.text "Fechar" ] }
+        , R.button { type: "button", onClick: handler_ dismiss, children: [ R.text words.dismiss ] }
         ]
     }

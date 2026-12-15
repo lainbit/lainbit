@@ -40,6 +40,7 @@ import Foreign.Object as Object
 import Lainbit.Exam.Days (fromIso)
 import Lainbit.Properties as Properties
 import Lainbit.Types (Backlink, PageInfo)
+import Lainbit.Words.Pages (words)
 
 type Line = { indent :: Number, text :: String }
 
@@ -60,7 +61,7 @@ keyOf = toLower <<< trim
 
 checkName :: String -> Effect Unit
 checkName name = when (name == "" || trim name /= name || CodeUnits.length name > 200) do
-  throw "Nome de página inválido: vazio, longo demais ou com espaço nas pontas."
+  throw words.badName
 
 isJournal :: String -> Boolean
 isJournal name = Regex.test day name && isJust (fromIso name)
@@ -119,28 +120,4 @@ latestBy key items = Array.mapMaybe (\each -> Map.lookup each latest) (Array.nub
   latest = Map.fromFoldable (map (\item -> Tuple (key item) item) items)
 
 welcome :: Page
-welcome =
-  { name: "Comece por aqui"
-  , lines:
-      [ top "icone:: 🌸\ncor:: rosa"
-      , top "Esta página é sua. Mude, apague, faça o que quiser."
-      , top "Digite `/` numa linha vazia para ver tudo que dá para inserir"
-      , top "Escreva `[[` para ligar esta página a outra"
-      , top "Marque `#card` numa pergunta e escreva a resposta dentro dela. Ela aparece em Revisar"
-      , top "Quanto é $2^{10}$? #card"
-      , inner "$1024$"
-      , top "Para esconder um pedaço da frase, selecione as palavras e toque em Lacuna"
-      , top "A {{mitocôndria}} faz a respiração celular #card"
-      , top "Para treinar como na prova, escreva as alternativas como tarefas e marque a certa"
-      , top "Qual destes biomas só existe no Brasil? #card"
-      , inner "TODO Pampa"
-      , inner "TODO Pantanal"
-      , inner "DONE Caatinga"
-      , inner "TODO Mata Atlântica"
-      , inner "A Caatinga ocupa perto de 10% do país, quase toda no Nordeste."
-      , top "Estuda para o vestibular? Abra Hoje e monte seu plano. Estuda computação? Abra Computação na lateral"
-      ]
-  }
-  where
-  top = { indent: 0.0, text: _ }
-  inner = { indent: 1.0, text: _ }
+welcome = words.welcome

@@ -32,6 +32,7 @@ import Lainbit.Device.Store (dropPage, isMissing, nameLike, pageNames, readBlock
 import Lainbit.Device.Study as Study
 import Lainbit.Route (decodeSegment)
 import Lainbit.Types (gradeNamed)
+import Lainbit.Words.Pages (words)
 import Web.DOM.ParentNode (QuerySelector(..), querySelector)
 import Web.HTML (window)
 import Web.HTML.HTMLDocument as HTMLDocument
@@ -84,7 +85,7 @@ wanted :: forall a. DecodeJson a => Maybe Json -> Effect a
 wanted = maybe (throw unknown) (either (throw <<< printJsonDecodeError) pure <<< decodeJson)
 
 unknown :: String
-unknown = "Esse pedido não existe."
+unknown = "Unknown request."
 
 greet :: Effect Unit
 greet = do
@@ -134,7 +135,7 @@ renamePage requested to = do
       for_ (Array.filter (links current) pages) \{ name, lines } -> writePage { name, lines: renamed current.name to lines }
       reviseProgress [] \progress -> progress { cards = moveCards current.name to progress.cards }
       pageInfos
-    _ -> throw "Já existe uma nota com esse nome."
+    _ -> throw words.nameTaken
   where
   isTaken current = Array.any (\{ name } -> name /= current.name && keyOf name == keyOf to)
   links current { name, lines } = name /= current.name && Array.any (linksTo current.name <<< _.text) lines

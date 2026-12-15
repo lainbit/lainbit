@@ -8,12 +8,14 @@ import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String (joinWith, length, toLower, trim)
 import Effect (Effect)
 import Lainbit.Dom (focusAt, keyHandler, onEdit, pageTitle)
+import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Corner(..), Route(Page, Topic))
 import Lainbit.Route as Route
 import Lainbit.Search (finds)
 import Lainbit.Tree as Tree
 import Lainbit.Types (PageInfo, Topic)
 import Lainbit.View.Lectures (roomOf)
+import Lainbit.Words.App (words)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (handler, handler_)
@@ -51,19 +53,19 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
 
     pageChoice page =
       { label: pageTitle page.name
-      , hint: if page.journal then "diário" else joinWith " / " (map _.name (Tree.ancestors pages page.name))
+      , hint: if page.journal then words.palette.journal else joinWith " / " (map _.name (Tree.ancestors pages page.name))
       , run: Route.navigate (Page page.name)
       }
 
-    lectures = if length wanted < 3 then [] else topics >>= \topic -> map (\lesson -> { label: lesson.title, hint: "aula de " <> topic.title, run: Route.navigate (roomOf topic lesson) }) topic.lessons
+    lectures = if length wanted < 3 then [] else topics >>= \topic -> map (\lesson -> { label: lesson.title, hint: words.palette.lectureOf topic.title, run: Route.navigate (roomOf topic lesson) }) topic.lessons
 
     details = if length wanted < 3 then [] else topics >>= \topic -> map (\goal -> { label: goal.text, hint: topic.title, run: Route.navigate (Topic topic.slug) }) topic.goals
 
     isNew = wanted /= "" && not (Array.any (\page -> toLower page.name == toLower wanted) pages)
 
     choices :: Array Choice
-    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> lectures <> details <> [ { label: "Seu progresso", hint: "dias seguidos e trilhas", run: Route.navigate Route.Progress }, { label: "Personalizar", hint: "tema, fontes e formato", run: onCustomize } ]) <> map _.choice (Array.filter called commands))
-      <> if isNew then [ { label: wanted, hint: "criar página", run: onCreate wanted } ] else []
+    choices = Array.take 9 (Array.filter matches (map pageChoice (Array.sortWith rank pages) <> map topicChoice topics <> corners <> lectures <> details <> [ { label: words.palette.progress, hint: words.palette.progressHint, run: Route.navigate Route.Progress }, { label: words.customize, hint: words.palette.customizeHint, run: onCustomize } ]) <> map _.choice (Array.filter called commands))
+      <> if isNew then [ { label: wanted, hint: words.palette.create, run: onCreate wanted } ] else []
 
     open choice = do
       onClose
@@ -101,7 +103,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
                     , rows: 1
                     , value: query
                     , spellCheck: false
-                    , placeholder: "Buscar ou criar página"
+                    , placeholder: words.palette.placeholder
                     , onChange: onEdit \edit -> do
                         setQuery edit.value
                         setSelected 0
@@ -114,16 +116,20 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     }
   where
   corners =
+    (if isBrazilian then exam else [])
+      <>
+        [ { label: words.palette.allPages, hint: words.palette.list, run: Route.navigate Route.Library }
+        , { label: words.palette.computingCourse, hint: words.palette.computing, run: Route.navigate Route.Path }
+        , { label: words.palette.computingAreas, hint: words.palette.computing, run: Route.navigate (Route.Trail "") }
+        , { label: words.palette.projects, hint: words.palette.computing, run: Route.navigate Route.Projects }
+        ]
+  exam =
     [ corner "Estudar hoje" Today
     , corner "Semana" Week
     , corner "Matérias" Subjects
     , corner "Redação" Essays
     , corner "Simulados" Mocks
     , corner "Seu plano" Setup
-    , { label: "Todas as páginas", hint: "lista", run: Route.navigate Route.Library }
-    , { label: "Curso de computação", hint: "computação", run: Route.navigate Route.Path }
-    , { label: "Áreas da computação", hint: "computação", run: Route.navigate (Route.Trail "") }
-    , { label: "Projetos", hint: "computação", run: Route.navigate Route.Projects }
     ]
   corner label place = { label, hint: "vestibular", run: Route.navigate (Route.Exam place) }
-  topicChoice topic = { label: topic.title, hint: "assunto", run: Route.navigate (Route.Topic topic.slug) }
+  topicChoice topic = { label: topic.title, hint: words.palette.topic, run: Route.navigate (Route.Topic topic.slug) }

@@ -8,6 +8,7 @@ import Foreign.Object as Object
 import React.Basic.Events (handler_)
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (Stats)
+import Lainbit.Words.App (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
@@ -18,8 +19,8 @@ places { route, stats } = R.nav
   { className: "exam-group places"
   , children:
       [ R.ul_
-          [ place { label: "Diário", target: Journal, mark: "is-bear", isHere: route == Journal, extra: empty }
-          , place { label: "Revisar", target: Review, mark: "is-cards", isHere: route == Review, extra: due }
+          [ place { label: words.journal, target: Journal, mark: "is-bear", isHere: route == Journal, extra: empty }
+          , place { label: words.review, target: Review, mark: "is-cards", isHere: route == Review, extra: due }
           ]
       ]
   }
@@ -29,7 +30,7 @@ places { route, stats } = R.nav
     _ -> empty
 
   place { label, target, mark, isHere, extra } = R.li
-    { key: label
+    { key: href target
     , children:
         [ R.a
             { className: "tree-row exam-row" <> if isHere then " is-active" else ""
