@@ -3,7 +3,8 @@ module Lainbit.Words.Editor (Words, words) where
 import Prelude
 
 import Data.String (drop, take, toUpper)
-import Lainbit.Language (count, number, pick)
+import Data.Int (round, toNumber)
+import Lainbit.Language (count, decimal, number, pick)
 
 type Words =
   { marks ::
@@ -94,6 +95,20 @@ type Words =
       , rows :: Int -> String
       , someRows :: Int -> Int -> String
       , cut :: String
+      , copyCode :: String
+      , copyOutput :: String
+      , copied :: String
+      , took :: Number -> String
+      , goToLine :: String
+      , stale :: String
+      , runAgain :: String
+      , writeHere :: String -> String
+      , runKey :: String
+      , waiting :: String
+      , preparing :: String
+      , working :: String
+      , failed :: String
+      , edited :: String
       }
   }
 
@@ -166,7 +181,7 @@ pt =
       }
   , code:
       { language: "Linguagem"
-      , languageName: identity
+      , languageName: pretty
       , codeIn: \language -> "Código em " <> language
       , run: "Rodar"
       , runHint: "Rodar este bloco (Shift+Enter)"
@@ -190,6 +205,20 @@ pt =
       , rows: \amount -> if amount == 0 then "Nenhuma linha" else count amount "linha" "linhas"
       , someRows: \shown total -> "Mostrando " <> number shown <> " de " <> count total "linha" "linhas"
       , cut: "A saída ficou grande demais e foi cortada."
+      , copyCode: "Copiar código"
+      , copyOutput: "Copiar saída"
+      , copied: "Copiado!"
+      , took: elapsed
+      , goToLine: "Ir para a linha"
+      , stale: "Você mudou o código depois de rodar."
+      , runAgain: "Rodar de novo"
+      , writeHere: \language -> "Escreva " <> language <> " aqui. Shift+Enter roda."
+      , runKey: "Shift+Enter"
+      , waiting: "Na fila"
+      , preparing: "Preparando"
+      , working: "Rodando"
+      , failed: "Deu erro"
+      , edited: "Editado"
       }
   }
 
@@ -259,7 +288,7 @@ en =
       }
   , code:
       { language: "Language"
-      , languageName: \language -> if language == "texto" then "text" else language
+      , languageName: \language -> if language == "texto" then "text" else pretty language
       , codeIn: \language -> if language == "" || language == "texto" then "Code" else "Code in " <> language
       , run: "Run"
       , runHint: "Run this block (Shift+Enter)"
@@ -283,8 +312,41 @@ en =
       , rows: \amount -> if amount == 0 then "No rows" else count amount "row" "rows"
       , someRows: \shown total -> "Showing " <> number shown <> " of " <> count total "row" "rows"
       , cut: "The output got too large and was cut."
+      , copyCode: "Copy code"
+      , copyOutput: "Copy output"
+      , copied: "Copied!"
+      , took: elapsed
+      , goToLine: "Go to line"
+      , stale: "You changed the code after running it."
+      , runAgain: "Run again"
+      , writeHere: \language -> "Write " <> language <> " here. Shift+Enter runs it."
+      , runKey: "Shift+Enter"
+      , waiting: "Queued"
+      , preparing: "Preparing"
+      , working: "Running"
+      , failed: "Failed"
+      , edited: "Edited"
       }
   }
 
 capital :: String -> String
 capital text = toUpper (take 1 text) <> drop 1 text
+
+pretty :: String -> String
+pretty = case _ of
+  "javascript" -> "JavaScript"
+  "typescript" -> "TypeScript"
+  "python" -> "Python"
+  "sql" -> "SQL"
+  "lua" -> "Lua"
+  "haskell" -> "Haskell"
+  "rust" -> "Rust"
+  "cpp" -> "C++"
+  "c" -> "C"
+  "bash" -> "Bash"
+  other -> other
+
+elapsed :: Number -> String
+elapsed milliseconds
+  | milliseconds < 1000.0 = show (max 1 (round milliseconds)) <> " ms"
+  | otherwise = decimal (toNumber (round (milliseconds / 100.0)) / 10.0) <> " s"

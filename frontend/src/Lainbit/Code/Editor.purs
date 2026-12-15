@@ -31,9 +31,16 @@ type Options =
   , onEscape :: Effect Unit
   , onRun :: Effect Boolean
   , onRunAlone :: Effect Boolean
+  , hint :: String
   }
 
-type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit, mark :: Int -> Effect Unit }
+type Handle =
+  { destroy :: Effect Unit
+  , focus :: Boolean -> Effect Unit
+  , sync :: String -> Effect Unit
+  , mark :: Int -> Effect Unit
+  , goTo :: Int -> Effect Unit
+  }
 
 foreign import closeBrackets :: Effect Thing
 foreign import closeBracketsKeymap :: Array Thing
@@ -60,6 +67,7 @@ foreign import drawSelection :: Effect Thing
 foreign import highlightActiveLine :: Effect Thing
 foreign import keymap :: Thing
 foreign import lineNumbers :: Effect Thing
+foreign import placeholder :: EffectFn1 String Thing
 foreign import tags :: Thing
 foreign import lua :: Thing
 foreign import stateEffect :: Thing
@@ -153,10 +161,11 @@ mount parent options = do
     [ lineNumbers, history, drawSelection, indentOnInput, bracketMatching, closeBrackets, highlightActiveLine, runEffectFn1 syntaxHighlighting colors ]
   label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" (words.code.codeIn options.language)) ]
   listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
+  hinted <- if options.hint == "" then pure [] else Array.singleton <$> runEffectFn1 placeholder options.hint
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
-  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener, problemField ] <> grammar } ] editorState
+  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener, problemField ] <> hinted <> grammar } ] editorState
   view <- construct editorView [ thing { parent, state: state :: Thing } ]
-  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: markProblem view }
+  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: markProblem view, goTo: goTo view }
   where
   own =
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)
@@ -199,6 +208,18 @@ focus view atEnd = do
   unless isFocused do
     size <- docOf view >>= get "length"
     run "dispatch" [ thing { selection: { anchor: if atEnd then size else 0 } } ] view
+    run "focus" [] view
+
+goTo :: Thing -> Int -> Effect Unit
+goTo view line = do
+  doc <- docOf view
+  lines <- get "lines" doc
+  when (line > 0 && line <= lines) do
+    target <- call "line" [ thing line ] doc
+    from :: Int <- get "from" target
+    to :: Int <- get "to" target
+    scroll <- call "scrollIntoView" [ thing from, thing { y: "center" } ] editorView
+    run "dispatch" [ thing { selection: { anchor: to }, effects: scroll :: Thing } ] view
     run "focus" [] view
 
 sync :: Thing -> String -> Effect Unit

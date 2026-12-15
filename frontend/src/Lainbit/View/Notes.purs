@@ -24,6 +24,7 @@ import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
 import Lainbit.Code as Code
 import Lainbit.Code.Output (Outcome)
+import Lainbit.Code.Output as Output
 import Lainbit.Code.Run as Run
 import Lainbit.Completion (Item, Match)
 import Lainbit.Completion as Completion
@@ -840,12 +841,16 @@ mkNotes = do
           shape index reshape = for_ (Array.index ids index) \id -> setOutputs (Map.update (Just <<< reshape) id)
         Run.start language (map _.snippet.code chosen)
           { loading: for_ (Array.last ids) \id -> setOutputs (Map.update (Just <<< _ { phase = Run.Loading }) id)
-          , start: \index -> shape index _ { phase = Run.Running, items = [] }
+          , start: \index -> do
+              moment <- Run.now
+              shape index _ { phase = Run.Running, items = [], started = moment, took = Nothing }
           , output: \index items -> shape index _ { items = items }
-          , finish: \index -> shape index _ { phase = Run.Ran }
+          , finish: \index -> do
+              moment <- Run.now
+              shape index \outcome -> outcome { phase = Run.Ran, took = Just (moment - outcome.started) }
           , end: \phase -> setOutputs \current -> foldl (\kept id -> Map.update (settle phase) id kept) current ids
           }
-        setOutputs \current -> foldl (\kept id -> Map.insert id { phase: Run.Queued, items: [] } kept) current ids
+        setOutputs \current -> foldl (\kept cell -> Map.insert cell.id (Output.queued cell.snippet.code) kept) current chosen
 
       settle phase outcome
         | outcome.phase == Run.Running = Just outcome { phase = phase }

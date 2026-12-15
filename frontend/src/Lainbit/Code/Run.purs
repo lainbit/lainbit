@@ -9,6 +9,7 @@ module Lainbit.Code.Run
   , start
   , stop
   , seconds
+  , now
   ) where
 
 import Prelude
@@ -24,7 +25,7 @@ import Effect.Ref as Ref
 import Effect.Timer (TimeoutId, clearTimeout, setTimeout)
 import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, get, make, run, set, thing)
+import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
 import Lainbit.Code.Worker as Worker
 
 data Language = JavaScript | TypeScript | Python | Sql | Lua | Haskell
@@ -152,6 +153,9 @@ end language reason = do
 
 stop :: Language -> Effect Unit
 stop language = end language "halted"
+
+now :: Effect Number
+now = get "performance" page >>= call "now" []
 
 seconds :: Language -> Int
 seconds language = (engine language).limit / 1000

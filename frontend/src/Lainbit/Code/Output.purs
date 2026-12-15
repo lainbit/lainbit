@@ -1,13 +1,18 @@
 module Lainbit.Code.Output
   ( Outcome
+  , Status(..)
   , isBusy
+  , status
+  , queued
   , output
+  , plainText
   ) where
 
 import Prelude
 
 import Data.Array as Array
 import Data.Maybe (Maybe(..))
+import Data.String (joinWith)
 import Effect (Effect)
 import Lainbit.Code.Run (Item(..), Language(..), Phase(..), Tone(..))
 import Lainbit.Code.Run as Run
@@ -17,10 +22,39 @@ import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 
-type Outcome = { phase :: Phase, items :: Array Item }
+type Outcome =
+  { phase :: Phase
+  , items :: Array Item
+  , source :: String
+  , started :: Number
+  , took :: Maybe Number
+  }
+
+data Status = Waiting | Preparing | Working | Done (Maybe Number) | Failed | Stopped
+
+derive instance Eq Status
+
+queued :: String -> Outcome
+queued source = { phase: Queued, items: [], source, started: 0.0, took: Nothing }
 
 isBusy :: Outcome -> Boolean
 isBusy { phase } = Array.elem phase [ Queued, Loading, Running ]
+
+status :: Outcome -> Status
+status outcome = case outcome.phase of
+  Queued -> Waiting
+  Loading -> Preparing
+  Running -> Working
+  Ran | Array.any isFailure outcome.items -> Failed
+  Ran -> Done outcome.took
+  TooSlow -> Failed
+  Offline -> Failed
+  Skipped -> Stopped
+  Halted -> Stopped
+  where
+  isFailure = case _ of
+    Failure _ -> true
+    _ -> false
 
 engine :: Language -> String
 engine = case _ of
@@ -31,39 +65,91 @@ engine = case _ of
   Lua -> "Lua"
   Haskell -> "Haskell (MicroHs)"
 
-output :: { language :: Language, outcome :: Outcome, onClear :: Effect Unit } -> JSX
-output { language, outcome, onClear } = R.div
-  { className: "code-output" <> if isBusy outcome then " is-busy" else ""
+plainText :: Outcome -> String
+plainText outcome = joinWith "\n" (Array.mapMaybe text outcome.items)
+  where
+  text = case _ of
+    Printed _ printed -> Just printed
+    Value value -> Just value
+    Grid grid -> Just (joinWith "\n" (map (joinWith "\t") (Array.cons grid.columns grid.rows)))
+    Failure failure -> Just failure.text
+    _ -> Nothing
+
+type Props =
+  { language :: Language
+  , outcome :: Outcome
+  , stale :: Boolean
+  , copied :: Boolean
+  , onClear :: Effect Unit
+  , onCopy :: Effect Unit
+  , onRerun :: Effect Unit
+  , onLine :: Int -> Effect Unit
+  }
+
+output :: Props -> JSX
+output props = R.div
+  { className: "code-output"
+      <> (if isBusy outcome then " is-busy" else "")
+      <> (if outcome.phase == Loading then " is-loading" else "")
+      <> (if props.stale then " is-stale" else "")
   , children:
-      [ R.div
+      [ if props.stale then
+          R.div
+            { className: "output-stale"
+            , children:
+                [ R.span_ [ R.text words.code.stale ]
+                , R.button
+                    { className: "output-again"
+                    , type: "button"
+                    , onClick: handler_ props.onRerun
+                    , children: [ Icon.play, R.text words.code.runAgain ]
+                    }
+                ]
+            }
+        else empty
+      , R.div
           { className: "output-body"
-          , children: Array.mapWithIndex item outcome.items <> [ status ]
+          , children: Array.mapWithIndex (item props.onLine) outcome.items <> [ note ]
           }
       , if isBusy outcome then empty
-        else R.button
-          { className: "output-clear"
-          , type: "button"
-          , title: words.code.clear
-          , onClick: handler_ onClear
-          , children: [ Icon.close ]
+        else R.div
+          { className: "output-tools"
+          , children:
+              [ if Array.null outcome.items then empty
+                else R.button
+                  { className: "output-tool" <> if props.copied then " is-ok" else ""
+                  , type: "button"
+                  , title: if props.copied then words.code.copied else words.code.copyOutput
+                  , onClick: handler_ props.onCopy
+                  , children: [ if props.copied then Icon.check else Icon.copy ]
+                  }
+              , R.button
+                  { className: "output-tool"
+                  , type: "button"
+                  , title: words.code.clear
+                  , onClick: handler_ props.onClear
+                  , children: [ Icon.close ]
+                  }
+              ]
           }
       ]
   }
   where
-  note className text = R.p { className: "output-note " <> className, children: [ R.text text ] }
-  status = case outcome.phase of
-    Queued -> note "is-muted" words.code.queued
-    Loading -> note "is-muted" (words.code.loading (engine language))
-    Running | Array.null outcome.items -> note "is-muted" words.code.running
-    Ran | Array.null outcome.items -> note "is-done" words.code.quiet
-    Skipped -> note "is-muted" words.code.skipped
-    Halted -> note "is-muted" words.code.halted
-    TooSlow -> note "is-problem" (words.code.tooSlow (Run.seconds language))
-    Offline -> note "is-problem" (words.code.offline (engine language))
+  outcome = props.outcome
+  line className text = R.p { className: "output-note " <> className, children: [ R.text text ] }
+  note = case outcome.phase of
+    Queued -> line "is-muted" words.code.queued
+    Loading -> line "is-muted" (words.code.loading (engine props.language))
+    Running | Array.null outcome.items -> line "is-muted" words.code.running
+    Ran | Array.null outcome.items -> line "is-ok" words.code.quiet
+    Skipped -> line "is-muted" words.code.skipped
+    Halted -> line "is-muted" words.code.halted
+    TooSlow -> line "is-problem" (words.code.tooSlow (Run.seconds props.language))
+    Offline -> line "is-problem" (words.code.offline (engine props.language))
     _ -> empty
 
-item :: Int -> Item -> JSX
-item index = case _ of
+item :: (Int -> Effect Unit) -> Int -> Item -> JSX
+item onLine index = case _ of
   Printed tone text -> R.pre
     { key
     , className: "output-text" <> case tone of
@@ -105,17 +191,19 @@ item index = case _ of
     { key
     , className: "output-error"
     , children:
-        [ R.p
-            { className: "output-error-title"
-            , children: [ R.text case failure.line of
-                Just line -> words.code.errorAt line
-                Nothing -> words.code.error
-            ]
-            }
+        [ case failure.line of
+            Just at -> R.button
+              { className: "output-error-title is-link"
+              , type: "button"
+              , title: words.code.goToLine
+              , onClick: handler_ (onLine at)
+              , children: [ R.text (words.code.errorAt at), Icon.arrow ]
+              }
+            Nothing -> R.p { className: "output-error-title", children: [ R.text words.code.error ] }
         , R.pre { className: "output-text", children: [ R.text failure.text ] }
         ]
     }
-  Changed amount -> R.p { key, className: "output-note is-done", children: [ R.text (words.code.changed amount) ] }
+  Changed amount -> R.p { key, className: "output-note is-ok", children: [ R.text (words.code.changed amount) ] }
   Cut -> R.p { key, className: "output-note is-muted", children: [ R.text words.code.cut ] }
   where
   key = show index

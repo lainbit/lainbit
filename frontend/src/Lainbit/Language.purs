@@ -7,6 +7,7 @@ module Lainbit.Language
   , code
   , isBrazilian
   , number
+  , decimal
   , count
   , list
   , dress
@@ -103,6 +104,12 @@ tag = case language of
 
 number :: Int -> String
 number amount = unsafePerformEffect (call "format" [ thing (Int.toNumber amount) ] numbers)
+
+decimals :: Thing
+decimals = formatter "NumberFormat" [ thing { maximumFractionDigits: 1 } ]
+
+decimal :: Number -> String
+decimal amount = unsafePerformEffect (call "format" [ thing amount ] decimals)
 
 count :: Int -> String -> String -> String
 count amount one many = number amount <> " " <> if amount == 1 then one else many

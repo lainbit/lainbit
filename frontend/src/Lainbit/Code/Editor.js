@@ -10,5 +10,5 @@ export { haskell } from "@codemirror/legacy-modes/mode/haskell";
 export { shell } from "@codemirror/legacy-modes/mode/shell";
 export { lua } from "@codemirror/legacy-modes/mode/lua";
 export { Annotation as annotation, EditorState as editorState, StateEffect as stateEffect, StateField as stateField } from "@codemirror/state";
-export { Decoration as decoration, EditorView as editorView, drawSelection, highlightActiveLine, keymap, lineNumbers } from "@codemirror/view";
+export { Decoration as decoration, EditorView as editorView, drawSelection, highlightActiveLine, keymap, lineNumbers, placeholder } from "@codemirror/view";
 export { tags } from "@lezer/highlight";
