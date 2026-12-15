@@ -25,8 +25,10 @@ isBusy { phase } = Array.elem phase [ Queued, Loading, Running ]
 engine :: Language -> String
 engine = case _ of
   JavaScript -> "JavaScript"
+  TypeScript -> "TypeScript"
   Python -> "Python"
   Sql -> "SQLite"
+  Lua -> "Lua"
 
 output :: { language :: Language, outcome :: Outcome, onClear :: Effect Unit } -> JSX
 output { language, outcome, onClear } = R.div

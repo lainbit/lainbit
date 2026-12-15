@@ -1,5 +1,7 @@
 const pyodideBase = "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/";
 const sqlBase = "https://cdn.jsdelivr.net/npm/sql.js@1.17.0/dist/";
+const sucraseUrl = "https://esm.sh/sucrase@3.35.1?bundle";
+const fengariUrl = "https://cdn.jsdelivr.net/npm/fengari-web@0.1.4/dist/fengari-web.js";
 
 const shared = `
 const outputLimit = 20000;
@@ -95,21 +97,36 @@ const lineOf = (error) => {
 };
 const report = (error) => add({
   kind: "error",
-  text: error && error.name ? error.name + ": " + error.message : "Uncaught " + show(error, 1, new Set()),
+  text: error && error.name ? error.name + ": " + String(error.message).replace(/^Failed to execute 'importScripts' on 'WorkerGlobalScope': /, "") : "Uncaught " + show(error, 1, new Set()),
   line: lineOf(error)
 });
 self.addEventListener("error", (event) => { event.preventDefault(); report(event.error || { name: "Error", message: event.message }); flush(); });
 self.addEventListener("unhandledrejection", (event) => { event.preventDefault(); report(event.reason); flush(); });
 const tick = () => new Promise((done) => setTimeout(done, 0));
+const strip = async () => {
+  postMessage({ type: "loading" });
+  const { transform } = await import("${sucraseUrl}");
+  return (source) => transform(source, { transforms: ["typescript"], disableESTransforms: true }).code;
+};
 onmessage = async ({ data }) => {
+  let translate = (source) => source;
+  if (data.typescript) {
+    try {
+      translate = await strip();
+    } catch (error) {
+      postMessage({ type: "broken" });
+      return;
+    }
+  }
   postMessage({ type: "running" });
   for (let index = 0; index < data.cells.length; index++) {
     begin(index);
-    address = URL.createObjectURL(new Blob([data.cells[index]], { type: "text/javascript" }));
     try {
+      address = URL.createObjectURL(new Blob([translate(data.cells[index])], { type: "text/javascript" }));
       importScripts(address);
     } catch (error) {
-      report(error);
+      if (error && error.loc) add({ kind: "error", text: "SyntaxError: " + String(error.message).replace(/ \\(\\d+:\\d+\\)$/, ""), line: error.loc.line });
+      else report(error);
     }
     await tick();
     URL.revokeObjectURL(address);
@@ -127,25 +144,25 @@ const helper = [
   "import ast, json, sys, traceback",
   "def new_scope():",
   "    return {'__name__': '__main__'}",
-  "def run_cell(source, scope):",
+  "def run_cell(source, scope, name):",
   "    try:",
-  "        tree = ast.parse(source, '<cell>', 'exec')",
+  "        tree = ast.parse(source, name, 'exec')",
   "        last = None",
   "        if tree.body and isinstance(tree.body[-1], ast.Expr):",
   "            last = ast.Expression(tree.body.pop().value)",
-  "        exec(compile(tree, '<cell>', 'exec'), scope)",
+  "        exec(compile(tree, name, 'exec'), scope)",
   "        if last is not None:",
-  "            value = eval(compile(last, '<cell>', 'eval'), scope)",
+  "            value = eval(compile(last, name, 'eval'), scope)",
   "            if value is not None:",
   "                return json.dumps({'value': repr(value)})",
   "        return json.dumps({})",
   "    except BaseException as error:",
-  "        line = error.lineno if isinstance(error, SyntaxError) and error.filename == '<cell>' else None",
+  "        line = error.lineno if isinstance(error, SyntaxError) and error.filename == name else None",
   "        for frame in traceback.extract_tb(error.__traceback__):",
-  "            if frame.filename == '<cell>':",
+  "            if frame.filename == name:",
   "                line = frame.lineno",
   "        lines = ''.join(traceback.format_exception_only(type(error), error)).splitlines()",
-  "        text = '\\\\n'.join(part for part in lines if not part.lstrip().startswith('File \\"<cell>\\"')).strip()",
+  "        text = '\\\\n'.join(part for part in lines if not part.lstrip().startswith('File \\"<cell')).strip()",
   "        return json.dumps({'error': text, 'line': line})",
   "    finally:",
   "        sys.stdout.flush()",
@@ -175,7 +192,7 @@ onmessage = async ({ data }) => {
   const scope = engine.newScope();
   for (let index = 0; index < data.cells.length; index++) {
     begin(index);
-    const result = JSON.parse(engine.runCell(data.cells[index], scope));
+    const result = JSON.parse(engine.runCell(data.cells[index], scope, "<cell" + index + ">"));
     if (result.value !== undefined) add({ kind: "value", text: result.value });
     if (result.error !== undefined) add({ kind: "error", text: result.error, line: result.line || 0 });
     finish();
@@ -236,10 +253,83 @@ onmessage = async ({ data }) => {
 };
 `;
 
+const luaWorker = `${shared}
+let fengari = null;
+const run = (state, source) => {
+  const { lua, lauxlib, to_luastring, to_jsstring } = fengari;
+  const name = to_luastring("=cell");
+  const top = lua.lua_gettop(state);
+  const lines = source.replace(/\\s+$/, "").split("\\n");
+  const tail = lines.slice(0, -1).concat("return " + lines[lines.length - 1]).join("\\n");
+  let status = -1;
+  for (const attempt of ["return " + source, tail, source]) {
+    if (status !== -1) lua.lua_pop(state, 1);
+    status = lauxlib.luaL_loadbuffer(state, to_luastring(attempt), null, name);
+    if (status === lua.LUA_OK) break;
+  }
+  if (status === lua.LUA_OK) status = lua.lua_pcall(state, 0, lua.LUA_MULTRET, 0);
+  if (status !== lua.LUA_OK) {
+    const message = String(to_jsstring(lauxlib.luaL_tolstring(state, -1)));
+    lua.lua_settop(state, top);
+    const found = /^cell:(\\d+): /.exec(message);
+    add({ kind: "error", text: found ? message.slice(found[0].length) : message, line: found ? Number(found[1]) : 0 });
+    return;
+  }
+  const values = [];
+  for (let at = top + 1; at <= lua.lua_gettop(state); at++) {
+    values.push(String(to_jsstring(lauxlib.luaL_tolstring(state, at))));
+    lua.lua_pop(state, 1);
+  }
+  lua.lua_settop(state, top);
+  if (values.length) add({ kind: "value", text: values.join("\\t") });
+};
+const fresh = () => {
+  const { lua, lauxlib, lualib, to_luastring, to_jsstring } = fengari;
+  const state = lauxlib.luaL_newstate();
+  lualib.luaL_openlibs(state);
+  lua.lua_pushjsfunction(state, (inner) => {
+    const parts = [];
+    for (let at = 1; at <= lua.lua_gettop(inner); at++) {
+      parts.push(String(to_jsstring(lauxlib.luaL_tolstring(inner, at))));
+      lua.lua_pop(inner, 1);
+    }
+    add({ kind: "out", text: parts.join("\\t") + "\\n" });
+    return 0;
+  });
+  lua.lua_setglobal(state, to_luastring("print"));
+  return state;
+};
+onmessage = ({ data }) => {
+  if (!fengari) {
+    postMessage({ type: "loading" });
+    try {
+      self.window = self;
+      importScripts("${fengariUrl}");
+      fengari = self.fengari;
+    } catch (error) {
+      postMessage({ type: "broken" });
+      return;
+    }
+  }
+  postMessage({ type: "running" });
+  const state = fresh();
+  for (let index = 0; index < data.cells.length; index++) {
+    begin(index);
+    run(state, data.cells[index]);
+    finish();
+    if (failed()) break;
+  }
+  fengari.lua.lua_close(state);
+  postMessage({ type: "done" });
+};
+`;
+
 const engines = {
-  javascript: { source: javascriptWorker, type: "classic", keep: false, limit: 5000 },
-  python: { source: pythonWorker, type: "module", keep: true, limit: 15000 },
-  sql: { source: sqlWorker, type: "classic", keep: true, limit: 5000 }
+  javascript: { source: javascriptWorker, type: "classic", keep: false, limit: 5000, extra: {} },
+  typescript: { source: javascriptWorker, type: "classic", keep: false, limit: 5000, extra: { typescript: true } },
+  python: { source: pythonWorker, type: "module", keep: true, limit: 15000, extra: {} },
+  sql: { source: sqlWorker, type: "classic", keep: true, limit: 5000, extra: {} },
+  lua: { source: luaWorker, type: "classic", keep: true, limit: 5000, extra: {} }
 };
 
 const live = {};
@@ -284,7 +374,7 @@ export const startImpl = (language, cells, events) => {
     event.preventDefault();
     end(language, "offline");
   };
-  current.worker.postMessage({ cells });
+  current.worker.postMessage({ cells, ...engine.extra });
 };
 
 export const stopImpl = (language) => end(language, "halted");

@@ -141,6 +141,11 @@
     background: color-mix(in srgb, var(--accent) 35%, transparent) !important;
   }
 
+  & .cm-problem-line {
+    background: color-mix(in srgb, var(--code-problem) 16%, transparent);
+    box-shadow: inset 3px 0 var(--code-problem);
+  }
+
   & .cm-matchingBracket {
     outline: 1px solid var(--tone);
     background: none !important;

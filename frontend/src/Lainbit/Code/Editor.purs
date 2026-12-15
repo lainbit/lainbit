@@ -13,7 +13,7 @@ import Data.Nullable (toMaybe)
 import Data.Traversable (sequence, traverse)
 import Data.Tuple (Tuple(..), fst, snd)
 import Effect (Effect)
-import Effect.Uncurried (EffectFn1, mkEffectFn1, runEffectFn1)
+import Effect.Uncurried (EffectFn1, EffectFn2, mkEffectFn1, runEffectFn1, runEffectFn2)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, construct, get, run, thing)
@@ -32,7 +32,7 @@ type Options =
   , onRunAlone :: Effect Boolean
   }
 
-type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit }
+type Handle = { destroy :: Effect Unit, focus :: Boolean -> Effect Unit, sync :: String -> Effect Unit, mark :: Int -> Effect Unit }
 
 foreign import closeBrackets :: Effect Thing
 foreign import closeBracketsKeymap :: Array Thing
@@ -60,6 +60,9 @@ foreign import highlightActiveLine :: Effect Thing
 foreign import keymap :: Thing
 foreign import lineNumbers :: Effect Thing
 foreign import tags :: Thing
+foreign import lua :: Thing
+foreign import problemField :: Thing
+foreign import markProblemImpl :: EffectFn2 Thing Int Unit
 
 grammars :: Array (Tuple String (Effect Thing))
 grammars =
@@ -70,6 +73,7 @@ grammars =
   , Tuple "javascript" (runEffectFn1 javascript { typescript: false })
   , Tuple "typescript" (runEffectFn1 javascript { typescript: true })
   , Tuple "python" python
+  , Tuple "lua" (call "define" [ lua ] streamLanguage)
   , Tuple "rust" rust
   , Tuple "sql" sql
   ]
@@ -112,9 +116,9 @@ mount parent options = do
   label <- get "contentAttributes" editorView >>= call "of" [ thing (Object.singleton "aria-label" (words.code.codeIn options.language)) ]
   listener <- get "updateListener" editorView >>= call "of" [ thing (mkEffectFn1 (tell options.onChange)) ]
   grammar <- traverse snd (Array.filter (\(Tuple name _) -> name == options.language) grammars)
-  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener ] <> grammar } ] editorState
+  state <- call "create" [ thing { doc: options.code, extensions: [ keys ] <> basics <> [ label, listener, problemField ] <> grammar } ] editorState
   view <- construct editorView [ thing { parent, state: state :: Thing } ]
-  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view }
+  pure { destroy: run "destroy" [] view, focus: focus view, sync: sync view, mark: runEffectFn2 markProblemImpl view }
   where
   own =
     [ binding "ArrowUp" (leave (\_ line -> line == 1) options.onLeaveUp)

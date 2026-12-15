@@ -10,7 +10,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), maybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.Nullable (Nullable, null)
 import Data.String (Pattern(..), stripPrefix, stripSuffix, trim)
 import Data.String.CodeUnits (drop, indexOf, take)
@@ -99,6 +99,10 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
 
   useEffect props.snippet.code do
     readRef handle >>= \current -> for_ current \h -> h.sync props.snippet.code
+    pure (pure unit)
+
+  useEffect (props.outcome >>= Run.problemLine <<< _.items) do
+    readRef handle >>= \current -> for_ current \h -> h.mark (fromMaybe 0 (props.outcome >>= Run.problemLine <<< _.items))
     pure (pure unit)
 
   useEffect { focused: props.focused, language: props.snippet.language } do

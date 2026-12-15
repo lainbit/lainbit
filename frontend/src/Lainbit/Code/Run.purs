@@ -5,6 +5,7 @@ module Lainbit.Code.Run
   , Phase(..)
   , Events
   , runnable
+  , problemLine
   , start
   , stop
   , seconds
@@ -12,11 +13,12 @@ module Lainbit.Code.Run
 
 import Prelude
 
+import Data.Array as Array
 import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Effect.Uncurried (EffectFn1, EffectFn3, runEffectFn1, runEffectFn3)
 
-data Language = JavaScript | Python | Sql
+data Language = JavaScript | TypeScript | Python | Sql | Lua
 
 derive instance Eq Language
 
@@ -69,15 +71,19 @@ foreign import secondsImpl :: String -> Int
 runnable :: String -> Maybe Language
 runnable = case _ of
   "javascript" -> Just JavaScript
+  "typescript" -> Just TypeScript
   "python" -> Just Python
   "sql" -> Just Sql
+  "lua" -> Just Lua
   _ -> Nothing
 
 key :: Language -> String
 key = case _ of
   JavaScript -> "javascript"
+  TypeScript -> "typescript"
   Python -> "python"
   Sql -> "sql"
+  Lua -> "lua"
 
 start :: Language -> Array String -> Events -> Effect Unit
 start language cells events = runEffectFn3 startImpl (key language) cells
@@ -93,6 +99,15 @@ stop = runEffectFn1 stopImpl <<< key
 
 seconds :: Language -> Int
 seconds = secondsImpl <<< key
+
+problemLine :: Array Item -> Maybe Int
+problemLine items = case Array.find isFailure items of
+  Just (Failure failure) -> failure.line
+  _ -> Nothing
+  where
+  isFailure = case _ of
+    Failure _ -> true
+    _ -> false
 
 ending :: String -> Phase
 ending = case _ of
