@@ -4,6 +4,7 @@ import Prelude
 
 import Effect (Effect)
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Editor (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault)
@@ -30,21 +31,21 @@ toolbar status actions = R.div
   , role: "toolbar"
   , onMouseDown: handler preventDefault \_ -> pure unit
   , children:
-      [ symbol Icon.bold "Negrito (Ctrl+B)" actions.bold
-      , symbol Icon.italic "Itálico (Ctrl+I)" actions.italic
-      , symbol Icon.highlight "Marca-texto (Ctrl+Shift+H)" actions.highlight
+      [ symbol Icon.bold words.marks.bold actions.bold
+      , symbol Icon.italic words.marks.italic actions.italic
+      , symbol Icon.highlight words.marks.highlight actions.highlight
       , divider
-      , insert "tone-purple" Icon.block "Código" actions.code
-      , insert "tone-green" Icon.task "Tarefa" actions.task
-      , insert "tone-pink" Icon.card "Cartão" actions.card
-      , insert "tone-yellow" Icon.formula "Fórmula" actions.formula
-      , insert "tone-blue" Icon.link "Link" actions.link
+      , insert "tone-purple" Icon.block words.toolbar.code actions.code
+      , insert "tone-green" Icon.task words.toolbar.task actions.task
+      , insert "tone-pink" Icon.card words.toolbar.card actions.card
+      , insert "tone-yellow" Icon.formula words.toolbar.formula actions.formula
+      , insert "tone-blue" Icon.link words.toolbar.link actions.link
       , divider
-      , symbol Icon.outdent "Recuar (Shift+Tab)" actions.outdent
-      , symbol Icon.indent "Avançar (Tab)" actions.indent
+      , symbol Icon.outdent words.toolbar.outdent actions.outdent
+      , symbol Icon.indent words.toolbar.indent actions.indent
       , divider
-      , symbol Icon.undo "Desfazer (Ctrl+Z)" actions.undo
-      , symbol Icon.redo "Refazer (Ctrl+Shift+Z)" actions.redo
+      , symbol Icon.undo words.toolbar.undo actions.undo
+      , symbol Icon.redo words.toolbar.redo actions.redo
       , R.span { className: "save-state", children: [ R.text status ] }
       ]
   }

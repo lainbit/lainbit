@@ -15,6 +15,7 @@ import Lainbit.Rich as Rich
 import Lainbit.Table (Cell, Table)
 import Lainbit.Table as Table
 import Lainbit.View.Icon as Icon
+import Lainbit.Words.Editor (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
@@ -216,11 +217,11 @@ mkTable = component "Table" \props -> React.do
       , role: "toolbar"
       , onMouseDown: handler (preventDefault <<< stopPropagation) \_ -> pure unit
       , children:
-          [ button Icon.rowAdd "Linha embaixo" (insertRow cell)
-          , button Icon.columnAdd "Coluna à direita" (insertColumn cell)
+          [ button Icon.rowAdd words.table.rowBelow (insertRow cell)
+          , button Icon.columnAdd words.table.columnRight (insertColumn cell)
           , R.span { className: "toolbar-divider" }
-          , button Icon.rowDrop "Excluir linha" (removeRow cell)
-          , button Icon.columnDrop "Excluir coluna" (removeColumn cell)
+          , button Icon.rowDrop words.table.removeRow (removeRow cell)
+          , button Icon.columnDrop words.table.removeColumn (removeColumn cell)
           ]
       }
 
@@ -249,11 +250,11 @@ mkTable = component "Table" \props -> React.do
                     ]
                 ]
             }
-        , grower "is-row" "Nova linha" do
+        , grower "is-row" words.table.newRow do
             props.onChange (Table.addRow rows table)
             open AtEnd { row: rows, column: 0 }
             props.onFocus
-        , grower "is-column" "Nova coluna" do
+        , grower "is-column" words.table.newColumn do
             props.onChange (Table.addColumn columns table)
             open AtEnd { row: 0, column: columns }
             props.onFocus
