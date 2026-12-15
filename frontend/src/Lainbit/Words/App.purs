@@ -46,7 +46,9 @@ type Words =
       , continue :: String -> String
       , start :: String -> String
       , watch :: Int -> String -> String
-      , nextLecture :: { topic :: String, number :: Int, total :: Int, minutes :: Int } -> String
+      , nextLecture :: String
+      , lectureOf :: Int -> Int -> String
+      , lectureMinutes :: Int -> String
       , pickUp :: String
       , nextTopic :: String
       , streak :: Int -> String
@@ -99,7 +101,9 @@ pt =
       , continue: \topic -> "Continuar " <> topic
       , start: \topic -> "Começar " <> topic
       , watch: \number topic -> "Assistir a aula " <> show number <> " de " <> topic
-      , nextLecture: \{ topic, number, total, minutes } -> "Próxima aula · " <> topic <> " · " <> show number <> " de " <> show total <> " · " <> show minutes <> " min"
+      , nextLecture: "Próxima aula"
+      , lectureOf: \number total -> "aula " <> show number <> " de " <> show total
+      , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Continue de onde parou"
       , nextTopic: "Próximo assunto"
       , streak: \days -> if days == 1 then "1 dia seguido" else show days <> " dias seguidos"
@@ -149,7 +153,9 @@ en =
       , continue: \topic -> "Continue " <> topic
       , start: \topic -> "Start " <> topic
       , watch: \number topic -> "Watch lecture " <> show number <> " of " <> topic
-      , nextLecture: \{ topic, number, total, minutes } -> "Next lecture · " <> topic <> " · " <> show number <> " of " <> show total <> " · " <> show minutes <> " min"
+      , nextLecture: "Next lecture"
+      , lectureOf: \number total -> "lecture " <> show number <> " of " <> show total
+      , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Pick up where you left off"
       , nextTopic: "Next topic"
       , streak: \days -> if days == 1 then "1-day streak" else show days <> "-day streak"
