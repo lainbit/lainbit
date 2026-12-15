@@ -118,10 +118,10 @@ text :: JSX
 text = icon [ "M5 7V5h14v2", "M12 5v14", "M9 19h6" ]
 
 title :: JSX
-title = icon [ "M4 6v12", "M11 6v12", "M4 12h7", "M15.500 12.500l2-1.500V18" ]
+title = icon [ "M5.300 6v12", "M12.300 6v12", "M5.300 12h7", "M16.800 12.500l2-1.500V18" ]
 
 subtitle :: JSX
-subtitle = icon [ "M4 6v12", "M11 6v12", "M4 12h7", "M15 13a1.700 1.700 0 013.200.6c0 1.600-3.200 2.300-3.200 4.400h3.400" ]
+subtitle = icon [ "M5 6v12", "M12 6v12", "M5 12h7", "M16 13a1.700 1.700 0 013.200.6c0 1.600-3.200 2.300-3.200 4.400h3.400" ]
 
 list :: JSX
 list = icon [ "M5 5.1a.9.9 0 110 1.800.9.9 0 010-1.800z", "M5 11.1a.9.9 0 110 1.800.9.9 0 010-1.800z", "M5 17.1a.9.9 0 110 1.800.9.9 0 010-1.800z", "M10 6h10", "M10 12h10", "M10 18h10" ]
@@ -187,7 +187,7 @@ back :: JSX
 back = icon [ "M4.500 5v5h5", "M4.900 10a8 8 0 111 6.500" ]
 
 play :: JSX
-play = icon [ "M8 5l11 7-11 7z" ]
+play = icon [ "M6.500 5l11 7-11 7z" ]
 
 heart :: JSX
 heart = icon [ "M12 20C5 15 3 12 3 8.500a4.500 4.500 0 019-1 4.500 4.500 0 019 1c0 3.500-2 6.500-9 11.500z" ]
@@ -218,7 +218,7 @@ icon shapes = SVG.svg
   }
 
 heading :: JSX
-heading = icon [ "M4 6v12", "M11 6v12", "M4 12h7", "M15 11.500h3.200l-1.800 2.200a1.900 1.900 0 11-1.500 3.100" ]
+heading = icon [ "M5 6v12", "M12 6v12", "M5 12h7", "M16 11.500h3.200l-1.800 2.200a1.900 1.900 0 11-1.500 3.100" ]
 
 highlight :: JSX
 highlight = icon [ "M9 13.500l6.800-8.700a1.800 1.800 0 012.700-.1l.9.900a1.800 1.800 0 01-.1 2.700L10.500 15z", "M9 13.500L6 17.500h4.500V15", "M4 21h16" ]
@@ -227,16 +227,16 @@ table :: JSX
 table = icon [ "M6 5h12a2.500 2.500 0 012.500 2.500v9A2.500 2.500 0 0118 19H6a2.500 2.500 0 01-2.500-2.500v-9A2.500 2.500 0 016 5z", "M3.500 10.500h17", "M11 10.500V19" ]
 
 rowAdd :: JSX
-rowAdd = icon [ "M4 5h16v6H4z", "M12 14v7", "M8.500 17.500h7" ]
+rowAdd = icon [ "M4 4h16v6H4z", "M12 13v7", "M8.500 16.500h7" ]
 
 rowDrop :: JSX
-rowDrop = icon [ "M4 5h16v6H4z", "M9 15l6 6", "M15 15l-6 6" ]
+rowDrop = icon [ "M4 4h16v6H4z", "M9 14l6 6", "M15 14l-6 6" ]
 
 columnAdd :: JSX
-columnAdd = icon [ "M5 4h6v16H5z", "M14 12h7", "M17.500 8.500v7" ]
+columnAdd = icon [ "M4 4h6v16H4z", "M13 12h7", "M16.500 8.500v7" ]
 
 columnDrop :: JSX
-columnDrop = icon [ "M5 4h6v16H5z", "M15 9l6 6", "M21 9l-6 6" ]
+columnDrop = icon [ "M4 4h6v16H4z", "M14 9l6 6", "M20 9l-6 6" ]
 
 callout :: JSX
 callout = icon [ "M9.500 17.500h5", "M10.500 21h3", "M9.500 14.500A6 6 0 1114.500 14.500z" ]
@@ -271,5 +271,5 @@ triangle :: JSX
 triangle = SVG.svg
   { className: "icon is-solid"
   , viewBox: "0 0 24 24"
-  , children: [ SVG.path { d: "M9.500 6.800a.8.8 0 011.300-.6l5.600 5.200a.8.8 0 010 1.200l-5.600 5.200a.8.8 0 01-1.300-.6z" } ]
+  , children: [ SVG.path { d: "M8.400 6.800a.8.8 0 011.300-.6l5.600 5.200a.8.8 0 010 1.200l-5.600 5.200a.8.8 0 01-1.300-.6z" } ]
   }
