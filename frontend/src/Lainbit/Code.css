@@ -816,3 +816,61 @@
   color: var(--muted);
   font-size: 12px;
 }
+
+.output-quiet {
+  display: flex;
+  flex: none;
+  gap: 12px;
+  align-items: center;
+
+  & .quiet-badge {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--code-string) 18%, transparent);
+    color: var(--code-string);
+    animation: quiet-pop 0.32s cubic-bezier(0.2, 1.6, 0.4, 1);
+
+    & .icon {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      stroke-width: 2.4;
+    }
+  }
+
+  & .quiet-text {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  & .quiet-title {
+    margin: 0;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 650;
+  }
+
+  & .quiet-hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & .quiet-badge {
+      animation: none;
+    }
+  }
+}
+
+@keyframes quiet-pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}

@@ -149,12 +149,36 @@ output props = R.div
     Loading | Just progress <- outcome.progress -> downloading (engine props.language) progress
     Loading -> line "is-muted" (words.code.loading (engine props.language))
     Running | Array.null outcome.items -> line "is-muted" words.code.running
-    Ran | Array.null outcome.items -> line "is-ok" words.code.quiet
+    Ran | Array.null outcome.items -> quiet props.language
     Skipped -> line "is-muted" words.code.skipped
     Halted -> line "is-muted" words.code.halted
     TooSlow -> line "is-problem" (words.code.tooSlow (Run.seconds props.language))
     Offline -> line "is-problem" (words.code.offline (engine props.language))
     _ -> empty
+
+quiet :: Language -> JSX
+quiet language = R.div
+  { className: "output-quiet"
+  , children:
+      [ R.span { className: "quiet-badge", children: [ Icon.check ] }
+      , R.div
+          { className: "quiet-text"
+          , children:
+              [ R.p { className: "quiet-title", children: [ R.text words.code.quiet ] }
+              , R.p { className: "quiet-hint", children: [ R.text (words.code.quietHint (hintFor language)) ] }
+              ]
+          }
+      ]
+  }
+
+hintFor :: Language -> String
+hintFor = case _ of
+  Sql -> "sql"
+  Lua -> "lua"
+  Rust -> "rust"
+  Haskell -> "haskell"
+  Python -> "python"
+  _ -> "javascript"
 
 downloading :: String -> Progress -> JSX
 downloading name progress = R.div

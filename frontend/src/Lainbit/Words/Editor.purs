@@ -85,6 +85,7 @@ type Words =
       , loading :: String -> String
       , running :: String
       , quiet :: String
+      , quietHint :: String -> String
       , skipped :: String
       , halted :: String
       , tooSlow :: Int -> String
@@ -221,7 +222,14 @@ pt =
       , queued: "Esperando os blocos de cima…"
       , loading: \engine -> "Baixando o " <> engine <> ", só na primeira vez…"
       , running: "Rodando…"
-      , quiet: "Rodou, sem saída."
+      , quiet: "Rodou sem erros"
+      , quietHint: \language -> case language of
+          "sql" -> "Termine com um select para ver uma tabela aqui."
+          "lua" -> "Use print(...) para ver algo aqui."
+          "rust" -> "Use println!(...) ou deixe um valor na última linha."
+          "haskell" -> "Use putStrLn ou deixe uma expressão na última linha."
+          "python" -> "Use print(...) ou deixe um valor na última linha."
+          _ -> "Use console.log(...) ou deixe um valor na última linha."
       , skipped: "Não rodou: um bloco de cima deu erro."
       , halted: "Parado."
       , tooSlow: \seconds -> "Parei depois de " <> count seconds "segundo" "segundos" <> ". Tem algum laço infinito?"
@@ -355,7 +363,14 @@ en =
       , queued: "Waiting for the blocks above…"
       , loading: \engine -> "Downloading " <> engine <> ", only the first time…"
       , running: "Running…"
-      , quiet: "Ran with no output."
+      , quiet: "Ran without errors"
+      , quietHint: \language -> case language of
+          "sql" -> "End with a select to see a table here."
+          "lua" -> "Use print(...) to see something here."
+          "rust" -> "Use println!(...) or leave a value on the last line."
+          "haskell" -> "Use putStrLn or leave an expression on the last line."
+          "python" -> "Use print(...) or leave a value on the last line."
+          _ -> "Use console.log(...) or leave a value on the last line."
       , skipped: "Did not run: a block above failed."
       , halted: "Stopped."
       , tooSlow: \seconds -> "Stopped after " <> count seconds "second" "seconds" <> ". Is there an infinite loop?"
