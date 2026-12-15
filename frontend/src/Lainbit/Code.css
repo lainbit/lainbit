@@ -286,7 +286,15 @@
   }
 
   & .cm-focused .cm-activeLine {
-    background: var(--raised);
+    background: color-mix(in srgb, var(--text) 5%, transparent);
+  }
+
+  & .cm-focused .cm-activeLineGutter {
+    color: var(--text);
+  }
+
+  & .cm-content ::selection, & .cm-line::selection {
+    background: transparent !important;
   }
 
   & .cm-cursor {
@@ -294,7 +302,12 @@
   }
 
   & .cm-editor .cm-selectionBackground {
-    background: color-mix(in srgb, var(--accent) 35%, transparent) !important;
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--select) 20%, transparent) !important;
+  }
+
+  & .cm-editor.cm-focused .cm-selectionBackground {
+    background: color-mix(in srgb, var(--select) 42%, transparent) !important;
   }
 
   & .cm-placeholder {
