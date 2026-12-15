@@ -71,24 +71,31 @@
   padding: var(--pad) 0;
 
   --pad: calc(var(--block-gap) + 4px);
+  --mid: 0.825em;
 
   &.is-item {
     --pad: max(0px, calc(var(--block-gap) - 1px));
   }
 
   &.is-title {
+    --mid: calc(1.25em / 2);
+
     margin-top: 0.5em;
     font: 700 1.7em/1.25 var(--display);
     letter-spacing: -0.02em;
   }
 
   &.is-subtitle {
+    --mid: calc(1.35em / 2);
+
     margin-top: 0.4em;
     font: 700 1.3em/1.35 var(--display);
     letter-spacing: -0.015em;
   }
 
   &.is-heading {
+    --mid: calc(1.5em / 2);
+
     margin-top: 0.3em;
     font: 700 1.1em/1.5 var(--display);
     letter-spacing: -0.01em;
@@ -260,7 +267,7 @@
 
 .grip, .adder {
   position: absolute;
-  top: calc(var(--pad) + 0.825em - 14px);
+  top: calc(var(--pad) + var(--mid) - 14px);
   left: -42px;
   z-index: 1;
   width: 22px;
@@ -320,7 +327,7 @@
   display: grid;
   flex: none;
   width: 20px;
-  height: 1.65em;
+  height: calc(var(--mid) * 2);
   padding: 0;
   border: 0;
   background: none;
