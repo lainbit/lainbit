@@ -330,6 +330,15 @@
     color: var(--paper);
   }
 
+  main:has(.banner.is-bare) > & {
+    color: var(--muted);
+
+    & a:hover {
+      background: var(--raised);
+      color: var(--text);
+    }
+  }
+
   .app:not(.is-wide) main > & {
     @media (min-width: 901px) {
       left: calc(284px + max(42px, (100cqw - var(--column)) / 2 - 6px));

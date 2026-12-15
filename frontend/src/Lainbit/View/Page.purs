@@ -57,11 +57,19 @@ page { notes, cover, pages, plan, onError, onSaved, onRenamed, onRemoved, newPag
           , tools: true
           , eager: true
           , tone: _.tone <<< Look.page Nothing name
-          , header: \header -> cover { name, topic: Nothing, detail: empty, header }
+          , header: \header -> cover { name, topic: Nothing, detail: empty, header, plain: isSubpage plan pages name }
           , footer: context plan pages create name
           }
       ]
   }
+
+isSubpage :: Roadmap -> Array PageInfo -> String -> Boolean
+isSubpage plan pages name = case Array.find (\found -> found.name == name) pages of
+  Just found ->
+    not found.journal
+      && not (Array.any (\topic -> topic.title == name) plan.topics)
+      && Array.length (Array.filter (not <<< _.journal) (Tree.ancestors pages name)) >= 1
+  Nothing -> false
 
 topicNotes :: Workspace -> Topic -> JSX
 topicNotes workspace@{ pages, plan, create } topic = embedded workspace topic (context plan pages create topic.title)

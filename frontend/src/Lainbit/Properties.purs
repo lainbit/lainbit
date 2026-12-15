@@ -20,7 +20,7 @@ import Foreign.Object as Object
 type Properties = Object String
 
 known :: Array String
-known = [ "icone", "cor", "capa", "fixada", "dentro", "ordem" ]
+known = [ "icone", "cor", "capa", "fixada", "dentro", "ordem", "cover" ]
 
 fromText :: String -> Maybe Properties
 fromText text = Object.fromFoldable <$> traverse property (split (Pattern "\n") text)

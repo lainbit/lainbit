@@ -21,10 +21,10 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
 import React.Basic.Hooks as React
 
-type Props = { name :: String, topic :: Maybe Topic, detail :: JSX, header :: Header }
+type Props = { name :: String, topic :: Maybe Topic, detail :: JSX, header :: Header, plain :: Boolean }
 
 mkCover :: Component Props
-mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, rename, remove, write, runAll } } -> React.do
+mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties, set, rename, remove, write, runAll } } -> React.do
   open /\ setOpen <- useState' false
 
   title /\ setTitle <- useState' (if isUntitled name then "" else name)
@@ -44,6 +44,11 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
     icon = Object.lookup "icone" properties
     scene = Object.lookup "capa" properties
     pinned = Object.member "fixada" properties
+    painted = case Object.lookup "cover" properties of
+      Just "hidden" -> false
+      Just "shown" -> true
+      _ -> not plain
+    chooseCover wanted = set "cover" (if wanted == not plain then Nothing else Just (if wanted then "shown" else "hidden"))
     renamable = topic == Nothing && journalDay name == Nothing
 
     commit = do
@@ -87,12 +92,12 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
       | otherwise = R.button { type: "button", onClick: handler_ (setConfirming true), children: [ Icon.trash, R.text words.removePage ] }
 
   pure $ R.header
-    { className: "banner"
+    { className: if painted then "banner" else "banner is-bare"
     , children:
-        [ edge
+        [ if painted then edge else empty
         , R.div { className: "banner-title", children: [ maybe empty (\emoji -> R.span { className: "page-icon", children: [ R.text emoji ] }) icon, heading ] }
         , detail
-        , (Look.page topic name properties).art
+        , if painted then (Look.page topic name properties).art else empty
         , R.div
             { className: "banner-tools"
             , children:
@@ -115,15 +120,26 @@ mkCover = component "Cover" \{ name, topic, detail, header: { properties, set, r
                 , R.button { type: "button", onClick: handler_ (setOpen true), children: [ Icon.sliders, R.text words.customize ] }
                 ]
             }
-        , if open then panel set (setOpen false) removal icon scene (Object.lookup "cor" properties) else empty
+        , if open then panel { set, close: setOpen false, removal, icon, scene, color: Object.lookup "cor" properties, painted, chooseCover } else empty
         ]
     }
 
 isUntitled :: String -> Boolean
 isUntitled name = Array.any (\start -> stripPrefix (Pattern start) name /= Nothing) [ "Sem título", "Untitled" ]
 
-panel :: (String -> Maybe String -> Effect Unit) -> Effect Unit -> JSX -> Maybe String -> Maybe String -> Maybe String -> JSX
-panel set close removal icon scene color = R.div
+type Panel =
+  { set :: String -> Maybe String -> Effect Unit
+  , close :: Effect Unit
+  , removal :: JSX
+  , icon :: Maybe String
+  , scene :: Maybe String
+  , color :: Maybe String
+  , painted :: Boolean
+  , chooseCover :: Boolean -> Effect Unit
+  }
+
+panel :: Panel -> JSX
+panel { set, close, removal, icon, scene, color, painted, chooseCover } = R.div
   { className: "popover-layer"
   , children:
       [ R.div { className: "scrim", onMouseDown: handler_ close }
@@ -143,8 +159,16 @@ panel set close removal icon scene color = R.div
                   , maxLength: 8
                   , onChange: onEdit \edit -> set "icone" (if trim edit.value == "" then Nothing else Just (trim edit.value))
                   }
-              , R.h3_ [ R.text words.drawing ]
-              , R.div { className: "scenes", children: [ sceneButton "nenhuma" words.none (R.span { className: "no-scene" }) ] <> map (\s -> sceneButton s.name s.label (art s.name)) Look.scenes }
+              , R.h3_ [ R.text words.cover ]
+              , R.div
+                  { className: "cover-choice"
+                  , children:
+                      [ R.button { type: "button", className: if painted then "is-active" else "", onClick: handler_ (chooseCover true), children: [ R.text words.withCover ] }
+                      , R.button { type: "button", className: if painted then "" else "is-active", onClick: handler_ (chooseCover false), children: [ R.text words.withoutCover ] }
+                      ]
+                  }
+              , if painted then R.h3_ [ R.text words.drawing ] else empty
+              , if painted then R.div { className: "scenes", children: [ sceneButton "nenhuma" words.none (R.span { className: "no-scene" }) ] <> map (\s -> sceneButton s.name s.label (art s.name)) Look.scenes } else empty
               , removal
               ]
           }

@@ -400,3 +400,75 @@
     filter: brightness(0.94) sepia(0.16) saturate(1.25);
   }
 }
+
+.banner.is-bare {
+  min-height: 0;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  color: var(--text);
+
+  &::before {
+    display: none;
+  }
+
+  & h1 {
+    font-size: 40px;
+
+    @media (max-width: 760px) {
+      max-width: none;
+      font-size: clamp(26px, 8vw, 32px);
+    }
+  }
+
+  & .title-edit textarea, & .title-edit textarea::placeholder {
+    color: var(--text);
+  }
+
+  & :focus-visible {
+    outline-color: var(--text);
+  }
+
+  & .banner-tools button {
+    background: var(--raised);
+    color: var(--text);
+
+    &:hover {
+      background: color-mix(in srgb, var(--text) 14%, var(--raised));
+    }
+  }
+
+  @media (min-width: 761px) {
+    min-height: 0;
+    margin-bottom: 28px;
+    padding-bottom: 12px;
+  }
+
+  @media (max-width: 760px) {
+    min-height: 0;
+    padding-bottom: 8px;
+  }
+}
+
+.cover-choice {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 4px;
+
+  & button {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--raised);
+    color: var(--muted);
+    font-weight: 600;
+
+    &:hover {
+      color: var(--text);
+    }
+
+    &.is-active {
+      background: color-mix(in srgb, var(--accent) 28%, var(--raised));
+      color: var(--text);
+    }
+  }
+}

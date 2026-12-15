@@ -49,6 +49,9 @@ type Words =
   , none :: String
   , otherEmoji :: String
   , drawing :: String
+  , cover :: String
+  , withCover :: String
+  , withoutCover :: String
   , nameTaken :: String
   , badName :: String
   , welcome :: { name :: String, lines :: Array { indent :: Number, text :: String } }
@@ -103,6 +106,9 @@ pt =
   , none: "Nenhum"
   , otherEmoji: "Ou cole outro emoji"
   , drawing: "Desenho"
+  , cover: "Capa"
+  , withCover: "Com capa"
+  , withoutCover: "Sem capa"
   , nameTaken: "Já existe uma nota com esse nome."
   , badName: "Nome de página inválido: vazio, longo demais ou com espaço nas pontas."
   , welcome:
@@ -175,6 +181,9 @@ en =
   , none: "None"
   , otherEmoji: "Or paste another emoji"
   , drawing: "Drawing"
+  , cover: "Cover"
+  , withCover: "With cover"
+  , withoutCover: "No cover"
   , nameTaken: "There's already a page with that name."
   , badName: "Page names can't be empty, too long, or start or end with a space."
   , welcome:
