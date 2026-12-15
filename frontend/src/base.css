@@ -146,6 +146,11 @@ button.primary:hover {
   stroke-linejoin: round;
 }
 
+.icon.is-solid {
+  fill: currentColor;
+  stroke-width: 0;
+}
+
 .art {
   display: block;
   flex: none;
