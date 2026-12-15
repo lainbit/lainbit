@@ -15,13 +15,21 @@ module Lainbit.Language
 
 import Prelude
 
-import Data.Function.Uncurried (Fn2, runFn2)
+import Data.Argonaut.Core (toObject, toString)
+import Data.Argonaut.Parser (jsonParser)
+import Data.Array as Array
+import Data.Either (hush)
 import Data.Int as Int
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), fromMaybe)
 import Data.Nullable (toMaybe)
+import Data.String.Regex (test)
+import Data.String.Regex.Flags (ignoreCase)
+import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
+import Effect.Exception (try)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (call, get, page, run, set, thing)
+import Foreign.Object as Object
+import Lainbit.Browser (Thing, call, construct, find, get, page, run, set, thing)
 
 data Language = Portuguese | English
 
@@ -29,9 +37,44 @@ derive instance Eq Language
 
 type Translated a = { pt :: a, en :: a }
 
-foreign import detected :: Effect String
-foreign import numberImpl :: Fn2 String Number String
-foreign import listImpl :: Fn2 String (Array String) String
+detected :: Effect String
+detected = do
+  saved <- chosen
+  case saved of
+    Just wanted | wanted == "pt" || wanted == "en" -> pure wanted
+    _ -> do
+      tags <- spoken
+      pure if Array.any (test portuguese) tags then "pt" else "en"
+  where
+  portuguese = unsafeRegex "^pt\\b" ignoreCase
+
+chosen :: Effect (Maybe String)
+chosen = do
+  stored <- try do
+    storage <- get "localStorage" page
+    toMaybe <$> call "getItem" [ thing "lainbit.settings" ] storage
+  pure do
+    text <- join (hush stored)
+    settings <- hush (jsonParser text) >>= toObject
+    Object.lookup "language" settings >>= toString
+
+spoken :: Effect (Array String)
+spoken = do
+  navigator <- get "navigator" page
+  many <- find "languages" navigator
+  one <- find "language" navigator
+  pure (fromMaybe [ fromMaybe "" one ] many)
+
+formatter :: String -> Array Thing -> Thing
+formatter name options = unsafePerformEffect do
+  kind <- get "Intl" page >>= get name
+  construct kind ([ thing tag ] <> options)
+
+numbers :: Thing
+numbers = formatter "NumberFormat" []
+
+lists :: Thing
+lists = formatter "ListFormat" [ thing { style: "long", "type": "conjunction" } ]
 
 language :: Language
 language = unsafePerformEffect (fromCode <$> detected)
@@ -59,13 +102,13 @@ tag = case language of
   English -> "en"
 
 number :: Int -> String
-number = runFn2 numberImpl tag <<< Int.toNumber
+number amount = unsafePerformEffect (call "format" [ thing (Int.toNumber amount) ] numbers)
 
 count :: Int -> String -> String -> String
 count amount one many = number amount <> " " <> if amount == 1 then one else many
 
 list :: Array String -> String
-list = runFn2 listImpl tag
+list items = unsafePerformEffect (call "format" [ thing items ] lists)
 
 dress :: { description :: String } -> Effect Unit
 dress { description } = do
