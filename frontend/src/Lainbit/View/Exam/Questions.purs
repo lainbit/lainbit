@@ -64,8 +64,11 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
     titleOf slug = maybe slug _.title (topicOf slug)
     topicOf slug = Array.find (\t -> t.slug == slug) desk.catalog
 
+    languagesHere = Array.nub (Array.mapMaybe _.language loaded.questions)
+    activeLanguage = if Array.length languagesHere > 1 && Array.elem language languagesHere then Just language else Nothing
+
     fits q = (topic == "" || Array.elem topic q.topics)
-      && maybe true (_ == language) q.language
+      && maybe true (\chosen -> maybe true (_ == chosen) q.language) activeLanguage
       && maybe true (_ == q.year) chosenYear
       && (not onlyWrong || maybe false (not <<< _.right) (Object.lookup q.id answers))
 
@@ -219,8 +222,6 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       , children: [ R.text "Só as que errei" ]
       }
 
-    hasForeign = Array.any (isJust <<< _.language) loaded.questions
-
     pickLanguage code = do
       setLanguage code
       Bank.saveLanguage code
@@ -237,7 +238,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       }
 
     languageChoice =
-      if hasForeign && loaded.key == here then R.div
+      if Array.length languagesHere > 1 && loaded.key == here then R.div
         { className: "question-language"
         , role: "group"
         , _aria: Object.singleton "label" "Língua estrangeira"

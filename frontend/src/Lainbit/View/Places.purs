@@ -70,7 +70,7 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
   isOpen /\ setOpen <- useState' false
 
   let
-    current = fromMaybe { course: Enem, title: "As duas áreas", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> focus == Only o.course) focusOptions)
+    current = fromMaybe { course: Enem, title: "Vestibular e Computação", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> focus == Only o.course) focusOptions)
 
     isOn o = studies focus o.course
 
