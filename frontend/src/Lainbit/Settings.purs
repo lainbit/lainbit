@@ -4,19 +4,24 @@ module Lainbit.Settings
   , Setting
   , Choice
   , Preview(..)
+  , Start(..)
+  , start
+  , focus
+  , withFocus
+  , pace
+  , withPace
+  , css
+  , withCss
   , sections
   , value
   , load
   , save
   ) where
 
-import Prelude
+import Prelude hiding (apply)
 
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
+import Data.Int as Int
 import Data.FoldableWithIndex (forWithIndex_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Nullable (toMaybe)
@@ -24,8 +29,10 @@ import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Focus (Focus)
+import Lainbit.Focus as Focus
 import Lainbit.Browser (Thing, call, find, get, page, run, set, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage as Storage
 import Lainbit.Language (isBrazilian)
 import Lainbit.Language as Language
 import Lainbit.Stage as Stage
@@ -47,10 +54,10 @@ paint :: Settings -> Effect Unit
 paint settings = do
   document <- get "document" page
   shown <- get "documentElement" document >>= get "dataset"
-  forWithIndex_ (Object.delete "css" settings) \key chosen -> set key chosen shown
+  forWithIndex_ (Object.delete cssKey settings) \key chosen -> set key chosen shown
   found <- toMaybe <$> call "getElementById" [ thing "custom-css" ] document
   sheet <- maybe (newSheet document) pure found
-  set "textContent" (fromMaybe "" (Object.lookup "css" settings)) sheet
+  set "textContent" (css settings) sheet
 
 newSheet :: Thing -> Effect Thing
 newSheet document = do
@@ -76,22 +83,19 @@ value settings setting = fromMaybe setting.standard (Object.lookup setting.key s
 
 load :: Effect Settings
 load = do
-  saved <- stored storageKey
-  let settings = fromMaybe Object.empty (saved >>= \text -> hush (parseJson text >>= decodeJson))
+  settings <- fromMaybe Object.empty <$> Storage.read Language.settingsKey
   apply (withDefaults settings)
   pure settings
 
 save :: Settings -> Effect Unit
 save settings = do
-  store storageKey (stringify (encodeJson settings))
+  Storage.write Language.settingsKey settings
   apply (withDefaults settings)
   Language.follow
 
 withDefaults :: Settings -> Settings
 withDefaults settings = Object.union settings (Object.fromFoldable (map (\s -> Tuple s.key (value settings s)) (sections >>= _.settings)))
 
-storageKey :: String
-storageKey = "lainbit.settings"
 
 sections :: Array Section
 sections =
@@ -175,3 +179,34 @@ sections =
     , choice "space" "Grotesk"
     , choice "mono" "Mono"
     ]
+
+data Start = StartJournal | StartPages | StartPath | StartExam
+
+start :: Settings -> Maybe Start
+start settings = case Object.lookup "start" settings of
+  Just "diario" -> Just StartJournal
+  Just "notas" -> Just StartPages
+  Just "trilha" -> Just StartPath
+  Just "vestibular" -> Just StartExam
+  _ -> Nothing
+
+focus :: Settings -> Maybe Focus
+focus settings = Object.lookup Focus.settingKey settings >>= Focus.decode
+
+withFocus :: Focus -> Settings -> Settings
+withFocus chosen = Object.insert Focus.settingKey (Focus.encode chosen)
+
+pace :: Settings -> Int
+pace settings = fromMaybe 5 (Object.lookup "ritmo" settings >>= Int.fromString)
+
+withPace :: Int -> Settings -> Settings
+withPace hours = Object.insert "ritmo" (show hours)
+
+css :: Settings -> String
+css settings = fromMaybe "" (Object.lookup cssKey settings)
+
+withCss :: String -> Settings -> Settings
+withCss = Object.insert cssKey
+
+cssKey :: String
+cssKey = "css"

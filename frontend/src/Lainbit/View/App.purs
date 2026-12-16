@@ -6,15 +6,14 @@ import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Either (Either(..))
 import Data.Foldable (fold, for_, traverse_)
-import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
-import Data.String (Pattern(..), joinWith, split)
 import Effect (Effect)
 import Effect.Timer (setTimeout)
 import Effect.Exception (message, try)
 import Foreign.Object as Object
 import Lainbit.Api as Api
-import Lainbit.Dom (copyText, hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, store, stored)
+import Lainbit.Preferences as Preferences
+import Lainbit.Dom (copyText, hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle)
 import Lainbit.Copy.Bring (bring)
 import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
@@ -90,24 +89,27 @@ mkApp = do
   focusSwitch <- mkFocusSwitch
   areas <- mkAreas
   savedExam <- ExamStore.load
-  savedRecent <- stored recentKey
-  savedSidebar <- stored sidebarKey
-  savedOpen <- stored openKey
+  savedRecent <- Preferences.loadRecent
+  savedHidden <- Preferences.loadSidebarHidden
+  savedOpen <- Preferences.loadOpen
   narrow <- isNarrow
   savedSettings <- Settings.load
   savedTeachers <- Teachers.load
   savedVisits <- Lessons.load
   today <- Route.todayIso
   sky <- Look.skyAt <$> hour
-  savedCourse <- stored courseKey
+  savedCourse <- Preferences.loadCourse
   savedCopy <- Copy.latest
-  let firstCourse = if not isBrazilian || savedCourse == Just "computacao" then Computing else Enem
-  initial <- Route.opening case Object.lookup "start" savedSettings of
-    Just "notas" -> Library
-    Just "vestibular" | isBrazilian -> Exam Today
-    Just "trilha" -> Path
+  let
+    firstCourse
+      | isBrazilian = fromMaybe Enem savedCourse
+      | otherwise = Computing
+  initial <- Route.opening case Settings.start savedSettings of
+    Just Settings.StartPages -> Library
+    Just Settings.StartExam | isBrazilian -> Exam Today
+    Just Settings.StartPath -> Path
     _
-      | isBrazilian && not (Object.member Focus.settingKey savedSettings) && isNothing savedCourse -> Welcome
+      | isBrazilian && isNothing (Settings.focus savedSettings) && isNothing savedCourse -> Welcome
       | otherwise -> Journal
   component "App" \_ -> React.do
     route /\ setRoute <- useState' initial
@@ -140,7 +142,7 @@ mkApp = do
         else setFinishedTopic Nothing
       keepCourse chosen = do
         setCourse chosen
-        store courseKey (if chosen == Enem then "enem" else "computacao")
+        Preferences.keepCourse chosen
       examTopics = Array.filter (Exam.isCharged examPlan) (courseTopics Enem plan)
       reviseExam change = ExamStore.revise change >>= setExamPlan
       wakeExam = do
@@ -148,15 +150,15 @@ mkApp = do
         setExamDay day
         reviseExam (Exam.wake day plan.topics examTopics)
 
-    recent /\ setRecent <- useState (lines savedRecent)
-    open /\ setOpen <- useState (lines savedOpen)
-    hidden /\ setHidden <- useState (narrow || savedSidebar == Just "escondida")
+    recent /\ setRecent <- useState savedRecent
+    open /\ setOpen <- useState savedOpen
+    hidden /\ setHidden <- useState (narrow || savedHidden)
     live <- useRef Object.empty
 
     let
       blankPage parent = case parent of
         Nothing -> [ { indent: 0, text: "" } ]
-        Just name -> [ { indent: 0, text: Properties.toText (Object.singleton "dentro" (Tree.inside name)) } ]
+        Just name -> [ { indent: 0, text: Properties.toText (Properties.singleton Properties.Parent (Tree.inside name)) } ]
 
       createNamed parent name = Api.run onError (Api.savePage name (blankPage parent)) \_ -> do
         refreshPages
@@ -170,17 +172,17 @@ mkApp = do
         createNamed (Just parent) name
 
       arrange { page: moved, parent, siblings } = do
-        open <- readRef live
+        opened <- readRef live
         let
-          orderOf name = Array.find (\p -> p.name == name) pages >>= \p -> Object.lookup "ordem" p.properties
-          reorder index = Outline.setProperty "ordem" (Just (show index))
+          orderOf name = Array.find (\p -> p.name == name) pages >>= \p -> Properties.lookup Properties.Order p.properties
+          reorder index = Outline.setProperty Properties.Order (Just (show index))
           step index name
-            | name == moved = [ { name, edit: reorder index <<< Outline.setProperty "dentro" (map Tree.inside parent) } ]
+            | name == moved = [ { name, edit: reorder index <<< Outline.setProperty Properties.Parent (map Tree.inside parent) } ]
             | orderOf name == Just (show index) = []
             | otherwise = [ { name, edit: reorder index } ]
           steps = Array.concat (Array.mapWithIndex step siblings)
-        for_ steps \{ name, edit } -> for_ (Object.lookup name open) \note -> note.edit edit
-        Api.run onError (traverse_ rewrite (Array.filter (\s -> not (Object.member s.name open)) steps)) \_ -> refreshPages
+        for_ steps \{ name, edit } -> for_ (Object.lookup name opened) \note -> note.edit edit
+        Api.run onError (traverse_ rewrite (Array.filter (\s -> not (Object.member s.name opened)) steps)) \_ -> refreshPages
 
       rewrite { name, edit } = do
         found <- Api.page name
@@ -238,12 +240,12 @@ mkApp = do
     useEffectOnce (onShortcut "\\" toggleSidebar)
 
     useEffect open do
-      store openKey (joinWith "\n" open)
+      Preferences.keepOpen open
       pure (pure unit)
 
     useEffect hidden do
       small <- isNarrow
-      unless small (store sidebarKey (if hidden then "escondida" else "aberta"))
+      unless small (Preferences.keepSidebarHidden hidden)
       pure (pure unit)
 
     useEffectOnce (onShortcut "k" search)
@@ -262,7 +264,7 @@ mkApp = do
         Page name -> do
           let names = Array.take 30 (Array.cons name (Array.delete name recent))
           setRecent \_ -> names
-          store recentKey (joinWith "\n" names)
+          Preferences.keepRecent names
         _ -> pure unit
       small <- isNarrow
       when small (setHidden \_ -> true)
@@ -274,8 +276,8 @@ mkApp = do
         setRecent (map follow)
         setOpen (map follow)
         setSide (map follow side)
-        open <- readRef live
-        for_ (Object.delete from open) \note -> note.edit (Outline.renameLinks from to)
+        opened <- readRef live
+        for_ (Object.delete from opened) \note -> note.edit (Outline.renameLinks from to)
         refreshPages
         when (route == Page from) (Route.navigate (Page to))
 
@@ -285,8 +287,8 @@ mkApp = do
         when (route == Page name || map (Topic <<< _.slug) (Array.find (\t -> t.title == name) plan.topics) == Just route) (Route.navigate Library)
 
       onNote name whenOpen otherwise = do
-        open <- readRef live
-        maybe otherwise whenOpen (Object.lookup name open)
+        opened <- readRef live
+        maybe otherwise whenOpen (Object.lookup name opened)
 
       setProperty name key value = do
         let edit = Outline.setProperty key value
@@ -299,7 +301,7 @@ mkApp = do
 
       share name = do
         let
-          bare = Outline.setProperty "fixada" Nothing <<< Outline.setProperty "ordem" Nothing
+          bare = Outline.setProperty Properties.Pinned Nothing <<< Outline.setProperty Properties.Order Nothing
           packed = do
             found <- Api.page name
             Share.pack { name, blocks: Outline.toBlocks (bare (Outline.fromBlocks found.blocks)) }
@@ -312,7 +314,7 @@ mkApp = do
       duplicate name = do
         let
           copy = Tree.fresh (words.copyOf name) pages
-          bare = Outline.setProperty "fixada" Nothing <<< Outline.setProperty "ordem" Nothing
+          bare = Outline.setProperty Properties.Pinned Nothing <<< Outline.setProperty Properties.Order Nothing
           save = do
             found <- Api.page name
             Api.savePage copy (Outline.toBlocks (bare (Outline.fromBlocks found.blocks)))
@@ -380,14 +382,14 @@ mkApp = do
           , notes: roomNotes workspace topic
           }
 
-      longtimeComputing = savedCourse == Just "computacao"
+      longtimeComputing = savedCourse == Just Computing
       newcomerFocus = if longtimeComputing then Focus.Both else Focus.Only Enem
-      focus = if isBrazilian then fromMaybe newcomerFocus (Object.lookup Focus.settingKey settings >>= Focus.decode) else Focus.Only Computing
+      focus = if isBrazilian then fromMaybe newcomerFocus (Settings.focus settings) else Focus.Only Computing
       studies = Focus.studies focus
       studied = case focus of
         Focus.Only only -> only
         Focus.Both -> course
-      setFocus chosen = changeSettings (Object.insert Focus.settingKey (Focus.encode chosen) settings)
+      setFocus chosen = changeSettings (Settings.withFocus chosen settings)
 
       inExam = case route of
         Exam _ -> true
@@ -434,7 +436,7 @@ mkApp = do
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
-        Path -> path { plan, visits, today, pace: fromMaybe 5 (Object.lookup "ritmo" settings >>= Int.fromString), setPace: \hours -> changeSettings (Object.insert "ritmo" (show hours) settings) }
+        Path -> path { plan, visits, today, pace: Settings.pace settings, setPace: \hours -> changeSettings (Settings.withPace hours settings) }
         Projects -> projects plan
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
@@ -530,20 +532,6 @@ mkApp = do
 dayOf :: String -> Int
 dayOf = fromMaybe 0 <<< Days.fromIso
 
-lines :: Maybe String -> Array String
-lines = maybe [] (Array.filter (_ /= "") <<< split (Pattern "\n"))
-
-openKey :: String
-openKey = "lainbit.open"
-
-recentKey :: String
-recentKey = "lainbit.recent"
-
-sidebarKey :: String
-sidebarKey = "lainbit.sidebar"
-
-courseKey :: String
-courseKey = "lainbit.course"
 
 customizeButton :: String
 customizeButton = "open-customize"

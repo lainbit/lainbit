@@ -4,13 +4,14 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (fold)
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), isJust, maybe)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (onEdit)
 import Lainbit.Look (toneOf)
 import Lainbit.Settings (Choice, Preview(..), Setting, Settings, sections, value)
+import Lainbit.Settings as Settings
 import Lainbit.View.Drawer as Drawer
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Settings (words)
@@ -272,8 +273,8 @@ ownStyle settings change = R.details
           , spellCheck: false
           , rows: 6
           , placeholder: ".banner { border-radius: 0; }"
-          , value: fromMaybe "" (Object.lookup "css" settings)
-          , onChange: onEdit \edit -> change (Object.insert "css" edit.value settings)
+          , value: Settings.css settings
+          , onChange: onEdit \edit -> change (Settings.withCss edit.value settings)
           }
       ]
   }
