@@ -7,7 +7,7 @@ import Data.Maybe (fromMaybe)
 import Data.String (Pattern(..), stripPrefix, stripSuffix)
 import Effect (Effect)
 import Foreign.Object as Object
-import Lainbit.Dom (copyText)
+import Lainbit.Global (copyText)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)

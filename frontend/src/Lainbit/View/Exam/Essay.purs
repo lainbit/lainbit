@@ -8,11 +8,12 @@ import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String (Pattern(..), joinWith, split, trim)
 import Foreign.Object as Object
 import Lainbit.Art (art, edge)
-import Lainbit.Dom (copyText, onEdit)
+import Lainbit.Dom (onEdit)
 import Lainbit.Exam (isMarked)
 import Lainbit.Exam.Clock as Clock
 import Lainbit.Exam.Days (toIso)
 import Lainbit.Exam.Themes (skills, steps)
+import Lainbit.Global (copyText)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
 import Lainbit.View.Exam.Desk (Desk)

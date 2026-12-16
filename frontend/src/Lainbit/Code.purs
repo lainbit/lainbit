@@ -13,11 +13,11 @@ import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Nullable (Nullable, null)
 import Effect (Effect)
 import Effect.Timer (clearTimeout, setTimeout)
-import Lainbit.Dom (copyText)
 import Lainbit.Code.Editor (Handle, languages, mount)
 import Lainbit.Code.Snippet (Snippet, fromText, toText)
 import Lainbit.Code.Output (Outcome, Status(..), isBusy, output, plainText, status)
 import Lainbit.Code.Run as Run
+import Lainbit.Global (copyText)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
 import Lainbit.Words.Editor (words)

@@ -1,53 +1,206 @@
 module Lainbit.Dom.Event
-  ( Press
+  ( Event
+  , Press
+  , Point
+  , handling
+  , fromNative
+  , onWindow
+  , onWindowFirst
+  , onTarget
+  , onTargetFirst
   , pressOf
   , isComposing
+  , isRepeated
+  , isHandled
+  , isShifted
+  , isDirect
+  , button
+  , buttons
+  , kind
   , prevent
   , stop
   , target
   , current
+  , related
   , hits
-  , onWindow
+  , point
+  , pasted
+  , putCopied
+  , clickAt
+  , stopInReact
+  , hasMoved
+  , isPrimary
+  , capturePointer
+  , timeOf
   ) where
 
 import Prelude
 
-import Data.Maybe (Maybe, isJust, maybe)
+import Data.Foldable (for_)
+import Data.DateTime.Instant (unInstant)
+import Data.Int (toNumber)
+import Data.Newtype (unwrap)
+import Data.Maybe (Maybe(..), isJust, maybe)
+import Data.MediaType.Common (textPlain)
+import Data.String (Pattern(..), Replacement(..), replaceAll)
 import Effect (Effect)
-import Lainbit.Browser (Thing, find, get, hear, page, run)
+import Effect.Uncurried (mkEffectFn1)
+import Lainbit.Browser (get, set, thing)
 import Lainbit.Dom.Element (nearest)
+import React.Basic.DOM.Events (nativeEvent)
+import React.Basic.Events (EventHandler, SyntheticEvent)
+import Unsafe.Coerce (unsafeCoerce)
+import Unsafe.Reference (unsafeRefEq)
+import Web.Clipboard.ClipboardEvent as Clipboard
 import Web.DOM (Element)
-import Web.DOM.Element (fromEventTarget)
+import Web.DOM.Element as Element
+import Web.Event.Event (EventType(..))
+import Web.Event.Event as Native
+import Web.Event.EventTarget (EventTarget, addEventListener, eventListener, removeEventListener)
+import Web.HTML (window)
+import Web.HTML.Event.DataTransfer as Transfer
+import Web.HTML.HTMLElement as HTMLElement
+import Web.HTML.Window as Window
+import Web.UIEvent.KeyboardEvent as Keyboard
+import Web.PointerEvent.Element (setPointerCapture)
+import Web.PointerEvent.PointerEvent as Pointer
+import Web.UIEvent.MouseEvent as Mouse
+
+newtype Event = Event { event :: Native.Event, native :: Native.Event }
 
 type Press = { key :: String, code :: String, shift :: Boolean, alt :: Boolean, command :: Boolean }
 
-pressOf :: Thing -> Effect Press
-pressOf event = do
-  key <- get "key" event
-  code <- get "code" event
-  shift <- get "shiftKey" event
-  alt <- get "altKey" event
-  control <- get "ctrlKey" event
-  meta <- get "metaKey" event
-  pure { key, code, shift, alt, command: control || meta }
+type Point = { x :: Number, y :: Number }
 
-isComposing :: Thing -> Effect Boolean
-isComposing event = get "nativeEvent" event >>= get "isComposing"
+handling :: (Event -> Effect Unit) -> EventHandler
+handling effect = mkEffectFn1 \synthetic -> effect (Event { event: unsafeCoerce synthetic, native: nativeOf synthetic })
+  where
+  nativeOf :: SyntheticEvent -> Native.Event
+  nativeOf = unsafeCoerce nativeEvent
 
-prevent :: Thing -> Effect Unit
-prevent = run "preventDefault" []
+fromNative :: Native.Event -> Event
+fromNative event = Event { event, native: event }
 
-stop :: Thing -> Effect Unit
-stop = run "stopPropagation" []
+onTarget :: String -> EventTarget -> (Event -> Effect Unit) -> Effect (Effect Unit)
+onTarget = listen false
 
-target :: Thing -> Effect (Maybe Element)
-target event = (_ >>= fromEventTarget) <$> find "target" event
+onTargetFirst :: String -> EventTarget -> (Event -> Effect Unit) -> Effect (Effect Unit)
+onTargetFirst = listen true
 
-current :: Thing -> Effect Element
-current = get "currentTarget"
+onWindow :: String -> (Event -> Effect Unit) -> Effect (Effect Unit)
+onWindow name effect = window >>= \view -> listen false name (Window.toEventTarget view) effect
 
-hits :: String -> Thing -> Effect Boolean
+onWindowFirst :: String -> (Event -> Effect Unit) -> Effect (Effect Unit)
+onWindowFirst name effect = window >>= \view -> listen true name (Window.toEventTarget view) effect
+
+listen :: Boolean -> String -> EventTarget -> (Event -> Effect Unit) -> Effect (Effect Unit)
+listen early name on effect = do
+  listener <- eventListener (effect <<< fromNative)
+  addEventListener (EventType name) listener early on
+  pure (removeEventListener (EventType name) listener early on)
+
+keyboard :: Event -> Maybe Keyboard.KeyboardEvent
+keyboard (Event { native }) = Keyboard.fromEvent native
+
+mouse :: Event -> Maybe Mouse.MouseEvent
+mouse (Event { native }) = Mouse.fromEvent native
+
+pressOf :: Event -> Effect Press
+pressOf event = pure case keyboard event of
+  Just press ->
+    { key: Keyboard.key press
+    , code: Keyboard.code press
+    , shift: Keyboard.shiftKey press
+    , alt: Keyboard.altKey press
+    , command: Keyboard.ctrlKey press || Keyboard.metaKey press
+    }
+  Nothing -> { key: "", code: "", shift: false, alt: false, command: false }
+
+isComposing :: Event -> Effect Boolean
+isComposing event = pure (maybe false Keyboard.isComposing (keyboard event))
+
+isRepeated :: Event -> Effect Boolean
+isRepeated event = pure (maybe false Keyboard.repeat (keyboard event))
+
+isHandled :: Event -> Effect Boolean
+isHandled (Event { event }) = Native.defaultPrevented event
+
+isShifted :: Event -> Effect Boolean
+isShifted event = pure case keyboard event, mouse event of
+  Just press, _ -> Keyboard.shiftKey press
+  _, Just click -> Mouse.shiftKey click
+  _, _ -> false
+
+isDirect :: Event -> Effect Boolean
+isDirect (Event { event }) = pure (maybe false (\at -> maybe false (unsafeRefEq at) (Native.currentTarget event)) (Native.target event))
+
+button :: Event -> Effect Int
+button event = pure (maybe 0 Mouse.button (mouse event))
+
+buttons :: Event -> Effect Int
+buttons event = pure (maybe 0 Mouse.buttons (mouse event))
+
+kind :: Event -> Effect String
+kind (Event { event }) = pure (unwrapType (Native.type_ event))
+  where
+  unwrapType (EventType name) = name
+
+prevent :: Event -> Effect Unit
+prevent (Event { event }) = Native.preventDefault event
+
+stop :: Event -> Effect Unit
+stop (Event { event }) = Native.stopPropagation event
+
+target :: Event -> Effect (Maybe Element)
+target (Event { event }) = pure (Native.target event >>= Element.fromEventTarget)
+
+current :: Event -> Effect (Maybe Element)
+current (Event { event }) = pure (Native.currentTarget event >>= Element.fromEventTarget)
+
+related :: Event -> Effect (Maybe Element)
+related event = pure (mouse event >>= Mouse.relatedTarget >>= Element.fromEventTarget)
+
+hits :: String -> Event -> Effect Boolean
 hits selector event = target event >>= maybe (pure false) (map isJust <<< nearest selector)
 
-onWindow :: String -> (Thing -> Effect Unit) -> Effect (Effect Unit)
-onWindow name = hear name false page
+point :: Event -> Effect Point
+point event = pure case mouse event of
+  Just click -> { x: toNumber (Mouse.clientX click), y: toNumber (Mouse.clientY click) }
+  Nothing -> { x: 0.0, y: 0.0 }
+
+transfer :: Event -> Maybe Transfer.DataTransfer
+transfer (Event { native }) = Clipboard.fromEvent native >>= Clipboard.clipboardData
+
+pasted :: Event -> Effect String
+pasted event = case transfer event of
+  Nothing -> pure ""
+  Just data_ -> replaceAll (Pattern "\r") (Replacement "") <$> Transfer.getData textPlain data_
+
+putCopied :: String -> Event -> Effect Unit
+putCopied text event = case transfer event of
+  Nothing -> pure unit
+  Just data_ -> Transfer.setData textPlain text data_
+
+clickAt :: Element -> Effect Unit
+clickAt element = for_ (HTMLElement.fromElement element) HTMLElement.click
+
+pointer :: Event -> Maybe Pointer.PointerEvent
+pointer (Event { native }) = Pointer.fromEvent native
+
+isPrimary :: Event -> Effect Boolean
+isPrimary event = pure (maybe false Pointer.isPrimary (pointer event))
+
+capturePointer :: Event -> Element -> Effect Unit
+capturePointer event element = for_ (pointer event) \pressed -> setPointerCapture (Pointer.pointerId pressed) element
+
+timeOf :: Event -> Effect Number
+timeOf (Event { native }) = pure (unwrap (unInstant (Native.timeStamp native)))
+
+stopInReact :: Event -> Effect Unit
+stopInReact (Event { event }) = set "isPropagationStopped" (\(_ :: Unit) -> true) (thing event)
+
+hasMoved :: Event -> Effect Boolean
+hasMoved (Event { native }) = do
+  across :: Number <- get "movementX" (thing native)
+  down :: Number <- get "movementY" (thing native)
+  pure (across /= 0.0 || down /= 0.0)

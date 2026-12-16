@@ -26,7 +26,7 @@ import Lainbit.Code as Code
 import Lainbit.Code.Snippet (Snippet)
 import Lainbit.Completion as Completion
 import Lainbit.Device.Cards (cardsIn)
-import Lainbit.Dom (copyText, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, now, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, onPressOutside, onSweep, pageTitle, placeMenu, reveal, selectAt, selectionIn)
+import Lainbit.Dom (focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, onPressOutside, onSweep, pageTitle, placeMenu, reveal, selectAt, selectionIn)
 import Lainbit.Editor.Block (Content(..), contentOf, isWidget)
 import Lainbit.Editor.Command (Command)
 import Lainbit.Editor.Command as Command
@@ -35,6 +35,7 @@ import Lainbit.Editor.Focus as Focus
 import Lainbit.Editor.Notebook (cellsUpTo, useNotebook)
 import Lainbit.Editor.Rows (cleared, familyOf, flipTask, followed, headingLevel, isFolded, isOpen, letterCount, linkSpan, nesting, opening, prefixLength, recolored, rowOf, textOf, turned, unlinked, wordCount)
 import Lainbit.Format as Format
+import Lainbit.Global (copyText, now)
 import Lainbit.History as History
 import Lainbit.Look as Look
 import Lainbit.Markup as Markup

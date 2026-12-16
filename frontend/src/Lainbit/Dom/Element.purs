@@ -22,6 +22,23 @@ module Lainbit.Dom.Element
   , toggled
   , media
   , isStill
+  , body
+  , head
+  , create
+  , appendTo
+  , remove
+  , setText
+  , elementAt
+  , isHidden
+  , datum
+  , setDatum
+  , scrollTo
+  , unfocus
+  , isConnected
+  , heightOf
+  , widthOf
+  , offsetTop
+  , scrollNear
   ) where
 
 import Prelude
@@ -31,19 +48,25 @@ import Data.Foldable (for_)
 import Data.Int (toNumber)
 import Data.Int as Int
 import Data.Maybe (Maybe, fromMaybe, maybe)
+import Data.Nullable (Nullable, toMaybe)
 import Data.Number (fromString, nan)
 import Effect (Effect)
-import Lainbit.Browser (Thing, call, get, page, run, thing)
+import Lainbit.Browser (call, find, get, page, run, set, thing)
 import Unsafe.Reference (unsafeRefEq)
+import Web.CSSOM.CSSStyleDeclaration as Declaration
+import Web.CSSOM.ElementCSSInlineStyle as Inline
 import Web.DOM (Element)
+import Web.DOM.ChildNode as ChildNode
 import Web.DOM.DOMTokenList as Tokens
+import Web.DOM.Document as Document
 import Web.DOM.Element as Element
 import Web.DOM.Node as Node
 import Web.DOM.NodeList as NodeList
 import Web.DOM.NonElementParentNode (getElementById)
 import Web.DOM.ParentNode (ParentNode, QuerySelector(..), querySelector, querySelectorAll)
-import Web.HTML (window)
+import Web.HTML (HTMLDocument, window)
 import Web.HTML.HTMLDocument as HTMLDocument
+import Web.HTML.HTMLDocument.VisibilityState (VisibilityState(..))
 import Web.HTML.HTMLElement as HTMLElement
 import Web.HTML.Window as Window
 
@@ -95,13 +118,12 @@ click :: Element -> Effect Unit
 click = run "click" [] <<< thing
 
 style :: String -> String -> Element -> Effect Unit
-style name value element = sheetOf element >>= run "setProperty" [ thing name, thing value ]
+style name value element = for_ (HTMLElement.fromElement element) \found ->
+  Inline.style (Inline.fromHTMLElement found) >>= Declaration.setProperty name value
 
 unstyle :: String -> Element -> Effect Unit
-unstyle name = style name ""
-
-sheetOf :: Element -> Effect Thing
-sheetOf = get "style" <<< thing
+unstyle name element = for_ (HTMLElement.fromElement element) \found ->
+  Inline.style (Inline.fromHTMLElement found) >>= Declaration.removeProperty name
 
 styled :: String -> Element -> Effect String
 styled name element = call "getComputedStyle" [ thing element ] page >>= call "getPropertyValue" [ thing name ]
@@ -122,3 +144,60 @@ media query = call "matchMedia" [ thing query ] page >>= get "matches"
 
 isStill :: Effect Boolean
 isStill = media "(prefers-reduced-motion: reduce)"
+
+currentDocument :: Effect HTMLDocument
+currentDocument = window >>= Window.document
+
+body :: Effect (Maybe Element)
+body = map HTMLElement.toElement <$> (currentDocument >>= HTMLDocument.body)
+
+head :: Effect (Maybe Element)
+head = map HTMLElement.toElement <$> (currentDocument >>= HTMLDocument.head)
+
+create :: String -> Effect Element
+create tag = currentDocument >>= HTMLDocument.toDocument >>> Document.createElement tag
+
+appendTo :: Element -> Element -> Effect Unit
+appendTo parent child = void (Node.appendChild (Element.toNode child) (Element.toNode parent))
+
+remove :: Element -> Effect Unit
+remove = ChildNode.remove <<< Element.toChildNode
+
+setText :: String -> Element -> Effect Unit
+setText text = Node.setTextContent text <<< Element.toNode
+
+elementAt :: { x :: Number, y :: Number } -> Effect (Maybe Element)
+elementAt { x, y } = do
+  current <- currentDocument
+  found :: Nullable Element <- call "elementFromPoint" [ thing x, thing y ] (thing current)
+  pure (toMaybe found)
+
+isHidden :: Effect Boolean
+isHidden = eq Hidden <$> (currentDocument >>= HTMLDocument.visibilityState)
+
+datum :: String -> Element -> Effect (Maybe String)
+datum name element = get "dataset" (thing element) >>= find name
+
+setDatum :: String -> String -> Element -> Effect Unit
+setDatum name value element = get "dataset" (thing element) >>= set name value
+
+scrollTo :: String -> Element -> Effect Unit
+scrollTo block element = run "scrollIntoView" [ thing { block } ] (thing element)
+
+unfocus :: Element -> Effect Unit
+unfocus = run "blur" [] <<< thing
+
+isConnected :: Element -> Effect Boolean
+isConnected element = root >>= \top -> contains top element
+
+heightOf :: Element -> Effect Number
+heightOf element = maybe (pure 0.0) HTMLElement.offsetHeight (HTMLElement.fromElement element)
+
+widthOf :: Element -> Effect Number
+widthOf element = maybe (pure 0.0) HTMLElement.offsetWidth (HTMLElement.fromElement element)
+
+offsetTop :: Element -> Effect Number
+offsetTop element = maybe (pure 0.0) HTMLElement.offsetTop (HTMLElement.fromElement element)
+
+scrollNear :: Element -> Effect Unit
+scrollNear element = run "scrollIntoView" [ thing { block: "nearest", inline: "nearest" } ] (thing element)
