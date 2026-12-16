@@ -2,7 +2,7 @@ module Lainbit.Words.Copy (Words, words) where
 
 import Prelude
 
-import Lainbit.Dom.Day (spell)
+import Lainbit.Dom.Day (fullDate, fullDay)
 import Lainbit.Exam.Days (Day)
 import Lainbit.Exam.Days as Days
 import Lainbit.Language (pick)
@@ -119,8 +119,8 @@ en =
       { readme: "README.txt"
       , journal: "Journal"
       , pages: "Pages"
-      , dated: englishDate { month: "long", day: "numeric", year: "numeric" }
-      , dayTitle: englishDate { weekday: "long", month: "long", day: "numeric", year: "numeric" }
+      , dated: englishDate fullDate
+      , dayTitle: englishDate fullDay
       , guide: \{ saved, full } ->
           [ "YOUR LAINBIT NOTES"
           , "Backup saved on " <> saved <> "."
@@ -182,5 +182,5 @@ en =
 portugueseDate :: Day -> String
 portugueseDate day = Days.spoken day <> " de " <> show (Days.parts day).year
 
-englishDate :: forall options. { | options } -> Day -> String
-englishDate options = spell options <<< Days.toIso
+englishDate :: (String -> String) -> Day -> String
+englishDate spell = spell <<< Days.toIso

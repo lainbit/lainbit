@@ -51,7 +51,7 @@ import Data.Maybe (Maybe, fromMaybe, maybe)
 import Data.Nullable (Nullable, toMaybe)
 import Data.Number (fromString, nan)
 import Effect (Effect)
-import Lainbit.Browser (call, find, get, page, run, set, thing)
+import Effect.Exception (throw)
 import Unsafe.Reference (unsafeRefEq)
 import Web.CSSOM.CSSStyleDeclaration as Declaration
 import Web.CSSOM.ElementCSSInlineStyle as Inline
@@ -95,7 +95,7 @@ contains :: Element -> Element -> Effect Boolean
 contains parent child = Node.contains (Element.toNode parent) (Element.toNode child)
 
 root :: Effect Element
-root = get "document" page >>= get "documentElement"
+root = currentDocument >>= HTMLDocument.toDocument >>> Document.documentElement >>= maybe (throw "Document has no root") pure
 
 box :: Element -> Effect Element.DOMRect
 box = Element.getBoundingClientRect
@@ -109,13 +109,12 @@ lineHeight :: Element -> Effect Number
 lineHeight element = fromMaybe nan <<< fromString <$> styled "line-height" element
 
 focus :: Element -> Effect Unit
-focus = run "focus" [] <<< thing
+focus element = for_ (HTMLElement.fromElement element) HTMLElement.focus
 
-focusQuietly :: Element -> Effect Unit
-focusQuietly = run "focus" [ thing { preventScroll: true } ] <<< thing
+foreign import focusQuietly :: Element -> Effect Unit
 
 click :: Element -> Effect Unit
-click = run "click" [] <<< thing
+click element = for_ (HTMLElement.fromElement element) HTMLElement.click
 
 style :: String -> String -> Element -> Effect Unit
 style name value element = for_ (HTMLElement.fromElement element) \found ->
@@ -126,7 +125,9 @@ unstyle name element = for_ (HTMLElement.fromElement element) \found ->
   Inline.style (Inline.fromHTMLElement found) >>= Declaration.removeProperty name
 
 styled :: String -> Element -> Effect String
-styled name element = call "getComputedStyle" [ thing element ] page >>= call "getPropertyValue" [ thing name ]
+styled = computedStyle
+
+foreign import computedStyle :: String -> Element -> Effect String
 
 digits :: Number -> String
 digits number = maybe (show number) show (Int.fromNumber number)
@@ -139,8 +140,7 @@ toggled name isOn element = do
   names <- Element.classList element
   void (Tokens.toggleForce names name isOn)
 
-media :: String -> Effect Boolean
-media query = call "matchMedia" [ thing query ] page >>= get "matches"
+foreign import media :: String -> Effect Boolean
 
 isStill :: Effect Boolean
 isStill = media "(prefers-reduced-motion: reduce)"
@@ -167,25 +167,27 @@ setText :: String -> Element -> Effect Unit
 setText text = Node.setTextContent text <<< Element.toNode
 
 elementAt :: { x :: Number, y :: Number } -> Effect (Maybe Element)
-elementAt { x, y } = do
-  current <- currentDocument
-  found :: Nullable Element <- call "elementFromPoint" [ thing x, thing y ] (thing current)
-  pure (toMaybe found)
+elementAt { x, y } = toMaybe <$> elementAtImpl x y
+
+foreign import elementAtImpl :: Number -> Number -> Effect (Nullable Element)
 
 isHidden :: Effect Boolean
 isHidden = eq Hidden <$> (currentDocument >>= HTMLDocument.visibilityState)
 
 datum :: String -> Element -> Effect (Maybe String)
-datum name element = get "dataset" (thing element) >>= find name
+datum name element = toMaybe <$> datumImpl name element
 
-setDatum :: String -> String -> Element -> Effect Unit
-setDatum name value element = get "dataset" (thing element) >>= set name value
+foreign import datumImpl :: String -> Element -> Effect (Nullable String)
+
+foreign import setDatum :: String -> String -> Element -> Effect Unit
+
+foreign import scrollIntoView :: forall options. { | options } -> Element -> Effect Unit
 
 scrollTo :: String -> Element -> Effect Unit
-scrollTo block element = run "scrollIntoView" [ thing { block } ] (thing element)
+scrollTo block = scrollIntoView { block }
 
 unfocus :: Element -> Effect Unit
-unfocus = run "blur" [] <<< thing
+unfocus element = for_ (HTMLElement.fromElement element) HTMLElement.blur
 
 isConnected :: Element -> Effect Boolean
 isConnected element = root >>= \top -> contains top element
@@ -200,4 +202,4 @@ offsetTop :: Element -> Effect Number
 offsetTop element = maybe (pure 0.0) HTMLElement.offsetTop (HTMLElement.fromElement element)
 
 scrollNear :: Element -> Effect Unit
-scrollNear element = run "scrollIntoView" [ thing { block: "nearest", inline: "nearest" } ] (thing element)
+scrollNear = scrollIntoView { block: "nearest", inline: "nearest" }

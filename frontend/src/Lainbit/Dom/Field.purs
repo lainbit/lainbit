@@ -7,7 +7,6 @@ import Data.Foldable (for_)
 import Data.Maybe (Maybe, maybe)
 import Data.Traversable (for)
 import Effect (Effect)
-import Lainbit.Browser (get, page, run, thing)
 import Web.DOM (Element)
 import Web.HTML.HTMLInputElement as Input
 import Web.HTML.HTMLTextAreaElement as Area
@@ -33,8 +32,6 @@ select start end element = for_ (accessOf element) \access -> access.select star
 isBackward :: Element -> Effect Boolean
 isBackward element = maybe (pure false) (map (eq "backward") <<< _.direction) (accessOf element)
 
-insert :: String -> Effect Unit
-insert text = get "document" page >>= run "execCommand" [ thing "insertText", thing false, thing text ]
+foreign import insert :: String -> Effect Unit
 
-deleteSelected :: Effect Unit
-deleteSelected = get "document" page >>= run "execCommand" [ thing "delete" ]
+foreign import deleteSelected :: Effect Unit

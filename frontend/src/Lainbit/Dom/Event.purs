@@ -3,6 +3,8 @@ module Lainbit.Dom.Event
   , Press
   , Point
   , handling
+  , fromSynthetic
+  , pastedFiles
   , fromNative
   , onWindow
   , onWindowFirst
@@ -45,7 +47,6 @@ import Data.MediaType.Common (textPlain)
 import Data.String (Pattern(..), Replacement(..), replaceAll)
 import Effect (Effect)
 import Effect.Uncurried (mkEffectFn1)
-import Lainbit.Browser (get, set, thing)
 import Lainbit.Dom.Element (nearest)
 import React.Basic.DOM.Events (nativeEvent)
 import React.Basic.Events (EventHandler, SyntheticEvent)
@@ -58,6 +59,8 @@ import Web.Event.Event (EventType(..))
 import Web.Event.Event as Native
 import Web.Event.EventTarget (EventTarget, addEventListener, eventListener, removeEventListener)
 import Web.HTML (window)
+import Web.File.File (File)
+import Web.File.FileList as FileList
 import Web.HTML.Event.DataTransfer as Transfer
 import Web.HTML.HTMLElement as HTMLElement
 import Web.HTML.Window as Window
@@ -73,7 +76,10 @@ type Press = { key :: String, code :: String, shift :: Boolean, alt :: Boolean, 
 type Point = { x :: Number, y :: Number }
 
 handling :: (Event -> Effect Unit) -> EventHandler
-handling effect = mkEffectFn1 \synthetic -> effect (Event { event: unsafeCoerce synthetic, native: nativeOf synthetic })
+handling effect = mkEffectFn1 (effect <<< fromSynthetic)
+
+fromSynthetic :: SyntheticEvent -> Event
+fromSynthetic synthetic = Event { event: unsafeCoerce synthetic, native: nativeOf synthetic }
   where
   nativeOf :: SyntheticEvent -> Native.Event
   nativeOf = unsafeCoerce nativeEvent
@@ -106,15 +112,22 @@ mouse :: Event -> Maybe Mouse.MouseEvent
 mouse (Event { native }) = Mouse.fromEvent native
 
 pressOf :: Event -> Effect Press
-pressOf event = pure case keyboard event of
-  Just press ->
+pressOf event = pure case keyboard event, mouse event of
+  Just press, _ ->
     { key: Keyboard.key press
     , code: Keyboard.code press
     , shift: Keyboard.shiftKey press
     , alt: Keyboard.altKey press
     , command: Keyboard.ctrlKey press || Keyboard.metaKey press
     }
-  Nothing -> { key: "", code: "", shift: false, alt: false, command: false }
+  _, Just click ->
+    { key: ""
+    , code: ""
+    , shift: Mouse.shiftKey click
+    , alt: Mouse.altKey click
+    , command: Mouse.ctrlKey click || Mouse.metaKey click
+    }
+  _, _ -> { key: "", code: "", shift: false, alt: false, command: false }
 
 isComposing :: Event -> Effect Boolean
 isComposing event = pure (maybe false Keyboard.isComposing (keyboard event))
@@ -196,11 +209,15 @@ capturePointer event element = for_ (pointer event) \pressed -> setPointerCaptur
 timeOf :: Event -> Effect Number
 timeOf (Event { native }) = pure (unwrap (unInstant (Native.timeStamp native)))
 
+foreign import stopReact :: Native.Event -> Effect Unit
+
+foreign import movement :: Native.Event -> Effect { x :: Number, y :: Number }
+
 stopInReact :: Event -> Effect Unit
-stopInReact (Event { event }) = set "isPropagationStopped" (\(_ :: Unit) -> true) (thing event)
+stopInReact (Event { event }) = stopReact event
 
 hasMoved :: Event -> Effect Boolean
-hasMoved (Event { native }) = do
-  across :: Number <- get "movementX" (thing native)
-  down :: Number <- get "movementY" (thing native)
-  pure (across /= 0.0 || down /= 0.0)
+hasMoved (Event { native }) = movement native <#> \{ x, y } -> x /= 0.0 || y /= 0.0
+
+pastedFiles :: Event -> Array File
+pastedFiles event = maybe [] FileList.items (transfer event >>= Transfer.files)

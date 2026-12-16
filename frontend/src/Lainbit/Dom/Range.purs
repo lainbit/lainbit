@@ -15,66 +15,55 @@ module Lainbit.Dom.Range
 
 import Prelude
 
-import Data.Maybe (Maybe(..), isJust, maybe)
+import Data.Maybe (Maybe)
 import Data.Nullable (Nullable, toMaybe)
-import Data.Traversable (for, traverse)
 import Effect (Effect)
-import Lainbit.Browser (Thing, call, find, get, page, run, thing)
 import Web.DOM (Node)
 import Web.DOM.Element as Element
 
-newtype Range = Range Thing
+foreign import data Range :: Type
 
 type Spot = { node :: Node, offset :: Int }
 
 type Chosen = { isCollapsed :: Boolean, anchor :: Maybe Spot, focus :: Maybe Spot }
 
+foreign import create :: Effect Range
+
+foreign import setStart :: Node -> Int -> Range -> Effect Unit
+
+foreign import setEnd :: Node -> Int -> Range -> Effect Unit
+
+foreign import aroundContents :: Node -> Range -> Effect Unit
+
+foreign import box :: Range -> Effect Element.DOMRect
+
+foreign import isBefore :: Node -> Range -> Effect Boolean
+
+foreign import spotAtImpl :: Number -> Number -> Effect (Nullable Spot)
+
+foreign import chosenImpl :: Effect { isCollapsed :: Boolean, anchorNode :: Nullable Node, anchorOffset :: Int, focusNode :: Nullable Node, focusOffset :: Int }
+
+foreign import clear :: Effect Unit
+
 new :: Effect Range
-new = Range <$> (get "document" page >>= call "createRange" [])
+new = create
 
 around :: Node -> Int -> Int -> Range -> Effect Unit
-around node start end (Range range) = do
-  run "setStart" [ thing node, thing start ] range
-  run "setEnd" [ thing node, thing end ] range
-
-aroundContents :: Node -> Range -> Effect Unit
-aroundContents node (Range range) = run "selectNodeContents" [ thing node ] range
+around node start end range = do
+  setStart node start range
+  setEnd node end range
 
 endAt :: Spot -> Range -> Effect Unit
-endAt { node, offset } (Range range) = run "setEnd" [ thing node, thing offset ] range
-
-box :: Range -> Effect Element.DOMRect
-box (Range range) = do
-  boxes <- call "getClientRects" [] range
-  found <- find "0" boxes
-  maybe (call "getBoundingClientRect" [] range) pure found
-
-isBefore :: Node -> Range -> Effect Boolean
-isBefore node (Range range) = do
-  side :: Int <- call "comparePoint" [ thing node, thing 0 ] range
-  pure (side == 0)
+endAt { node, offset } = setEnd node offset
 
 spotAt :: { x :: Number, y :: Number } -> Effect (Maybe Spot)
-spotAt { x, y } = do
-  document <- get "document" page
-  hasPosition <- isJust <$> (find "caretPositionFromPoint" document :: Effect (Maybe Thing))
-  hasRange <- isJust <$> (find "caretRangeFromPoint" document :: Effect (Maybe Thing))
-  if hasPosition then call "caretPositionFromPoint" [ thing x, thing y ] document >>= spotFrom "offsetNode" "offset"
-  else if hasRange then call "caretRangeFromPoint" [ thing x, thing y ] document >>= spotFrom "startContainer" "startOffset"
-  else pure Nothing
-
-spotFrom :: String -> String -> Nullable Thing -> Effect (Maybe Spot)
-spotFrom node offset found = for (toMaybe found) \spot -> { node: _, offset: _ } <$> get node spot <*> get offset spot
+spotAt { x, y } = toMaybe <$> spotAtImpl x y
 
 chosen :: Effect Chosen
 chosen = do
-  selection <- call "getSelection" [] page
-  isCollapsed <- get "isCollapsed" selection
-  anchor <- spotOf "anchorNode" "anchorOffset" selection
-  focus <- spotOf "focusNode" "focusOffset" selection
-  pure { isCollapsed, anchor, focus }
-  where
-  spotOf node offset selection = find node selection >>= traverse \found -> { node: found, offset: _ } <$> get offset selection
-
-clear :: Effect Unit
-clear = call "getSelection" [] page >>= run "removeAllRanges" []
+  selection <- chosenImpl
+  pure
+    { isCollapsed: selection.isCollapsed
+    , anchor: toMaybe selection.anchorNode <#> \node -> { node, offset: selection.anchorOffset }
+    , focus: toMaybe selection.focusNode <#> \node -> { node, offset: selection.focusOffset }
+    }

@@ -5,7 +5,8 @@ module Lainbit.Dom.Day
   , weekday
   , lastDays
   , hour
-  , spell
+  , fullDate
+  , fullDay
   ) where
 
 import Prelude
@@ -25,7 +26,7 @@ import Data.Traversable (traverse)
 import Effect (Effect)
 import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Language as Language
-import Lainbit.Browser (call, thing)
+import Lainbit.Dom.Intl as Intl
 import Lainbit.Exam.Days (fromIso, toIso)
 
 type Parts = { year :: Int, month :: Int, date :: Int }
@@ -45,14 +46,12 @@ dateOf :: String -> Maybe JSDate
 dateOf name = partsOf name <#> \{ year, month, date } -> unsafePerformEffect $ JSDate.jsdateLocal
   { year: Int.toNumber year, month: Int.toNumber (month - 1), day: Int.toNumber date, hour: 0.0, minute: 0.0, second: 0.0, millisecond: 0.0 }
 
-spoken :: forall options. { | options } -> JSDate -> String
-spoken options date = unsafePerformEffect (call "toLocaleDateString" [ thing Language.tag, thing options ] (thing date))
 
 pageTitle :: String -> String
-pageTitle name = maybe name (capital <<< spoken { weekday: "long", day: "numeric", month: "long" }) (dateOf name)
+pageTitle name = maybe name (capital <<< Intl.longDay Language.tag) (dateOf name)
 
 monthTitle :: String -> String
-monthTitle name = maybe name (capital <<< spoken { month: "long", year: "numeric" }) (dateOf name)
+monthTitle name = maybe name (capital <<< Intl.longMonth Language.tag) (dateOf name)
 
 capital :: String -> String
 capital label = toUpper (take 1 label) <> drop 1 label
@@ -61,7 +60,7 @@ journalDay :: String -> Maybe String
 journalDay name = show <<< _.date <$> partsOf name
 
 weekday :: String -> String
-weekday name = maybe "" (replace (Pattern ".") (Replacement "") <<< spoken { weekday: "short" }) (dateOf name)
+weekday name = maybe "" (replace (Pattern ".") (Replacement "") <<< Intl.shortWeekday Language.tag) (dateOf name)
 
 lastDays :: Int -> String -> Array String
 lastDays count today = maybe [] (\day -> map toIso (Array.range (day - count + 1) day)) (fromIso today)
@@ -69,5 +68,8 @@ lastDays count today = maybe [] (\day -> map toIso (Array.range (day - count + 1
 hour :: Effect Int
 hour = Int.floor <$> (JSDate.now >>= JSDate.getHours)
 
-spell :: forall options. { | options } -> String -> String
-spell options name = maybe name (spoken options) (dateOf name)
+fullDate :: String -> String
+fullDate name = maybe name (Intl.fullDate Language.tag) (dateOf name)
+
+fullDay :: String -> String
+fullDay name = maybe name (Intl.fullDay Language.tag) (dateOf name)

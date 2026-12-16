@@ -1,14 +1,16 @@
-module Lainbit.Dom.Image (sourceOf, decoded) where
+module Lainbit.Dom.Image (sourceOf, decoded, shrink) where
 
 import Prelude
 
-import Control.Promise (toAffE)
+import Control.Promise (Promise, toAffE)
 import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Effect.Aff (Aff, attempt)
 import Effect.Class (liftEffect)
-import Lainbit.Browser (Thing, call, thing)
+import Web.File.Blob (Blob)
+import Web.File.File (File)
 import Web.DOM (Element)
+import Web.HTML.HTMLImageElement (HTMLImageElement)
 import Web.HTML.HTMLImageElement as Image
 
 sourceOf :: Element -> Effect String
@@ -22,4 +24,11 @@ decoded :: String -> Aff Unit
 decoded source = void $ attempt do
   image <- liftEffect Image.create
   liftEffect (Image.setSrc source image)
-  toAffE (call "decode" [] (thing image)) :: Aff Thing
+  toAffE (decodeImpl image)
+
+foreign import decodeImpl :: HTMLImageElement -> Effect (Promise Unit)
+
+foreign import shrinkImpl :: Number -> File -> Effect (Promise Blob)
+
+shrink :: Number -> File -> Aff Blob
+shrink largest file = toAffE (shrinkImpl largest file)

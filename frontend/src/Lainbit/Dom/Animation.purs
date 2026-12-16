@@ -2,16 +2,14 @@ module Lainbit.Dom.Animation (Animation, Frame, Timing, frame, animate, finished
 
 import Prelude
 
-import Control.Promise (toAffE)
-import Data.Foldable (for_)
+import Control.Promise (Promise, toAffE)
 import Data.Maybe (Maybe(..))
-import Data.Nullable (toNullable)
+import Data.Nullable (Nullable, toNullable)
 import Effect (Effect)
 import Effect.Aff (Aff)
-import Lainbit.Browser (Thing, call, get, hear, run, thing)
 import Web.DOM (Element)
 
-newtype Animation = Animation Thing
+foreign import data Animation :: Type
 
 type Frame = { transform :: String, opacity :: Number, easing :: String, offset :: Maybe Number }
 
@@ -20,21 +18,20 @@ type Timing = { duration :: Number, easing :: String, fill :: String }
 frame :: String -> Number -> Frame
 frame transform opacity = { transform, opacity, easing: "linear", offset: Nothing }
 
+foreign import animateImpl :: Array { transform :: String, opacity :: Number, easing :: String, offset :: Nullable Number } -> Timing -> Element -> Effect Animation
+
+foreign import finishedImpl :: Animation -> Effect (Promise Unit)
+
+foreign import onFinish :: Animation -> Effect Unit -> Effect Unit
+
+foreign import cancel :: Animation -> Effect Unit
+
+foreign import cancelAll :: Element -> Effect Unit
+
 animate :: Array Frame -> Timing -> Element -> Effect Animation
-animate frames timing element = Animation <$> call "animate" [ thing (map plain frames), thing timing ] (thing element)
+animate frames = animateImpl (map plain frames)
   where
   plain { transform, opacity, easing, offset } = { transform, opacity, easing, offset: toNullable offset }
 
 finished :: Animation -> Aff Unit
-finished (Animation animation) = void (toAffE (get "finished" animation) :: Aff Thing)
-
-onFinish :: Animation -> Effect Unit -> Effect Unit
-onFinish (Animation animation) effect = void (hear "finish" false animation (const effect))
-
-cancel :: Animation -> Effect Unit
-cancel (Animation animation) = run "cancel" [] animation
-
-cancelAll :: Element -> Effect Unit
-cancelAll element = do
-  running :: Array Thing <- call "getAnimations" [] (thing element)
-  for_ running (run "cancel" [])
+finished = toAffE <<< finishedImpl

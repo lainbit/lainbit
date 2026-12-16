@@ -2,30 +2,27 @@ module Lainbit.Dom.Transition (Transition, isSupported, start, skip, ready, fini
 
 import Prelude
 
-import Control.Promise (fromAff, toAffE)
-import Data.Maybe (Maybe, isJust)
+import Control.Promise (Promise, fromAff, toAffE)
 import Effect (Effect)
 import Effect.Aff (Aff)
-import Lainbit.Browser (Thing, call, find, get, page, run, thing)
 
-newtype Transition = Transition Thing
+foreign import data Transition :: Type
 
-currentDocument :: Effect Thing
-currentDocument = get "document" page
+foreign import isSupported :: Effect Boolean
 
-isSupported :: Effect Boolean
-isSupported = do
-  starts :: Maybe Thing <- currentDocument >>= find "startViewTransition"
-  pure (isJust starts)
+foreign import startImpl :: Effect (Promise Unit) -> Effect Transition
+
+foreign import skip :: Transition -> Effect Unit
+
+foreign import readyImpl :: Transition -> Effect (Promise Unit)
+
+foreign import finishedImpl :: Transition -> Effect (Promise Unit)
 
 start :: Aff Unit -> Effect Transition
-start update = Transition <$> (currentDocument >>= call "startViewTransition" [ thing (fromAff update) ])
-
-skip :: Transition -> Effect Unit
-skip (Transition transition) = run "skipTransition" [] transition
+start update = startImpl (fromAff update)
 
 ready :: Transition -> Aff Unit
-ready (Transition transition) = void (toAffE (get "ready" transition) :: Aff Thing)
+ready = toAffE <<< readyImpl
 
 finished :: Transition -> Aff Unit
-finished (Transition transition) = void (toAffE (get "finished" transition) :: Aff Thing)
+finished = toAffE <<< finishedImpl
