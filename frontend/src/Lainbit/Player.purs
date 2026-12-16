@@ -11,21 +11,25 @@ import Data.Foldable (for_, traverse_)
 import Data.Int as Int
 import Data.Maybe (Maybe(..))
 import Data.String (joinWith)
-import Data.Traversable (traverse)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Effect.Timer (clearInterval, setInterval)
-import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Language as Language
-import Lainbit.Browser (Thing, call, find, get, hear, page, run, set, thing)
+import Data.FoldableWithIndex (forWithIndex_)
+import Lainbit.Dom.Element (appendTo, create, remove, setText, withId)
+import Lainbit.Dom.Event (handling, onTarget, pressOf, prevent, stop)
+import Web.DOM (Element)
+import Web.DOM.Element as Element
+import Web.HTML (window)
+import Web.HTML.Location as Location
+import Web.HTML.Window as Window
 import Lainbit.Route (encodeSegment, setHash)
 import React.Basic.Events (EventHandler)
-import Unsafe.Reference (unsafeRefEq)
 
 type Handlers =
   { onTick :: Int -> Effect Unit
@@ -36,7 +40,7 @@ type Handlers =
   }
 
 type Player =
-  { frame :: Thing
+  { frame :: Element
   , video :: String
   , seconds :: Ref Int
   , state :: Ref State
@@ -73,63 +77,54 @@ mount id lesson handlers = do
       post frame (encodeJson { event: "listening", id: 1, channel: "widget" })
       send player "addEventListener" [ encodeJson "onError" ]
 
-  stopListening <- hear "message" false page \event -> do
-    isOurs <- comesFrom frame event
-    when isOurs do
-      message <- get "data" event
-      for_ (toString message >>= jsonParser >>> hush >>= toObject) \content -> do
-        rest
-        if (Object.lookup "event" content >>= toString) == Just "onError" then handlers.onFailed (isBlocked content)
-        else for_ (Object.lookup "info" content >>= toObject) (follow player handlers)
-  void $ hear "load" false frame \_ -> do
+  stopListening <- onMessageFrom youtube frame \message ->
+    for_ (jsonParser message # hush >>= toObject) \content -> do
+      rest
+      if (Object.lookup "event" content >>= toString) == Just "onError" then handlers.onFailed (isBlocked content)
+      else for_ (Object.lookup "info" content >>= toObject) (follow player handlers)
+  void $ onTarget "load" (Element.toEventTarget frame) \_ -> do
     rest
     greet
     timer <- setInterval 500 greet
     Ref.write (Just timer) greeting
-  document <- get "document" page
-  place <- call "getElementById" [ thing id ] document
-  run "replaceChildren" [ frame ] place
+  withId id \place -> do
+    setText "" place
+    appendTo place frame
   Ref.write (Just player) active
   pure do
     rest
     stopListening
-    run "remove" [] frame
+    remove frame
     Ref.write Nothing active
     last <- Ref.read state
     at <- Ref.read seconds
     handlers.onLeave (if last == Ended then 0 else at)
 
-frameFor :: { video :: String, title :: String, start :: Int } -> Int -> Effect Thing
+frameFor :: { video :: String, title :: String, start :: Int } -> Int -> Effect Element
 frameFor { video, title } start = do
-  document <- get "document" page
-  location <- get "location" page
-  site <- get "origin" location
-  activation <- get "navigator" page >>= find "userActivation"
-  isActive <- traverse (get "isActive") activation
-  frame <- call "createElement" [ thing "iframe" ] document
+  site <- window >>= Window.location >>= Location.origin
+  isActive <- isActivated
+  frame <- create "iframe"
   let
     options =
       [ "enablejsapi=1"
-      , "autoplay=" <> if isActive == Just true then "1" else "0"
+      , "autoplay=" <> if isActive then "1" else "0"
       , "start=" <> show start
       , "rel=0"
       , "playsinline=1"
       , "hl=" <> Language.tag
       , "origin=" <> encodeSegment site
       ]
-  set "title" title frame
-  set "allow" "autoplay; encrypted-media; fullscreen; picture-in-picture" frame
-  set "allowFullscreen" true frame
-  set "referrerPolicy" "strict-origin-when-cross-origin" frame
-  set "src" (youtube <> "/embed/" <> encodeSegment video <> "?" <> joinWith "&" options) frame
+  forWithIndex_ (attributes options) \name value -> Element.setAttribute name value frame
   pure frame
-
-comesFrom :: Thing -> Thing -> Effect Boolean
-comesFrom frame event = do
-  window <- get "contentWindow" frame
-  source <- get "source" event
-  origin <- get "origin" event
-  pure (origin == youtube && unsafeRefEq (source :: Thing) window)
+  where
+  attributes options = Object.fromFoldable
+    [ Tuple "title" title
+    , Tuple "allow" "autoplay; encrypted-media; fullscreen; picture-in-picture"
+    , Tuple "allowfullscreen" ""
+    , Tuple "referrerpolicy" "strict-origin-when-cross-origin"
+    , Tuple "src" (youtube <> "/embed/" <> encodeSegment video <> "?" <> joinWith "&" options)
+    ]
 
 isBlocked :: Object Json -> Boolean
 isBlocked content = maybeElem (Object.lookup "info" content >>= toNumber >>= Int.fromNumber)
@@ -173,12 +168,11 @@ skip distance = withActive \player -> do
   seek player (at + distance)
 
 visit :: String -> Int -> EventHandler
-visit video seconds = mkEffectFn1 \synthetic -> do
-  let event = thing synthetic
-  run "stopPropagation" [] event
-  held <- traverse (\key -> get key event) [ "ctrlKey", "metaKey", "shiftKey" ]
-  unless (Array.elem true held) do
-    run "preventDefault" [] event
+visit video seconds = handling \event -> do
+  stop event
+  { command, shift } <- pressOf event
+  unless (command || shift) do
+    prevent event
     Ref.read active >>= case _ of
       Just player | player.video == video -> do
         seek player seconds
@@ -200,10 +194,14 @@ seek player wanted = do
 send :: Player -> String -> Array Json -> Effect Unit
 send player func args = post player.frame (encodeJson (Object.fromFoldable [ Tuple "event" (encodeJson "command"), Tuple "func" (encodeJson func), Tuple "args" (encodeJson args) ]))
 
-post :: Thing -> Json -> Effect Unit
-post frame message = do
-  window <- find "contentWindow" frame
-  for_ window (run "postMessage" [ thing (stringify message), thing youtube ])
+post :: Element -> Json -> Effect Unit
+post frame message = postTo youtube frame (stringify message)
+
+foreign import isActivated :: Effect Boolean
+
+foreign import onMessageFrom :: String -> Element -> (String -> Effect Unit) -> Effect (Effect Unit)
+
+foreign import postTo :: String -> Element -> String -> Effect Unit
 
 youtube :: String
 youtube = "https://www.youtube-nocookie.com"

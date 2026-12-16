@@ -1,26 +1,20 @@
-module Lainbit.Copy.Bytes (fromNumbers, toNumbers, checksum) where
+module Lainbit.Copy.Bytes (checksum) where
 
 import Prelude
 
 import Data.Array as Array
 import Data.Foldable (foldM)
 import Effect (Effect)
-import Lainbit.Browser (Thing, call, get, make, page, thing)
 import Lainbit.Copy.Crc as Crc
+import Lainbit.Dom.Bytes (Bytes, part, size, toNumbers)
 
-fromNumbers :: Array Int -> Effect Thing
-fromNumbers numbers = make "Uint8Array" [ thing numbers ]
-
-toNumbers :: Thing -> Effect (Array Int)
-toNumbers content = get "Array" page >>= call "from" [ content ]
-
-checksum :: Thing -> Effect Int
+checksum :: Bytes -> Effect Int
 checksum content = do
-  size <- get "length" content
-  Crc.finish <$> foldM feed Crc.start (Array.range 0 (size / slice))
+  length <- size content
+  Crc.finish <$> foldM feed Crc.start (Array.range 0 (length / slice))
   where
   slice = 65536
 
   feed crc index = do
-    part <- call "subarray" [ thing (index * slice), thing ((index + 1) * slice) ] content
-    Crc.feed crc <$> toNumbers part
+    piece <- part (index * slice) ((index + 1) * slice) content
+    Crc.feed crc <$> toNumbers piece

@@ -10,20 +10,21 @@ module Lainbit.Exam.Clock
 
 import Prelude
 
-import Data.Array as Array
+import Data.DateTime.Instant (fromDateTime, unInstant)
 import Data.Foldable (for_, sequence_, traverse_)
 import Data.Int (ceil, toNumber)
 import Data.Map (Map)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), maybe)
+import Data.Newtype (unwrap)
 import Data.String (length)
 import Effect (Effect)
-import Effect.Exception (try)
+import Effect.Now (nowDateTime)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Timer (IntervalId, clearInterval, setInterval, setTimeout)
+import Effect.Timer (IntervalId, clearInterval, setInterval)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
+import Lainbit.Dom.Sound (chime)
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 
@@ -111,30 +112,8 @@ tick = do
       chime
     _ -> tell
 
-chime :: Effect Unit
-chime = void $ try do
-  sound <- make "AudioContext" []
-  opening <- get "currentTime" sound
-  output <- get "destination" sound
-  for_ (Array.mapWithIndex (\index pitch -> { pitch, at: opening + toNumber index * 0.22 }) [ 523.25, 659.25, 783.99 ]) (ring sound output)
-  void (setTimeout 2500 (run "close" [] sound))
-
-ring :: Thing -> Thing -> { pitch :: Number, at :: Number } -> Effect Unit
-ring sound output { pitch, at } = do
-  note <- call "createOscillator" [] sound
-  volume <- call "createGain" [] sound
-  gain <- get "gain" volume
-  get "frequency" note >>= set "value" pitch
-  run "setValueAtTime" [ thing 0.0001, thing at ] gain
-  run "exponentialRampToValueAtTime" [ thing 0.16, thing (at + 0.03) ] gain
-  run "exponentialRampToValueAtTime" [ thing 0.0001, thing (at + 1.1) ] gain
-  run "connect" [ volume ] note
-  run "connect" [ output ] volume
-  run "start" [ thing at ] note
-  run "stop" [ thing (at + 1.2) ] note
-
 now :: Effect Number
-now = get "Date" page >>= call "now" []
+now = nowDateTime <#> \at -> unwrap (unInstant (fromDateTime at))
 
 storageKey :: Key Saved
 storageKey = Storage.key "lainbit.clock"

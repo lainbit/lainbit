@@ -15,17 +15,18 @@ import Data.String (joinWith)
 import Data.Traversable (for)
 import Effect (Effect)
 import Effect.Exception (error, try)
-import Effect.Timer (setTimeout)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
-import Lainbit.Copy.Bytes as Bytes
+import Lainbit.Copy.Bytes as Copy
 import Lainbit.Copy.Files (File, Note, files)
 import Lainbit.Copy.Keeps as Keeps
 import Lainbit.Copy.Storage as Storage
 import Lainbit.Copy.Zip (Stamp)
 import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
+import Lainbit.Dom.Bytes as Bytes
+import Lainbit.Dom.Files (download)
+import Web.File.Blob (Blob)
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Store
 import Lainbit.Exam (Plan)
@@ -66,29 +67,18 @@ withKeeps keeps source = stringify (maybe source (fromObject <<< withField) (toO
 read :: forall a. DecodeJson a => String -> Json -> Maybe a
 read key source = toObject source >>= Object.lookup key >>= decodeJson >>> hush
 
-packed :: Stamp -> Array File -> Effect Thing
+packed :: Stamp -> Array File -> Effect Blob
 packed stamp all = do
-  encoder <- make "TextEncoder" []
   parts <- for all \{ path, text } -> do
-    content <- call "encode" [ thing text ] encoder
-    size <- get "length" content
-    crc <- Bytes.checksum content
+    content <- Bytes.encode text
+    size <- Bytes.size content
+    crc <- Copy.checksum content
     let entry = { path, size, crc }
     opening <- Bytes.fromNumbers (Zip.header stamp entry)
     pure { entry, pieces: [ opening, content ] }
   closing <- Bytes.fromNumbers (Zip.closing stamp (map _.entry parts))
   let pieces = Array.concatMap _.pieces parts <> [ closing ]
-  make "Blob" [ thing pieces, thing { type: "application/zip" } ]
-
-download :: String -> Thing -> Effect Unit
-download name content = do
-  addresses <- get "URL" page
-  address <- call "createObjectURL" [ content ] addresses
-  link <- get "document" page >>= call "createElement" [ thing "a" ]
-  set "href" (address :: String) link
-  set "download" name link
-  run "click" [] link
-  void (setTimeout 60000 (run "revokeObjectURL" [ thing address ] addresses))
+  Bytes.toBlob "application/zip" pieces
 
 now :: Effect Stamp
 now = do

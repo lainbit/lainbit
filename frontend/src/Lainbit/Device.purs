@@ -13,7 +13,7 @@ import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
 import Data.Either (either)
 import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), isJust, maybe)
+import Data.Maybe (Maybe(..), maybe)
 import Data.String (Pattern(..), split)
 import Data.Traversable (traverse)
 import Data.Tuple (Tuple(..))
@@ -22,7 +22,7 @@ import Effect.Aff (Aff)
 import Effect.Class (liftEffect)
 import Effect.Exception (throw)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, find, get, page, run)
+import Lainbit.Global (keepStorage)
 import Lainbit.Device.Backup (backup, bringBack)
 import Lainbit.Device.Cards (allCards, cardsIn, followEdits, moveCards)
 import Lainbit.Device.Curriculum as Curriculum
@@ -94,10 +94,7 @@ greet = do
     names <- pageNames
     when (Array.null names) (writePage welcome)
     writeJson welcomedKey (encodeJson true)
-    storage <- get "navigator" page >>= find "storage"
-    for_ storage \kept -> do
-      persist :: Maybe Thing <- find "persist" kept
-      when (isJust persist) (run "persist" [] kept)
+    keepStorage
 
 pageInfos :: Effect Json
 pageInfos = encodeJson <<< map infoOf <$> readPages

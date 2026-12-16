@@ -6,47 +6,48 @@ import Data.Argonaut.Core (Json, fromObject, toObject)
 import Data.Argonaut.Decode (decodeJson)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (hush)
+import Data.Foldable (for_)
 import Data.Int as Int
-import Data.Maybe (fromMaybe)
-import Data.String (drop, take)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
+import Data.String (take)
 import Data.String.Regex (Regex)
 import Data.String.Regex as Regex
 import Data.String.Regex.Flags as Flags
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
-import Effect.Uncurried (mkEffectFn1)
 import Foreign.Object as Object
-import Lainbit.Browser (Thing, call, get, hear, page, thing)
+import Lainbit.Dom.Element (isHidden)
+import Lainbit.Dom.Event (handling, onTarget, onWindow, target)
+import Lainbit.Dom.Field (fieldOf)
+import Lainbit.Global (stamp)
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Exam (Plan, blank)
 import React.Basic.Events (EventHandler)
+import Web.HTML (window)
+import Web.HTML.HTMLDocument as HTMLDocument
+import Web.HTML.Window as Window
 
 freshId :: Effect String
-freshId = do
-  moment <- get "Date" page >>= call "now" []
-  luck <- get "Math" page >>= call "random" []
-  append <$> base36 moment <*> (take 3 <<< drop 2 <$> base36 luck)
-  where
-  base36 :: Thing -> Effect String
-  base36 = call "toString" [ thing 36 ]
+freshId = stamp 3
 
 onReturn :: Effect Unit -> Effect (Effect Unit)
 onReturn effect = do
-  document <- get "document" page
+  document <- HTMLDocument.toEventTarget <$> (window >>= Window.document)
   let
     check _ = do
-      isHidden <- get "hidden" document
-      unless isHidden effect
-  shown <- hear "visibilitychange" false document check
-  focused <- hear "focus" false page check
-  changed <- hear "storage" false page check
+      away <- isHidden
+      unless away effect
+  shown <- onTarget "visibilitychange" document check
+  focused <- onWindow "focus" check
+  changed <- onWindow "storage" check
   pure (shown *> focused *> changed)
 
 onNumber :: (Int -> Effect Unit) -> EventHandler
-onNumber effect = mkEffectFn1 \event -> do
-  typed <- get "target" (thing event) >>= get "value"
-  effect (fromMaybe 0 (Int.fromString (take 4 (Regex.replace notDigits "" typed))))
+onNumber effect = handling \event -> do
+  area <- target event
+  found <- maybe (pure Nothing) fieldOf area
+  for_ found \{ value } -> effect (fromMaybe 0 (Int.fromString (take 4 (Regex.replace notDigits "" value))))
 
 notDigits :: Regex
 notDigits = unsafeRegex "\\D" Flags.global

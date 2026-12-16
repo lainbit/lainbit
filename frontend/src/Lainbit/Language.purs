@@ -19,8 +19,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Int as Int
-import Data.Maybe (Maybe(..), fromMaybe)
-import Data.Nullable (toMaybe)
+import Data.Maybe (Maybe(..))
 import Data.String.Regex (test)
 import Data.String.Regex.Flags (ignoreCase)
 import Data.String.Regex.Unsafe (unsafeRegex)
@@ -29,7 +28,14 @@ import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
-import Lainbit.Browser (Thing, call, construct, find, get, page, run, set, thing)
+import Data.Foldable (traverse_)
+import Lainbit.Dom.Element (first, root)
+import Lainbit.Dom.Intl as Intl
+import Web.DOM.Element as Element
+import Web.HTML (window)
+import Web.HTML.Location as Location
+import Web.HTML.Navigator as Navigator
+import Web.HTML.Window as Window
 
 data Language = Portuguese | English
 
@@ -55,21 +61,11 @@ chosen = do
 
 spoken :: Effect (Array String)
 spoken = do
-  navigator <- get "navigator" page
-  many <- find "languages" navigator
-  one <- find "language" navigator
-  pure (fromMaybe [ fromMaybe "" one ] many)
+  navigator <- window >>= Window.navigator
+  many <- Navigator.languages navigator
+  one <- Navigator.language navigator
+  pure (if Array.null many then [ one ] else many)
 
-formatter :: String -> Array Thing -> Thing
-formatter name options = unsafePerformEffect do
-  kind <- get "Intl" page >>= get name
-  construct kind ([ thing tag ] <> options)
-
-numbers :: Thing
-numbers = formatter "NumberFormat" []
-
-lists :: Thing
-lists = formatter "ListFormat" [ thing { style: "long", "type": "conjunction" } ]
 
 language :: Language
 language = unsafePerformEffect (fromCode <$> detected)
@@ -97,38 +93,32 @@ tag = case language of
   English -> "en"
 
 number :: Int -> String
-number amount = unsafePerformEffect (call "format" [ thing (Int.toNumber amount) ] numbers)
+number amount = numbers (Int.toNumber amount)
 
-decimals :: Thing
-decimals = formatter "NumberFormat" [ thing { maximumFractionDigits: 1 } ]
+numbers :: Number -> String
+numbers = Intl.number tag
 
 decimal :: Number -> String
-decimal amount = unsafePerformEffect (call "format" [ thing amount ] decimals)
+decimal = Intl.decimal tag
 
 count :: Int -> String -> String -> String
 count amount one many = number amount <> " " <> if amount == 1 then one else many
 
 list :: Array String -> String
-list items = unsafePerformEffect (call "format" [ thing items ] lists)
+list = Intl.list tag
 
 dress :: { description :: String } -> Effect Unit
 dress { description } = do
-  document <- get "document" page
-  root <- get "documentElement" document
-  set "lang" tag root
-  meta <- toMaybe <$> call "querySelector" [ thing "meta[name=description]" ] document
-  case meta of
-    Just found -> set "content" description found
-    Nothing -> pure unit
-  manifest <- toMaybe <$> call "querySelector" [ thing "link[rel=manifest]" ] document
-  case manifest of
-    Just found -> set "href" (pick { pt: "manifest.json", en: "manifest.en.json" }) found
-    Nothing -> pure unit
+  everything <- root
+  Element.setAttribute "lang" tag everything
+  let whole = Element.toParentNode everything
+  first "meta[name=description]" whole >>= traverse_ (Element.setAttribute "content" description)
+  first "link[rel=manifest]" whole >>= traverse_ (Element.setAttribute "href" (pick { pt: "manifest.json", en: "manifest.en.json" }))
 
 follow :: Effect Unit
 follow = do
   wanted <- detected
-  when (wanted /= code) (get "location" page >>= run "reload" [])
+  when (wanted /= code) (window >>= Window.location >>= Location.reload)
 
 settingsKey :: Key (Object.Object String)
 settingsKey = Storage.key "lainbit.settings"

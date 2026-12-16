@@ -30,7 +30,6 @@ module Lainbit.Exam.Questions
 
 import Prelude
 
-import Control.Promise (toAffE)
 import Data.Argonaut.Core (Json)
 import Data.Argonaut.Decode (class DecodeJson, decodeJson, printJsonDecodeError)
 import Data.Array as Array
@@ -48,7 +47,7 @@ import Effect.Ref as Ref
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Browser (call, get, page, thing)
+import Lainbit.Fetch as Fetch
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Types (Block)
@@ -101,10 +100,8 @@ fetchJson path = do
   json <- case kept of
     Just json -> pure json
     Nothing -> do
-      response <- toAffE (call "fetch" [ thing path ] page)
-      isOk <- liftEffect (get "ok" response)
-      unless isOk (throwError (error "As questões não carregaram. Confira a internet e tente de novo."))
-      json <- toAffE (call "json" [] response)
+      loaded <- Fetch.json path
+      json <- maybe (throwError (error "As questões não carregaram. Confira a internet e tente de novo.")) pure loaded
       liftEffect (Ref.modify_ (Object.insert path json) fetchedFiles)
       pure json
   either (throwError <<< error <<< printJsonDecodeError) pure (decodeJson json)

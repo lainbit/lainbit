@@ -18,22 +18,17 @@ module Lainbit.Api
 
 import Prelude
 
-import Control.Promise (toAffE)
+import Control.Promise (Promise, toAffE)
 import Data.Argonaut.Core (Json, stringify)
 import Data.Argonaut.Decode (class DecodeJson, decodeJson, parseJson, printJsonDecodeError)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (Either(..))
-import Data.Foldable (for_)
 import Data.Maybe (Maybe(..))
-import Data.MediaType.Common (applicationJSON)
+import Data.Nullable (Nullable, toNullable)
 import Effect (Effect)
 import Effect.Aff (Aff, error, message, runAff_, throwError)
-import Effect.Class (liftEffect)
-import Lainbit.Browser (call, get, page, set, thing) as Browser
 import Lainbit.Device as Device
 import Lainbit.Route (encodeSegment)
-import Foreign.Object as Object
-import Web.File.Blob as Blob
 import Lainbit.Types (Ahead, Block, Card, Grade, Page, PageInfo, Roadmap, Stats, TopicUpdate, gradeName)
 import Lainbit.Words.App (words)
 
@@ -93,21 +88,10 @@ send method path body = do
     Left e -> throwError (error (printJsonDecodeError e))
     Right a -> pure a
 
+foreign import sendImpl :: String -> String -> Nullable String -> Effect (Promise { ok :: Boolean, status :: Int, text :: String })
+
 fetched :: String -> String -> Maybe String -> Aff String
 fetched method path body = do
-  options <- liftEffect do
-    let options = Browser.thing (Object.singleton "method" method)
-    for_ body \content -> do
-      Browser.set "body" content options
-      Browser.set "headers" (Object.singleton "Content-Type" "application/json") options
-      Browser.set "keepalive" (Blob.size (Blob.fromString content applicationJSON) < keepaliveLimit) options
-    pure options
-  response <- toAffE (Browser.call "fetch" [ Browser.thing path, options ] Browser.page)
-  text <- toAffE (Browser.call "text" [] response)
-  isOk <- liftEffect (Browser.get "ok" response)
-  status <- liftEffect (Browser.get "status" response)
-  if isOk then pure text
+  { ok, status, text } <- toAffE (sendImpl method path (toNullable body))
+  if ok then pure text
   else throwError (error (if text == "" then words.httpError status else text))
-
-keepaliveLimit :: Number
-keepaliveLimit = 60000.0

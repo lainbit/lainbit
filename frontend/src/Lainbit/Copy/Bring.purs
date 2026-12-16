@@ -4,15 +4,14 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Control.Monad.Error.Class (throwError)
-import Control.Promise (toAffE)
 import Data.Argonaut.Core (Json, toObject)
 import Data.Argonaut.Decode (class DecodeJson, decodeJson, parseJson)
 import Data.Array as Array
 import Data.Either (Either(..), either, hush)
+import Data.Int as Int
 import Data.Foldable (for_)
 import Data.FoldableWithIndex (forWithIndex_)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
-import Data.Nullable (toMaybe)
 import Data.String (Pattern(..), joinWith, length, split, stripSuffix, toLower, trim)
 import Effect (Effect)
 import Effect.Aff (Aff, attempt, message, runAff_)
@@ -20,8 +19,7 @@ import Effect.Class (liftEffect)
 import Effect.Exception (error, try)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Browser (Thing, call, get, hear, make, page, run, set, thing)
-import Lainbit.Copy.Bytes as Bytes
+import Lainbit.Copy.Bytes as Copy
 import Lainbit.Copy.Files (Note, fullCopy)
 import Lainbit.Copy.Keeps as Keeps
 import Lainbit.Copy.Storage as Storage
@@ -29,23 +27,26 @@ import Lainbit.Storage as Store
 import Lainbit.Copy.Zip (Method(..), Packed)
 import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
+import Lainbit.Dom.Bytes (Bytes)
+import Lainbit.Dom.Bytes as Bytes
+import Lainbit.Dom.Files (pick)
+import Web.File.Blob (Blob, EndByte(..), StartByte(..), idxFromInt)
+import Web.File.Blob as Blob
+import Web.File.File as File
+import Web.HTML (window)
+import Web.HTML.Location as Location
+import Web.HTML.Window as Window
 import Lainbit.Words.Copy (words)
 
 bring :: Effect Unit -> (String -> Effect Unit) -> Effect Unit
-bring settle onError = do
-  picker <- get "document" page >>= call "createElement" [ thing "input" ]
-  set "type" "file" picker
-  set "accept" (joinWith "," accepted) picker
-  void $ hear "change" false picker \_ -> do
-    chosen <- get "files" picker >>= call "item" [ thing 0 ]
-    for_ (toMaybe chosen) \file -> flip runAff_ (textIn file) case _ of
-      Left problem -> onError (message problem)
-      Right text -> do
-        settle
-        try (bringBack text) >>= case _ of
-          Left problem -> onError (message problem)
-          Right _ -> get "location" page >>= run "reload" []
-  run "click" [] picker
+bring settle onError = pick { accept: joinWith "," accepted, capture: Nothing } \file ->
+  flip runAff_ (textIn (File.toBlob file)) case _ of
+    Left problem -> onError (message problem)
+    Right text -> do
+      settle
+      try (bringBack text) >>= case _ of
+        Left problem -> onError (message problem)
+        Right _ -> window >>= Window.location >>= Location.reload
   where
   accepted =
     [ ".zip"
@@ -95,27 +96,22 @@ fail = throwError <<< error <<< explain
 orFail :: forall a. Flaw -> Maybe a -> Aff a
 orFail flaw = maybe (fail flaw) pure
 
-textIn :: Thing -> Aff String
+textIn :: Blob -> Aff String
 textIn file = do
   mark <- sliceOf file 0 4
-  if Zip.isZip mark then unzipped file else toAffE (call "text" [] file)
+  if Zip.isZip mark then unzipped file else Bytes.textOf file
 
-sliceOf :: Thing -> Int -> Int -> Aff (Array Int)
+sliceOf :: Blob -> Int -> Int -> Aff (Array Int)
 sliceOf file from to = attempt numbers >>= either (const (fail Broken)) pure
   where
-  numbers = do
-    buffer <- blobOf file from to >>= bufferOf
-    liftEffect (make "Uint8Array" [ buffer ] >>= Bytes.toNumbers)
+  numbers = Bytes.ofBlob (blobOf file from to) >>= liftEffect <<< Bytes.toNumbers
 
-blobOf :: Thing -> Int -> Int -> Aff Thing
-blobOf file from to = liftEffect (call "slice" [ thing from, thing to ] file)
+blobOf :: Blob -> Int -> Int -> Blob
+blobOf file from to = Blob.slice' (StartByte (idxFromInt from)) (EndByte (idxFromInt to)) file
 
-bufferOf :: Thing -> Aff Thing
-bufferOf blob = toAffE (call "arrayBuffer" [] blob)
-
-unzipped :: Thing -> Aff String
+unzipped :: Blob -> Aff String
 unzipped file = do
-  size <- liftEffect (get "size" file)
+  let size = Int.floor (Blob.size file)
   ending <- sliceOf file (max 0 (size - Zip.tailSize)) size
   directory <- orFail Broken (Zip.directoryIn ending)
   let directoryEnd = directory.at + directory.size
@@ -127,31 +123,24 @@ unzipped file = do
   when (entry.method == Unknown) (fail Unpackable)
   opening <- sliceOf file entry.at (entry.at + Zip.headerSize)
   start <- orFail Broken (Zip.contentStart entry opening)
-  raw <- blobOf file start (start + entry.packed)
-  content <- if entry.method == Stored then bufferOf raw else inflated raw
-  readable <- liftEffect (make "Uint8Array" [ content ])
+  let raw = blobOf file start (start + entry.packed)
+  readable <- if entry.method == Stored then Bytes.ofBlob raw else inflated raw
   isWhole <- liftEffect (matches entry readable)
   unless isWhole (fail Broken)
-  liftEffect (make "TextDecoder" [] >>= call "decode" [ readable ])
+  liftEffect (Bytes.decode readable)
   where
   foldersOf entry = split (Pattern "/") entry.path
   isJunk entry = Array.elem "__MACOSX" (foldersOf entry)
   isFullCopy entry = Array.last (foldersOf entry) == Just fullCopy
   isJson entry = stripSuffix (Pattern ".json") (toLower entry.path) /= Nothing
 
-matches :: Packed -> Thing -> Effect Boolean
+matches :: Packed -> Bytes -> Effect Boolean
 matches entry content = do
-  size <- get "length" content
-  if size == entry.size then eq entry.crc <$> Bytes.checksum content else pure false
+  size <- Bytes.size content
+  if size == entry.size then eq entry.crc <$> Copy.checksum content else pure false
 
-inflated :: Thing -> Aff Thing
-inflated raw = do
-  opener <- liftEffect (try (make "DecompressionStream" [ thing "deflate-raw" ]))
-  case opener of
-    Left _ -> fail Unpackable
-    Right stream -> attempt (open stream) >>= either (const (fail Broken)) pure
-  where
-  open stream = do
-    source <- liftEffect (call "stream" [] raw)
-    flow <- liftEffect (call "pipeThrough" [ stream ] source)
-    liftEffect (make "Response" [ flow ]) >>= bufferOf
+inflated :: Blob -> Aff Bytes
+inflated raw = attempt (Bytes.inflate raw) >>= case _ of
+  Left _ -> fail Broken
+  Right Nothing -> fail Unpackable
+  Right (Just content) -> pure content

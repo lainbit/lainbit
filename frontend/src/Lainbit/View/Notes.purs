@@ -21,7 +21,7 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
-import Lainbit.Browser (run, thing)
+import Lainbit.Dom.Event (fromSynthetic, prevent)
 import Lainbit.Code as Code
 import Lainbit.Code.Snippet (Snippet)
 import Lainbit.Completion as Completion
@@ -536,10 +536,9 @@ mkNotes = do
         launchAff_ (Picture.keep source file)
 
       pasteInto row = mkEffectFn1 \event -> do
-        found <- Picture.imageIn (thing event)
-        case found of
+        case Picture.imageIn (fromSynthetic event) of
           Just file -> do
-            run "preventDefault" [] (thing event)
+            prevent (fromSynthetic event)
             source <- Picture.freshSource
             apply (placing row.id source doc)
             launchAff_ (Picture.keep source file)

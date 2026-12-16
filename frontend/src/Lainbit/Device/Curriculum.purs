@@ -11,7 +11,7 @@ module Lainbit.Device.Curriculum
 
 import Prelude
 
-import Control.Promise (Promise, fromAff, toAff, toAffE)
+import Control.Promise (Promise, fromAff, toAff)
 import Data.Argonaut.Core (Json)
 import Data.Argonaut.Core as Json
 import Data.Argonaut.Decode (decodeJson, printJsonDecodeError, (.:))
@@ -30,7 +30,7 @@ import Effect.Ref as Ref
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Browser (call, get, page, thing)
+import Lainbit.Fetch as Fetch
 import Lainbit.Device.Progress (Progress, markOf)
 import Lainbit.Language (pick)
 import Lainbit.Types (Status(..))
@@ -59,10 +59,8 @@ load = liftEffect started >>= toAff
 
 fetched :: Aff Curriculum
 fetched = do
-  response <- toAffE (call "fetch" [ thing source ] page)
-  isOk <- liftEffect (get "ok" response)
-  unless isOk (throwError (error "The roadmap is missing"))
-  json <- toAffE (call "json" [] response)
+  loaded <- Fetch.json source
+  json <- maybe (throwError (error "The roadmap is missing")) pure loaded
   either (liftEffect <<< throw <<< printJsonDecodeError) pure do
     file :: File <- decodeJson json
     topics <- for file.topics \saved -> { saved, subject: _ } <$> decodeJson (Json.fromObject saved)
