@@ -129,6 +129,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
     , corner "Matérias" Subjects
     , corner "Redação" Essays
     , corner "Simulados" Mocks
+    , corner "Datas" Dates
     , corner "Seu plano" Setup
     ]
   corner label place = { label, hint: "vestibular", run: Route.navigate (Route.Exam place) }

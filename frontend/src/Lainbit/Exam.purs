@@ -50,6 +50,14 @@ module Lainbit.Exam
   , isMarked
   , duration
   , scoreOf
+  , Step(..)
+  , Deadline
+  , Upcoming
+  , steps
+  , stepName
+  , upcoming
+  , alerts
+  , whenLeft
   ) where
 
 import Prelude
@@ -70,6 +78,32 @@ import Lainbit.Memory as Memory
 import Lainbit.Types (Grade(..), Memory, Status(..), Topic)
 
 type Chosen = { id :: String, name :: String, date :: Maybe String }
+
+data Step = Signup | Waiver | FirstRound | SecondRound | Results | Call
+
+derive instance Eq Step
+
+instance EncodeJson Step where
+  encodeJson = encodeJson <<< case _ of
+    Signup -> "signup"
+    Waiver -> "waiver"
+    FirstRound -> "first-round"
+    SecondRound -> "second-round"
+    Results -> "results"
+    Call -> "call"
+
+instance DecodeJson Step where
+  decodeJson :: Json -> Either JsonDecodeError Step
+  decodeJson json = decodeJson json >>= case _ of
+    "signup" -> Right Signup
+    "waiver" -> Right Waiver
+    "first-round" -> Right FirstRound
+    "second-round" -> Right SecondRound
+    "results" -> Right Results
+    "call" -> Right Call
+    _ -> Left (UnexpectedValue json)
+
+type Deadline = { id :: String, exam :: String, name :: String, step :: Step, day :: String, warn :: Int }
 
 type Kept = { memory :: Memory, last :: String, due :: String, times :: Int }
 
@@ -164,6 +198,7 @@ type Plan =
   , mocks :: Array Mock
   , goals :: Object Int
   , drills :: Array Drill
+  , dates :: Array Deadline
   }
 
 blank :: Plan
@@ -179,6 +214,7 @@ blank =
   , mocks: []
   , goals: Object.empty
   , drills: []
+  , dates: []
   }
 
 type Roster = { id :: String, name :: String, parts :: Array Part, papers :: Maybe { label :: String, url :: String } }
@@ -213,6 +249,40 @@ nextExam :: Day -> Plan -> Maybe { name :: String, day :: Day }
 nextExam today plan = Array.head (Array.sortWith _.day (Array.filter (\exam -> exam.day >= today) (Array.mapMaybe dated plan.exams)))
   where
   dated exam = { name: exam.name, day: _ } <$> (exam.date >>= fromIso)
+
+steps :: Array Step
+steps = [ Signup, Waiver, FirstRound, SecondRound, Results, Call ]
+
+stepName :: Step -> String
+stepName = case _ of
+  Signup -> "Inscrição"
+  Waiver -> "Isenção da taxa"
+  FirstRound -> "Prova"
+  SecondRound -> "Segunda fase"
+  Results -> "Resultado"
+  Call -> "Chamada"
+
+type Upcoming = { deadline :: Deadline, day :: Day, left :: Int, isOwn :: Boolean }
+
+upcoming :: Day -> Plan -> Array Upcoming
+upcoming today plan = Array.sortWith _.day (Array.mapMaybe own plan.dates <> Array.mapMaybe tested plan.exams)
+  where
+  own deadline = (\day -> { deadline, day, left: day - today, isOwn: true }) <$> fromIso deadline.day
+  tested exam = do
+    date <- exam.date
+    day <- fromIso date
+    pure { deadline: { id: "exam-" <> exam.id, exam: exam.id, name: exam.name, step: FirstRound, day: date, warn: 7 }, day, left: day - today, isOwn: false }
+
+alerts :: Day -> Plan -> Array Upcoming
+alerts today plan = Array.filter (\one -> one.left >= 0 && one.left <= one.deadline.warn) (upcoming today plan)
+
+whenLeft :: Int -> String
+whenLeft = case _ of
+  0 -> "é hoje"
+  1 -> "é amanhã"
+  left
+    | left < 0 -> "já passou"
+    | otherwise -> "em " <> show left <> " dias"
 
 isFinished :: Topic -> Boolean
 isFinished topic = topic.status == Learned || (not (Array.null topic.goals) && Array.all _.done topic.goals)

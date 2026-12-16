@@ -301,6 +301,17 @@
 <path d="M166 96h22l-22 26h22M196 50h28l-28 34h28" stroke-width="7"/>
 </g>
 </symbol>
+<symbol id="alarm" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(78 188) rotate(0)"/>
+<path d="M150 170l-12 16M202 170l12 16" stroke-width="9"/>
+<path d="M130 88a24 24 0 0 1 32-32z" fill="var(--outline)"/>
+<path d="M222 88a24 24 0 0 0-32-32z" fill="var(--outline)"/>
+<circle cx="176" cy="124" r="52" fill="#fff8ea"/>
+<path d="M176 94v32l20 14" stroke-width="9"/>
+<path d="M176 64v-8" stroke-width="8"/>
+</g>
+</symbol>
 <symbol id="parcel" viewBox="0 0 240 200">
 <g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
 <use href="#joy" transform="translate(74 188) rotate(0)"/>

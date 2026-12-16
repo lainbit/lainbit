@@ -29,6 +29,9 @@ type Commands =
   , callout :: Entry
   , quote :: Entry
   , table :: Entry
+  , picture :: Entry
+  , photo :: Entry
+  , mindMap :: Entry
   , divider :: Entry
   , contents :: Entry
   , page :: Entry
@@ -53,6 +56,9 @@ type Words =
   , commands :: Commands
   , hints ::
       { table :: String
+      , picture :: String
+      , photo :: String
+      , mindMap :: String
       , contents :: String
       , page :: String
       , card :: String
@@ -97,6 +103,9 @@ pt =
       , callout: { label: "Destaque", words: "callout aviso dica caixa frase" }
       , quote: { label: "Citação", words: "quote" }
       , table: { label: "Tabela", words: "table planilha grade" }
+      , picture: { label: "Imagem", words: "foto figura arquivo enviar" }
+      , photo: { label: "Foto do caderno", words: "camera caderno tirar foto imagem" }
+      , mindMap: { label: "Mapa mental", words: "mapa mental ideias ramos esquema" }
       , divider: { label: "Divisória", words: "linha separador" }
       , contents: { label: "Índice", words: "sumario toc conteudo" }
       , page: { label: "Página", words: "subpagina nova" }
@@ -114,6 +123,9 @@ pt =
       }
   , hints:
       { table: "linhas e colunas"
+      , picture: "do computador ou do celular"
+      , photo: "abre a câmera"
+      , mindMap: "a lista abaixo vira mapa"
       , contents: "títulos da página"
       , page: "dentro desta"
       , card: "pergunta e resposta"
@@ -152,6 +164,9 @@ en =
       , callout: { label: "Callout", words: "note tip warning box" }
       , quote: { label: "Quote", words: "blockquote" }
       , table: { label: "Table", words: "grid spreadsheet" }
+      , picture: { label: "Image", words: "photo figure file upload" }
+      , photo: { label: "Notebook photo", words: "camera notebook take picture" }
+      , mindMap: { label: "Mind map", words: "mind map ideas branches diagram" }
       , divider: { label: "Divider", words: "line separator rule" }
       , contents: { label: "Table of contents", words: "toc outline summary" }
       , page: { label: "Page", words: "subpage new" }
@@ -169,6 +184,9 @@ en =
       }
   , hints:
       { table: "rows and columns"
+      , picture: "from computer or phone"
+      , photo: "opens the camera"
+      , mindMap: "the list below becomes a map"
       , contents: "page headings"
       , page: "inside this one"
       , card: "question and answer"

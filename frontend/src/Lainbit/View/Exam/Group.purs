@@ -92,6 +92,7 @@ mkGroup = do
                   , { corner: Essays, label: "Redação", mark: "is-pencil" }
                   , { corner: Mocks, label: "Simulados", mark: "is-pie" }
                   , { corner: Sisu, label: "Sisu", mark: "is-cap" }
+                  , { corner: Dates, label: "Datas", mark: "is-alarm" }
                   , { corner: Questions "", label: "Questões", mark: "is-sheet" }
                   ]
               )

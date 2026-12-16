@@ -65,6 +65,7 @@ livePlain text = intercalate [ R.text " " ] (map (Array.singleton <<< word) (spl
   where
   word w
     | w == "#card" = R.span { className: "live-tag is-card", children: [ R.text w, Icon.flashcard ] }
+    | w == "#map" = R.span { className: "live-tag is-map", children: [ R.text w, Icon.branches ] }
     | otherwise = R.text w
 
 liveClass :: Mark -> String
@@ -147,6 +148,7 @@ renderPlain look text = intercalate [ R.text " " ] (map (Array.singleton <<< wor
   where
   word w
     | w == "#card" = look.tag
+    | w == "#map" = R.span { className: "map-tag", children: [ Icon.branches ] }
     | isUrl w = R.a { href: w, target: "_blank", rel: "noreferrer", onClick: keepClick, children: [ R.text w ] }
     | otherwise = R.text w
 

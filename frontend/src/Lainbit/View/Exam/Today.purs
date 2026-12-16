@@ -11,6 +11,7 @@ import Lainbit.Exam (Item, Kind(..), drilledOn, duration, extra, forecast, forge
 import Lainbit.Exam.Clock as Clock
 import Lainbit.Exam.Days (fromIso, spoken)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
+import Lainbit.View.Exam.Dates (alertList)
 import Lainbit.View.Exam.Desk (Desk, andList, counted, faceOf, pending, strip, tick, waitOf)
 import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Exam.Tally (tally)
@@ -27,6 +28,7 @@ today timer desk = R.div
       , strip Today
       , timer
       , exams
+      , alertList desk
       , notice
       , R.ol { className: "errands", children: Array.mapWithIndex (errand desk) items }
       , R.div { className: "exam-foot", children: [ cards, tomorrow ] }

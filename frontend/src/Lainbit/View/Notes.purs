@@ -11,15 +11,18 @@ import Data.Int as Int
 import Data.Map (Map)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.String (Pattern(..), contains, split, stripPrefix, stripSuffix, toLower, toUpper, trim)
+import Data.String (Pattern(..), Replacement(..), contains, replaceAll, split, stripPrefix, stripSuffix, toLower, toUpper, trim)
 import Data.String.CodeUnits (length, toCharArray)
 import Data.String.CodeUnits as String
 import Effect (Effect)
+import Effect.Aff (launchAff_)
 import Effect.Class (liftEffect)
+import Effect.Uncurried (mkEffectFn1, runEffectFn1)
 import Effect.Timer (TimeoutId, setTimeout)
 import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Api as Api
+import Lainbit.Browser (run, thing)
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
 import Lainbit.Code as Code
@@ -34,6 +37,7 @@ import Lainbit.Format as Format
 import Lainbit.Formula as Formula
 import Lainbit.Katex (mathHtml)
 import Lainbit.Numbered as Numbered
+import Lainbit.Picture as Picture
 import Lainbit.History as History
 import Lainbit.Look as Look
 import Lainbit.Markup as Markup
@@ -51,6 +55,8 @@ import Lainbit.View.BlockMenu (mkBlockMenu)
 import Lainbit.View.Bubble (mkBubble)
 import Lainbit.View.Finish (listFinish)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.MindMap as MindMap
+import Lainbit.View.Picture (mkPicture)
 import Lainbit.View.Swatches (swatches)
 import Lainbit.View.Table (mkTable)
 import Lainbit.View.Toolbar (toolbar)
@@ -59,7 +65,7 @@ import React.Basic (JSX, Ref, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (handler, handler_)
-import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useLayoutEffect, readRef, useRef, useState, useState', writeRef, (/\))
+import React.Basic.Hooks (Component, component, useEffect, useEffectAlways, useEffectOnce, useLayoutEffect, readRef, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 
 type Props =
@@ -107,6 +113,7 @@ mkNotes = do
   bubble <- mkBubble
   blockMenu <- mkBlockMenu
   tableEditor <- mkTable
+  pictureView <- mkPicture
   today <- todayIso
   component "Notes" \{ name, pages, onError, onSaved, onRenamed, onRemoved, onNewPage, live, tools, eager, tone, header, footer } -> React.do
     loaded /\ setLoaded <- useState' Nothing
@@ -134,6 +141,8 @@ mkNotes = do
     resting <- useRef (Nothing :: Maybe Caret)
     lastSwap <- useRef (Nothing :: Maybe { id :: Int, without :: String, literal :: { text :: String, caret :: Int } })
     styles <- useRef ([] :: Array Mark)
+    latest <- useRef (Outline.fromBlocks [])
+    useEffectAlways (writeRef latest history.current *> pure (pure unit))
     linkRequests /\ setLinkRequests <- useState 0
     outputs /\ setOutputs <- useState (Map.empty :: Map Int Outcome)
     preview /\ setPreview <- useState' ([] :: Array Int)
@@ -457,6 +466,10 @@ mkNotes = do
                 if isAlone then { doc: Outline.setText row.id table doc, caret: { id: row.id, offset: 0 } }
                 else Outline.insertAfter row.id table (Outline.setText row.id remaining.text doc)
             apply (followed new)
+          Completion.NewPicture isCamera -> do
+            let remaining = Completion.accept "" open.match item row.text
+            change (Outline.setText row.id remaining.text doc)
+            pickPicture isCamera row.id
           Completion.Paint color -> acting open item row \cleared -> do
             let painted = Outline.setColor row.id color cleared
             change painted
@@ -487,6 +500,56 @@ mkNotes = do
 
       toggleAll = setCollapsed \ids ->
         if Array.null ids then map _.id (Array.filter (\row -> Outline.hasChildren row.id doc) doc.rows) else []
+
+      placing id source current =
+        let
+          text = Picture.toText { source, caption: "" }
+          isBlank = maybe false (\found -> trim (Format.body found.text) == "") (Array.find (\found -> found.id == id) current.rows)
+        in
+          followed if isBlank then { doc: Outline.setText id text current, caret: { id, offset: 0 } } else Outline.insertAfter id text current
+
+      pickPicture isCamera id = Picture.choose isCamera \file -> do
+        source <- Picture.freshSource
+        current <- readRef latest
+        let new = Outline.renumber current (placing id source current).doc
+        setHistory (History.record new)
+        Autosave.schedule saver new
+        launchAff_ (Picture.keep source file)
+
+      pasteInto row = mkEffectFn1 \event -> do
+        found <- Picture.imageIn (thing event)
+        case found of
+          Just file -> do
+            run "preventDefault" [] (thing event)
+            source <- Picture.freshSource
+            apply (placing row.id source doc)
+            launchAff_ (Picture.keep source file)
+          Nothing -> runEffectFn1 (onPasteLines (pasted row)) event
+
+      pictureFor row picture = pictureView
+        { picture
+        , onCaption: \caption -> typeIn row.id (Outline.setText row.id (Picture.toText picture { caption = replaceAll (Pattern "]") (Replacement ")") (replaceAll (Pattern "\n") (Replacement " ") caption) }) doc)
+        , onRemove: do
+            let cleared = Outline.setText row.id "" doc
+            change cleared
+            moveIn cleared { id: row.id, offset: 0 }
+        }
+
+      mapFor row
+        | MindMap.isMap row && Outline.hasChildren row.id doc =
+            if Array.elem row.id collapsed then MindMap.mindMap
+              { root: Markup.renderWith Markup.plainLook (trim (replaceAll (Pattern "#map") (Replacement "") (Format.body row.text)))
+              , branches: MindMap.branchesOf row.id doc
+              , render: \text -> Markup.renderWith Markup.plainLook (Format.body text)
+              , onList: toggle row.id
+              }
+            else R.button
+              { type: "button"
+              , className: "mind-show"
+              , onClick: handler_ (toggle row.id)
+              , children: [ Icon.branches, R.text words.picture.map ]
+              }
+        | otherwise = empty
 
       followed edit = case Outline.caretBelow edit.caret.id edit.doc of
         Just _ -> edit
@@ -685,9 +748,11 @@ mkNotes = do
                 Just snippet, _ -> codeView row snippet
                 _, Just table -> tableView row table
                 _, _
+                  | Just picture <- Picture.fromText row.text -> pictureFor row picture
                   | Just inner <- equationOf row -> equationView row inner
                   | isFocused row -> editor row
                   | otherwise -> display row
+            , mapFor row
             , if opened == Just row.id then menuFor row else empty
             ]
         }
@@ -1105,7 +1170,7 @@ mkNotes = do
             , R.textarea
                 { id: rowId row.id
                 , value: Rich.shown (Format.body row.text)
-                , onPaste: onPasteLines (pasted row)
+                , onPaste: pasteInto row
                 , onCopy: copying row
                 , onCut: copying row
                 , rows: 1
@@ -1378,7 +1443,7 @@ caretIn :: Row -> KeyPress -> Caret
 caretIn row press = { id: row.id, offset: prefixLength row.text + press.start }
 
 isWidget :: Row -> Boolean
-isWidget row = isJust (Code.fromText row.text) || isJust (Table.fromText row.text)
+isWidget row = isJust (Code.fromText row.text) || isJust (Table.fromText row.text) || isJust (Picture.fromText row.text)
 
 nesting :: Row -> Doc -> Int
 nesting row doc

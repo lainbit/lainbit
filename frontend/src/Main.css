@@ -15,6 +15,7 @@
 @import "./Lainbit/View/Library.css";
 @import "./Lainbit/View/Journal.css";
 @import "./Lainbit/View/Table.css";
+@import "./Lainbit/View/Picture.css";
 @import "./Lainbit/View/Toolbar.css";
 @import "./Lainbit/View/Bubble.css";
 @import "./Lainbit/Markup.css";
@@ -43,6 +44,7 @@
 @import "./Lainbit/View/Exam/Mocks.css";
 @import "./Lainbit/View/Exam/Sitting.css";
 @import "./Lainbit/View/Exam/Sisu.css";
+@import "./Lainbit/View/Exam/Dates.css";
 @import "./Lainbit/View/Exam/Questions.css";
 @import "./Lainbit/View/Exam/Setup.css";
 @import "./Lainbit/Stage.css";
