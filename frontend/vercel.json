@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "missing": [{ "type": "header", "key": "accept-language", "value": "pt.*" }],
+      "destination": "/index.en.html"
+    }
+  ]
+}

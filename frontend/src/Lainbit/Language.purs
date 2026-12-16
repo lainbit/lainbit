@@ -126,6 +126,10 @@ dress { description } = do
   case meta of
     Just found -> set "content" description found
     Nothing -> pure unit
+  manifest <- toMaybe <$> call "querySelector" [ thing "link[rel=manifest]" ] document
+  case manifest of
+    Just found -> set "href" (pick { pt: "manifest.json", en: "manifest.en.json" }) found
+    Nothing -> pure unit
 
 follow :: Effect Unit
 follow = do
