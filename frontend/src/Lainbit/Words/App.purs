@@ -53,6 +53,9 @@ type Words =
       , pickUp :: String
       , nextTopic :: String
       , streak :: Int -> String
+      , wroteDays :: Int -> String
+      , previousMonth :: String
+      , nextMonth :: String
       }
   }
 
@@ -109,6 +112,9 @@ pt =
       , pickUp: "Continue de onde parou"
       , nextTopic: "Próximo assunto"
       , streak: \days -> if days == 1 then "1 dia seguido" else show days <> " dias seguidos"
+      , wroteDays: \days -> if days == 0 then "Nenhum dia escrito" else if days == 1 then "1 dia escrito" else show days <> " dias escritos"
+      , previousMonth: "Mês anterior"
+      , nextMonth: "Próximo mês"
       }
   }
 
@@ -162,5 +168,8 @@ en =
       , pickUp: "Pick up where you left off"
       , nextTopic: "Next topic"
       , streak: \days -> if days == 1 then "1-day streak" else show days <> "-day streak"
+      , wroteDays: \days -> if days == 0 then "No days written" else if days == 1 then "1 day written" else show days <> " days written"
+      , previousMonth: "Previous month"
+      , nextMonth: "Next month"
       }
   }

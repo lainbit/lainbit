@@ -1,6 +1,7 @@
 module Lainbit.Dom.Day
   ( pageTitle
   , journalDay
+  , monthTitle
   , weekday
   , lastDays
   , hour
@@ -49,8 +50,12 @@ spoken options date = unsafePerformEffect (call "toLocaleDateString" [ thing Lan
 
 pageTitle :: String -> String
 pageTitle name = maybe name (capital <<< spoken { weekday: "long", day: "numeric", month: "long" }) (dateOf name)
-  where
-  capital label = toUpper (take 1 label) <> drop 1 label
+
+monthTitle :: String -> String
+monthTitle name = maybe name (capital <<< spoken { month: "long", year: "numeric" }) (dateOf name)
+
+capital :: String -> String
+capital label = toUpper (take 1 label) <> drop 1 label
 
 journalDay :: String -> Maybe String
 journalDay name = show <<< _.date <$> partsOf name

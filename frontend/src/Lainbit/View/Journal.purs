@@ -5,11 +5,13 @@ import Prelude
 import Control.Alternative ((<|>))
 import Data.Array as Array
 import Data.Int as Int
-import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), split, stripSuffix, take)
 import Lainbit.Art (edge)
-import Lainbit.Dom (journalDay, lastDays, pageTitle, weekday)
+import Lainbit.Dom (journalDay, monthTitle, pageTitle, weekday)
+import Lainbit.Exam.Days as Days
 import Lainbit.Look as Look
+import Lainbit.View.Icon as Icon
 import Lainbit.Route (Route(..), href)
 import Lainbit.Lessons (Visits)
 import Lainbit.Types (Course(..), Lesson, Stats, Status(..), Topic)
@@ -30,6 +32,7 @@ mkJournal :: Component Props
 mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits } -> React.do
   shown /\ setShown <- useState 5
   gusts /\ setGusts <- useState 0
+  back /\ setBack <- useState 0
 
   let
     { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } = workspace
@@ -46,20 +49,57 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
               [ R.a
                   { href: href (Page name)
                   , title: pageTitle name
-                  , children: [ R.strong_ [ R.text (fromMaybe "" (journalDay name)) ], R.span_ [ R.text (weekday name) ], R.span_ [ R.text (monthOf name) ] ]
+                  , children:
+                      [ R.text (pageTitle name) ]
                   }
               ]
           , day false name
           ]
       }
 
-    weekDay name = R.a
+    todayParts = maybe { year: 2000, month: 1, date: 1 } Days.parts (Days.fromIso today)
+    shownMonth = todayParts.month - 1 - back
+    year = todayParts.year + Int.floor (Int.toNumber shownMonth / 12.0)
+    month = shownMonth - 12 * Int.floor (Int.toNumber shownMonth / 12.0) + 1
+    first = Days.fromParts { year, month, date: 1 }
+    monthDays = map (\index -> Days.toIso (first + index)) (Array.range 0 (Days.monthLength year month - 1))
+    lead = (Days.weekdayOf first + 1) `mod` 7
+    headers = map (\index -> take 1 (weekday (Days.toIso (first - lead + index)))) (Array.range 0 6)
+
+    monthDay name = R.a
       { key: name
-      , className: "week-day" <> (if name == today then " is-today" else "") <> (if Array.elem name earlier then " is-written" else "")
+      , className: "month-day"
+          <> (if name == today then " is-today" else "")
+          <> (if Array.elem name earlier then " is-written" else "")
+          <> (if name > today then " is-ahead" else "")
       , href: href (if name == today then Journal else Page name)
       , title: pageTitle name <> (if Array.elem name earlier then words.day.written else "")
-      , children: [ R.span_ [ R.text (if name == today then words.day.today else weekday name) ], R.strong_ [ R.text (fromMaybe "" (journalDay name)) ] ]
+      , children: [ R.span_ [ R.text (fromMaybe "" (journalDay name)) ] ]
       }
+
+    calendar = R.div
+      { className: "month"
+      , children:
+          [ R.div
+              { className: "month-head"
+              , children:
+                  [ R.h2_ [ R.text (monthTitle first') ]
+                  , R.span_ [ R.text (words.day.wroteDays (Array.length (Array.filter (\name -> Array.elem name earlier) monthDays))) ]
+                  , R.button { type: "button", className: "month-turn is-back", title: words.day.previousMonth, onClick: handler_ (setBack (_ + 1)), children: [ Icon.chevron ] }
+                  , R.button { type: "button", className: "month-turn", title: words.day.nextMonth, disabled: back == 0, onClick: handler_ (setBack (\b -> max 0 (b - 1))), children: [ Icon.chevron ] }
+                  ]
+              }
+          , R.div
+              { className: "month-grid"
+              , children:
+                  map (\letter -> R.span { className: "month-letter", children: [ R.text letter ] }) headers
+                    <> map (\index -> R.span { key: "gap" <> show index, className: "month-gap" }) (if lead == 0 then [] else Array.range 1 lead)
+                    <> map monthDay monthDays
+              }
+          ]
+      }
+      where
+      first' = Days.toIso first
 
     due = maybe 0 _.dueCards stats
     topics = courseTopics course plan
@@ -91,13 +131,25 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
                 [ R.div
                     { className: "today"
                     , children:
-                        [ R.nav { className: "week", children: map weekDay (lastDays 7 today) }
+                        [ calendar
                         , case lecture of
                             Just found -> lectureStep found
                             Nothing -> if due > 0 then maybe empty nextStep next else empty
                         ]
                     }
-                , day true today
+                , R.section
+                    { className: "past-day is-today"
+                    , children:
+                        [ R.h2_
+                            [ R.span
+                                { className: "day-name"
+                                , children:
+                                    [ R.text words.day.today ]
+                                }
+                            ]
+                        , day true today
+                        ]
+                    }
                 ]
                   <> map pastDay (Array.take shown earlier)
                   <>
@@ -161,8 +213,8 @@ nextStep topic = R.a
       , R.span
           { className: "next-step-text"
           , children:
-              [ R.small_ [ R.text (if topic.status == Learning then words.day.pickUp else words.day.nextTopic) ]
-              , R.strong_ [ R.text topic.title ]
+              [ R.strong_ [ R.text topic.title ]
+              , R.small_ [ R.text (if topic.status == Learning then words.day.pickUp else words.day.nextTopic) ]
               ]
           }
       ]
@@ -203,6 +255,3 @@ streak :: Int -> JSX
 streak days
   | days == 0 = empty
   | otherwise = R.a { className: "streak", href: href Overview, children: [ R.text (words.day.streak days) ] }
-
-monthOf :: String -> String
-monthOf = take 3 <<< fromMaybe "" <<< Array.last <<< Array.filter (isNothing <<< Int.fromString) <<< split (Pattern " ") <<< pageTitle
