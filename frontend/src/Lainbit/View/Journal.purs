@@ -7,12 +7,12 @@ import Data.Array as Array
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), split, stripSuffix, take)
-import Lainbit.Art (edge)
+import Lainbit.Art (art, edge)
 import Lainbit.Dom (journalDay, monthTitle, pageTitle, weekday)
 import Lainbit.Exam.Days as Days
 import Lainbit.Look as Look
 import Lainbit.View.Icon as Icon
-import Lainbit.Route (Route(..), href)
+import Lainbit.Route (Corner(..), Route(..), href)
 import Lainbit.Lessons (Visits)
 import Lainbit.Types (Course(..), Lesson, Stats, Status(..), Topic)
 import Lainbit.View.Page (Workspace)
@@ -26,10 +26,10 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState, (/\))
 import React.Basic.Hooks as React
 
-type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits }
+type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits, ready :: Boolean }
 
 mkJournal :: Component Props
-mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits } -> React.do
+mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits, ready } -> React.do
   shown /\ setShown <- useState 5
   gusts /\ setGusts <- useState 0
   back /\ setBack <- useState 0
@@ -106,8 +106,11 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
     withStatus status = Array.find (\t -> t.status == status) topics
     next = if course == Computing then nextOnPath plan else withStatus Learning <|> withStatus Available
     lecture = if course == Computing then nextLesson visits plan else Nothing
+    unplanned = course /= Computing && not ready
+    setUp = { target: Exam Setup, label: words.day.setUp }
     action
       | due > 0 = Just { target: Review, label: words.day.reviewCards due }
+      | unplanned = Just setUp
       | otherwise = map watch lecture <|> map study next
 
   pure $ R.div
@@ -134,7 +137,10 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits 
                         [ calendar
                         , case lecture of
                             Just found -> lectureStep found
-                            Nothing -> if due > 0 then maybe empty nextStep next else empty
+                            Nothing
+                              | unplanned -> if due > 0 then setUpStep else empty
+                              | due > 0 -> maybe empty nextStep next
+                              | otherwise -> empty
                         ]
                     }
                 , R.section
@@ -221,6 +227,22 @@ nextStep topic = R.a
   }
   where
   look = Look.track topic.track
+
+setUpStep :: JSX
+setUpStep = R.a
+  { className: "next-step tone-orange"
+  , href: href (Exam Setup)
+  , children:
+      [ R.span { className: "next-step-art", children: [ art "sheet" ] }
+      , R.span
+          { className: "next-step-text"
+          , children:
+              [ R.strong_ [ R.text words.day.setUp ]
+              , R.small_ [ R.text words.day.setUpHint ]
+              ]
+          }
+      ]
+  }
 
 invite :: Action -> JSX
 invite action = R.div { className: "speech", children: [ link action ] }
