@@ -435,7 +435,7 @@ mkApp = do
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
-        Overview -> keyed "overview" (overview { onError, studies, exam: examPlan, topics: plan.topics })
+        Overview -> keyed "overview" (overview { onError, studies, exam: examPlan, topics: plan.topics, examTopics, day: examDay })
         Page name -> maybe (page workspace name) topicScreen (topicNamed name)
         Shared code -> sharedPage { code, pages, onError, onKept: refreshPages }
 

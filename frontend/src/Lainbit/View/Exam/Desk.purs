@@ -11,6 +11,7 @@ module Lainbit.View.Exam.Desk
   , pending
   , waitOf
   , andList
+  , answeredDrill
   ) where
 
 import Prelude
@@ -20,8 +21,9 @@ import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (joinWith)
 import Effect (Effect)
 import Lainbit.Art (art)
-import Lainbit.Exam (Item, Kind(..), Plan, duration, isDone, isFinished, remember, takeBack)
-import Lainbit.Exam.Days (Day, fromIso, weekdayName)
+import Lainbit.Exam (Item, Kind(..), Origin(..), Plan, drill, duration, isDone, isFinished, remember, takeBack)
+import Lainbit.Exam.Days (Day, fromIso, toIso, weekdayName)
+import Lainbit.Exam.Questions (Question)
 import Lainbit.Look as Look
 import Lainbit.Memory as Memory
 import Lainbit.Route (Corner(..), Route(..), href)
@@ -70,6 +72,11 @@ faceOf desk item = case item.kind of
     0 -> "Conte o que lembra sem olhar e faça 5 questões fáceis."
     1 -> "Explique em voz alta e faça 5 questões de prova."
     _ -> "Faça 5 questões de prova, misturadas com outro assunto."
+
+answeredDrill :: Desk -> Question -> String -> Plan -> Plan
+answeredDrill desk question letter = case Array.find (\topic -> Array.elem topic.slug question.topics) desk.catalog of
+  Nothing -> identity
+  Just topic -> drill { day: toIso desk.day, track: topic.track, topic: topic.slug, done: 1, right: if letter == question.answer then 1 else 0, origin: Bank }
 
 waitOf :: Desk -> String -> Maybe String
 waitOf desk slug = do

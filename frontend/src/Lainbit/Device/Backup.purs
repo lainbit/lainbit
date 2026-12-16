@@ -124,6 +124,7 @@ joinExam copy = do
       , Tuple "goals" (Json.fromObject (Object.union (section "goals" own) (section "goals" copy)))
       , Tuple "essays" (encodeJson (joinEssays (list "essays" own) (list "essays" copy)))
       , Tuple "mocks" (encodeJson (joinById (list "mocks" own) (list "mocks" copy)))
+      , Tuple "drills" (encodeJson (list "drills" own <> Array.filter (\drill -> not (Array.elem drill (list "drills" own))) (list "drills" copy)))
       ]
 
   isReady own = (Object.lookup "ready" own >>= toBoolean) == Just true

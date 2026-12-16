@@ -18,7 +18,7 @@
     opacity: 0.45;
   }
 
-  &.is-complete strong {
+  &.is-complete .errand-text strong {
     color: var(--muted);
     text-decoration: line-through;
     text-decoration-thickness: 2px;
@@ -111,4 +111,70 @@
     margin-left: 80px;
     padding: 8px 10px;
   }
+}
+
+.errand {
+  flex-wrap: wrap;
+}
+
+.tally {
+  display: grid;
+  flex-basis: 100%;
+  gap: 12px;
+  margin-left: 132px;
+
+  @media (max-width: 760px) {
+    grid-column: 1 / -1;
+    margin: 12px 0 0;
+  }
+}
+
+.tally-entries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  & li {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    padding: 6px 6px 6px 14px;
+    border-radius: min(14px, var(--radius));
+    background: var(--panel);
+    color: var(--text);
+  }
+
+  & span {
+    color: var(--muted);
+  }
+}
+
+.tally-remove {
+  padding: 4px 10px;
+  background: none;
+  color: var(--muted);
+  font-size: 14px;
+
+  &:hover {
+    color: var(--text);
+  }
+}
+
+.tally-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+
+  & label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--muted);
+    font-weight: 600;
+  }
+}
+
+.tally-topic {
+  min-width: 200px;
 }

@@ -13,7 +13,6 @@ import Lainbit.Look as Look
 import Lainbit.Route (Route(..), href)
 import Lainbit.Lessons (Visits)
 import Lainbit.Types (Course(..), Lesson, Stats, Status(..), Topic)
-import Lainbit.View.Icon as Icon
 import Lainbit.View.Page (Workspace)
 import Lainbit.View.Lectures (roomOf)
 import Lainbit.View.Path (nextLesson, nextOnPath)
@@ -156,6 +155,7 @@ nextStep :: Topic -> JSX
 nextStep topic = R.a
   { className: "next-step " <> look.tone
   , href: href (Topic topic.slug)
+  , title: topic.title
   , children:
       [ R.span { className: "next-step-art", children: [ look.art ] }
       , R.span
@@ -165,7 +165,6 @@ nextStep topic = R.a
               , R.strong_ [ R.text topic.title ]
               ]
           }
-      , Icon.arrow
       ]
   }
   where
