@@ -14,11 +14,9 @@ import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.Nullable (Nullable, null)
 import Data.String (Pattern(..), contains, length, split, stripPrefix)
 import Effect (Effect)
-import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
-import Lainbit.Browser (get, set, thing)
-import Lainbit.Dom.Event (Press, isComposing, pressOf, prevent, stop, target)
+import Lainbit.Dom.Event (Press, handling, hasMoved, isComposing, pressOf, prevent, stop, stopInReact, target)
 import Lainbit.Search (fold)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
@@ -50,27 +48,24 @@ type Props =
   }
 
 onKeys :: (Press -> Maybe (Effect Unit)) -> EventHandler
-onKeys decide = mkEffectFn1 \synthetic -> do
-  let event = thing synthetic
+onKeys decide = handling \event -> do
   composing <- isComposing event
   unless composing do
     press <- pressOf event
     case decide press of
-      Nothing -> set "isPropagationStopped" (\(_ :: Unit) -> true) event
+      Nothing -> stopInReact event
       Just effect -> do
         stop event
         when (press.key /= "Tab") (prevent event)
         effect
 
 onPoint :: Effect Unit -> EventHandler
-onPoint effect = mkEffectFn1 \synthetic -> do
-  across <- get "movementX" (thing synthetic)
-  down <- get "movementY" (thing synthetic)
-  when (across /= 0.0 || down /= 0.0) effect
+onPoint effect = handling \event -> do
+  moved <- hasMoved event
+  when moved effect
 
 keepFocus :: EventHandler
-keepFocus = mkEffectFn1 \synthetic -> do
-  let event = thing synthetic
+keepFocus = handling \event -> do
   pressed <- target event
   when (isNothing (pressed >>= Input.fromElement)) (prevent event)
 

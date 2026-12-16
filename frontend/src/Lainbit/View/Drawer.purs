@@ -12,9 +12,9 @@ import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.Traversable (sequence, traverse)
 import Effect (Effect)
 import Effect.Ref as Ref
-import Lainbit.Browser (Thing, call, find, get, hear, page, run, thing)
-import Lainbit.Dom.Element (active, byId, click, contains, every, first, focus, focusQuietly, media, nearest, pixels, root, same, style, unstyle, withId)
-import Lainbit.Dom.Event (Press, hits, onWindow, pressOf, prevent, stop, target)
+import Lainbit.Dom.Element (active, body, byId, click, contains, every, first, focus, focusQuietly, heightOf, isConnected, media, nearest, pixels, root, same, style, unstyle, withId)
+import Lainbit.Dom.Event (Event, Press, capturePointer, hits, isComposing, isPrimary, isRepeated, kind, onTarget, onWindow, onWindowFirst, point, pressOf, prevent, stop, target, timeOf)
+import Web.HTML.HTMLElement as HTMLElement
 import Web.DOM (Element)
 import Web.DOM.Element as Element
 
@@ -40,9 +40,9 @@ hold id fallback close = byId id >>= maybe (pure (pure unit)) \drawer -> do
 
     onKey event = do
       press <- pressOf event
-      isComposing <- get "isComposing" event
+      composing <- isComposing event
       isIn <- isInside event
-      if press.key == "Escape" && not isComposing then do
+      if press.key == "Escape" && not composing then do
         stop event
         prevent event
         close
@@ -50,22 +50,22 @@ hold id fallback close = byId id >>= maybe (pure (pure unit)) \drawer -> do
       else unless isIn (keepKey event)
 
   stops <- sequence
-    [ hear "mousedown" true page onPress
-    , hear "click" true page onClick
-    , hear "keydown" true page onKey
-    , hear "keydown" false (thing drawer) keepKey
+    [ onWindowFirst "mousedown" onPress
+    , onWindowFirst "click" onClick
+    , onWindowFirst "keydown" onKey
+    , onTarget "keydown" (Element.toEventTarget drawer) keepKey
     ]
   focusQuietly drawer
   pure do
     sequence_ stops
     goBackTo opener block fallback
 
-keepKey :: Thing -> Effect Unit
+keepKey :: Event -> Effect Unit
 keepKey event = do
   { alt, command } <- pressOf event
   unless (alt || command) (stop event)
 
-isOutside :: Element -> Thing -> Effect Boolean
+isOutside :: Element -> Event -> Effect Boolean
 isOutside drawer event = target event >>= case _ of
   Nothing -> pure false
   Just pressed -> do
@@ -74,7 +74,7 @@ isOutside drawer event = target event >>= case _ of
     isError <- hits ".error-bar" event
     pure (not (same pressed (Just everything)) && not isIn && not isError)
 
-turn :: Element -> Press -> Thing -> Effect Unit
+turn :: Element -> Press -> Event -> Effect Unit
 turn drawer { shift } event = do
   stops <- every reachable (Element.toParentNode drawer) >>= Array.filterA isShown
   focused <- active
@@ -92,30 +92,27 @@ reachable :: String
 reachable = "button, summary, textarea, input, select, a[href], [tabindex='0']"
 
 isShown :: Element -> Effect Boolean
-isShown element = do
-  checks :: Maybe Thing <- find "checkVisibility" (thing element)
-  parent :: Maybe Element <- find "offsetParent" (thing element)
-  if isJust checks then call "checkVisibility" [] (thing element) else pure (isJust parent)
+isShown element = case HTMLElement.fromElement element of
+  Nothing -> pure false
+  Just found -> isJust <$> HTMLElement.offsetParent found
 
 goBackTo :: Maybe Element -> Maybe Element -> String -> Effect Unit
 goBackTo opener block fallback = do
-  body <- get "document" page >>= get "body"
-  kept <- Array.filterA isConnected (Array.filter (not <<< same body <<< Just) (Array.fromFoldable opener))
+  page <- body
+  kept <- Array.filterA isConnected (Array.filter (\element -> not (same element page)) (Array.fromFoldable opener))
   text <- map join $ Array.filterA isConnected (Array.fromFoldable block) >>= Array.head >>> traverse (first ".block-text" <<< Element.toParentNode)
   case Array.head kept, text of
     Just element, _ -> focusQuietly element
     _, Just writing -> click writing
     _, _ -> withId fallback focusQuietly
-  where
-  isConnected = get "isConnected" <<< thing
 
 onToggleKey :: String -> Effect Unit -> Effect (Effect Unit)
 onToggleKey key toggle = onWindow "keydown" \event -> do
   press <- pressOf event
-  isRepeated <- get "repeat" event
+  repeated <- isRepeated event
   when (press.command && not press.alt && press.key == key) do
     prevent event
-    unless isRepeated toggle
+    unless repeated toggle
 
 pullDown :: String -> Effect Unit -> Effect (Effect Unit)
 pullDown id close = do
@@ -128,14 +125,13 @@ slide close drawer grip = do
   pulling <- Ref.new Nothing
   let
     start event = do
-      isPrimary <- get "isPrimary" event
+      primary <- isPrimary event
       isButton <- hits "button" event
       isSmall <- media "(max-width: 760px)"
-      when (isPrimary && not isButton && isSmall) do
+      when (primary && not isButton && isSmall) do
         { y, time } <- momentOf event
         Ref.write (Just { from: y, at: y, time, speed: 0.0 }) pulling
-        pointer :: Thing <- get "pointerId" event
-        run "setPointerCapture" [ pointer ] (thing grip)
+        capturePointer event grip
         style "transition" "none" drawer
 
     move event = Ref.read pulling >>= traverse_ \pull -> do
@@ -146,23 +142,23 @@ slide close drawer grip = do
 
     end event = Ref.read pulling >>= traverse_ \pull -> do
       { time } <- momentOf event
-      kind <- get "type" event
-      height <- get "offsetHeight" (thing drawer)
+      happened <- kind event
+      tall <- heightOf drawer
       Ref.write Nothing pulling
       unstyle "transition" drawer
       unstyle "transform" drawer
-      when (kind == "pointerup" && isPulled height time pull) close
+      when (happened == "pointerup" && isPulled tall time pull) close
 
   stops <- sequence
-    [ hear "pointerdown" false (thing grip) start
-    , hear "pointermove" false (thing grip) move
-    , hear "pointerup" false (thing grip) end
-    , hear "pointercancel" false (thing grip) end
+    [ onTarget "pointerdown" (Element.toEventTarget grip) start
+    , onTarget "pointermove" (Element.toEventTarget grip) move
+    , onTarget "pointerup" (Element.toEventTarget grip) end
+    , onTarget "pointercancel" (Element.toEventTarget grip) end
     ]
   pure (sequence_ stops)
 
-momentOf :: Thing -> Effect { y :: Number, time :: Number }
-momentOf event = { y: _, time: _ } <$> get "clientY" event <*> get "timeStamp" event
+momentOf :: Event -> Effect { y :: Number, time :: Number }
+momentOf event = { y: _, time: _ } <$> (_.y <$> point event) <*> timeOf event
 
 isPulled :: Number -> Number -> Pull -> Boolean
 isPulled height time pull = distance > 0.0 && (isThrown || distance > height / 4.0)

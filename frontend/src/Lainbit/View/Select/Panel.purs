@@ -6,25 +6,27 @@ module Lainbit.View.Select.Panel
 
 import Prelude
 
-import Data.Array as Array
-import Data.Foldable (for_, sequence_, traverse_)
+import Data.Foldable (sequence_, traverse_)
 import Data.Int (ceil, toNumber)
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.Number (fromString)
 import Data.Traversable (sequence)
 import Effect (Effect)
-import Effect.Uncurried (mkEffectFn1)
-import Lainbit.Browser (Thing, call, find, get, hear, make, page, run, set, thing)
-import Lainbit.Dom.Element (box, contains, first, focusQuietly, isStill, media, pixels, style, styled, unstyle, viewport)
-import Lainbit.Dom.Event (target)
+import Lainbit.Dom.Animation (Frame, animate, frame)
+import Lainbit.Dom.Animation as Animation
+import Lainbit.Dom.Element (box, contains, first, focusQuietly, heightOf, isConnected, isStill, media, offsetTop, pixels, scrollNear, style, styled, unstyle, widthOf)
+import Lainbit.Dom.Event (onTarget, onTargetFirst, onWindow, onWindowFirst, related, target)
+import Lainbit.Dom.Popover as Popover
+import Lainbit.Dom.Viewport (onChange, onLeaveView, visible)
 import Web.DOM (Element, Node)
 import Web.DOM.Element as Element
+import Web.HTML (window)
+import Web.HTML.HTMLDocument as HTMLDocument
+import Web.HTML.Window as Window
 
 type Size = { width :: Number, height :: Number }
 
 type Parts = { trigger :: Element, panel :: Element, list :: Element, search :: Maybe Element }
-
-type Pose = { opacity :: Int, transform :: String }
 
 withParts :: forall a. a -> Node -> (Element -> Parts -> Effect a) -> Effect a
 withParts fallback node effect = case Element.fromNode node of
@@ -39,9 +41,8 @@ withParts fallback node effect = case Element.fromNode node of
 
 present :: { atEnd :: Boolean, close :: Effect Unit } -> Node -> Effect (Effect Unit)
 present { atEnd, close } node = withParts (pure unit) node \root parts@{ trigger, panel, list, search } -> do
-  run "scrollIntoView" [ thing { block: "nearest", inline: "nearest" } ] (thing root)
-  running :: Array Thing <- call "getAnimations" [] (thing panel)
-  for_ running (run "cancel" [])
+  scrollNear root
+  Animation.cancelAll panel
   raise panel
 
   wanted <- measure root parts
@@ -57,90 +58,68 @@ present { atEnd, close } node = withParts (pure unit) node \root parts@{ trigger
   isCalm <- isStill
   unless isCalm do
     hidden <- hiddenPose panel
-    void (animate panel [ hidden, shownPose ] { duration: 180, easing: "cubic-bezier(0.2, 1.2, 0.4, 1)", fill: "none" })
+    void (animate [ hidden, shownPose ] { duration: 180.0, easing: "cubic-bezier(0.2, 1.2, 0.4, 1)", fill: "none" } panel)
 
-  sight <- make "IntersectionObserver"
-    [ thing $ mkEffectFn1 \entries -> for_ (Array.last entries) \entry -> do
-        isSeen <- get "isIntersecting" entry
-        unless isSeen leave
-    ]
-  run "observe" [ thing root ] sight
-
-  document <- get "document" page
-  view :: Maybe Thing <- find "visualViewport" page
+  unseen <- onLeaveView root leave
+  document <- HTMLDocument.toEventTarget <$> (window >>= Window.document)
   let
     onScroll event = target event >>= maybe (pure false) (contains panel) >>= \isOwn -> unless isOwn follow
     onPress event = target event >>= maybe (pure false) (contains root) >>= \isOwn -> unless isOwn leave
-    onFocusOut event = find "relatedTarget" event >>= traverse_ \next -> do
+    onFocusOut event = related event >>= traverse_ \next -> do
       isOwn <- contains root next
       unless isOwn close
 
   stops <- sequence
-    ( [ hear "scroll" true page onScroll
-      , hear "resize" false page (const follow)
-      , hear "pointerdown" true document onPress
-      , hear "focusout" false (thing root) onFocusOut
-      ] <> maybe [] (\area -> [ hear "resize" false area (const follow), hear "scroll" false area (const follow) ]) view
-    )
+    [ onWindowFirst "scroll" onScroll
+    , onWindow "resize" (const follow)
+    , onTargetFirst "pointerdown" document onPress
+    , onTarget "focusout" (Element.toEventTarget root) onFocusOut
+    , onChange follow
+    , pure unseen
+    ]
 
   pure do
-    run "disconnect" [] sight
     sequence_ stops
     dismiss panel
 
 dismiss :: Element -> Effect Unit
 dismiss panel = do
-  isHere <- get "isConnected" (thing panel)
+  isHere <- isConnected panel
   isCalm <- isStill
   if not isHere || isCalm then lower panel
   else do
     hidden <- hiddenPose panel
-    leaving <- animate panel [ shownPose, hidden ] { duration: 110, easing: "ease-in", fill: "forwards" }
-    void $ hear "finish" false leaving \_ -> do
+    leaving <- animate [ shownPose, hidden ] { duration: 110.0, easing: "ease-in", fill: "forwards" } panel
+    Animation.onFinish leaving do
       lower panel
-      run "cancel" [] leaving
+      Animation.cancel leaving
 
-animate :: Element -> Array Pose -> { duration :: Int, easing :: String, fill :: String } -> Effect Thing
-animate panel poses options = call "animate" [ thing poses, thing options ] (thing panel)
+shownPose :: Frame
+shownPose = frame "none" 1.0
 
-shownPose :: Pose
-shownPose = { opacity: 1, transform: "none" }
-
-hiddenPose :: Element -> Effect Pose
+hiddenPose :: Element -> Effect Frame
 hiddenPose panel = do
   side <- Element.getAttribute "data-side" panel
-  pure { opacity: 0, transform: "translateY(" <> (if side == Just "above" then "6px" else "-6px") <> ") scale(0.97)" }
+  pure (frame ("translateY(" <> (if side == Just "above" then "6px" else "-6px") <> ") scale(0.97)") 0.0)
 
 raise :: Element -> Effect Unit
 raise panel = do
   Element.setAttribute "data-open" "" panel
-  rises <- canRise panel
-  when rises do
-    set "popover" "manual" (thing panel)
-    isUp <- isRaised panel
-    unless isUp (run "showPopover" [] (thing panel))
+  Popover.raise panel
 
 lower :: Element -> Effect Unit
 lower panel = do
-  rises <- canRise panel
-  isUp <- if rises then isRaised panel else pure false
-  when isUp (run "hidePopover" [] (thing panel))
+  Popover.lower panel
   Element.removeAttribute "data-open" panel
-
-canRise :: Element -> Effect Boolean
-canRise panel = isJust <$> (find "showPopover" (thing panel) :: Effect (Maybe Thing))
-
-isRaised :: Element -> Effect Boolean
-isRaised panel = call "matches" [ thing ":popover-open" ] (thing panel)
 
 measure :: Element -> Parts -> Effect Size
 measure root { panel, list } = do
   traverse_ (\name -> unstyle name panel) [ "width", "height", "max-height" ]
-  outer <- get "offsetHeight" (thing panel)
+  outer <- heightOf panel
   inner <- Element.clientHeight list
   content <- Element.scrollHeight list
   own <- box panel
-  least <- get "offsetWidth" (thing root)
+  least <- widthOf root
   tallest <- fromString <$> styled "--tallest" panel
   let full = outer - inner + content
   pure { width: toNumber (ceil (max own.width least)) + 1.0, height: maybe full (min full) tallest }
@@ -151,16 +130,11 @@ showChosen list = do
   middle <- case chosen of
     Nothing -> pure 0.0
     Just option -> do
-      top <- get "offsetTop" (thing option)
-      height <- get "offsetHeight" (thing option)
+      top <- offsetTop option
+      tall <- heightOf option
       room <- Element.clientHeight list
-      pure (top - (room - height) / 2.0)
+      pure (top - (room - tall) / 2.0)
   Element.setScrollTop middle list
-
-visible :: Effect { top :: Number, left :: Number, width :: Number, height :: Number }
-visible = find "visualViewport" page >>= case _ of
-  Nothing -> viewport <#> \{ width, height } -> { top: 0.0, left: 0.0, width, height }
-  Just view -> { top: _, left: _, width: _, height: _ } <$> get "offsetTop" view <*> get "offsetLeft" view <*> get "width" view <*> get "height" view
 
 place :: Element -> Element -> Size -> Boolean -> Effect Unit
 place root panel wanted atEnd = do
@@ -192,8 +166,8 @@ focusTrigger node = withParts unit node \_ { trigger } -> focusQuietly trigger
 
 showActive :: Node -> Effect Unit
 showActive node = withParts unit node \_ { list } -> first ".is-active" (Element.toParentNode list) >>= traverse_ \option -> do
-  offset <- get "offsetTop" (thing option)
-  size <- get "offsetHeight" (thing option)
+  offset <- offsetTop option
+  size <- heightOf option
   shownFrom <- Element.scrollTop list
   room <- Element.clientHeight list
   let
