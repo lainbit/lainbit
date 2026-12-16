@@ -53,6 +53,7 @@ import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
 import Lainbit.View.Parts (goalsDone)
 import Lainbit.View.Overview (mkOverview)
+import Lainbit.View.Start (start)
 import Lainbit.View.Review (mkReview)
 import Lainbit.View.Room (lostRoom, mkRoom)
 import Lainbit.View.Shared (mkShared)
@@ -426,7 +427,8 @@ mkApp = do
 
       screen = case route of
         Exam corner -> exam corner desk
-        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready }
+        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready, chosen: not isBrazilian || Object.member Focus.settingKey settings }
+        Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }

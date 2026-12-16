@@ -42,6 +42,7 @@ data Route
   | Topic String
   | Room { slug :: String, video :: String }
   | Overview
+  | Welcome
   | Review
   | Page String
   | Shared String
@@ -103,6 +104,7 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "aula", video ] -> Room { slug: "", video: decodeSegment video }
   [ "#", "aula", slug, video ] -> Room { slug: decodeSegment slug, video: decodeSegment video }
   [ "#", "revisao" ] -> Review
+  [ "#", "comecar" ] -> Welcome
   [ "#", "panorama" ] -> Overview
   [ "#", "progresso" ] -> Overview
   [ "#", "pagina", name ] | name /= "" -> Page (decodeSegment name)
@@ -136,6 +138,7 @@ href = case _ of
   Room { slug, video } -> "#/aula/" <> encodeSegment slug <> "/" <> encodeSegment video
   Review -> "#/revisao"
   Overview -> "#/panorama"
+  Welcome -> "#/comecar"
   Page name -> "#/pagina/" <> encodeSegment name
   Shared code -> "#/compartilhada/" <> code
   Exam corner -> "#/vestibular" <> case corner of
@@ -158,6 +161,7 @@ current = reachable <<< parse <$> currentHash
   where
   reachable = case _ of
     Exam _ | not isBrazilian -> Journal
+    Welcome | not isBrazilian -> Journal
     route -> route
 
 opening :: Route -> Effect Route

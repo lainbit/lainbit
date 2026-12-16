@@ -26,10 +26,10 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState, (/\))
 import React.Basic.Hooks as React
 
-type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits, ready :: Boolean }
+type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits, ready :: Boolean, chosen :: Boolean }
 
 mkJournal :: Component Props
-mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits, ready } -> React.do
+mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits, ready, chosen } -> React.do
   shown /\ setShown <- useState 5
   gusts /\ setGusts <- useState 0
   back /\ setBack <- useState 0
@@ -106,11 +106,11 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
     withStatus status = Array.find (\t -> t.status == status) topics
     next = if course == Computing then nextOnPath plan else withStatus Learning <|> withStatus Available
     lecture = if course == Computing then nextLesson visits plan else Nothing
-    unplanned = course /= Computing && not ready
-    setUp = { target: Exam Setup, label: words.day.setUp }
+    unplanned = not chosen || course /= Computing && not ready
+    setUp = if chosen then { target: Exam Setup, label: words.day.setUp, hint: words.day.setUpHint } else { target: Welcome, label: words.day.begin, hint: words.day.beginHint }
     action
       | due > 0 = Just { target: Review, label: words.day.reviewCards due }
-      | unplanned = Just setUp
+      | unplanned = Just { target: setUp.target, label: setUp.label }
       | otherwise = map watch lecture <|> map study next
 
   pure $ R.div
@@ -138,7 +138,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
                         , case lecture of
                             Just found -> lectureStep found
                             Nothing
-                              | unplanned -> if due > 0 then setUpStep else empty
+                              | unplanned -> if due > 0 then setUpStep setUp else empty
                               | due > 0 -> maybe empty nextStep next
                               | otherwise -> empty
                         ]
@@ -228,17 +228,17 @@ nextStep topic = R.a
   where
   look = Look.track topic.track
 
-setUpStep :: JSX
-setUpStep = R.a
+setUpStep :: { target :: Route, label :: String, hint :: String } -> JSX
+setUpStep { target, label, hint } = R.a
   { className: "next-step tone-orange"
-  , href: href (Exam Setup)
+  , href: href target
   , children:
       [ R.span { className: "next-step-art", children: [ art "sheet" ] }
       , R.span
           { className: "next-step-text"
           , children:
-              [ R.strong_ [ R.text words.day.setUp ]
-              , R.small_ [ R.text words.day.setUpHint ]
+              [ R.strong_ [ R.text label ]
+              , R.small_ [ R.text hint ]
               ]
           }
       ]
