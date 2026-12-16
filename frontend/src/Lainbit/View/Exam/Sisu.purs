@@ -16,6 +16,7 @@ import Lainbit.Exam.Sisu (Choices, Offer, Table)
 import Lainbit.Exam.Sisu as Sisu
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..))
+import Lainbit.Search as Search
 import Lainbit.View.Exam.Desk (Desk, strip)
 import Lainbit.View.Icon as Icon
 import React.Basic (empty)
@@ -40,7 +41,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
 
   index <- useMemo (maybe "" _.edition table) \_ -> case table of
     Nothing -> []
-    Just found -> map (\offer -> { offer, key: Sisu.keyOf found offer, text: Sisu.folded (haystack found offer) }) found.offers
+    Just found -> map (\offer -> { offer, key: Sisu.keyOf found offer, text: Search.fold (haystack found offer) }) found.offers
 
   let
     fromMocks = Sisu.latestScores desk.plan
@@ -56,7 +57,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
     add key = change choices { targets = Array.nub (Array.snoc choices.targets key) }
     drop key = change choices { targets = Array.delete key choices.targets }
 
-    words = Array.filter (_ /= "") (split (Pattern " ") (Sisu.folded (trim query)))
+    words = Array.filter (_ /= "") (split (Pattern " ") (Search.fold (trim query)))
     matches = if Array.null words then [] else Array.filter (\one -> Array.all (\word -> String.contains (Pattern word) one.text) words) index
     shown = Array.take 40 (Array.sortBy (\a b -> compare b.offer.cutoff a.offer.cutoff) (if reachable && hasScores then Array.filter (\one -> scoreFor one.offer >= one.offer.cutoff) matches else matches))
 

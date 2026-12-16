@@ -15,8 +15,7 @@ import Data.String.Regex.Flags as Flags
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Data.Traversable (mapAccumL)
 import Data.Tuple (Tuple(..))
-import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (call, thing)
+import Lainbit.Unicode (Form(..), normalized)
 
 type Wanted = { root :: String, folders :: Array String, name :: String }
 
@@ -48,15 +47,12 @@ folder :: String -> String
 folder name = if test looksLikeFile name then name <> "_" else name
 
 safe :: String -> String
-safe = composed >>> swapped >>> trim >>> shortened >>> bare >>> guarded
+safe = normalized Composed >>> swapped >>> trim >>> shortened >>> bare >>> guarded
   where
   guarded name
     | name == "" = "Sem nome"
     | test reserved name || test hidden name = "_" <> name
     | otherwise = name
-
-composed :: String -> String
-composed text = unsafePerformEffect (call "normalize" [ thing "NFC" ] (thing text))
 
 swapped :: String -> String
 swapped text = foldl (\now (Tuple from to) -> Regex.replace from to now) text

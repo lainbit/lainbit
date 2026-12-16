@@ -7,14 +7,13 @@ import Data.String.Regex (Regex)
 import Data.String.Regex as Regex
 import Data.String.Regex.Flags as Flags
 import Data.String.Regex.Unsafe (unsafeRegex)
-import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (call, thing)
+import Lainbit.Unicode (Form(..), normalized)
 
 simplify :: String -> String
 simplify = trim <<< fold
 
 fold :: String -> String
-fold text = toLower (Regex.replace accents "" (unsafePerformEffect (call "normalize" [ thing "NFD" ] (thing text))))
+fold text = toLower (Regex.replace accents "" (normalized Decomposed text))
 
 accents :: Regex
 accents = unsafeRegex "\\p{M}" (Flags.global <> Flags.unicode)

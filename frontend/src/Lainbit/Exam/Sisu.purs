@@ -9,7 +9,6 @@ module Lainbit.Exam.Sisu
   , weighted
   , shortOf
   , misses
-  , folded
   , loadChoices
   , saveChoices
   , latestScores
@@ -23,18 +22,13 @@ import Data.Foldable (sum)
 import Data.Int (toNumber)
 import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String as String
-import Data.String.Regex as Regex
-import Data.String.Regex.Flags as Flags
-import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
 import Effect.Aff (Aff)
-import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
-import Lainbit.Browser (call, thing)
-import Lainbit.Storage (Key)
-import Lainbit.Storage as Storage
 import Lainbit.Exam (Plan, isMarked)
 import Lainbit.Exam.Questions (fetchJson)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 
 type College = { short :: String, name :: String, state :: String }
 
@@ -78,12 +72,6 @@ misses offer scores = Array.catMaybes (Array.mapWithIndex below scores)
   below index score = case Array.index offer.minimums index of
     Just least | least > 0.0 && toNumber score < least -> Just index
     _ -> Nothing
-
-folded :: String -> String
-folded text = String.toLower (Regex.replace marks "" decomposed)
-  where
-  decomposed = unsafePerformEffect (call "normalize" [ thing "NFD" ] (thing text))
-  marks = unsafeRegex "[\\u0300-\\u036f]" Flags.global
 
 latestScores :: Plan -> Array Int
 latestScores plan = map latestIn [ "languages", "humanities", "sciences", "math" ] <> [ essay ]
