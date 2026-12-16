@@ -307,8 +307,8 @@ deckView stats deck = section words.overview.memory
                         , children: [ R.strong_ [ R.text (show percent <> "%") ], R.span_ [ R.text words.overview.retention ] ]
                         }
                       Nothing -> R.p { className: "muted", children: [ R.text words.overview.noRetention ] }
-                  , stages
-                  , R.p { className: "muted", children: [ R.text (words.overview.tally stats.reviews deck.lapses) ] }
+                  , piles
+                  , if stats.reviews > 0 then R.p { className: "muted", children: [ R.text (words.overview.tally stats.reviews deck.lapses) ] } else empty
                   ]
               }
           , if sum deck.forecast > 0 then R.div { className: "memory-ahead", children: [ R.h3_ [ R.text words.overview.forecast ], forecast deck.forecast ] } else empty
@@ -316,21 +316,23 @@ deckView stats deck = section words.overview.memory
       }
   ]
   where
-  stages = R.div
-    { className: "stages"
+  piles = R.ul
+    { className: "piles"
+    , children: map pile parts'
+    }
+  pile p = R.li
+    { key: p.kind
+    , className: "pile " <> p.kind <> if p.amount == 0 then " is-empty" else ""
     , children:
-        [ R.div
-            { className: "stage-bar"
-            , role: "img"
-            , title: Array.intercalate ", " (map (\s -> s.label <> " " <> show s.amount) parts')
-            , children: map (\s -> R.span { className: "stage " <> s.kind, style: R.css { flexGrow: s.amount }, title: s.label <> ": " <> show s.amount }) (Array.filter (\s -> s.amount > 0) parts')
-            }
-        , R.ul
-            { className: "stage-legend"
-            , children: map (\s -> R.li_ [ R.span { className: "stage-dot " <> s.kind }, R.span_ [ R.text s.label ], R.strong_ [ R.text (show s.amount) ] ]) parts'
-            }
+        [ R.span { className: "pile-cards", children: map (\n -> R.span { key: show n, className: "pile-card" }) (Array.range 1 (layers p.amount)) }
+        , R.strong_ [ R.text (show p.amount) ]
+        , R.span_ [ R.text p.label ]
         ]
     }
+  layers amount
+    | amount < 5 = 1
+    | amount < 30 = 2
+    | otherwise = 3
   parts' =
     [ { kind: "is-unseen", label: words.overview.unseen, amount: deck.unseen }
     , { kind: "is-young", label: words.overview.young, amount: deck.young }
