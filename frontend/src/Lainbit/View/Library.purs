@@ -13,6 +13,7 @@ import Lainbit.Graph as Graph
 import Lainbit.Look as Look
 import Lainbit.Markup as Markup
 import Lainbit.Properties (Properties)
+import Lainbit.Properties as Properties
 import Lainbit.Route (Route(..), href)
 import Lainbit.Types (PageInfo, Topic)
 import Lainbit.View.Icon as Icon
@@ -66,7 +67,7 @@ mkLibrary = component "Library" \{ pages, topics, asGraph, onNew } -> React.do
     }
 
 isPinned :: PageInfo -> Boolean
-isPinned page = Object.member "fixada" page.properties
+isPinned page = Properties.has Properties.Pinned page.properties
 
 noteCard :: (String -> Maybe Topic) -> PageInfo -> JSX
 noteCard topicOf page = R.a
@@ -75,7 +76,7 @@ noteCard topicOf page = R.a
   , href: href (Page page.name)
   , children:
       [ look.art
-      , R.h2_ [ maybe empty (\icon -> R.span { className: "page-icon", children: [ R.text icon ] }) (Object.lookup "icone" page.properties), R.text page.name ]
+      , R.h2_ [ maybe empty (\icon -> R.span { className: "page-icon", children: [ R.text icon ] }) (Properties.lookup Properties.Icon page.properties), R.text page.name ]
       , R.p_ [ R.text (Markup.plain page.preview) ]
       , if isPinned page then Icon.pin else empty
       ]

@@ -10,6 +10,7 @@ import Foreign.Object as Object
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (awaitWriting, blur, focusAt, journalDay, keyHandler, onEdit, onEscape, pageTitle)
 import Lainbit.Look as Look
+import Lainbit.Properties as Properties
 import Lainbit.Types (Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Notes (Header)
@@ -41,14 +42,14 @@ mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties,
     else pure (pure unit)
 
   let
-    icon = Object.lookup "icone" properties
-    scene = Object.lookup "capa" properties
-    pinned = Object.member "fixada" properties
-    painted = case Object.lookup "cover" properties of
+    icon = Properties.lookup Properties.Icon properties
+    scene = Properties.lookup Properties.Scene properties
+    pinned = Properties.has Properties.Pinned properties
+    painted = case Properties.lookup Properties.CoverShown properties of
       Just "hidden" -> false
       Just "shown" -> true
       _ -> not plain
-    chooseCover wanted = set "cover" (if wanted == not plain then Nothing else Just (if wanted then "shown" else "hidden"))
+    chooseCover wanted = set Properties.CoverShown (if wanted == not plain then Nothing else Just (if wanted then "shown" else "hidden"))
     renamable = topic == Nothing && journalDay name == Nothing
 
     commit = do
@@ -114,13 +115,13 @@ mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties,
                     { type: "button"
                     , title: if pinned then words.unpin else words.pinToSidebar
                     , className: if pinned then "banner-icon is-active" else "banner-icon"
-                    , onClick: handler_ (set "fixada" (if pinned then Nothing else Just "sim"))
+                    , onClick: handler_ (set Properties.Pinned (Properties.flag (not pinned)))
                     , children: [ Icon.pin ]
                     }
                 , R.button { type: "button", onClick: handler_ (setOpen true), children: [ Icon.sliders, R.text words.customize ] }
                 ]
             }
-        , if open then panel { set, close: setOpen false, removal, icon, scene, color: Object.lookup "cor" properties, painted, chooseCover } else empty
+        , if open then panel { set, close: setOpen false, removal, icon, scene, color: Properties.lookup Properties.Color properties, painted, chooseCover } else empty
         ]
     }
 
@@ -128,7 +129,7 @@ isUntitled :: String -> Boolean
 isUntitled name = Array.any (\start -> stripPrefix (Pattern start) name /= Nothing) [ "Sem título", "Untitled" ]
 
 type Panel =
-  { set :: String -> Maybe String -> Effect Unit
+  { set :: Properties.Property -> Maybe String -> Effect Unit
   , close :: Effect Unit
   , removal :: JSX
   , icon :: Maybe String
@@ -150,14 +151,14 @@ panel { set, close, removal, icon, scene, color, painted, chooseCover } = R.div
           , tabIndex: -1
           , children:
               [ R.h3_ [ R.text words.color ]
-              , swatches color (set "cor")
+              , swatches color (set Properties.Color)
               , R.h3_ [ R.text words.icon ]
               , R.div { className: "emojis", children: [ emojiButton Nothing words.none ] <> map (\e -> emojiButton (Just e) e) emojis }
               , R.input
                   { value: maybe "" identity icon
                   , placeholder: words.otherEmoji
                   , maxLength: 8
-                  , onChange: onEdit \edit -> set "icone" (if trim edit.value == "" then Nothing else Just (trim edit.value))
+                  , onChange: onEdit \edit -> set Properties.Icon (if trim edit.value == "" then Nothing else Just (trim edit.value))
                   }
               , R.h3_ [ R.text words.cover ]
               , R.div
@@ -180,7 +181,7 @@ panel { set, close, removal, icon, scene, color, painted, chooseCover } = R.div
     , type: "button"
     , className: if value == icon then "is-active" else ""
     , _aria: Object.singleton "label" label
-    , onClick: handler_ (set "icone" value)
+    , onClick: handler_ (set Properties.Icon value)
     , children: [ maybe Icon.close R.text value ]
     }
 
@@ -189,7 +190,7 @@ panel { set, close, removal, icon, scene, color, painted, chooseCover } = R.div
     , type: "button"
     , className: if Just value == scene then "is-active" else ""
     , title: label
-    , onClick: handler_ (set "capa" (if Just value == scene then Nothing else Just value))
+    , onClick: handler_ (set Properties.Scene (if Just value == scene then Nothing else Just value))
     , children: [ drawing, R.span_ [ R.text label ] ]
     }
 

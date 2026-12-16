@@ -7,8 +7,8 @@ import Data.Foldable (for_)
 import Data.Maybe (Maybe(..), maybe)
 import Data.String (length, trim)
 import Effect (Effect)
-import Foreign.Object as Object
 import Lainbit.Dom (blur, focusAt, keyHandler, onDragOver, onEdit, onMenu, pageTitle)
+import Lainbit.Properties as Properties
 import Lainbit.Route (Route(..), href)
 import Lainbit.Tree (Placement, Target)
 import Lainbit.Tree as Tree
@@ -32,7 +32,7 @@ type Props =
   , setOpen :: (Array String -> Array String) -> Effect Unit
   , onCreate :: Maybe String -> Effect Unit
   , onArrange :: Placement -> Effect Unit
-  , onSet :: String -> String -> Maybe String -> Effect Unit
+  , onSet :: String -> Properties.Property -> Maybe String -> Effect Unit
   , onRename :: String -> String -> Effect Unit
   , onDuplicate :: String -> Effect Unit
   , onShare :: String -> Effect Unit
@@ -220,7 +220,7 @@ mkSidebar = do
                 ]
             }
 
-      pinned = Array.filter (\p -> Object.member "fixada" p.properties) pages
+      pinned = Array.filter (\p -> Properties.has Properties.Pinned p.properties) pages
 
     pure $ R.aside
       { className: "sidebar"

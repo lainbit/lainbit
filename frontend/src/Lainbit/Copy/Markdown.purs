@@ -46,7 +46,7 @@ withoutProperties blocks = map colorless case Array.uncons blocks of
   Just { head, tail } | isJust (Properties.fromText head.text) -> tail
   _ -> blocks
   where
-  colorless block = block { text = (Properties.takeTrailing "cor" block.text).text }
+  colorless block = block { text = (Properties.takeTrailing Properties.Color block.text).text }
 
 leveled :: Array Block -> Array Block
 leveled blocks = (foldl next { open: [], done: [] } blocks).done

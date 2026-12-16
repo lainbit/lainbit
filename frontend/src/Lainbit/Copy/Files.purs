@@ -18,7 +18,6 @@ import Data.String
   , trim
   )
 import Data.Tuple (Tuple(..))
-import Foreign.Object as Object
 import Lainbit.Copy.FileName (Wanted)
 import Lainbit.Copy.FileName as FileName
 import Lainbit.Copy.Markdown as Markdown
@@ -64,7 +63,7 @@ keyOf = toLower <<< trim
 parentOf :: Note -> Maybe String
 parentOf note = do
   { text } <- Array.head note.blocks
-  inside <- Properties.fromText text >>= Object.lookup "dentro"
+  inside <- Properties.fromText text >>= Properties.lookup Properties.Parent
   keyOf <$> (stripPrefix (Pattern "[[") inside >>= stripSuffix (Pattern "]]"))
 
 above :: Family -> String -> Array String
@@ -96,7 +95,7 @@ noteDraft family { name, blocks } = case dayOf name of
     }
   where
   dayTitle = words.archive.dayTitle
-  icon = Array.head blocks >>= (Properties.fromText <<< _.text) >>= Object.lookup "icone"
+  icon = Array.head blocks >>= (Properties.fromText <<< _.text) >>= Properties.lookup Properties.Icon
 
 essayDraft :: Essay -> Draft
 essayDraft essay =

@@ -20,7 +20,7 @@ import Data.Array as Array
 import Data.Int (fromString)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), stripPrefix, stripSuffix, toLower)
-import Foreign.Object as Object
+import Lainbit.Properties as Properties
 import Lainbit.Search (simplify)
 import Lainbit.Types (PageInfo)
 import Lainbit.Words.Syntax (words)
@@ -30,7 +30,7 @@ inside parent = "[[" <> parent <> "]]"
 
 parentOf :: Array PageInfo -> PageInfo -> Maybe PageInfo
 parentOf pages page = do
-  value <- Object.lookup "dentro" page.properties
+  value <- Properties.lookup Properties.Parent page.properties
   name <- stripPrefix (Pattern "[[") value >>= stripSuffix (Pattern "]]")
   Array.find (\p -> toLower p.name == toLower name && p.name /= page.name) pages
 
@@ -54,7 +54,7 @@ childrenOf pages name = sorted (Array.filter (\p -> map _.name (parentOf pages p
 sorted :: Array PageInfo -> Array PageInfo
 sorted = Array.sortWith order <<< Array.sortWith (simplify <<< _.name)
   where
-  order page = fromMaybe top (Object.lookup "ordem" page.properties >>= fromString)
+  order page = fromMaybe top (Properties.lookup Properties.Order page.properties >>= fromString)
 
 data Target = End | Above String | Within String | Below String
 

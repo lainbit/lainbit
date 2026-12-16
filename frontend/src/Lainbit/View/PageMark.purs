@@ -4,8 +4,8 @@ import Prelude
 
 import Data.Array as Array
 import Data.Maybe (Maybe(..), maybe)
-import Foreign.Object as Object
 import Lainbit.Look as Look
+import Lainbit.Properties as Properties
 import Lainbit.Types (PageInfo, Topic)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -16,7 +16,7 @@ pageMark topics page = R.span
   , children: [ maybe empty R.text icon ]
   }
   where
-  icon = Object.lookup "icone" page.properties
+  icon = Properties.lookup Properties.Icon page.properties
 
 pageTone :: Array Topic -> PageInfo -> String
 pageTone topics page = (Look.page (Array.find (\t -> t.title == page.name) topics) page.name page.properties).tone

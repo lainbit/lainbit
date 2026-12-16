@@ -50,7 +50,8 @@ module Lainbit.Outline
   , toPlain
   ) where
 
-import Prelude
+import Prelude hiding (append)
+import Prim hiding (Row)
 
 import Control.Alternative (guard, (<|>))
 import Data.Array as Array
@@ -91,7 +92,7 @@ fromBlocks blocks = { properties, rows: Array.mapWithIndex toRow filled, nextId:
 
   toRow id block =
     let
-      { text, value } = Properties.takeTrailing "cor" block.text
+      { text, value } = Properties.takeTrailing Properties.Color block.text
     in
       { id, indent: block.indent, text, color: value }
 
@@ -102,7 +103,7 @@ toBlocks doc = heading <> map toBlock doc.rows
     | Object.isEmpty doc.properties = []
     | otherwise = [ { indent: 0, text: Properties.toText doc.properties } ]
 
-  toBlock row = { indent: row.indent, text: Properties.addTrailing "cor" row.color row.text }
+  toBlock row = { indent: row.indent, text: Properties.addTrailing Properties.Color row.color row.text }
 
 renameLinks :: String -> String -> Doc -> Doc
 renameLinks from to doc = doc { properties = map follow doc.properties, rows = map (\row -> row { text = follow row.text }) doc.rows }
@@ -282,10 +283,10 @@ normalize rows = (foldl step { open: [], done: [] } rows).done
   step :: { open :: Array Int, done :: Array Row } -> Row -> { open :: Array Int, done :: Array Row }
   step acc row =
     let
-      ancestors = Array.dropWhile (_ >= row.indent) acc.open
+      parents = Array.dropWhile (_ >= row.indent) acc.open
     in
-      { open: Array.cons row.indent ancestors
-      , done: Array.snoc acc.done (row { indent = Array.length ancestors })
+      { open: Array.cons row.indent parents
+      , done: Array.snoc acc.done (row { indent = Array.length parents })
       }
 
 hasChildren :: Int -> Doc -> Boolean
@@ -325,8 +326,8 @@ swapWithNextSibling index rows = do
 setColor :: Int -> Maybe String -> Doc -> Doc
 setColor id color doc = doc { rows = map (\row -> if row.id == id then row { color = color } else row) doc.rows }
 
-setProperty :: String -> Maybe String -> Doc -> Doc
-setProperty key value doc = doc { properties = Object.alter (const value) key doc.properties }
+setProperty :: Properties.Property -> Maybe String -> Doc -> Doc
+setProperty property value doc = doc { properties = Properties.set property value doc.properties }
 
 single :: Int -> Span
 single id = { first: id, last: id }

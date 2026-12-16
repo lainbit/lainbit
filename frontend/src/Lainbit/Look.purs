@@ -19,10 +19,10 @@ import Data.Foldable (foldl)
 import Data.Maybe (Maybe(..), maybe)
 import Data.String (Pattern(..), stripPrefix)
 import Data.String.CodeUnits (toCharArray)
-import Foreign.Object as Object
 import Lainbit.Art (art)
 import Lainbit.Dom (journalDay)
 import Lainbit.Properties (Properties)
+import Lainbit.Properties as Properties
 import Lainbit.Types (Topic)
 import Lainbit.Words.Look (aliases, words)
 import React.Basic (JSX, empty)
@@ -58,8 +58,8 @@ track name = { tone: "tone-" <> tone, art: art name }
 
 page :: Maybe Topic -> String -> Properties -> Look
 page topic name properties =
-  { tone: maybe natural.tone toneOf (Object.lookup "cor" properties)
-  , art: case Object.lookup "capa" properties of
+  { tone: maybe natural.tone toneOf (Properties.lookup Properties.Color properties)
+  , art: case Properties.lookup Properties.Scene properties of
       Just "nenhuma" -> empty
       Just scene -> art scene
       Nothing -> natural.art

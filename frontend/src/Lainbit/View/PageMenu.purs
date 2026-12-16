@@ -4,8 +4,8 @@ import Prelude
 
 import Data.Maybe (Maybe(..), maybe)
 import Effect (Effect)
-import Foreign.Object as Object
 import Lainbit.Dom (focusAt, onEscape)
+import Lainbit.Properties as Properties
 import Lainbit.Tree (Steps, Target)
 import Lainbit.Types (PageInfo)
 import Lainbit.View.Icon as Icon
@@ -23,7 +23,7 @@ type Props =
   , y :: Number
   , steps :: Steps
   , isTopic :: Boolean
-  , onSet :: String -> Maybe String -> Effect Unit
+  , onSet :: Properties.Property -> Maybe String -> Effect Unit
   , onMove :: Target -> Effect Unit
   , onBeside :: Effect Unit
   , onCreate :: Effect Unit
@@ -44,7 +44,7 @@ mkPageMenu = component "PageMenu" \props -> React.do
 
   let
     { page, steps } = props
-    pinned = Object.member "fixada" page.properties
+    pinned = Properties.has Properties.Pinned page.properties
 
     closing effect = do
       props.onClose
@@ -71,7 +71,7 @@ mkPageMenu = component "PageMenu" \props -> React.do
             , tabIndex: -1
             , style: R.css { "--x": show props.x <> "px", "--y": show props.y <> "px" }
             , children:
-                [ swatches (Object.lookup "cor" page.properties) (props.onSet "cor")
+                [ swatches (Properties.lookup Properties.Color page.properties) (props.onSet Properties.Color)
                 , R.div
                     { className: "options"
                     , children:
@@ -80,7 +80,7 @@ mkPageMenu = component "PageMenu" \props -> React.do
                         , if props.isTopic then empty else action Icon.pencil words.rename (closing props.onRename)
                         , action Icon.copy words.duplicate (closing props.onDuplicate)
                         , action Icon.link words.share (closing props.onShare)
-                        , action Icon.pin (if pinned then words.unpin else words.pinToTop) (closing (props.onSet "fixada" (if pinned then Nothing else Just "sim")))
+                        , action Icon.pin (if pinned then words.unpin else words.pinToTop) (closing (props.onSet Properties.Pinned (Properties.flag (not pinned))))
                         , removal confirming (setConfirming true) closing props action
                         ]
                     }
