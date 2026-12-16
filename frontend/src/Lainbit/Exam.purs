@@ -63,16 +63,15 @@ module Lainbit.Exam
 import Prelude
 
 import Control.Alt ((<|>))
-import Data.Argonaut.Core (Json)
-import Data.Argonaut.Decode (class DecodeJson, JsonDecodeError(..), decodeJson)
-import Data.Argonaut.Encode (class EncodeJson, encodeJson)
+import Data.Argonaut.Decode (class DecodeJson)
+import Data.Argonaut.Encode (class EncodeJson)
 import Data.Array as Array
-import Data.Either (Either(..))
 import Data.Foldable (foldl, maximum, sum)
 import Data.Int (round, toNumber)
 import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Named (decodeNamed, encodeNamed)
 import Lainbit.Exam.Days (Day, fromIso, toIso, weekdayOf)
 import Lainbit.Memory as Memory
 import Lainbit.Types (Grade(..), Memory, Status(..), Topic)
@@ -83,25 +82,20 @@ data Step = Signup | Waiver | FirstRound | SecondRound | Results | Call
 
 derive instance Eq Step
 
+stepCode :: Step -> String
+stepCode = case _ of
+  Signup -> "signup"
+  Waiver -> "waiver"
+  FirstRound -> "first-round"
+  SecondRound -> "second-round"
+  Results -> "results"
+  Call -> "call"
+
 instance EncodeJson Step where
-  encodeJson = encodeJson <<< case _ of
-    Signup -> "signup"
-    Waiver -> "waiver"
-    FirstRound -> "first-round"
-    SecondRound -> "second-round"
-    Results -> "results"
-    Call -> "call"
+  encodeJson = encodeNamed stepCode
 
 instance DecodeJson Step where
-  decodeJson :: Json -> Either JsonDecodeError Step
-  decodeJson json = decodeJson json >>= case _ of
-    "signup" -> Right Signup
-    "waiver" -> Right Waiver
-    "first-round" -> Right FirstRound
-    "second-round" -> Right SecondRound
-    "results" -> Right Results
-    "call" -> Right Call
-    _ -> Left (UnexpectedValue json)
+  decodeJson = decodeNamed steps stepCode
 
 type Deadline = { id :: String, exam :: String, name :: String, step :: Step, day :: String, warn :: Int }
 
@@ -111,23 +105,19 @@ data Kind = Study | Recall | Writing | Rehearsal | Practice
 
 derive instance Eq Kind
 
+kindCode :: Kind -> String
+kindCode = case _ of
+  Study -> "study"
+  Recall -> "recall"
+  Writing -> "writing"
+  Rehearsal -> "rehearsal"
+  Practice -> "practice"
+
 instance EncodeJson Kind where
-  encodeJson = encodeJson <<< case _ of
-    Study -> "study"
-    Recall -> "recall"
-    Writing -> "writing"
-    Rehearsal -> "rehearsal"
-    Practice -> "practice"
+  encodeJson = encodeNamed kindCode
 
 instance DecodeJson Kind where
-  decodeJson :: Json -> Either JsonDecodeError Kind
-  decodeJson json = decodeJson json >>= case _ of
-    "study" -> Right Study
-    "recall" -> Right Recall
-    "writing" -> Right Writing
-    "rehearsal" -> Right Rehearsal
-    "practice" -> Right Practice
-    _ -> Left (UnexpectedValue json)
+  decodeJson = decodeNamed [ Study, Recall, Writing, Rehearsal, Practice ] kindCode
 
 type Item =
   { kind :: Kind
@@ -157,17 +147,16 @@ data Origin = Bank | Paper
 
 derive instance Eq Origin
 
+originCode :: Origin -> String
+originCode = case _ of
+  Bank -> "bank"
+  Paper -> "paper"
+
 instance EncodeJson Origin where
-  encodeJson = encodeJson <<< case _ of
-    Bank -> "bank"
-    Paper -> "paper"
+  encodeJson = encodeNamed originCode
 
 instance DecodeJson Origin where
-  decodeJson :: Json -> Either JsonDecodeError Origin
-  decodeJson json = decodeJson json >>= case _ of
-    "bank" -> Right Bank
-    "paper" -> Right Paper
-    _ -> Left (UnexpectedValue json)
+  decodeJson = decodeNamed [ Bank, Paper ] originCode
 
 type Drill = { day :: String, track :: String, topic :: String, done :: Int, right :: Int, origin :: Origin }
 
@@ -421,7 +410,7 @@ agendaWith { spent, taken } day plan topics =
           slots = max 1 (forStudy / 25)
           each = max 15 (min 60 (forStudy / slots) / 5 * 5)
           sizes = chunks slots
-          pick wanted = choose weak each wanted (taken <> recalls) plan topics
+          pick asked = choose weak each asked (taken <> recalls) plan topics
           short = slots - sum (map (Array.length <<< _.goals) (pick sizes))
           found = if short <= 0 then pick sizes else pick (fromMaybe sizes (Array.modifyAt 0 (\size -> min 4 (size + short)) sizes))
         in

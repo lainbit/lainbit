@@ -2,21 +2,24 @@ module Lainbit.Types where
 
 import Prelude
 
-import Data.Argonaut.Decode (class DecodeJson, JsonDecodeError(..), decodeJson)
-import Data.Either (Either(..))
+import Data.Argonaut.Decode (class DecodeJson)
 import Data.Maybe (Maybe)
+import Data.Generic.Rep (class Generic)
+import Data.Show.Generic (genericShow)
+import Lainbit.Named (decodeNamed)
 import Lainbit.Properties (Properties)
 import Lainbit.Words.Study (words)
 
 data Course = Computing | Enem
 
 derive instance Eq Course
+derive instance Generic Course _
+
+instance Show Course where
+  show = genericShow
 
 instance DecodeJson Course where
-  decodeJson json = decodeJson json >>= case _ of
-    "Computing" -> Right Computing
-    "Enem" -> Right Enem
-    _ -> Left (UnexpectedValue json)
+  decodeJson = decodeNamed [ Computing, Enem ] show
 
 courseName :: Course -> String
 courseName = case _ of
@@ -26,14 +29,13 @@ courseName = case _ of
 data Status = Locked | Available | Learning | Learned
 
 derive instance Eq Status
+derive instance Generic Status _
+
+instance Show Status where
+  show = genericShow
 
 instance DecodeJson Status where
-  decodeJson json = decodeJson json >>= case _ of
-    "Locked" -> Right Locked
-    "Available" -> Right Available
-    "Learning" -> Right Learning
-    "Learned" -> Right Learned
-    _ -> Left (UnexpectedValue json)
+  decodeJson = decodeNamed [ Locked, Available, Learning, Learned ] show
 
 statusLabel :: Status -> String
 statusLabel = case _ of
