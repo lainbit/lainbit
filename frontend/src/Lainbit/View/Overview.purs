@@ -3,15 +3,16 @@ module Lainbit.View.Overview (mkOverview) where
 import Prelude
 
 import Data.Array as Array
-import Data.Foldable (maximum, sum)
+import Data.Foldable (foldl, maximum, sum)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String.CodeUnits as String
+import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
-import Lainbit.Exam (Plan, finishing, hitsOf, isDone, isMarked, nextExam, percentOf, scoreOf)
+import Lainbit.Exam (Origin(..), Plan, finishing, hitsOf, isDone, isMarked, nextExam, percentOf, scoreOf)
 import Lainbit.Exam.Days (Day, fromIso, parts, spoken, toIso, weekdayOf)
 import Lainbit.Exam.Questions (Answers, loadAnswers, scores)
 import Lainbit.Look as Look
@@ -365,7 +366,12 @@ forecast counts = R.div
   dayName offset = if offset == 0 then words.overview.today else words.overview.inDays offset
 
 weakTopics :: Seen -> Array Weak
-weakTopics { answers } = Array.take 3 (Array.filter (\s -> s.total >= 2 && s.right < s.total) (map (\s -> { slug: s.slug, right: s.right, total: s.total }) (scores answers)))
+weakTopics { exam, answers } = Array.take 3 (Array.sortBy weaker (Array.filter (\s -> s.total >= 2 && s.right < s.total) merged))
+  where
+  paper = Array.filter (\d -> d.origin == Paper) exam.drills
+  merged = map (\(Tuple slug s) -> { slug, right: s.right, total: s.total }) (Object.toUnfoldable (foldl addPaper (Object.fromFoldable (map (\s -> Tuple s.slug { right: s.right, total: s.total }) (scores answers))) paper))
+  addPaper found d = if d.topic == "" then found else Object.alter (\old -> Just (maybe { right: d.right, total: d.done } (\o -> { right: o.right + d.right, total: o.total + d.done }) old)) d.topic found
+  weaker a b = compare (a.right * b.total) (b.right * a.total) <> compare b.total a.total
 
 titleOf :: Seen -> String -> String
 titleOf seen slug = maybe slug _.title (Array.find (\t -> t.slug == slug) seen.topics)
@@ -392,8 +398,9 @@ questionsView seen weak = if total == 0 && Array.null facts then empty else show
           }
       ]
   done = Array.fromFoldable seen.answers
-  total = Array.length done
-  right = Array.length (Array.filter _.right done)
+  paper = Array.filter (\d -> d.origin == Paper) seen.exam.drills
+  total = Array.length done + sum (map _.done paper)
+  right = Array.length (Array.filter _.right done) + sum (map _.right paper)
   marked = Array.filter isMarked seen.exam.essays
   latestMock = Array.last (Array.sortWith _.day (Array.filter (\m -> hitsOf m > 0) seen.exam.mocks))
   mockScore mock = maybe (show (percentOf mock) <> "%") show (scoreOf mock)
