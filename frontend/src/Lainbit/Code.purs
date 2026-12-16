@@ -1,7 +1,5 @@
 module Lainbit.Code
-  ( Snippet
-  , fromText
-  , toText
+  ( module Lainbit.Code.Snippet
   , Props
   , mkCodeEditor
   ) where
@@ -13,12 +11,11 @@ import Data.Int as Int
 import Data.Foldable (for_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Nullable (Nullable, null)
-import Data.String (Pattern(..), stripPrefix, stripSuffix, trim)
-import Data.String.CodeUnits (drop, indexOf, take)
 import Effect (Effect)
 import Effect.Timer (clearTimeout, setTimeout)
 import Lainbit.Dom (copyText)
 import Lainbit.Code.Editor (Handle, languages, mount)
+import Lainbit.Code.Snippet (Snippet, fromText, toText)
 import Lainbit.Code.Output (Outcome, Status(..), isBusy, output, plainText, status)
 import Lainbit.Code.Run as Run
 import Lainbit.View.Icon as Icon
@@ -31,23 +28,6 @@ import React.Basic.Events (handler, handler_)
 import React.Basic.Hooks (Component, component, readRef, readRefMaybe, useEffect, useRef, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 import Web.DOM (Node)
-
-type Snippet = { language :: String, code :: String }
-
-fromText :: String -> Maybe Snippet
-fromText text = do
-  body <- stripPrefix (Pattern "```") text >>= stripSuffix (Pattern "```")
-  newline <- indexOf (Pattern "\n") body
-  let code = drop (newline + 1) body
-  pure
-    { language: trim (take newline body)
-    , code: case stripSuffix (Pattern "\n") code of
-        Just withoutBreak -> withoutBreak
-        Nothing -> code
-    }
-
-toText :: Snippet -> String
-toText snippet = "```" <> snippet.language <> "\n" <> snippet.code <> "\n```"
 
 type Props =
   { snippet :: Snippet
@@ -189,7 +169,7 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
     dot = R.span { className: "code-dot" }
     state = case props.outcome of
       Nothing -> empty
-      Just outcome | stale -> badge "is-edited" dot words.code.edited
+      Just _ | stale -> badge "is-edited" dot words.code.edited
       Just outcome -> case status outcome of
         Waiting -> badge "is-waiting" dot words.code.waiting
         Preparing -> badge "is-working" spinner case outcome.progress of

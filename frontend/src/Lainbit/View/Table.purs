@@ -16,7 +16,7 @@ import Lainbit.Table (Cell, Table)
 import Lainbit.Table as Table
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
-import React.Basic (JSX, empty)
+import React.Basic (empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (preventDefault, stopPropagation)
 import React.Basic.Events (handler, handler_)

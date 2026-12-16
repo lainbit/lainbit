@@ -12,7 +12,7 @@ import Control.Alt ((<|>))
 import Control.Alternative (guard)
 import Data.Maybe (Maybe(..))
 import Data.String (Pattern(..), contains, stripPrefix, stripSuffix, trim)
-import Data.String.CodeUnits (drop, indexOf', length, slice, take)
+import Data.String.CodeUnits (drop, indexOf', slice, take)
 import Lainbit.Words.Syntax (words)
 
 type Spot = { start :: Int, end :: Int, inner :: String, isBlock :: Boolean }
