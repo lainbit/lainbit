@@ -7,19 +7,18 @@ module Lainbit.Stage
   , deal
   , petalsFrom
   , shower
+  , follow
   ) where
 
 import Prelude
 
 import Control.Alt ((<|>))
 import Control.Parallel (parTraverse_, parallel, sequential)
-import Control.Promise (fromAff, toAffE)
 import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
 import Data.Foldable (for_, traverse_)
 import Data.Int (toNumber)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
-import Data.Nullable (toMaybe)
 import Data.Number (cos, pi, sin, sqrt)
 import Data.String (Pattern(..), split)
 import Data.String.CodeUnits (length, slice)
@@ -34,9 +33,14 @@ import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Effect.Timer (setTimeout)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, find, get, make, page, run, set, thing)
-import Lainbit.Dom.Element (box, digits, every, first, focusQuietly, isStill, media, nearest, pixels, root, same, style, styled, toggled, unstyle, viewport)
-import Lainbit.Dom.Event (target)
+import Lainbit.Dom.Animation (Animation, animate, frame)
+import Lainbit.Dom.Animation as Animation
+import Lainbit.Dom.Element (appendTo, body, box, create, digits, elementAt, every, first, focusQuietly, isHidden, isStill, media, nearest, pixels, remove, root, same, style, styled, toggled, unstyle, viewport)
+import Lainbit.Dom.Event (Event, clickAt, fromNative, onWindowFirst, point, target)
+import Lainbit.Dom.Image (decoded, sourceOf)
+import Lainbit.Dom.Transition (Transition)
+import Lainbit.Dom.Transition as Transition
+import Lainbit.Global (random)
 import React.Basic.DOM (flushSync)
 import Unsafe.Reference (unsafeRefEq)
 import Web.DOM (Element)
@@ -47,21 +51,34 @@ import Web.Event.EventTarget (EventListener, addEventListener, eventListener, re
 import Web.HTML (window)
 import Web.HTML.HTMLDocument as HTMLDocument
 import Web.HTML.HTMLElement as HTMLElement
+import Web.HTML.Location as Location
 import Web.HTML.Window (document)
+import Web.HTML.Window as Window
 
 data Throw = Back | Away
 
 kinds :: Array String
 kinds = [ "is-repainting", "is-travelling", "is-diving", "is-forward", "is-backward", "is-folding", "is-dealing", "is-back", "is-away" ]
 
-running :: Ref (Maybe Thing)
+touched :: Ref (Maybe Element)
+touched = unsafePerformEffect (Ref.new Nothing)
+
+follow :: Effect (Effect Unit)
+follow = do
+  pressed <- onWindowFirst "pointerdown" keep
+  typed <- onWindowFirst "keydown" keep
+  pure (pressed *> typed)
+  where
+  keep event = target event >>= flip Ref.write touched
+
+running :: Ref (Maybe Transition)
 running = unsafePerformEffect (Ref.new Nothing)
 
 shown :: Ref String
 shown = unsafePerformEffect (currentHash >>= Ref.new)
 
 currentHash :: Effect String
-currentHash = get "location" page >>= get "hash"
+currentHash = window >>= Window.location >>= Location.hash
 
 wholePage :: Effect ParentNode
 wholePage = HTMLDocument.toParentNode <$> (window >>= document)
@@ -69,52 +86,43 @@ wholePage = HTMLDocument.toParentNode <$> (window >>= document)
 flushed :: Effect Unit -> Aff Unit
 flushed = liftEffect <<< flushSync
 
-transitions :: Effect Boolean
-transitions = do
-  current <- get "document" page
-  starts :: Maybe Thing <- find "startViewTransition" current
-  pure (isJust starts)
-
 passing :: EventListener
-passing = unsafePerformEffect (eventListener (passClick <<< thing))
+passing = unsafePerformEffect (eventListener (passClick <<< fromNative))
 
-passClick :: Thing -> Effect Unit
+passClick :: Event -> Effect Unit
 passClick event = do
   playing <- Ref.read running
   everything <- root
   clicked <- target event
-  x :: Number <- get "clientX" event
-  y :: Number <- get "clientY" event
+  spot <- point event
   for_ playing \transition -> when (same everything clicked) do
-    run "skipTransition" [] transition
+    Transition.skip transition
     launchAff_ do
-      void (toAffE (get "finished" transition) :: Aff Thing)
+      Transition.finished transition
       liftEffect do
-        below <- toMaybe <$> (get "document" page >>= call "elementFromPoint" [ thing x, thing y ])
+        below <- elementAt spot
         for_ below \element -> do
           when (isJust (HTMLElement.fromElement element)) (focusQuietly element)
-          press <- make "MouseEvent" [ thing "click", thing { bubbles: true, cancelable: true, clientX: x, clientY: y } ]
-          run "dispatchEvent" [ press ] (thing element)
+          clickAt element
 
 play :: Array String -> Aff Unit -> Effect Unit -> Effect Unit
 play chosen update clean = do
-  canPlay <- transitions
-  current <- get "document" page
-  isHidden <- get "hidden" current
+  canPlay <- Transition.isSupported
+  away <- isHidden
   isCalm <- isStill
-  if not canPlay || isHidden || isCalm then do
-    Ref.read running >>= traverse_ (run "skipTransition" [])
+  if not canPlay || away || isCalm then do
+    Ref.read running >>= traverse_ Transition.skip
     clean
     launchAff_ update
   else do
     wear chosen
-    transition <- call "startViewTransition" [ thing (fromAff update) ] current
+    transition <- Transition.start update
     Ref.write (Just transition) running
     everything <- root
     addEventListener (EventType "click") passing false (Element.toEventTarget everything)
-    launchAff_ (void (attempt (toAffE (get "ready" transition) :: Aff Thing)))
+    launchAff_ (void (attempt (Transition.ready transition)))
     launchAff_ do
-      void (attempt (toAffE (get "finished" transition) :: Aff Thing))
+      void (attempt (Transition.finished transition))
       liftEffect do
         clean
         latest <- Ref.read running
@@ -138,7 +146,7 @@ open = do
     void (setTimeout 2600 (toggled "is-opening" false everything))
 
 eventTarget :: Effect (Maybe Element)
-eventTarget = find "event" page >>= maybe (pure Nothing) target
+eventTarget = Ref.read touched
 
 repaint :: Effect Unit -> Effect Unit
 repaint update = do
@@ -189,21 +197,13 @@ scenesOf :: Element -> Effect (Array String)
 scenesOf cover = do
   painted <- styled "background-image" cover
   images <- every ":scope > img" (Element.toParentNode cover)
-  drawings <- for images \image -> do
-    current <- get "currentSrc" (thing image)
-    if current == "" then get "src" (thing image) else pure current
+  drawings <- traverse sourceOf images
   pure (map address (maybe [] (Array.catMaybes <<< NonEmpty.toArray) (match painting painted)) <> drawings)
   where
   address found = slice 5 (length found - 2) found
 
 painting :: Regex
 painting = unsafeRegex "url\\(\"([^\"]+)\"\\)" global
-
-decoded :: String -> Aff Unit
-decoded source = void $ attempt do
-  image <- liftEffect (make "Image" [])
-  liftEffect (set "src" source image)
-  toAffE (call "decode" [] image) :: Aff Thing
 
 coverReady :: Int -> Aff Unit
 coverReady tries = when (tries > 0) do
@@ -233,7 +233,7 @@ travel update = do
     clean = Ref.read named >>= traverse_ unnaming
   cover <- coverNow
   opened <- maybe (pure Nothing) (const (pictureTo to)) cover
-  canPlay <- transitions
+  canPlay <- Transition.isSupported
   isCalm <- isStill
   when (canPlay && not isCalm) (name (opened <|> cover))
   let direction = if placeOf to >= placeOf from then "is-forward" else "is-backward"
@@ -282,24 +282,23 @@ deal throw update = play [ "is-dealing", way ] (flushed update) (pure unit)
     Away -> "is-away"
 
 luck :: Effect Number
-luck = get "Math" page >>= call "random" []
+luck = random
 
 scatter :: { x :: Number, y :: Number } -> Int -> Number -> Effect Unit
 scatter from count spread = do
   isCalm <- isStill
   unless isCalm do
-    current <- get "document" page
-    layer <- call "createElement" [ thing "div" ] current
-    set "className" "scattered" layer
-    get "body" current >>= run "append" [ layer ]
+    layer <- create "div"
+    Element.setClassName "scattered" layer
+    body >>= traverse_ \top -> appendTo top layer
     flights <- for (Array.range 0 (count - 1)) (fly from count spread layer)
     launchAff_ do
-      parTraverse_ (\flight -> void (attempt (toAffE (get "finished" flight) :: Aff Thing))) flights
-      liftEffect (run "remove" [] layer)
+      parTraverse_ (void <<< attempt <<< Animation.finished) flights
+      liftEffect (remove layer)
 
-fly :: { x :: Number, y :: Number } -> Int -> Number -> Thing -> Int -> Effect Thing
+fly :: { x :: Number, y :: Number } -> Int -> Number -> Element -> Int -> Effect Animation
 fly { x, y } count spread layer index = do
-  petal <- get "document" page >>= call "createElement" [ thing "span" ]
+  petal <- create "span"
   angle <- luck <#> \chance -> -pi * (0.1 + (0.8 * (toNumber index + chance)) / toNumber count)
   reach <- luck <#> \chance -> spread * (0.55 + chance * 0.6)
   turn <- luck <#> \chance -> (chance - 0.5) * 540.0
@@ -313,23 +312,21 @@ fly { x, y } count spread layer index = do
   style "top" (pixels y) petal
   style "width" (pixels size) petal
   style "height" (pixels (size * 0.66)) petal
-  run "append" [ thing petal ] layer
+  appendTo layer petal
   duration <- luck <#> \chance -> 900.0 + chance * 500.0
-  call "animate"
-    [ thing
-        [ thing { transform: "translate(-50%, -50%) scale(0.2)", opacity: 1, easing: "cubic-bezier(0.1, 0.8, 0.3, 1)" }
-        , thing { transform: moved across up <> turned (turn * 0.5), opacity: 1, offset: 0.4, easing: "cubic-bezier(0.4, 0, 0.8, 0.6)" }
-        , thing { transform: moved (across * 1.35 - 14.0) (up + spread * 1.3) <> turned turn <> " scaleX(0.5)", opacity: 0 }
-        ]
-    , thing { duration, fill: "both" }
+  animate
+    [ (frame "translate(-50%, -50%) scale(0.2)" 1.0) { easing = "cubic-bezier(0.1, 0.8, 0.3, 1)" }
+    , (frame (moved across up <> turned (turn * 0.5)) 1.0) { offset = Just 0.4, easing = "cubic-bezier(0.4, 0, 0.8, 0.6)" }
+    , frame (moved (across * 1.35 - 14.0) (up + spread * 1.3) <> turned turn <> " scaleX(0.5)") 0.0
     ]
-    (thing petal)
+    { duration, easing: "linear", fill: "both" }
+    petal
 
 petalsFrom :: Effect Unit
 petalsFrom = do
   clicked <- eventTarget
-  body <- get "document" page >>= get "body"
-  for_ clicked \element -> unless (same element (Just body)) do
+  top <- body
+  for_ clicked \element -> unless (same element top) do
     place <- box element
     scatter (middle place) 9 46.0
 

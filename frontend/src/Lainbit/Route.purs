@@ -15,19 +15,17 @@ module Lainbit.Route
 
 import Prelude
 
-import Data.Either (either)
 import Data.Foldable (for_)
 import Data.Int as Int
 import Data.JSDate as JSDate
 import Data.Maybe (Maybe(..))
 import Data.String (Pattern(..), joinWith, length, split)
 import Effect (Effect)
-import Effect.Exception (try)
-import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (call, find, get, hear, page, run, thing)
+import Lainbit.Dom.Element (nearest)
+import Lainbit.Dom.Event (isShifted, onWindow, onWindowFirst, prevent, stop, target)
+import Lainbit.Global (decodeComponent, encodeComponent)
 import Lainbit.Language (isBrazilian)
 import Web.DOM.Element as Element
-import Web.DOM.ParentNode (QuerySelector(..))
 import Web.HTML (window)
 import Web.HTML.Location as Location
 import Web.HTML.Window as Window
@@ -55,10 +53,10 @@ data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Sittin
 derive instance Eq Corner
 
 encodeSegment :: String -> String
-encodeSegment text = unsafePerformEffect (call "encodeURIComponent" [ thing text ] page)
+encodeSegment = encodeComponent
 
 decodeSegment :: String -> String
-decodeSegment text = unsafePerformEffect (either (const text) identity <$> try (call "decodeURIComponent" [ thing text ] page))
+decodeSegment = decodeComponent
 
 currentHash :: Effect String
 currentHash = window >>= Window.location >>= Location.hash
@@ -67,17 +65,17 @@ setHash :: String -> Effect Unit
 setHash hash = window >>= Window.location >>= Location.setHash hash
 
 onHashChange :: Effect Unit -> Effect (Effect Unit)
-onHashChange effect = hear "hashchange" false page (const effect)
+onHashChange effect = onWindow "hashchange" (const effect)
 
 onShiftClick :: (String -> Effect Unit) -> Effect (Effect Unit)
-onShiftClick open = hear "click" true page \event -> do
-  isShift <- get "shiftKey" event
-  target <- find "target" event
-  when isShift $ for_ (target >>= Element.fromEventTarget) \element -> do
-    link <- Element.closest (QuerySelector "a[href^=\"#/pagina/\"]") element
+onShiftClick open = onWindowFirst "click" \event -> do
+  shifted <- isShifted event
+  clicked <- target event
+  when shifted $ for_ clicked \element -> do
+    link <- nearest "a[href^=\"#/pagina/\"]" element
     for_ link \found -> do
-      run "preventDefault" [] event
-      run "stopPropagation" [] event
+      prevent event
+      stop event
       address <- Element.getAttribute "href" found
       for_ address open
 

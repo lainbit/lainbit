@@ -12,8 +12,9 @@ import Effect.Timer (setTimeout)
 import Effect.Exception (message, try)
 import Foreign.Object as Object
 import Lainbit.Api as Api
+import Lainbit.Global (copyText)
 import Lainbit.Preferences as Preferences
-import Lainbit.Dom (copyText, hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle)
+import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle)
 import Lainbit.Copy.Bring (bring)
 import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
@@ -251,6 +252,7 @@ mkApp = do
     useEffectOnce (onShortcut "k" search)
     useEffectOnce (Drawer.onToggleKey "," toggleCustomize)
     useEffectOnce (Route.onShiftOpen (setSide <<< Just))
+    useEffectOnce Stage.follow
 
     useEffect route do
       refreshStats

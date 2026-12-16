@@ -22,20 +22,22 @@ import Prelude hiding (apply)
 
 import Data.Array as Array
 import Data.Int as Int
+import Data.Foldable (traverse_)
 import Data.FoldableWithIndex (forWithIndex_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.Nullable (toMaybe)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Dom.Element (appendTo, byId, create, datum, head, root, setDatum, setText)
 import Lainbit.Focus (Focus)
 import Lainbit.Focus as Focus
-import Lainbit.Browser (Thing, call, find, get, page, run, set, thing)
-import Lainbit.Storage as Storage
 import Lainbit.Language (isBrazilian)
 import Lainbit.Language as Language
 import Lainbit.Stage as Stage
+import Lainbit.Storage as Storage
+import Web.DOM (Element)
+import Web.DOM.Element as Element
 import Lainbit.Words.Settings (words)
 
 type Settings = Object String
@@ -52,25 +54,23 @@ type Setting = { key :: String, label :: String, preview :: Preview, standard ::
 
 paint :: Settings -> Effect Unit
 paint settings = do
-  document <- get "document" page
-  shown <- get "documentElement" document >>= get "dataset"
-  forWithIndex_ (Object.delete cssKey settings) \key chosen -> set key chosen shown
-  found <- toMaybe <$> call "getElementById" [ thing "custom-css" ] document
-  sheet <- maybe (newSheet document) pure found
-  set "textContent" (css settings) sheet
+  everything <- root
+  forWithIndex_ (Object.delete cssKey settings) \key chosen -> setDatum key chosen everything
+  sheet <- byId "custom-css" >>= maybe newSheet pure
+  setText (css settings) sheet
 
-newSheet :: Thing -> Effect Thing
-newSheet document = do
-  sheet <- call "createElement" [ thing "style" ] document
-  set "id" "custom-css" sheet
-  get "head" document >>= run "append" [ sheet ]
+newSheet :: Effect Element
+newSheet = do
+  sheet <- create "style"
+  Element.setId "custom-css" sheet
+  head >>= traverse_ \top -> appendTo top sheet
   pure sheet
 
 changesColors :: Settings -> Effect Boolean
 changesColors settings = do
-  shown <- get "document" page >>= get "documentElement" >>= get "dataset"
-  theme <- find "theme" shown
-  accent <- find "accent" shown
+  everything <- root
+  theme <- datum "theme" everything
+  accent <- datum "accent" everything
   pure (isJust theme && (theme /= Object.lookup "theme" settings || accent /= Object.lookup "accent" settings))
 
 apply :: Settings -> Effect Unit
