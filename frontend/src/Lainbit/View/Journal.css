@@ -312,7 +312,6 @@
   width: 40px;
   overflow: hidden;
   border-radius: 9px;
-  background: var(--paper);
   color: var(--ink);
   text-align: center;
   box-shadow: 0 6px 12px -8px rgb(0 0 0 / 0.8);
@@ -329,6 +328,8 @@
   }
 
   & strong {
+    width: 100%;
+    background: var(--paper);
     padding: 6px 0 7px;
     font: 800 18px/1 var(--display);
   }
