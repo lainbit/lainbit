@@ -110,45 +110,59 @@ type Words =
       }
   , overview ::
       { level :: Int -> Int -> String
-      , reviews :: String
-      , due :: String
-      , learning :: String
-      , learned :: String
+      , streak :: Int -> String
+      , startTopic :: String -> String
+      , todo :: String
+      , cardsTitle :: String
+      , cardsWaiting :: Int -> String
+      , planTitle :: String
+      , planDone :: Int -> Int -> String
+      , nextTitle :: String
+      , practiceTitle :: String -> String
+      , practiceLine :: Int -> Int -> String
+      , allDone :: String
+      , toward :: String
+      , daysLeft :: Int -> String
+      , untilExam :: String -> String -> String
+      , examToday :: String -> String
+      , examTomorrow :: String -> String
+      , paceDone :: String
+      , paceBy :: String -> String
+      , paceShort :: Int -> String
+      , paceLong :: String
+      , noDate :: String
+      , noPlan :: String
+      , setDate :: String
+      , makePlan :: String
+      , syllabus :: Int -> Int -> String
+      , week :: String
+      , weekDays :: Int -> String
+      , versus :: Int -> String
+      , dayLetters :: Array String
+      , activity :: Int -> String
+      , memory :: String
+      , retention :: String
+      , noRetention :: String
+      , tally :: Int -> Int -> String
+      , unseen :: String
+      , young :: String
+      , mature :: String
+      , forecast :: String
+      , today :: String
+      , inDays :: Int -> String
+      , cardsOn :: String -> Int -> String
+      , questions :: String
+      , hitRate :: Int -> String
+      , lastMock :: String
+      , essays :: String
+      , focusOn :: String
+      , hits :: Int -> Int -> String
       , days :: String
       , studied :: Int -> String
       , weekdays :: Array String
       , months :: Array String
       , less :: String
       , more :: String
-      , streak :: Int -> String
-      , activity :: Int -> String
-      , week :: String
-      , weekDays :: String
-      , weekActs :: String
-      , ofSeven :: Int -> String
-      , versus :: Int -> String
-      , memory :: String
-      , memoryLead :: String
-      , retention :: String
-      , retentionNote :: String
-      , noRetention :: String
-      , unseen :: String
-      , young :: String
-      , mature :: String
-      , lapses :: Int -> String
-      , forecast :: String
-      , today :: String
-      , inDays :: Int -> String
-      , cardsOn :: String -> Int -> String
-      , exam :: String
-      , answered :: String
-      , hitRate :: String
-      , lastMock :: String
-      , essays :: String
-      , focusOn :: String
-      , focusLead :: String
-      , hits :: Int -> Int -> String
-      , noQuestions :: String
       }
   }
 
@@ -276,59 +290,70 @@ pt =
       }
   , overview:
       { level: \level left -> "Nível " <> show level <> ". Faltam " <> show left <> " XP para o próximo."
-      , reviews: "Revisões feitas"
-      , due: "Cartões para hoje"
-      , learning: "Assuntos estudando"
-      , learned: "Assuntos aprendidos"
+      , streak: case _ of
+          0 -> "Comece hoje"
+          1 -> "1 dia seguido"
+          days -> show days <> " dias seguidos"
+      , startTopic: \title -> "Estudar " <> title
+      , todo: "Para hoje"
+      , cardsTitle: "Revisar cartões"
+      , cardsWaiting: \amount -> counted amount "cartão esperando" "cartões esperando"
+      , planTitle: "Plano do vestibular"
+      , planDone: \done total -> show done <> " de " <> show total <> " feitas"
+      , nextTitle: "Próximo assunto"
+      , practiceTitle: \title -> "Treinar " <> title
+      , practiceLine: \right total -> "Você acertou " <> show right <> " de " <> show total
+      , allDone: "Nada pendente por hoje. Bom descanso."
+      , toward: "Rumo à prova"
+      , daysLeft: \amount -> if amount == 1 then "dia" else "dias"
+      , untilExam: \name date -> "até o " <> name <> ", em " <> date
+      , examToday: \name -> "O " <> name <> " é hoje. Boa prova."
+      , examTomorrow: \name -> "O " <> name <> " é amanhã."
+      , paceDone: "Você já passou por todos os assuntos. Agora é revisar e treinar."
+      , paceBy: \date -> "Nesse ritmo, você vê todos os assuntos até " <> date <> "."
+      , paceShort: \left -> counted left "assunto ficaria" "assuntos ficariam" <> " de fora até a prova. Um pouco mais de tempo por dia resolve."
+      , paceLong: "Com esse tempo por dia, o conteúdo passa de dois anos."
+      , noDate: "Coloque a data da prova para ver quantos dias faltam."
+      , noPlan: "Monte seu plano para ver quanto falta até a prova."
+      , setDate: "Colocar a data"
+      , makePlan: "Montar o plano"
+      , syllabus: \done total -> show done <> " de " <> show total <> " assuntos aprendidos"
+      , week: "Esta semana"
+      , weekDays: \days -> show days <> " de 7 dias"
+      , versus: case _ of
+          0 -> "igual à semana passada"
+          n | n > 0 -> show n <> " a mais que a semana passada"
+          n -> show (negate n) <> " a menos que a semana passada"
+      , dayLetters: [ "S", "T", "Q", "Q", "S", "S", "D" ]
+      , activity: case _ of
+          0 -> "sem atividade"
+          1 -> "1 atividade"
+          n -> show n <> " atividades"
+      , memory: "Sua memória"
+      , retention: "de chance de lembrar hoje"
+      , noRetention: "Revise alguns cartões para ver quanto você lembra."
+      , tally: \reviews lapses -> counted reviews "revisão feita" "revisões feitas" <> ", " <> counted lapses "esquecimento" "esquecimentos"
+      , unseen: "Novos"
+      , young: "Fixando"
+      , mature: "Firmes"
+      , forecast: "Próximas 2 semanas"
+      , today: "hoje"
+      , inDays: case _ of
+          1 -> "amanhã"
+          n -> "em " <> show n <> " dias"
+      , cardsOn: \when amount -> when <> ": " <> counted amount "cartão" "cartões"
+      , questions: "Questões"
+      , hitRate: \total -> "de acerto em " <> counted total "questão" "questões"
+      , lastMock: "Último simulado"
+      , essays: "Média na redação"
+      , focusOn: "Onde você mais erra"
+      , hits: \right total -> show right <> " de " <> show total
       , days: "Seus dias de estudo"
       , studied: \days -> (if days == 1 then "1 dia estudado" else show days <> " dias estudados") <> " nos últimos 6 meses"
       , weekdays: [ "", "seg", "", "qua", "", "sex", "" ]
       , months: [ "jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez" ]
       , less: "Menos"
       , more: "Mais"
-      , streak: case _ of
-          0 -> "Comece hoje"
-          1 -> "1 dia seguido"
-          days -> show days <> " dias seguidos"
-      , activity: case _ of
-          0 -> "sem atividade"
-          1 -> "1 atividade"
-          n -> show n <> " atividades"
-      , week: "Esta semana"
-      , weekDays: "Dias estudados"
-      , weekActs: "Atividades"
-      , ofSeven: \days -> show days <> " de 7"
-      , versus: case _ of
-          0 -> "igual à semana passada"
-          n | n > 0 -> show n <> " a mais que a semana passada"
-          n -> show (negate n) <> " a menos que a semana passada"
-      , memory: "Sua memória"
-      , memoryLead: "O que os seus cartões dizem sobre o que você guardou."
-      , retention: "de chance de lembrar hoje"
-      , retentionNote: "Média estimada entre os cartões que você já revisou."
-      , noRetention: "Revise alguns cartões para ver quanto você lembra."
-      , unseen: "Novos"
-      , young: "Fixando"
-      , mature: "Firmes"
-      , lapses: case _ of
-          0 -> "Nenhum esquecimento até agora"
-          1 -> "1 esquecimento até agora"
-          n -> show n <> " esquecimentos até agora"
-      , forecast: "Revisões das próximas 2 semanas"
-      , today: "hoje"
-      , inDays: case _ of
-          1 -> "amanhã"
-          n -> "em " <> show n <> " dias"
-      , cardsOn: \when amount -> when <> ": " <> counted amount "cartão" "cartões"
-      , exam: "Vestibular"
-      , answered: "Questões feitas"
-      , hitRate: "Taxa de acerto"
-      , lastMock: "Último simulado"
-      , essays: "Média na redação"
-      , focusOn: "Onde focar"
-      , focusLead: "Os assuntos em que você mais erra nas questões."
-      , hits: \right total -> show right <> " de " <> show total
-      , noQuestions: "Faça algumas questões para descobrir onde focar."
       }
   }
   where
@@ -452,55 +477,67 @@ en =
       }
   , overview:
       { level: \level left -> "Level " <> show level <> ". " <> show left <> " XP to the next one."
-      , reviews: "Reviews done"
-      , due: "Cards due today"
-      , learning: "Topics in progress"
-      , learned: "Topics learned"
+      , streak: case _ of
+          0 -> "Start today"
+          days -> show days <> "-day streak"
+      , startTopic: \title -> "Study " <> title
+      , todo: "For today"
+      , cardsTitle: "Review cards"
+      , cardsWaiting: \amount -> count amount "card waiting" "cards waiting"
+      , planTitle: "Exam plan"
+      , planDone: \done total -> show done <> " of " <> show total <> " done"
+      , nextTitle: "Next topic"
+      , practiceTitle: \title -> "Practice " <> title
+      , practiceLine: \right total -> "You got " <> show right <> " of " <> show total <> " right"
+      , allDone: "Nothing left for today. Rest well."
+      , toward: "Toward the exam"
+      , daysLeft: \amount -> if amount == 1 then "day" else "days"
+      , untilExam: \name date -> "until " <> name <> ", on " <> date
+      , examToday: \name -> name <> " is today. Good luck."
+      , examTomorrow: \name -> name <> " is tomorrow."
+      , paceDone: "You have been through every topic. Now review and practice."
+      , paceBy: \date -> "At this pace, you cover every topic by " <> date <> "."
+      , paceShort: \left -> count left "topic" "topics" <> " would be left out by exam day. A little more time per day fixes it."
+      , paceLong: "With this much time per day, the syllabus takes over two years."
+      , noDate: "Add the exam date to see how many days are left."
+      , noPlan: "Build your plan to see how far the exam is."
+      , setDate: "Add the date"
+      , makePlan: "Build the plan"
+      , syllabus: \done total -> show done <> " of " <> show total <> " topics learned"
+      , week: "This week"
+      , weekDays: \days -> show days <> " of 7 days"
+      , versus: case _ of
+          0 -> "same as last week"
+          n | n > 0 -> show n <> " more than last week"
+          n -> show (negate n) <> " fewer than last week"
+      , dayLetters: [ "M", "T", "W", "T", "F", "S", "S" ]
+      , activity: case _ of
+          0 -> "no activity"
+          n -> count n "activity" "activities"
+      , memory: "Your memory"
+      , retention: "chance of recalling today"
+      , noRetention: "Review a few cards to see how much you remember."
+      , tally: \reviews lapses -> count reviews "review" "reviews" <> " done, " <> count lapses "lapse" "lapses"
+      , unseen: "New"
+      , young: "Settling"
+      , mature: "Solid"
+      , forecast: "Next 2 weeks"
+      , today: "today"
+      , inDays: case _ of
+          1 -> "tomorrow"
+          n -> "in " <> show n <> " days"
+      , cardsOn: \when amount -> when <> ": " <> count amount "card" "cards"
+      , questions: "Questions"
+      , hitRate: \total -> "right across " <> count total "question" "questions"
+      , lastMock: "Latest mock"
+      , essays: "Essay average"
+      , focusOn: "Where you miss most"
+      , hits: \right total -> show right <> " of " <> show total
       , days: "Your study days"
       , studied: \days -> count days "day" "days" <> " studied in the last 6 months"
       , weekdays: [ "", "Mon", "", "Wed", "", "Fri", "" ]
       , months: [ "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec" ]
       , less: "Less"
       , more: "More"
-      , streak: case _ of
-          0 -> "Start today"
-          days -> show days <> "-day streak"
-      , activity: case _ of
-          0 -> "no activity"
-          n -> count n "activity" "activities"
-      , week: "This week"
-      , weekDays: "Days studied"
-      , weekActs: "Activities"
-      , ofSeven: \days -> show days <> " of 7"
-      , versus: case _ of
-          0 -> "same as last week"
-          n | n > 0 -> show n <> " more than last week"
-          n -> show (negate n) <> " fewer than last week"
-      , memory: "Your memory"
-      , memoryLead: "What your cards say about what you've kept."
-      , retention: "chance of recalling today"
-      , retentionNote: "Estimated average across the cards you've reviewed."
-      , noRetention: "Review a few cards to see how much you remember."
-      , unseen: "New"
-      , young: "Settling"
-      , mature: "Solid"
-      , lapses: case _ of
-          0 -> "No lapses so far"
-          n -> count n "lapse" "lapses" <> " so far"
-      , forecast: "Reviews over the next 2 weeks"
-      , today: "today"
-      , inDays: case _ of
-          1 -> "tomorrow"
-          n -> "in " <> show n <> " days"
-      , cardsOn: \when amount -> when <> ": " <> count amount "card" "cards"
-      , exam: "Entrance exams"
-      , answered: "Questions done"
-      , hitRate: "Hit rate"
-      , lastMock: "Latest mock"
-      , essays: "Essay average"
-      , focusOn: "Where to focus"
-      , focusLead: "The topics you miss most in questions."
-      , hits: \right total -> show right <> " of " <> show total
-      , noQuestions: "Answer a few questions to find where to focus."
       }
   }
