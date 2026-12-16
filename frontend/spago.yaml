@@ -5,20 +5,26 @@ package:
     - aff-promise
     - argonaut-codecs
     - argonaut-core
+    - arraybuffer
+    - arraybuffer-types
     - arrays
     - control
     - effect
     - either
     - exceptions
+    - fetch
     - foldable-traversable
+    - foreign
     - foreign-object
     - functions
     - integers
     - js-date
+    - js-intl
     - js-timers
     - js-uri
     - maybe
     - media-types
+    - now
     - nullable
     - numbers
     - ordered-collections
@@ -32,17 +38,20 @@ package:
     - refs
     - strings
     - tuples
+    - uint
     - unsafe-coerce
     - unsafe-reference
     - web-clipboard
     - web-cssom
     - web-dom
+    - web-encoding
     - web-events
     - web-file
     - web-html
     - web-pointerevents
     - web-storage
     - web-uievents
+    - web-workers
   bundle:
     module: Main
     outfile: public/app.js

@@ -6,7 +6,9 @@
     "assets": "rm -rf public/katex && mkdir -p public/katex && cp -r node_modules/katex/dist/katex.min.css node_modules/katex/dist/fonts public/katex/ && rm -rf public/fonts && mkdir -p public/fonts && cp -r node_modules/@fontsource-variable/* public/fonts/",
     "styles": "esbuild src/Main.css --bundle --minify --target=chrome100,firefox100,safari15 '--external:*.webp' '--external:*.svg' --outfile=public/style.css",
     "workers": "for name in JavaScript Python Sql Lua Haskell Rust; do spago bundle --module Lainbit.Code.Worker.$name --outfile public/workers/$(echo $name | tr A-Z a-z).js || exit 1; done",
-    "build": "npm run assets && npm run styles && spago bundle && npm run workers",
+    "fmt": "oxfmt $(find src -name '*.ts')",
+    "ffi": "npm run fmt && tsrs -p tsconfig.json && esbuild $(find src -name '*.ts' ! -name '*.d.ts') --outdir=src --outbase=src --format=esm --log-level=warning",
+    "build": "npm run assets && npm run styles && npm run ffi && spago bundle && npm run workers",
     "site": "npm run build && rm -rf site && cp -r public site && sed 's|<title>|<meta name=\"storage\" content=\"device\" />&|' public/index.html > site/index.html && sed -e 's|lang=\"pt-BR\"|lang=\"en\"|' -e 's|manifest.json|manifest.en.json|' -e 's|name=\"description\" content=\"[^\"]*\"|name=\"description\" content=\"A free study notebook for computer science: block notes, a path of whole courses, and spaced review.\"|' site/index.html > site/index.en.html"
   },
   "dependencies": {
@@ -38,7 +40,9 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
+    "oxfmt": "0.83.0",
     "purescript": "0.15.17",
-    "spago": "^1.0.6"
+    "spago": "^1.0.6",
+    "tsrs": "7.1.0-rc.5"
   }
 }

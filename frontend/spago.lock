@@ -9,20 +9,26 @@
             "aff-promise",
             "argonaut-codecs",
             "argonaut-core",
+            "arraybuffer",
+            "arraybuffer-types",
             "arrays",
             "control",
             "effect",
             "either",
             "exceptions",
+            "fetch",
             "foldable-traversable",
+            "foreign",
             "foreign-object",
             "functions",
             "integers",
             "js-date",
+            "js-intl",
             "js-timers",
             "js-uri",
             "maybe",
             "media-types",
+            "now",
             "nullable",
             "numbers",
             "ordered-collections",
@@ -36,17 +42,20 @@
             "refs",
             "strings",
             "tuples",
+            "uint",
             "unsafe-coerce",
             "unsafe-reference",
             "web-clipboard",
             "web-cssom",
             "web-dom",
+            "web-encoding",
             "web-events",
             "web-file",
             "web-html",
             "web-pointerevents",
             "web-storage",
-            "web-uievents"
+            "web-uievents",
+            "web-workers"
           ]
         },
         "test": {
@@ -810,6 +819,31 @@
         "tailrec"
       ]
     },
+    "arraybuffer": {
+      "type": "registry",
+      "version": "13.2.0",
+      "integrity": "sha256-WPYcYUR+RCUx+Mnccz1Irg1ryvA7pE6OqpkBlqpCqk0=",
+      "dependencies": [
+        "arraybuffer-types",
+        "arrays",
+        "effect",
+        "float32",
+        "functions",
+        "gen",
+        "maybe",
+        "nullable",
+        "prelude",
+        "tailrec",
+        "uint",
+        "unfoldable"
+      ]
+    },
+    "arraybuffer-types": {
+      "type": "registry",
+      "version": "3.0.2",
+      "integrity": "sha256-p05cJnSkyeoB7VHzMyc2Eb1RwUaB7Nl0sQSqEGNEUD8=",
+      "dependencies": []
+    },
     "arrays": {
       "type": "registry",
       "version": "7.3.1",
@@ -881,6 +915,15 @@
       "dependencies": [
         "newtype",
         "prelude"
+      ]
+    },
+    "convertable-options": {
+      "type": "registry",
+      "version": "1.0.0",
+      "integrity": "sha256-X7jNa4e7T8f1VoOQUMnm/6GS6t9XZvWNsaey1c5ul/M=",
+      "dependencies": [
+        "prelude",
+        "record"
       ]
     },
     "datetime": {
@@ -971,6 +1014,42 @@
       "integrity": "sha256-E5X/LtEgT5kZGlD8Tm4Q2Y1d2GHECI4zQy+KXyfCy90=",
       "dependencies": [
         "unsafe-coerce"
+      ]
+    },
+    "fetch": {
+      "type": "registry",
+      "version": "4.1.0",
+      "integrity": "sha256-AY3VFeK1Y0Mc6Gsr0DCXlbAn4MnhCXFW48EJW8XMdDI=",
+      "dependencies": [
+        "aff",
+        "arraybuffer-types",
+        "bifunctors",
+        "effect",
+        "either",
+        "foreign",
+        "http-methods",
+        "js-fetch",
+        "js-promise",
+        "js-promise-aff",
+        "maybe",
+        "newtype",
+        "ordered-collections",
+        "prelude",
+        "record",
+        "strings",
+        "typelevel-prelude",
+        "web-file",
+        "web-streams"
+      ]
+    },
+    "float32": {
+      "type": "registry",
+      "version": "2.0.0",
+      "integrity": "sha256-lO8pshPBj5ExM+/ZjZ8nXVltb37XGJdRP8vakl0LBTE=",
+      "dependencies": [
+        "gen",
+        "maybe",
+        "prelude"
       ]
     },
     "foldable-traversable": {
@@ -1072,6 +1151,16 @@
         "unfoldable"
       ]
     },
+    "http-methods": {
+      "type": "registry",
+      "version": "6.1.0",
+      "integrity": "sha256-WbjEmCv6rysY/aKwlrcspyzShi5bIQy+AFpDzPMnSP4=",
+      "dependencies": [
+        "either",
+        "prelude",
+        "strings"
+      ]
+    },
     "identity": {
       "type": "registry",
       "version": "6.0.1",
@@ -1126,6 +1215,54 @@
         "prelude"
       ]
     },
+    "js-fetch": {
+      "type": "registry",
+      "version": "0.2.1",
+      "integrity": "sha256-jsMrMh8kIUW5bHbHl7hy8ev/iMru1MzfDa+hoAxo14Q=",
+      "dependencies": [
+        "arraybuffer-types",
+        "arrays",
+        "effect",
+        "foldable-traversable",
+        "foreign",
+        "foreign-object",
+        "functions",
+        "http-methods",
+        "js-promise",
+        "maybe",
+        "newtype",
+        "prelude",
+        "record",
+        "tuples",
+        "typelevel-prelude",
+        "unfoldable",
+        "web-file",
+        "web-streams"
+      ]
+    },
+    "js-intl": {
+      "type": "registry",
+      "version": "1.3.0",
+      "integrity": "sha256-YogZXfHbBhDxk+ShrqaKnb8WiuasZq86hN5XcodL5NA=",
+      "dependencies": [
+        "arrays",
+        "convertable-options",
+        "datetime",
+        "effect",
+        "foreign",
+        "functions",
+        "js-date",
+        "maybe",
+        "nullable",
+        "ordered-collections",
+        "partial",
+        "prelude",
+        "safe-coerce",
+        "tuples",
+        "unfoldable",
+        "unsafe-coerce"
+      ]
+    },
     "js-promise": {
       "type": "registry",
       "version": "1.0.0",
@@ -1138,6 +1275,23 @@
         "maybe",
         "newtype",
         "prelude"
+      ]
+    },
+    "js-promise-aff": {
+      "type": "registry",
+      "version": "1.0.0",
+      "integrity": "sha256-gEKAdNnTWjXS+tTp/AhYl/ezloKfuoQFcBKrdOx2USo=",
+      "dependencies": [
+        "aff",
+        "control",
+        "effect",
+        "either",
+        "exceptions",
+        "foreign",
+        "js-promise",
+        "maybe",
+        "prelude",
+        "transformers"
       ]
     },
     "js-timers": {
@@ -1535,6 +1689,18 @@
         "type-equality"
       ]
     },
+    "uint": {
+      "type": "registry",
+      "version": "7.0.0",
+      "integrity": "sha256-MCTYyDPFLoNLweSY1oEjKKo0xhqCGrAbiBQNdva1B3w=",
+      "dependencies": [
+        "enums",
+        "gen",
+        "maybe",
+        "numbers",
+        "prelude"
+      ]
+    },
     "unfoldable": {
       "type": "registry",
       "version": "6.0.1",
@@ -1605,6 +1771,17 @@
         "prelude",
         "unsafe-coerce",
         "web-events"
+      ]
+    },
+    "web-encoding": {
+      "type": "registry",
+      "version": "3.0.1",
+      "integrity": "sha256-ES9+JXZKgJh9Z/Hp7AzVM3VEdWewK3/rhRK9neChO4c=",
+      "dependencies": [
+        "arraybuffer-types",
+        "effect",
+        "newtype",
+        "prelude"
       ]
     },
     "web-events": {
@@ -1696,6 +1873,21 @@
         "web-events"
       ]
     },
+    "web-streams": {
+      "type": "registry",
+      "version": "4.0.0",
+      "integrity": "sha256-iKQbHh/3wNOWyGTZmWJZ1Yuri9J/wQIJKXcxrELaHVo=",
+      "dependencies": [
+        "arraybuffer-types",
+        "effect",
+        "exceptions",
+        "js-promise",
+        "maybe",
+        "nullable",
+        "prelude",
+        "tuples"
+      ]
+    },
     "web-uievents": {
       "type": "registry",
       "version": "5.0.0",
@@ -1709,6 +1901,21 @@
         "unsafe-coerce",
         "web-events",
         "web-html"
+      ]
+    },
+    "web-workers": {
+      "type": "registry",
+      "version": "2.0.1",
+      "integrity": "sha256-6OB8nwx7DW2M1Teik7OtmZcx2iYXKJmmNdAO0/SfWeE=",
+      "dependencies": [
+        "effect",
+        "foreign",
+        "functions",
+        "maybe",
+        "newtype",
+        "prelude",
+        "unsafe-coerce",
+        "web-events"
       ]
     }
   }
