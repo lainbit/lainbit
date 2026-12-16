@@ -16,6 +16,7 @@ package:
     - integers
     - js-date
     - js-timers
+    - js-uri
     - maybe
     - media-types
     - nullable
@@ -24,6 +25,7 @@ package:
     - parallel
     - partial
     - prelude
+    - random
     - react-basic
     - react-basic-dom
     - react-basic-hooks
@@ -32,11 +34,15 @@ package:
     - tuples
     - unsafe-coerce
     - unsafe-reference
+    - web-clipboard
+    - web-cssom
     - web-dom
     - web-events
     - web-file
     - web-html
+    - web-pointerevents
     - web-storage
+    - web-uievents
   bundle:
     module: Main
     outfile: public/app.js

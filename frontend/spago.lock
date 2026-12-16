@@ -20,6 +20,7 @@
             "integers",
             "js-date",
             "js-timers",
+            "js-uri",
             "maybe",
             "media-types",
             "nullable",
@@ -28,6 +29,7 @@
             "parallel",
             "partial",
             "prelude",
+            "random",
             "react-basic",
             "react-basic-dom",
             "react-basic-hooks",
@@ -36,11 +38,15 @@
             "tuples",
             "unsafe-coerce",
             "unsafe-reference",
+            "web-clipboard",
+            "web-cssom",
             "web-dom",
             "web-events",
             "web-file",
             "web-html",
-            "web-storage"
+            "web-pointerevents",
+            "web-storage",
+            "web-uievents"
           ]
         },
         "test": {
@@ -1120,12 +1126,36 @@
         "prelude"
       ]
     },
+    "js-promise": {
+      "type": "registry",
+      "version": "1.0.0",
+      "integrity": "sha256-u+6+ofIwT5XhT2fbMu4dShwkyWGfPRt9642Cnzw/Wvk=",
+      "dependencies": [
+        "effect",
+        "exceptions",
+        "foldable-traversable",
+        "functions",
+        "maybe",
+        "newtype",
+        "prelude"
+      ]
+    },
     "js-timers": {
       "type": "registry",
       "version": "6.1.0",
       "integrity": "sha256-mYEL4zjFOzrDeVCnR9Hg3pcZaBZilB6zPGaZ4fzRmzg=",
       "dependencies": [
         "effect",
+        "prelude"
+      ]
+    },
+    "js-uri": {
+      "type": "registry",
+      "version": "3.1.0",
+      "integrity": "sha256-7waHOctAfqhhw540FNJ7C/YsDMQW9TmA+SpHhduH6Uw=",
+      "dependencies": [
+        "functions",
+        "maybe",
         "prelude"
       ]
     },
@@ -1304,6 +1334,16 @@
         "newtype",
         "prelude",
         "tuples"
+      ]
+    },
+    "random": {
+      "type": "registry",
+      "version": "6.0.1",
+      "integrity": "sha256-ouP2PmeKqGlRwoy7KTDK4zb+dMZ+F4CyqtwCbzU4zpE=",
+      "dependencies": [
+        "effect",
+        "integers",
+        "prelude"
       ]
     },
     "react-basic": {
@@ -1521,6 +1561,37 @@
         "prelude"
       ]
     },
+    "web-clipboard": {
+      "type": "registry",
+      "version": "6.0.1",
+      "integrity": "sha256-FqPfz5Z0gwL2Co8UoDEc54oNlR+EJx/UHbHZH0w4eGw=",
+      "dependencies": [
+        "effect",
+        "functions",
+        "js-promise",
+        "maybe",
+        "nullable",
+        "prelude",
+        "unsafe-coerce",
+        "web-events",
+        "web-html"
+      ]
+    },
+    "web-cssom": {
+      "type": "registry",
+      "version": "2.0.1",
+      "integrity": "sha256-Xs3S1JEIaKdRgXO1F85UlNyhJhaMj6Mt+B4EFzCEuys=",
+      "dependencies": [
+        "effect",
+        "maybe",
+        "nullable",
+        "prelude",
+        "unsafe-coerce",
+        "web-dom",
+        "web-html",
+        "web-uievents"
+      ]
+    },
     "web-dom": {
       "type": "registry",
       "version": "6.0.0",
@@ -1597,6 +1668,21 @@
         "web-storage"
       ]
     },
+    "web-pointerevents": {
+      "type": "registry",
+      "version": "2.0.1",
+      "integrity": "sha256-qlVldrIHa3/VOixQSLZC6hVbSz9U3WYsmOgFv1PgsGU=",
+      "dependencies": [
+        "effect",
+        "maybe",
+        "prelude",
+        "unsafe-coerce",
+        "web-dom",
+        "web-events",
+        "web-html",
+        "web-uievents"
+      ]
+    },
     "web-storage": {
       "type": "registry",
       "version": "5.0.0",
@@ -1608,6 +1694,21 @@
         "prelude",
         "unsafe-coerce",
         "web-events"
+      ]
+    },
+    "web-uievents": {
+      "type": "registry",
+      "version": "5.0.0",
+      "integrity": "sha256-yh9uVLIGu8wE1+jwLehtfsRfR1eyiShhIMMhBPqKybE=",
+      "dependencies": [
+        "effect",
+        "enums",
+        "maybe",
+        "nullable",
+        "prelude",
+        "unsafe-coerce",
+        "web-events",
+        "web-html"
       ]
     }
   }
