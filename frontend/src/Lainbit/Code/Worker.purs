@@ -17,6 +17,12 @@ module Lainbit.Code.Worker
   , report
   , counted
   , stored
+  , Store
+  , openStore
+  , isKept
+  , objectUrl
+  , textUrl
+  , revokeUrl
   ) where
 
 import Prelude
@@ -30,13 +36,14 @@ import Effect.Aff (Aff)
 import Effect.Class (liftEffect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (EffectFn1, mkEffectFn1, mkEffectFn2, runEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
 import Control.Promise (Promise, toAffE)
-import Control.Monad.Error.Class (throwError)
-import Data.Nullable (Nullable, toMaybe)
-import Effect.Exception (error)
-import Lainbit.Browser (Thing, construct, call, get, make, page, run, set, the, thing)
+import Data.ArrayBuffer.Types (ArrayBuffer)
+import Foreign (Foreign, unsafeFromForeign)
+import Lainbit.Global as Global
+import Web.Worker.DedicatedWorkerGlobalScope as Scope
+import Web.Worker.GlobalScope as WorkerScope
+import Web.Worker.MessageEvent as MessageEvent
 
 type Item =
   { kind :: String
@@ -64,11 +71,10 @@ blank = { kind: "out", text: "", line: 0, columns: [], rows: [], total: 0, count
 state :: Ref State
 state = unsafePerformEffect (Ref.new { cell: 0, items: [], size: 0, flushedAt: 0.0 })
 
-post :: forall r. Record r -> Effect Unit
-post message = run "postMessage" [ thing message ] page
+foreign import post :: forall r. Record r -> Effect Unit
 
 now :: Effect Number
-now = get "Date" page >>= call "now" []
+now = Global.now
 
 flush :: Effect Unit
 flush = do
@@ -103,7 +109,7 @@ finish = do
   pure (Array.any (\item -> item.kind == "error") current.items)
 
 listen :: (Message -> Effect Unit) -> Effect Unit
-listen handle = set "onmessage" (mkEffectFn1 \event -> get "data" event >>= handle <<< the) page
+listen handle = Scope.onMessage \event -> handle (unsafeFromForeign (MessageEvent.data_ event))
 
 cells :: Array String -> (String -> Aff Unit) -> Aff Unit
 cells sources each = go 0
@@ -114,15 +120,33 @@ cells sources each = go 0
     failed <- liftEffect finish
     unless failed (go (index + 1))
 
-importModule :: String -> Aff Thing
-importModule url = do
-  importer <- liftEffect do
-    kind <- get "Function" page
-    construct kind [ thing "url", thing "return import(url)" ]
-  toAffE (runEffectFn1 (the importer :: EffectFn1 String (Promise Thing)) url)
+foreign import importImpl :: String -> Effect (Promise Foreign)
+
+foreign import data Store :: Type
+
+foreign import openStoreImpl :: String -> Effect (Promise Store)
+
+foreign import isKeptImpl :: Store -> String -> Effect (Promise Boolean)
+
+foreign import storedImpl :: Store -> String -> (Number -> Effect Unit) -> Effect (Promise ArrayBuffer)
+
+foreign import objectUrl :: String -> ArrayBuffer -> Effect String
+
+foreign import textUrl :: String -> String -> Effect String
+
+foreign import revokeUrl :: String -> Effect Unit
+
+importModule :: String -> Aff Foreign
+importModule = toAffE <<< importImpl
+
+openStore :: String -> Aff Store
+openStore = toAffE <<< openStoreImpl
+
+isKept :: Store -> String -> Aff Boolean
+isKept store = toAffE <<< isKeptImpl store
 
 loadScript :: String -> Effect Unit
-loadScript url = run "importScripts" [ thing url ] page
+loadScript url = WorkerScope.importScripts [ url ]
 
 type Download = { done :: Ref Number, total :: Number, started :: Number, said :: Ref Number }
 
@@ -138,30 +162,10 @@ report download force = do
       left = if done > 0.0 && elapsed > 0.8 then (download.total - done) / (done / elapsed) else -1.0
     post { "type": "progress", done, total: download.total, left, stage: "download" }
 
-counted :: Download -> Thing -> Effect Thing
-counted download body = do
-  counter <- make "TransformStream"
-    [ thing
-        { transform: mkEffectFn2 \chunk controller -> do
-            size <- get "byteLength" chunk
-            Ref.modify_ (_ + size) download.done
-            report download false
-            run "enqueue" [ chunk ] controller
-        }
-    ]
-  call "pipeThrough" [ counter ] body
+counted :: Download -> Number -> Effect Unit
+counted download size = do
+  Ref.modify_ (_ + size) download.done
+  report download false
 
-stored :: Thing -> Download -> String -> Aff Thing
-stored store download url = do
-  kept <- toAffE (call "match" [ thing url ] store)
-  case toMaybe (the kept :: Nullable Thing) of
-    Just response -> toAffE (call "arrayBuffer" [] response)
-    Nothing -> do
-      response <- toAffE (call "fetch" [ thing url ] page)
-      ok <- liftEffect (get "ok" response)
-      unless ok (throwError (error url))
-      bytes <- toAffE do
-        body <- get "body" response >>= counted download
-        make "Response" [ body ] >>= call "arrayBuffer" []
-      _ <- toAffE (make "Response" [ bytes ] >>= \copy -> call "put" [ thing url, copy ] store :: Effect (Promise Thing))
-      pure bytes
+stored :: Store -> Download -> String -> Aff ArrayBuffer
+stored store download url = toAffE (storedImpl store url (counted download))

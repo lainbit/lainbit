@@ -3,14 +3,13 @@ module Lainbit.Code.Worker.Rust (main) where
 import Prelude
 
 import Control.Parallel (parTraverse)
-import Control.Promise (toAffE)
+import Control.Promise (Promise, toAffE)
 import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
 import Data.Either (Either(..))
 import Data.Foldable (for_, sum)
 import Data.Int as Int
-import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
-import Data.Nullable (Nullable, toMaybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), joinWith, split, trim)
 import Data.String as String
 import Data.String.CodeUnits (charAt, singleton)
@@ -20,14 +19,14 @@ import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
 import Effect.Aff (Aff, attempt, launchAff_)
 import Effect.Class (liftEffect)
-import Effect.Exception (error, try)
+import Effect.Exception (error)
 import Control.Monad.Error.Class (throwError)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, construct, get, make, page, the, thing)
-import Lainbit.Code.Worker (Download, begin, blank, emit, finish, importModule, listen, now, post, report, stored)
+import Data.ArrayBuffer.Types (ArrayBuffer)
+import Lainbit.Dom.Bytes (Bytes)
+import Lainbit.Code.Worker (Download, Store, begin, blank, emit, finish, isKept, listen, now, openStore, post, report, stored)
 
 base :: String
 base = "https://raw.githubusercontent.com/LyonSyonII/rubri/00de75bcec3d8cf5156aef2382c738cbfe069986/example/public/wasm-rustc/"
@@ -91,27 +90,28 @@ arguments =
   , "-Awarnings"
   ]
 
-type Engine = { shim :: Thing, miri :: Thing, libraries :: Array Thing }
+foreign import data Engine :: Type
+
+foreign import gunzipImpl :: ArrayBuffer -> Effect (Promise Bytes)
+
+foreign import engineImpl :: String -> Bytes -> Array Bytes -> Effect (Promise Engine)
+
+foreign import executeImpl :: Engine -> Array String -> Array String -> String -> Effect (Promise Result)
+
+type Result = { out :: String, err :: String, code :: Int }
 
 engine :: Ref (Maybe Engine)
 engine = unsafePerformEffect (Ref.new Nothing)
 
-unzipped :: Thing -> Download -> String -> Aff Thing
-unzipped store download url = do
-  bytes <- stored store download url
-  plain <- toAffE do
-    body <- make "Response" [ bytes ] >>= get "body"
-    stream <- make "DecompressionStream" [ thing "gzip" ]
-    piped <- call "pipeThrough" [ stream ] body
-    make "Response" [ piped ] >>= call "arrayBuffer" []
-  liftEffect (make "Uint8Array" [ plain ])
+unzipped :: Store -> Download -> String -> Aff Bytes
+unzipped store download url = stored store download url >>= toAffE <<< gunzipImpl
 
 load :: Aff Engine
 load = liftEffect (Ref.read engine) >>= case _ of
   Just ready -> pure ready
   Nothing -> do
-    store <- toAffE (get "caches" page >>= call "open" [ thing "lainbit-rust-1" ])
-    missing <- parTraverse (\piece -> toAffE (call "match" [ thing piece.url ] store) <#> \kept -> if isNothing (toMaybe (the kept :: Nullable Thing)) then piece.size else 0.0) pieces
+    store <- openStore "lainbit-rust-1"
+    missing <- parTraverse (\piece -> isKept store piece.url <#> \kept -> if kept then 0.0 else piece.size) pieces
     download <- liftEffect do
       done <- Ref.new 0.0
       said <- Ref.new 0.0
@@ -120,90 +120,17 @@ load = liftEffect (Ref.read engine) >>= case _ of
     liftEffect do
       post { "type": "loading" }
       when (download.total > 0.0) (report download true)
-    shim <- importModule shimUrl
     found <- parTraverse (unzipped store download <<< _.url) pieces
     liftEffect (post { "type": "progress", done: download.total, total: download.total, left: 0.0, stage: "prepare" })
     case Array.uncons found of
       Nothing -> throwError (error "empty")
       Just { head, tail } -> do
-        assembly <- liftEffect (get "WebAssembly" page)
-        miri <- toAffE (call "compile" [ head ] assembly)
-        let ready = { shim, miri, libraries: tail }
+        ready <- toAffE (engineImpl shimUrl head tail)
         liftEffect (Ref.write (Just ready) engine)
         pure ready
 
-classOf :: Thing -> String -> Effect Thing
-classOf shim name = get name shim
-
-file :: Thing -> Thing -> Effect Thing
-file shim bytes = classOf shim "File" >>= \kind -> construct kind [ bytes ]
-
-directory :: Thing -> Array (Array Thing) -> Effect Thing
-directory shim entries = classOf shim "Directory" >>= \kind -> construct kind [ thing entries ]
-
-preopen :: Thing -> String -> Array (Array Thing) -> Effect Thing
-preopen shim name entries = do
-  contents <- make "Map" [ thing entries ]
-  kind <- classOf shim "PreopenDirectory"
-  construct kind [ thing name, contents ]
-
-type Result = { out :: String, err :: String, code :: Int }
-
 execute :: Engine -> String -> Aff Result
-execute ready source = do
-  outs <- liftEffect (Ref.new [])
-  errs <- liftEffect (Ref.new [])
-  decoder <- liftEffect (make "TextDecoder" [])
-  encoder <- liftEffect (make "TextEncoder" [])
-  let
-    shim = ready.shim
-    sink into = do
-      kind <- classOf shim "ConsoleStdout"
-      construct kind [ thing (mkEffectFn1 \bytes -> call "decode" [ bytes ] decoder >>= \text -> Ref.modify_ (flip Array.snoc text) into) ]
-  wasi <- liftEffect do
-    libs <- Array.zipWithA (\piece bytes -> file shim bytes <#> \made -> [ thing (piece.name <> ".rlib"), made ]) libraries ready.libraries
-    libFolder <- directory shim libs
-    target <- directory shim [ [ thing "lib", libFolder ] ]
-    rustlib <- directory shim [ [ thing "x86_64-unknown-linux-gnu", target ] ]
-    lib <- directory shim [ [ thing "rustlib", rustlib ] ]
-    sysroot <- preopen shim "/sysroot" [ [ thing "lib", lib ] ]
-    code <- call "encode" [ thing source ] encoder >>= file shim
-    root <- preopen shim "/" [ [ thing "main.rs", code ] ]
-    temporary <- preopen shim "/tmp" []
-    empty <- make "Uint8Array" [ thing 0 ] >>= file shim
-    input <- classOf shim "OpenFile" >>= \kind -> construct kind [ empty ]
-    out <- sink outs
-    err <- sink errs
-    kind <- classOf shim "WASI"
-    construct kind [ thing arguments, thing ([] :: Array String), thing [ input, out, err, temporary, sysroot, root ] ]
-  running <- liftEffect (Ref.new (Nothing :: Maybe Thing))
-  threads <- liftEffect (Ref.new 1)
-  imports <- liftEffect do
-    memory <- get "WebAssembly" page >>= get "Memory" >>= \kind -> construct kind [ thing { initial: 256, maximum: 4096, shared: false } ]
-    wasiImport <- get "wasiImport" wasi
-    pure
-      { env: { memory }
-      , wasi:
-          { "thread-spawn": mkEffectFn1 \start -> do
-              id <- Ref.modify (_ + 1) threads
-              current <- Ref.read running
-              for_ current \made -> do
-                exports <- get "exports" made
-                void (call "wasi_thread_start" [ thing (id - 1), start ] exports :: Effect Thing)
-              pure (id - 1)
-          }
-      , wasi_snapshot_preview1: (wasiImport :: Thing)
-      }
-  made <- toAffE (get "WebAssembly" page >>= call "instantiate" [ ready.miri, thing imports ])
-  liftEffect do
-    Ref.write (Just made) running
-    outcome <- try (call "start" [ made ] wasi)
-    code <- case outcome of
-      Right exit -> pure exit
-      Left problem -> fromMaybe 1 <<< toMaybe <$> (get "code" (thing problem) :: Effect (Nullable Int))
-    out <- joinWith "" <$> Ref.read outs
-    err <- joinWith "" <$> Ref.read errs
-    pure { out, err, code }
+execute ready source = toAffE (executeImpl ready (map _.name libraries) arguments source)
 
 cellMark :: String
 cellMark = "\x1e"

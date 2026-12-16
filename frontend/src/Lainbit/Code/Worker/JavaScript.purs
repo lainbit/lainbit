@@ -2,30 +2,58 @@ module Lainbit.Code.Worker.JavaScript (main) where
 
 import Prelude
 
+import Control.Monad.Except (runExcept)
+import Control.Promise (Promise, toAffE)
 import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
-import Data.Either (Either(..))
+import Data.Either (Either(..), hush)
 import Data.Foldable (for_)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe)
-import Data.Nullable (null)
+import Data.Nullable (Nullable, toMaybe)
 import Data.String (Pattern(..), contains, indexOf, joinWith, stripPrefix)
 import Data.String as String
 import Data.String.Regex (match, replace, test)
 import Data.String.Regex.Flags (noFlags)
 import Data.String.Regex.Unsafe (unsafeRegex)
-import Data.Traversable (traverse)
 import Effect (Effect)
 import Effect.Aff (Aff, Milliseconds(..), attempt, delay, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Exception (try)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (EffectFn2, mkEffectFn1, mkEffectFn3, runEffectFn2)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, find, get, hear, make, page, run, set, the, thing)
-import Lainbit.Code.Worker (importModule, blank, cells, emit, flush, listen, loadScript, post, rowLimit)
+import Foreign (Foreign, readInt, readString, tagOf, unsafeToForeign)
+import Lainbit.Code.Worker (blank, cells, emit, flush, listen, loadScript, post, revokeUrl, rowLimit, textUrl)
 import Unsafe.Reference (unsafeRefEq)
+
+foreign import asText :: Foreign -> String
+
+foreign import jsonText :: Foreign -> String
+
+foreign import functionName :: Foreign -> String
+
+foreign import listed :: Foreign -> Array Foreign
+
+foreign import pairs :: Foreign -> Array { key :: Foreign, value :: Foreign }
+
+foreign import sizeOf :: Foreign -> Int
+
+foreign import isoDate :: Foreign -> Nullable String
+
+foreign import constructorName :: Foreign -> Nullable String
+
+foreign import entries :: Foreign -> Array { key :: String, value :: Foreign }
+
+foreign import keys :: Foreign -> Array String
+
+foreign import memberImpl :: String -> Foreign -> Nullable Foreign
+
+foreign import hookConsole :: (String -> Array Foreign -> Effect Unit) -> (Foreign -> Effect Unit) -> Effect Unit
+
+foreign import onFailures :: (Foreign -> Effect Unit) -> Effect Unit
+
+foreign import sucraseImpl :: String -> Effect (Promise (String -> Effect String))
 
 sucrase :: String
 sucrase = "https://esm.sh/sucrase@3.35.1?bundle"
@@ -33,140 +61,88 @@ sucrase = "https://esm.sh/sucrase@3.35.1?bundle"
 address :: Ref String
 address = unsafePerformEffect (Ref.new "")
 
-tagOf :: Thing -> Effect String
-tagOf value = get "Object" page >>= get "prototype" >>= get "toString" >>= call "call" [ value ]
+member :: String -> Foreign -> Maybe Foreign
+member name = toMaybe <<< memberImpl name
 
-asText :: Thing -> Effect String
-asText value = get "String" page >>= call "call" [ thing null, value ]
+textOf :: String -> Foreign -> Maybe String
+textOf name value = member name value >>= hush <<< runExcept <<< readString
+
+numberOf :: String -> Foreign -> Maybe Int
+numberOf name value = member name value >>= hush <<< runExcept <<< readInt
 
 isFunction :: String -> Boolean
-isFunction = contains (Pattern "Function]")
+isFunction = contains (Pattern "Function")
 
 isPlain :: String -> Boolean
-isPlain tag = Array.elem tag [ "[object Null]", "[object Undefined]", "[object Number]", "[object Boolean]", "[object Symbol]", "[object String]", "[object BigInt]" ]
+isPlain tag = Array.elem tag [ "Null", "Undefined", "Number", "Boolean", "Symbol", "String", "BigInt" ]
 
 isObject :: String -> Boolean
 isObject tag = not (isPlain tag || isFunction tag)
 
-fresh :: Effect Thing
-fresh = make "Set" []
-
-shown :: Thing -> Int -> Thing -> Effect String
-shown value depth seen = do
-  tag <- tagOf value
-  case tag of
-    "[object String]" -> if depth > 0 then get "JSON" page >>= call "stringify" [ value ] else asText value
-    "[object BigInt]" -> (_ <> "n") <$> asText value
-    _
-      | isFunction tag -> do
-          name <- fromMaybe "" <$> find "name" value
-          pure ("[Function " <> (if name == "" then "anonymous" else name) <> "]")
-      | isPlain tag -> asText value
-      | otherwise -> do
-          known <- call "has" [ value ] seen
-          if known then pure "[Circular]"
-          else if depth > 4 then pure (if tag == "[object Array]" then "[Array]" else "[Object]")
-          else do
-            run "add" [ value ] seen
-            text <- describe tag
-            run "delete" [ value ] seen
-            pure text
+shown :: Foreign -> Int -> Array Foreign -> String
+shown value depth seen = case tag of
+  "String" -> if depth > 0 then jsonText value else asText value
+  "BigInt" -> asText value <> "n"
+  _
+    | isFunction tag -> "[Function " <> (if functionName value == "" then "anonymous" else functionName value) <> "]"
+    | isPlain tag -> asText value
+    | Array.any (unsafeRefEq value) seen -> "[Circular]"
+    | depth > 4 -> if tag == "Array" then "[Array]" else "[Object]"
+    | otherwise -> describe
   where
-  inner part = shown part (depth + 1) seen
+  tag = tagOf value
+  inner part = shown part (depth + 1) (Array.snoc seen value)
   wrap open parts close = if Array.null parts then open <> close else open <> " " <> joinWith ", " parts <> " " <> close
-  listed :: forall a. Effect a
-  listed = get "Array" page >>= call "from" [ value ]
-  describe = case _ of
-    "[object Array]" -> do
-      items <- listed
-      parts <- traverse inner items
-      pure (wrap "[" parts "]")
-    "[object Map]" -> do
-      pairs :: Array (Array Thing) <- listed
-      size :: Int <- get "size" value
-      parts <- traverse (\pair -> (\key part -> key <> " => " <> part) <$> inner (at 0 pair) <*> inner (at 1 pair)) pairs
-      pure (wrap ("Map(" <> show size <> ") {") parts "}")
-    "[object Set]" -> do
-      items <- listed
-      size :: Int <- get "size" value
-      parts <- traverse inner items
-      pure (wrap ("Set(" <> show size <> ") {") parts "}")
-    "[object Error]" -> do
-      name <- asText =<< get "name" value
-      message <- asText =<< get "message" value
-      pure (name <> ": " <> message)
-    "[object Date]" -> either (const "Invalid Date") identity <$> try (call "toISOString" [] value)
-    "[object RegExp]" -> asText value
-    _ -> do
-      maker <- find "constructor" value
-      plain <- get "Object" page
-      kind <- case maker of
-        Just found | not (unsafeRefEq found plain) -> (\name -> if name == "" then "" else name <> " ") <$> (fromMaybe "" <$> find "name" found)
-        _ -> pure ""
-      entries :: Array (Array Thing) <- get "Object" page >>= call "entries" [ value ]
-      parts <- traverse (\entry -> (\part -> quoted (the (at 0 entry)) <> ": " <> part) <$> inner (at 1 entry)) entries
-      pure (kind <> wrap "{" parts "}")
-  quoted name = if test identifier name then name else unsafePerformEffect (get "JSON" page >>= call "stringify" [ thing name ])
+  describe = case tag of
+    "Array" -> wrap "[" (map inner (listed value)) "]"
+    "Map" -> wrap ("Map(" <> show (sizeOf value) <> ") {") (map (\pair -> inner pair.key <> " => " <> inner pair.value) (pairs value)) "}"
+    "Set" -> wrap ("Set(" <> show (sizeOf value) <> ") {") (map inner (listed value)) "}"
+    "Error" -> fromMaybe "" (textOf "name" value) <> ": " <> fromMaybe "" (textOf "message" value)
+    "Date" -> fromMaybe "Invalid Date" (toMaybe (isoDate value))
+    "RegExp" -> asText value
+    _ ->
+      let
+        kind = case toMaybe (constructorName value) of
+          Just name | name /= "" -> name <> " "
+          _ -> ""
+      in
+        kind <> wrap "{" (map (\entry -> quoted entry.key <> ": " <> inner entry.value) (entries value)) "}"
+  quoted name = if test identifier name then name else jsonText (unsafeToForeign name)
   identifier = unsafeRegex "^[A-Za-z_$][\\w$]*$" noFlags
-  either onLeft onRight = case _ of
-    Left problem -> onLeft problem
-    Right found -> onRight found
 
-at :: Int -> Array Thing -> Thing
-at index items = fromMaybe (thing null) (Array.index items index)
+printLine :: String -> Array Foreign -> Effect Unit
+printLine kind parts = emit blank { kind = kind, text = joinWith " " (map (\part -> shown part 0 []) parts) <> "\n" }
 
-printLine :: String -> Array Thing -> Effect Unit
-printLine kind parts = do
-  texts <- traverse (\part -> fresh >>= shown part 0) parts
-  emit blank { kind = kind, text = joinWith " " texts <> "\n" }
+cellText :: Foreign -> String
+cellText value = case tagOf value of
+  "Undefined" -> ""
+  "String" -> asText value
+  _ -> shown value 1 []
 
-cellText :: Thing -> Effect String
-cellText value = do
-  tag <- tagOf value
-  case tag of
-    "[object Undefined]" -> pure ""
-    "[object String]" -> asText value
-    _ -> fresh >>= shown value 1
-
-table :: Thing -> Effect Unit
-table data_ = do
-  tag <- tagOf data_
-  if not (isObject tag) then printLine "out" [ data_ ]
-  else do
-    entries :: Array (Array Thing) <- get "Object" page >>= call "entries" [ data_ ]
-    kinds <- traverse (tagOf <<< at 1) entries
-    let objects = Array.zipWith (\entry kind -> { entry, isRow: isObject kind }) entries kinds
-    columns <- Array.foldM
-      ( \kept row ->
-          if row.isRow then do
-            names :: Array String <- get "Object" page >>= call "keys" [ at 1 row.entry ]
-            pure (kept <> Array.filter (\name -> not (Array.elem name kept)) (Array.nub names))
-          else pure kept
-      )
-      []
-      objects
-    let
+table :: Foreign -> Effect Unit
+table data_
+  | not (isObject (tagOf data_)) = printLine "out" [ data_ ]
+  | otherwise = emit blank { kind = "table", columns = heads, rows = map rowOf (Array.take rowLimit objects), total = Array.length objects }
+      where
+      objects = map (\entry -> { entry, isRow: isObject (tagOf entry.value) }) (entries data_)
+      columns = Array.foldl (\kept row -> if row.isRow then kept <> Array.filter (\name -> not (Array.elem name kept)) (Array.nub (keys row.entry.value)) else kept) [] objects
       plain = Array.any (not <<< _.isRow) objects
       heads = [ "(index)" ] <> columns <> (if plain then [ "Values" ] else [])
-    rows <- traverse
-      ( \row -> do
-          index <- asText (at 0 row.entry)
-          values <- traverse (\name -> if row.isRow then get name (at 1 row.entry) >>= cellText else pure "") columns
-          extra <- if plain then (if row.isRow then pure [ "" ] else Array.singleton <$> cellText (at 1 row.entry)) else pure []
-          pure ([ index ] <> values <> extra)
-      )
-      (Array.take rowLimit objects)
-    emit blank { kind = "table", columns = heads, rows = rows, total = Array.length entries }
+      rowOf row =
+        [ row.entry.key ]
+          <> map (\name -> if row.isRow then maybe "" cellText (member name row.entry.value) else "") columns
+          <> (if plain then [ if row.isRow then "" else cellText row.entry.value ] else [])
+      maybe fallback f = case _ of
+        Just found -> f found
+        Nothing -> fallback
 
-lineOf :: Thing -> Effect Int
+lineOf :: Foreign -> Effect Int
 lineOf error = do
   current <- Ref.read address
-  lineNumber <- find "lineNumber" error
-  fileName <- find "fileName" error
-  case lineNumber, fileName of
+  case numberOf "lineNumber" error, textOf "fileName" error of
     Just line, Just file | file == current -> pure line
     _, _ -> do
-      stack <- fromMaybe "" <$> find "stack" error
+      let stack = fromMaybe "" (textOf "stack" error)
       pure case indexOf (Pattern (current <> ":")) stack of
         Just start | current /= "" ->
           case match (unsafeRegex "^:(\\d+)" noFlags) (String.drop (start + String.length current) stack) of
@@ -174,42 +150,31 @@ lineOf error = do
             _ -> 0
         _ -> 0
 
-report :: Thing -> Effect Unit
+report :: Foreign -> Effect Unit
 report error = do
-  tag <- tagOf error
-  name <- if isObject tag then find "name" error else pure Nothing
-  text <- case name of
-    Just found | found /= "" -> do
-      message <- asText =<< get "message" error
-      pure (found <> ": " <> fromMaybe message (stripPrefix (Pattern "Failed to execute 'importScripts' on 'WorkerGlobalScope': ") message))
-    _ -> ("Uncaught " <> _) <$> (fresh >>= shown error 1)
+  let
+    name = if isObject (tagOf error) then member "name" error <#> asText else Nothing
+    message = maybe "" asText (member "message" error)
+    text = case name of
+      Just found | found /= "" -> found <> ": " <> fromMaybe message (stripPrefix (Pattern "Failed to execute 'importScripts' on 'WorkerGlobalScope': ") message)
+      _ -> "Uncaught " <> shown error 1 []
+    maybe fallback f = case _ of
+      Just found -> f found
+      Nothing -> fallback
   line <- lineOf error
   emit blank { kind = "error", text = text, line = line }
 
-failed :: Thing -> Effect Unit
-failed error = do
-  place <- find "loc" error
-  case place of
-    Just found -> do
-      line <- get "line" found
-      message <- asText =<< get "message" error
-      emit blank { kind = "error", text = "SyntaxError: " <> replace (unsafeRegex " \\(\\d+:\\d+\\)$" noFlags) "" message, line = line }
-    Nothing -> report error
-
-variadic :: (Array Thing -> Effect Unit) -> Thing
-variadic handle = unsafePerformEffect do
-  make "Proxy"
-    [ thing (mkEffectFn1 \(_ :: Thing) -> pure unit)
-    , thing { apply: mkEffectFn3 \(_ :: Thing) (_ :: Thing) parts -> handle parts }
-    ]
+failed :: Foreign -> Effect Unit
+failed error = case member "loc" error >>= numberOf "line" of
+  Just line -> do
+    let message = fromMaybe "" (member "message" error <#> asText)
+    emit blank { kind = "error", text = "SyntaxError: " <> replace (unsafeRegex " \\(\\d+:\\d+\\)$" noFlags) "" message, line = line }
+  Nothing -> report error
 
 strip :: Aff (Maybe (String -> Effect String))
 strip = do
   liftEffect (post { "type": "loading" })
-  result <- attempt do
-    loaded <- importModule sucrase
-    transform :: EffectFn2 String Thing Thing <- liftEffect (get "transform" loaded)
-    pure \source -> runEffectFn2 transform source (thing { transforms: [ "typescript" ], disableESTransforms: true }) >>= get "code"
+  result <- attempt (toAffE (sucraseImpl sucrase))
   case result of
     Right translate -> pure (Just translate)
     Left _ -> Nothing <$ liftEffect (post { "type": "broken" })
@@ -218,35 +183,21 @@ runCell :: (String -> Effect String) -> String -> Aff Unit
 runCell translate source = do
   outcome <- liftEffect $ try do
     code <- translate source
-    blob <- make "Blob" [ thing [ code ], thing { "type": "text/javascript" } ]
-    url <- get "URL" page >>= call "createObjectURL" [ blob ]
+    url <- textUrl "text/javascript" code
     Ref.write url address
     loadScript url
   liftEffect case outcome of
-    Left error -> failed (thing error)
+    Left error -> failed (unsafeToForeign error)
     Right _ -> pure unit
   delay (Milliseconds 0.0)
   liftEffect do
     url <- Ref.read address
-    unless (url == "") (get "URL" page >>= run "revokeObjectURL" [ thing url ])
+    unless (url == "") (revokeUrl url)
 
 main :: Effect Unit
 main = do
-  console <- get "console" page
-  for_ [ "log", "info", "debug" ] \name -> set name (variadic (printLine "out")) console
-  set "warn" (variadic (printLine "warn")) console
-  set "error" (variadic (printLine "err")) console
-  set "table" (variadic \parts -> table (at 0 parts)) console
-  _ <- hear "error" false page \event -> do
-    run "preventDefault" [] event
-    error <- find "error" event
-    message <- fromMaybe "" <$> find "message" event
-    report (fromMaybe (thing { name: "Error", message }) error)
-    flush
-  _ <- hear "unhandledrejection" false page \event -> do
-    run "preventDefault" [] event
-    get "reason" event >>= report
-    flush
+  hookConsole printLine table
+  onFailures \error -> report error *> flush
   listen \message -> launchAff_ do
     translate <-
       if message.typescript then strip

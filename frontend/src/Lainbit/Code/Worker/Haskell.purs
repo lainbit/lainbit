@@ -5,8 +5,7 @@ import Prelude
 import Data.Array as Array
 import Data.Either (Either(..))
 import Data.Foldable (for_, sum, traverse_)
-import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
-import Data.Nullable (Nullable, toMaybe, toNullable)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), joinWith, split, stripPrefix, trim)
 import Data.String as String
 import Data.String.CodeUnits (charAt)
@@ -16,18 +15,16 @@ import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
 import Effect.Aff (Aff, attempt, launchAff_)
 import Effect.Class (liftEffect)
-import Effect.Exception (error, try)
+import Effect.Exception (error)
 import Control.Monad.Error.Class (throwError)
 import Control.Parallel (parTraverse)
-import Control.Promise (toAffE)
 import Data.Traversable (for, traverse)
 import Data.Tuple (Tuple(..))
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, get, make, page, set, the, thing)
-import Lainbit.Code.Worker (Message, begin, blank, emit, finish, listen, loadScript, now, post, report, stored)
+import Lainbit.Dom.Bytes as Bytes
+import Lainbit.Code.Worker (Message, Store, begin, blank, emit, finish, isKept, listen, now, objectUrl, openStore, post, report, stored)
 
 base :: String
 base = "https://cdn.jsdelivr.net/gh/augustss/MicroHs@0.18.0.1/web-mhs/"
@@ -147,9 +144,7 @@ withMain found = case Array.find defines found of
   calls chunk = chunk.kind == Alone && map trim chunk.lines == [ "main" ]
 
 decode :: Array Int -> Effect String
-decode bytes = do
-  array <- make "Uint8Array" [ thing bytes ]
-  make "TextDecoder" [] >>= call "decode" [ array ]
+decode bytes = Bytes.fromNumbers bytes >>= Bytes.decode
 
 problemStart :: Regex
 problemStart = regex "^(no location: error: |\\*\\*\\* Exception: |\"[^\"]*\": line \\d+)"
@@ -243,11 +238,11 @@ type Screen = { echo :: Array Int, held :: Array Int, sent :: Array (Array Int),
 screen :: Ref Screen
 screen = unsafePerformEffect (Ref.new { echo: [], held: [], sent: [], booted: false, boot: "", idle: false })
 
-storeOf :: Aff Thing
-storeOf = toAffE (get "caches" page >>= call "open" [ thing "lainbit-haskell-1" ])
+storeOf :: Aff Store
+storeOf = openStore "lainbit-haskell-1"
 
-missingIn :: Thing -> Aff Number
-missingIn store = sum <$> parTraverse (\piece -> toAffE (call "match" [ thing piece.url ] store) <#> \kept -> if isNothing (toMaybe (the kept :: Nullable Thing)) then piece.size else 0.0) pieces
+missingIn :: Store -> Aff Number
+missingIn store = sum <$> parTraverse (\piece -> isKept store piece.url <#> \kept -> if kept then 0.0 else piece.size) pieces
 
 files :: Boolean -> Aff { script :: String, assembly :: String }
 files loud = do
@@ -262,9 +257,7 @@ files loud = do
   found <- parTraverse (stored store download <<< _.url) pieces
   liftEffect $ when (loud && missing > 0.0) do
     post { "type": "progress", done: missing, total: missing, left: 0.0, stage: "prepare" }
-  urls <- liftEffect $ for (Array.zip found [ "text/javascript", "application/wasm" ]) \(Tuple bytes kind) -> do
-    blob <- make "Blob" [ thing [ bytes ], thing { "type": kind } ]
-    get "URL" page >>= call "createObjectURL" [ blob ]
+  urls <- liftEffect $ for (Array.zip found [ "text/javascript", "application/wasm" ]) \(Tuple bytes kind) -> objectUrl kind bytes
   case urls of
     [ code, assembly ] -> pure { script: code, assembly }
     _ -> throwError (error "haskell")
@@ -295,23 +288,21 @@ main = do
       _ -> pure unit
 
 encode :: String -> Effect (Array Int)
-encode text = do
-  bytes <- make "TextEncoder" [] >>= call "encode" [ thing text ]
-  get "Array" page >>= call "from" [ bytes ]
+encode text = Bytes.encode text >>= Bytes.toNumbers
 
-type_ :: Thing -> Array String -> Effect Unit
-type_ system lines = do
+type_ :: Array String -> Effect Unit
+type_ lines = do
   bytes <- traverse encode lines
   Ref.modify_ (\now -> expect now { sent = now.sent <> bytes }) screen
-  for_ (Array.concatMap (_ <> [ 10 ]) bytes) \byte -> call "_set_input_char" [ thing byte ] system :: Effect Thing
+  for_ (Array.concatMap (_ <> [ 10 ]) bytes) typeByte
 
-launch :: Thing -> Message -> Effect Unit
-launch system message = do
+launch :: Message -> Effect Unit
+launch message = do
   let built = script message.cells
   Ref.write built.starts chunkLines
   Ref.write (Array.length message.cells) total
   Ref.write fresh reading
-  type_ system built.lines
+  type_ built.lines
 
 expect :: Screen -> Screen
 expect now
@@ -325,8 +316,8 @@ shown byte = do
   count <- Ref.read total
   hear count byte
 
-watch :: Thing -> Int -> Effect Unit
-watch system byte = do
+watch :: Int -> Effect Unit
+watch byte = do
   now <- Ref.read screen
   if not now.booted then do
     text <- decode [ byte ]
@@ -335,10 +326,10 @@ watch system byte = do
     when (String.contains (Pattern "mhs> ") seen) do
       Ref.modify_ (_ { booted = true, boot = "" }) screen
       bytes <- traverse encode [ ":set prompt=" <> prompt, ":set prompt-cont=" <> prompt ]
-      for_ (Array.concatMap (_ <> [ 10 ]) bytes) \code -> call "_set_input_char" [ thing code ] system :: Effect Thing
+      for_ (Array.concatMap (_ <> [ 10 ]) bytes) typeByte
       Ref.modify_ (\later -> later { echo = maybe [] (_ <> [ 10 ]) (Array.head bytes), sent = Array.drop 1 bytes }) screen
-      Ref.write (Just (launch system)) launcher
-      Ref.read pending >>= traverse_ (launch system)
+      Ref.write (Just launch) launcher
+      Ref.read pending >>= traverse_ launch
       Ref.write Nothing pending
   else case Array.uncons now.echo of
     Just { head, tail } | head == byte -> Ref.write now { echo = tail } screen
@@ -357,26 +348,24 @@ held byte = do
     Ref.write now { held = [] } screen
     for_ waiting shown
 
-boot :: { script :: String, assembly :: String } -> Effect Unit
-boot found = do
-  let
-    stdin = mkEffectFn1 \(_ :: Thing) -> pure (toNullable Nothing) :: Effect (Nullable Int)
-    stdout = mkEffectFn1 \(code :: Nullable Int) -> for_ (toMaybe code) \byte -> get "Module" page >>= \system -> watch system byte
-    setup = mkEffectFn1 \(_ :: Thing) -> do
-      fileSystem <- get "Module" page >>= get "FS"
-      _ <- call "init" [ thing stdin, thing stdout, thing stdout ] fileSystem :: Effect Thing
-      pure unit
-  set "Module"
-    { arguments: [] :: Array String
-    , locateFile: mkEffectFn1 \file -> pure (if String.contains (Pattern ".wasm") file then found.assembly else base <> file) :: Effect String
-    , preRun: [ setup ]
-    , print: mkEffectFn1 \(_ :: String) -> pure unit
-    , printErr: mkEffectFn1 \text -> emit blank { kind = "err", text = text <> "\n" }
-    , onAbort: mkEffectFn1 \(_ :: Thing) -> post { "type": "broken" }
-    }
-    page
-  loaded <- try (loadScript found.script)
-  case loaded of
-    Left _ -> post { "type": "broken" }
-    Right _ -> pure unit
+foreign import bootImpl
+  :: { base :: String
+     , script :: String
+     , assembly :: String
+     , onByte :: Int -> Effect Unit
+     , onError :: String -> Effect Unit
+     , onBroken :: Effect Unit
+     }
+  -> Effect Unit
 
+foreign import typeByte :: Int -> Effect Unit
+
+boot :: { script :: String, assembly :: String } -> Effect Unit
+boot found = bootImpl
+  { base
+  , script: found.script
+  , assembly: found.assembly
+  , onByte: watch
+  , onError: \text -> emit blank { kind = "err", text = text <> "\n" }
+  , onBroken: post { "type": "broken" }
+  }

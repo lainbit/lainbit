@@ -25,9 +25,13 @@ import Effect (Effect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Effect.Timer (TimeoutId, clearTimeout, setTimeout)
-import Effect.Uncurried (mkEffectFn1)
 import Effect.Unsafe (unsafePerformEffect)
-import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
+import Foreign (unsafeFromForeign)
+import Lainbit.Global as Global
+import Web.Worker.MessageEvent as MessageEvent
+import Web.Worker.Options (Credentials(..), WorkerType(..))
+import Web.Worker.Worker (Worker)
+import Web.Worker.Worker as Thread
 import Lainbit.Code.Worker as Worker
 
 data Language = JavaScript | TypeScript | Python | Sql | Lua | Haskell | Rust
@@ -65,7 +69,7 @@ type Events =
 type Engine = { file :: String, keep :: Boolean, limit :: Int, typescript :: Boolean, module :: Boolean, warm :: Boolean }
 
 type Live =
-  { worker :: Thing
+  { worker :: Worker
   , token :: Int
   , timer :: Maybe TimeoutId
   , ending :: Maybe (String -> Effect Unit)
@@ -84,11 +88,25 @@ engine = case _ of
 lives :: Ref (Map String Live)
 lives = unsafePerformEffect (Ref.new Map.empty)
 
-spares :: Ref (Map String Thing)
+spares :: Ref (Map String Worker)
 spares = unsafePerformEffect (Ref.new Map.empty)
 
-fresh :: Engine -> Effect Thing
-fresh setup = make "Worker" [ thing ("workers/" <> setup.file <> ".js"), thing { "type": if setup.module then "module" else "classic" } ]
+type Incoming =
+  { "type" :: String
+  , done :: Number
+  , total :: Number
+  , left :: Number
+  , stage :: String
+  , cell :: Int
+  , items :: Array Worker.Item
+  }
+
+foreign import send :: forall r. Worker -> Record r -> Effect Unit
+
+foreign import onFailure :: Worker -> Effect Unit -> Effect Unit
+
+fresh :: Engine -> Effect Worker
+fresh setup = Thread.new ("workers/" <> setup.file <> ".js") { name: "", "type": if setup.module then Module SameOrigin else Classic }
 
 warm :: Language -> Effect Unit
 warm language = when setup.warm do
@@ -144,31 +162,22 @@ start language cells events = do
         Just found -> found.token == token && isJust found.ending
         Nothing -> false
     hearing event = mine >>= flip when do
-      message <- get "data" event
-      kind <- get "type" message
-      case kind of
+      let message = unsafeFromForeign (MessageEvent.data_ event) :: Incoming
+      case message."type" of
         "loading" -> events.loading
-        "progress" -> do
-          done <- get "done" message
-          total <- get "total" message
-          left <- get "left" message
-          stage <- get "stage" message
-          events.progress { done, total, left, preparing: stage == "prepare" }
+        "progress" -> events.progress { done: message.done, total: message.total, left: message.left, preparing: message.stage == "prepare" }
         "running" -> do
           timer <- setTimeout setup.limit (end language "slow")
           Ref.modify_ (Map.update (Just <<< _ { timer = Just timer }) name) lives
-        "start" -> get "cell" message >>= events.start
-        "output" -> do
-          cell <- get "cell" message
-          items <- get "items" message
-          events.output cell (map item items)
-        "finish" -> get "cell" message >>= events.finish
+        "start" -> events.start message.cell
+        "output" -> events.output message.cell (map item message.items)
+        "finish" -> events.finish message.cell
         "done" -> end language "finished"
         "broken" -> end language "offline"
         _ -> pure unit
-  set "onmessage" (mkEffectFn1 hearing) worker
-  set "onerror" (mkEffectFn1 \event -> run "preventDefault" [] event *> end language "offline") worker
-  run "postMessage" [ thing { cells, typescript: setup.typescript } ] worker
+  Thread.onMessage hearing worker
+  onFailure worker (end language "offline")
+  send worker { cells, typescript: setup.typescript }
   where
   name = key language
   setup = engine language
@@ -179,7 +188,7 @@ end language reason = do
   for_ current \found -> for_ found.ending \finishing -> do
     for_ found.timer clearTimeout
     if reason /= "finished" || not (engine language).keep then do
-      run "terminate" [] found.worker
+      Thread.terminate found.worker
       Ref.modify_ (Map.delete name) lives
       warm language
     else Ref.modify_ (Map.insert name found { timer = Nothing, ending = Nothing }) lives
@@ -191,7 +200,7 @@ stop :: Language -> Effect Unit
 stop language = end language "halted"
 
 now :: Effect Number
-now = get "performance" page >>= call "now" []
+now = Global.now
 
 seconds :: Language -> Int
 seconds language = (engine language).limit / 1000
