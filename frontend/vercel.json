@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "src": "/",
+      "missing": [{ "type": "header", "key": "accept-language", "value": "pt.*" }],
+      "dest": "/index.en.html"
+    }
+  ]
+}

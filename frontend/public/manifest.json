@@ -1,6 +1,7 @@
 {
   "name": "lainbit",
   "short_name": "lainbit",
+  "description": "Caderno de estudos grátis para o ENEM e para computação: notas em blocos, trilha de assuntos com aulas e revisão.",
   "lang": "pt-BR",
   "start_url": "./",
   "display": "standalone",
