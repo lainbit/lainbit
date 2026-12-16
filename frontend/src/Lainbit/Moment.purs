@@ -10,7 +10,7 @@ import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), contains, stripPrefix)
 import Data.String.CodeUnits (drop, indexOf, length, take)
 import Lainbit.Lessons (clock)
-import Lainbit.Outline (Doc, Edit)
+import Lainbit.Outline (Doc, Edit, RowId(..))
 import Lainbit.Outline as Outline
 
 type Moment = { label :: String, video :: String, seconds :: Int, prefix :: String }
@@ -37,14 +37,14 @@ read text = do
 write :: String -> Int -> String
 write video seconds = "[" <> clock seconds <> "](" <> site <> video <> "?t=" <> show seconds <> ") "
 
-jot :: { title :: String, video :: String, seconds :: Int } -> Maybe Int -> Doc -> Edit
+jot :: { title :: String, video :: String, seconds :: Int } -> Maybe RowId -> Doc -> Edit
 jot { title, video, seconds } caret doc = landed (if isKnown then put (fromMaybe lastId (writing <|> sectionEnd)) moment doc else titled)
   where
   moment = write video seconds
   heading = "## " <> title
   belongs row = row.text == heading || contains (Pattern (site <> video <> "?")) row.text
   isKnown = Array.any belongs doc.rows
-  lastId = maybe 0 _.id (Array.last doc.rows)
+  lastId = maybe (RowId 0) _.id (Array.last doc.rows)
   writing = caret >>= \id -> _.id <$> Array.find (\row -> row.id == id) doc.rows
 
   sectionEnd = do

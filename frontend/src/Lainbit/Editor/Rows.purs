@@ -38,14 +38,14 @@ import Data.String.CodeUnits as String
 import Lainbit.Dom.Caret (KeyPress)
 import Lainbit.Editor.Block (isWidget)
 import Lainbit.Format as Format
-import Lainbit.Outline (Caret, Doc, Edit, Row, Span)
+import Lainbit.Outline (Caret, Doc, Edit, Row, RowId, Span)
 import Lainbit.Outline as Outline
 import Lainbit.Rich as Rich
 
-rowOf :: Int -> Doc -> Maybe Row
+rowOf :: RowId -> Doc -> Maybe Row
 rowOf id doc = Array.find (\row -> row.id == id) doc.rows
 
-textOf :: Int -> Doc -> String
+textOf :: RowId -> Doc -> String
 textOf id doc = maybe "" _.text (rowOf id doc)
 
 prefixLength :: String -> Int
@@ -66,10 +66,10 @@ nesting row doc
 flipTask :: String -> String
 flipTask text = Format.turnInto (if Format.kindOf text == Format.Done then Format.Task else Format.Done) text
 
-isOpen :: Array Int -> Row -> Doc -> Boolean
+isOpen :: Array RowId -> Row -> Doc -> Boolean
 isOpen collapsed row doc = Outline.hasChildren row.id doc && not (Array.elem row.id collapsed)
 
-isFolded :: Array Int -> Row -> Doc -> Boolean
+isFolded :: Array RowId -> Row -> Doc -> Boolean
 isFolded collapsed row doc = Array.elem row.id collapsed && Outline.hasChildren row.id doc
 
 familyOf :: Row -> Doc -> Array Row
@@ -93,7 +93,7 @@ opening :: Doc -> Edit
 opening doc = case Array.head doc.rows of
   Just row | row.text == "" -> { doc, caret: { id: row.id, offset: 0 } }
   _ ->
-    { doc: doc { rows = Array.cons { id: doc.nextId, indent: 0, text: "", color: Nothing } doc.rows, nextId = doc.nextId + 1 }
+    { doc: doc { rows = Array.cons { id: doc.nextId, indent: 0, text: "", color: Nothing } doc.rows, nextId = Outline.shifted 1 doc.nextId }
     , caret: { id: doc.nextId, offset: 0 }
     }
 
@@ -119,7 +119,7 @@ erased chosen visible doc = { doc: left, caret: above <|> first }
   above = Outline.caretAbove chosen.first visible
   first = map (\row -> { id: row.id, offset: 0 }) (Array.head left.rows)
 
-cleared :: Int -> Doc -> Edit
+cleared :: RowId -> Doc -> Edit
 cleared id doc = { doc: Outline.setText id "" doc, caret: { id, offset: 0 } }
 
 besideFolded :: Row -> Doc -> Edit

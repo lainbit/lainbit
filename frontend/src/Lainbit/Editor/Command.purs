@@ -29,7 +29,7 @@ import Lainbit.Editor.Focus (Landing(..), Menu, Selection)
 import Lainbit.Editor.Rows (besideFolded, caretIn, cleared, dropFirst, erased, fenceOf, insideFence, isFolded, isOpen, prefixLength, recolored, rowOf, turned)
 import Lainbit.Format as Format
 import Lainbit.Look as Look
-import Lainbit.Outline (Caret, Doc, Edit, Row, Span)
+import Lainbit.Outline (Caret, Doc, Edit, Row, RowId, Span)
 import Lainbit.Outline as Outline
 import Lainbit.Rich (Mark(..))
 import Lainbit.Rich as Rich
@@ -47,18 +47,18 @@ shapeOf = case _ of
 data Command
   = Undo
   | Redo
-  | Fold Int
+  | Fold RowId
   | FoldAll
-  | Mark Int String
+  | Mark RowId String
   | AskLink
   | TurnHere Format.Kind Row
   | Decorate Mark
   | Reshape Shape
-  | OpenBlockMenu Int
+  | OpenBlockMenu RowId
   | Select Selection
-  | Extend Int
+  | Extend RowId
   | Unselect
-  | Restructure Int (Maybe Edit)
+  | Restructure RowId (Maybe Edit)
   | Apply Edit
   | Replace Doc Caret
   | Change Doc
@@ -71,7 +71,7 @@ data Command
   | Copy String
   | Then Command Command
 
-type Context = { row :: Row, doc :: Doc, visible :: Doc, collapsed :: Array Int }
+type Context = { row :: Row, doc :: Doc, visible :: Doc, collapsed :: Array RowId }
 
 type Chosen = { selection :: Selection, span :: Span, doc :: Doc, visible :: Doc }
 
@@ -208,7 +208,7 @@ selectionKey { selection, span, doc, visible } press = decided
     next <- Array.index visible.rows (index + delta)
     pure (if press.shift then Extend next.id else selectRow next.id)
 
-selectRow :: Int -> Command
+selectRow :: RowId -> Command
 selectRow id = Select { anchor: id, head: id }
 
 selectAll :: Doc -> Maybe Command

@@ -14,11 +14,11 @@ import Data.Tuple (Tuple(..))
 
 type Numbered = { number :: Int, lead :: String }
 
-type Line row = { id :: Int, indent :: Int, text :: String | row }
+type Line id row = { id :: id, indent :: Int, text :: String | row }
 
-type Item = { id :: Int, list :: Int, first :: Int, number :: Int, expected :: Int }
+type Item id = { id :: id, list :: id, first :: Int, number :: Int, expected :: Int }
 
-type Open = { indent :: Int, list :: Int, first :: Int, next :: Int }
+type Open id = { indent :: Int, list :: id, first :: Int, next :: Int }
 
 read :: String -> Maybe Numbered
 read text = do
@@ -51,10 +51,10 @@ roman number = fromMaybe "" do
     , { value: 1, sign: "i" }
     ]
 
-itemsOf :: forall row. Array (Line row) -> Array Item
+itemsOf :: forall id row. Array (Line id row) -> Array (Item id)
 itemsOf rows = (foldl step { open: [], items: [] } rows).items
   where
-  step :: { open :: Array Open, items :: Array Item } -> Line row -> { open :: Array Open, items :: Array Item }
+  step :: { open :: Array (Open id), items :: Array (Item id) } -> Line id row -> { open :: Array (Open id), items :: Array (Item id) }
   step { open, items } row =
     let
       outer = Array.filter (\list -> list.indent < row.indent) open
@@ -70,7 +70,7 @@ itemsOf rows = (foldl step { open: [], items: [] } rows).items
             , items: Array.snoc items { id: row.id, list: list.list, first: list.first, number, expected: list.next }
             }
 
-renumber :: forall row. Array (Line row) -> Array (Line row) -> Array (Line row)
+renumber :: forall id row. Ord id => Array (Line id row) -> Array (Line id row) -> Array (Line id row)
 renumber before after
   | Array.all (\row -> isNothing (read row.text)) after = after
   | otherwise = map rewrite after
@@ -80,7 +80,7 @@ renumber before after
       lists = foldl collect Map.empty items
       numbers = Map.fromFoldable (Array.mapMaybe numbered items)
 
-      collect :: Map Int (Array Item) -> Item -> Map Int (Array Item)
+      collect :: Map id (Array (Item id)) -> Item id -> Map id (Array (Item id))
       collect found item = Map.insertWith (<>) item.list [ item ] found
 
       numbered item = do

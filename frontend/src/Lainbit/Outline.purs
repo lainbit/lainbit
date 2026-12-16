@@ -1,5 +1,7 @@
 module Lainbit.Outline
   ( Row
+  , RowId(..)
+  , shifted
   , Doc
   , Caret
   , Edit
@@ -67,22 +69,31 @@ import Lainbit.Properties as Properties
 import Lainbit.Table as Table
 import Lainbit.Types (Block)
 
-type Row = { id :: Int, indent :: Int, text :: String, color :: Maybe String }
+newtype RowId = RowId Int
 
-type Doc = { properties :: Properties, rows :: Array Row, nextId :: Int }
+derive instance Eq RowId
+derive instance Ord RowId
+derive newtype instance Show RowId
 
-type Span = { first :: Int, last :: Int }
+shifted :: Int -> RowId -> RowId
+shifted offset (RowId id) = RowId (id + offset)
 
-data Place = Before Int | Inside Int | After Int
+type Row = { id :: RowId, indent :: Int, text :: String, color :: Maybe String }
+
+type Doc = { properties :: Properties, rows :: Array Row, nextId :: RowId }
+
+type Span = { first :: RowId, last :: RowId }
+
+data Place = Before RowId | Inside RowId | After RowId
 
 derive instance Eq Place
 
-type Caret = { id :: Int, offset :: Int }
+type Caret = { id :: RowId, offset :: Int }
 
 type Edit = { doc :: Doc, caret :: Caret }
 
 fromBlocks :: Array Block -> Doc
-fromBlocks blocks = { properties, rows: Array.mapWithIndex toRow filled, nextId: Array.length filled }
+fromBlocks blocks = { properties, rows: Array.mapWithIndex toRow filled, nextId: RowId (Array.length filled) }
   where
   { properties, body } = fromMaybe { properties: Object.empty, body: blocks } do
     { head, tail } <- Array.uncons blocks
@@ -90,11 +101,11 @@ fromBlocks blocks = { properties, rows: Array.mapWithIndex toRow filled, nextId:
 
   filled = if Array.null body then [ { indent: 0, text: "" } ] else body
 
-  toRow id block =
+  toRow index block =
     let
       { text, value } = Properties.takeTrailing Properties.Color block.text
     in
-      { id, indent: block.indent, text, color: value }
+      { id: RowId index, indent: block.indent, text, color: value }
 
 toBlocks :: Doc -> Array Block
 toBlocks doc = heading <> map toBlock doc.rows
@@ -113,14 +124,14 @@ renameLinks from to doc = doc { properties = map follow doc.properties, rows = m
 isBlank :: Doc -> Boolean
 isBlank doc = Array.all (\row -> trim row.text == "") doc.rows
 
-setText :: Int -> String -> Doc -> Doc
+setText :: RowId -> String -> Doc -> Doc
 setText id text doc =
   doc { rows = map (\row -> if row.id == id then row { text = text } else row) doc.rows }
 
 renumber :: Doc -> Doc -> Doc
 renumber before after = after { rows = Numbered.renumber before.rows after.rows }
 
-split :: { id :: Int, start :: Int, end :: Int } -> Doc -> Maybe Edit
+split :: { id :: RowId, start :: Int, end :: Int } -> Doc -> Maybe Edit
 split at doc = do
   { index, row } <- locate at.id doc
   let
@@ -130,7 +141,7 @@ split at doc = do
     after = String.drop at.end row.text
 
     insertAt position new rows =
-      doc { rows = Array.take position rows <> [ new ] <> Array.drop position rows, nextId = doc.nextId + 1 }
+      doc { rows = Array.take position rows <> [ new ] <> Array.drop position rows, nextId = shifted 1 doc.nextId }
 
     result
       | row.text == "" && row.indent > 0 && not parent && not followed = outdentRow { id: row.id, offset: 0 } doc
@@ -147,7 +158,7 @@ split at doc = do
           }
   result
 
-insertAfter :: Int -> String -> Doc -> Edit
+insertAfter :: RowId -> String -> Doc -> Edit
 insertAfter id text doc = case locate id doc of
   Nothing -> append text doc
   Just { index, row } ->
@@ -156,12 +167,12 @@ insertAfter id text doc = case locate id doc of
 append :: String -> Doc -> Edit
 append text doc = insertRow (Array.length doc.rows) 0 text doc
 
-insertBeside :: Int -> String -> Doc -> Edit
+insertBeside :: RowId -> String -> Doc -> Edit
 insertBeside id text doc = case locate id doc, extract (single id) doc.rows of
   Just { row }, Just { before, inside } -> insertRow (Array.length before + Array.length inside) row.indent text doc
   _, _ -> append text doc
 
-addChild :: Int -> Doc -> Edit
+addChild :: RowId -> Doc -> Edit
 addChild id doc = if hasChildren id doc then added else fromMaybe added (indentRow added.caret added.doc)
   where
   added = insertAfter id "" doc
@@ -171,7 +182,7 @@ insertRow position indent text doc =
   { doc:
       doc
         { rows = Array.take position doc.rows <> [ { id: doc.nextId, indent, text, color: Nothing } ] <> Array.drop position doc.rows
-        , nextId = doc.nextId + 1
+        , nextId = shifted 1 doc.nextId
         }
   , caret: { id: doc.nextId, offset: 0 }
   }
@@ -189,7 +200,7 @@ outdentRow caret doc = do
   guard (row.indent > 0)
   pure { doc: shiftSubtree (-1) index row doc, caret }
 
-mergeUp :: Int -> Doc -> Maybe Edit
+mergeUp :: RowId -> Doc -> Maybe Edit
 mergeUp id doc = do
   { index, row } <- locate id doc
   above <- Array.index doc.rows (index - 1)
@@ -204,7 +215,7 @@ mergeUp id doc = do
       , caret: { id: above.id, offset: String.length above.text }
       }
 
-mergeDown :: Int -> (String -> String) -> Doc -> Maybe Edit
+mergeDown :: RowId -> (String -> String) -> Doc -> Maybe Edit
 mergeDown id strip doc = do
   { index, row } <- locate id doc
   next <- Array.index doc.rows (index + 1)
@@ -216,12 +227,12 @@ mergeDown id strip doc = do
     merged <- mergeUp next.id (setText next.id (strip next.text) doc)
     pure (merged { caret = end })
 
-ancestors :: Int -> Doc -> Array Int
+ancestors :: RowId -> Doc -> Array RowId
 ancestors id doc = maybe [] climb (locate id doc)
   where
   climb { index, row } = (foldr step { level: row.indent, found: [] } (Array.take index doc.rows)).found
 
-  step :: Row -> { level :: Int, found :: Array Int } -> { level :: Int, found :: Array Int }
+  step :: Row -> { level :: Int, found :: Array RowId } -> { level :: Int, found :: Array RowId }
   step row acc
     | row.indent < acc.level = { level: row.indent, found: Array.snoc acc.found row.id }
     | otherwise = acc
@@ -252,19 +263,19 @@ sharedEnd old new = min (limit - count old new) (count (reversed old) (reversed 
   count a b = Array.length (Array.takeWhile identity (Array.zipWith eq (String.toCharArray a) (String.toCharArray b)))
   reversed = String.fromCharArray <<< Array.reverse <<< String.toCharArray
 
-caretAbove :: Int -> Doc -> Maybe Caret
+caretAbove :: RowId -> Doc -> Maybe Caret
 caretAbove id doc = do
   { index } <- locate id doc
   row <- Array.index doc.rows (index - 1)
   pure { id: row.id, offset: String.length row.text }
 
-caretBelow :: Int -> Doc -> Maybe Caret
+caretBelow :: RowId -> Doc -> Maybe Caret
 caretBelow id doc = do
   { index } <- locate id doc
   row <- Array.index doc.rows (index + 1)
   pure { id: row.id, offset: 0 }
 
-locate :: Int -> Doc -> Maybe { index :: Int, row :: Row }
+locate :: RowId -> Doc -> Maybe { index :: Int, row :: Row }
 locate id doc = do
   index <- Array.findIndex (\row -> row.id == id) doc.rows
   row <- Array.index doc.rows index
@@ -289,7 +300,7 @@ normalize rows = (foldl step { open: [], done: [] } rows).done
       , done: Array.snoc acc.done (row { indent = Array.length parents })
       }
 
-hasChildren :: Int -> Doc -> Boolean
+hasChildren :: RowId -> Doc -> Boolean
 hasChildren id doc = fromMaybe false do
   { index, row } <- locate id doc
   next <- Array.index doc.rows (index + 1)
@@ -323,16 +334,16 @@ swapWithNextSibling index rows = do
     row <- Array.index rows i
     pure (Array.cons row (Array.takeWhile (\r -> r.indent > row.indent) (Array.drop (i + 1) rows)))
 
-setColor :: Int -> Maybe String -> Doc -> Doc
+setColor :: RowId -> Maybe String -> Doc -> Doc
 setColor id color doc = doc { rows = map (\row -> if row.id == id then row { color = color } else row) doc.rows }
 
 setProperty :: Properties.Property -> Maybe String -> Doc -> Doc
 setProperty property value doc = doc { properties = Properties.set property value doc.properties }
 
-single :: Int -> Span
+single :: RowId -> Span
 single id = { first: id, last: id }
 
-ordered :: Int -> Int -> Doc -> Span
+ordered :: RowId -> RowId -> Doc -> Span
 ordered a b doc = case Array.findIndex (\row -> row.id == a) doc.rows, Array.findIndex (\row -> row.id == b) doc.rows of
   Just x, Just y | x > y -> { first: b, last: a }
   _, _ -> { first: a, last: b }
@@ -345,15 +356,15 @@ remove span doc = case extract span doc.rows of
   Nothing -> doc
   Just { before, after }
     | Array.null before && Array.null after ->
-        doc { rows = [ { id: doc.nextId, indent: 0, text: "", color: Nothing } ], nextId = doc.nextId + 1 }
+        doc { rows = [ { id: doc.nextId, indent: 0, text: "", color: Nothing } ], nextId = shifted 1 doc.nextId }
     | otherwise -> doc { rows = normalize (before <> after) }
 
 duplicate :: Span -> Doc -> Doc
 duplicate span doc = case extract span doc.rows of
   Nothing -> doc
   Just { before, inside, after } -> doc
-    { rows = normalize (before <> inside <> Array.mapWithIndex (\offset row -> row { id = doc.nextId + offset }) inside <> after)
-    , nextId = doc.nextId + Array.length inside
+    { rows = normalize (before <> inside <> Array.mapWithIndex (\offset row -> row { id = shifted offset doc.nextId }) inside <> after)
+    , nextId = shifted (Array.length inside) doc.nextId
     }
 
 shiftSpan :: Int -> Span -> Doc -> Doc
@@ -416,7 +427,7 @@ extract { first, last } rows = do
     inside = chosen <> children
   pure { before: Array.take from rows, inside, after: Array.drop (from + Array.length inside) rows }
 
-paste :: { id :: Int, start :: Int, end :: Int } -> Array Block -> Doc -> Maybe Edit
+paste :: { id :: RowId, start :: Int, end :: Int } -> Array Block -> Doc -> Maybe Edit
 paste at blocks doc = do
   { index, row } <- locate at.id doc
   let
@@ -424,7 +435,7 @@ paste at blocks doc = do
     after = String.drop at.end row.text
     level = if before /= "" && hasChildren row.id doc then row.indent + 1 else row.indent
     added = pastedRows level blocks doc
-    tail = { id: doc.nextId + Array.length added, indent: level, text: after, color: Nothing }
+    tail = { id: shifted (Array.length added) doc.nextId, indent: level, text: after, color: Nothing }
     placed
       | before == "" && after == "" = added
       | before == "" = Array.snoc added (row { text = after })
@@ -434,7 +445,7 @@ paste at blocks doc = do
   pure
     { doc: doc
         { rows = normalize (Array.take index doc.rows <> placed <> Array.drop (index + 1) doc.rows)
-        , nextId = tail.id + 1
+        , nextId = shifted 1 tail.id
         }
     , caret: { id: last.id, offset: String.length last.text }
     }
@@ -446,16 +457,16 @@ pasteBeside span blocks doc = do
   let added = pastedRows top.indent blocks doc
   last <- Array.last added
   pure
-    { doc: doc { rows = normalize (before <> inside <> added <> after), nextId = doc.nextId + Array.length added }
+    { doc: doc { rows = normalize (before <> inside <> added <> after), nextId = shifted (Array.length added) doc.nextId }
     , caret: { id: last.id, offset: String.length last.text }
     }
 
 pastedRows :: Int -> Array Block -> Doc -> Array Row
 pastedRows level blocks doc = Array.mapWithIndex place blocks
   where
-  place offset block = { id: doc.nextId + offset, indent: level + block.indent, text: block.text, color: Nothing }
+  place offset block = { id: shifted offset doc.nextId, indent: level + block.indent, text: block.text, color: Nothing }
 
-quiz :: Int -> String -> Doc -> Maybe Edit
+quiz :: RowId -> String -> Doc -> Maybe Edit
 quiz id question doc = do
   { doc: filled } <- paste { id, start: 0, end: 0 } ([ { indent: 0, text: asked <> " #card" } ] <> Array.replicate 4 { indent: 1, text: "TODO " }) (setText id "" doc)
   pure { doc: filled, caret: { id: doc.nextId, offset: String.length asked } }
@@ -464,7 +475,7 @@ quiz id question doc = do
 
 type List = { parent :: Maybe Row, above :: Maybe Row, items :: Array Row }
 
-listAt :: Int -> Doc -> Maybe List
+listAt :: RowId -> Doc -> Maybe List
 listAt id doc = do
   { index, row } <- locate id doc
   guard (isTask row)
@@ -485,7 +496,7 @@ listAt id doc = do
 isDone :: Row -> Boolean
 isDone row = maybe false (\rest -> trim rest /= "") (stripPrefix (Pattern "DONE ") row.text)
 
-finishedList :: Int -> Doc -> Maybe List
+finishedList :: RowId -> Doc -> Maybe List
 finishedList id doc = do
   list <- listAt id doc
   guard (Array.length list.items > 1 && Array.all isDone list.items)
@@ -496,15 +507,19 @@ isCard :: Row -> Boolean
 isCard row = Array.elem "#card" (Strings.split (Pattern " ") row.text)
 
 recallList :: String -> List -> Doc -> Doc
-recallList question list doc = case list.parent, list.above of
+recallList question list doc = fromMaybe doc do
+  first <- Array.head list.items
+  last <- Array.last list.items
+  pure (recalled question list { first: first.id, last: last.id } first.indent doc)
+
+recalled :: String -> List -> Span -> Int -> Doc -> Doc
+recalled question list span indent doc = case list.parent, list.above of
   Just parent, _ | canAsk parent -> ask parent doc
   Nothing, Just above | canAsk above && not (hasChildren above.id doc) && directlyAbove above -> ask above (nested doc)
   _, _ -> added
   where
   canAsk row = trim row.text /= "" && row.text /= "---" && not (Strings.contains (Pattern "\n") row.text) && not (Strings.contains (Pattern "```") row.text)
   ask row = setText row.id (if isCard row then row.text else trim row.text <> " #card")
-  first = Array.head list.items
-  span = { first: maybe 0 _.id first, last: maybe 0 _.id (Array.last list.items) }
   place = fromMaybe 0 (Array.findIndex (\row -> row.id == span.first) doc.rows)
   directlyAbove row = map _.id (Array.index doc.rows (place - 1)) == Just row.id
 
@@ -513,8 +528,8 @@ recallList question list doc = case list.parent, list.above of
     Just { before, inside, after } -> current { rows = before <> map (\row -> row { indent = row.indent + 1 }) inside <> after }
 
   added = nested doc # \current -> current
-    { rows = Array.take place current.rows <> [ { id: doc.nextId, indent: maybe 0 _.indent first, text: question <> " #card", color: Nothing } ] <> Array.drop place current.rows
-    , nextId = doc.nextId + 1
+    { rows = Array.take place current.rows <> [ { id: doc.nextId, indent, text: question <> " #card", color: Nothing } ] <> Array.drop place current.rows
+    , nextId = shifted 1 doc.nextId
     }
 
 fromPlain :: String -> Array Block
@@ -568,7 +583,7 @@ toPlain rows = Strings.joinWith "\n" (map line rows)
   top = foldl (\level row -> min level row.indent) 1000 rows
   line row = Strings.joinWith "" (Array.replicate (row.indent - top) "  ") <> row.text
 
-visibleRows :: Array Int -> Doc -> Array Row
+visibleRows :: Array RowId -> Doc -> Array Row
 visibleRows collapsed doc = (foldl step { hiddenBelow: Nothing, shown: [] } doc.rows).shown
   where
   step :: { hiddenBelow :: Maybe Int, shown :: Array Row } -> Row -> { hiddenBelow :: Maybe Int, shown :: Array Row }

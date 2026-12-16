@@ -40,7 +40,7 @@ import Lainbit.Look as Look
 import Lainbit.Markup as Markup
 import Lainbit.Moment as Moment
 import Lainbit.Numbered as Numbered
-import Lainbit.Outline (Caret, Doc, Edit, Place(..), Row, Span)
+import Lainbit.Outline (Caret, Doc, Edit, Place(..), Row, RowId, Span)
 import Lainbit.Outline as Outline
 import Lainbit.Picture (Picture)
 import Lainbit.Picture as Picture
@@ -105,13 +105,13 @@ type Live = Ref (Object LiveNote)
 
 type LiveNote =
   { edit :: (Doc -> Doc) -> Effect Unit
-  , insert :: (Maybe Int -> Doc -> Edit) -> Effect Unit
+  , insert :: (Maybe RowId -> Doc -> Edit) -> Effect Unit
   , rename :: String -> Effect Unit
   , remove :: Effect Unit
   , settle :: Effect Unit
   }
 
-type MathSpot = { id :: Int, value :: String, caret :: Int }
+type MathSpot = { id :: RowId, value :: String, caret :: Int }
 
 mkNotes :: Component Props
 mkNotes = do
@@ -125,25 +125,25 @@ mkNotes = do
     loaded /\ setLoaded <- useState' Nothing
     history /\ setHistory <- useState (History.start (Outline.fromBlocks []))
     focus /\ setFocus <- useState Focus.none
-    typingIn /\ setTypingIn <- useState' (Nothing :: Maybe Int)
+    typingIn /\ setTypingIn <- useState' (Nothing :: Maybe RowId)
     dueIds /\ setDueIds <- useState' ([] :: Array String)
     mathSpot /\ setMathSpot <- useState' (Nothing :: Maybe MathSpot)
-    collapsed /\ setCollapsed <- useState ([] :: Array Int)
+    collapsed /\ setCollapsed <- useState ([] :: Array RowId)
     saveState /\ setSaveState <- useState' Saved
-    opened /\ setOpened <- useState' (Nothing :: Maybe Int)
+    opened /\ setOpened <- useState' (Nothing :: Maybe RowId)
     dragged /\ setDragged <- useState' (Nothing :: Maybe Span)
     drop /\ setDrop <- useState' (Nothing :: Maybe Place)
-    finished /\ setFinished <- useState' (Nothing :: Maybe { id :: Int, kept :: Boolean })
+    finished /\ setFinished <- useState' (Nothing :: Maybe { id :: RowId, kept :: Boolean })
     linkRequests /\ setLinkRequests <- useState 0
     target <- useRef name
     pending <- useRef (Nothing :: Maybe Doc)
     timer <- useRef (Nothing :: Maybe TimeoutId)
     saving <- useRef false
     landing <- useRef Stay
-    pressed <- useRef (Nothing :: Maybe Int)
+    pressed <- useRef (Nothing :: Maybe RowId)
     lastTyped <- useRef 0.0
     resting <- useRef (Nothing :: Maybe Caret)
-    lastSwap <- useRef (Nothing :: Maybe { id :: Int, without :: String, literal :: { text :: String, caret :: Int } })
+    lastSwap <- useRef (Nothing :: Maybe { id :: RowId, without :: String, literal :: { text :: String, caret :: Int } })
     styles <- useRef ([] :: Array Mark)
     latest <- useRef (Outline.fromBlocks [])
     useEffectAlways (writeRef latest history.current *> pure (pure unit))

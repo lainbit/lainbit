@@ -19,9 +19,9 @@ import Prelude
 
 import Data.Maybe (Maybe(..), maybe)
 import Lainbit.Completion (Match)
-import Lainbit.Outline (Caret)
+import Lainbit.Outline (Caret, RowId)
 
-type Selection = { anchor :: Int, head :: Int }
+type Selection = { anchor :: RowId, head :: RowId }
 
 type Menu = { match :: Match, selected :: Int }
 
@@ -43,7 +43,7 @@ landed caret focus = focus { caret = Just caret, selection = Nothing, menu = Not
 selected :: Selection -> Focus -> Focus
 selected selection focus = focus { caret = Nothing, selection = Just selection, menu = Nothing }
 
-extended :: Int -> Focus -> Focus
+extended :: RowId -> Focus -> Focus
 extended id focus = selected { anchor, head: id } focus
   where
   anchor = maybe (maybe id _.id focus.caret) _.anchor focus.selection
@@ -51,12 +51,12 @@ extended id focus = selected { anchor, head: id } focus
 unselected :: Focus -> Focus
 unselected = _ { selection = Nothing }
 
-entered :: Int -> Focus -> Focus
+entered :: RowId -> Focus -> Focus
 entered id focus
   | map _.id focus.caret == Just id = focus
   | otherwise = focus { caret = Just { id, offset: 0 } }
 
-left :: Int -> Focus -> Focus
+left :: RowId -> Focus -> Focus
 left id focus
   | map _.id focus.caret == Just id = focus { caret = Nothing }
   | otherwise = focus

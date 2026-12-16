@@ -21,31 +21,31 @@ import Lainbit.Code.Output as Output
 import Lainbit.Code.Run as Run
 import Lainbit.Code.Snippet (Snippet)
 import Lainbit.Code.Snippet as Snippet
-import Lainbit.Outline (Doc)
+import Lainbit.Outline (Doc, RowId)
 import React.Basic.Hooks (Hook, UseEffect, UseState, coerceHook, useEffect, useState, useState', (/\))
 import React.Basic.Hooks as React
 
-type Cell = { id :: Int, snippet :: Snippet }
+type Cell = { id :: RowId, snippet :: Snippet }
 
 type Notebook =
-  { outputs :: Map Int Outcome
-  , preview :: Array Int
+  { outputs :: Map RowId Outcome
+  , preview :: Array RowId
   , run :: Array Cell -> Effect Unit
   , runAll :: Doc -> Effect Unit
   , stop :: String -> Effect Unit
-  , forget :: Int -> Effect Unit
-  , showPreview :: Array Int -> Effect Unit
+  , forget :: RowId -> Effect Unit
+  , showPreview :: Array RowId -> Effect Unit
   , languages :: Doc -> Array String
   }
 
-newtype UseNotebook hooks = UseNotebook (UseEffect String (UseState (Array Int) (UseState (Map Int Outcome) hooks)))
+newtype UseNotebook hooks = UseNotebook (UseEffect String (UseState (Array RowId) (UseState (Map RowId Outcome) hooks)))
 
 derive instance Newtype (UseNotebook hooks) _
 
 useNotebook :: String -> Hook UseNotebook Notebook
 useNotebook name = coerceHook React.do
-  outputs /\ setOutputs <- useState (Map.empty :: Map Int Outcome)
-  preview /\ setPreview <- useState' ([] :: Array Int)
+  outputs /\ setOutputs <- useState (Map.empty :: Map RowId Outcome)
+  preview /\ setPreview <- useState' ([] :: Array RowId)
   useEffect name do
     setOutputs (const Map.empty)
     setPreview []
@@ -93,7 +93,7 @@ cellsOf language doc = Array.filter (\cell -> cell.snippet.language == language)
   row <- doc.rows
   maybe [] (\snippet -> [ { id: row.id, snippet } ]) (Snippet.fromText row.text)
 
-cellsUpTo :: Int -> String -> Doc -> Array Cell
+cellsUpTo :: RowId -> String -> Doc -> Array Cell
 cellsUpTo id language doc = maybe [] (\index -> Array.take (index + 1) notebook) (Array.findIndex (\cell -> cell.id == id) notebook)
   where
   notebook = cellsOf language doc

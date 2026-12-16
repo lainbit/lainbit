@@ -6,7 +6,7 @@ import Data.Array as Array
 import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String (Pattern(..), split)
 import Effect (Effect)
-import Lainbit.Outline (Doc)
+import Lainbit.Outline (Doc, RowId)
 import Lainbit.Outline as Outline
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
@@ -14,12 +14,12 @@ import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 
-newtype Node = Node { id :: Int, text :: String, kids :: Array Node }
+newtype Node = Node { id :: RowId, text :: String, kids :: Array Node }
 
 isMap :: Outline.Row -> Boolean
 isMap row = Array.elem "#map" (split (Pattern " ") row.text)
 
-branchesOf :: Int -> Doc -> Array Node
+branchesOf :: RowId -> Doc -> Array Node
 branchesOf id doc = fromMaybe [] do
   at <- Array.findIndex (\row -> row.id == id) doc.rows
   root <- Array.index doc.rows at

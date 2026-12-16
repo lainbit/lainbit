@@ -3,15 +3,16 @@ module Lainbit.View.Notes.Contents (Entry, contents) where
 import Prelude
 
 import Effect (Effect)
+import Lainbit.Outline (RowId)
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 import React.Basic.DOM.Events (stopPropagation)
 import React.Basic.Events (handler)
 
-type Entry = { id :: Int, level :: Int, text :: String }
+type Entry = { id :: RowId, level :: Int, text :: String }
 
-contents :: (Int -> Effect Unit) -> Array Entry -> JSX
+contents :: (RowId -> Effect Unit) -> Array Entry -> JSX
 contents onJump entries = R.nav
   { className: "contents"
   , children: case entries of
