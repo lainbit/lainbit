@@ -26,22 +26,22 @@ start { focus, setFocus, ready } = R.div
               [ edge
               , art "bit"
               , R.h1_ [ R.text "Vamos começar" ]
-              , R.p_ [ R.text "Conta o que você estuda e o lainbit se organiza pra isso. As notas funcionam de qualquer jeito: dá pra pular e só escrever." ]
+              , R.p_ [ R.text "Me conta o que você está estudando que eu organizo o resto. Se quiser só anotar, tudo bem também, é só pular." ]
               ]
           }
       , R.div
           { className: "sheet setup tone-green"
           , children:
               [ R.section_
-                  [ R.h2_ [ R.text "O que você vai estudar?" ]
-                  , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois e mudar quando quiser." ] }
+                  [ R.h2_ [ R.text "O que você está estudando?" ]
+                  , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois. Dá pra mudar depois." ] }
                   , R.div { className: "welcome-choices", children: map area focusOptions }
                   ]
               , R.div
                   { className: "essay-tools"
                   , children:
                       [ R.button { type: "button", className: "primary", onClick: handler_ go, children: [ R.text "Continuar" ] }
-                      , R.button { type: "button", className: "quiet", onClick: handler_ (setFocus focus *> navigate Journal), children: [ R.text "Pular, só quero anotar" ] }
+                      , R.button { type: "button", className: "quiet", onClick: handler_ (setFocus focus *> navigate Journal), children: [ R.text "Agora não, só quero anotar" ] }
                       ]
                   }
               ]
@@ -63,8 +63,8 @@ start { focus, setFocus, ready } = R.div
         ]
     }
 
-  paint Enem = { tone: "tone-orange", art: "flame", hint: "Um plano por dia até o Enem, a Fuvest ou outra prova" }
-  paint Computing = { tone: "tone-purple", art: "Algorithms", hint: "Uma graduação inteira, feita de cursos gratuitos" }
+  paint Enem = { tone: "tone-orange", art: "flame", hint: "Enem, Fuvest e outras provas, com um pouquinho por dia" }
+  paint Computing = { tone: "tone-purple", art: "Algorithms", hint: "Tudo de uma faculdade de computação, em cursos gratuitos" }
 
   go = do
     setFocus focus
