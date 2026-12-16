@@ -78,7 +78,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
       }
 
     calendar = R.div
-      { className: "month"
+      { className: "month " <> sky.time
       , children:
           [ R.div
               { className: "month-head"
