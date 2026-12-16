@@ -9,7 +9,7 @@ import Lainbit.Focus (Focus(..), studies, toggle)
 import Lainbit.Route (Corner(..), Route(..), navigate)
 import Lainbit.Types (Course(..))
 import Lainbit.View.Icon as Icon
-import Lainbit.View.Places (focusMarks, focusOptions)
+import Lainbit.View.Places (focusOptions)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -26,7 +26,7 @@ start { focus, setFocus, ready } = R.div
               [ edge
               , art "bit"
               , R.h1_ [ R.text "Vamos começar" ]
-              , R.p_ [ R.text "Conta o que você estuda e o caderno se ajeita pra isso. Suas notas funcionam de qualquer jeito, então dá pra pular e só escrever." ]
+              , R.p_ [ R.text "Conta o que você estuda e o lainbit se organiza pra isso. As notas funcionam de qualquer jeito: dá pra pular e só escrever." ]
               ]
           }
       , R.div
@@ -34,8 +34,8 @@ start { focus, setFocus, ready } = R.div
           , children:
               [ R.section_
                   [ R.h2_ [ R.text "O que você vai estudar?" ]
-                  , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois. Dá para mudar depois na barra lateral." ] }
-                  , R.div { className: "area-choices", children: map area focusOptions }
+                  , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois e mudar quando quiser." ] }
+                  , R.div { className: "welcome-choices", children: map area focusOptions }
                   ]
               , R.div
                   { className: "essay-tools"
@@ -49,19 +49,22 @@ start { focus, setFocus, ready } = R.div
       ]
   }
   where
-  area o = R.button
+  area o = let look = paint o.course in R.button
     { key: o.title
     , type: "button"
     , role: "checkbox"
     , _aria: Object.singleton "checked" (if studies focus o.course then "true" else "false")
-    , className: "area-choice" <> if studies focus o.course then " is-chosen" else ""
+    , className: "welcome-choice " <> look.tone <> if studies focus o.course then " is-chosen" else ""
     , onClick: handler_ (setFocus (toggle o.course focus))
     , children:
-        [ focusMarks o.marks
-        , R.span { className: "focus-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text o.hint ] ] }
+        [ R.span { className: "welcome-art", children: [ art look.art ] }
+        , R.span { className: "welcome-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text look.hint ] ] }
         , R.span { className: "focus-check", children: [ Icon.check ] }
         ]
     }
+
+  paint Enem = { tone: "tone-orange", art: "flame", hint: "Um plano por dia até o Enem, a Fuvest ou outra prova" }
+  paint Computing = { tone: "tone-purple", art: "Algorithms", hint: "Uma graduação inteira, feita de cursos gratuitos" }
 
   go = do
     setFocus focus

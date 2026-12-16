@@ -54,8 +54,6 @@ type Words =
       , nextTopic :: String
       , streak :: Int -> String
       , wroteDays :: Int -> String
-      , begin :: String
-      , beginHint :: String
       , setUp :: String
       , setUpHint :: String
       , previousMonth :: String
@@ -117,8 +115,6 @@ pt =
       , nextTopic: "Próximo assunto"
       , streak: \days -> if days == 1 then "1 dia seguido" else show days <> " dias seguidos"
       , wroteDays: \days -> if days == 0 then "Nenhum dia escrito" else if days == 1 then "1 dia escrito" else show days <> " dias escritos"
-      , begin: "Escolher o que estudar"
-      , beginHint: "Leva um minuto, e pode pular"
       , setUp: "Montar meu plano"
       , setUpHint: "Para saber o que estudar hoje"
       , previousMonth: "Mês anterior"
@@ -177,8 +173,6 @@ en =
       , nextTopic: "Next topic"
       , streak: \days -> if days == 1 then "1-day streak" else show days <> "-day streak"
       , wroteDays: \days -> if days == 0 then "No days written" else if days == 1 then "1 day written" else show days <> " days written"
-      , begin: "Choose what to study"
-      , beginHint: "Takes a minute, and you can skip it"
       , setUp: "Set up my plan"
       , setUpHint: "To know what to study today"
       , previousMonth: "Previous month"

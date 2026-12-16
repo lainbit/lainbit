@@ -7,7 +7,7 @@ import Data.Array as Array
 import Data.Either (Either(..))
 import Data.Foldable (fold, for_, traverse_)
 import Data.Int as Int
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.String (Pattern(..), joinWith, split)
 import Effect (Effect)
 import Effect.Timer (setTimeout)
@@ -106,7 +106,9 @@ mkApp = do
     Just "notas" -> Library
     Just "vestibular" | isBrazilian -> Exam Today
     Just "trilha" -> Path
-    _ -> Journal
+    _
+      | isBrazilian && not (Object.member Focus.settingKey savedSettings) && isNothing savedCourse -> Welcome
+      | otherwise -> Journal
   component "App" \_ -> React.do
     route /\ setRoute <- useState' initial
     course /\ setCourse <- useState' firstCourse
@@ -427,7 +429,7 @@ mkApp = do
 
       screen = case route of
         Exam corner -> exam corner desk
-        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready, chosen: not isBrazilian || Object.member Focus.settingKey settings }
+        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready }
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
