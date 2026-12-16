@@ -53,6 +53,14 @@ type Words =
   , saved :: String
   , saving :: String
   , unsaved :: String
+  , picture ::
+      { caption :: String
+      , loading :: String
+      , missing :: String
+      , remove :: String
+      , map :: String
+      , outline :: String
+      }
   }
 
 words :: Words
@@ -108,6 +116,14 @@ pt =
   , saved: "Salvo"
   , saving: "Salvando..."
   , unsaved: "Não salvo"
+  , picture:
+      { caption: "Legenda"
+      , loading: "Guardando a imagem..."
+      , missing: "Esta imagem ficou em outro aparelho"
+      , remove: "Tirar imagem"
+      , map: "Ver como mapa"
+      , outline: "Ver como lista"
+      }
   }
 
 en :: Words
@@ -160,4 +176,12 @@ en =
   , saved: "Saved"
   , saving: "Saving..."
   , unsaved: "Not saved"
+  , picture:
+      { caption: "Caption"
+      , loading: "Saving the image..."
+      , missing: "This image stayed on another device"
+      , remove: "Remove image"
+      , map: "Show as map"
+      , outline: "Show as list"
+      }
   }

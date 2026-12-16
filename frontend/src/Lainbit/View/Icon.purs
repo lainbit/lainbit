@@ -1,5 +1,8 @@
 module Lainbit.View.Icon
   ( check
+  , image
+  , camera
+  , branches
   , search
   , flame
   , bold
@@ -318,3 +321,12 @@ triangle = SVG.svg
   , viewBox: "0 0 24 24"
   , children: [ SVG.path { d: "M8.400 6.800a.8.8 0 011.300-.6l5.600 5.200a.8.8 0 010 1.200l-5.600 5.200a.8.8 0 01-1.300-.6z" } ]
   }
+
+image :: JSX
+image = icon [ "M7 4.5h10A2.5 2.5 0 0 1 19.5 7v10a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 17V7A2.5 2.5 0 0 1 7 4.5z", "M5 16l4.5-4.5 3.5 3.5 2-2 4 4", "M15 9.5v.01" ]
+
+camera :: JSX
+camera = icon [ "M4.5 9A2 2 0 0 1 6.5 7h2l1.5-2h4l1.5 2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z", "M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" ]
+
+branches :: JSX
+branches = icon [ "M12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z", "M13.5 12H17", "M10.5 12H7", "M17 12l2-4", "M17 12l2 4", "M7 12L5 8", "M7 12l-2 4" ]
