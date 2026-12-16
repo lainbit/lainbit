@@ -8,6 +8,9 @@ module Lainbit.Exam
   , Mock
   , Taken
   , Part
+  , Drill
+  , Origin(..)
+  , Tally
   , Sheet
   , Roster
   , blank
@@ -39,6 +42,11 @@ module Lainbit.Exam
   , hitsOf
   , totalOf
   , weakest
+  , weakTracks
+  , drill
+  , undrill
+  , tallyOf
+  , drilledOn
   , isMarked
   , duration
   , scoreOf
@@ -46,6 +54,7 @@ module Lainbit.Exam
 
 import Prelude
 
+import Control.Alt ((<|>))
 import Data.Argonaut.Core (Json)
 import Data.Argonaut.Decode (class DecodeJson, JsonDecodeError(..), decodeJson)
 import Data.Argonaut.Encode (class EncodeJson, encodeJson)
@@ -110,6 +119,26 @@ type Essay =
 
 type Part = { area :: String, right :: Int, total :: Int }
 
+data Origin = Bank | Paper
+
+derive instance Eq Origin
+
+instance EncodeJson Origin where
+  encodeJson = encodeJson <<< case _ of
+    Bank -> "bank"
+    Paper -> "paper"
+
+instance DecodeJson Origin where
+  decodeJson :: Json -> Either JsonDecodeError Origin
+  decodeJson json = decodeJson json >>= case _ of
+    "bank" -> Right Bank
+    "paper" -> Right Paper
+    _ -> Left (UnexpectedValue json)
+
+type Drill = { day :: String, track :: String, topic :: String, done :: Int, right :: Int, origin :: Origin }
+
+type Tally = { right :: Int, done :: Int }
+
 type Taken = { year :: Int, areas :: Array String, language :: Maybe String, chosen :: Object String }
 
 type Mock =
@@ -134,6 +163,7 @@ type Plan =
   , essays :: Array Essay
   , mocks :: Array Mock
   , goals :: Object Int
+  , drills :: Array Drill
   }
 
 blank :: Plan
@@ -148,6 +178,7 @@ blank =
   , essays: []
   , mocks: []
   , goals: Object.empty
+  , drills: []
   }
 
 type Roster = { id :: String, name :: String, parts :: Array Part, papers :: Maybe { label :: String, url :: String } }
@@ -210,15 +241,52 @@ percentOf :: Mock -> Int
 percentOf mock = if totalOf mock == 0 then 0 else round (100.0 * toNumber (hitsOf mock) / toNumber (totalOf mock))
 
 weakest :: Plan -> Maybe String
-weakest plan = do
+weakest plan = weakMock plan <|> (Array.head (weakTracks plan) >>= areaOf)
+  where
+  areaOf track = _.id <$> Array.find (\area -> Array.elem track area.tracks) areas
+
+weakMock :: Plan -> Maybe String
+weakMock plan = do
   mock <- Array.last (Array.sortWith _.day (Array.filter (\m -> m.exam == "enem" && hitsOf m > 0) plan.mocks))
   low <- Array.head (Array.sortWith _.right mock.parts)
   if low.right * Array.length mock.parts * 10 < hitsOf mock * 9 then Just low.area else Nothing
 
-pullOf :: Plan -> String -> Number
-pullOf plan track = toNumber (focusOf plan track) / 100.0 * (if isWeak then 1.5 else 1.0)
+drill :: Drill -> Plan -> Plan
+drill fresh plan = plan { drills = maybe (Array.snoc plan.drills fresh) added (Array.findIndex (sameDrill fresh) plan.drills) }
   where
-  isWeak = maybe false (Array.elem track <<< tracksIn) (weakest plan)
+  added index = fromMaybe plan.drills (Array.modifyAt index (\old -> old { done = old.done + fresh.done, right = old.right + fresh.right }) plan.drills)
+
+undrill :: Drill -> Plan -> Plan
+undrill gone plan = plan { drills = Array.filter (not <<< sameDrill gone) plan.drills }
+
+sameDrill :: Drill -> Drill -> Boolean
+sameDrill a b = a.day == b.day && a.track == b.track && a.topic == b.topic && a.origin == b.origin
+
+drilledOn :: Day -> String -> Plan -> Array Drill
+drilledOn day track plan = Array.filter (\d -> d.day == toIso day && d.track == track && d.origin == Paper) plan.drills
+
+tallyOf :: Array Drill -> Tally
+tallyOf = foldl (\sum d -> { right: sum.right + d.right, done: sum.done + d.done }) { right: 0, done: 0 }
+
+recentQuestions :: Int
+recentQuestions = 60
+
+weakTracks :: Plan -> Array String
+weakTracks plan = map _.track (Array.sortBy lower (Array.filter isWeak measured))
+  where
+  latest = Array.reverse (Array.sortWith _.day (Array.takeEnd 400 plan.drills))
+  recent track = foldl (\sum d -> if sum.done >= recentQuestions then sum else { right: sum.right + d.right, done: sum.done + d.done }) { right: 0, done: 0 } (Array.filter (\d -> d.track == track) latest)
+  measured = Array.filter (\t -> t.done >= 10) (map (\track -> let t = recent track in { track, right: t.right, done: t.done }) (Array.nub (map _.track latest)))
+  whole = { right: sum (map _.right measured), done: sum (map _.done measured) }
+  isWeak t = t.right * 10 < t.done * 6 || (Array.length measured >= 2 && t.right * whole.done * 100 < whole.right * t.done * 85)
+  lower a b = compare (a.right * b.done) (b.right * a.done)
+
+pullOf :: Array String -> Plan -> String -> Number
+pullOf weak plan track = toNumber (focusOf plan track) / 100.0 * (if Array.elem track weak then 1.5 else 1.0)
+
+weakAll :: Plan -> Array String
+weakAll plan = Array.nub (maybe [] tracksIn (weakMock plan) <> weakTracks plan)
+  where
   tracksIn id = maybe [] _.tracks (Array.find (\area -> area.id == id) areas)
 
 longestDay :: Plan -> Int
@@ -235,6 +303,7 @@ agendaWith :: Work -> Day -> Plan -> Array Topic -> Array Item
 agendaWith { spent, taken } day plan topics =
   if room <= 0 || daysLeft == Just 0 then [] else recalls <> special <> rehearsing <> fresh
   where
+  weak = weakAll plan
   room = minutesOn plan day - spent
   daysLeft = (\exam -> exam.day - day) <$> nextExam day plan
   isEve = daysLeft == Just 1
@@ -282,7 +351,7 @@ agendaWith { spent, taken } day plan topics =
           slots = max 1 (forStudy / 25)
           each = max 15 (min 60 (forStudy / slots) / 5 * 5)
           sizes = chunks slots
-          pick wanted = choose each wanted (taken <> recalls) plan topics
+          pick wanted = choose weak each wanted (taken <> recalls) plan topics
           short = slots - sum (map (Array.length <<< _.goals) (pick sizes))
           found = if short <= 0 then pick sizes else pick (fromMaybe sizes (Array.modifyAt 0 (\size -> min 4 (size + short)) sizes))
         in
@@ -294,7 +363,7 @@ agendaWith { spent, taken } day plan topics =
 
   practiceOn offset minutes = (item Practice (max 15 (minutes / 5 * 5))) { track = fromMaybe "SchoolMath" (Array.index wanted ((day + offset) `mod` max 1 (Array.length wanted))) }
   wanted = weighted (Array.filter (\track -> focusOf plan track > 0 && track /= "Writing") (Array.nub (map _.track topics)))
-  weighted tracks = tracks <> Array.filter (\track -> pullOf plan track > 1.0) tracks
+  weighted tracks = tracks <> Array.filter (\track -> pullOf weak plan track > 1.0) tracks
 
 item :: Kind -> Int -> Item
 item kind minutes = { kind, slug: "", track: "", goals: [], minutes, ticked: false, before: Nothing }
@@ -316,8 +385,8 @@ chunks slots = Array.filter (_ > 0) (map size (Array.range 0 (pieces - 1)))
   pieces = if slots > 9 then 4 else 3
   size index = min 4 ((slots + pieces - 1 - index) / pieces)
 
-choose :: Int -> Array Int -> Array Item -> Plan -> Array Topic -> Array Item
-choose each sizes taken plan topics = (foldl step { items: [], used: map _.slug taken, tracks: map _.track (Array.filter (\t -> t.kind == Study) taken) } sizes).items
+choose :: Array String -> Int -> Array Int -> Array Item -> Plan -> Array Topic -> Array Item
+choose weak each sizes taken plan topics = (foldl step { items: [], used: map _.slug taken, tracks: map _.track (Array.filter (\t -> t.kind == Study) taken) } sizes).items
   where
   names = Array.filter (\track -> focusOf plan track > 0) (Array.nub (map _.track topics))
 
@@ -334,7 +403,7 @@ choose each sizes taken plan topics = (foldl step { items: [], used: map _.slug 
       else Just
         { track
         , queue: Array.filter isStarted ready <> Array.filter (not <<< isStarted) ready
-        , score: toNumber covered / (toNumber (max 1 (Array.length goals)) * pullOf plan track)
+        , score: toNumber covered / (toNumber (max 1 (Array.length goals)) * pullOf weak plan track)
         }
 
   step found size = case Array.head (fitting (\c -> not (Array.elem c.track found.tracks)) <> fitting (const true)) of
@@ -352,7 +421,7 @@ choose each sizes taken plan topics = (foldl step { items: [], used: map _.slug 
     open c = { track: c.track, topic: _ } <$> Array.find (\topic -> not (Array.elem topic.slug found.used)) c.queue
 
 extra :: Day -> Plan -> Array Topic -> Maybe Item
-extra day plan topics = case choose 25 [ 2 ] taken plan topics of
+extra day plan topics = case choose (weakAll plan) 25 [ 2 ] taken plan topics of
   [] -> Array.head (agendaWith { spent: 0, taken } day (plan { minutes = map (const 45) plan.minutes }) topics)
   found -> Array.head found
   where
@@ -364,7 +433,7 @@ isDone day plan topics it = case it.kind of
   Recall -> maybe false (\kept -> kept.last == toIso day) (Object.lookup it.slug plan.kept) || maybe true (not <<< isFinished) (topicOf it.slug)
   Writing -> it.ticked || Array.any (\essay -> essay.finished == Just (toIso day)) plan.essays
   Rehearsal -> it.ticked || Array.any (\mock -> mock.day == toIso day) plan.mocks
-  Practice -> it.ticked
+  Practice -> it.ticked || not (Array.null (drilledOn day it.track plan))
   where
   topicOf slug = Array.find (\topic -> topic.slug == slug) topics
 

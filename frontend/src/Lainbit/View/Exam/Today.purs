@@ -7,12 +7,13 @@ import Data.Foldable (sum)
 import Data.Maybe (Maybe(..), maybe)
 import Effect (Effect)
 import Lainbit.Art (art, edge)
-import Lainbit.Exam (Item, Kind(..), duration, extra, forecast, forget, isDone, nextExam)
+import Lainbit.Exam (Item, Kind(..), drilledOn, duration, extra, forecast, forget, isDone, nextExam)
 import Lainbit.Exam.Clock as Clock
 import Lainbit.Exam.Days (fromIso, spoken)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, andList, counted, faceOf, pending, strip, tick, waitOf)
 import Lainbit.View.Exam.Logo (logo)
+import Lainbit.View.Exam.Tally (tally)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -159,6 +160,7 @@ errand desk index item = R.li
           , _aria: Object.singleton "label" (if item.kind == Recall then "Lembrei de " <> face.title else "Feito: " <> face.title)
           , onChange: handler_ (tick desk index item)
           }
+      , if item.kind == Practice then tally { desk, track: item.track } else empty
       ]
   }
   where
@@ -166,4 +168,5 @@ errand desk index item = R.li
   done = isDone desk.day desk.plan desk.topics item
   lines = case item.kind of
     Recall | done -> maybe [] (\text -> [ "Este assunto " <> text <> "." ]) (waitOf desk item.slug)
+    Practice | not (Array.null (drilledOn desk.day item.track desk.plan)) -> []
     _ -> face.lines

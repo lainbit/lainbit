@@ -18,7 +18,7 @@ import Lainbit.Exam.Questions as Bank
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
 import Lainbit.Types (Topic)
-import Lainbit.View.Exam.Desk (Desk, strip)
+import Lainbit.View.Exam.Desk (Desk, answeredDrill, strip)
 import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Exam.Paper (Mark(..), paper)
 import Lainbit.View.Select (Align(..), select)
@@ -94,6 +94,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
     choose q letter = when (picked == Nothing) do
       setPicked (Just letter)
       Bank.reviseAnswers (Bank.answered (toIso desk.day) q letter) >>= setAnswers
+      desk.revise (answeredDrill desk q letter)
       when (letter == q.answer) Stage.petalsFrom
       desk.touch
 

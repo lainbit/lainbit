@@ -26,7 +26,7 @@ import Lainbit.Exam.Sitting as Sitting
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
-import Lainbit.View.Exam.Desk (Desk, strip)
+import Lainbit.View.Exam.Desk (Desk, answeredDrill, strip)
 import Lainbit.View.Exam.Paper (Mark(..), paper)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -115,7 +115,7 @@ mkSitting = component "ExamSitting" \{ desk, timer, id } -> React.do
           , scores
           , taken: Just { year: now.year, areas: now.areas, language: now.language, chosen: now.chosen }
           }
-      desk.revise \plan -> plan { mocks = Array.snoc plan.mocks made }
+      desk.revise \plan -> foldl (\acc q -> maybe acc (\letter -> answeredDrill desk q letter acc) (Object.lookup q.id now.chosen)) (plan { mocks = Array.snoc plan.mocks made }) questions
       void (Bank.reviseAnswers \answers -> foldl (\acc q -> maybe acc (\letter -> Bank.answered (toIso desk.day) q letter acc) (Object.lookup q.id now.chosen)) answers questions)
       Sitting.clear
       Clock.stop

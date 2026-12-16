@@ -2,7 +2,7 @@ module Lainbit.Exam.Store (load, revise, freshId, onReturn, onNumber) where
 
 import Prelude
 
-import Data.Argonaut.Core (stringify)
+import Data.Argonaut.Core (fromObject, stringify, toObject)
 import Data.Argonaut.Decode (decodeJson, parseJson)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (hush)
@@ -15,6 +15,7 @@ import Data.String.Regex.Flags as Flags
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
 import Effect.Uncurried (mkEffectFn1)
+import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, get, hear, page, thing)
 import Lainbit.Dom (store, stored)
 import Lainbit.Exam (Plan, blank)
@@ -52,7 +53,12 @@ notDigits = unsafeRegex "\\D" Flags.global
 load :: Effect Plan
 load = do
   saved <- stored storageKey
-  pure (fromMaybe blank (saved >>= \text -> hush (parseJson text >>= decodeJson)))
+  pure (fromMaybe blank (saved >>= \text -> hush (parseJson text) >>= filled >>= hush <<< decodeJson))
+  where
+  filled json = do
+    own <- toObject json
+    defaults <- toObject (encodeJson blank)
+    pure (fromObject (Object.union own defaults))
 
 revise :: (Plan -> Plan) -> Effect Plan
 revise change = do
