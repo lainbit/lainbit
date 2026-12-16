@@ -129,6 +129,12 @@
     clip-path: inset(0 0 0 2px);
   }
 
+  &.is-alarm {
+    background-image: url(art/alarm.webp);
+    background-position: -19.8px -9.9px;
+    background-size: 44.8px auto;
+  }
+
   &.is-cap {
     background-image: url(art/Career.webp);
     background-position: -16.2px -6.5px;

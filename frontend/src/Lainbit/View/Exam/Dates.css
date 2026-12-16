@@ -1,0 +1,172 @@
+.deadlines {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.deadline {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 12px 10px 10px;
+  border-radius: min(18px, var(--radius));
+  background: var(--panel);
+
+  &.is-near {
+    box-shadow: inset 0 0 0 2px var(--accent);
+  }
+
+  &.is-gone {
+    background: none;
+    opacity: 0.6;
+  }
+
+  & .warn-choice {
+    flex: none;
+  }
+}
+
+.deadline-text {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+
+  & strong {
+    font: 700 16px/1.25 var(--display);
+  }
+
+  & span {
+    color: var(--muted);
+    font-size: 14px;
+  }
+}
+
+.deadline-leaf {
+  display: grid;
+  flex: none;
+  justify-items: center;
+  width: 46px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  box-shadow: 0 6px 12px -8px rgb(0 0 0 / 0.8);
+
+  & span {
+    width: 100%;
+    padding: 3px 0 2px;
+    background: var(--tone);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  & strong {
+    padding: 5px 0 6px;
+    font: 800 19px/1 var(--display);
+  }
+}
+
+.deadline-drop {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--muted);
+
+  &:hover {
+    background: var(--raised);
+    color: var(--text);
+  }
+
+  & .icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.deadline-edit {
+  flex: none;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.deadline-form {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+
+  & h2 {
+    margin-bottom: 0;
+  }
+
+  & .date-pick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+.deadline-sources {
+  margin: 0;
+  font-size: 14px;
+}
+
+.deadline-alerts {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+
+  & a {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    width: fit-content;
+    padding: 8px 18px 8px 8px;
+    border-radius: min(16px, var(--radius));
+    background: color-mix(in srgb, var(--accent) 14%, var(--panel));
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  & a:hover {
+    background: color-mix(in srgb, var(--accent) 22%, var(--panel));
+  }
+
+  & .deadline-leaf span {
+    background: var(--accent);
+  }
+
+  & strong, & small {
+    display: block;
+  }
+
+  & strong {
+    font: 700 15px/1.25 var(--display);
+  }
+
+  & small {
+    color: var(--muted);
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .deadline {
+    flex-wrap: wrap;
+  }
+
+  .deadline-text {
+    flex-basis: calc(100% - 140px);
+  }
+}

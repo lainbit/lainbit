@@ -143,6 +143,7 @@ strip here = R.nav
       , { corner: Mocks, label: "Simulados" }
       , { corner: Questions "", label: "Questões" }
       , { corner: Sisu, label: "Sisu" }
+      , { corner: Dates, label: "Datas" }
       ]
   }
   where

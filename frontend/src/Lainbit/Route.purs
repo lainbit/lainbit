@@ -49,7 +49,7 @@ data Route
 
 derive instance Eq Route
 
-data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Sitting String | Sisu | Questions String | Setup
+data Corner = Today | Week | Subjects | Essays | EssayOn String | Mocks | Sitting String | Sisu | Dates | Questions String | Setup
 
 derive instance Eq Corner
 
@@ -116,6 +116,7 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "vestibular", "prova" ] -> Exam (Sitting "")
   [ "#", "vestibular", "prova", id ] -> Exam (Sitting (decodeSegment id))
   [ "#", "vestibular", "sisu" ] -> Exam Sisu
+  [ "#", "vestibular", "datas" ] -> Exam Dates
   [ "#", "vestibular", "questoes" ] -> Exam (Questions "")
   [ "#", "vestibular", "questoes", slug ] -> Exam (Questions (decodeSegment slug))
   [ "#", "vestibular", "ajustes" ] -> Exam Setup
@@ -147,6 +148,7 @@ href = case _ of
     Sitting "" -> "/prova"
     Sitting id -> "/prova/" <> encodeSegment id
     Sisu -> "/sisu"
+    Dates -> "/datas"
     Questions "" -> "/questoes"
     Questions slug -> "/questoes/" <> encodeSegment slug
     Setup -> "/ajustes"
