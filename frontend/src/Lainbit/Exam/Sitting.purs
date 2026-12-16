@@ -13,19 +13,15 @@ module Lainbit.Exam.Sitting
 
 import Prelude
 
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Foldable (sum)
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (joinWith)
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Browser (get, page, run, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Exam (Part, areas)
 import Lainbit.Exam.Questions (Question, Shelf)
 import Lainbit.Exam.Questions as Bank
@@ -100,15 +96,13 @@ responsesIn :: String -> Array Question -> Object String -> Array Response
 responsesIn area questions chosen = map (\q -> { id: q.id, right: Object.lookup q.id chosen == Just q.answer }) (Array.filter (\q -> q.area == area) questions)
 
 load :: Effect (Maybe Sitting)
-load = do
-  saved <- stored storageKey
-  pure (saved >>= \text -> hush (parseJson text >>= decodeJson))
+load = Storage.read storageKey
 
 save :: Sitting -> Effect Unit
-save sitting = store storageKey (stringify (encodeJson sitting))
+save = Storage.write storageKey
 
 clear :: Effect Unit
-clear = get "localStorage" page >>= run "removeItem" [ thing storageKey ]
+clear = Storage.remove storageKey
 
-storageKey :: String
-storageKey = "lainbit.sitting"
+storageKey :: Key Sitting
+storageKey = Storage.key "lainbit.sitting"

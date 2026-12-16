@@ -10,27 +10,22 @@ module Lainbit.Teachers
 
 import Prelude
 
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Maybe (Maybe, fromMaybe)
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Types (Lesson, Topic)
 
 type Teachers = Object String
 
 load :: Effect Teachers
-load = do
-  saved <- stored storageKey
-  pure (fromMaybe Object.empty (saved >>= \text -> hush (parseJson text >>= decodeJson)))
+load = fromMaybe Object.empty <$> Storage.read storageKey
 
 save :: Teachers -> Effect Unit
-save = store storageKey <<< stringify <<< encodeJson
+save = Storage.write storageKey
 
 prefer :: String -> Maybe String -> Teachers -> Teachers
 prefer track teacher = Object.alter (const teacher) track
@@ -46,5 +41,5 @@ arranged favourite lessons = chosen.yes <> chosen.no
 available :: Array Topic -> Array String
 available = Array.nub <<< map _.teacher <<< Array.concatMap _.lessons
 
-storageKey :: String
-storageKey = "lainbit.teachers"
+storageKey :: Key Teachers
+storageKey = Storage.key "lainbit.teachers"

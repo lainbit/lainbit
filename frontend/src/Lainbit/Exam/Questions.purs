@@ -31,11 +31,10 @@ module Lainbit.Exam.Questions
 import Prelude
 
 import Control.Promise (toAffE)
-import Data.Argonaut.Core (Json, stringify)
-import Data.Argonaut.Decode (class DecodeJson, decodeJson, parseJson, printJsonDecodeError)
-import Data.Argonaut.Encode (encodeJson)
+import Data.Argonaut.Core (Json)
+import Data.Argonaut.Decode (class DecodeJson, decodeJson, printJsonDecodeError)
 import Data.Array as Array
-import Data.Either (either, hush)
+import Data.Either (either)
 import Data.Foldable (foldl, sum)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), joinWith)
@@ -50,7 +49,8 @@ import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
 import Lainbit.Browser (call, get, page, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Types (Block)
 
 type Piece =
@@ -116,15 +116,13 @@ questionsIn :: Shelf -> Aff (Array Question)
 questionsIn shelf = fetchJson ("questions/" <> shelf.file)
 
 loadAnswers :: Effect Answers
-loadAnswers = do
-  saved <- stored answersKey
-  pure (fromMaybe Object.empty (saved >>= \text -> hush (parseJson text >>= decodeJson)))
+loadAnswers = fromMaybe Object.empty <$> Storage.read answersKey
 
 reviseAnswers :: (Answers -> Answers) -> Effect Answers
 reviseAnswers change = do
   before <- loadAnswers
   let after = change before
-  store answersKey (stringify (encodeJson after))
+  Storage.write answersKey after
   pure after
 
 answered :: String -> Question -> String -> Answers -> Answers
@@ -182,8 +180,8 @@ letterAt index = fromMaybe "" (Array.index letters index)
 letters :: Array String
 letters = [ "A", "B", "C", "D", "E" ]
 
-answersKey :: String
-answersKey = "lainbit.answers"
+answersKey :: Key Answers
+answersKey = Storage.key "lainbit.answers"
 
 examName :: String -> String
 examName = case _ of
@@ -214,8 +212,8 @@ languageKey = "lainbit.language"
 
 loadLanguage :: Effect String
 loadLanguage = do
-  saved <- stored languageKey
+  saved <- Storage.readText languageKey
   pure (if saved == Just "es" then "es" else "en")
 
 saveLanguage :: String -> Effect Unit
-saveLanguage = store languageKey
+saveLanguage = Storage.writeText languageKey

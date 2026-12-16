@@ -12,14 +12,12 @@ module Lainbit.Language
   , list
   , dress
   , follow
+  , settingsKey
   ) where
 
 import Prelude
 
-import Data.Argonaut.Core (toObject, toString)
-import Data.Argonaut.Parser (jsonParser)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe)
 import Data.Nullable (toMaybe)
@@ -27,9 +25,10 @@ import Data.String.Regex (test)
 import Data.String.Regex.Flags (ignoreCase)
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Effect (Effect)
-import Effect.Exception (try)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Browser (Thing, call, construct, find, get, page, run, set, thing)
 
 data Language = Portuguese | English
@@ -51,13 +50,8 @@ detected = do
 
 chosen :: Effect (Maybe String)
 chosen = do
-  stored <- try do
-    storage <- get "localStorage" page
-    toMaybe <$> call "getItem" [ thing "lainbit.settings" ] storage
-  pure do
-    text <- join (hush stored)
-    settings <- hush (jsonParser text) >>= toObject
-    Object.lookup "language" settings >>= toString
+  settings <- Storage.read settingsKey
+  pure (settings >>= Object.lookup "language")
 
 spoken :: Effect (Array String)
 spoken = do
@@ -135,3 +129,6 @@ follow :: Effect Unit
 follow = do
   wanted <- detected
   when (wanted /= code) (get "location" page >>= run "reload" [])
+
+settingsKey :: Key (Object.Object String)
+settingsKey = Storage.key "lainbit.settings"

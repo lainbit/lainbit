@@ -25,10 +25,10 @@ import Lainbit.Copy.Bytes as Bytes
 import Lainbit.Copy.Files (Note, fullCopy)
 import Lainbit.Copy.Keeps as Keeps
 import Lainbit.Copy.Storage as Storage
+import Lainbit.Storage as Store
 import Lainbit.Copy.Zip (Method(..), Packed)
 import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
-import Lainbit.Dom (store)
 import Lainbit.Words.Copy (words)
 
 bring :: Effect Unit -> (String -> Effect Unit) -> Effect Unit
@@ -78,7 +78,7 @@ isName name = name /= "" && trim name == name && length name <= 200
 
 keepAll :: Object String -> Object String -> Effect Unit
 keepAll own saved = forWithIndex_ (Keeps.join own saved) \key text ->
-  when (Object.lookup key own /= Just text) (store key text)
+  when (Object.lookup key own /= Just text) (Store.writeText key text)
 
 data Flaw = Foreign | Broken | Locked | Unpackable
 

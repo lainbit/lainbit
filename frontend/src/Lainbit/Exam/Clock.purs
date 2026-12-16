@@ -10,11 +10,7 @@ module Lainbit.Exam.Clock
 
 import Prelude
 
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Foldable (for_, sequence_, traverse_)
 import Data.Int (ceil, toNumber)
 import Data.Map (Map)
@@ -28,7 +24,8 @@ import Effect.Ref as Ref
 import Effect.Timer (IntervalId, clearInterval, setInterval, setTimeout)
 import Effect.Unsafe (unsafePerformEffect)
 import Lainbit.Browser (Thing, call, get, make, page, run, set, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 
 type Clock = { label :: String, href :: String, left :: Int, total :: Int, running :: Boolean }
 
@@ -64,7 +61,7 @@ toggle = do
 
 stop :: Effect Unit
 stop = do
-  get "localStorage" page >>= run "removeItem" [ thing storageKey ]
+  Storage.remove storageKey
   beat
   tell
 
@@ -76,13 +73,11 @@ listen effect = do
   pure (Ref.modify_ (\all -> all { effects = Map.delete next all.effects }) listeners)
 
 read :: Effect (Maybe Saved)
-read = do
-  saved <- stored storageKey
-  pure (saved >>= \text -> hush (parseJson text >>= decodeJson))
+read = Storage.read storageKey
 
 write :: Saved -> Effect Unit
 write clock = do
-  store storageKey (stringify (encodeJson clock))
+  Storage.write storageKey clock
   beat
   tell
 
@@ -141,8 +136,8 @@ ring sound output { pitch, at } = do
 now :: Effect Number
 now = get "Date" page >>= call "now" []
 
-storageKey :: String
-storageKey = "lainbit.clock"
+storageKey :: Key Saved
+storageKey = Storage.key "lainbit.clock"
 
 face :: Int -> String
 face seconds = show (seconds / 60) <> ":" <> padded (seconds `mod` 60)

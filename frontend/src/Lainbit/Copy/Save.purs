@@ -26,16 +26,15 @@ import Lainbit.Copy.Storage as Storage
 import Lainbit.Copy.Zip (Stamp)
 import Lainbit.Copy.Zip as Zip
 import Lainbit.Device as Device
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Store
 import Lainbit.Exam (Plan)
 import Lainbit.Words.Copy (words)
 
 type Latest = { day :: String, time :: String }
 
 latest :: Effect (Maybe Latest)
-latest = do
-  saved <- stored storageKey
-  pure (saved >>= \text -> hush (parseJson text >>= decodeJson))
+latest = Store.read storageKey
 
 save :: Effect { file :: String, at :: Latest }
 save = do
@@ -51,7 +50,7 @@ save = do
     backup = withKeeps kept source
   zip <- packed stamp (files at.day { notes, essays, backup })
   download file zip
-  void (try (store storageKey (stringify (encodeJson at))))
+  void (try (Store.write storageKey at))
   pure { file, at }
   where
   orFail :: forall a. Maybe a -> Effect a
@@ -109,5 +108,5 @@ dayOf { year, month, day } = joinWith "-" [ show year, padded month, padded day 
 padded :: Int -> String
 padded number = if number < 10 then "0" <> show number else show number
 
-storageKey :: String
-storageKey = "lainbit.copied"
+storageKey :: Key Latest
+storageKey = Store.key "lainbit.copied"

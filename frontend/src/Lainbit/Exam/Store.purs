@@ -2,8 +2,8 @@ module Lainbit.Exam.Store (load, revise, freshId, onReturn, onNumber) where
 
 import Prelude
 
-import Data.Argonaut.Core (fromObject, stringify, toObject)
-import Data.Argonaut.Decode (decodeJson, parseJson)
+import Data.Argonaut.Core (Json, fromObject, toObject)
+import Data.Argonaut.Decode (decodeJson)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Either (hush)
 import Data.Int as Int
@@ -17,7 +17,8 @@ import Effect (Effect)
 import Effect.Uncurried (mkEffectFn1)
 import Foreign.Object as Object
 import Lainbit.Browser (Thing, call, get, hear, page, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Exam (Plan, blank)
 import React.Basic.Events (EventHandler)
 
@@ -52,8 +53,8 @@ notDigits = unsafeRegex "\\D" Flags.global
 
 load :: Effect Plan
 load = do
-  saved <- stored storageKey
-  pure (fromMaybe blank (saved >>= \text -> hush (parseJson text) >>= filled >>= hush <<< decodeJson))
+  saved <- Storage.read storageKey
+  pure (fromMaybe blank (saved >>= filled >>= hush <<< decodeJson))
   where
   filled json = do
     own <- toObject json
@@ -64,8 +65,8 @@ revise :: (Plan -> Plan) -> Effect Plan
 revise change = do
   before <- load
   let after = change before
-  when (after /= before) (store storageKey (stringify (encodeJson after)))
+  when (after /= before) (Storage.write storageKey (encodeJson after))
   pure after
 
-storageKey :: String
-storageKey = "lainbit.exam"
+storageKey :: Key Json
+storageKey = Storage.key "lainbit.exam"

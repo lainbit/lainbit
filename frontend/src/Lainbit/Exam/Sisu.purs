@@ -18,11 +18,7 @@ module Lainbit.Exam.Sisu
 import Prelude
 
 import Control.Alt ((<|>))
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Foldable (sum)
 import Data.Int (toNumber)
 import Data.Maybe (Maybe(..), fromMaybe)
@@ -35,7 +31,8 @@ import Effect.Aff (Aff)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
 import Lainbit.Browser (call, thing)
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Exam (Plan, isMarked)
 import Lainbit.Exam.Questions (fetchJson)
 
@@ -98,12 +95,10 @@ latestScores plan = map latestIn [ "languages", "humanities", "sciences", "math"
   essay = fromMaybe 0 (fromMocks <|> marked)
 
 loadChoices :: Effect Choices
-loadChoices = do
-  saved <- stored storageKey
-  pure (fromMaybe { targets: [], mine: Nothing } (saved >>= \text -> hush (parseJson text >>= decodeJson)))
+loadChoices = fromMaybe { targets: [], mine: Nothing } <$> Storage.read storageKey
 
 saveChoices :: Choices -> Effect Unit
-saveChoices choices = store storageKey (stringify (encodeJson choices))
+saveChoices = Storage.write storageKey
 
-storageKey :: String
-storageKey = "lainbit.sisu"
+storageKey :: Key Choices
+storageKey = Storage.key "lainbit.sisu"

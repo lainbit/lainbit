@@ -6,7 +6,7 @@ import Data.Array as Array
 import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Foreign.Object as Object
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage as Storage
 import Lainbit.Exam (nextExam)
 import Lainbit.Exam.Days (spoken)
 import Lainbit.Route (Corner(..), Route(..), href)
@@ -22,7 +22,7 @@ import React.Basic.Hooks as React
 mkGroup :: Component { desk :: Desk, route :: Route }
 mkGroup = do
   timer <- mkTimer
-  saved <- stored foldedKey
+  saved <- Storage.readText foldedKey
   component "ExamGroup" \{ desk, route } -> React.do
     folded /\ setFolded <- useState' (saved == Just "sim")
 
@@ -31,7 +31,7 @@ mkGroup = do
 
       fold :: Effect Unit
       fold = do
-        store foldedKey (if folded then "nao" else "sim")
+        Storage.writeText foldedKey (if folded then "nao" else "sim")
         setFolded (not folded)
 
       count = if left == 0 then empty else R.span { className: "exam-count", title: if left == 1 then "Falta 1 coisa hoje" else "Faltam " <> show left <> " coisas hoje", children: [ R.text (show left) ] }

@@ -30,8 +30,6 @@ module Lainbit.Dom
   , reveal
   , startWriting
   , placeMenu
-  , stored
-  , store
   , onDragOver
   , onBlockKey
   , onPasteLines
@@ -45,11 +43,7 @@ module Lainbit.Dom
 
 import Prelude
 
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Foldable (for_, traverse_)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
@@ -74,9 +68,8 @@ import Unsafe.Reference (unsafeRefEq)
 import Web.DOM (Element)
 import Web.DOM.Element as Element
 import Web.DOM.Node (parentElement)
-import Web.HTML (window)
-import Web.HTML.Window as Window
-import Web.Storage.Storage as Storage
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 
 handling :: (Thing -> Effect Unit) -> EventHandler
 handling effect = mkEffectFn1 (effect <<< thing)
@@ -214,24 +207,16 @@ isAwaited name = do
   when isNamed (Ref.write Nothing awaited)
   pure isNamed
 
-stored :: String -> Effect (Maybe String)
-stored key = window >>= Window.localStorage >>= Storage.getItem key
-
-store :: String -> String -> Effect Unit
-store key content = window >>= Window.localStorage >>= Storage.setItem key content
-
 foldsOf :: String -> Effect (Array String)
-foldsOf name = do
-  saved <- try (stored (foldsKey name))
-  pure (fromMaybe [] (join (hush saved) >>= \text -> hush (parseJson text >>= decodeJson)))
+foldsOf name = fromMaybe [] <$> Storage.read (foldsKey name)
 
 keepFolds :: String -> Array String -> Effect Unit
 keepFolds name texts = void $ try
-  if Array.null texts then window >>= Window.localStorage >>= Storage.removeItem (foldsKey name)
-  else store (foldsKey name) (stringify (encodeJson texts))
+  if Array.null texts then Storage.remove (foldsKey name)
+  else Storage.write (foldsKey name) texts
 
-foldsKey :: String -> String
-foldsKey name = "lainbit.folded." <> name
+foldsKey :: String -> Key (Array String)
+foldsKey name = Storage.key ("lainbit.folded." <> name)
 
 onWindowKey :: (String -> Maybe (Effect Unit)) -> Effect (Effect Unit)
 onWindowKey decide = onWindow "keydown" \event -> do

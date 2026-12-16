@@ -32,33 +32,25 @@ import Lainbit.Device.Page (Page, fromLines, keyOf, linesFrom)
 import Lainbit.Device.Progress (Progress)
 import Lainbit.Device.Progress as Progress
 import Lainbit.Words.Copy (words)
-import Web.HTML (window)
-import Web.HTML.Window (localStorage)
-import Web.Storage.Storage (Storage)
-import Web.Storage.Storage as Storage
-
-storage :: Effect Storage
-storage = window >>= localStorage
+import Lainbit.Storage as Storage
 
 readJson :: String -> Effect (Maybe Json)
-readJson key = storage >>= Storage.getItem key >>= traverse (either throw pure <<< jsonParser)
+readJson key = Storage.readText key >>= traverse (either throw pure <<< jsonParser)
 
 writeJson :: String -> Json -> Effect Unit
 writeJson key json = do
-  written <- try (storage >>= Storage.setItem key (stringify json))
+  written <- try (Storage.writeText key (stringify json))
   case written of
     Left _ -> throw words.full
     Right _ -> pure unit
 
 isMissing :: String -> Effect Boolean
-isMissing key = isNothing <$> (storage >>= Storage.getItem key)
+isMissing key = isNothing <$> Storage.readText key
 
 pageNames :: Effect (Array String)
 pageNames = do
-  notes <- storage
-  count <- Storage.length notes
-  keys <- traverse (\index -> Storage.key index notes) (Array.filter (_ < count) (Array.range 0 count))
-  pure (Array.sortWith keyOf (Array.mapMaybe (_ >>= stripPrefix (Pattern pagePrefix)) keys))
+  keys <- Storage.names
+  pure (Array.sortWith keyOf (Array.mapMaybe (stripPrefix (Pattern pagePrefix)) keys))
 
 nameLike :: String -> Effect String
 nameLike name = fromMaybe name <<< Array.find (\other -> keyOf other == keyOf name) <$> pageNames
@@ -70,7 +62,7 @@ writeBlocks :: String -> Json -> Effect Unit
 writeBlocks name = writeJson (pagePrefix <> name)
 
 dropPage :: String -> Effect Unit
-dropPage name = storage >>= Storage.removeItem (pagePrefix <> name)
+dropPage name = Storage.removeText (pagePrefix <> name)
 
 readPage :: String -> Effect Page
 readPage name = do

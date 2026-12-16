@@ -5,7 +5,7 @@ import Prelude
 import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Foreign.Object as Object
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage as Storage
 import Lainbit.Route (Route(..), href)
 import Lainbit.View.Icon as Icon
 import React.Basic (empty)
@@ -23,7 +23,7 @@ type Props = { here :: Maybe Corner, learned :: Int, total :: Int }
 
 mkAreas :: Component Props
 mkAreas = do
-  saved <- stored foldedKey
+  saved <- Storage.readText foldedKey
   component "Areas" \{ here, learned, total } -> React.do
     folded /\ setFolded <- useState' (saved == Just "sim")
 
@@ -34,7 +34,7 @@ mkAreas = do
     let
       fold :: Effect Unit
       fold = do
-        store foldedKey (if folded then "nao" else "sim")
+        Storage.writeText foldedKey (if folded then "nao" else "sim")
         setFolded (not folded)
 
       count

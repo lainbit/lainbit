@@ -18,17 +18,14 @@ module Lainbit.Lessons
 import Prelude
 
 import Control.Alt ((<|>))
-import Data.Argonaut.Core (stringify)
-import Data.Argonaut.Decode (decodeJson, parseJson)
-import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
-import Data.Either (hush)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing)
 import Data.String (Pattern(..), split)
 import Effect (Effect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Dom (store, stored)
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Types (Lesson)
 
 data Mark = Watched | Skipped | Unhelpful
@@ -40,15 +37,13 @@ type Visit = { mark :: Maybe String, seconds :: Int }
 type Visits = Object Visit
 
 load :: Effect Visits
-load = do
-  saved <- stored storageKey
-  pure (fromMaybe Object.empty (saved >>= \text -> hush (parseJson text >>= decodeJson)))
+load = fromMaybe Object.empty <$> Storage.read storageKey
 
 revise :: (Visits -> Visits) -> Effect Visits
 revise change = do
   before <- load
   let after = change before
-  when (after /= before) (store storageKey (stringify (encodeJson after)))
+  when (after /= before) (Storage.write storageKey after)
   pure after
 
 marked :: String -> Maybe Mark -> Visits -> Visits
@@ -97,5 +92,5 @@ clock total =
   where
   padded n = (if n < 10 then "0" else "") <> show n
 
-storageKey :: String
-storageKey = "lainbit.lessons"
+storageKey :: Key Visits
+storageKey = Storage.key "lainbit.lessons"
