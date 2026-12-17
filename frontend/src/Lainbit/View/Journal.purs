@@ -274,7 +274,7 @@ topicPanel topic = panel
 
 setUpPanel :: { target :: Route, label :: String, hint :: String } -> JSX
 setUpPanel { target, label, hint } = panel
-  { tone: "tone-orange", picture: art "sheet", target, label: hint, title: label }
+  { tone: "tone-orange", picture: art "sheet", target, label: words.day.firstStep, title: label }
   (R.p { className: "day-panel-rest", children: [ R.text hint ] })
 
 invite :: Action -> JSX

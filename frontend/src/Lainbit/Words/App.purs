@@ -60,6 +60,7 @@ type Words =
       , allDone :: String
       , rest :: String
       , afterThis :: String
+      , firstStep :: String
       , lectureOf :: Int -> String -> String
       , nothingLeft :: String
       }
@@ -125,6 +126,7 @@ pt =
       , allDone: "Pronto por hoje"
       , rest: "Agora é descansar. Amanhã tem mais."
       , afterThis: "Depois desta"
+      , firstStep: "Primeiro passo"
       , lectureOf: \number topic -> "Aula " <> show number <> " de " <> topic
       , nothingLeft: "Última aula da disciplina"
       }
@@ -187,6 +189,7 @@ en =
       , allDone: "Done for today"
       , rest: "Time to rest. More tomorrow."
       , afterThis: "After this one"
+      , firstStep: "First step"
       , lectureOf: \number topic -> "Lecture " <> show number <> " of " <> topic
       , nothingLeft: "Last lecture of the course"
       }
