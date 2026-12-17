@@ -1,6 +1,7 @@
 module Lainbit.View.Notes (Props, Header, Live, LiveNote, mkNotes) where
 
 import Prelude
+import Lainbit.Dom.Event (containing, fromSynthetic, isShifted, prevent, preventing, stopping)
 import Prim hiding (Row)
 
 import Control.Alt ((<|>))
@@ -21,13 +22,12 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
-import Lainbit.Dom.Event (fromSynthetic, isShifted, prevent)
 import Lainbit.Code as Code
 import Lainbit.Code.Snippet (Snippet)
 import Lainbit.Code.Snippet as Snippet
 import Lainbit.Completion as Completion
 import Lainbit.Device.Cards (cardsIn)
-import Lainbit.Dom (focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, onPressOutside, onSweep, pageTitle, placeMenu, reveal, selectAt, selectionIn)
+import Lainbit.Dom (Range, focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, onPressOutside, onSweep, pageTitle, placeMenu, reveal, selectAt, selectionIn)
 import Lainbit.Editor.Block (Content(..), contentOf, isWidget)
 import Lainbit.Editor.Command (Command)
 import Lainbit.Editor.Command as Command
@@ -73,8 +73,7 @@ import Lainbit.View.Toolbar (toolbar)
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX, Ref, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, readRef, useEffect, useEffectAlways, useEffectOnce, useLayoutEffect, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 
@@ -149,6 +148,7 @@ mkNotes = do
     lastSwap <- useRef (Nothing :: Maybe { id :: RowId, without :: String, literal :: { text :: String, caret :: Int } })
     styles <- useRef ([] :: Array Mark)
     latest <- useRef (Outline.fromBlocks [])
+    menuReturn <- useRef (Nothing :: Maybe { id :: RowId, range :: Range })
     useEffectAlways (writeRef latest history.current *> pure (pure unit))
     notebook <- useNotebook name
 
@@ -178,6 +178,12 @@ mkNotes = do
         setFocus (Focus.landed spotted)
 
       moveTo spotted = moveIn doc spotted
+
+      backTo { id, range } =
+        let
+          text = textOf id doc
+        in
+          land (Shown range.start range.end) { id, offset: prefixLength text + (Rich.sourceRange (Format.body text) range).end }
 
       moveIn current spotted = land (At at at) spotted
         where
@@ -327,7 +333,7 @@ mkNotes = do
         focusAt "block-menu" 0
         focusAt "block-search" 0
         liftIntoView "block-menu"
-        onEscape (setOpened Nothing)
+        onEscape (setOpened Nothing *> returnFromMenu menuReturn backTo (focusAt outlineId 0))
 
     useLayoutEffect (map (\open -> { selected: open.selected, query: open.match.query }) menu) do
       placeMenu "completions"
@@ -348,6 +354,15 @@ mkNotes = do
 
       showsMenu open = not (Array.null choices) || (open.match.trigger == Completion.Command && length open.match.query <= 12)
 
+      openMenu id = do
+        writing <- case focus.caret of
+          Just at | at.id == id -> Just <<< { id, range: _ } <$> selectionIn (rowId id)
+          _ -> pure Nothing
+        writeRef menuReturn writing
+        setOpened (Just id)
+
+      closeMenu = setOpened Nothing *> returnFromMenu menuReturn backTo (focusAt outlineId 0)
+
       perform :: Command -> Effect Unit
       perform = case _ of
         Command.Undo -> travel History.undo
@@ -359,7 +374,7 @@ mkNotes = do
         Command.TurnHere kind row -> turnHere kind row
         Command.Decorate style -> decorate style
         Command.Reshape shape -> format (Command.shapeOf shape)
-        Command.OpenBlockMenu id -> setOpened (Just id)
+        Command.OpenBlockMenu id -> openMenu id
         Command.Select chosen -> setFocus (Focus.selected chosen)
         Command.Extend id -> setFocus (Focus.extended id)
         Command.Unselect -> setFocus Focus.unselected
@@ -619,7 +634,7 @@ mkNotes = do
         setDrop Nothing
 
       closing :: forall a. (a -> Effect Unit) -> a -> Effect Unit
-      closing effect value = effect value *> setOpened Nothing
+      closing effect value = effect value *> closeMenu
 
       leaveRow id = setFocus (Focus.left id)
 
@@ -636,7 +651,7 @@ mkNotes = do
                 | isOpen collapsed row doc = Inside row.id
                 | otherwise = After row.id
             when (dragged /= Nothing && drop /= Just spot) (setDrop (Just spot))
-        , onDrop: handler preventDefault \_ -> do
+        , onDrop: preventing $ do
             for_ dragged \moved -> for_ drop \spot -> for_ (Outline.relocate moved spot doc) change
             stopDragging
         , children:
@@ -708,7 +723,7 @@ mkNotes = do
         , type: "button"
         , title: words.handle
         , draggable: true
-        , onMouseDown: handler stopPropagation \_ -> pure unit
+        , onMouseDown: stopping (pure unit)
         , onDragStart: handler_ (setDragged (Just (spanOf row.id)))
         , onDragEnd: handler_ stopDragging
         , onClick: handler_ do
@@ -722,7 +737,7 @@ mkNotes = do
         , type: "button"
         , title: words.addBelow
         , tabIndex: -1
-        , onMouseDown: handler (preventDefault <<< stopPropagation) \_ -> pure unit
+        , onMouseDown: containing (pure unit)
         , onClick: handler_ (openCommands (if row.text == "" then { doc, caret: { id: row.id, offset: 0 } } else Outline.insertAfter row.id "" doc))
         , children: [ Icon.plus ]
         }
@@ -736,8 +751,8 @@ mkNotes = do
         , onUp: closing (\_ -> change (Outline.moveSpan (-1) chosen doc)) unit
         , onDown: closing (\_ -> change (Outline.moveSpan 1 chosen doc)) unit
         , onDuplicate: closing (\_ -> change (Outline.duplicate chosen doc)) unit
-        , onRemove: closing (\_ -> change (Outline.remove chosen doc) *> setFocus Focus.unselected) unit
-        , onClose: setOpened Nothing
+        , onRemove: closing (\_ -> writeRef menuReturn Nothing *> change (Outline.remove chosen doc) *> setFocus Focus.unselected) unit
+        , onClose: closeMenu
         }
         where
         chosen = spanOf row.id
@@ -932,7 +947,7 @@ mkNotes = do
                 , onFormula: format Format.formula
                 , onPage: format Format.link
                 , onLink: relink row
-                , onMore: setOpened (Just row.id)
+                , onMore: openMenu row.id
                 }
             ]
         }
@@ -1022,3 +1037,9 @@ saveLabel = case _ of
   Saved -> words.saved
   Unsaved -> words.saving
   Failed -> words.unsaved
+
+returnFromMenu :: forall a. React.Ref (Maybe a) -> (a -> Effect Unit) -> Effect Unit -> Effect Unit
+returnFromMenu back go otherwise = do
+  target <- readRef back
+  writeRef back Nothing
+  maybe otherwise go target
