@@ -28,12 +28,12 @@ type Words =
   , never :: String
   , todayAt :: String -> String
   , rowTitle :: String
-  , localOnly :: String
+  , localOnly :: { title :: String, detail :: String }
   , reminder ::
-      { tag :: String
-      , overdue :: String
+      { overdue :: String
       , unsaved :: String
-      , lastSaved :: Int -> String
+      , away :: Int -> String
+      , none :: String
       , why :: String
       , save :: String
       , later :: String
@@ -90,8 +90,8 @@ pt =
           ]
       }
   , onlyHere:
-      [ "Suas notas ficam só neste navegador. "
-      , "Se ele for limpo ou o aparelho trocar, elas somem. "
+      [ "Todos os seus dados ficam só neste navegador. "
+      , "Se ele for limpo ou o aparelho trocar, eles somem. "
       , "Guarde uma cópia de vez em quando."
       ]
   , download: "Baixar minhas notas"
@@ -107,15 +107,18 @@ pt =
   , latest: "Última cópia "
   , never: "Você ainda não baixou nenhuma cópia"
   , todayAt: \time -> "hoje, às " <> time
-  , rowTitle: "Baixar um arquivo com todas as suas notas"
-  , localOnly: "Sem sincronização por enquanto. Suas notas ficam só neste navegador."
+  , rowTitle: "Baixar uma cópia de todos os seus dados"
+  , localOnly:
+      { title: "Dados só neste navegador"
+      , detail: "Limpar o navegador ou trocar de aparelho apaga tudo."
+      }
   , reminder:
-      { tag: "Lembrete"
-      , overdue: "Faz tempo que você não salva o seu progresso"
+      { overdue: "Faz tempo que você não salva o seu progresso"
       , unsaved: "Você ainda não salvou o seu progresso"
-      , lastSaved: \days -> "A última cópia foi há " <> show days <> " dias."
-      , why: "Suas notas ficam só neste navegador. Baixe uma cópia para não perder nada se limpar o navegador ou trocar de aparelho."
-      , save: "Salvar agora"
+      , away: \days -> show days <> " dias sem cópia"
+      , none: "Nenhuma cópia ainda"
+      , why: "Seus dados ficam só neste navegador. Uma cópia no computador evita perder tudo."
+      , save: "Baixar meus dados"
       , later: "Depois"
       }
   , rowLabel: "Baixar notas"
@@ -166,8 +169,8 @@ en =
           ]
       }
   , onlyHere:
-      [ "Your notes live only in this browser. "
-      , "If it gets cleared or you switch devices, they're gone. "
+      [ "All your data lives only in this browser. "
+      , "If it gets cleared or you switch devices, it's gone. "
       , "Download a backup every now and then."
       ]
   , download: "Download my notes"
@@ -183,15 +186,18 @@ en =
   , latest: "Last backup "
   , never: "You haven't downloaded a backup yet"
   , todayAt: \time -> "today at " <> time
-  , rowTitle: "Download a file with all your notes"
-  , localOnly: "No sync yet. Your notes live only in this browser."
+  , rowTitle: "Download a backup of all your data"
+  , localOnly:
+      { title: "Data only in this browser"
+      , detail: "Clearing the browser or switching devices erases everything."
+      }
   , reminder:
-      { tag: "Reminder"
-      , overdue: "It's been a while since you saved your progress"
+      { overdue: "It's been a while since you saved your progress"
       , unsaved: "You haven't saved your progress yet"
-      , lastSaved: \days -> "Your last backup was " <> show days <> " days ago."
-      , why: "Your notes live only in this browser. Download a backup so nothing is lost if you clear the browser or switch devices."
-      , save: "Save now"
+      , away: \days -> show days <> " days without a backup"
+      , none: "No backup yet"
+      , why: "Your data lives only in this browser. A backup on your computer keeps it safe."
+      , save: "Download my data"
       , later: "Later"
       }
   , rowLabel: "Download notes"

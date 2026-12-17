@@ -3,6 +3,7 @@ module Lainbit.View.Reminder (reminder) where
 import Prelude
 
 import Effect (Effect)
+import Foreign.Object as Object
 import Lainbit.Art (art)
 import Lainbit.Copy.Reminder (Due(..))
 import Lainbit.View.Icon as Icon
@@ -17,28 +18,25 @@ reminder { due, save, later } = R.aside
   , role: "status"
   , children:
       [ R.div { className: "copy-reminder-art", children: [ art "parcel" ] }
+      , R.button
+          { type: "button"
+          , className: "copy-reminder-close"
+          , title: words.reminder.later
+          , _aria: Object.singleton "label" words.reminder.later
+          , onClick: handler_ later
+          , children: [ Icon.close ]
+          }
       , R.div
           { className: "copy-reminder-text"
           , children:
-              [ R.span { className: "copy-reminder-tag", children: [ R.text words.reminder.tag ] }
+              [ R.span { className: "copy-reminder-badge", children: [ R.text badge ] }
               , R.strong_ [ R.text title ]
-              , R.p_ [ R.text detail ]
-              , R.div
-                  { className: "copy-reminder-actions"
-                  , children:
-                      [ R.button
-                          { type: "button"
-                          , className: "primary"
-                          , onClick: handler_ save
-                          , children: [ Icon.down, R.text words.reminder.save ]
-                          }
-                      , R.button
-                          { type: "button"
-                          , className: "copy-reminder-later"
-                          , onClick: handler_ later
-                          , children: [ R.text words.reminder.later ]
-                          }
-                      ]
+              , R.p_ [ R.text words.reminder.why ]
+              , R.button
+                  { type: "button"
+                  , className: "primary"
+                  , onClick: handler_ save
+                  , children: [ Icon.down, R.text words.reminder.save ]
                   }
               ]
           }
@@ -49,6 +47,6 @@ reminder { due, save, later } = R.aside
     Overdue _ -> words.reminder.overdue
     Unsaved -> words.reminder.unsaved
 
-  detail = case due of
-    Overdue days -> words.reminder.lastSaved days <> " " <> words.reminder.why
-    Unsaved -> words.reminder.why
+  badge = case due of
+    Overdue days -> words.reminder.away days
+    Unsaved -> words.reminder.none

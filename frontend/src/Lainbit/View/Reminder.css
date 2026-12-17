@@ -1,26 +1,23 @@
 .copy-reminder {
-  --wash: color-mix(in srgb, var(--accent) 16%, var(--raised));
-
   position: fixed;
   right: 20px;
   bottom: 88px;
   z-index: 8;
   display: grid;
-  grid-template-columns: 116px 1fr;
+  grid-template-columns: 112px 1fr;
   gap: 18px;
   align-items: center;
-  width: min(480px, calc(100vw - 40px));
-  padding: 16px 20px 16px 16px;
-  border: 1.5px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  width: min(440px, calc(100vw - 40px));
+  padding: 18px 22px 18px 18px;
   border-radius: min(28px, var(--radius));
-  background: var(--wash);
+  background: var(--raised);
   color: var(--text);
-  animation: copy-reminder-rise 360ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  animation: copy-reminder-rise 380ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
 
   @media (max-width: 520px) {
     right: 12px;
     width: calc(100vw - 24px);
-    grid-template-columns: 76px 1fr;
+    grid-template-columns: 84px 1fr;
     gap: 14px;
   }
 
@@ -30,24 +27,58 @@
 }
 
 .copy-reminder-art {
+  position: relative;
   display: grid;
   aspect-ratio: 1;
-  overflow: hidden;
-  border-radius: min(22px, var(--radius));
-  background: color-mix(in srgb, var(--accent) 34%, var(--raised));
   place-items: center;
 
+  &::before {
+    position: absolute;
+    inset: 4px;
+    border-radius: 999px;
+    background: var(--bg);
+    content: "";
+  }
+
   & .art {
-    width: 118%;
-    height: 118%;
-    object-fit: cover;
+    position: relative;
+    width: 124%;
+    height: 124%;
+    margin-top: -14%;
+    object-fit: contain;
+    pointer-events: none;
+  }
+}
+
+.copy-reminder-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  place-items: center;
+
+  &:hover {
+    background: color-mix(in srgb, var(--text) 10%, transparent);
+    color: var(--text);
+  }
+
+  & .icon {
+    width: 16px;
+    height: 16px;
   }
 }
 
 .copy-reminder-text {
   display: grid;
-  gap: 4px;
+  gap: 6px;
   min-width: 0;
+  padding-right: 18px;
 
   & strong {
     font-family: var(--display);
@@ -58,46 +89,31 @@
   }
 
   & p {
-    margin: 2px 0 10px;
+    margin: 0 0 8px;
     color: var(--muted);
     font-size: 14px;
     line-height: 1.5;
     text-wrap: pretty;
   }
+
+  & .primary {
+    justify-self: start;
+  }
 }
 
-.copy-reminder-tag {
+.copy-reminder-badge {
   justify-self: start;
-  padding: 3px 10px;
+  padding: 4px 10px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--accent) 30%, transparent);
-  color: var(--text);
+  background: var(--accent);
+  color: var(--ink);
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.copy-reminder-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  align-items: center;
-
-  & .copy-reminder-later {
-    background: transparent;
-    color: var(--muted);
-
-    &:hover {
-      background: color-mix(in srgb, var(--accent) 22%, transparent);
-      color: var(--text);
-    }
-  }
 }
 
 @keyframes copy-reminder-rise {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(16px);
   }
 }

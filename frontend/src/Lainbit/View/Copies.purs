@@ -63,24 +63,28 @@ copies { today, latest, file, save, bring } = R.div
 
 copyRow :: Props -> JSX
 copyRow { today, latest, file, save } = fragment
-  [ R.p { className: "local-only", children: [ R.text words.localOnly ] }
-  , row
+  [ R.div
+      { className: "local-only"
+      , children:
+          [ R.strong_ [ R.text words.localOnly.title ]
+          , R.p_ [ R.text words.localOnly.detail ]
+          ]
+      }
+  , R.button
+      { type: "button"
+      , className: "copy-row"
+      , title: words.rowTitle
+      , onClick: handler_ save
+      , children:
+          [ R.span { className: "exam-mark is-parcel" }
+          , R.span { className: "tree-name", children: [ R.text words.rowLabel ] }
+          , case file of
+              Just _ -> fresh
+              Nothing -> maybe empty age latest
+          ]
+      }
   ]
   where
-  row = R.button
-    { type: "button"
-    , className: "copy-row"
-    , title: words.rowTitle
-    , onClick: handler_ save
-    , children:
-        [ R.span { className: "exam-mark is-parcel" }
-        , R.span { className: "tree-name", children: [ R.text words.rowLabel ] }
-        , case file of
-            Just _ -> fresh
-            Nothing -> maybe empty age latest
-        ]
-    }
-
   fresh = R.span
     { className: "copy-when is-fresh"
     , role: "status"
