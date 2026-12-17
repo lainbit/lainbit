@@ -128,13 +128,26 @@
     background: #342d44;
   }
 
-  & .actions button.primary {
+  & .actions :is(button, .button).primary {
+    padding: 11px 20px;
     background: var(--paper);
     color: var(--ink);
+    font-size: 16px;
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.16);
   }
 
-  & .actions button.primary:hover {
+  & .actions :is(button, .button).primary:hover {
     background: #fff;
+  }
+
+  & .actions button.quiet {
+    background: color-mix(in srgb, var(--paper) 38%, transparent);
+    color: var(--ink);
+    backdrop-filter: blur(4px);
+  }
+
+  & .actions button.quiet:hover {
+    background: color-mix(in srgb, var(--paper) 62%, transparent);
   }
 
   & .greeting {

@@ -174,7 +174,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
   ordered = Array.concatMap (Teachers.arranged favourite <<< _.lessons) (slices topic) <> Teachers.arranged favourite (looseLessons topic)
 
   watch lesson = R.a
-    { className: "button"
+    { className: "button primary"
     , href: href (roomOf topic lesson)
     , title: lesson.title
     , children:
@@ -184,20 +184,25 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
         ]
     }
 
-  actions = statusActions <> Array.fromFoldable (watch <$> Lessons.upcoming classroom.visits ordered) <>
-    [ button words.topic.jot "" (startWriting notesId) ]
+  actions = case Lessons.upcoming classroom.visits ordered of
+    Just lesson -> [ watch lesson ] <> map (choice "") statusActions <> [ jot ]
+    Nothing -> map (choice "primary") statusActions <> [ jot ]
+
+  choice strong { label, isMain, effect } = button label (if isMain then strong else "quiet") effect
+
+  jot = button words.topic.jot "quiet" (startWriting notesId)
 
   notesId = "topic-notes"
 
   statusActions = case topic.status of
-    Learned -> [ button words.topic.studyAgain "" (mark (Just "Studying")) ]
+    Learned -> [ { label: words.topic.studyAgain, isMain: true, effect: mark (Just "Studying") } ]
     Learning ->
-      [ button words.topic.markLearned "primary" learn
-      , button words.topic.restart "" (update topic.slug { mark: Nothing, doneGoals: [] })
+      [ { label: words.topic.markLearned, isMain: true, effect: learn }
+      , { label: words.topic.restart, isMain: false, effect: update topic.slug { mark: Nothing, doneGoals: [] } }
       ]
     _ ->
-      [ button words.topic.start "primary" (mark (Just "Studying"))
-      , button words.topic.known "" learn
+      [ { label: words.topic.start, isMain: true, effect: mark (Just "Studying") }
+      , { label: words.topic.known, isMain: false, effect: learn }
       ]
 
   button label kind effect = R.button
