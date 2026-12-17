@@ -41,14 +41,14 @@
     font-weight: 800;
     line-height: 0.98;
     letter-spacing: -0.025em;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
 
     @media (min-width: 761px) {
       font-size: 52px;
     }
 
     @media (max-width: 760px) {
-      max-width: calc(100% - 128px);
+      max-width: none;
       font-size: clamp(28px, 9.4vw, 37px);
     }
   }

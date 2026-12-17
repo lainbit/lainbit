@@ -151,3 +151,22 @@
   gap: 8px;
   min-width: 0;
 }
+
+@media (max-width: 760px) {
+  .question-filters {
+    min-width: 0;
+
+    & > :is(.exam-chips, .question-years) {
+      flex-wrap: nowrap;
+      margin-inline: -16px;
+      padding-inline: 16px;
+      overflow-x: auto;
+      scroll-padding-inline: 16px;
+      scrollbar-width: none;
+    }
+
+    & > :is(.exam-chips, .question-years) > * {
+      flex: none;
+    }
+  }
+}
