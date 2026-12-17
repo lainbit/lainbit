@@ -26,7 +26,7 @@ completions props = R.div
   { id: "completions"
   , className: "menu"
   , role: "listbox"
-  , children: Array.concat (Array.mapWithIndex (choice props) props.choices) <>
+  , children: listed <>
       [ R.div
           { key: "foot"
           , className: "menu-foot"
@@ -35,6 +35,10 @@ completions props = R.div
           }
       ]
   }
+  where
+  listed
+    | Array.null props.choices = [ R.div { key: "empty", className: "menu-empty", children: [ R.text words.noCommand ] } ]
+    | otherwise = Array.concat (Array.mapWithIndex (choice props) props.choices)
 
 choice :: Props -> Int -> Item -> Array JSX
 choice props index item = heading <> [ itemRow props index item ]

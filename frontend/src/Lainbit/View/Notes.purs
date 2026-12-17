@@ -342,6 +342,8 @@ mkNotes = do
 
       isFocused row = map _.id caret == Just row.id
 
+      showsMenu open = not (Array.null choices) || (open.match.trigger == Completion.Command && length open.match.query <= 12)
+
       perform :: Command -> Effect Unit
       perform = case _ of
         Command.Undo -> travel History.undo
@@ -373,7 +375,7 @@ mkNotes = do
       onKey row press = map perform (fromMenu <|> Command.blockKey { row, doc, visible: visibleDoc, collapsed } press)
         where
         fromMenu = case menu of
-          Just open | not (Array.null choices) -> Command.menuKey row choices open press
+          Just open | showsMenu open -> Command.menuKey row choices open press
           _ -> Nothing
 
       onSelectionKey press = do
@@ -874,9 +876,9 @@ mkNotes = do
           }
 
       editor row = R.div
-        { className: "block-editor"
+        { className: if isRule then "block-editor is-rule" else "block-editor"
         , children:
-            [ R.div { className: "block-mirror", children: Markup.live (Format.body row.text) <> [ R.text " " ] }
+            [ R.div { className: "block-mirror", children: if isRule then [ R.hr {} ] else Markup.live (Format.body row.text) <> [ R.text " " ] }
             , inlineMath row
             , R.textarea
                 { id: rowId row.id
@@ -896,7 +898,7 @@ mkNotes = do
                 , onBlur: onLeave (setFocus (Focus.left row.id <<< Focus.closedMenu))
                 }
             , case menu of
-                Just open | not (Array.null choices) -> completions
+                Just open | showsMenu open -> completions
                   { choices
                   , menu: open
                   , onPoint: perform <<< Command.PointMenu
@@ -917,6 +919,8 @@ mkNotes = do
                 }
             ]
         }
+        where
+        isRule = row.text == "---"
 
       copying row = onCopyRange \range -> Just (Rich.copied (Format.body row.text) range)
 

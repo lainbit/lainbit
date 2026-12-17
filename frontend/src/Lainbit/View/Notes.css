@@ -296,7 +296,7 @@
 .is-selected {
   &::after {
     position: absolute;
-    inset: 1px -8px 1px -8px;
+    inset: 1px -8px 1px -36px;
     border-radius: 6px;
     background: color-mix(in srgb, var(--select) 20%, transparent);
     content: "";
@@ -432,6 +432,22 @@
 
 .block-mirror {
   pointer-events: none;
+}
+
+.block-editor.is-rule {
+  align-items: center;
+
+  & textarea {
+    caret-color: transparent;
+  }
+
+  & textarea::selection {
+    background: none;
+  }
+
+  & hr {
+    background: var(--tone);
+  }
 }
 
 .selection-bar {
@@ -605,6 +621,12 @@
   &.is-active {
     background: color-mix(in srgb, var(--text) 9%, transparent);
   }
+}
+
+.menu-empty {
+  padding: 10px 8px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .menu-foot {

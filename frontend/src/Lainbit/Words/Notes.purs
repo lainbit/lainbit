@@ -50,6 +50,7 @@ type Words =
       , text :: String
       }
   , closeMenu :: String
+  , noCommand :: String
   , saved :: String
   , saving :: String
   , unsaved :: String
@@ -113,6 +114,7 @@ pt =
       , text: "Escreva, ou aperte / para ver os comandos"
       }
   , closeMenu: "Fechar menu"
+  , noCommand: "Nenhum comando com esse nome"
   , saved: "Salvo"
   , saving: "Salvando..."
   , unsaved: "Não salvo"
@@ -173,6 +175,7 @@ en =
       , text: "Write, or press / for commands"
       }
   , closeMenu: "Close menu"
+  , noCommand: "No command by that name"
   , saved: "Saved"
   , saving: "Saving..."
   , unsaved: "Not saved"

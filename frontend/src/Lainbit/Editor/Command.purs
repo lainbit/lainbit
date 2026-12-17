@@ -104,6 +104,7 @@ blockKey context@{ row, doc, visible, collapsed } press
       "s" | press.shift -> Just (Decorate Strike)
       "h" | press.shift -> Just (Decorate Highlight)
       "/" -> Just (OpenBlockMenu row.id)
+      "d" -> Just (Change (Outline.duplicate (Outline.single row.id) doc))
       "a" | press.start == 0 && press.end == String.length press.value -> selectAll visible
       "." | Outline.hasChildren row.id doc -> Just (Fold row.id)
       _ -> Nothing
@@ -112,6 +113,11 @@ blockKey context@{ row, doc, visible, collapsed } press
       "ArrowDown" -> Just (Restructure row.id (Outline.moveDown (caretIn row press) doc))
       _ -> Nothing
   | otherwise = case press.key of
+      "Enter" | isRule -> Just (Apply (Outline.insertAfter row.id "" doc))
+      "Backspace" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
+      "Delete" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
+      "ArrowLeft" | isRule -> MoveTo <$> Outline.caretAbove row.id visible
+      "ArrowRight" | isRule -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
       "Enter"
         | not press.shift && isEnd, Just language <- fenceOf row.text ->
             Just (Replace (Outline.setText row.id (Snippet.toText { language, code: "" }) doc) { id: row.id, offset: 0 })
@@ -139,6 +145,7 @@ blockKey context@{ row, doc, visible, collapsed } press
       _ -> Nothing
   where
   before = prefixLength row.text
+  isRule = row.text == "---"
   at = Rich.sourceRange (Format.body row.text) { start: press.start, end: press.end }
   isStart = press.start == 0 && press.end == 0
   isEnd = press.start == press.end && press.end == String.length press.value
@@ -151,8 +158,10 @@ enter :: Context -> { start :: Int, end :: Int } -> Maybe Command
 enter { row, doc, collapsed } range = case Format.continuing row.text of
   Just _ | Format.kindOf row.text == Format.Toggle && isOpen collapsed row doc && range.start == length (Rich.shown (Format.body row.text)) ->
     Just (Apply (Outline.insertAfter row.id "" doc))
+  Just { isBare: false } | Format.kindOf row.text == Format.Toggle && not (Outline.hasChildren row.id doc) && range.start == length (Rich.shown (Format.body row.text)) ->
+    Just (Apply (Outline.addChild row.id doc))
   Just { next, isBare }
-    | isBare -> Just (replaced (cleared row.id doc))
+    | isBare -> Just (replaced (maybe (cleared row.id doc) identity (Outline.outdentRow { id: row.id, offset: length row.text } doc)))
     | otherwise -> do
         edit <- divided (length lead + length before)
         created <- rowOf edit.caret.id edit.doc
@@ -207,6 +216,11 @@ selectionKey { selection, span, doc, visible } press = decided
     index <- Array.findIndex (\row -> row.id == selection.head) visible.rows
     next <- Array.index visible.rows (index + delta)
     pure (if press.shift then Extend next.id else selectRow next.id)
+
+dropRow :: RowId -> Doc -> Doc -> Command
+dropRow id visible doc = case erased (Outline.single id) visible doc of
+  { doc: left, caret: Just caret } -> Replace left caret
+  { doc: left } -> Change left
 
 selectRow :: RowId -> Command
 selectRow id = Select { anchor: id, head: id }
