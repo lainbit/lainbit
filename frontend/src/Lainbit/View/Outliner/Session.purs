@@ -226,12 +226,31 @@ useSession { name, onError, onSaved, onSpot } = coerceHook React.do
         Just _ -> setFinished (Just { id, kept: false }) *> Stage.shower
         Nothing -> setFinished Nothing *> when (Format.kindOf text == Format.Done) Stage.petalsFrom
 
-    travel step = document.travel step >>= \moved -> for_ moved \current -> do
-      setFinished Nothing
-      setFocus Focus.closedMenu
-      for_ (Outline.changedAt doc current) \spotted -> do
-        unfoldTo spotted.id current
-        moveIn current spotted
+    travel step = do
+      kept <- keptSelection
+      moved <- document.travel step
+      for_ moved \current -> do
+        setFinished Nothing
+        setFocus Focus.closedMenu
+        for_ (Outline.changedAt doc current) \spotted -> do
+          unfoldTo spotted.id current
+          case kept of
+            Just held | held.id == spotted.id && sameWords spotted.id current ->
+              let
+                text = textOf spotted.id current
+              in
+                land (Shown held.range.start held.range.end) { id: spotted.id, offset: prefixLength text + (Rich.sourceRange (Format.body text) held.range).end }
+            _ -> moveIn current spotted
+
+    keptSelection = case caret of
+      Just at -> do
+        range <- selectionIn (blockId name at.id)
+        pure (if range.start /= range.end then Just { id: at.id, range } else Nothing)
+      Nothing -> pure Nothing
+
+    sameWords id current = wordsOf doc == wordsOf current
+      where
+      wordsOf from = Rich.shown (Format.body (textOf id from))
 
     toggle id = do
       let isHidingCaret = maybe false (\spotted -> Array.elem id (Outline.ancestors spotted.id doc)) caret

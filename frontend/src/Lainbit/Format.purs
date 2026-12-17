@@ -229,10 +229,10 @@ link { text, start, end } =
   opening = "[[" <> slice start end text
 
 task :: Span -> Result
-task { text, end } = { text: next, start: caret, caret }
+task { text, start, end } = { text: next, start: moved start, caret: moved end }
   where
   next = cycleTask text
-  caret = max 0 (end + length next - length text)
+  moved at = max 0 (at + length next - length text)
 
 afterQuestion :: Span -> Boolean
 afterQuestion { text, start, end } = case stripSuffix (Pattern " #card") text of
