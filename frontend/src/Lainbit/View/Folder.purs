@@ -172,7 +172,7 @@ folderNote { link, at, choose, resume } = case link of
             { type: "button"
             , className: "local-only-folder"
             , onClick: handler_ choose
-            , children: [ R.text words.folder.sideChoose ]
+            , children: [ Icon.folder, R.text words.folder.sideChoose ]
             }
         ]
     }

@@ -69,6 +69,7 @@ module Lainbit.View.Icon
   , back
   , heart
   , arrow
+  , folder
   ) where
 
 import Data.Functor (map)
@@ -330,3 +331,6 @@ camera = icon [ "M4.5 9A2 2 0 0 1 6.5 7h2l1.5-2h4l1.5 2h2a2 2 0 0 1 2 2v8a2 2 0 
 
 branches :: JSX
 branches = icon [ "M12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z", "M13.5 12H17", "M10.5 12H7", "M17 12l2-4", "M17 12l2 4", "M7 12L5 8", "M7 12l-2 4" ]
+
+folder :: JSX
+folder = icon [ "M3.5 7.5a2 2 0 012-2h4l2 2h7a2 2 0 012 2v8a2 2 0 01-2 2h-13a2 2 0 01-2-2z", "M12 11v5", "M9.5 13.5L12 16l2.5-2.5" ]
