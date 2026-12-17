@@ -33,6 +33,7 @@ type Props =
   , onSource :: Spot -> Effect Unit
   , onSpot :: Spot -> Effect Unit
   , onDone :: Effect Unit
+  , onNext :: Effect Unit
   , onUp :: Maybe (Effect Unit)
   , onDown :: Maybe (Effect Unit)
   , onClear :: Effect Unit
@@ -71,7 +72,7 @@ panel props = R.div
           , onSelect: onEdit props.onSpot
           , onKeyDown: keyHandler \press -> case press.key of
               "Escape" -> Just props.onDone
-              "Enter" | not press.shift -> Just props.onDone
+              "Enter" | not press.shift -> Just props.onNext
               "ArrowUp" | press.start == 0 && press.end == 0 -> props.onUp
               "ArrowDown" | press.start == String.length press.value -> props.onDown
               "Backspace" | press.value == "" -> Just props.onClear

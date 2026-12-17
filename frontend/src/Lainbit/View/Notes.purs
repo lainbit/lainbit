@@ -595,9 +595,10 @@ mkNotes = do
         writeRef lastSwap (swap <#> \found -> { id: row.id, without: found.without, literal: retyped })
         writeRef styles []
         writeRef resting (Just { id: row.id, offset: offset - prefixLength text })
-        if prefixLength text == length before && Rich.shown (Format.body text) == value then
-          setFocus (Focus.menuFor (Completion.detect text offset))
-        else moveIn new { id: row.id, offset }
+        case contentOf (row { text = text }) of
+          Equation inner -> moveIn new { id: row.id, offset: 2 + length inner }
+          _ | prefixLength text == length before && Rich.shown (Format.body text) == value -> setFocus (Focus.menuFor (Completion.detect text offset))
+          _ -> moveIn new { id: row.id, offset }
 
       sweepTo id = do
         origin <- readRef pressed
@@ -822,6 +823,9 @@ mkNotes = do
             setMathSpot (Just { id: row.id, value, caret: at })
         , onSpot: \{ value, caret: at } -> setMathSpot (Just { id: row.id, value, caret: at })
         , onDone: perform (Command.Select { anchor: row.id, head: row.id })
+        , onNext: case Outline.caretBelow row.id visibleDoc >>= \below -> rowOf below.id doc of
+            Just below | below.text == "" -> moveTo { id: below.id, offset: 0 }
+            _ -> apply (Outline.insertAfter row.id "" doc)
         , onUp: moveTo <$> Outline.caretAbove row.id visibleDoc
         , onDown: moveTo <$> Outline.caretBelow row.id visibleDoc
         , onClear: apply (cleared row.id doc)
