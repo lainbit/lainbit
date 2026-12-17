@@ -71,6 +71,8 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       && maybe true (_ == q.year) chosenYear
       && (not onlyWrong || maybe false (not <<< _.right) (Object.lookup q.id answers))
 
+    isReady = not (Array.null shelves) && loaded.key == here
+
     pool = if loaded.key == here then Array.filter fits loaded.questions else []
 
     fresh = Array.filter (\q -> not (Object.member q.id answers)) pool
@@ -209,7 +211,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       , align: Start
       , value: topic
       , options:
-          [ { value: "", label: "Todos os assuntos", hint: show (Array.length loaded.questions) } ]
+          [ { value: "", label: "Todos os assuntos", hint: if isReady then show (Array.length loaded.questions) else "" } ]
             <> map (\slug -> { value: slug, label: titleOf slug, hint: show (countOf slug) }) (Array.sortWith titleOf topicSlugs)
       , onChange: pickTopic
       }
@@ -275,7 +277,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
 
     years = maybe (Array.reverse (Array.sort (Array.nub (map _.year shelvesHere)))) pure chosenYear
 
-    progressLine = R.p
+    progressLine = if not isReady then empty else R.p
       { className: "muted"
       , children:
           [ R.text
@@ -289,7 +291,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       }
 
     body = case question of
-      _ | Array.null shelves || loaded.key /= here -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
+      _ | not isReady -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
       Nothing -> R.p_ [ R.text "Ainda não temos questões desse jeito. Tente outro assunto ou outro ano." ]
       Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, after: verdict q }
