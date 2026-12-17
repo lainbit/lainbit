@@ -168,11 +168,18 @@ insideFence :: KeyPress -> Boolean
 insideFence press =
   Array.length (split (Pattern "```") (String.take press.start press.value)) `mod` 2 == 0
 
-fenceOf :: String -> Maybe String
-fenceOf text = do
-  language <- stripPrefix (Pattern "```") text
-  if contains (Pattern "`") language || contains (Pattern "\n") language || contains (Pattern " ") (trim language) then Nothing
-  else Just (languageNamed (trim language))
+fenceOf :: Array String -> String -> Maybe { language :: String, code :: String }
+fenceOf known text = do
+  rest <- stripPrefix (Pattern "```") text
+  if contains (Pattern "`") rest || contains (Pattern "\n") rest then Nothing
+  else Just (fenced (trim rest))
+  where
+  fenced opened = case String.indexOf (Pattern " ") opened of
+    Nothing -> { language: languageNamed opened, code: "" }
+    Just space
+      | Array.elem (languageNamed (String.take space opened)) known ->
+          { language: languageNamed (String.take space opened), code: trim (String.drop space opened) }
+      | otherwise -> { language: languageNamed "", code: opened }
 
 languageNamed :: String -> String
 languageNamed = case _ of

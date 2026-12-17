@@ -71,7 +71,7 @@ data Command
   | Copy String
   | Then Command Command
 
-type Context = { row :: Row, doc :: Doc, visible :: Doc, collapsed :: Array RowId }
+type Context = { row :: Row, doc :: Doc, visible :: Doc, collapsed :: Array RowId, languages :: Array String }
 
 type Chosen = { selection :: Selection, span :: Span, doc :: Doc, visible :: Doc }
 
@@ -88,7 +88,7 @@ menuKey row choices open press = case press.key of
   pointAt index = PointMenu (index `mod` Array.length choices)
 
 blockKey :: Context -> KeyPress -> Maybe Command
-blockKey context@{ row, doc, visible, collapsed } press
+blockKey context@{ row, doc, visible, collapsed, languages } press
   | press.command = case if String.length press.key == 1 then toLower press.key else press.key of
       "z" -> Just (if press.shift then Redo else Undo)
       "y" -> Just Redo
@@ -119,8 +119,8 @@ blockKey context@{ row, doc, visible, collapsed } press
       "ArrowLeft" | isRule -> MoveTo <$> Outline.caretAbove row.id visible
       "ArrowRight" | isRule -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
       "Enter"
-        | not press.shift && isEnd, Just language <- fenceOf row.text ->
-            Just (Replace (Outline.setText row.id (Snippet.toText { language, code: "" }) doc) { id: row.id, offset: 0 })
+        | not press.shift && isEnd, Just snippet <- fenceOf languages row.text ->
+            Just (Replace (Outline.setText row.id (Snippet.toText snippet) doc) { id: row.id, offset: String.length snippet.code })
       "Enter" | not press.shift && isEnd && isFolded collapsed row doc && not onlyMark -> Just (Apply (besideFolded row doc))
       "Enter" | not press.shift && Format.afterQuestion { text: row.text, start: before + at.start, end: before + at.end } -> Just (Apply (Outline.addChild row.id doc))
       "Enter" | not press.shift && not (insideFence press) -> enter context { start: press.start, end: press.end }

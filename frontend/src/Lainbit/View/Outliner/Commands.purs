@@ -14,6 +14,7 @@ import Data.Maybe (Maybe(..), maybe)
 import Data.String (trim)
 import Data.String.CodeUnits (length)
 import Effect (Effect)
+import Lainbit.Code.Editor (languages)
 import Lainbit.Code.Snippet as Snippet
 import Lainbit.Completion (Item)
 import Lainbit.Completion as Completion
@@ -95,7 +96,7 @@ commands { session, today, pages, openMenu, askLink, onNewPage, pickPicture } =
     Command.Copy text -> copyText text
     Command.Then first next -> perform first *> perform next
 
-  onKey row press = map perform (fromMenu <|> Command.blockKey { row, doc, visible: session.visible, collapsed: session.folding.collapsed } press)
+  onKey row press = map perform (fromMenu <|> Command.blockKey { row, doc, visible: session.visible, collapsed: session.folding.collapsed, languages } press)
     where
     fromMenu = case menu of
       Just open | showsMenu open -> Command.menuKey row choices open press
