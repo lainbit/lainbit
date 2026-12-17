@@ -477,8 +477,10 @@ mkApp = do
       window >>= Window.document >>= HTMLDocument.setTitle (if dueNow > 0 then "(" <> show dueNow <> ") lainbit" else "lainbit")
       pure (pure unit)
 
+    let welcoming = route == Welcome
+
     pure $ R.div
-      { className: "app" <> (if hidden then " is-wide" else "") <> (if customizing then " is-customizing" else "")
+      { className: "app" <> (if hidden || welcoming then " is-wide" else "") <> (if welcoming then " is-welcoming" else "") <> (if customizing then " is-customizing" else "")
       , children:
           [ topBar
               { route
@@ -491,8 +493,8 @@ mkApp = do
               , customizing
               , onCustomize: toggleCustomize
               }
-          , R.div { className: "peek" }
-          , sidebar
+          , if welcoming then empty else R.div { className: "peek" }
+          , if welcoming then empty else sidebar
               { route
               , pages
               , topics: plan.topics
@@ -514,7 +516,7 @@ mkApp = do
                   ]
               , foot: if Device.active then copyRow ownCopies else empty
               }
-          , if hidden then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
+          , if hidden || welcoming then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe studied shownCourse) route, screen ])
           , sidePage
           , customize

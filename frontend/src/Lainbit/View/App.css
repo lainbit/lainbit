@@ -392,3 +392,7 @@
     }
   }
 }
+
+.is-welcoming :is(.sidebar-toggle, .tabs) {
+  visibility: hidden;
+}
