@@ -1,0 +1,52 @@
+name: Quality
+
+on:
+  push:
+    branches: [hello]
+  pull_request:
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm check
+
+  haskell-style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/run-fourmolu@v11
+        with:
+          version: 0.19.0.1
+          pattern: |
+            core/**/*.hs
+            storage/**/*.hs
+            backend/**/*.hs
+            desktop/**/*.hs
+      - uses: haskell-actions/hlint-setup@v2
+      - uses: haskell-actions/hlint-run@v2
+        with:
+          path: '["core/", "storage/", "backend/", "desktop/"]'
+          fail-on: warning
+
+  haskell-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: "9.10"
+          cabal-version: latest
+      - run: cabal build all --ghc-options=-Werror
+      - run: cabal test all
