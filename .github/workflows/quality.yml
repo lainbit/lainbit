@@ -12,7 +12,13 @@ jobs:
       run:
         working-directory: frontend
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        working-directory: .
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: pnpm/action-setup@v4
         with:
           version: 12
@@ -25,7 +31,13 @@ jobs:
   haskell-style:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        working-directory: .
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: haskell-actions/run-fourmolu@v11
         with:
           version: 0.19.0.1
@@ -43,7 +55,13 @@ jobs:
   haskell-build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        working-directory: .
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          git fetch -q --depth 1 origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
       - uses: haskell-actions/setup@v2
         with:
           ghc-version: "9.10"
