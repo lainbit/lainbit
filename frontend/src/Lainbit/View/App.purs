@@ -527,7 +527,7 @@ mkApp = do
               , isOpen: customizing
               , opener: customizeButton
               , close: setCustomizing \_ -> false
-              , copies: if Device.active then Just (copies { folder: folderSection folders, saving: isSaving folders } ownCopies) else Nothing
+              , copies: if Device.active then Just (copies (folderSection folders) ownCopies) else Nothing
               }
           , if searching then palette
               { pages

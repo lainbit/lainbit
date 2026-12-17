@@ -21,8 +21,8 @@ type Props =
   , bring :: Effect Unit
   }
 
-copies :: { folder :: JSX, saving :: Boolean } -> Props -> JSX
-copies { folder, saving } { today, latest, file, save, bring } = R.div
+copies :: JSX -> Props -> JSX
+copies folder { today, latest, file, save, bring } = R.div
   { className: "own-notes"
   , children:
       [ R.div
@@ -32,21 +32,19 @@ copies { folder, saving } { today, latest, file, save, bring } = R.div
               , R.p { className: "own-notes-when", role: "status", children: [ status ] }
               ]
           }
-      , if saving then empty else R.p_ (map R.text words.onlyHere)
       , R.button
           { type: "button"
           , className: "primary"
           , onClick: handler_ save
           , children: [ Icon.down, R.text words.download ]
           }
-      , hint words.downloadHint
       , folder
       , R.button { type: "button", onClick: handler_ bring, children: [ R.text words.bring ] }
-      , hint [ words.bringHint ]
+      , hint words.bringHint
       ]
   }
   where
-  hint sentences = R.p { className: "own-notes-hint", children: map R.text sentences }
+  hint text = R.p { className: "own-notes-hint", children: [ R.text text ] }
 
   status = case file, latest of
     Just name, _ -> R.span_

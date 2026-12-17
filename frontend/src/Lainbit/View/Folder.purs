@@ -136,34 +136,27 @@ isSaving { link } = case link of
 folderSection :: Folders -> JSX
 folderSection { link, at, choose, resume, stop } = case link of
   Checking -> empty
-  Unsupported -> section [ hint words.folder.unsupported ]
-  Unlinked -> section
+  Unsupported -> section words.folder.title [ hint words.folder.unsupported ]
+  Unlinked -> section words.folder.title
     [ hint words.folder.pitch
     , R.button { type: "button", className: "primary", onClick: handler_ choose, children: [ R.text words.folder.choose ] }
     , hint words.folder.emptyHint
     ]
-  Asking folder -> section
-    [ hint (words.folder.asking (name folder))
+  Asking folder -> section (words.folder.savingIn (name folder))
+    [ hint words.folder.asking
     , R.button { type: "button", className: "primary", onClick: handler_ resume, children: [ R.text words.folder.resume ] }
     , R.button { type: "button", className: "quiet", onClick: handler_ stop, children: [ R.text words.folder.stop ] }
     ]
-  Linked folder -> section
-    [ R.p
-        { className: "own-folder-status"
-        , role: "status"
-        , children:
-            [ R.strong_ [ R.text (words.folder.savingIn (name folder)) ]
-            , R.span_ [ R.text (case at of
-                Just time -> words.folder.lastAt time
-                Nothing -> words.folder.first) ]
-            ]
-        }
+  Linked folder -> section (words.folder.savingIn (name folder))
+    [ hint case at of
+        Just time -> words.folder.lastAt time
+        Nothing -> words.folder.first
     , R.button { type: "button", className: "quiet", onClick: handler_ stop, children: [ R.text words.folder.stop ] }
     ]
   where
-  section children = R.section
+  section title children = R.section
     { className: "own-folder"
-    , children: [ R.h3_ [ R.text words.folder.title ] ] <> children
+    , children: [ R.h3_ [ R.text title ] ] <> children
     }
   hint text = R.p { className: "own-notes-hint", children: [ R.text text ] }
 

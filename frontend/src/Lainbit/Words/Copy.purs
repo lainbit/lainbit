@@ -16,9 +16,7 @@ type Words =
       , dayTitle :: Day -> String
       , guide :: { saved :: String, full :: String } -> Array String
       }
-  , onlyHere :: Array String
   , download :: String
-  , downloadHint :: Array String
   , bring :: String
   , bringHint :: String
   , ready :: String
@@ -60,7 +58,7 @@ type Words =
       , savingIn :: String -> String
       , lastAt :: String -> String
       , first :: String
-      , asking :: String -> String
+      , asking :: String
       , resume :: String
       , stop :: String
       , sideDetail :: String
@@ -104,18 +102,9 @@ pt =
           , ""
           ]
       }
-  , onlyHere:
-      [ "Todos os seus dados ficam só neste navegador. "
-      , "Se ele for limpo ou o aparelho trocar, eles somem. "
-      , "Guarde uma cópia de vez em quando."
-      ]
   , download: "Baixar minhas notas"
-  , downloadHint:
-      [ "Vem um .zip com um arquivo para cada página, que abre em qualquer computador. "
-      , "No celular, mande o .zip para você por e-mail ou WhatsApp."
-      ]
   , bring: "Trazer de uma cópia"
-  , bringHint: "Escolha o .zip que você baixou. Nada do que já está aqui é apagado."
+  , bringHint: "Nada do que já está aqui é apagado."
   , ready: "Pronto!"
   , lookFor: " Procure "
   , inDownloads: " nos seus downloads."
@@ -150,15 +139,15 @@ pt =
   , unreadable: "Não deu para montar a cópia. Recarregue a página e tente de novo."
   , full: "Este navegador não deixou salvar, talvez por falta de espaço. Baixe uma cópia das suas notas em Personalizar."
   , folder:
-      { title: "Salvar sozinho numa pasta"
-      , pitch: "Cada página vira um arquivo .md numa pasta do seu computador, atualizado sozinho enquanto você estuda. Se a pasta estiver no Dropbox ou no Google Drive do computador, suas notas chegam aos outros aparelhos."
-      , emptyHint: "Escolha uma pasta vazia, só para o lainbit."
+      { title: "Salvar numa pasta"
+      , pitch: "Cada página vira um .md, atualizado sozinho."
+      , emptyHint: "Use uma pasta vazia."
       , choose: "Escolher pasta"
-      , unsupported: "Funciona no Chrome, no Edge e no Opera do computador. Neste navegador, use Baixar notas."
+      , unsupported: "Só no Chrome, Edge e Opera do computador."
       , savingIn: \name -> "Salvando em " <> name
       , lastAt: \time -> "Última vez às " <> time
       , first: "Salvando pela primeira vez"
-      , asking: \name -> "O navegador quer sua confirmação para continuar salvando em " <> name <> "."
+      , asking: "O navegador pediu para confirmar."
       , resume: "Continuar salvando"
       , stop: "Parar de salvar"
       , sideDetail: "Cada mudança vai para a pasta sozinha."
@@ -198,18 +187,9 @@ en =
           , ""
           ]
       }
-  , onlyHere:
-      [ "All your data lives only in this browser. "
-      , "If it gets cleared or you switch devices, it's gone. "
-      , "Download a backup every now and then."
-      ]
   , download: "Download my notes"
-  , downloadHint:
-      [ "You get a .zip with one file per page that opens on any computer. "
-      , "On your phone, email the .zip to yourself or send it to a chat."
-      ]
   , bring: "Restore from a backup"
-  , bringHint: "Pick the .zip you downloaded. Nothing already here gets deleted."
+  , bringHint: "Nothing already here gets deleted."
   , ready: "Done!"
   , lookFor: " Look for "
   , inDownloads: " in your downloads."
@@ -244,15 +224,15 @@ en =
   , unreadable: "Couldn't put the backup together. Reload the page and try again."
   , full: "This browser wouldn't save, maybe because it's out of space. Download a backup of your notes in Customize."
   , folder:
-      { title: "Save to a folder automatically"
-      , pitch: "Each page becomes a .md file in a folder on your computer, updated by itself while you study. If the folder is inside Dropbox or Google Drive for desktop, your notes reach your other devices."
-      , emptyHint: "Pick an empty folder just for lainbit."
+      { title: "Save to a folder"
+      , pitch: "Each page becomes a .md file, kept up to date."
+      , emptyHint: "Use an empty folder."
       , choose: "Choose folder"
-      , unsupported: "Works in Chrome, Edge and Opera on a computer. In this browser, use Download notes."
+      , unsupported: "Only in Chrome, Edge and Opera on a computer."
       , savingIn: \name -> "Saving to " <> name
       , lastAt: \time -> "Last saved at " <> time
       , first: "Saving for the first time"
-      , asking: \name -> "The browser wants you to confirm saving to " <> name <> " again."
+      , asking: "The browser asked you to confirm."
       , resume: "Keep saving"
       , stop: "Stop saving"
       , sideDetail: "Every change goes to the folder by itself."

@@ -151,22 +151,6 @@
   }
 }
 
-.own-folder-status {
-  display: grid;
-  gap: 2px;
-  margin: 0;
-
-  & strong {
-    color: var(--text);
-    font-size: 15px;
-    overflow-wrap: anywhere;
-  }
-
-  & span {
-    font-size: 14px;
-  }
-}
-
 .sidebar .local-only.is-saving strong::before {
   display: inline-block;
   width: 8px;
