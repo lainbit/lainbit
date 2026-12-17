@@ -89,7 +89,7 @@ view seen stats = R.div
               ]
           }
       , todoView todos
-      , if seen.studies Enem then towardView seen stats else empty
+      , if seen.studies Enem then towardView seen else empty
       , weekView stats.heatmap
       , case stats.deck of
           Just deck | deck.total > 0 -> deckView stats deck
@@ -188,8 +188,8 @@ todoView todos = section words.overview.todo
         ]
     }
 
-towardView :: Seen -> Stats -> JSX
-towardView seen stats = section words.overview.toward
+towardView :: Seen -> JSX
+towardView seen = section words.overview.toward
   [ R.div
       { className: "toward"
       , children:
