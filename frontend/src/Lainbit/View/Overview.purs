@@ -12,7 +12,7 @@ import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
-import Lainbit.Exam (Origin(..), Plan, finishing, hitsOf, isDone, isMarked, nextExam, percentOf, scoreOf)
+import Lainbit.Exam (Origin(..), Plan, finishing, hitsOf, isDone, isFinished, isMarked, nextExam, percentOf, scoreOf)
 import Lainbit.Exam.Days (Day, fromIso, parts, spoken, toIso, weekdayOf)
 import Lainbit.Exam.Questions (Answers, loadAnswers, scores)
 import Lainbit.Look as Look
@@ -210,9 +210,8 @@ towardView seen stats = section words.overview.toward
       }
   ]
   where
-  tracks = Array.filter (\t -> t.course == Enem) stats.tracks
-  learned = sum (map _.learned tracks)
-  total = sum (map _.total tracks)
+  learned = Array.length (Array.filter isFinished seen.examTopics)
+  total = Array.length seen.examTopics
 
   countdown
     | not seen.exam.ready = invite words.overview.noPlan words.overview.makePlan
