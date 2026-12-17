@@ -28,6 +28,16 @@ type Words =
   , never :: String
   , todayAt :: String -> String
   , rowTitle :: String
+  , localOnly :: String
+  , reminder ::
+      { tag :: String
+      , overdue :: String
+      , unsaved :: String
+      , lastSaved :: Int -> String
+      , why :: String
+      , save :: String
+      , later :: String
+      }
   , rowLabel :: String
   , done :: String
   , today :: String
@@ -98,6 +108,16 @@ pt =
   , never: "Você ainda não baixou nenhuma cópia"
   , todayAt: \time -> "hoje, às " <> time
   , rowTitle: "Baixar um arquivo com todas as suas notas"
+  , localOnly: "Sem sincronização por enquanto. Suas notas ficam só neste navegador."
+  , reminder:
+      { tag: "Lembrete"
+      , overdue: "Faz tempo que você não salva o seu progresso"
+      , unsaved: "Você ainda não salvou o seu progresso"
+      , lastSaved: \days -> "A última cópia foi há " <> show days <> " dias."
+      , why: "Suas notas ficam só neste navegador. Baixe uma cópia para não perder nada se limpar o navegador ou trocar de aparelho."
+      , save: "Salvar agora"
+      , later: "Depois"
+      }
   , rowLabel: "Baixar notas"
   , done: "baixei"
   , today: "hoje"
@@ -164,6 +184,16 @@ en =
   , never: "You haven't downloaded a backup yet"
   , todayAt: \time -> "today at " <> time
   , rowTitle: "Download a file with all your notes"
+  , localOnly: "No sync yet. Your notes live only in this browser."
+  , reminder:
+      { tag: "Reminder"
+      , overdue: "It's been a while since you saved your progress"
+      , unsaved: "You haven't saved your progress yet"
+      , lastSaved: \days -> "Your last backup was " <> show days <> " days ago."
+      , why: "Your notes live only in this browser. Download a backup so nothing is lost if you clear the browser or switch devices."
+      , save: "Save now"
+      , later: "Later"
+      }
   , rowLabel: "Download notes"
   , done: "saved"
   , today: "today"

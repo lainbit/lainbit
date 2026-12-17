@@ -9,7 +9,7 @@ import Lainbit.Copy.Save (Latest)
 import Lainbit.Exam.Days as Days
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Copy (words)
-import React.Basic (JSX, empty)
+import React.Basic (JSX, empty, fragment)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 
@@ -62,20 +62,25 @@ copies { today, latest, file, save, bring } = R.div
     _ -> since today day
 
 copyRow :: Props -> JSX
-copyRow { today, latest, file, save } = R.button
-  { type: "button"
-  , className: "copy-row"
-  , title: words.rowTitle
-  , onClick: handler_ save
-  , children:
-      [ R.span { className: "exam-mark is-parcel" }
-      , R.span { className: "tree-name", children: [ R.text words.rowLabel ] }
-      , case file of
-          Just _ -> fresh
-          Nothing -> maybe empty age latest
-      ]
-  }
+copyRow { today, latest, file, save } = fragment
+  [ R.p { className: "local-only", children: [ R.text words.localOnly ] }
+  , row
+  ]
   where
+  row = R.button
+    { type: "button"
+    , className: "copy-row"
+    , title: words.rowTitle
+    , onClick: handler_ save
+    , children:
+        [ R.span { className: "exam-mark is-parcel" }
+        , R.span { className: "tree-name", children: [ R.text words.rowLabel ] }
+        , case file of
+            Just _ -> fresh
+            Nothing -> maybe empty age latest
+        ]
+    }
+
   fresh = R.span
     { className: "copy-when is-fresh"
     , role: "status"

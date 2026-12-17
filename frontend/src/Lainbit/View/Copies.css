@@ -105,3 +105,24 @@
     stroke-width: 3;
   }
 }
+
+.sidebar .local-only {
+  display: flex;
+  flex: none;
+  gap: 8px;
+  align-items: baseline;
+  margin: 0 22px 8px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+
+  &::before {
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--accent);
+    content: "";
+    transform: translateY(-1px);
+  }
+}

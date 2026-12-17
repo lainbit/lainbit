@@ -16,6 +16,7 @@ import Lainbit.Global (copyText)
 import Lainbit.Preferences as Preferences
 import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle)
 import Lainbit.Copy.Bring (bring)
+import Lainbit.Copy.Reminder as Reminder
 import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
 import Lainbit.Exam as Exam
@@ -38,6 +39,7 @@ import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
 import Lainbit.View.Copies (copies, copyRow)
+import Lainbit.View.Reminder (reminder)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
 import Lainbit.View.Drawer as Drawer
@@ -101,6 +103,7 @@ mkApp = do
   sky <- Look.skyAt <$> hour
   savedCourse <- Preferences.loadCourse
   savedCopy <- Copy.latest
+  savedReminder <- Reminder.load today
   let
     firstCourse
       | isBrazilian = fromMaybe Enem savedCourse
@@ -129,6 +132,7 @@ mkApp = do
     examPlan /\ setExamPlan <- useState' savedExam
     examDay /\ setExamDay <- useState' (dayOf today)
     copied /\ setCopied <- useState' { file: Nothing, latest: savedCopy }
+    copyReminder /\ setCopyReminder <- useState' savedReminder
     shelves /\ setShelves <- useState' []
     notice /\ setNotice <- useState' Nothing
 
@@ -526,6 +530,13 @@ mkApp = do
             else empty
           , maybe empty (\topic -> keyed topic.slug (topicFinish { schedule, next: nextAfter topic, close: setFinishedTopic Nothing } topic))
               (finishedTopic >>= \slug -> Array.find (\t -> t.slug == slug) plan.topics)
+          , case Device.active, copied.file, problem, notice, Reminder.due examDay copied.latest copyReminder of
+              true, Nothing, Nothing, Nothing, Just overdue -> reminder
+                { due: overdue
+                , save: saveCopy
+                , later: Reminder.snooze examDay copyReminder >>= setCopyReminder
+                }
+              _, _, _, _, _ -> empty
           , errorBar problem (setProblem Nothing)
           , noticeBar notice (setNotice Nothing)
           ]
