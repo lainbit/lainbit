@@ -4,12 +4,16 @@ import Prelude
 
 import Control.Alternative ((<|>))
 import Data.Array as Array
+import Data.Foldable (sum)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), split, stripSuffix, take)
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (journalDay, monthTitle, pageTitle, weekday)
+import Lainbit.Exam (Item, duration, isDone)
 import Lainbit.Exam.Days as Days
+import Lainbit.View.Exam.Desk (Desk, faceOf, pending, tick)
+import Foreign.Object as Object
 import Lainbit.Look as Look
 import Lainbit.View.Icon as Icon
 import Lainbit.Route (Corner(..), Route(..), href)
@@ -26,10 +30,10 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState, (/\))
 import React.Basic.Hooks as React
 
-type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits, ready :: Boolean }
+type Props = { today :: String, sky :: Look.Sky, course :: Course, stats :: Maybe Stats, workspace :: Workspace, visits :: Visits, ready :: Boolean, desk :: Desk }
 
 mkJournal :: Component Props
-mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits, ready } -> React.do
+mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits, ready, desk } -> React.do
   shown /\ setShown <- useState 5
   gusts /\ setGusts <- useState 0
   back /\ setBack <- useState 0
@@ -135,12 +139,9 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
                     { className: "today"
                     , children:
                         [ calendar
-                        , case lecture of
-                            Just found -> lectureStep found
-                            Nothing
-                              | unplanned -> if due > 0 then setUpStep setUp else empty
-                              | due > 0 -> maybe empty nextStep next
-                              | otherwise -> empty
+                        , if course == Computing then maybe (maybe empty topicPanel next) lecturePanel lecture
+                          else if unplanned then setUpPanel setUp
+                          else planPanel desk
                         ]
                     }
                 , R.section
@@ -183,66 +184,98 @@ link { target, label } = R.a { href: href target, children: [ R.text label ] }
 watch :: { topic :: Topic, lesson :: Lesson, number :: Int } -> Action
 watch { topic, lesson, number } = { target: roomOf topic lesson, label: words.day.watch number topic.title }
 
-lectureStep :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
-lectureStep { topic, lesson, number } = R.a
-  { className: "lecture-ticket " <> look.tone
-  , href: href (roomOf topic lesson)
-  , title: topic.title
+type Head = { tone :: String, picture :: JSX, target :: Route, label :: String, title :: String }
+
+panel :: Head -> JSX -> JSX
+panel { tone, picture, target, label, title } body = R.section
+  { className: "day-panel " <> tone
   , children:
-      [ R.span
-          { className: "lecture-ticket-stub"
+      [ R.a
+          { className: "day-panel-head"
+          , href: href target
           , children:
-              [ R.strong_ [ R.text (show number) ]
-              , R.span_ [ R.text (words.day.lectureTotal (Array.length topic.lessons)) ]
+              [ picture
+              , R.span
+                  { className: "day-panel-title"
+                  , children: [ R.small_ [ R.text label ], R.strong_ [ R.text title ] ]
+                  }
               ]
           }
-      , R.span
-          { className: "lecture-ticket-body"
-          , children:
-              [ R.small_ [ R.text words.day.nextLecture ]
-              , R.strong_ [ R.text lesson.title ]
-              , R.span_ [ R.text (words.day.lectureMinutes lesson.minutes) ]
-              ]
-          }
+      , R.div { className: "day-panel-body", children: [ body ] }
       ]
   }
+
+planPanel :: Desk -> JSX
+planPanel desk = case Array.head left of
+  Just first ->
+    let
+      face = faceOf desk first
+    in
+      panel { tone: face.look.tone, picture: face.look.art, target: face.target, label: words.day.forToday (Array.length left) (duration (sum (map _.minutes left))), title: face.title } list
+  Nothing -> panel { tone: "tone-purple", picture: art "sleep", target: Exam Today, label: words.day.today, title: words.day.allDone } (if Array.null items then rest else list)
+  where
+  items = maybe [] _.items desk.plan.today
+  left = pending desk
+  rest = R.p { className: "day-panel-rest", children: [ R.text words.day.rest ] }
+  list = R.ol { className: "day-panel-list", children: Array.mapWithIndex errand items }
+
+  errand :: Int -> Item -> JSX
+  errand index item = R.li
+    { key: show index <> item.slug
+    , className: if done then "is-complete" else ""
+    , children:
+        [ R.a
+            { href: href face.target
+            , children:
+                [ R.strong_ [ R.text face.title ]
+                , R.small_ [ R.text (face.label <> ", " <> duration item.minutes) ]
+                ]
+            }
+        , R.input
+            { type: "checkbox"
+            , checked: done
+            , _aria: Object.singleton "label" face.title
+            , onChange: handler_ (tick desk index item)
+            }
+        ]
+    }
+    where
+    face = faceOf desk item
+    done = isDone desk.day desk.plan desk.topics item
+
+lecturePanel :: { topic :: Topic, lesson :: Lesson, number :: Int } -> JSX
+lecturePanel { topic, lesson, number } = panel
+  { tone: look.tone, picture: look.art, target: roomOf topic lesson, label: words.day.lectureOf number topic.title, title: lesson.title }
+  ( case Array.slice number (number + 3) topic.lessons of
+      [] -> R.p { className: "day-panel-rest", children: [ R.text words.day.nothingLeft ] }
+      later -> R.div_
+        [ R.p { className: "day-panel-caption", children: [ R.text words.day.afterThis ] }
+        , R.ol { className: "day-panel-list", children: map upcoming later }
+        ]
+  )
+  where
+  look = Look.track topic.track
+  upcoming one = R.li
+    { key: one.url
+    , children:
+        [ R.a
+            { href: href (roomOf topic one)
+            , children: [ R.strong_ [ R.text one.title ], R.small_ [ R.text (words.day.lectureMinutes one.minutes) ] ]
+            }
+        ]
+    }
+
+topicPanel :: Topic -> JSX
+topicPanel topic = panel
+  { tone: look.tone, picture: look.art, target: Topic topic.slug, label: if topic.status == Learning then words.day.pickUp else words.day.nextTopic, title: topic.title }
+  (R.p { className: "day-panel-rest", children: [ R.text topic.summary ] })
   where
   look = Look.track topic.track
 
-nextStep :: Topic -> JSX
-nextStep topic = R.a
-  { className: "next-step " <> look.tone
-  , href: href (Topic topic.slug)
-  , title: topic.title
-  , children:
-      [ R.span { className: "next-step-art", children: [ look.art ] }
-      , R.span
-          { className: "next-step-text"
-          , children:
-              [ R.strong_ [ R.text topic.title ]
-              , R.small_ [ R.text (if topic.status == Learning then words.day.pickUp else words.day.nextTopic) ]
-              ]
-          }
-      ]
-  }
-  where
-  look = Look.track topic.track
-
-setUpStep :: { target :: Route, label :: String, hint :: String } -> JSX
-setUpStep { target, label, hint } = R.a
-  { className: "next-step tone-orange"
-  , href: href target
-  , children:
-      [ R.span { className: "next-step-art", children: [ art "sheet" ] }
-      , R.span
-          { className: "next-step-text"
-          , children:
-              [ R.strong_ [ R.text label ]
-              , R.small_ [ R.text hint ]
-              ]
-          }
-      ]
-  }
+setUpPanel :: { target :: Route, label :: String, hint :: String } -> JSX
+setUpPanel { target, label, hint } = panel
+  { tone: "tone-orange", picture: art "sheet", target, label: hint, title: label }
+  (R.p { className: "day-panel-rest", children: [ R.text hint ] })
 
 invite :: Action -> JSX
 invite action = R.div { className: "speech", children: [ link action ] }

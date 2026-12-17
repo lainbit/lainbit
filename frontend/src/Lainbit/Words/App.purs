@@ -47,8 +47,6 @@ type Words =
       , continue :: String -> String
       , start :: String -> String
       , watch :: Int -> String -> String
-      , nextLecture :: String
-      , lectureTotal :: Int -> String
       , lectureMinutes :: Int -> String
       , pickUp :: String
       , nextTopic :: String
@@ -58,6 +56,12 @@ type Words =
       , setUpHint :: String
       , previousMonth :: String
       , nextMonth :: String
+      , forToday :: Int -> String -> String
+      , allDone :: String
+      , rest :: String
+      , afterThis :: String
+      , lectureOf :: Int -> String -> String
+      , nothingLeft :: String
       }
   }
 
@@ -108,8 +112,6 @@ pt =
       , continue: \topic -> "Continuar " <> topic
       , start: \topic -> "Começar " <> topic
       , watch: \number topic -> "Assistir a aula " <> show number <> " de " <> topic
-      , nextLecture: "Próxima aula"
-      , lectureTotal: \total -> "de " <> show total
       , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Continue de onde parou"
       , nextTopic: "Próximo assunto"
@@ -119,6 +121,12 @@ pt =
       , setUpHint: "Para saber o que estudar hoje"
       , previousMonth: "Mês anterior"
       , nextMonth: "Próximo mês"
+      , forToday: \count time -> (if count == 1 then "1 coisa" else show count <> " coisas") <> " para hoje, " <> time
+      , allDone: "Pronto por hoje"
+      , rest: "Agora é descansar. Amanhã tem mais."
+      , afterThis: "Depois desta"
+      , lectureOf: \number topic -> "Aula " <> show number <> " de " <> topic
+      , nothingLeft: "Última aula da disciplina"
       }
   }
 
@@ -166,8 +174,6 @@ en =
       , continue: \topic -> "Continue " <> topic
       , start: \topic -> "Start " <> topic
       , watch: \number topic -> "Watch lecture " <> show number <> " of " <> topic
-      , nextLecture: "Next lecture"
-      , lectureTotal: \total -> "of " <> show total
       , lectureMinutes: \minutes -> show minutes <> " min"
       , pickUp: "Pick up where you left off"
       , nextTopic: "Next topic"
@@ -177,5 +183,11 @@ en =
       , setUpHint: "To know what to study today"
       , previousMonth: "Previous month"
       , nextMonth: "Next month"
+      , forToday: \count time -> (if count == 1 then "1 thing" else show count <> " things") <> " for today, " <> time
+      , allDone: "Done for today"
+      , rest: "Time to rest. More tomorrow."
+      , afterThis: "After this one"
+      , lectureOf: \number topic -> "Lecture " <> show number <> " of " <> topic
+      , nothingLeft: "Last lecture of the course"
       }
   }

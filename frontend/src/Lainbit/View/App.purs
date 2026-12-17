@@ -437,7 +437,7 @@ mkApp = do
 
       screen = case route of
         Exam corner -> exam corner desk
-        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready }
+        Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready, desk }
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
