@@ -5,7 +5,7 @@
   "scripts": {
     "assets": "rm -rf public/katex && mkdir -p public/katex && cp -r node_modules/katex/dist/katex.min.css node_modules/katex/dist/fonts public/katex/ && rm -rf public/fonts && mkdir -p public/fonts && cp -r node_modules/@fontsource-variable/* public/fonts/",
     "styles": "esbuild src/Main.css --bundle --minify --target=chrome100,firefox100,safari15 '--external:*.webp' '--external:*.svg' --outfile=public/style.css",
-    "workers": "for name in JavaScript Python Sql Lua Haskell Rust; do spago bundle --module Lainbit.Code.Worker.$name --outfile public/workers/$(echo $name | tr A-Z a-z).js || exit 1; done",
+    "workers": "for name in JavaScript Python Sql Lua Haskell Rust; do echo \"import { main } from './output-es/Lainbit.Code.Worker.$name/index.js'; main();\" | esbuild --bundle --minify --format=iife --platform=browser --log-level=warning --outfile=public/workers/$(echo $name | tr A-Z a-z).js || exit 1; done",
     "fmt": "oxfmt $(find src -name '*.ts')",
     "ffi": "npm run fmt && tsrs -p tsconfig.json && esbuild $(find src -name '*.ts' ! -name '*.d.ts') --outdir=src --outbase=src --format=esm --log-level=warning",
     "app": "spago build && rm -rf public/chunks && esbuild app.mjs --bundle --splitting --format=esm --minify --platform=browser --outdir=public --entry-names=app --chunk-names=chunks/[name]-[hash] --log-level=warning",
@@ -43,6 +43,7 @@
     "esbuild": "^0.28.2",
     "oxfmt": "0.83.0",
     "purescript": "0.15.17",
+    "purs-backend-es": "^1.4.3",
     "spago": "^1.0.6",
     "tsrs": "7.1.0-rc.5"
   }

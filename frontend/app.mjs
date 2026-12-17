@@ -1,5 +1,5 @@
-import { main } from "./output/Main/index.js";
+import { main } from "./output-es/Main/index.js";
 
 main({
-  exam: () => import("./output/Lainbit.View.Exam/index.js").then((found) => found.mkExam),
+  exam: () => import("./output-es/Lainbit.View.Exam/index.js").then((found) => found.mkExam),
 })();

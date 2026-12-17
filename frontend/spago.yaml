@@ -61,3 +61,7 @@ package:
 workspace:
   packageSet:
     registry: 86.0.0
+  backend:
+    cmd: purs-backend-es
+    args:
+      - build

@@ -58,3 +58,4 @@ Thumbs.db
 /tmp/
 /frontend/src/**/*.js
 /frontend/public/chunks/
+/frontend/output-es/
