@@ -1,4 +1,4 @@
-module Lainbit.Words.Notes (Words, words) where
+module Lainbit.Words.Outliner (Words, words) where
 
 import Prelude
 

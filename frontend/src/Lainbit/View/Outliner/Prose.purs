@@ -34,7 +34,7 @@ import Lainbit.View.Outliner.Equation (mathPanel)
 import Lainbit.View.Outliner.Formatting (decorate, format, relink)
 import Lainbit.View.Outliner.LinkCard (linkCard)
 import Lainbit.View.Outliner.Paste (pasteInto)
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (EventHandler, handler_)

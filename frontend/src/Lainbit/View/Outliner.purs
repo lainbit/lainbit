@@ -34,7 +34,7 @@ import Lainbit.View.Outliner.Formatting (decorate, format, insertCode)
 import Lainbit.View.Outliner.Paste (pasteBeside, pickPicture)
 import Lainbit.View.Outliner.SelectionBar (selectionBar)
 import Lainbit.View.Toolbar (Actions, toolbar)
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX, Ref, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)

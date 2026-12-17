@@ -11,7 +11,7 @@ import Lainbit.Device.Cards (Card)
 import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Route (Route(..), navigate)
 import Lainbit.View.Icon as Icon
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 

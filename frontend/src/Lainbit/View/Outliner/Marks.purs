@@ -12,7 +12,7 @@ import Prelude
 import Effect (Effect)
 import Lainbit.Dom.Event (preventing, stopping)
 import Lainbit.View.Icon as Icon
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)

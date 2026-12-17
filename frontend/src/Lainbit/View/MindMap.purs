@@ -9,7 +9,7 @@ import Effect (Effect)
 import Lainbit.Outline (Doc, RowId)
 import Lainbit.Outline as Outline
 import Lainbit.View.Icon as Icon
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)

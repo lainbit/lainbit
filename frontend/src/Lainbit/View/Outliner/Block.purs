@@ -31,7 +31,7 @@ import Lainbit.View.Outliner.Drag (spotAt)
 import Lainbit.View.Outliner.Marks as Marks
 import Lainbit.View.Outliner.Prose (mkProse)
 import Lainbit.View.Outliner.Widgets (mkWidgets)
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)

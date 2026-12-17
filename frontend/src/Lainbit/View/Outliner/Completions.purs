@@ -8,7 +8,7 @@ import Lainbit.Completion (Item)
 import Lainbit.Dom (onMouseOver)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Editor.Focus (Menu)
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 

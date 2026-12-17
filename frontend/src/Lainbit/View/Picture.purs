@@ -8,7 +8,7 @@ import Effect.Class (liftEffect)
 import Lainbit.Dom (onEdit)
 import Lainbit.Picture (Found(..), Picture, hearKept, look)
 import Lainbit.View.Icon as Icon
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useState', (/\))

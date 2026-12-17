@@ -17,7 +17,7 @@ import Lainbit.Dom.Event (containing, preventing, stopping)
 import Lainbit.Formula as Formula
 import Lainbit.Katex (math)
 import Lainbit.View.Icon as Icon
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)

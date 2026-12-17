@@ -5,7 +5,7 @@ import Prelude
 import Effect (Effect)
 import Lainbit.Dom.Event (stopping)
 import Lainbit.Outline (RowId)
-import Lainbit.Words.Notes (words)
+import Lainbit.Words.Outliner (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 
