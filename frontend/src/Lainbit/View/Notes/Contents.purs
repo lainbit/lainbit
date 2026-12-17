@@ -3,12 +3,11 @@ module Lainbit.View.Notes.Contents (Entry, contents) where
 import Prelude
 
 import Effect (Effect)
+import Lainbit.Dom.Event (stopping)
 import Lainbit.Outline (RowId)
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (stopPropagation)
-import React.Basic.Events (handler)
 
 type Entry = { id :: RowId, level :: Int, text :: String }
 
@@ -24,6 +23,6 @@ contents onJump entries = R.nav
     { key: show id
     , type: "button"
     , style: R.css { "--level": level }
-    , onClick: handler stopPropagation \_ -> onJump id
+    , onClick: stopping $ onJump id
     , children: [ R.text text ]
     }

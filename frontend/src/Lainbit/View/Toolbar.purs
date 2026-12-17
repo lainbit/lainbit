@@ -3,12 +3,12 @@ module Lainbit.View.Toolbar (Actions, toolbar) where
 import Prelude
 
 import Effect (Effect)
+import Lainbit.Dom.Event (preventing)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 
 type Actions =
   { bold :: Effect Unit
@@ -29,7 +29,7 @@ toolbar :: String -> Actions -> JSX
 toolbar status actions = R.div
   { className: "toolbar"
   , role: "toolbar"
-  , onMouseDown: handler preventDefault \_ -> pure unit
+  , onMouseDown: preventing (pure unit)
   , children:
       [ symbol Icon.bold words.marks.bold actions.bold
       , symbol Icon.italic words.marks.italic actions.italic

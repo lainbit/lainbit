@@ -6,12 +6,11 @@ import Data.Array as Array
 import Effect (Effect)
 import Lainbit.Completion (Item)
 import Lainbit.Dom (onMouseOver)
+import Lainbit.Dom.Event (preventing)
 import Lainbit.Editor.Focus (Menu)
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
-import React.Basic.Events (handler)
 
 type Props =
   { choices :: Array Item
@@ -30,7 +29,7 @@ completions props = R.div
       [ R.div
           { key: "foot"
           , className: "menu-foot"
-          , onMouseDown: handler preventDefault \_ -> props.onClose
+          , onMouseDown: preventing $ props.onClose
           , children: [ R.span_ [ R.text words.closeMenu ], R.span_ [ R.text "esc" ] ]
           }
       ]
@@ -55,7 +54,7 @@ itemRow props index item = R.div
   , className: if isActive then "menu-item is-active" else "menu-item"
   , role: "option"
   , onMouseMove: onMouseOver (unless isActive (props.onPoint index))
-  , onMouseDown: handler preventDefault \_ -> props.onChoose item
+  , onMouseDown: preventing $ props.onChoose item
   , children:
       [ item.icon
       , R.span { className: "menu-label", children: [ R.text item.label ] }

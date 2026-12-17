@@ -7,13 +7,13 @@ import Data.Maybe (fromMaybe)
 import Data.String (Pattern(..), stripPrefix, stripSuffix)
 import Effect (Effect)
 import Foreign.Object as Object
+import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Global (copyText)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 
 type Props = { onEdit :: String -> Effect Unit, onUnlink :: String -> Effect Unit }
 
@@ -21,11 +21,11 @@ linkCard :: Props -> String -> Array JSX -> JSX
 linkCard props url children = R.span
   { className: "link-wrap"
   , children:
-      [ R.a { href: url, target: "_blank", rel: "noreferrer", onClick: handler stopPropagation (const (pure unit)), children }
+      [ R.a { href: url, target: "_blank", rel: "noreferrer", onClick: stopping (pure unit), children }
       , R.span
           { className: "link-card"
-          , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
-          , onClick: handler stopPropagation (const (pure unit))
+          , onMouseDown: containing (pure unit)
+          , onClick: stopping (pure unit)
           , children:
               [ R.span { className: "link-url", _data: Object.singleton "url" (shortUrl url) }
               , action words.copyLink Icon.copy (copyText url)

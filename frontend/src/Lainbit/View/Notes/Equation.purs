@@ -13,14 +13,14 @@ import Data.String.CodeUnits as String
 import Effect (Effect)
 import Effect.Timer (setTimeout)
 import Lainbit.Dom (keyHandler, onEdit, onLeave, selectAt)
+import Lainbit.Dom.Event (containing, preventing, stopping)
 import Lainbit.Formula as Formula
 import Lainbit.Katex (math)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 
 type Spot = { value :: String, caret :: Int }
 
@@ -59,7 +59,7 @@ equation props = R.div
 panel :: Props -> JSX
 panel props = R.div
   { className: "math-panel is-block"
-  , onMouseDown: handler stopPropagation (const (pure unit))
+  , onMouseDown: stopping (pure unit)
   , children:
       [ R.textarea
           { id: props.area
@@ -81,7 +81,7 @@ panel props = R.div
           }
       , R.div
           { className: "math-snippets"
-          , onMouseDown: handler preventDefault (const (pure unit))
+          , onMouseDown: preventing (pure unit)
           , children: map snippet Formula.snippets
           }
       , R.div
@@ -91,7 +91,7 @@ panel props = R.div
               , R.button
                   { type: "button"
                   , className: "math-done"
-                  , onMouseDown: handler preventDefault (const (pure unit))
+                  , onMouseDown: preventing (pure unit)
                   , onClick: handler_ props.onDone
                   , children: [ R.text words.done ]
                   }
@@ -121,7 +121,7 @@ mathPanel { area, spot, onInsert, onSpot } = case Formula.formulaAt spot.value s
   Nothing -> empty
   Just found -> R.div
     { className: "math-panel" <> if found.isBlock then " is-block" else ""
-    , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
+    , onMouseDown: containing (pure unit)
     , children:
         [ if trim found.inner == "" then R.div { className: "math-hint", children: [ R.text words.formulaHint ] }
           else math { display: true, source: found.inner, className: "math-preview" }

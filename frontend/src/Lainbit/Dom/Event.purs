@@ -3,6 +3,9 @@ module Lainbit.Dom.Event
   , Press
   , Point
   , handling
+  , preventing
+  , stopping
+  , containing
   , fromSynthetic
   , pastedFiles
   , fromNative
@@ -79,6 +82,15 @@ type Point = { x :: Number, y :: Number }
 
 handling :: (Event -> Effect Unit) -> EventHandler
 handling effect = mkEffectFn1 (effect <<< fromSynthetic)
+
+preventing :: Effect Unit -> EventHandler
+preventing effect = handling \event -> prevent event *> effect
+
+stopping :: Effect Unit -> EventHandler
+stopping effect = handling \event -> stop event *> effect
+
+containing :: Effect Unit -> EventHandler
+containing effect = handling \event -> prevent event *> stop event *> effect
 
 fromSynthetic :: SyntheticEvent -> Event
 fromSynthetic synthetic = Event { event: unsafeCoerce synthetic, native: nativeOf synthetic }

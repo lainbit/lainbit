@@ -8,6 +8,7 @@ import Data.Maybe (Maybe(..), fromMaybe)
 import Data.String (joinWith, length, toLower, trim)
 import Effect (Effect)
 import Lainbit.Dom (focusAt, keyHandler, onEdit, pageTitle)
+import Lainbit.Dom.Event (preventing, stopping)
 import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Corner(..), Route(Page, Topic))
 import Lainbit.Route as Route
@@ -17,8 +18,7 @@ import Lainbit.Types (PageInfo, Topic)
 import Lainbit.View.Lectures (roomOf)
 import Lainbit.Words.App (words)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffectOnce, useState', (/\))
 import React.Basic.Hooks as React
 
@@ -82,7 +82,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
 
     choiceView index choice = R.div
       { className: if index == selected then "menu-item is-active" else "menu-item"
-      , onMouseDown: handler preventDefault \_ -> open choice
+      , onMouseDown: preventing $ open choice
       , children:
           [ R.span { className: "menu-label", children: [ R.text choice.label ] }
           , R.span { className: "muted", children: [ R.text choice.hint ] }
@@ -96,7 +96,7 @@ mkPalette = component "Palette" \{ pages, topics, recent, onCreate, onCustomize,
         [ R.div
             { className: "palette"
             , role: "dialog"
-            , onMouseDown: handler stopPropagation \_ -> pure unit
+            , onMouseDown: stopping (pure unit)
             , children:
                 [ R.textarea
                     { id: "search"

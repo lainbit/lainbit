@@ -10,19 +10,19 @@ module Lainbit.View.Notes.Marks
 import Prelude
 
 import Effect (Effect)
+import Lainbit.Dom.Event (preventing, stopping)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 
 checkbox :: Boolean -> Effect Unit -> JSX
 checkbox checked onFlip = R.input
   { type: "checkbox"
   , className: "task"
   , checked
-  , onClick: handler stopPropagation \_ -> pure unit
+  , onClick: stopping (pure unit)
   , onChange: handler_ onFlip
   }
 
@@ -45,7 +45,7 @@ folder { isOpen, isEmpty, onClick } = R.button
   { className: "list-mark fold" <> (if isOpen then " is-open" else "") <> (if isEmpty then " is-empty" else "")
   , type: "button"
   , title: if isOpen then words.closeToggle else words.openToggle
-  , onMouseDown: handler preventDefault \_ -> pure unit
+  , onMouseDown: preventing (pure unit)
   , onClick: handler_ onClick
   , children: [ Icon.caret ]
   }

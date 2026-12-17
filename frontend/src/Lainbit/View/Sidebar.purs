@@ -8,6 +8,7 @@ import Data.Maybe (Maybe(..), maybe)
 import Data.String (length, trim)
 import Effect (Effect)
 import Lainbit.Dom (blur, focusAt, keyHandler, onDragOver, onEdit, onMenu, pageTitle)
+import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Properties as Properties
 import Lainbit.Route (Route(..), href)
 import Lainbit.Tree (Placement, Target)
@@ -19,8 +20,7 @@ import Lainbit.View.PageMark (pageMark, pageTone)
 import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
 import React.Basic.Hooks as React
 
@@ -88,7 +88,7 @@ mkSidebar = do
         setDragged Nothing
         setOver Nothing
 
-      drop = handler (preventDefault <<< stopPropagation) \_ -> do
+      drop = containing $ do
         for_ (over >>= placement) arrange
         finish
 
@@ -190,7 +190,7 @@ mkSidebar = do
                     { className: rowClass page <> dropClass page.name <> if dragged == Just page.name then " is-dragged" else ""
                     , draggable: map _.name renaming /= Just page.name
                     , onContextMenu: openMenu page
-                    , onDragStart: handler stopPropagation \_ -> setDragged (Just page.name)
+                    , onDragStart: stopping $ setDragged (Just page.name)
                     , onDragEnd: handler_ finish
                     , onDragOver: onDragOver \height -> hover (targetAt page.name height)
                     , onDrop: drop

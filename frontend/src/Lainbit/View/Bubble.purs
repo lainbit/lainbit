@@ -9,6 +9,7 @@ import Data.String (Pattern(..), contains, stripPrefix, trim)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (Highlight, fieldKeys, focusAt, keepInView, selectAt, watchSelection)
+import Lainbit.Dom.Event (preventing, stopping)
 import Lainbit.Format as Format
 import Lainbit.Rich (Mark(..), Range)
 import Lainbit.Rich as Rich
@@ -16,7 +17,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation, targetValue)
+import React.Basic.DOM.Events (targetValue)
 import React.Basic.Events (handler, handler_)
 import React.Basic.Hooks (Component, component, readRef, useEffect, useLayoutEffect, useRef, useState', writeRef, (/\))
 import React.Basic.Hooks as React
@@ -73,7 +74,7 @@ mkBubble = component "Bubble" \props -> React.do
       , className: if at.isBelow then "bubble is-below" else "bubble"
       , role: "toolbar"
       , style: R.css { left: at.x, top: at.y }
-      , onMouseDown: handler preventDefault \_ -> pure unit
+      , onMouseDown: preventing (pure unit)
       , children
       }
 
@@ -134,7 +135,7 @@ mkBubble = component "Bubble" \props -> React.do
               , placeholder: words.bubble.linkPlaceholder
               , autoComplete: "off"
               , spellCheck: false
-              , onMouseDown: handler stopPropagation \_ -> pure unit
+              , onMouseDown: stopping (pure unit)
               , onChange: handler targetValue \typed -> setLinking (Just { at, url: fromMaybe "" typed })
               , onBlur: handler_ (setLinking Nothing)
               , onKeyDown: fieldKeys { onEnter: save, onEscape: back }

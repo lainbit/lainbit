@@ -13,6 +13,7 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (onEdit)
+import Lainbit.Dom.Event (preventing)
 import Lainbit.Exam (Mock, Part, areas, duration, hitsOf, percentOf, roster, scoreOf, totalOf)
 import Lainbit.Exam.Clock as Clock
 import Lainbit.Exam.Days (brief, fromIso, toIso)
@@ -30,9 +31,8 @@ import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Icon as Icon
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
 import React.Basic.DOM.SVG as SVG
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffectOnce, useState', (/\))
 import React.Basic.Hooks as React
 
@@ -180,7 +180,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
 
     form now = R.form
       { className: "mock-form"
-      , onSubmit: handler preventDefault \_ -> when (isValid now.parts) (save now)
+      , onSubmit: preventing $ when (isValid now.parts) (save now)
       , children:
           [ R.input { type: "text", className: "mock-name", value: now.name, title: "Nome do simulado", placeholder: "Qual prova? Enem 2023, simulado da escola...", onChange: onEdit \edit -> setDraft (Just (now { name = edit.value })) }
           , R.ul_ (Array.mapWithIndex (partField now) now.parts <> if isEnem then [ essayField now ] else [])

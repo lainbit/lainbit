@@ -8,13 +8,12 @@ import Data.String (Pattern(..), contains)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Device.Cards (Card)
+import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Route (Route(..), navigate)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler)
 
 type Props = { text :: String, cards :: Array Card, isDue :: Boolean, onEmpty :: Effect Unit }
 
@@ -25,8 +24,8 @@ cardTag { text, cards, isDue, onEmpty } = R.button
   , tabIndex: -1
   , title: hint
   , _data: Object.singleton "label" label
-  , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
-  , onClick: handler stopPropagation \_ -> if isEmpty then onEmpty else navigate Review
+  , onMouseDown: containing (pure unit)
+  , onClick: stopping $ if isEmpty then onEmpty else navigate Review
   , children: [ Icon.flashcard ]
   }
   where

@@ -7,6 +7,7 @@ import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (onAltShortcut)
+import Lainbit.Dom.Event (preventing)
 import Lainbit.Lessons (Mark(..), clock, markOf, resumeAt, videoOf)
 import Lainbit.Lessons as Lessons
 import Lainbit.Look as Look
@@ -20,8 +21,7 @@ import Lainbit.View.Lectures (Classroom, duration, markButtons, roomOf)
 import Lainbit.View.Parts (Update, goalList, goalsDone, looseLessons, slices)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
-import React.Basic.Events (EventHandler, handler, handler_)
+import React.Basic.Events (EventHandler, handler_)
 import React.Basic.Hooks (Component, component, readRef, useEffect, useEffectAlways, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 import Lainbit.Words.Study (words)
@@ -233,7 +233,7 @@ lostRoom course video = R.article
   }
 
 keepFocus :: EventHandler
-keepFocus = handler preventDefault \_ -> pure unit
+keepFocus = preventing (pure unit)
 
 screenId :: String
 screenId = "room-video"

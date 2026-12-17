@@ -17,14 +17,14 @@ import Lainbit.Code.Editor (Handle, languages, mount)
 import Lainbit.Code.Snippet (Snippet, fromText, toText)
 import Lainbit.Code.Output (Outcome, Status(..), isBusy, output, plainText, status)
 import Lainbit.Code.Run as Run
+import Lainbit.Dom.Event (preventing)
 import Lainbit.Global (copyText)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
 import Lainbit.Words.Editor (words)
 import React.Basic (empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, readRef, readRefMaybe, useEffect, useRef, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 import Web.DOM (Node)
@@ -116,7 +116,7 @@ mkCodeEditor = component "CodeEditor" \props -> React.do
       Nothing -> false
     many = props.count > 1
     copy kind text = copyText text *> setCopied kind
-    quietly = handler preventDefault \_ -> pure unit
+    quietly = preventing (pure unit)
     runner =
       if not runs then empty
       else R.button

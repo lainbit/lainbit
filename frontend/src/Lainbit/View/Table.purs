@@ -9,6 +9,7 @@ import Data.String (Pattern(..), Replacement(..), replaceAll, toLower)
 import Data.String.CodeUnits (length)
 import Effect (Effect)
 import Lainbit.Dom (KeyPress, keyHandler, onCopyRange, onEdit, onLeave, onPoint, selectAt, selectionIn)
+import Lainbit.Dom.Event (containing)
 import Lainbit.Markup as Markup
 import Lainbit.Rich (Mark(..))
 import Lainbit.Rich as Rich
@@ -18,8 +19,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
 import React.Basic (empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, readRef, useEffect, useLayoutEffect, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 
@@ -215,7 +215,7 @@ mkTable = component "Table" \props -> React.do
     bar cell = R.div
       { className: "table-bar"
       , role: "toolbar"
-      , onMouseDown: handler (preventDefault <<< stopPropagation) \_ -> pure unit
+      , onMouseDown: containing (pure unit)
       , children:
           [ button Icon.rowAdd words.table.rowBelow (insertRow cell)
           , button Icon.columnAdd words.table.columnRight (insertColumn cell)
@@ -230,7 +230,7 @@ mkTable = component "Table" \props -> React.do
       , type: "button"
       , title
       , tabIndex: -1
-      , onMouseDown: handler (preventDefault <<< stopPropagation) \_ -> pure unit
+      , onMouseDown: containing (pure unit)
       , onClick: handler_ effect
       , children: [ Icon.plus ]
       }

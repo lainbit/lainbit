@@ -6,6 +6,7 @@ import Data.Array as Array
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Effect (Effect)
 import Lainbit.Dom (menuKeys, nudgeIntoView, onMouseOver, reveal)
+import Lainbit.Dom.Event (stopping)
 import Lainbit.Format (Kind(..), isSameKind, label)
 import Lainbit.Look as Look
 import Lainbit.Search (finds)
@@ -13,7 +14,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (stopPropagation, targetValue)
+import React.Basic.DOM.Events (targetValue)
 import React.Basic.Events (handler, handler_)
 import React.Basic.Hooks (Component, component, useEffect, useLayoutEffect, useState', (/\))
 import React.Basic.Hooks as React
@@ -135,7 +136,7 @@ mkBlockMenu = component "BlockMenu" \props -> React.do
 
   pure $ R.div
     { className: "popover-layer"
-    , onClick: handler stopPropagation \_ -> pure unit
+    , onClick: stopping (pure unit)
     , onKeyDown: menuKeys onKey
     , children:
         [ R.div { className: "scrim", onMouseDown: handler_ props.onClose }

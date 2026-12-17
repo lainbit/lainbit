@@ -8,6 +8,7 @@ import Data.Maybe (Maybe(..), maybe)
 import Data.String (trim)
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (onEdit)
+import Lainbit.Dom.Event (preventing)
 import Lainbit.Exam (Essay, isMarked)
 import Lainbit.Exam.Days (brief, fromIso, toIso)
 import Lainbit.Exam.Store as Store
@@ -16,8 +17,7 @@ import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.View.Exam.Desk (Desk, strip)
 import React.Basic (empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault)
-import React.Basic.Events (handler, handler_)
+import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState', (/\))
 import React.Basic.Hooks as React
 
@@ -99,7 +99,7 @@ mkEssays = component "ExamEssays" \desk -> React.do
                     [ R.h2_ [ R.text "Escolha um tema" ]
                     , R.form
                         { className: "own-theme"
-                        , onSubmit: handler preventDefault \_ -> beginOwn
+                        , onSubmit: preventing $ beginOwn
                         , children:
                             [ R.input
                                 { type: "text"

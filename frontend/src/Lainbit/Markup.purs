@@ -19,6 +19,7 @@ import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), Replacement(..), replaceAll, split, stripPrefix, trim)
 import Data.String.CodeUnits (drop, indexOf, length)
 import Foreign.Object as Object
+import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Katex (math)
 import Lainbit.Format (Kind(..), body, isItem, kindOf)
 import Lainbit.Moment as Moment
@@ -34,8 +35,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.Words.Syntax (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (preventDefault, stopPropagation)
-import React.Basic.Events (EventHandler, handler)
+import React.Basic.Events (EventHandler)
 
 plain :: String -> String
 plain = withoutTask >>> Rich.parse >>> map content >>> intercalate ""
@@ -155,10 +155,10 @@ renderPlain look text = intercalate [ R.text " " ] (map (Array.singleton <<< wor
   startsWith prefix w = stripPrefix (Pattern prefix) w /= Nothing
 
 keepPress :: EventHandler
-keepPress = handler (preventDefault <<< stopPropagation) \_ -> pure unit
+keepPress = containing (pure unit)
 
 keepClick :: EventHandler
-keepClick = handler stopPropagation \_ -> pure unit
+keepClick = stopping (pure unit)
 
 renderOutline :: Array Block -> JSX
 renderOutline blocks = R.div { className: "outline", children: map row blocks }

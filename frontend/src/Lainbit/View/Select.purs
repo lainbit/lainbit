@@ -16,7 +16,7 @@ import Data.String (Pattern(..), contains, length, split, stripPrefix)
 import Effect (Effect)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
-import Lainbit.Dom.Event (Press, handling, hasMoved, isComposing, pressOf, prevent, stop, stopInReact, target)
+import Lainbit.Dom.Event (Press, handling, hasMoved, isComposing, pressOf, prevent, stop, stopInReact, stopping, target)
 import Lainbit.Search (fold)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Editor (words)
@@ -24,7 +24,7 @@ import Lainbit.View.Select.Panel (focusTrigger, present, showActive)
 import Lainbit.View.Select.Typing (pendingText, remember)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
-import React.Basic.DOM.Events (stopPropagation, targetValue)
+import React.Basic.DOM.Events (targetValue)
 import React.Basic.Events (EventHandler, handler, handler_)
 import React.Basic.Hooks (Component, component, readRefMaybe, useId, useLayoutEffect, useRef, useState, (/\))
 import React.Basic.Hooks as React
@@ -198,10 +198,10 @@ mkSelect = component "Select" \props -> React.do
   pure $ R.div
     { className: "select " <> props.className <> (if state.isOpen then " is-open" else "")
     , ref: root
-    , onMouseDown: handler stopPropagation \_ -> pure unit
-    , onClick: handler stopPropagation \_ -> pure unit
-    , onFocus: handler stopPropagation \_ -> pure unit
-    , onBlur: handler stopPropagation \_ -> pure unit
+    , onMouseDown: stopping (pure unit)
+    , onClick: stopping (pure unit)
+    , onFocus: stopping (pure unit)
+    , onBlur: stopping (pure unit)
     , onKeyDown: onKeys (if state.isOpen then whenOpen else whenClosed)
     , children:
         [ R.button
