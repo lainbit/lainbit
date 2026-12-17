@@ -5,6 +5,7 @@ import Prelude
 import Data.Maybe (Maybe(..))
 import Effect (Effect)
 import Effect.Exception (throw)
+import Lainbit.Dom.Offline as Offline
 import Lainbit.Language (pick)
 import Lainbit.Language as Language
 import Lainbit.Stage as Stage
@@ -27,6 +28,7 @@ main loaders = do
       Stage.open
       root <- createRoot element
       renderRoot root (app unit)
+      Offline.register
 
 description :: String
 description = pick

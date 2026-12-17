@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import {
   cpSync,
   globSync,
@@ -100,6 +101,50 @@ const worker = (name: string): Promise<unknown> =>
     logLevel: "warning",
   });
 
+const shell = [
+  "./",
+  "app.js",
+  "style.css",
+  "manifest.json",
+  "manifest.en.json",
+  "logo.svg",
+  "favicon.png",
+  "icon-192.png",
+  "icon-512.png",
+  "katex/katex.min.css",
+  "roadmap.json",
+  "roadmap.en.json",
+  "questions/index.json",
+  "bear.svg",
+  "box.svg",
+  "box-done.svg",
+];
+
+const offline = (): Promise<unknown> => {
+  const fonts = readdirSync("public/fonts").map((font) => `fonts/${font}/index.css`);
+  const chunks = readdirSync("public/chunks").map((chunk) => `chunks/${chunk}`);
+  const art = readdirSync("public/art").map((picture) => `art/${picture}`);
+  const files = [...shell, ...fonts, ...chunks, ...art];
+  const hash = createHash("sha256");
+
+  for (const file of [...files.filter((file) => file !== "./"), "index.html"]) {
+    hash.update(readFileSync(`public/${file}`));
+  }
+
+  return esbuild.build({
+    entryPoints: ["src/Offline.ts"],
+    bundle: true,
+    minify: true,
+    format: "iife",
+    define: {
+      LAINBIT_VERSION: JSON.stringify(hash.digest("hex").slice(0, 12)),
+      LAINBIT_FILES: JSON.stringify(files),
+    },
+    outfile: "public/sw.js",
+    logLevel: "warning",
+  });
+};
+
 const site = (): void => {
   rmSync("site", { recursive: true, force: true });
   copy("public", "site");
@@ -123,6 +168,7 @@ const build = async (): Promise<void> => {
   await ffi();
   await app();
   await Promise.all(workers.map(worker));
+  await offline();
 };
 
 await build();
