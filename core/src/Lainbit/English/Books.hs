@@ -1,3 +1,4 @@
+{- FOURMOLU_DISABLE -}
 module Lainbit.English.Books
   ( booksOf
   ) where

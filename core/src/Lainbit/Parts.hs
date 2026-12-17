@@ -1,3 +1,4 @@
+{- FOURMOLU_DISABLE -}
 module Lainbit.Parts
   ( Part (..)
   , partsOf

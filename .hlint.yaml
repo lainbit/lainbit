@@ -1,0 +1,13 @@
+- arguments:
+    - -XGHC2021
+    - -XDeriveAnyClass
+    - -XDerivingStrategies
+    - -XDuplicateRecordFields
+    - -XLambdaCase
+    - -XNoFieldSelectors
+    - -XOverloadedRecordDot
+    - -XOverloadedStrings
+
+- ignore: {within: [Lainbit.Lessons, Lainbit.Parts, Lainbit.English.Lessons, Lainbit.English.Parts, Lainbit.Books, Lainbit.English.Books]}
+
+- ignore: {name: Redundant module qualifier, within: [Main]}

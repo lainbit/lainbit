@@ -36,7 +36,8 @@ stages :: [Stage]
 stages =
   [ Stage
       { name = "Começar a programar"
-      , summary = "Python do zero, as ferramentas do dia a dia, a matemática de base e os circuitos que fazem o computador."
+      , summary =
+          "Python do zero, as ferramentas do dia a dia, a matemática de base e os circuitos que fazem o computador."
       , slugs =
           [ "primeiro-programa"
           , "terminal-git"
@@ -46,7 +47,8 @@ stages =
       }
   , Stage
       { name = "Programar com método"
-      , summary = "Programas maiores e bem organizados, a lógica das provas, o cálculo e as primeiras páginas web."
+      , summary =
+          "Programas maiores e bem organizados, a lógica das provas, o cálculo e as primeiras páginas web."
       , slugs =
           [ "desenho-de-programas"
           , "matematica-discreta"
@@ -56,7 +58,8 @@ stages =
       }
   , Stage
       { name = "Estruturas e máquinas"
-      , summary = "Como guardar dados, como o processador trabalha, objetos, vetores e páginas que respondem."
+      , summary =
+          "Como guardar dados, como o processador trabalha, objetos, vetores e páginas que respondem."
       , slugs =
           [ "estruturas-dados"
           , "orientacao-a-objetos"
@@ -67,7 +70,8 @@ stages =
       }
   , Stage
       { name = "Algoritmos e dados"
-      , summary = "Resolver problemas com custo conhecido, descer até o C, modelar bancos de dados e trabalhar em equipe."
+      , summary =
+          "Resolver problemas com custo conhecido, descer até o C, modelar bancos de dados e trabalhar em equipe."
       , slugs =
           [ "algoritmos"
           , "probabilidade"
@@ -78,7 +82,8 @@ stages =
       }
   , Stage
       { name = "Sistemas e teoria"
-      , summary = "O sistema operacional, a internet, os limites do que dá para computar e o lado servidor da web."
+      , summary =
+          "O sistema operacional, a internet, os limites do que dá para computar e o lado servidor da web."
       , slugs =
           [ "sistemas-operacionais"
           , "redes"
@@ -89,7 +94,8 @@ stages =
       }
   , Stage
       { name = "Linguagens e inteligência"
-      , summary = "Como as linguagens são feitas, como proteger sistemas e os fundamentos da inteligência artificial."
+      , summary =
+          "Como as linguagens são feitas, como proteger sistemas e os fundamentos da inteligência artificial."
       , slugs =
           [ "paradigmas-de-programacao"
           , "compiladores"
@@ -99,7 +105,8 @@ stages =
       }
   , Stage
       { name = "Escala e números"
-      , summary = "Aprendizado de máquina, sistemas distribuídos, cálculo no computador e o impacto do que você constrói."
+      , summary =
+          "Aprendizado de máquina, sistemas distribuídos, cálculo no computador e o impacto do que você constrói."
       , slugs =
           [ "machine-learning"
           , "sistemas-distribuidos"
@@ -136,7 +143,8 @@ programming =
       , title = "Introdução à programação"
       , track = Foundations
       , prereqs = []
-      , summary = "Do zero ao primeiro programa de verdade em Python: variáveis, decisões, repetições, funções e listas."
+      , summary =
+          "Do zero ao primeiro programa de verdade em Python: variáveis, decisões, repetições, funções e listas."
       , goals =
           [ "Transformar um problema do dia a dia em um algoritmo passo a passo."
           , "Escrever programas em Python que leem dados, fazem contas e mostram resultados."
@@ -154,7 +162,8 @@ programming =
               "Pense em Python (livro gratuito)"
               "https://penseallen.github.io/PensePython2e/"
           ]
-      , project = "Escreva em Python um jogo de adivinhação que sorteia um número, dá dicas de maior ou menor e guarda numa lista os palpites do jogador."
+      , project =
+          "Escreva em Python um jogo de adivinhação que sorteia um número, dá dicas de maior ou menor e guarda numa lista os palpites do jogador."
       }
   , Topic
       { slug = "terminal-git"
@@ -179,14 +188,16 @@ programming =
               "O semestre que falta na sua faculdade (Missing Semester em português)"
               "https://missing-semester-pt.github.io/"
           ]
-      , project = "Crie pelo terminal uma pasta de projeto com um script e um README editados no Vim, transforme-a em repositório Git com pelo menos cinco commits e publique no GitHub."
+      , project =
+          "Crie pelo terminal uma pasta de projeto com um script e um README editados no Vim, transforme-a em repositório Git com pelo menos cinco commits e publique no GitHub."
       }
   , Topic
       { slug = "desenho-de-programas"
       , title = "Programação II"
       , track = Foundations
       , prereqs = ["primeiro-programa"]
-      , summary = "Programas maiores: funções bem desenhadas, dicionários, arquivos, módulos, erros e testes."
+      , summary =
+          "Programas maiores: funções bem desenhadas, dicionários, arquivos, módulos, erros e testes."
       , goals =
           [ "Escolher entre tupla, lista e dicionário para guardar os dados de um programa."
           , "Escrever funções pequenas, com parâmetros, retorno e documentação."
@@ -204,7 +215,8 @@ programming =
               "Pense em Python (livro gratuito)"
               "https://penseallen.github.io/PensePython2e/"
           ]
-      , project = "Crie em Python uma agenda de contatos dividida em módulos, com dicionários, funções documentadas, tratamento de erros e os dados salvos num arquivo."
+      , project =
+          "Crie em Python uma agenda de contatos dividida em módulos, com dicionários, funções documentadas, tratamento de erros e os dados salvos num arquivo."
       }
   , Topic
       { slug = "orientacao-a-objetos"
@@ -229,7 +241,8 @@ programming =
               "Padrões de projeto explicados (Refactoring.Guru)"
               "https://refactoring.guru/pt-br/design-patterns"
           ]
-      , project = "Crie em Java um sistema de biblioteca com livros, usuários e empréstimos, usando herança, interfaces, mapas e salvando os dados em arquivo."
+      , project =
+          "Crie em Java um sistema de biblioteca com livros, usuários e empréstimos, usando herança, interfaces, mapas e salvando os dados em arquivo."
       }
   ]
 
@@ -240,7 +253,8 @@ mathematics =
       , title = "Pré-cálculo"
       , track = Mathematics
       , prereqs = []
-      , summary = "Funções, potências, logaritmos e trigonometria: a matemática do ensino médio que a computação usa o tempo todo."
+      , summary =
+          "Funções, potências, logaritmos e trigonometria: a matemática do ensino médio que a computação usa o tempo todo."
       , goals =
           [ "Fazer contas com frações, porcentagens, potências e raízes sem medo."
           , "Usar logaritmos para resolver equações exponenciais e entender crescimento."
@@ -256,7 +270,8 @@ mathematics =
               "https://www.ime.unicamp.br/~chico/ma091/"
           , Resource "Pré-cálculo na Khan Academy" "https://pt.khanacademy.org/math/precalculus"
           ]
-      , project = "Monte uma planilha que simula um empréstimo com juros compostos e use logaritmos para calcular em quantos meses a dívida dobra."
+      , project =
+          "Monte uma planilha que simula um empréstimo com juros compostos e use logaritmos para calcular em quantos meses a dívida dobra."
       }
   , Topic
       { slug = "matematica-discreta"
@@ -281,7 +296,8 @@ mathematics =
               "MIT 6.042J Mathematics for Computer Science (em inglês)"
               "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/"
           ]
-      , project = "Represente o mapa das linhas de ônibus do seu bairro como um grafo e escreva um programa que diz se dá para ir de um ponto a outro e por qual caminho."
+      , project =
+          "Represente o mapa das linhas de ônibus do seu bairro como um grafo e escreva um programa que diz se dá para ir de um ponto a outro e por qual caminho."
       }
   , Topic
       { slug = "calculo"
@@ -304,7 +320,8 @@ mathematics =
               "https://www.ufrgs.br/reamat/Calculo/"
           , Resource "Cálculo 1 na Khan Academy" "https://pt.khanacademy.org/math/calculus-1"
           ]
-      , project = "Escreva um programa que calcula derivadas e integrais numericamente e compare os resultados com as fórmulas exatas para três funções."
+      , project =
+          "Escreva um programa que calcula derivadas e integrais numericamente e compare os resultados com as fórmulas exatas para três funções."
       }
   , Topic
       { slug = "algebra-linear"
@@ -329,7 +346,8 @@ mathematics =
               "MIT 18.06 Linear Algebra, de Gilbert Strang (em inglês)"
               "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
           ]
-      , project = "Escreva um programa que aplique rotações, escalas e reflexões a um desenho 2D usando matrizes e mostre o resultado na tela."
+      , project =
+          "Escreva um programa que aplique rotações, escalas e reflexões a um desenho 2D usando matrizes e mostre o resultado na tela."
       }
   , Topic
       { slug = "probabilidade"
@@ -354,7 +372,8 @@ mathematics =
               "Estatística e probabilidade na Khan Academy"
               "https://pt.khanacademy.org/math/statistics-probability"
           ]
-      , project = "Colete os tempos de resposta de um site ou app que você usa, calcule média e desvio padrão, monte um intervalo de confiança e teste se o tempo médio passa de um limite."
+      , project =
+          "Colete os tempos de resposta de um site ou app que você usa, calcule média e desvio padrão, monte um intervalo de confiança e teste se o tempo médio passa de um limite."
       }
   , Topic
       { slug = "metodos-numericos"
@@ -376,7 +395,8 @@ mathematics =
               "Cálculo Numérico: um livro colaborativo (REAMAT, UFRGS)"
               "https://www.ufrgs.br/reamat/CalculoNumerico/"
           ]
-      , project = "Escreva uma pequena biblioteca em Python com bisseção, Newton, Gauss, interpolação de Lagrange e regra de Simpson, e compare cada resultado com o valor exato."
+      , project =
+          "Escreva uma pequena biblioteca em Python com bisseção, Newton, Gauss, interpolação de Lagrange e regra de Simpson, e compare cada resultado com o valor exato."
       }
   , Topic
       { slug = "calculo-varias-variaveis"
@@ -401,7 +421,8 @@ mathematics =
               "Paul's Online Notes: Calculus III (em inglês)"
               "https://tutorial.math.lamar.edu/Classes/CalcIII/CalcIII.aspx"
           ]
-      , project = "Escreva um programa em Python que desenhe uma superfície z = f(x, y), mostre o gradiente em pontos da malha e encontre um mínimo por descida de gradiente."
+      , project =
+          "Escreva um programa em Python que desenhe uma superfície z = f(x, y), mostre o gradiente em pontos da malha e encontre um mínimo por descida de gradiente."
       }
   ]
 
@@ -412,7 +433,8 @@ algorithms =
       , title = "Estruturas de dados"
       , track = Algorithms
       , prereqs = ["desenho-de-programas", "matematica-discreta"]
-      , summary = "Listas, pilhas, filas, árvores, tabelas hash e grafos: como guardar dados para achar rápido."
+      , summary =
+          "Listas, pilhas, filas, árvores, tabelas hash e grafos: como guardar dados para achar rápido."
       , goals =
           [ "Implementar listas ligadas, pilhas e filas em C, nas versões estática e dinâmica"
           , "Escolher a estrutura certa para cada problema pensando no custo de cada operação"
@@ -430,14 +452,16 @@ algorithms =
               "Tabelas de dispersão (hash), de Paulo Feofiloff (IME-USP)"
               "https://www.ime.usp.br/~pf/algoritmos/aulas/hash.html"
           ]
-      , project = "Crie em C uma agenda de contatos com busca por nome numa árvore AVL e um histórico de desfazer usando uma pilha."
+      , project =
+          "Crie em C uma agenda de contatos com busca por nome numa árvore AVL e um histórico de desfazer usando uma pilha."
       }
   , Topic
       { slug = "algoritmos"
       , title = "Projeto e análise de algoritmos"
       , track = Algorithms
       , prereqs = ["estruturas-dados", "calculo"]
-      , summary = "Ordenação, divisão e conquista, algoritmos gulosos, programação dinâmica e grafos, com prova de custo."
+      , summary =
+          "Ordenação, divisão e conquista, algoritmos gulosos, programação dinâmica e grafos, com prova de custo."
       , goals =
           [ "Analisar o custo de um algoritmo com notação assintótica e recorrências"
           , "Resolver problemas com divisão e conquista, estratégia gulosa e programação dinâmica"
@@ -455,7 +479,8 @@ algorithms =
               "Algorithms, livro livre de Jeff Erickson (em inglês)"
               "https://jeffe.cs.illinois.edu/teaching/algorithms/"
           ]
-      , project = "Implemente o merge sort, o problema da mochila com programação dinâmica e o Dijkstra, meça o tempo com entradas crescentes e compare com a análise teórica."
+      , project =
+          "Implemente o merge sort, o problema da mochila com programação dinâmica e o Dijkstra, meça o tempo com entradas crescentes e compare com a análise teórica."
       }
   ]
 
@@ -466,7 +491,8 @@ systems =
       , title = "Circuitos digitais"
       , track = Systems
       , prereqs = []
-      , summary = "Bits, portas lógicas, circuitos combinacionais e sequenciais: como o computador é montado por dentro."
+      , summary =
+          "Bits, portas lógicas, circuitos combinacionais e sequenciais: como o computador é montado por dentro."
       , goals =
           [ "Converter números entre binário, decimal e hexadecimal."
           , "Simplificar expressões booleanas e montar o circuito com portas lógicas."
@@ -481,7 +507,8 @@ systems =
               "Nand2Tetris: do NAND ao computador completo (em inglês)"
               "https://www.nand2tetris.org/"
           ]
-      , project = "Monte num simulador de circuitos uma calculadora de 4 bits que soma e subtrai e guarda o resultado num registrador."
+      , project =
+          "Monte num simulador de circuitos uma calculadora de 4 bits que soma e subtrai e guarda o resultado num registrador."
       }
   , Topic
       { slug = "arquitetura-de-computadores"
@@ -503,7 +530,8 @@ systems =
               "Dive into Systems, livro livre (em inglês)"
               "https://diveintosystems.org/book/"
           ]
-      , project = "Escreva em assembly do MIPS um programa que ordena um vetor de números e rode-o passo a passo num simulador, acompanhando os registradores."
+      , project =
+          "Escreva em assembly do MIPS um programa que ordena um vetor de números e rode-o passo a passo num simulador, acompanhando os registradores."
       }
   , Topic
       { slug = "programar-em-c"
@@ -526,7 +554,8 @@ systems =
               "https://www.ime.usp.br/~pf/algoritmos/"
           , Resource "Beej's Guide to C Programming (em inglês)" "https://beej.us/guide/bgc/"
           ]
-      , project = "Escreva uma agenda de contatos em C que guarda structs alocadas dinamicamente num arquivo binário e permite buscar, incluir e remover contatos."
+      , project =
+          "Escreva uma agenda de contatos em C que guarda structs alocadas dinamicamente num arquivo binário e permite buscar, incluir e remover contatos."
       }
   , Topic
       { slug = "sistemas-operacionais"
@@ -551,7 +580,8 @@ systems =
               "Operating Systems: Three Easy Pieces (em inglês)"
               "https://pages.cs.wisc.edu/~remzi/OSTEP/"
           ]
-      , project = "Escreva em C um programa produtor-consumidor com threads POSIX e semáforos, e meça como o tempo muda com o tamanho do buffer."
+      , project =
+          "Escreva em C um programa produtor-consumidor com threads POSIX e semáforos, e meça como o tempo muda com o tamanho do buffer."
       }
   ]
 
@@ -580,7 +610,8 @@ networks =
               "Beej's Guide to Network Programming (em inglês)"
               "https://beej.us/guide/bgnet/"
           ]
-      , project = "Escreva em C um servidor de chat com sockets TCP que atende vários clientes e capture o tráfego com o Wireshark para ver o handshake."
+      , project =
+          "Escreva em C um servidor de chat com sockets TCP que atende vários clientes e capture o tráfego com o Wireshark para ver o handshake."
       }
   , Topic
       { slug = "seguranca"
@@ -601,7 +632,8 @@ networks =
           , Resource "Cartilha de Segurança para Internet (CERT.br)" "https://cartilha.cert.br/"
           , Resource "OWASP Top 10 (em inglês)" "https://owasp.org/www-project-top-ten/"
           ]
-      , project = "Faça uma auditoria de segurança de uma aplicação web sua: verifique senhas com hash, uso de HTTPS e as falhas do OWASP Top 10, e escreva um relatório com as correções."
+      , project =
+          "Faça uma auditoria de segurança de uma aplicação web sua: verifique senhas com hash, uso de HTTPS e as falhas do OWASP Top 10, e escreva um relatório com as correções."
       }
   , Topic
       { slug = "sistemas-distribuidos"
@@ -623,7 +655,8 @@ networks =
               "Distributed Systems, Maarten van Steen e Andrew Tanenbaum, livro gratuito (em inglês)"
               "https://www.distributed-systems.net/index.php/books/ds4/"
           ]
-      , project = "Construa um pequeno armazenamento chave-valor com três réplicas que trocam mensagens por RPC e elegem um líder quando uma delas cai."
+      , project =
+          "Construa um pequeno armazenamento chave-valor com três réplicas que trocam mensagens por RPC e elegem um líder quando uma delas cai."
       }
   , Topic
       { slug = "criptografia"
@@ -648,7 +681,8 @@ networks =
               "A Graduate Course in Applied Cryptography, de Boneh e Shoup (em inglês)"
               "https://toc.cryptobook.us/"
           ]
-      , project = "Escreva um programa que gere um par de chaves RSA, assine um arquivo usando o hash SHA-256 e verifique a assinatura."
+      , project =
+          "Escreva um programa que gere um par de chaves RSA, assine um arquivo usando o hash SHA-256 e verifique a assinatura."
       }
   ]
 
@@ -675,7 +709,8 @@ databases =
               "Tutorial oficial do PostgreSQL (em inglês)"
               "https://www.postgresql.org/docs/current/tutorial.html"
           ]
-      , project = "Modele o banco de dados de uma biblioteca escolar, normalize até a terceira forma normal, crie as tabelas no PostgreSQL ou SQLite e escreva as consultas de empréstimos atrasados."
+      , project =
+          "Modele o banco de dados de uma biblioteca escolar, normalize até a terceira forma normal, crie as tabelas no PostgreSQL ou SQLite e escreva as consultas de empréstimos atrasados."
       }
   , Topic
       { slug = "ciencia-de-dados"
@@ -700,7 +735,8 @@ databases =
               "10 minutes to pandas, guia oficial (em inglês)"
               "https://pandas.pydata.org/docs/user_guide/10min.html"
           ]
-      , project = "Faça no Google Colab uma análise exploratória dos microdados do ENEM de um estado, com limpeza, gráficos e um resumo das principais descobertas."
+      , project =
+          "Faça no Google Colab uma análise exploratória dos microdados do ENEM de um estado, com limpeza, gráficos e um resumo das principais descobertas."
       }
   ]
 
@@ -727,7 +763,8 @@ intelligence =
               "https://aima.cs.berkeley.edu/"
           , Resource "CS50 AI de Harvard (em inglês)" "https://cs50.harvard.edu/ai/"
           ]
-      , project = "Programe em Python um resolvedor do quebra-cabeça de 8 peças com BFS e A*, compare quantos estados cada um explora e escreva um resumo dos resultados."
+      , project =
+          "Programe em Python um resolvedor do quebra-cabeça de 8 peças com BFS e A*, compare quantos estados cada um explora e escreva um resumo dos resultados."
       }
   , Topic
       { slug = "machine-learning"
@@ -752,7 +789,8 @@ intelligence =
               "Curso intensivo de machine learning do Google"
               "https://developers.google.com/machine-learning/crash-course?hl=pt-br"
           ]
-      , project = "Use um conjunto de dados público, como o de preços de imóveis, para treinar e comparar regressão linear, lasso, árvore e floresta aleatória com validação cruzada, e explique qual modelo escolheria."
+      , project =
+          "Use um conjunto de dados público, como o de preços de imóveis, para treinar e comparar regressão linear, lasso, árvore e floresta aleatória com validação cruzada, e explique qual modelo escolheria."
       }
   , Topic
       { slug = "redes-neurais"
@@ -774,7 +812,8 @@ intelligence =
               "Mergulho Profundo no Aprendizado Profundo (d2l.ai em português)"
               "https://pt.d2l.ai/"
           ]
-      , project = "Treine uma rede que classifica resenhas de filmes em português como positivas ou negativas, comparando uma LSTM com um pequeno transformer."
+      , project =
+          "Treine uma rede que classifica resenhas de filmes em português como positivas ou negativas, comparando uma LSTM com um pequeno transformer."
       }
   ]
 
@@ -800,7 +839,8 @@ software =
               "Engenharia de Software Moderna (Marco Tulio Valente, livro gratuito)"
               "https://engsoftmoderna.info/"
           ]
-      , project = "Em grupo, escreva os requisitos, os diagramas UML e os testes automatizados de um pequeno sistema de agendamento, versionando tudo num repositório Git."
+      , project =
+          "Em grupo, escreva os requisitos, os diagramas UML e os testes automatizados de um pequeno sistema de agendamento, versionando tudo num repositório Git."
       }
   , Topic
       { slug = "servicos-web"
@@ -823,7 +863,8 @@ software =
               "https://developer.mozilla.org/pt-BR/docs/Learn/Server-side/Express_Nodejs"
           , Resource "MDN: guia de HTTP" "https://developer.mozilla.org/pt-BR/docs/Web/HTTP"
           ]
-      , project = "Crie uma API REST de lista de tarefas com cadastro, login por JWT, banco PostgreSQL e testes automatizados, e publique-a na internet."
+      , project =
+          "Crie uma API REST de lista de tarefas com cadastro, login por JWT, banco PostgreSQL e testes automatizados, e publique-a na internet."
       }
   , Topic
       { slug = "nuvem-e-conteineres"
@@ -846,7 +887,8 @@ software =
               "Documentação do GitHub Actions (integração contínua)"
               "https://docs.github.com/pt/actions"
           ]
-      , project = "Crie um pipeline no GitHub Actions que gere a imagem Docker de uma API, envie para o Docker Hub e faça o deploy num cluster Kubernetes local com Helm."
+      , project =
+          "Crie um pipeline no GitHub Actions que gere a imagem Docker de uma API, envie para o Docker Hub e faça o deploy num cluster Kubernetes local com Helm."
       }
   ]
 
@@ -873,7 +915,8 @@ interfaces =
               "https://developer.mozilla.org/pt-BR/docs/Learn_web_development"
           , Resource "Learn CSS (web.dev, em inglês)" "https://web.dev/learn/css"
           ]
-      , project = "Crie e publique no GitHub Pages um site pessoal responsivo, com menu, seção de projetos e formulário de contato acessível."
+      , project =
+          "Crie e publique no GitHub Pages um site pessoal responsivo, com menu, seção de projetos e formulário de contato acessível."
       }
   , Topic
       { slug = "javascript-no-navegador"
@@ -898,7 +941,8 @@ interfaces =
               "Usando Fetch para fazer requisições (MDN)"
               "https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch"
           ]
-      , project = "Crie uma página de lista de tarefas que adiciona, marca e remove itens pelo DOM e busca uma frase do dia numa API com fetch."
+      , project =
+          "Crie uma página de lista de tarefas que adiciona, marca e remove itens pelo DOM e busca uma frase do dia numa API com fetch."
       }
   , Topic
       { slug = "interacao-humano-computador"
@@ -921,7 +965,8 @@ interfaces =
               "https://leanpub.com/ihc-ux"
           , Resource "WCAG 2.1 em português" "https://www.w3c.br/traducoes/wcag/wcag21-pt-BR/"
           ]
-      , project = "Prototipe o redesenho de um site público que você usa, faça uma avaliação heurística e um teste de usabilidade com três pessoas e documente as melhorias."
+      , project =
+          "Prototipe o redesenho de um site público que você usa, faça uma avaliação heurística e um teste de usabilidade com três pessoas e documente as melhorias."
       }
   , Topic
       { slug = "computacao-grafica"
@@ -946,7 +991,8 @@ interfaces =
               "Tiny Renderer: um rasterizador do zero em C++ (em inglês)"
               "https://github.com/ssloy/tinyrenderer/wiki"
           ]
-      , project = "Construa um visualizador 3D em OpenGL que carregue um modelo, deixe girar a câmera e aplique iluminação de Phong e uma textura."
+      , project =
+          "Construa um visualizador 3D em OpenGL que carregue um modelo, deixe girar a câmera e aplique iluminação de Phong e uma textura."
       }
   , Topic
       { slug = "jogos-digitais"
@@ -971,7 +1017,8 @@ interfaces =
               "Game Programming Patterns: o padrão Game Loop (em inglês)"
               "https://gameprogrammingpatterns.com/game-loop.html"
           ]
-      , project = "Crie e publique no itch.io um jogo de plataforma 2D com duas fases, um inimigo e um item coletável."
+      , project =
+          "Crie e publique no itch.io um jogo de plataforma 2D com duas fases, um inimigo e um item coletável."
       }
   , Topic
       { slug = "aplicacoes-front-end"
@@ -991,7 +1038,8 @@ interfaces =
               "https://www.youtube.com/playlist?list=PLnDvRpP8BneyVA0SZ2okm-QBojomniQVO"
           , Resource "Documentação oficial do React: Aprenda React" "https://pt-br.react.dev/learn"
           ]
-      , project = "Construa um gerenciador de tarefas em React com rotas, formulário e dados salvos numa API local com json-server."
+      , project =
+          "Construa um gerenciador de tarefas em React com rotas, formulário e dados salvos numa API local com json-server."
       }
   , Topic
       { slug = "apps-para-celular"
@@ -1016,7 +1064,8 @@ interfaces =
               "Expo: enviar o app para a Google Play (em inglês)"
               "https://docs.expo.dev/submit/android/"
           ]
-      , project = "Crie e publique um app de hábitos diários com lista, formulário, navegação e dados salvos no celular."
+      , project =
+          "Crie e publique um app de hábitos diários com lista, formulário, navegação e dados salvos no celular."
       }
   ]
 
@@ -1043,7 +1092,8 @@ languages =
               "https://docs.python.org/pt-br/3/howto/functional.html"
           , Resource "Wikilivros: Prolog" "https://pt.wikibooks.org/wiki/Prolog"
           ]
-      , project = "Implemente um sistema simples de biblioteca três vezes, em estilo imperativo, orientado a objetos e funcional, e escreva um texto comparando as versões."
+      , project =
+          "Implemente um sistema simples de biblioteca três vezes, em estilo imperativo, orientado a objetos e funcional, e escreva um texto comparando as versões."
       }
   , Topic
       { slug = "compiladores"
@@ -1063,7 +1113,8 @@ languages =
               "https://www.youtube.com/playlist?list=PLzQ6XQkjUvZ-_oJbCrOplrsooavy1FqDj"
           , Resource "Crafting Interpreters (em inglês)" "https://craftinginterpreters.com/"
           ]
-      , project = "Escreva um compilador para uma calculadora com variáveis, if e while que gere código de três endereços e o execute em um interpretador simples."
+      , project =
+          "Escreva um compilador para uma calculadora com variáveis, if e while que gere código de três endereços e o execute em um interpretador simples."
       }
   ]
 
@@ -1074,7 +1125,8 @@ theory =
       , title = "Teoria da computação"
       , track = Theory
       , prereqs = ["matematica-discreta", "estruturas-dados"]
-      , summary = "Linguagens formais, autômatos, gramáticas, máquinas de Turing, computabilidade e P versus NP."
+      , summary =
+          "Linguagens formais, autômatos, gramáticas, máquinas de Turing, computabilidade e P versus NP."
       , goals =
           [ "Projetar autômatos finitos e expressões regulares que reconhecem padrões"
           , "Provar que uma linguagem não é regular com o lema do bombeamento"
@@ -1092,7 +1144,8 @@ theory =
               "Models of Computation, Jeff Erickson (em inglês)"
               "https://jeffe.cs.illinois.edu/teaching/algorithms/"
           ]
-      , project = "Programe um simulador que lê a descrição de um autômato finito ou de uma máquina de Turing e mostra passo a passo se uma palavra é aceita."
+      , project =
+          "Programe um simulador que lê a descrição de um autômato finito ou de uma máquina de Turing e mostra passo a passo se uma palavra é aceita."
       }
   ]
 
@@ -1121,7 +1174,8 @@ functional =
               "Learn You a Haskell for Great Good (em inglês)"
               "https://learnyouahaskell.github.io/"
           ]
-      , project = "Escreva em Haskell uma calculadora de expressões que lê uma linha, monta uma árvore com tipos algébricos, avalia com a mônada Either para tratar erros e imprime o resultado."
+      , project =
+          "Escreva em Haskell uma calculadora de expressões que lê uma linha, monta uma árvore com tipos algébricos, avalia com a mônada Either para tratar erros e imprime o resultado."
       }
   ]
 
@@ -1147,14 +1201,16 @@ career =
               "Perguntas frequentes sobre a LGPD (ANPD)"
               "https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes"
           ]
-      , project = "Faça uma auditoria de um app que você usa: liste os dados pessoais que ele coleta, compare com a LGPD, aponte barreiras de acessibilidade e proponha três melhorias."
+      , project =
+          "Faça uma auditoria de um app que você usa: liste os dados pessoais que ele coleta, compare com a LGPD, aponte barreiras de acessibilidade e proponha três melhorias."
       }
   , Topic
       { slug = "projeto-final"
       , title = "Trabalho de conclusão"
       , track = Career
       , prereqs = ["engenharia-de-software", "servicos-web", "algoritmos"]
-      , summary = "Escolher um problema, pesquisar, construir, avaliar e apresentar um projeto seu do começo ao fim."
+      , summary =
+          "Escolher um problema, pesquisar, construir, avaliar e apresentar um projeto seu do começo ao fim."
       , goals =
           [ "Transformar um interesse em um problema de pesquisa claro e viável"
           , "Montar um plano de projeto com cronograma e critérios de sucesso"
@@ -1168,7 +1224,8 @@ career =
           , Resource "Portal de Periódicos CAPES" "https://www.periodicos.capes.gov.br/"
           , Resource "SciELO: artigos científicos gratuitos" "https://www.scielo.br/"
           ]
-      , project = "Escolha um problema real da sua comunidade, escreva uma proposta de uma página, construa um software que o resolva, meça se funcionou e apresente tudo em um relatório curto."
+      , project =
+          "Escolha um problema real da sua comunidade, escreva uma proposta de uma página, construa um software que o resolva, meça se funcionou e apresente tudo em um relatório curto."
       }
   , Topic
       { slug = "carreira-e-entrevistas"
@@ -1191,6 +1248,7 @@ career =
               "https://opensource.guide/pt/how-to-contribute/"
           , Resource "Tech Interview Handbook (em inglês)" "https://www.techinterviewhandbook.org/"
           ]
-      , project = "Monte um portfólio público com três projetos seus documentados no GitHub, um currículo de uma página e um pull request aceito em um projeto de código aberto."
+      , project =
+          "Monte um portfólio público com três projetos seus documentados no GitHub, um currículo de uma página e um pull request aceito em um projeto de código aberto."
       }
   ]

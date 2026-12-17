@@ -59,9 +59,9 @@ toolbar app state room shades = for_ state.active $ \active -> when (room.width 
       divider "history"
       symbol Icon.undo "Desfazer (Ctrl+Z)" (App.say app Undo)
       symbol Icon.redo "Refazer (Ctrl+Shift+Z)" (App.say app Redo)
-      layersWith (fixedWH 76 36 . bare)
-        $ layersWith (place 10 7 66 22)
-        $ paragraph 66 (Prose.face 14 WeightNormal Look.muted) status
+      layersWith (fixedWH 76 36 . bare) $
+        layersWith (place 10 7 66 22) $
+          paragraph 66 (Prose.face 14 WeightNormal Look.muted) status
   where
     width = 36 * 5 + 92 * 5 + 14 * 3 + 76 + 10
     isWaiting = isJust (Map.lookup state.front state.sheets >>= (.unsaved))

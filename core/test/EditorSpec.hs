@@ -115,14 +115,14 @@ spec = do
       keymap [] (open "2026-12-13" [] []) (KeyPress (Letter 'z') True False False (Range 0 0) False)
         `shouldBe` Just Undo
 
-  describe "Markup"
-    $ it "splits bold, math and links"
-    $ tokenize "a **b** $x^2$ [[Álgebra]]"
-      `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
+  describe "Markup" $
+    it "splits bold, math and links" $
+      tokenize "a **b** $x^2$ [[Álgebra]]"
+        `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
 
-  describe "Search"
-    $ it "ignores accents and case"
-    $ finds "calculo" "Cálculo I" `shouldBe` True
+  describe "Search" $
+    it "ignores accents and case" $
+      finds "calculo" "Cálculo I" `shouldBe` True
 
 run :: [Msg] -> [Block] -> Model
 run msgs blocks = foldl (\model msg -> fst (update msg model)) (open "2026-12-13" ["Álgebra"] blocks) msgs
