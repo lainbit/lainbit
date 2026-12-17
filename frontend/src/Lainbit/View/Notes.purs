@@ -9,7 +9,7 @@ import Data.Foldable (for_)
 import Data.Int as Int
 import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.String (Pattern(..), Replacement(..), replaceAll, trim)
+import Data.String (Pattern(..), Replacement(..), replaceAll, split, trim)
 import Data.String.CodeUnits (length)
 import Effect (Effect)
 import Effect.Aff (launchAff_)
@@ -198,7 +198,10 @@ mkNotes = do
         moment <- now
         previous <- readRef lastTyped
         writeRef lastTyped moment
-        setHistory (if typingIn == Just id && moment - previous < 900.0 then History.replaceCurrent new else History.record new)
+        let
+          spaces text = Array.length (split (Pattern " ") text)
+          startsWord = spaces (textOf id new) > spaces (textOf id doc)
+        setHistory (if typingIn == Just id && moment - previous < 900.0 && not startsWord then History.replaceCurrent new else History.record new)
         setTypingIn (Just id)
         setFinished Nothing
         Autosave.schedule saver new
