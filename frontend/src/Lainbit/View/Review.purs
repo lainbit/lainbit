@@ -27,6 +27,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Types (Ahead, Card, Grade(..), Option, Roadmap, Topic)
 import Lainbit.View.Finish (Schedule)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Remind (remind)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -279,6 +280,7 @@ finished { past, ahead, others, undo, everything, more } = R.div
                   }
               ]
           }
+      , remind
       , if Array.null missed then empty else missedList missed
       , if answered == 0 && others == 0 && waiting == 0 then recipes (maybe 0 _.cards ahead) else empty
       ]

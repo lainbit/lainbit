@@ -668,3 +668,45 @@
     --tone: #8cc8ff;
   }
 }
+
+.remind {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: var(--raised);
+
+  &.is-set {
+    display: block;
+    padding: 14px 20px;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+}
+
+.remind-text {
+  display: grid;
+  flex: 1 1 260px;
+  gap: 4px;
+
+  & strong {
+    font: 650 18px/1.2 var(--display);
+  }
+
+  & span {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+}
+
+.remind-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}

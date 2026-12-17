@@ -20,6 +20,9 @@ import Lainbit.Copy.Reminder as Reminder
 import Lainbit.Copy.Save as Copy
 import Lainbit.Device as Device
 import Lainbit.Exam as Exam
+import Web.HTML (window)
+import Web.HTML.HTMLDocument as HTMLDocument
+import Web.HTML.Window as Window
 import Lainbit.Exam.Days as Days
 import Lainbit.Exam.Questions as Bank
 import Lainbit.Exam.Store as ExamStore
@@ -467,6 +470,12 @@ mkApp = do
       sidePage = case side of
         Just name | not (isOpen name) -> beside workspace (setSide Nothing) name
         _ -> empty
+
+    let dueNow = maybe 0 _.dueCards waiting
+
+    useEffect dueNow do
+      window >>= Window.document >>= HTMLDocument.setTitle (if dueNow > 0 then "(" <> show dueNow <> ") lainbit" else "lainbit")
+      pure (pure unit)
 
     pure $ R.div
       { className: "app" <> (if hidden then " is-wide" else "") <> (if customizing then " is-customizing" else "")

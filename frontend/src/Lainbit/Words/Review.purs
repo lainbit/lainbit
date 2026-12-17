@@ -18,6 +18,17 @@ type Words =
   , tomorrow :: Int -> String
   , grades :: { again :: String, hard :: String, good :: String, easy :: String }
   , reread :: String
+  , remind ::
+      { title :: String
+      , hint :: String
+      , hour :: String
+      , at :: Int -> String
+      , add :: String
+      , set :: Int -> String
+      , event :: String
+      , eventText :: String
+      , file :: String
+      }
   , firstCard :: String
   , moreCards :: String
   , question :: Recipe
@@ -81,6 +92,17 @@ pt =
       amount -> " Amanhã voltam " <> show amount <> "."
   , grades: { again: "Errei", hard: "Difícil", good: "Bom", easy: "Fácil" }
   , reread: "Vale reler"
+  , remind:
+      { title: "Lembrete para revisar"
+      , hint: "Um aviso por dia no calendário do celular, mesmo com o app fechado."
+      , hour: "Horário"
+      , at: \h -> show h <> "h"
+      , add: "Adicionar ao calendário"
+      , set: \h -> "Lembrete diário às " <> show h <> "h. Se o calendário não abriu sozinho, abra o arquivo baixado."
+      , event: "Revisar no lainbit"
+      , eventText: "Seus cartões estão esperando."
+      , file: "lembrete-lainbit.ics"
+      }
   , firstCard: "Crie seu primeiro cartão"
   , moreCards: "Crie mais cartões"
   , question: { name: "Pergunta", command: "/cartão", how: "A resposta vai dentro, na linha de baixo.", example: "O que é um gene?" }
@@ -141,6 +163,17 @@ en =
       amount -> " " <> show amount <> " come back tomorrow."
   , grades: { again: "Forgot", hard: "Hard", good: "Good", easy: "Easy" }
   , reread: "Worth rereading"
+  , remind:
+      { title: "Review reminder"
+      , hint: "One alert a day in your phone calendar, even with the app closed."
+      , hour: "Time"
+      , at: \h -> show h <> ":00"
+      , add: "Add to calendar"
+      , set: \h -> "Daily reminder at " <> show h <> ":00. If your calendar did not open, open the downloaded file."
+      , event: "Review on lainbit"
+      , eventText: "Your cards are waiting."
+      , file: "lainbit-reminder.ics"
+      }
   , firstCard: "Make your first card"
   , moreCards: "Make more cards"
   , question: { name: "Question", command: "/card", how: "The answer goes inside, on the line below.", example: "What is a gene?" }
