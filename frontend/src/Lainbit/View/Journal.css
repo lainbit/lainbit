@@ -273,7 +273,7 @@
 .today {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 28px 32px;
   margin: 0 0 48px;
@@ -461,6 +461,15 @@
 .today > .next-step,
 .today > .next-step:hover {
   color: var(--text);
+}
+
+.today > .next-step {
+  padding-top: 12px;
+
+  @media (max-width: 760px) {
+    order: -1;
+    padding-top: 0;
+  }
 }
 
 .next-step-art {
