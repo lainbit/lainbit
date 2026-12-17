@@ -162,7 +162,20 @@ folderSection { link, at, choose, resume, stop } = case link of
   hint text = R.p { className: "own-notes-hint", children: [ R.text text ] }
 
 folderNote :: Folders -> Maybe JSX
-folderNote { link, at, resume } = case link of
+folderNote { link, at, choose, resume } = case link of
+  Unlinked -> Just $ R.div
+    { className: "local-only"
+    , children:
+        [ R.strong_ [ R.text words.localOnly.title ]
+        , R.p_ [ R.text words.localOnly.detail ]
+        , R.button
+            { type: "button"
+            , className: "local-only-folder"
+            , onClick: handler_ choose
+            , children: [ R.text words.folder.sideChoose ]
+            }
+        ]
+    }
   Linked folder -> Just $ R.div
     { className: "local-only is-saving"
     , children:

@@ -63,6 +63,7 @@ type Words =
       , stop :: String
       , sideDetail :: String
       , sideAsk :: String -> String
+      , sideChoose :: String
       }
   }
 
@@ -152,6 +153,7 @@ pt =
       , stop: "Parar de salvar"
       , sideDetail: "Cada mudança vai para a pasta sozinha."
       , sideAsk: \name -> "Continuar salvando em " <> name
+      , sideChoose: "Salvar numa pasta"
       }
   }
 
@@ -237,6 +239,7 @@ en =
       , stop: "Stop saving"
       , sideDetail: "Every change goes to the folder by itself."
       , sideAsk: \name -> "Keep saving to " <> name
+      , sideChoose: "Save to a folder"
       }
   }
 
