@@ -1,4 +1,4 @@
-module Lainbit.View.App (mkApp) where
+module Lainbit.View.App (Loaders, mkApp) where
 
 import Prelude
 
@@ -32,6 +32,8 @@ import Lainbit.Look as Look
 import Lainbit.Moment as Moment
 import Lainbit.Route (Corner(..), Route(..))
 import Lainbit.Route as Route
+import Control.Promise (Promise)
+import Lainbit.View.Exam.Desk (Desk)
 import Lainbit.Outline as Outline
 import Lainbit.Properties as Properties
 import Lainbit.Focus as Focus
@@ -41,13 +43,13 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
+import Lainbit.View.Later (later)
 import Lainbit.View.Folder (folderNote, folderSection, isSaving, useFolders)
 import Lainbit.View.Copies (copies, copyRow)
 import Lainbit.View.Reminder (reminder)
 import Lainbit.View.Cover (mkCover)
 import Lainbit.View.Customize (mkCustomize)
 import Lainbit.View.Drawer as Drawer
-import Lainbit.View.Exam (mkExam)
 import Lainbit.View.Exam.Group (mkGroup)
 import Lainbit.View.Finish (returning, topicFinish)
 import Lainbit.View.Icon as Icon
@@ -77,8 +79,12 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, readRef, useRef, useState, useState', (/\))
 import React.Basic.Hooks as React
 
-mkApp :: Component Unit
-mkApp = do
+type Loaders =
+  { exam :: Effect (Promise (Effect (Route.Corner -> Desk -> JSX)))
+  }
+
+mkApp :: Loaders -> Component Unit
+mkApp loaders = do
   journal <- mkJournal
   library <- mkLibrary
   review <- mkReview
@@ -90,7 +96,7 @@ mkApp = do
   sidebar <- mkSidebar
   trail <- mkTrail
   room <- mkRoom
-  exam <- mkExam
+  examView <- later "ExamLater" (R.div { className: "later" }) (\show { corner, desk } -> show corner desk) loaders.exam
   sharedPage <- mkShared
   examGroup <- mkGroup
   focusSwitch <- mkFocusSwitch
@@ -441,7 +447,7 @@ mkApp = do
       isFree topic = topic.status == Available || topic.status == Learning
 
       screen = case route of
-        Exam corner -> exam corner desk
+        Exam corner -> examView { corner, desk }
         Journal -> journal { today, sky, course: studied, stats: waiting, workspace, visits, ready: examPlan.ready, desk }
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }

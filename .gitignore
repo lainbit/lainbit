@@ -57,3 +57,4 @@ Thumbs.db
 *.log
 /tmp/
 /frontend/src/**/*.js
+/frontend/public/chunks/

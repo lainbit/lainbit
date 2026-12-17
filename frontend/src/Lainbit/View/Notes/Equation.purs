@@ -14,7 +14,7 @@ import Effect (Effect)
 import Effect.Timer (setTimeout)
 import Lainbit.Dom (keyHandler, onEdit, onLeave, selectAt)
 import Lainbit.Formula as Formula
-import Lainbit.Katex (mathHtml)
+import Lainbit.Katex (math)
 import Lainbit.View.Icon as Icon
 import Lainbit.Words.Notes (words)
 import React.Basic (JSX, empty)
@@ -48,7 +48,7 @@ equation props = R.div
           , onClick: handler_ props.onShow
           , children:
               [ if trim props.inner == "" then R.span { className: "equation-empty", children: [ Icon.formula, R.text words.addEquation ] }
-                else R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true props.inner } }
+                else math { display: true, source: props.inner, className: "math-block" }
               ]
           }
       , if props.focused then panel props else empty
@@ -123,7 +123,7 @@ mathPanel { area, spot, onInsert, onSpot } = case Formula.formulaAt spot.value s
     , onMouseDown: handler (preventDefault >>> stopPropagation) (const (pure unit))
     , children:
         [ if trim found.inner == "" then R.div { className: "math-hint", children: [ R.text words.formulaHint ] }
-          else R.div { className: "math-preview", dangerouslySetInnerHTML: { __html: mathHtml true found.inner } }
+          else math { display: true, source: found.inner, className: "math-preview" }
         , R.div { className: "math-snippets", children: map snippet Formula.snippets }
         ]
     }
@@ -142,7 +142,7 @@ snippetButton chosen effect = R.button
   , tabIndex: -1
   , title: chosen.name
   , onClick: handler_ effect
-  , dangerouslySetInnerHTML: { __html: mathHtml false chosen.shown }
+  , children: [ math { display: false, source: chosen.shown, className: "math-inline" } ]
   }
 
 selectLater :: String -> Int -> Effect Unit

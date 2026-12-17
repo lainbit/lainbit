@@ -8,22 +8,22 @@ import Effect.Exception (throw)
 import Lainbit.Language (pick)
 import Lainbit.Language as Language
 import Lainbit.Stage as Stage
-import Lainbit.View.App (mkApp)
+import Lainbit.View.App (Loaders, mkApp)
 import React.Basic.DOM.Client (createRoot, renderRoot)
 import Web.DOM.NonElementParentNode (getElementById)
 import Web.HTML (window)
 import Web.HTML.HTMLDocument (toNonElementParentNode)
 import Web.HTML.Window (document)
 
-main :: Effect Unit
-main = do
+main :: Loaders -> Effect Unit
+main loaders = do
   Language.dress { description }
   page <- document =<< window
   container <- getElementById "root" (toNonElementParentNode page)
   case container of
     Nothing -> throw "index.html has no #root element"
     Just element -> do
-      app <- mkApp
+      app <- mkApp loaders
       Stage.open
       root <- createRoot element
       renderRoot root (app unit)

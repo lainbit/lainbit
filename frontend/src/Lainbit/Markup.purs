@@ -19,7 +19,7 @@ import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Data.String (Pattern(..), Replacement(..), replaceAll, split, stripPrefix, trim)
 import Data.String.CodeUnits (drop, indexOf, length)
 import Foreign.Object as Object
-import Lainbit.Katex (mathHtml)
+import Lainbit.Katex (math)
 import Lainbit.Format (Kind(..), body, isItem, kindOf)
 import Lainbit.Moment as Moment
 import Lainbit.Player as Player
@@ -97,9 +97,8 @@ renderNode :: Look -> Node -> Array JSX
 renderNode look = case _ of
   Rich.Plain { text } -> renderPlain look text
   Rich.Solid { solid: Rich.Fence, inner } -> [ R.pre_ [ R.code_ [ R.text (dropLanguage inner) ] ] ]
-  Rich.Solid { solid: Rich.Math, inner } -> [ R.span { dangerouslySetInnerHTML: { __html: mathHtml false inner } } ]
-  Rich.Solid { solid: Rich.MathBlock, inner } ->
-    [ R.div { className: "math-block", dangerouslySetInnerHTML: { __html: mathHtml true inner } } ]
+  Rich.Solid { solid: Rich.Math, inner } -> [ math { display: false, source: inner, className: "math-inline" } ]
+  Rich.Solid { solid: Rich.MathBlock, inner } -> [ math { display: true, source: inner, className: "math-block" } ]
   Rich.Marked { mark, inside } -> renderMark look mark inside
 
 renderMark :: Look -> Mark -> Array Node -> Array JSX
