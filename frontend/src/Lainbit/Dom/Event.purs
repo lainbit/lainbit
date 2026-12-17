@@ -38,6 +38,7 @@ module Lainbit.Dom.Event
 
 import Prelude
 
+import Control.Alt ((<|>))
 import Data.Foldable (for_)
 import Data.DateTime.Instant (unInstant)
 import Data.Int (toNumber)
@@ -64,6 +65,7 @@ import Web.File.FileList as FileList
 import Web.HTML.Event.DataTransfer as Transfer
 import Web.HTML.HTMLElement as HTMLElement
 import Web.HTML.Window as Window
+import Web.UIEvent.FocusEvent as Focus
 import Web.UIEvent.KeyboardEvent as Keyboard
 import Web.PointerEvent.Element (setPointerCapture)
 import Web.PointerEvent.PointerEvent as Pointer
@@ -171,7 +173,10 @@ current :: Event -> Effect (Maybe Element)
 current (Event { event }) = pure (Native.currentTarget event >>= Element.fromEventTarget)
 
 related :: Event -> Effect (Maybe Element)
-related event = pure (mouse event >>= Mouse.relatedTarget >>= Element.fromEventTarget)
+related event@(Event { native }) = pure (fromFocus <|> fromMouse)
+  where
+  fromFocus = Focus.fromEvent native >>= Focus.relatedTarget >>= Element.fromEventTarget
+  fromMouse = mouse event >>= Mouse.relatedTarget >>= Element.fromEventTarget
 
 hits :: String -> Event -> Effect Boolean
 hits selector event = target event >>= maybe (pure false) (map isJust <<< nearest selector)
