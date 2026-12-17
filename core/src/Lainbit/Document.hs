@@ -39,7 +39,7 @@ module Lainbit.Document
   ) where
 
 import Control.Monad (guard)
-import Data.List (find, foldl', mapAccumL)
+import Data.List (find, mapAccumL)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, listToMaybe)
 import Data.Set (Set)

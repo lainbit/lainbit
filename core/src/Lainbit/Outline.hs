@@ -12,7 +12,7 @@ module Lainbit.Outline
   ) where
 
 import Data.Aeson (FromJSON, ToJSON)
-import Data.List (foldl', mapAccumL)
+import Data.List (mapAccumL)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isNothing)
 import Data.Text (Text)
