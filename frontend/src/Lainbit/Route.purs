@@ -7,6 +7,7 @@ module Lainbit.Route
   , navigate
   , setHash
   , listen
+  , onHashChange
   , onShiftOpen
   , encodeSegment
   , decodeSegment

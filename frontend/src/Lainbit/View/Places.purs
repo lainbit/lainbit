@@ -7,12 +7,14 @@ import Data.Maybe (Maybe(..), fromMaybe)
 import Lainbit.Focus (Focus(..), studies, toggle)
 import Lainbit.Types (Course(..), Stats)
 import Lainbit.View.Icon as Icon
-import React.Basic.Hooks (Component, component, useState', (/\))
+import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
 import React.Basic.Hooks as React
 import Effect (Effect)
 import Foreign.Object as Object
 import React.Basic.Events (handler_)
-import Lainbit.Route (Route(..), href)
+import Lainbit.Dom (onEscape)
+import Lainbit.Dom.Event (hits, onWindow)
+import Lainbit.Route (Route(..), href, onHashChange)
 import Lainbit.Words.App (words)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -69,6 +71,17 @@ focusMarks marks = R.span
 mkFocusSwitch :: Component SwitchProps
 mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
   isOpen /\ setOpen <- useState' false
+
+  useEffect isOpen do
+    if isOpen then do
+      let close = setOpen false
+      stopEscape <- onEscape close
+      stopPress <- onWindow "mousedown" \event -> do
+        isInside <- hits ".focus" event
+        unless isInside close
+      stopRoute <- onHashChange close
+      pure (stopEscape *> stopPress *> stopRoute)
+    else pure (pure unit)
 
   let
     current = fromMaybe { course: Enem, title: "Vestibular e Computação", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> focus == Only o.course) focusOptions)
