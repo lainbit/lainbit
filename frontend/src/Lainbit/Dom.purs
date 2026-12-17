@@ -47,7 +47,7 @@ import Data.Foldable (for_, traverse_)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), Replacement(..), contains, replaceAll, split, toLower, trim)
-import Data.String.CodeUnits (length, slice, take)
+import Data.String.CodeUnits (drop, dropRight, length, slice, take, takeRight)
 import Data.String.Regex (Regex, test)
 import Data.String.Regex.Flags (noFlags)
 import Data.String.Regex.Unsafe (unsafeRegex)
@@ -300,11 +300,14 @@ pasteInto effect event text value { start, end } = do
   let
     chosen = slice start end value
     isInsideFence = Int.even (Array.length (split (Pattern "```") (take start value)))
-    isLinking = chosen /= "" && not (hasBreak chosen) && test address (trim text)
+    words = trim chosen
+    lead = spacesBefore chosen
+    trail = spacesAfter chosen
+    isLinking = words /= "" && not (hasBreak chosen) && test address (trim text)
   unless isInsideFence do
     if isLinking then do
       prevent event
-      insert ("[" <> chosen <> "](" <> trim text <> ")")
+      insert (lead <> "[" <> words <> "](" <> trim text <> ")" <> trail)
     else when (hasBreak text) do
       prevent event
       if hasBreak (trim text) then effect text { start, end }
@@ -312,6 +315,8 @@ pasteInto effect event text value { start, end } = do
   where
   hasBreak = contains (Pattern "\n")
   insert = Field.insert
+  spacesBefore part = if take 1 part == " " then " " <> spacesBefore (drop 1 part) else ""
+  spacesAfter part = if takeRight 1 part == " " then spacesAfter (dropRight 1 part) <> " " else ""
 
 address :: Regex
 address = unsafeRegex "^https?:\\/\\/[^\\s()]+$" noFlags
