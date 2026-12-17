@@ -30,7 +30,7 @@ derive instance Eq Trigger
 
 type Match = { trigger :: Trigger, query :: String, from :: Int, to :: Int }
 
-data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | NewPicture Boolean | Quiz | Paint (Maybe String) | Duplicate | Erase
+data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | NewCode String | NewPicture Boolean | Quiz | Paint (Maybe String) | Duplicate | Erase
 
 type Item = { label :: String, hint :: String, icon :: JSX, group :: String, action :: Insertion }
 
@@ -154,7 +154,7 @@ commands today =
     paint { label: words.ink label, words: words.paint <> " " <> words.lettering <> " " <> aliases.paint <> " " <> aliases.lettering <> " " <> aliases.ink alias } tone (Just (Look.inked name))
   paint found tone color =
     command _.color found "" (R.span { className: "paint-mark " <> tone, children: [ R.text "A" ] }) (Paint color)
-  snippet label language = command _.code { label, words: words.code <> " " <> aliases.code } "" Icon.code (Insert ("```" <> language <> "\n\n```") 4)
+  snippet label language = command _.code { label, words: words.code <> " " <> aliases.code } "" Icon.code (NewCode language)
   command groupOf { label, words: found } hint icon action =
     let
       group = groupOf words.groups
@@ -166,6 +166,7 @@ accept newPage match item text = case item.action of
   NewPage -> accept newPage match (item { action = Insert ("[[" <> newPage <> "]]") 0 }) text
   Quiz -> bare
   NewTable -> bare
+  NewCode _ -> bare
   NewPicture _ -> bare
   Paint _ -> bare
   Duplicate -> bare

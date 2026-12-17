@@ -24,6 +24,7 @@ import Lainbit.Autosave as Autosave
 import Lainbit.Dom.Event (fromSynthetic, prevent)
 import Lainbit.Code as Code
 import Lainbit.Code.Snippet (Snippet)
+import Lainbit.Code.Snippet as Snippet
 import Lainbit.Completion as Completion
 import Lainbit.Device.Cards (cardsIn)
 import Lainbit.Dom (focusAt, focusTitle, foldsOf, isAwaited, isNarrow, keepFolds, keyHandler, landOn, liftIntoView, onBlockKey, onBlockPaste, onCopyRange, onDragOver, onEdit, onEscape, onLeave, onLooseHistory, onPageHide, onPasteLines, onPoint, onPress, onPressOutside, onSweep, pageTitle, placeMenu, reveal, selectAt, selectionIn)
@@ -499,6 +500,13 @@ mkNotes = do
               created
                 | trim (Format.body rest.text) == "" = { doc: Outline.setText row.id table doc, caret: { id: row.id, offset: 0 } }
                 | otherwise = Outline.insertAfter row.id table withoutTrigger
+            apply (followed created)
+          Completion.NewCode language -> do
+            let
+              fence = Snippet.toText { language, code: "" }
+              created
+                | trim (Format.body rest.text) == "" = { doc: Outline.setText row.id fence doc, caret: { id: row.id, offset: 0 } }
+                | otherwise = Outline.insertAfter row.id fence withoutTrigger
             apply (followed created)
           Completion.NewPicture isCamera -> do
             change withoutTrigger
