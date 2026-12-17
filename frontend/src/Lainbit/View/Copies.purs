@@ -2,7 +2,7 @@ module Lainbit.View.Copies (Props, copies, copyRow) where
 
 import Prelude
 
-import Data.Maybe (Maybe(..), maybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Effect (Effect)
 import Lainbit.Art (art)
 import Lainbit.Copy.Save (Latest)
@@ -21,8 +21,8 @@ type Props =
   , bring :: Effect Unit
   }
 
-copies :: Props -> JSX
-copies { today, latest, file, save, bring } = R.div
+copies :: { folder :: JSX, saving :: Boolean } -> Props -> JSX
+copies { folder, saving } { today, latest, file, save, bring } = R.div
   { className: "own-notes"
   , children:
       [ R.div
@@ -32,7 +32,7 @@ copies { today, latest, file, save, bring } = R.div
               , R.p { className: "own-notes-when", role: "status", children: [ status ] }
               ]
           }
-      , R.p_ (map R.text words.onlyHere)
+      , if saving then empty else R.p_ (map R.text words.onlyHere)
       , R.button
           { type: "button"
           , className: "primary"
@@ -40,6 +40,7 @@ copies { today, latest, file, save, bring } = R.div
           , children: [ Icon.down, R.text words.download ]
           }
       , hint words.downloadHint
+      , folder
       , R.button { type: "button", onClick: handler_ bring, children: [ R.text words.bring ] }
       , hint [ words.bringHint ]
       ]
@@ -61,15 +62,18 @@ copies { today, latest, file, save, bring } = R.div
     Just found | today - found <= 0 -> words.todayAt time
     _ -> since today day
 
-copyRow :: Props -> JSX
-copyRow { today, latest, file, save } = fragment
-  [ R.div
-      { className: "local-only"
-      , children:
-          [ R.strong_ [ R.text words.localOnly.title ]
-          , R.p_ [ R.text words.localOnly.detail ]
-          ]
-      }
+copyRow :: Maybe JSX -> Props -> JSX
+copyRow note { today, latest, file, save } = fragment
+  [ fromMaybe
+      ( R.div
+          { className: "local-only"
+          , children:
+              [ R.strong_ [ R.text words.localOnly.title ]
+              , R.p_ [ R.text words.localOnly.detail ]
+              ]
+          }
+      )
+      note
   , R.button
       { type: "button"
       , className: "copy-row"

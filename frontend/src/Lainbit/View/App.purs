@@ -41,6 +41,7 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
+import Lainbit.View.Folder (folderNote, folderSection, isSaving, useFolders)
 import Lainbit.View.Copies (copies, copyRow)
 import Lainbit.View.Reminder (reminder)
 import Lainbit.View.Cover (mkCover)
@@ -162,6 +163,7 @@ mkApp = do
     open /\ setOpen <- useState savedOpen
     hidden /\ setHidden <- useState (narrow || savedHidden)
     live <- useRef Object.empty
+    folders <- useFolders Device.active onError
 
     let
       blankPage parent = case parent of
@@ -514,7 +516,7 @@ mkApp = do
                   , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
                   , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
-              , foot: if Device.active then copyRow ownCopies else empty
+              , foot: if Device.active then copyRow (folderNote folders) ownCopies else empty
               }
           , if hidden || welcoming then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
           , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe studied shownCourse) route, screen ])
@@ -525,7 +527,7 @@ mkApp = do
               , isOpen: customizing
               , opener: customizeButton
               , close: setCustomizing \_ -> false
-              , copies: if Device.active then Just (copies ownCopies) else Nothing
+              , copies: if Device.active then Just (copies { folder: folderSection folders, saving: isSaving folders } ownCopies) else Nothing
               }
           , if searching then palette
               { pages
@@ -541,7 +543,7 @@ mkApp = do
             else empty
           , maybe empty (\topic -> keyed topic.slug (topicFinish { schedule, next: nextAfter topic, close: setFinishedTopic Nothing } topic))
               (finishedTopic >>= \slug -> Array.find (\t -> t.slug == slug) plan.topics)
-          , case Device.active, copied.file, problem, notice, Reminder.due examDay copied.latest copyReminder of
+          , case Device.active && not (isSaving folders), copied.file, problem, notice, Reminder.due examDay copied.latest copyReminder of
               true, Nothing, Nothing, Nothing, Just overdue -> reminder
                 { due: overdue
                 , save: saveCopy

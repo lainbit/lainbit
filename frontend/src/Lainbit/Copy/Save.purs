@@ -1,4 +1,4 @@
-module Lainbit.Copy.Save (Latest, latest, save) where
+module Lainbit.Copy.Save (Latest, latest, save, snapshot) where
 
 import Prelude
 
@@ -40,19 +40,24 @@ latest = Store.read storageKey
 save :: Effect { file :: String, at :: Latest }
 save = do
   stamp <- now
+  let
+    at = { day: dayOf stamp, time: padded stamp.hour <> ":" <> padded stamp.minute }
+    file = "lainbit-" <> at.day <> ".zip"
+  zip <- packed stamp =<< snapshot at.day
+  download file zip
+  void (try (Store.write storageKey at))
+  pure { file, at }
+
+snapshot :: String -> Effect (Array File)
+snapshot day = do
   kept <- Keeps.pick <$> Storage.contents
   text <- Device.backup
   source <- orFail (hush (parseJson text))
   notes <- orFail (read "pages" source :: Maybe (Array Note))
   let
-    at = { day: dayOf stamp, time: padded stamp.hour <> ":" <> padded stamp.minute }
-    file = "lainbit-" <> at.day <> ".zip"
     essays = maybe [] _.essays (read "exam" source :: Maybe Plan)
     backup = withKeeps kept source
-  zip <- packed stamp (files at.day { notes, essays, backup })
-  download file zip
-  void (try (Store.write storageKey at))
-  pure { file, at }
+  pure (files day { notes, essays, backup })
   where
   orFail :: forall a. Maybe a -> Effect a
   orFail = maybe (throwError unreadable) pure

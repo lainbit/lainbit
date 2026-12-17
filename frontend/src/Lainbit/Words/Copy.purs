@@ -51,6 +51,21 @@ type Words =
   , unpackable :: String -> String
   , unreadable :: String
   , full :: String
+  , folder ::
+      { title :: String
+      , pitch :: String
+      , emptyHint :: String
+      , choose :: String
+      , unsupported :: String
+      , savingIn :: String -> String
+      , lastAt :: String -> String
+      , first :: String
+      , asking :: String -> String
+      , resume :: String
+      , stop :: String
+      , sideDetail :: String
+      , sideAsk :: String -> String
+      }
   }
 
 words :: Words
@@ -134,6 +149,21 @@ pt =
   , unpackable: \file -> "Este navegador não consegue abrir esse .zip. Abra você e escolha o arquivo " <> file <> " que está dentro dele."
   , unreadable: "Não deu para montar a cópia. Recarregue a página e tente de novo."
   , full: "Este navegador não deixou salvar, talvez por falta de espaço. Baixe uma cópia das suas notas em Personalizar."
+  , folder:
+      { title: "Salvar sozinho numa pasta"
+      , pitch: "Cada página vira um arquivo .md numa pasta do seu computador, atualizado sozinho enquanto você estuda. Se a pasta estiver no Dropbox ou no Google Drive do computador, suas notas chegam aos outros aparelhos."
+      , emptyHint: "Escolha uma pasta vazia, só para o lainbit."
+      , choose: "Escolher pasta"
+      , unsupported: "Funciona no Chrome, no Edge e no Opera do computador. Neste navegador, use Baixar notas."
+      , savingIn: \name -> "Salvando em " <> name
+      , lastAt: \time -> "Última vez às " <> time
+      , first: "Salvando pela primeira vez"
+      , asking: \name -> "O navegador quer sua confirmação para continuar salvando em " <> name <> "."
+      , resume: "Continuar salvando"
+      , stop: "Parar de salvar"
+      , sideDetail: "Cada mudança vai para a pasta sozinha."
+      , sideAsk: \name -> "Continuar salvando em " <> name
+      }
   }
 
 en :: Words
@@ -213,6 +243,21 @@ en =
   , unpackable: \file -> "This browser can't open this .zip. Open it yourself and pick the " <> file <> " file inside."
   , unreadable: "Couldn't put the backup together. Reload the page and try again."
   , full: "This browser wouldn't save, maybe because it's out of space. Download a backup of your notes in Customize."
+  , folder:
+      { title: "Save to a folder automatically"
+      , pitch: "Each page becomes a .md file in a folder on your computer, updated by itself while you study. If the folder is inside Dropbox or Google Drive for desktop, your notes reach your other devices."
+      , emptyHint: "Pick an empty folder just for lainbit."
+      , choose: "Choose folder"
+      , unsupported: "Works in Chrome, Edge and Opera on a computer. In this browser, use Download notes."
+      , savingIn: \name -> "Saving to " <> name
+      , lastAt: \time -> "Last saved at " <> time
+      , first: "Saving for the first time"
+      , asking: \name -> "The browser wants you to confirm saving to " <> name <> " again."
+      , resume: "Keep saving"
+      , stop: "Stop saving"
+      , sideDetail: "Every change goes to the folder by itself."
+      , sideAsk: \name -> "Keep saving to " <> name
+      }
   }
 
 portugueseDate :: Day -> String

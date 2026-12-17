@@ -132,3 +132,60 @@
 .sidebar:has(.local-only) .tree {
   mask-image: linear-gradient(to bottom, #000 calc(100% - 40px), transparent);
 }
+
+.own-folder {
+  display: grid;
+  gap: 10px;
+  margin: 4px 0 18px;
+  padding: 18px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--text) 5%, var(--raised));
+
+  & h3 {
+    margin: 0;
+    font: 650 17px/1.25 var(--display);
+  }
+
+  & .own-notes-hint {
+    margin: 0;
+  }
+}
+
+.own-folder-status {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+
+  & strong {
+    color: var(--text);
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+
+  & span {
+    font-size: 14px;
+  }
+}
+
+.sidebar .local-only.is-saving strong::before {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: #6fd39b;
+  vertical-align: 1px;
+  content: "";
+}
+
+.sidebar .local-only.is-asking {
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background: color-mix(in srgb, var(--accent) 34%, transparent);
+  }
+}
