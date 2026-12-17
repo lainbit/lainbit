@@ -6,7 +6,7 @@ import Data.Either (Either(..))
 import Data.Foldable (for_)
 import Data.Int as Int
 import Data.JSDate as JSDate
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), fromMaybe)
 import Data.Newtype (class Newtype)
 import Effect (Effect)
 import Effect.Aff (Aff, attempt, launchAff_, message, runAff_)
@@ -16,8 +16,9 @@ import Foreign.Object as Object
 import Lainbit.Copy.Folder (Written, reset, sync)
 import Lainbit.Dom (onPageHide)
 import Lainbit.Dom.Folder (Access(..), Folder, access, ask, forget, isSupported, name, pick, saved)
+import Lainbit.View.Icon as Icon
 import Lainbit.Words.Copy (words)
-import React.Basic (JSX, empty)
+import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Hook, UseEffect, UseRef, UseState, coerceHook, readRef, useEffect, useEffectOnce, useRef, useState', writeRef, (/\))
@@ -161,11 +162,14 @@ folderSection { link, at, choose, resume, stop } = case link of
   hint text = R.p { className: "own-notes-hint", children: [ R.text text ] }
 
 folderNote :: Folders -> Maybe JSX
-folderNote { link, resume } = case link of
+folderNote { link, at, resume } = case link of
   Linked folder -> Just $ R.div
     { className: "local-only is-saving"
     , children:
-        [ R.strong_ [ R.text (words.folder.savingIn (name folder)) ]
+        [ R.strong_
+            [ keyed (fromMaybe "" at) (R.span { className: "saving-mark", children: [ Icon.check ] })
+            , R.text (words.folder.savingIn (name folder))
+            ]
         , R.p_ [ R.text words.folder.sideDetail ]
         ]
     }
