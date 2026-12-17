@@ -31,11 +31,12 @@ import Lainbit.History as History
 import Lainbit.Outline (Row, RowId)
 import Lainbit.Outline as Outline
 import Lainbit.Table as Table
-import Lainbit.View.Outliner.Edits (Edits)
+import Lainbit.View.Outliner.Ids (outlineId)
+import Lainbit.View.Outliner.Session (Session)
 import Lainbit.View.Outliner.Formatting (decorate, format, turnHere)
 
 type Env =
-  { edits :: Edits
+  { session :: Session
   , today :: String
   , pages :: Array String
   , openMenu :: RowId -> Effect Unit
@@ -54,11 +55,13 @@ type Commands =
   }
 
 commands :: Env -> Commands
-commands { edits, today, pages, openMenu, askLink, onNewPage, pickPicture } =
+commands { session, today, pages, openMenu, askLink, onNewPage, pickPicture } =
   { perform, choose, choices, showsMenu, onKey, onSelectionKey }
   where
-  doc = edits.doc
-  menu = edits.focus.menu
+  doc = session.doc
+  menu = session.cursor.focus.menu
+  edits = session.editing
+  cursor = session.cursor
 
   choices = maybe [] (Completion.items today pages <<< _.match) menu
 
@@ -68,40 +71,40 @@ commands { edits, today, pages, openMenu, askLink, onNewPage, pickPicture } =
   perform = case _ of
     Command.Undo -> edits.travel History.undo
     Command.Redo -> edits.travel History.redo
-    Command.Fold id -> edits.toggle id
-    Command.FoldAll -> edits.toggleAll
+    Command.Fold id -> session.folding.toggle id
+    Command.FoldAll -> session.folding.toggleAll
     Command.Mark id text -> edits.mark id text
     Command.AskLink -> askLink
-    Command.TurnHere kind row -> turnHere edits kind row
-    Command.Decorate style -> decorate edits style
-    Command.Reshape shape -> format edits (Command.shapeOf shape)
+    Command.TurnHere kind row -> turnHere session kind row
+    Command.Decorate style -> decorate session style
+    Command.Reshape shape -> format session (Command.shapeOf shape)
     Command.OpenBlockMenu id -> openMenu id
-    Command.Select chosen -> edits.setFocus (Focus.selected chosen)
-    Command.Extend id -> edits.setFocus (Focus.extended id)
-    Command.Unselect -> edits.setFocus Focus.unselected
+    Command.Select chosen -> cursor.setFocus (Focus.selected chosen)
+    Command.Extend id -> cursor.setFocus (Focus.extended id)
+    Command.Unselect -> cursor.setFocus Focus.unselected
     Command.Restructure id step -> edits.restructure id step
     Command.Apply step -> edits.apply step
     Command.Replace altered spotted -> edits.replace altered spotted
     Command.Change altered -> edits.change altered
-    Command.MoveTo spotted -> edits.moveTo spotted
-    Command.Land spot spotted -> edits.land spot spotted
-    Command.FocusTitle -> focusTitle edits.outline
-    Command.PointMenu index -> edits.setFocus (Focus.menuAt index)
+    Command.MoveTo spotted -> cursor.moveTo spotted
+    Command.Land spot spotted -> cursor.land spot spotted
+    Command.FocusTitle -> focusTitle (outlineId session.name)
+    Command.PointMenu index -> cursor.setFocus (Focus.menuAt index)
     Command.Choose row item -> choose row item
-    Command.CloseMenu -> edits.setFocus Focus.closedMenu
+    Command.CloseMenu -> cursor.setFocus Focus.closedMenu
     Command.Copy text -> copyText text
     Command.Then first next -> perform first *> perform next
 
-  onKey row press = map perform (fromMenu <|> Command.blockKey { row, doc, visible: edits.shown, collapsed: edits.collapsed } press)
+  onKey row press = map perform (fromMenu <|> Command.blockKey { row, doc, visible: session.visible, collapsed: session.folding.collapsed } press)
     where
     fromMenu = case menu of
       Just open | showsMenu open -> Command.menuKey row choices open press
       _ -> Nothing
 
   onSelectionKey press = do
-    chosen <- edits.focus.selection
-    spanned <- edits.span
-    map perform (Command.selectionKey { selection: chosen, span: spanned, doc, visible: edits.shown } press)
+    chosen <- session.cursor.focus.selection
+    spanned <- session.selection.span
+    map perform (Command.selectionKey { selection: chosen, span: spanned, doc, visible: session.visible } press)
 
   choose row item = for_ menu \open -> do
     let
@@ -129,5 +132,5 @@ commands { edits, today, pages, openMenu, askLink, onNewPage, pickPicture } =
           left = Outline.remove (Outline.single row.id) withoutTrigger
           first = (\next -> { id: next.id, offset: 0 }) <$> Array.head left.rows
         edits.change left
-        for_ (Outline.caretAbove row.id edits.shown <|> first) (edits.moveIn left)
+        for_ (Outline.caretAbove row.id session.visible <|> first) (cursor.moveIn left)
       _ -> accepted ""

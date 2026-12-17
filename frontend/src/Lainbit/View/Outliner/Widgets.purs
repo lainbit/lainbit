@@ -27,7 +27,8 @@ import Lainbit.Picture as Picture
 import Lainbit.Table (Table)
 import Lainbit.Table as Table
 import Lainbit.View.Outliner.Context (Context)
-import Lainbit.View.Outliner.Equation (equation)
+import Lainbit.View.Outliner.Equation as Equation
+import Lainbit.View.Outliner.Ids (blockId)
 import Lainbit.View.Picture (mkPicture)
 import Lainbit.View.Table (mkTable)
 import React.Basic (JSX)
@@ -47,23 +48,23 @@ mkWidgets = do
   let
     selectOnly ctx row = ctx.commands.perform (Command.Select { anchor: row.id, head: row.id })
 
-    hasCaretPastStart ctx = maybe false (\spotted -> spotted.offset > 0) ctx.edits.focus.caret
+    hasCaretPastStart ctx = maybe false (\spotted -> spotted.offset > 0) ctx.session.cursor.focus.caret
 
     code :: Context -> Row -> Snippet -> JSX
-    code ctx@{ edits, notebook } row snippet = codeEditor
+    code ctx@{ session: { doc, visible, cursor, editing }, notebook } row snippet = codeEditor
       { snippet
-      , focused: edits.isFocused row
+      , focused: cursor.isFocused row
       , atEnd: hasCaretPastStart ctx
       , onEscape: selectOnly ctx row
       , onChange: \new -> do
           when (new.language /= snippet.language) (notebook.forget row.id)
-          edits.typeIn row.id (Outline.setText row.id (Code.toText new) edits.doc)
-      , onFocus: unless (edits.isFocused row) (edits.moveTo { id: row.id, offset: 0 })
-      , onLeaveUp: for_ (Outline.caretAbove row.id edits.shown) edits.moveTo
-      , onLeaveDown: case Outline.caretBelow row.id edits.shown of
-          Just below -> edits.moveTo below
-          Nothing -> for_ (Outline.split { id: row.id, start: end, end } edits.doc) edits.apply
-      , onRemove: edits.clear row
+          editing.typeIn row.id (Outline.setText row.id (Code.toText new) doc)
+      , onFocus: unless (cursor.isFocused row) (cursor.moveTo { id: row.id, offset: 0 })
+      , onLeaveUp: for_ (Outline.caretAbove row.id visible) cursor.moveTo
+      , onLeaveDown: case Outline.caretBelow row.id visible of
+          Just below -> cursor.moveTo below
+          Nothing -> for_ (Outline.split { id: row.id, start: end, end } doc) editing.apply
+      , onRemove: editing.clear row
       , outcome: Map.lookup row.id notebook.outputs
       , onRun: notebook.run cells
       , onRunAlone: notebook.run (Array.takeEnd 1 cells)
@@ -75,57 +76,57 @@ mkWidgets = do
       }
       where
       end = length row.text
-      cells = cellsUpTo row.id snippet.language edits.doc
+      cells = cellsUpTo row.id snippet.language doc
 
     table :: Context -> Row -> Table -> JSX
-    table ctx@{ edits } row shownTable = tableEditor
-      { area: edits.area row.id
+    table ctx@{ session: { name, doc, visible, cursor, editing } } row shownTable = tableEditor
+      { area: blockId name row.id
       , table: shownTable
-      , focused: edits.isFocused row
+      , focused: cursor.isFocused row
       , atEnd: hasCaretPastStart ctx
-      , onFocus: unless (edits.isFocused row) (edits.moveTo { id: row.id, offset: 0 })
-      , onLeave: edits.setFocus (Focus.left row.id)
-      , onType: \new -> edits.typeIn row.id (Outline.setText row.id (Table.toText new) edits.doc)
-      , onChange: \new -> edits.change (Outline.setText row.id (Table.toText new) edits.doc)
+      , onFocus: unless (cursor.isFocused row) (cursor.moveTo { id: row.id, offset: 0 })
+      , onLeave: cursor.setFocus (Focus.left row.id)
+      , onType: \new -> editing.typeIn row.id (Outline.setText row.id (Table.toText new) doc)
+      , onChange: \new -> editing.change (Outline.setText row.id (Table.toText new) doc)
       , onEscape: selectOnly ctx row
-      , onUndo: edits.travel History.undo
-      , onRedo: edits.travel History.redo
-      , onLeaveUp: for_ (Outline.caretAbove row.id edits.shown) edits.moveTo
+      , onUndo: editing.travel History.undo
+      , onRedo: editing.travel History.redo
+      , onLeaveUp: for_ (Outline.caretAbove row.id visible) cursor.moveTo
       , onLeaveDown: \new -> do
-          let current = Outline.setText row.id (Table.toText new) edits.doc
-          case Outline.caretBelow row.id edits.shown of
-            Just below -> edits.replace current below
-            Nothing -> edits.apply (Outline.insertAfter row.id "" current)
-      , onRemove: edits.clear row
+          let current = Outline.setText row.id (Table.toText new) doc
+          case Outline.caretBelow row.id visible of
+            Just below -> editing.replace current below
+            Nothing -> editing.apply (Outline.insertAfter row.id "" current)
+      , onRemove: editing.clear row
       }
 
     picture :: Context -> Row -> Picture -> JSX
-    picture { edits } row shownPicture = pictureView
+    picture { session: { doc, editing } } row shownPicture = pictureView
       { picture: shownPicture
-      , onCaption: \caption -> edits.typeIn row.id (Outline.setText row.id (Picture.toText shownPicture { caption = tidy caption }) edits.doc)
-      , onRemove: edits.clear row
+      , onCaption: \caption -> editing.typeIn row.id (Outline.setText row.id (Picture.toText shownPicture { caption = tidy caption }) doc)
+      , onRemove: editing.clear row
       }
       where
       tidy = replaceAll (Pattern "]") (Replacement ")") <<< replaceAll (Pattern "\n") (Replacement " ")
 
-    formula :: Context -> Row -> String -> JSX
-    formula ctx@{ edits } row inner = equation
-      { area: edits.area row.id
+    equation :: Context -> Row -> String -> JSX
+    equation ctx@{ session: { name, doc, visible, cursor, editing } } row inner = Equation.equation
+      { area: blockId name row.id
       , inner
-      , focused: edits.isFocused row
+      , focused: cursor.isFocused row
       , caret: ctx.mathSpot >>= \spot -> if spot.id == row.id then Just spot.caret else Nothing
-      , onShow: edits.moveTo { id: row.id, offset: 2 + length inner }
+      , onShow: cursor.moveTo { id: row.id, offset: 2 + length inner }
       , onSource: \{ value, caret } -> do
-          edits.change (Outline.setText row.id ("$$" <> value <> "$$") edits.doc)
+          editing.change (Outline.setText row.id ("$$" <> value <> "$$") doc)
           ctx.setMathSpot { id: row.id, value, caret }
       , onSpot: \{ value, caret } -> ctx.setMathSpot { id: row.id, value, caret }
       , onDone: selectOnly ctx row
-      , onNext: case Outline.caretBelow row.id edits.shown >>= \below -> rowOf below.id edits.doc of
-          Just below | below.text == "" -> edits.moveTo { id: below.id, offset: 0 }
-          _ -> edits.apply (Outline.insertAfter row.id "" edits.doc)
-      , onUp: edits.moveTo <$> Outline.caretAbove row.id edits.shown
-      , onDown: edits.moveTo <$> Outline.caretBelow row.id edits.shown
-      , onClear: edits.apply (cleared row.id edits.doc)
-      , onLeave: edits.setFocus (Focus.left row.id)
+      , onNext: case Outline.caretBelow row.id visible >>= \below -> rowOf below.id doc of
+          Just below | below.text == "" -> cursor.moveTo { id: below.id, offset: 0 }
+          _ -> editing.apply (Outline.insertAfter row.id "" doc)
+      , onUp: cursor.moveTo <$> Outline.caretAbove row.id visible
+      , onDown: cursor.moveTo <$> Outline.caretBelow row.id visible
+      , onClear: editing.apply (cleared row.id doc)
+      , onLeave: cursor.setFocus (Focus.left row.id)
       }
-  pure { code, table, picture, equation: formula }
+  pure { code, table, picture, equation }

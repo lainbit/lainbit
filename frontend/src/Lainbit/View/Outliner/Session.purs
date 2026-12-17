@@ -1,11 +1,16 @@
-module Lainbit.View.Outliner.Edits
-  ( Edits
+module Lainbit.View.Outliner.Session
+  ( Session
   , Input
+  , Page
+  , Cursor
+  , Folding
+  , BlockSelection
+  , Editing
   , Finished
   , MathSpot
-  , Written
-  , UseEdits(..)
-  , useEdits
+  , Keyed
+  , UseSession(..)
+  , useSession
   ) where
 
 import Prelude
@@ -17,6 +22,7 @@ import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Newtype (class Newtype)
 import Data.String.CodeUnits (length)
 import Effect (Effect)
+import Lainbit.Autosave (SaveState)
 import Lainbit.Completion as Completion
 import Lainbit.Dom (Range, landOn, reveal, selectAt, selectionIn)
 import Lainbit.Editor.Block (Content(..), contentOf)
@@ -30,7 +36,8 @@ import Lainbit.Outline as Outline
 import Lainbit.Rich (Mark)
 import Lainbit.Rich as Rich
 import Lainbit.Stage as Stage
-import Lainbit.View.Outliner.Document (Document, Step)
+import Lainbit.View.Outliner.Document (Step, UseDocument, useDocument)
+import Lainbit.View.Outliner.Ids (blockId)
 import React.Basic.Hooks (Hook, UseLayoutEffect, UseRef, UseState, coerceHook, readRef, useLayoutEffect, useRef, useState, useState', writeRef, (/\))
 import React.Basic.Hooks as React
 
@@ -38,61 +45,88 @@ type Finished = { id :: RowId, kept :: Boolean }
 
 type MathSpot = { id :: RowId, value :: String, caret :: Int }
 
-type Written = { value :: String, caret :: Int }
+type Keyed = { value :: String, caret :: Int }
 
 type Input =
   { name :: String
-  , document :: Document
+  , onError :: String -> Effect Unit
+  , onSaved :: Effect Unit
   , onSpot :: MathSpot -> Effect Unit
   }
 
-type Edits =
-  { doc :: Doc
-  , shown :: Doc
-  , focus :: Focus
-  , collapsed :: Array RowId
-  , finished :: Maybe Finished
-  , span :: Maybe Span
-  , chosen :: Array RowId
-  , spanOf :: RowId -> Span
-  , area :: RowId -> String
-  , outline :: String
+type Page =
+  { saveState :: SaveState
+  , dueIds :: Array String
+  , start :: Doc -> Effect Unit
+  , flush :: Effect Unit
+  , rename :: String -> Effect Unit -> Effect Unit
+  , remove :: Effect Unit -> Effect Unit
+  }
+
+type Cursor =
+  { focus :: Focus
   , isFocused :: Row -> Boolean
   , setFocus :: (Focus -> Focus) -> Effect Unit
-  , setFolded :: Array RowId -> Effect Unit
-  , setFinished :: Maybe Finished -> Effect Unit
   , land :: Landing -> Caret -> Effect Unit
   , moveTo :: Caret -> Effect Unit
   , moveIn :: Doc -> Caret -> Effect Unit
   , backTo :: { id :: RowId, range :: Range } -> Effect Unit
+  , jumpTo :: RowId -> Effect Unit
+  , rest :: Caret -> Effect Unit
+  , toggleStyle :: Mark -> Effect Unit
+  }
+
+type Folding =
+  { collapsed :: Array RowId
+  , toggle :: RowId -> Effect Unit
+  , toggleAll :: Effect Unit
   , unfoldTo :: RowId -> Doc -> Effect Unit
-  , change :: Doc -> Effect Unit
+  , setFolded :: Array RowId -> Effect Unit
+  }
+
+type BlockSelection =
+  { span :: Maybe Span
+  , chosen :: Array RowId
+  , spanOf :: RowId -> Span
+  , press :: RowId -> Effect Unit
+  , sweep :: RowId -> Effect Unit
+  }
+
+type Editing =
+  { change :: Doc -> Effect Unit
   , replace :: Doc -> Caret -> Effect Unit
   , typeIn :: RowId -> Doc -> Effect Unit
-  , write :: Row -> Written -> Effect Unit
+  , typeKeystroke :: Row -> Keyed -> Effect Unit
   , apply :: Edit -> Effect Unit
   , restructure :: RowId -> Maybe Edit -> Effect Unit
   , shift :: (Caret -> Doc -> Maybe Edit) -> Effect Unit
   , edit :: (Doc -> Doc) -> Effect Unit
   , insert :: (Maybe RowId -> Doc -> Edit) -> Effect Unit
+  , changeLatest :: (Doc -> Doc) -> Effect Unit
   , travel :: Step -> Effect Unit
   , mark :: RowId -> String -> Effect Unit
-  , toggle :: RowId -> Effect Unit
-  , toggleAll :: Effect Unit
   , clear :: Row -> Effect Unit
   , recolor :: Span -> Maybe String -> Effect Unit
-  , rest :: Caret -> Effect Unit
-  , toggleStyle :: Mark -> Effect Unit
-  , press :: RowId -> Effect Unit
-  , sweep :: RowId -> Effect Unit
-  , jumpTo :: RowId -> Effect Unit
   , openCommands :: Edit -> Effect Unit
   , writeFirst :: Effect Unit
   , enterFirst :: Effect Unit
   , writeAtEnd :: Effect Unit
+  , finished :: Maybe Finished
+  , setFinished :: Maybe Finished -> Effect Unit
   }
 
-newtype UseEdits hooks = UseEdits
+type Session =
+  { name :: String
+  , doc :: Doc
+  , visible :: Doc
+  , page :: Page
+  , cursor :: Cursor
+  , folding :: Folding
+  , selection :: BlockSelection
+  , editing :: Editing
+  }
+
+newtype UseSession hooks = UseSession
   ( UseLayoutEffect { caret :: Maybe Caret, moves :: Int }
       ( UseRef (Array Mark)
           ( UseRef (Maybe Swap)
@@ -100,7 +134,7 @@ newtype UseEdits hooks = UseEdits
                   ( UseRef (Maybe RowId)
                       ( UseRef Landing
                           ( UseState (Maybe Finished)
-                              (UseState (Array RowId) (UseState Focus hooks))
+                              (UseState (Array RowId) (UseState Focus (UseDocument hooks)))
                           )
                       )
                   )
@@ -109,10 +143,11 @@ newtype UseEdits hooks = UseEdits
       )
   )
 
-derive instance Newtype (UseEdits hooks) _
+derive instance Newtype (UseSession hooks) _
 
-useEdits :: Input -> Hook UseEdits Edits
-useEdits { name, document, onSpot } = coerceHook React.do
+useSession :: Input -> Hook UseSession Session
+useSession { name, onError, onSaved, onSpot } = coerceHook React.do
+  document <- useDocument { name, onError, onSaved }
   focus /\ setFocus <- useState Focus.none
   collapsed /\ setCollapsed <- useState ([] :: Array RowId)
   finished /\ setFinished <- useState' (Nothing :: Maybe Finished)
@@ -125,14 +160,12 @@ useEdits { name, document, onSpot } = coerceHook React.do
   let
     doc = document.doc
     caret = focus.caret
-    selection = focus.selection
+    selected = focus.selection
+    area = blockId name
 
-    area id = name <> "/" <> show id
-    outline = name <> "/outline"
+    visible = doc { rows = Outline.visibleRows collapsed doc }
 
-    shown = doc { rows = Outline.visibleRows collapsed doc }
-
-    span = map (\picked -> Outline.ordered picked.anchor picked.head doc) selection
+    span = map (\picked -> Outline.ordered picked.anchor picked.head doc) selected
     chosen = maybe [] (\spanned -> map _.id (Outline.spanRows spanned doc)) span
     spanOf id = if Array.elem id chosen then fromMaybe (Outline.single id) span else Outline.single id
 
@@ -159,13 +192,13 @@ useEdits { name, document, onSpot } = coerceHook React.do
       let hiding = Outline.ancestors id current
       setCollapsed (Array.filter (\folded -> not (Array.elem folded hiding)))
 
-    change = document.change
+    change = document.record
 
     replace altered spotted = change altered *> moveIn altered spotted
 
     typeIn id new = do
       setFinished Nothing
-      document.typeIn id new
+      document.recordTyping id new
 
     apply step = do
       change step.doc
@@ -212,7 +245,7 @@ useEdits { name, document, onSpot } = coerceHook React.do
 
     recolor spanned color = change (recolored spanned color doc)
 
-    write row { value, caret: at } = do
+    typeKeystroke row { value, caret: at } = do
       rested <- readRef resting
       swapped <- readRef lastSwap
       pendingStyles <- readRef styles
@@ -234,7 +267,7 @@ useEdits { name, document, onSpot } = coerceHook React.do
 
     sweep id = do
       origin <- readRef pressed
-      for_ origin \from -> when (from /= id || isJust selection) do
+      for_ origin \from -> when (from /= id || isJust selected) do
         setFocus (Focus.selected { anchor: from, head: id })
 
     press id = do
@@ -289,47 +322,63 @@ useEdits { name, document, onSpot } = coerceHook React.do
     pure (pure unit)
 
   pure
-    { doc
-    , shown
-    , focus
-    , collapsed
-    , finished
-    , span
-    , chosen
-    , spanOf
-    , area
-    , outline
-    , isFocused
-    , setFocus
-    , setFolded: \ids -> setCollapsed \_ -> ids
-    , setFinished
-    , land
-    , moveTo
-    , moveIn
-    , backTo
-    , unfoldTo
-    , change
-    , replace
-    , typeIn
-    , write
-    , apply
-    , restructure
-    , shift
-    , edit
-    , insert
-    , travel
-    , mark
-    , toggle
-    , toggleAll
-    , clear
-    , recolor
-    , rest: \spot -> writeRef resting (Just spot)
-    , toggleStyle
-    , press
-    , sweep
-    , jumpTo
-    , openCommands
-    , writeFirst
-    , enterFirst
-    , writeAtEnd
+    { name
+    , doc
+    , visible
+    , page:
+        { saveState: document.saveState
+        , dueIds: document.dueIds
+        , start: document.start
+        , flush: document.flush
+        , rename: document.rename
+        , remove: document.remove
+        }
+    , cursor:
+        { focus
+        , isFocused
+        , setFocus
+        , land
+        , moveTo
+        , moveIn
+        , backTo
+        , jumpTo
+        , rest: \spot -> writeRef resting (Just spot)
+        , toggleStyle
+        }
+    , folding:
+        { collapsed
+        , toggle
+        , toggleAll
+        , unfoldTo
+        , setFolded: \ids -> setCollapsed \_ -> ids
+        }
+    , selection:
+        { span
+        , chosen
+        , spanOf
+        , press
+        , sweep
+        }
+    , editing:
+        { change
+        , replace
+        , typeIn
+        , typeKeystroke
+        , apply
+        , restructure
+        , shift
+        , edit
+        , insert
+        , changeLatest: document.recordOnLatest
+        , travel
+        , mark
+        , clear
+        , recolor
+        , openCommands
+        , writeFirst
+        , enterFirst
+        , writeAtEnd
+        , finished
+        , setFinished
+        }
     }

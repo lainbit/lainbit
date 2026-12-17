@@ -20,8 +20,7 @@ import Lainbit.Format as Format
 import Lainbit.Outline (Doc, Edit, Row, RowId)
 import Lainbit.Outline as Outline
 import Lainbit.Picture as Picture
-import Lainbit.View.Outliner.Document (Document)
-import Lainbit.View.Outliner.Edits (Edits)
+import Lainbit.View.Outliner.Session (Session)
 import React.Basic.Events (EventHandler)
 
 placing :: RowId -> String -> Doc -> Edit
@@ -31,21 +30,21 @@ placing id source current =
   text = Picture.toText { source, caption: "" }
   isBlank = maybe false (\found -> trim (Format.body found.text) == "") (rowOf id current)
 
-pasteInto :: Edits -> Row -> EventHandler
-pasteInto edits row = mkEffectFn1 \event -> do
+pasteInto :: Session -> Row -> EventHandler
+pasteInto session row = mkEffectFn1 \event -> do
   case Picture.imageIn (fromSynthetic event) of
     Just file -> do
       prevent (fromSynthetic event)
       source <- Picture.freshSource
-      edits.apply (placing row.id source edits.doc)
+      session.editing.apply (placing row.id source session.doc)
       launchAff_ (Picture.keep source file)
-    Nothing -> runEffectFn1 (onPasteLines \lines range -> for_ (pastedAt row lines range edits.doc) edits.apply) event
+    Nothing -> runEffectFn1 (onPasteLines \lines range -> for_ (pastedAt row lines range session.doc) session.editing.apply) event
 
-pasteBeside :: Edits -> String -> Effect Unit
-pasteBeside edits lines = for_ edits.span \chosen -> for_ (Outline.pasteBeside chosen (Outline.fromPlain lines) edits.doc) edits.apply
+pasteBeside :: Session -> String -> Effect Unit
+pasteBeside session lines = for_ session.selection.span \chosen -> for_ (Outline.pasteBeside chosen (Outline.fromPlain lines) session.doc) session.editing.apply
 
-pickPicture :: Document -> Boolean -> RowId -> Effect Unit
-pickPicture document isCamera id = Picture.choose isCamera \file -> do
+pickPicture :: Session -> Boolean -> RowId -> Effect Unit
+pickPicture session isCamera id = Picture.choose isCamera \file -> do
   source <- Picture.freshSource
-  document.changeLatest \current -> (placing id source current).doc
+  session.editing.changeLatest \current -> (placing id source current).doc
   launchAff_ (Picture.keep source file)

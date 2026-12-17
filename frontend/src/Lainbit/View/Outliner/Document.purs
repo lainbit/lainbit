@@ -40,10 +40,10 @@ type Document =
   , saveState :: SaveState
   , dueIds :: Array String
   , start :: Doc -> Effect Unit
-  , change :: Doc -> Effect Unit
-  , typeIn :: RowId -> Doc -> Effect Unit
+  , record :: Doc -> Effect Unit
+  , recordTyping :: RowId -> Doc -> Effect Unit
   , travel :: Step -> Effect (Maybe Doc)
-  , changeLatest :: (Doc -> Doc) -> Effect Unit
+  , recordOnLatest :: (Doc -> Doc) -> Effect Unit
   , rename :: String -> Effect Unit -> Effect Unit
   , remove :: Effect Unit -> Effect Unit
   , flush :: Effect Unit
@@ -107,13 +107,13 @@ useDocument { name, onError, onSaved } = coerceHook React.do
       , onSaved
       }
 
-    change altered = do
+    record altered = do
       let new = Outline.renumber doc altered
       setHistory (History.record new)
       setTypingIn Nothing
       Autosave.schedule saver new
 
-    typeIn id new = do
+    recordTyping id new = do
       moment <- now
       previous <- readRef lastTyped
       writeRef lastTyped moment
@@ -132,7 +132,7 @@ useDocument { name, onError, onSaved } = coerceHook React.do
         Autosave.schedule saver moved.current
         pure (Just moved.current)
 
-    changeLatest alter = do
+    recordOnLatest alter = do
       current <- readRef latest
       let new = Outline.renumber current (alter current)
       setHistory (History.record new)
@@ -151,10 +151,10 @@ useDocument { name, onError, onSaved } = coerceHook React.do
     , saveState
     , dueIds
     , start: \initial -> setHistory \_ -> History.start initial
-    , change
-    , typeIn
+    , record
+    , recordTyping
     , travel
-    , changeLatest
+    , recordOnLatest
     , rename
     , remove
     , flush: Autosave.flush saver
