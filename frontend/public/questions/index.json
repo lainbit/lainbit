@@ -295,6 +295,98 @@
  },
  {
   "exam": "enem",
+  "year": 2021,
+  "area": "languages",
+  "file": "enem/2021/languages.json",
+  "count": 50,
+  "topics": {
+   "lingua-estrangeira": 10,
+   "generos-textuais": 6,
+   "variacao-linguistica": 3,
+   "artes-vanguardas": 11,
+   "interpretacao-textos": 6,
+   "literatura-brasileira": 7,
+   "praticas-corporais": 5,
+   "gramatica": 1,
+   "funcoes-figuras": 1
+  }
+ },
+ {
+  "exam": "enem",
+  "year": 2021,
+  "area": "humanities",
+  "file": "enem/2021/humanities.json",
+  "count": 45,
+  "topics": {
+   "trabalho-desigualdade": 3,
+   "campo-ambiente": 1,
+   "sociologia-cultura-trabalho": 8,
+   "globalizacao": 2,
+   "cartografia-clima": 1,
+   "brasil-imperio": 1,
+   "clima-vegetacao": 2,
+   "filosofia-moderna": 5,
+   "populacao": 2,
+   "sociologia-classica": 1,
+   "urbanizacao": 1,
+   "agua-energia": 6,
+   "africa-indigenas": 4,
+   "era-vargas": 2,
+   "relevo-solo": 1,
+   "cidadania-direitos": 2,
+   "brasil-colonia": 1,
+   "revolucoes": 1,
+   "antiguidade-media": 1
+  }
+ },
+ {
+  "exam": "enem",
+  "year": 2021,
+  "area": "sciences",
+  "file": "enem/2021/sciences.json",
+  "count": 43,
+  "topics": {
+   "genetica": 1,
+   "eletricidade": 4,
+   "termologia": 4,
+   "plantas": 5,
+   "quimica-organica": 3,
+   "optica": 3,
+   "doencas": 2,
+   "quimica-ambiental": 3,
+   "energia-trabalho": 1,
+   "celulas": 1,
+   "acidos-bases": 3,
+   "seres-vivos": 2,
+   "gravitacao": 1,
+   "atomos-ligacoes": 1,
+   "dna-biotecnologia": 2,
+   "eletroquimica": 1,
+   "corpo-saude": 1,
+   "mecanica": 1,
+   "radioatividade": 1,
+   "misturas": 1,
+   "ondas-optica": 1,
+   "evolucao": 1
+  }
+ },
+ {
+  "exam": "enem",
+  "year": 2021,
+  "area": "math",
+  "file": "enem/2021/math.json",
+  "count": 42,
+  "topics": {
+   "razao-porcentagem": 17,
+   "matematica-basica": 3,
+   "geometria": 4,
+   "geometria-espacial": 6,
+   "estatistica-probabilidade": 9,
+   "funcoes-graficos": 3
+  }
+ },
+ {
+  "exam": "enem",
   "year": 2020,
   "area": "languages",
   "file": "enem/2020/languages.json",
@@ -512,6 +604,52 @@
    "brasil-republica": 2,
    "trabalho-desigualdade": 1,
    "campo-ambiente": 2
+  }
+ },
+ {
+  "exam": "enem",
+  "year": 2018,
+  "area": "sciences",
+  "file": "enem/2018/sciences.json",
+  "count": 45,
+  "topics": {
+   "corpo-saude": 2,
+   "ondas-optica": 4,
+   "ecologia": 2,
+   "gases-maquinas": 1,
+   "celulas": 5,
+   "atomos-ligacoes": 6,
+   "mecanica": 2,
+   "quimica-organica": 2,
+   "seres-vivos": 2,
+   "leis-newton": 2,
+   "plantas": 4,
+   "eletricidade": 2,
+   "eletroquimica": 2,
+   "energia-trabalho": 1,
+   "dna-biotecnologia": 1,
+   "optica": 2,
+   "doencas": 1,
+   "equilibrio-corpos": 2,
+   "termologia": 1,
+   "misturas": 1
+  }
+ },
+ {
+  "exam": "enem",
+  "year": 2018,
+  "area": "math",
+  "file": "enem/2018/math.json",
+  "count": 44,
+  "topics": {
+   "estatistica-probabilidade": 4,
+   "razao-porcentagem": 19,
+   "geometria": 7,
+   "funcoes-graficos": 4,
+   "geometria-espacial": 2,
+   "geometria-analitica": 3,
+   "sequencias": 1,
+   "contagem-probabilidade": 4
   }
  },
  {
