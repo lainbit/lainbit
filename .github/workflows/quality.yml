@@ -25,6 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - run: printf 'allowBuilds:\n  esbuild: true\n  purescript: true\n  cpu-features: false\n  ssh2: false\n' > pnpm-workspace.yaml
       - run: pnpm install --no-frozen-lockfile
       - run: pnpm check
 
