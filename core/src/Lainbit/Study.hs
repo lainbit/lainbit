@@ -140,7 +140,7 @@ requeue grade = \case
   [] -> []
 
 heatmapDays :: Day -> [Day]
-heatmapDays today = [addDays (-7 * 25) monday .. today]
+heatmapDays today = [addDays (negate (7 * 25)) monday .. today]
   where
     monday = until ((== Monday) . dayOfWeek) (addDays (-1)) today
 

@@ -2,12 +2,12 @@ module Menus (menus) where
 
 import App (App (..), Dialog (..))
 import App qualified
-import Control.Monad (forM, forM_, unless, when)
+import Control.Monad (forM, forM_, unless, void, when)
 import Data.Foldable (for_)
 import Data.IORef (readIORef, writeIORef)
 import Data.List (find)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust)
+import Data.Maybe (fromMaybe, isNothing)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Gallery qualified
@@ -117,7 +117,7 @@ dangerSkin :: Skin
 dangerSkin = (quiet Look.ink Look.danger) {fill = Look.danger, radius = 10, edge = 10}
 
 space :: Float -> NanoUI ()
-space height = () <$ canvas (fixedWH 1 height) (const (pure ()))
+space height = void $ canvas (fixedWH 1 height) (const (pure ()))
 
 pageMenu :: App -> State -> Room -> Shades -> V2 -> Bool -> PageInfo -> NanoUI ()
 pageMenu app state room shades at isSure page = panel room shades at 236 (if isFree then 262 else 186) $ do
@@ -150,7 +150,7 @@ pageMenu app state room shades at isSure page = panel room shades at 236 (if isF
   rowWith (gap 2 . tight) $ do
     layersWith (fixedWH 88 34 . bare) $
       layersWith (place 10 5 78 24) (paragraph 78 (Prose.face 15 WeightNormal Look.muted) "Mover")
-    forM_ moves $ \(drawing, title, target) -> withKey title . disabledWhen (not (isJust target)) $ do
+    forM_ moves $ \(drawing, title, target) -> withKey title . disabledWhen (isNothing target) $ do
       pressed <-
         iconButton
           34
@@ -161,7 +161,7 @@ pageMenu app state room shades at isSure page = panel room shades at 236 (if isF
         (respClicked pressed)
         (for_ target (\to -> App.act app (\session -> Session.movePage session page.name to)))
   where
-    isFree = not (isJust (Study.topicNamed page.name)) && not page.journal
+    isFree = isNothing (Study.topicNamed page.name) && not page.journal
     isPinned = Map.member "fixada" page.properties
     steps = Tree.steps state.infos page
     moves =
@@ -215,10 +215,10 @@ blockMenu app state room shades at = for_ (Map.lookup state.front state.sheets) 
 
 teacherMenu :: App -> State -> Room -> Shades -> Track -> V2 -> NanoUI ()
 teacherMenu app state room shades track at = panel room shades at 236 (38 * fromIntegral (length names + 1)) $
-  forM_ (Nothing : map Just names) $ \choice -> withKey (maybe "" id choice) $ do
+  forM_ (Nothing : map Just names) $ \choice -> withKey (fromMaybe "" choice) $ do
     let isActive = choice == favourite
         skin = (optionSkin shades) {fill = if isActive then shades.line else colorTransparent}
-    pressed <- buttonWide 236 skin Nothing (maybe "Qualquer professor" id choice)
+    pressed <- buttonWide 236 skin Nothing (fromMaybe "Qualquer professor" choice)
     when (respClicked pressed) $ do
       App.close app
       App.act app (\session -> Session.prefer session key choice)
@@ -235,7 +235,7 @@ personalize app state room shades isSure = panel room shades (V2 (room.width - 4
     for_ color (set "cor")
     heading "Ícone"
     forM_ (chunks 9 (Nothing : map Just emojis)) $ \line -> rowWith (gap 4 . tight) . forM_ line $ \choice ->
-      withKey (maybe "" id choice) $ do
+      withKey (fromMaybe "" choice) $ do
         let isActive = choice == Map.lookup "icone" properties
             skin =
               (quiet Look.text shades.line)
@@ -247,7 +247,7 @@ personalize app state room shades isSure = panel room shades (V2 (room.width - 4
                 , centred = True
                 }
         pressed <-
-          buttonWide 36 skin (if choice == Nothing then Just Icon.close else Nothing) (maybe "" id choice)
+          buttonWide 36 skin (if isNothing choice then Just Icon.close else Nothing) (fromMaybe "" choice)
         when (respClicked pressed) (set "icone" choice)
     space 8
     outcome <- field app shades.deep "Ou cole outro emoji" (fixedWH width 38)
@@ -296,7 +296,7 @@ personalize app state room shades isSure = panel room shades (V2 (room.width - 4
     name = state.front
     properties = maybe Map.empty ((.properties) . Editor.document . (.model)) (Map.lookup name state.sheets)
     look = Look.lookOf (Study.topicNamed name) name properties
-    isFree = not (isJust (Study.topicNamed name)) && not (isJournal name)
+    isFree = isNothing (Study.topicNamed name) && not (isJournal name)
     caption = Prose.face 13 WeightNormal Look.text
     set key value = App.act app (\session -> Session.setProperty session name key value)
     pressable w h = defaultCanvasConfig {canvasLayout = fixedWH w h, canvasCursor = Just (\_ _ _ -> UiCursorPointer)}

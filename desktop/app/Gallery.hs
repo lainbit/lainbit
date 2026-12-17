@@ -15,6 +15,7 @@ import Control.Exception (SomeException, evaluate, try)
 import Control.Monad (void, when)
 import Data.ByteString (ByteString)
 import Data.ByteString.Internal qualified as BSI
+import Data.Either (fromRight)
 import Data.Foldable (for_)
 import Data.IORef (IORef, atomicModifyIORef', newIORef, readIORef, writeIORef)
 import Data.Map.Strict (Map)
@@ -97,7 +98,7 @@ put gallery name frame = atomicModifyIORef' gallery.frames (\frames -> (Map.inse
 
 decode :: FilePath -> IO Frame
 decode path = do
-  result <- try $ do
+  result <- try @SomeException $ do
     found <- JP.readImage path
     case found of
       Left _ -> pure Missing
@@ -106,4 +107,4 @@ decode path = do
             (pointer, size) = VS.unsafeToForeignPtr0 (JP.imageData rgba)
         pixels <- evaluate (BSI.fromForeignPtr0 pointer size)
         pure (Decoded (JP.imageWidth rgba) (JP.imageHeight rgba) pixels)
-  pure (either (\e -> const Missing (e :: SomeException)) id result)
+  pure (fromRight Missing result)

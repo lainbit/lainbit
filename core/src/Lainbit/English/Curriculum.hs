@@ -7,6 +7,7 @@ module Lainbit.English.Curriculum
 import Data.Text (Text)
 
 import Lainbit.English.Parts qualified as Parts
+import Lainbit.Parts qualified as Base (Part (..))
 import Lainbit.Roadmap (Resource (..), Stage (..), Topic (..), Track (..))
 
 curriculum :: [Topic]
@@ -35,7 +36,8 @@ stages :: [Stage]
 stages =
   [ Stage
       { name = "Start programming"
-      , summary = "Python from zero, the tools every programmer uses, calculus and the circuits a computer is made of."
+      , summary =
+          "Python from zero, the tools every programmer uses, calculus and the circuits a computer is made of."
       , slugs =
           [ "intro-programming"
           , "developer-tools"
@@ -45,7 +47,8 @@ stages =
       }
   , Stage
       { name = "Programs with method"
-      , summary = "Bigger programs built from clean abstractions, the mathematics of proofs and your first web apps."
+      , summary =
+          "Bigger programs built from clean abstractions, the mathematics of proofs and your first web apps."
       , slugs =
           [ "program-design"
           , "discrete-math"
@@ -63,7 +66,8 @@ stages =
       }
   , Stage
       { name = "Algorithms and data"
-      , summary = "Solving problems at a known cost, reasoning about chance, the machine under C and how databases work inside."
+      , summary =
+          "Solving problems at a known cost, reasoning about chance, the machine under C and how databases work inside."
       , slugs =
           [ "algorithms"
           , "probability"
@@ -73,7 +77,8 @@ stages =
       }
   , Stage
       { name = "Systems and theory"
-      , summary = "Operating systems, the internet, what can be computed at all and building software with a team."
+      , summary =
+          "Operating systems, the internet, what can be computed at all and building software with a team."
       , slugs =
           [ "operating-systems"
           , "computer-networks"
@@ -92,7 +97,8 @@ stages =
       }
   , Stage
       { name = "Scale and translation"
-      , summary = "Machines that learn from data, systems that span many computers, compilers and the numbers behind science."
+      , summary =
+          "Machines that learn from data, systems that span many computers, compilers and the numbers behind science."
       , slugs =
           [ "machine-learning"
           , "distributed-systems"
@@ -117,7 +123,8 @@ topics =
       , title = "Introduction to Programming"
       , track = Foundations
       , prereqs = []
-      , summary = "A first course in programming with Python, from variables and loops to recursion, objects and the cost of algorithms."
+      , summary =
+          "A first course in programming with Python, from variables and loops to recursion, objects and the cost of algorithms."
       , goals =
           [ "Write, run and debug complete Python programs that use branching, loops and functions."
           , "Break a problem into small functions and choose lists, tuples or dictionaries to hold its data."
@@ -135,14 +142,16 @@ topics =
               "Think Python, free online book"
               "https://greenteapress.com/wp/think-python-2e/"
           ]
-      , project = "Write a text adventure or a personal budget tracker in Python that stores its state in dictionaries and classes, with tests for its core functions."
+      , project =
+          "Write a text adventure or a personal budget tracker in Python that stores its state in dictionaries and classes, with tests for its core functions."
       }
   , Topic
       { slug = "developer-tools"
       , title = "Developer Tools"
       , track = Foundations
       , prereqs = []
-      , summary = "The everyday tools of a programmer: the shell, scripting, an editor, git, debugging, automation and basic security."
+      , summary =
+          "The everyday tools of a programmer: the shell, scripting, an editor, git, debugging, automation and basic security."
       , goals =
           [ "Move around a Unix system and combine small command-line tools into useful pipelines."
           , "Write shell scripts that automate repetitive tasks and edit text quickly with Vim."
@@ -160,14 +169,16 @@ topics =
               "Pro Git, free online book"
               "https://git-scm.com/book/en/v2"
           ]
-      , project = "Build your own dotfiles repository with shell aliases, an editor configuration and a setup script, versioned with git and published online."
+      , project =
+          "Build your own dotfiles repository with shell aliases, an editor configuration and a setup script, versioned with git and published online."
       }
   , Topic
       { slug = "calculus"
       , title = "Calculus"
       , track = Mathematics
       , prereqs = []
-      , summary = "Single variable calculus: limits, derivatives and their uses, integrals and their uses, techniques of integration and infinite series."
+      , summary =
+          "Single variable calculus: limits, derivatives and their uses, integrals and their uses, techniques of integration and infinite series."
       , goals =
           [ "Compute derivatives of algebraic, trigonometric, exponential and logarithmic functions."
           , "Use derivatives to sketch curves, solve optimization problems and approximate values."
@@ -185,14 +196,16 @@ topics =
               "Calculus Volume 1, free textbook (OpenStax)"
               "https://openstax.org/details/books/calculus-volume-1"
           ]
-      , project = "Write a small program that differentiates and integrates functions numerically, then compare its answers with exact results for a few curves from the course."
+      , project =
+          "Write a small program that differentiates and integrates functions numerically, then compare its answers with exact results for a few curves from the course."
       }
   , Topic
       { slug = "how-computers-work"
       , title = "How Computers Work"
       , track = Systems
       , prereqs = []
-      , summary = "Build a working 8-bit computer on breadboards from simple logic chips, one module at a time, and see how a CPU really runs a program."
+      , summary =
+          "Build a working 8-bit computer on breadboards from simple logic chips, one module at a time, and see how a CPU really runs a program."
       , goals =
           [ "Explain how clocks, latches and flip-flops store and move bits through a computer."
           , "Design registers, an ALU and RAM from logic gates and connect them through a shared bus."
@@ -210,14 +223,16 @@ topics =
               "Nand2Tetris, free course on building a computer from NAND gates"
               "https://www.nand2tetris.org/"
           ]
-      , project = "Simulate the 8-bit computer in software or a logic simulator, then write and run a machine language program that multiplies two numbers."
+      , project =
+          "Simulate the 8-bit computer in software or a logic simulator, then write and run a machine language program that multiplies two numbers."
       }
   , Topic
       { slug = "program-design"
       , title = "Structure and Interpretation of Programs"
       , track = Foundations
       , prereqs = ["intro-programming"]
-      , summary = "The classic MIT course on building programs from abstractions, in Scheme, from higher-order procedures to interpreters, compilers and garbage collection."
+      , summary =
+          "The classic MIT course on building programs from abstractions, in Scheme, from higher-order procedures to interpreters, compilers and garbage collection."
       , goals =
           [ "Build programs from procedures and data abstractions and reason about the processes they generate."
           , "Use higher-order procedures, generic operations and streams to keep large programs modular."
@@ -235,14 +250,16 @@ topics =
               "Composing Programs, the same ideas in Python"
               "https://www.composingprograms.com/"
           ]
-      , project = "Write a metacircular evaluator for a small Scheme in the language of your choice and use it to run recursive and higher-order programs."
+      , project =
+          "Write a metacircular evaluator for a small Scheme in the language of your choice and use it to run recursive and higher-order programs."
       }
   , Topic
       { slug = "discrete-math"
       , title = "Mathematics for Computer Science"
       , track = Mathematics
       , prereqs = []
-      , summary = "The discrete mathematics behind computing: proofs, number theory, graphs, sums and recurrences, counting and probability."
+      , summary =
+          "The discrete mathematics behind computing: proofs, number theory, graphs, sums and recurrences, counting and probability."
       , goals =
           [ "Write clear proofs by induction, contradiction and invariants."
           , "Use modular arithmetic and graph theory to model and solve computing problems."
@@ -260,14 +277,16 @@ topics =
               "Mathematics for Computer Science, free textbook (PDF)"
               "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf"
           ]
-      , project = "Implement RSA encryption from scratch using your own modular exponentiation and extended Euclid, and prove why decryption recovers the message."
+      , project =
+          "Implement RSA encryption from scratch using your own modular exponentiation and extended Euclid, and prove why decryption recovers the message."
       }
   , Topic
       { slug = "web-programming"
       , title = "Web Programming"
       , track = Interfaces
       , prereqs = ["intro-programming", "developer-tools"]
-      , summary = "How to design, build and ship web applications with HTML, CSS, Python, SQL and JavaScript, from first page to secure, scalable deployment."
+      , summary =
+          "How to design, build and ship web applications with HTML, CSS, Python, SQL and JavaScript, from first page to secure, scalable deployment."
       , goals =
           [ "Build web pages with HTML and CSS and version them with git."
           , "Write server-side applications in Flask and Django backed by a SQL database."
@@ -285,14 +304,16 @@ topics =
               "MDN Learn web development"
               "https://developer.mozilla.org/en-US/docs/Learn"
           ]
-      , project = "Build and deploy a book review site with user accounts, a SQL database, a JSON API and a JavaScript front end."
+      , project =
+          "Build and deploy a book review site with user accounts, a SQL database, a JSON API and a JavaScript front end."
       }
   , Topic
       { slug = "data-structures"
       , title = "Data Structures"
       , track = Algorithms
       , prereqs = ["program-design"]
-      , summary = "How to organize data in Java so programs stay fast: lists, trees, hash tables, heaps, graphs and the sorting algorithms that work on them."
+      , summary =
+          "How to organize data in Java so programs stay fast: lists, trees, hash tables, heaps, graphs and the sorting algorithms that work on them."
       , goals =
           [ "You can implement linked lists, resizing arrays, search trees, hash tables and heaps from scratch in Java."
           , "You can analyze the running time of code with asymptotic notation and pick the right structure for a problem."
@@ -313,14 +334,16 @@ topics =
               "Algorithms, 4th edition, free book site with Java code (Princeton)"
               "https://algs4.cs.princeton.edu/home/"
           ]
-      , project = "Build a tile-based world generator and explorer in Java that saves and loads its state, like the 61B BYOW project, using your own hash map and graph code."
+      , project =
+          "Build a tile-based world generator and explorer in Java that saves and loads its state, like the 61B BYOW project, using your own hash map and graph code."
       }
   , Topic
       { slug = "linear-algebra"
       , title = "Linear Algebra"
       , track = Mathematics
       , prereqs = ["calculus"]
-      , summary = "Gilbert Strang's classic course on vectors, matrices, the four subspaces, eigenvalues and the SVD, with the geometry behind every computation."
+      , summary =
+          "Gilbert Strang's classic course on vectors, matrices, the four subspaces, eigenvalues and the SVD, with the geometry behind every computation."
       , goals =
           [ "You can solve linear systems by elimination and factor a matrix as A = LU."
           , "You can find bases for the four fundamental subspaces and explain how rank connects them."
@@ -341,14 +364,16 @@ topics =
               "Essence of Linear Algebra, visual series (3Blue1Brown)"
               "https://www.3blue1brown.com/topics/linear-algebra"
           ]
-      , project = "Write a small matrix library that does LU factorization, least squares and power-iteration eigenvalues, then use its SVD to compress a grayscale image at several ranks."
+      , project =
+          "Write a small matrix library that does LU factorization, least squares and power-iteration eigenvalues, then use its SVD to compress a grayscale image at several ranks."
       }
   , Topic
       { slug = "computer-architecture"
       , title = "Computer Architecture"
       , track = Systems
       , prereqs = ["how-computers-work", "intro-programming"]
-      , summary = "From logic gates to modern processors: combinational and sequential logic, instruction sets, pipelining, out-of-order execution, GPUs, caches and virtual memory."
+      , summary =
+          "From logic gates to modern processors: combinational and sequential logic, instruction sets, pipelining, out-of-order execution, GPUs, caches and virtual memory."
       , goals =
           [ "You can design combinational and sequential circuits and describe them in a hardware description language."
           , "You can read and write assembly code and explain how an instruction set architecture shapes a processor."
@@ -369,14 +394,16 @@ topics =
               "Nand2Tetris, build a computer from first principles"
               "https://www.nand2tetris.org/"
           ]
-      , project = "Build a pipelined RISC-V or MIPS processor in Verilog that runs a small assembly program, then add a branch predictor and a direct-mapped cache and measure the speedup."
+      , project =
+          "Build a pipelined RISC-V or MIPS processor in Verilog that runs a small assembly program, then add a branch predictor and a direct-mapped cache and measure the speedup."
       }
   , Topic
       { slug = "algorithms"
       , title = "Algorithms"
       , track = Algorithms
       , prereqs = ["data-structures", "discrete-math"]
-      , summary = "The core toolkit of algorithms: sorting, hashing, balanced trees, graph search, shortest paths and dynamic programming, with proofs of correctness and running time."
+      , summary =
+          "The core toolkit of algorithms: sorting, hashing, balanced trees, graph search, shortest paths and dynamic programming, with proofs of correctness and running time."
       , goals =
           [ "You can prove an algorithm correct and bound its running time with asymptotic analysis."
           , "You can choose and justify data structures such as hash tables, AVL trees and binary heaps for a given set of operations."
@@ -397,14 +424,16 @@ topics =
               "Algorithms, 4th edition, book site with code and visualizations (Princeton)"
               "https://algs4.cs.princeton.edu/home/"
           ]
-      , project = "Build a route planner over a real road network extract that answers shortest-path queries with Dijkstra and compares it against Bellman-Ford and breadth-first search on timing."
+      , project =
+          "Build a route planner over a real road network extract that answers shortest-path queries with Dijkstra and compares it against Bellman-Ford and breadth-first search on timing."
       }
   , Topic
       { slug = "probability"
       , title = "Probability"
       , track = Mathematics
       , prereqs = ["calculus", "discrete-math"]
-      , summary = "Joe Blitzstein's Stat 110: counting, conditional probability, random variables, the major distributions, expectation, limit theorems and Markov chains, told through stories."
+      , summary =
+          "Joe Blitzstein's Stat 110: counting, conditional probability, random variables, the major distributions, expectation, limit theorems and Markov chains, told through stories."
       , goals =
           [ "You can solve counting and probability problems with story proofs, symmetry and conditioning."
           , "You can work with discrete and continuous random variables and recognize the named distributions and how they connect."
@@ -425,14 +454,16 @@ topics =
               "MIT 6.041 Probabilistic Systems Analysis and Applied Probability, OpenCourseWare course page"
               "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/"
           ]
-      , project = "Write a simulator that estimates answers to classic Stat 110 problems (birthday, Monty Hall, coupon collector, gambler's ruin) by Monte Carlo and compares them with the exact formulas."
+      , project =
+          "Write a simulator that estimates answers to classic Stat 110 problems (birthday, Monty Hall, coupon collector, gambler's ruin) by Monte Carlo and compares them with the exact formulas."
       }
   , Topic
       { slug = "computer-systems"
       , title = "Computer Systems"
       , track = Systems
       , prereqs = ["computer-architecture"]
-      , summary = "How programs really run: data representation, x86-64 assembly, caches, linking, processes and signals, virtual memory, memory allocation, networking and concurrency."
+      , summary =
+          "How programs really run: data representation, x86-64 assembly, caches, linking, processes and signals, virtual memory, memory allocation, networking and concurrency."
       , goals =
           [ "You can explain how integers and floating point numbers are stored and predict overflow and rounding behavior in C."
           , "You can read x86-64 assembly generated from C and use it to debug programs and understand security exploits."
@@ -453,14 +484,16 @@ topics =
               "Operating Systems: Three Easy Pieces, free book"
               "https://pages.cs.wisc.edu/~remzi/OSTEP/"
           ]
-      , project = "Do the CS:APP labs in order: defuse the binary bomb with a debugger, write your own malloc, then build a Unix shell with job control and a concurrent caching web proxy."
+      , project =
+          "Do the CS:APP labs in order: defuse the binary bomb with a debugger, write your own malloc, then build a Unix shell with job control and a concurrent caching web proxy."
       }
   , Topic
       { slug = "databases"
       , title = "Databases"
       , track = Databases
       , prereqs = ["data-structures"]
-      , summary = "How a database system works inside: the relational model and SQL, storage, buffer pools, indexes, query execution and optimization, transactions, recovery and distribution."
+      , summary =
+          "How a database system works inside: the relational model and SQL, storage, buffer pools, indexes, query execution and optimization, transactions, recovery and distribution."
       , goals =
           [ "You can write and reason about relational algebra and modern SQL queries."
           , "You can explain how a database stores tuples on pages and manages memory with a buffer pool."
@@ -481,14 +514,16 @@ topics =
               "Let's Build a Simple Database, a step-by-step SQLite clone in C"
               "https://cstack.github.io/db_tutorial/"
           ]
-      , project = "Build the core of a storage engine: a buffer pool manager with LRU-K eviction and a concurrent B+tree index on top of it, as in the CMU BusTub projects."
+      , project =
+          "Build the core of a storage engine: a buffer pool manager with LRU-K eviction and a concurrent B+tree index on top of it, as in the CMU BusTub projects."
       }
   , Topic
       { slug = "operating-systems"
       , title = "Operating Systems"
       , track = Systems
       , prereqs = ["computer-systems"]
-      , summary = "How an operating system kernel really works, studied by reading and extending xv6, a small Unix that runs on RISC-V."
+      , summary =
+          "How an operating system kernel really works, studied by reading and extending xv6, a small Unix that runs on RISC-V."
       , goals =
           [ "Explain how system calls, traps and interrupts move control between user programs and the kernel."
           , "Implement virtual memory features such as lazy allocation and copy-on-write using page tables and page faults."
@@ -506,14 +541,16 @@ topics =
               "xv6: a simple, Unix-like teaching operating system (book)"
               "https://pdos.csail.mit.edu/6.S081/2020/xv6/book-riscv-rev1.pdf"
           ]
-      , project = "Work through the 6.S081 labs on xv6: add a new system call, implement copy-on-write fork and a lazy page allocator, then make the buffer cache scale with finer-grained locks."
+      , project =
+          "Work through the 6.S081 labs on xv6: add a new system call, implement copy-on-write fork and a lazy page allocator, then make the buffer cache scale with finer-grained locks."
       }
   , Topic
       { slug = "computer-networks"
       , title = "Computer Networks"
       , track = Networks
       , prereqs = ["computer-systems"]
-      , summary = "How the Internet works layer by layer, from web applications down through TCP, IP routing and the link layer, taught by the author of the classic textbook."
+      , summary =
+          "How the Internet works layer by layer, from web applications down through TCP, IP routing and the link layer, taught by the author of the classic textbook."
       , goals =
           [ "Explain how HTTP, DNS and email work and write simple client and server programs with sockets."
           , "Describe how TCP provides reliable delivery, flow control and congestion control on top of an unreliable network."
@@ -534,14 +571,16 @@ topics =
               "Beej's Guide to Network Programming"
               "https://beej.us/guide/bgnet/"
           ]
-      , project = "Write a small HTTP server and a reliable transfer protocol on top of UDP, then capture both with Wireshark and explain every header you see."
+      , project =
+          "Write a small HTTP server and a reliable transfer protocol on top of UDP, then capture both with Wireshark and explain every header you see."
       }
   , Topic
       { slug = "theory-of-computation"
       , title = "Theory of Computation"
       , track = Theory
       , prereqs = ["discrete-math"]
-      , summary = "What computers can and cannot do in principle, from finite automata and grammars to undecidability, P versus NP and space complexity."
+      , summary =
+          "What computers can and cannot do in principle, from finite automata and grammars to undecidability, P versus NP and space complexity."
       , goals =
           [ "Design finite automata, regular expressions and context-free grammars and prove when a language is not regular or not context-free."
           , "Build and reason about Turing machines and prove problems undecidable by reduction."
@@ -559,14 +598,16 @@ topics =
               "Computational Complexity: a Modern Approach (draft)"
               "https://theory.cs.princeton.edu/complexity/book.pdf"
           ]
-      , project = "Write a small simulator that runs DFAs, NFAs and Turing machines from a text description, then use it to test the machines you design for the problem sets."
+      , project =
+          "Write a small simulator that runs DFAs, NFAs and Turing machines from a text description, then use it to test the machines you design for the problem sets."
       }
   , Topic
       { slug = "software-engineering"
       , title = "Software Engineering"
       , track = Software
       , prereqs = ["data-structures", "web-programming"]
-      , summary = "How to build software with other people that keeps working: version control, processes and agile methods, design patterns, code quality, debugging, testing and requirements."
+      , summary =
+          "How to build software with other people that keeps working: version control, processes and agile methods, design patterns, code quality, debugging, testing and requirements."
       , goals =
           [ "Work on a shared codebase with git, branches and code review."
           , "Choose and run a development process, from classic models to agile methods such as Scrum."
@@ -587,14 +628,16 @@ topics =
               "Software Engineering at Google, free online book"
               "https://abseil.io/resources/swe-book"
           ]
-      , project = "With one or two friends, build a small web app in short iterations: write user stories, keep it in git with pull requests, and add unit tests and a continuous integration pipeline that runs on every push."
+      , project =
+          "With one or two friends, build a small web app in short iterations: write user stories, keep it in git with pull requests, and add unit tests and a continuous integration pipeline that runs on every push."
       }
   , Topic
       { slug = "programming-languages"
       , title = "Programming Languages"
       , track = Languages
       , prereqs = ["program-design"]
-      , summary = "How different languages model memory, computation and concurrency, comparing the imperative, object-oriented and functional paradigms in C, C++, Scheme, Python and Haskell."
+      , summary =
+          "How different languages model memory, computation and concurrency, comparing the imperative, object-oriented and functional paradigms in C, C++, Scheme, Python and Haskell."
       , goals =
           [ "Explain how C and C++ lay out data, pointers and function calls in memory and on the stack."
           , "Write generic code in C with void pointers and function pointers and manage memory ownership correctly."
@@ -615,14 +658,16 @@ topics =
               "Programming Languages: Application and Interpretation"
               "https://www.plai.org/"
           ]
-      , project = "Implement the same small program, a random sentence generator from a grammar file, in C with generic containers, in Scheme and in Python, and write a short comparison of the three."
+      , project =
+          "Implement the same small program, a random sentence generator from a grammar file, in C with generic containers, in Scheme and in Python, and write a short comparison of the three."
       }
   , Topic
       { slug = "computer-security"
       , title = "Computer Security"
       , track = Networks
       , prereqs = ["operating-systems", "computer-networks"]
-      , summary = "How real systems get attacked and defended, from buffer overflows and sandboxing to web security, TLS, side channels and privacy."
+      , summary =
+          "How real systems get attacked and defended, from buffer overflows and sandboxing to web security, TLS, side channels and privacy."
       , goals =
           [ "Write a threat model for a system and spot where its security assumptions can break."
           , "Exploit and defend against memory-safety bugs such as buffer overflows in C programs."
@@ -643,14 +688,16 @@ topics =
               "pwn.college, free hands-on security practice"
               "https://pwn.college/"
           ]
-      , project = "Do the 6.858 labs: exploit buffer overflows in a small web server, then harden it with privilege separation and fix its web vulnerabilities."
+      , project =
+          "Do the 6.858 labs: exploit buffer overflows in a small web server, then harden it with privilege separation and fix its web vulnerabilities."
       }
   , Topic
       { slug = "artificial-intelligence"
       , title = "Artificial Intelligence"
       , track = Intelligence
       , prereqs = ["algorithms", "probability"]
-      , summary = "A classic tour of how machines reason, search, satisfy constraints and learn, told through vivid examples by one of the founders of the field."
+      , summary =
+          "A classic tour of how machines reason, search, satisfy constraints and learn, told through vivid examples by one of the founders of the field."
       , goals =
           [ "You can model a problem as a search space and solve it with depth-first, best-first, branch and bound or A* search."
           , "You can build game-playing programs with minimax and alpha-beta pruning, and solve constraint problems with domain reduction."
@@ -668,14 +715,16 @@ topics =
               "Artificial Intelligence: A Modern Approach, official site with code and exercises"
               "https://aima.cs.berkeley.edu/"
           ]
-      , project = "Write a program that plays Connect Four with minimax and alpha-beta pruning, then compare how deep it can search with and without move ordering."
+      , project =
+          "Write a program that plays Connect Four with minimax and alpha-beta pruning, then compare how deep it can search with and without move ordering."
       }
   , Topic
       { slug = "machine-learning"
       , title = "Machine Learning"
       , track = Intelligence
       , prereqs = ["linear-algebra", "probability"]
-      , summary = "A rigorous introduction to machine learning that derives the classic algorithms for supervised, unsupervised and reinforcement learning from the math up."
+      , summary =
+          "A rigorous introduction to machine learning that derives the classic algorithms for supervised, unsupervised and reinforcement learning from the math up."
       , goals =
           [ "You can derive and implement linear regression, logistic regression and generalized linear models trained with gradient descent."
           , "You can use generative models, support vector machines, kernels, decision trees and neural networks, and choose between them for a task."
@@ -693,14 +742,16 @@ topics =
               "CS229 main lecture notes (PDF)"
               "https://cs229.stanford.edu/main_notes.pdf"
           ]
-      , project = "Implement logistic regression, a small neural network and k-means from scratch with NumPy, then compare them on a real dataset using a proper train, validation and test split."
+      , project =
+          "Implement logistic regression, a small neural network and k-means from scratch with NumPy, then compare them on a real dataset using a proper train, validation and test split."
       }
   , Topic
       { slug = "distributed-systems"
       , title = "Distributed Systems"
       , track = Systems
       , prereqs = ["operating-systems", "computer-networks"]
-      , summary = "How to build systems that keep working across many machines, from RPC and replication to Raft, transactions and real designs like GFS, Spanner and Spark."
+      , summary =
+          "How to build systems that keep working across many machines, from RPC and replication to Raft, transactions and real designs like GFS, Spanner and Spark."
       , goals =
           [ "You can explain the core problems of distributed systems: partial failure, concurrency, consistency and performance at scale."
           , "You can implement a replicated state machine with the Raft consensus algorithm and reason about its correctness."
@@ -718,14 +769,16 @@ topics =
               "The Raft consensus algorithm, paper and visualizations"
               "https://raft.github.io/"
           ]
-      , project = "Build a fault-tolerant key-value store on top of your own Raft implementation and test that it survives crashes and network partitions."
+      , project =
+          "Build a fault-tolerant key-value store on top of your own Raft implementation and test that it survives crashes and network partitions."
       }
   , Topic
       { slug = "compilers"
       , title = "Compilers"
       , track = Languages
       , prereqs = ["programming-languages", "theory-of-computation"]
-      , summary = "How a compiler turns source code into fast machine code: scanning, parsing, translation, code generation, register allocation, scheduling and optimization."
+      , summary =
+          "How a compiler turns source code into fast machine code: scanning, parsing, translation, code generation, register allocation, scheduling and optimization."
       , goals =
           [ "Build a scanner from regular expressions by way of NFAs and DFAs."
           , "Write LL(1), recursive descent and LR(1) parsers and use syntax-directed translation to build an intermediate representation."
@@ -746,14 +799,16 @@ topics =
               "Stanford CS143 Compilers course site"
               "https://web.stanford.edu/class/cs143/"
           ]
-      , project = "Write a compiler for a small C-like language: a hand-written scanner and recursive descent parser, then code generation to assembly with a simple register allocator."
+      , project =
+          "Write a compiler for a small C-like language: a hand-written scanner and recursive descent parser, then code generation to assembly with a simple register allocator."
       }
   , Topic
       { slug = "numerical-methods"
       , title = "Numerical Methods"
       , track = Mathematics
       , prereqs = ["linear-algebra", "calculus"]
-      , summary = "How computers do continuous math: floating point, root finding, linear systems, quadrature, interpolation, and solving ordinary and partial differential equations, with MATLAB projects."
+      , summary =
+          "How computers do continuous math: floating point, root finding, linear systems, quadrature, interpolation, and solving ordinary and partial differential equations, with MATLAB projects."
       , goals =
           [ "You can explain floating point representation and how rounding error and convergence order affect results."
           , "You can find roots of equations and solve linear and nonlinear systems with Newton, Gaussian elimination and LU."
@@ -774,14 +829,16 @@ topics =
               "Numerical Algorithms by Justin Solomon, free PDF (MIT)"
               "https://people.csail.mit.edu/jsolomon/share/book/numerical_book.pdf"
           ]
-      , project = "Simulate heat spreading on a 2D plate with explicit and Crank-Nicolson schemes, show where the explicit scheme becomes unstable, and plot the results as an animation."
+      , project =
+          "Simulate heat spreading on a 2D plate with explicit and Crank-Nicolson schemes, show where the explicit scheme becomes unstable, and plot the results as an animation."
       }
   , Topic
       { slug = "performance-engineering"
       , title = "Performance Engineering"
       , track = Software
       , prereqs = ["algorithms", "computer-systems"]
-      , summary = "How to make software fast on real hardware: work optimization, bit tricks, assembly, multicore parallelism, caches and careful measurement."
+      , summary =
+          "How to make software fast on real hardware: work optimization, bit tricks, assembly, multicore parallelism, caches and careful measurement."
       , goals =
           [ "You can measure and profile programs reliably and find where the time really goes."
           , "You can apply work-reducing optimizations, bit hacks and an understanding of the generated assembly to speed up code."
@@ -799,14 +856,16 @@ topics =
               "Algorithms for Modern Hardware, a free online book on low-level performance"
               "https://en.algorithmica.org/hpc/"
           ]
-      , project = "Take a naive matrix multiplication in C and make it hundreds of times faster step by step with loop order, tiling, vectorization and parallel loops, measuring each change."
+      , project =
+          "Take a naive matrix multiplication in C and make it hundreds of times faster step by step with loop order, tiling, vectorization and parallel loops, measuring each change."
       }
   , Topic
       { slug = "advanced-algorithms"
       , title = "Design and Analysis of Algorithms"
       , track = Algorithms
       , prereqs = ["algorithms", "probability"]
-      , summary = "Advanced algorithm design: divide and conquer, amortization, randomization, dynamic programming, greedy methods, network flow, linear programming, NP-completeness, approximation and cryptography."
+      , summary =
+          "Advanced algorithm design: divide and conquer, amortization, randomization, dynamic programming, greedy methods, network flow, linear programming, NP-completeness, approximation and cryptography."
       , goals =
           [ "You can design divide and conquer algorithms such as FFT and analyze them with recurrences."
           , "You can use amortized and randomized analysis to bound the cost of data structures like skip lists and hash tables."
@@ -827,14 +886,16 @@ topics =
               "Algorithms by Jeff Erickson, full PDF"
               "https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf"
           ]
-      , project = "Implement Edmonds-Karp max flow and use it to solve bipartite matching for a course scheduling problem, then compare it with a linear programming formulation solved by your own simplex."
+      , project =
+          "Implement Edmonds-Karp max flow and use it to solve bipartite matching for a course scheduling problem, then compare it with a linear programming formulation solved by your own simplex."
       }
   , Topic
       { slug = "multivariable-calculus"
       , title = "Multivariable Calculus"
       , track = Mathematics
       , prereqs = ["calculus"]
-      , summary = "Calculus in several dimensions: vectors and matrices, partial derivatives, multiple integrals and the theorems of Green, Gauss and Stokes."
+      , summary =
+          "Calculus in several dimensions: vectors and matrices, partial derivatives, multiple integrals and the theorems of Green, Gauss and Stokes."
       , goals =
           [ "Work with vectors, dot and cross products, matrices and equations of lines and planes."
           , "Compute partial derivatives and gradients and solve optimization problems with constraints."
@@ -852,14 +913,16 @@ topics =
               "Calculus Volume 3, free textbook (OpenStax)"
               "https://openstax.org/details/books/calculus-volume-3"
           ]
-      , project = "Write a program that plots a 2D vector field, computes line integrals along chosen paths numerically and checks Green's theorem on them."
+      , project =
+          "Write a program that plots a 2D vector field, computes line integrals along chosen paths numerically and checks Green's theorem on them."
       }
   , Topic
       { slug = "data-science"
       , title = "Computational Thinking and Data Science"
       , track = Intelligence
       , prereqs = ["intro-programming"]
-      , summary = "Using Python to solve real problems with optimization, graphs, simulation, statistics and an introduction to machine learning."
+      , summary =
+          "Using Python to solve real problems with optimization, graphs, simulation, statistics and an introduction to machine learning."
       , goals =
           [ "Model problems as optimization or graph search and solve them with Python."
           , "Use random walks and Monte Carlo simulation to answer questions that have no closed form."
@@ -877,14 +940,16 @@ topics =
               "Python Data Science Handbook, free online"
               "https://jakevdp.github.io/PythonDataScienceHandbook/"
           ]
-      , project = "Pick a public dataset, simulate or fit a model to it in Python, report confidence intervals, and train a simple classifier with an honest evaluation."
+      , project =
+          "Pick a public dataset, simulate or fit a model to it in Python, report confidence intervals, and train a simple classifier with an honest evaluation."
       }
   , Topic
       { slug = "cryptography"
       , title = "Cryptography"
       , track = Networks
       , prereqs = ["discrete-math", "probability"]
-      , summary = "Modern applied cryptography from the ground up: stream and block ciphers, RSA, Diffie-Hellman, elliptic curves, hashes, signatures and key management."
+      , summary =
+          "Modern applied cryptography from the ground up: stream and block ciphers, RSA, Diffie-Hellman, elliptic curves, hashes, signatures and key management."
       , goals =
           [ "Explain how stream ciphers, DES and AES work and choose a safe mode of operation for a block cipher."
           , "Carry out the number theory behind RSA, Diffie-Hellman and Elgamal and explain why they are hard to break."
@@ -905,14 +970,16 @@ topics =
               "A Graduate Course in Applied Cryptography (Boneh, Shoup)"
               "https://toc.cryptobook.us/"
           ]
-      , project = "Implement textbook RSA and Diffie-Hellman with your own modular exponentiation, then solve the first two sets of the Cryptopals challenges to break weak constructions."
+      , project =
+          "Implement textbook RSA and Diffie-Hellman with your own modular exponentiation, then solve the first two sets of the Cryptopals challenges to break weak constructions."
       }
   , Topic
       { slug = "functional-programming"
       , title = "Functional Programming in Haskell"
       , track = Functional
       , prereqs = ["program-design"]
-      , summary = "Functional programming in Haskell from first steps to functors, monads and reasoning about programs, in the two Nottingham courses by the author of Programming in Haskell."
+      , summary =
+          "Functional programming in Haskell from first steps to functors, monads and reasoning about programs, in the two Nottingham courses by the author of Programming in Haskell."
       , goals =
           [ "Write Haskell programs with recursion, list comprehensions and higher-order functions."
           , "Declare your own types and type classes and use them to model a problem precisely."
@@ -933,14 +1000,16 @@ topics =
               "Advanced course page with slides and exercises"
               "https://people.cs.nott.ac.uk/pszgmh/afp.html"
           ]
-      , project = "Write a Sudoku solver and then a small expression parser and evaluator in Haskell, using a State monad for the evaluator and proving one optimisation correct by induction."
+      , project =
+          "Write a Sudoku solver and then a small expression parser and evaluator in Haskell, using a State monad for the evaluator and proving one optimisation correct by induction."
       }
   , Topic
       { slug = "deep-learning"
       , title = "Deep Learning"
       , track = Intelligence
       , prereqs = ["machine-learning"]
-      , summary = "Build neural networks from scratch in code, from a tiny autograd engine to your own GPT, and understand every line of how modern deep learning works."
+      , summary =
+          "Build neural networks from scratch in code, from a tiny autograd engine to your own GPT, and understand every line of how modern deep learning works."
       , goals =
           [ "You can implement backpropagation from scratch and explain how automatic differentiation computes gradients."
           , "You can build and train character-level language models with MLPs, convolution-like hierarchies and transformers in PyTorch."
@@ -958,14 +1027,16 @@ topics =
               "Lecture notebooks and exercises on GitHub"
               "https://github.com/karpathy/nn-zero-to-hero"
           ]
-      , project = "Train a small character-level GPT on a text corpus you like, such as song lyrics or source code, and sample new text from it."
+      , project =
+          "Train a small character-level GPT on a text corpus you like, such as song lyrics or source code, and sample new text from it."
       }
   , Topic
       { slug = "computer-graphics"
       , title = "Computer Graphics"
       , track = Interfaces
       , prereqs = ["linear-algebra", "data-structures"]
-      , summary = "The math and algorithms behind images on a screen: rasterization, transformations, geometry, physically based rendering and animation."
+      , summary =
+          "The math and algorithms behind images on a screen: rasterization, transformations, geometry, physically based rendering and animation."
       , goals =
           [ "You can draw triangles with rasterization, handle sampling and antialiasing, and apply 2D and 3D transformations with matrices and quaternions."
           , "You can represent and process surfaces as meshes and accelerate geometric queries with spatial data structures."
@@ -983,14 +1054,16 @@ topics =
               "Scotty3D, the course's open source modeling, rendering and animation project"
               "https://github.com/CMU-Graphics/Scotty3D"
           ]
-      , project = "Write a small path tracer that renders a Cornell box with diffuse and mirror surfaces, soft shadows and importance sampling."
+      , project =
+          "Write a small path tracer that renders a Cornell box with diffuse and mirror surfaces, soft shadows and importance sampling."
       }
   , Topic
       { slug = "game-development"
       , title = "Game Development"
       , track = Interfaces
       , prereqs = ["intro-programming"]
-      , summary = "Learn how games are made by rebuilding classics like Pong, Super Mario Bros., Zelda, Pokemon and Portal, first in Lua with LOVE and then in Unity."
+      , summary =
+          "Learn how games are made by rebuilding classics like Pong, Super Mario Bros., Zelda, Pokemon and Portal, first in Lua with LOVE and then in Unity."
       , goals =
           [ "You can structure a game around a game loop, state machines and frame-independent movement."
           , "You can build 2D games with sprites, tile maps, collision detection, physics and procedural generation in Lua with LOVE."
@@ -1008,14 +1081,16 @@ topics =
               "LOVE, the free 2D game framework for Lua used in the course"
               "https://love2d.org/"
           ]
-      , project = "Design and build a small original 2D platformer in LOVE with at least three levels, enemies with simple AI and a title and game over screen."
+      , project =
+          "Design and build a small original 2D platformer in LOVE with at least three levels, enemies with simple AI and a title and game over screen."
       }
   , Topic
       { slug = "mobile-apps"
       , title = "Mobile Apps"
       , track = Interfaces
       , prereqs = ["web-programming"]
-      , summary = "Build native iPhone and iPad apps with Swift and SwiftUI, from your first view to animation, complex layouts, persistence and concurrency."
+      , summary =
+          "Build native iPhone and iPad apps with Swift and SwiftUI, from your first view to animation, complex layouts, persistence and concurrency."
       , goals =
           [ "You can write idiomatic Swift using value types, protocols, generics and closures."
           , "You can build SwiftUI interfaces with a clean separation between model and views and correct data flow."
@@ -1033,6 +1108,7 @@ topics =
               "Apple's official SwiftUI tutorials"
               "https://developer.apple.com/tutorials/swiftui"
           ]
-      , project = "Build a habit tracker app in SwiftUI that stores habits with SwiftData, shows streaks with a custom animated progress ring and works on both iPhone and iPad."
+      , project =
+          "Build a habit tracker app in SwiftUI that stores habits with SwiftData, shows streaks with a custom animated progress ring and works on both iPhone and iPad."
       }
   ]

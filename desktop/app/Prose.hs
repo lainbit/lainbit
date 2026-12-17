@@ -159,8 +159,8 @@ drawRows (V2 x y) height rows =
     let top = y + fromIntegral index * height
         middle = top + height / 2
     forM_ row.pieces $ \piece -> do
-      forM_ piece.mark.ground $ \tint ->
-        drawRoundedRect (Rect (x + piece.left - 3) (top + 3) (piece.width + 6) (height - 6)) 5 tint
+      forM_ piece.mark.ground $
+        drawRoundedRect (Rect (x + piece.left - 3) (top + 3) (piece.width + 6) (height - 6)) 5
       drawTextWith
         piece.mark.font
         (V2 (x + piece.left) middle)

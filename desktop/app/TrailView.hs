@@ -163,7 +163,7 @@ stops app state tone shades width lift track =
                 center = V2 middle (y + lift + 14.5)
                 radius = (if status == Locked then 8.5 else 14.5) * (if cdcHovered context then 1.15 else 1)
                 rim = if status == Locked then dim else tone.color
-            when (index > 0) $ forM_ previous $ \before -> drawRect (Rect x (y + lift + 12) (w / 2) 5) (path before)
+            when (index > 0) $ forM_ previous $ drawRect (Rect x (y + lift + 12) (w / 2) 5) . path
             when (hasNext && index + 1 < count) $ drawRect (Rect middle (y + lift + 12) (w / 2) 5) (path status)
             drawCircle center radius rim
             unless (status `elem` [Learned, Learning]) (drawCircle center (radius - 4) shades.background)

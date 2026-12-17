@@ -37,7 +37,7 @@ import Data.IORef (IORef, modifyIORef', newIORef, readIORef, writeIORef)
 import Data.List (delete, find, nub, sortOn)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isNothing)
+import Data.Maybe (isJust, isNothing)
 import Data.Ord (Down (Down))
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -293,7 +293,7 @@ flush :: Session -> IO Bool
 flush session = do
   before <- current session
   and
-    <$> mapM (saveSheet session) (Map.keys (Map.filter (not . isNothing . (.unsaved)) before.sheets))
+    <$> mapM (saveSheet session) (Map.keys (Map.filter (isJust . (.unsaved)) before.sheets))
 
 autosave :: Session -> IO (Maybe Double)
 autosave session = do

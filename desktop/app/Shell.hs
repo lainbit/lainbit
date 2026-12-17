@@ -107,7 +107,7 @@ shell app = do
     withKey ("toolbar" :: Text) (toolbar app state room tinted)
     withKey ("suggestions" :: Text) (suggestions app state width height)
     withKey ("menus" :: Text) (menus app state room tinted)
-    for_ state.problem $ \problem -> withKey ("problem" :: Text) (errorBar app room problem)
+    for_ state.problem $ withKey ("problem" :: Text) . errorBar app room
   liftIO (Session.autosave app.session) >>= mapM_ wakeAfter
 
 content :: App -> State -> Room -> Shades -> Maybe Composition -> NanoUI ()

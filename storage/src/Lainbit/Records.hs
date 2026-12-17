@@ -4,7 +4,7 @@ module Lainbit.Records
   , reviseProgress
   ) where
 
-import Control.Monad (when)
+import Control.Monad (void, when)
 import Data.Foldable (for_)
 import Data.List (find)
 import Data.Time.Calendar (Day)
@@ -33,7 +33,7 @@ renameNote store old new = do
       renamePage store current.name new
       for_ others $ \page -> do
         let followed = follow page
-        when (followed /= page) (() <$ savePage store followed.name followed.blocks)
+        when (followed /= page) (void (savePage store followed.name followed.blocks))
       _ <- savePage store new (follow current).blocks
       Just <$> reviseProgress store (Progress.renameCards (cardPrefix current.name) (cardPrefix new))
     _ -> pure Nothing

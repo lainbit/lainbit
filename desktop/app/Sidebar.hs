@@ -2,7 +2,7 @@ module Sidebar (sidebar) where
 
 import App (App (..), Dialog (..))
 import App qualified
-import Control.Monad (forM_, unless, when)
+import Control.Monad (forM_, unless, void, when)
 import Data.IORef (readIORef)
 import Data.List (nub)
 import Data.Map.Strict qualified as Map
@@ -75,8 +75,8 @@ sidebar app state room shades = layersWith (place 10 10 260 (room.height - 20)) 
     $ do
       unless (null pinned) $ withKey ("pinned" :: String) $ do
         forM_ pinned $ \page -> withKey page.name (row app state shades current False 0 page)
-        ()
-          <$ canvas
+        void $
+          canvas
             (fixedWH rowWidth 17)
             (\(Rect x y w _) -> drawRect (Rect (x + 10) (y + 8) (w - 20) 1) shades.line)
       forM_ state.family.top (branch 0)

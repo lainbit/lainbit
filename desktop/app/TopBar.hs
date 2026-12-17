@@ -2,7 +2,7 @@ module TopBar (topBar) where
 
 import App (App (..), Dialog (Palette))
 import App qualified
-import Control.Monad (forM_, when)
+import Control.Monad (forM_, void, when)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Gallery qualified
@@ -57,8 +57,8 @@ topBar app state room shades = do
       face <- Gallery.picture app.gallery (Gallery.artFile "face")
       layersWith (place 10 10 (if room.width < 700 then 52 else 206) 54) $ do
         when (room.side == 0) $
-          ()
-            <$ canvas
+          void $
+            canvas
               (fixedWH (if room.width < 700 then 52 else 206) 54)
               (\area -> drawRoundedRect area 20 shades.panel)
         rowWith (pinAt 8 8 . gap 8 . tight) $ do

@@ -234,8 +234,8 @@ local app model modifiers key entry = case key of
       column <- liftIO (readIORef app.column)
       for_ column $ \space -> do
         rows <- wrapped space entry
-        for_ (take 1 (drop (Wrap.rowOf rows entry.caret) rows)) $ \row ->
-          App.write app (Entry.move extending (At (side row)))
+        for_ (take 1 (drop (Wrap.rowOf rows entry.caret) rows)) $
+          App.write app . Entry.move extending . At . side
 
 clipboard :: App -> Bool -> Char -> Entry -> NanoUI ()
 clipboard app isCode letter entry = case letter of

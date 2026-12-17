@@ -38,6 +38,7 @@ review today grade card = case grade of
   where
     easeBy delta = max 1.3 (card.ease + delta)
 
+    success :: Double -> Int -> Int -> Double -> CardState
     success delta firstStep secondStep factor =
       let target = case card.streak of
             0 -> firstStep

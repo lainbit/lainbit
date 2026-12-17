@@ -3,7 +3,7 @@ module ReviewView (reviewView) where
 import App (App (..))
 import App qualified
 import Blocks (outline)
-import Control.Monad (forM_, when)
+import Control.Monad (forM_, unless, void, when)
 import Data.Foldable (for_)
 import Data.Text (Text)
 import Gallery (Picture (..))
@@ -82,7 +82,7 @@ wideSkin :: Color -> Skin
 wideSkin color = (filled color (lerpColor color colorWhite 0.25) Look.ink) {tall = 54, radius = 18, size = 17}
 
 steps :: State -> Float -> Color -> Shades -> Int -> NanoUI ()
-steps state width tone shades left = () <$ canvas (fixedWH width 12) draw
+steps state width tone shades left = void $ canvas (fixedWH width 12) draw
   where
     total = state.exam.answered + left
     between = if total > 60 then 1 else 6
@@ -129,7 +129,7 @@ slab app room shades look hasMore height body = layersWith (fixedWH room.column 
     drawLinearGradientV (Rect x (y + 180) w 71) (withAlpha ground 0) ground
     drawRect (Rect x (y + 250) w (min 40 (height - 290))) ground
     contained (Rect (x + w - 284) (y + 28) 240 200) art
-    when (not hasMore) $ roundedOff (Rect x y w height) 36 shades.background
+    unless hasMore $ roundedOff (Rect x y w height) 36 shades.background
     when hasMore $ withClip (Rect x y w 60) $ roundedOff (Rect x y w height) 36 shades.background
   body
   where

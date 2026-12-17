@@ -65,14 +65,14 @@ main = hspec $ do
       flashcards [Block 0 "O que é um functor? #card", Block 1 "fmap", Block 2 "leis", Block 0 "fora"]
         `shouldBe` [Flashcard "O que é um functor?" [Block 0 "fmap", Block 1 "leis"]]
 
-  describe "Notes"
-    $ it "backlinks ignore case and the page itself"
-    $ backlinks
-      "Haskell"
-      [ Page "Haskell" [Block 0 "eu: [[Haskell]]"]
-      , Page "Tipos" [Block 0 "visto em [[haskell]]", Block 0 "nada"]
-      ]
-      `shouldBe` [Backlink "Tipos" "visto em [[haskell]]"]
+  describe "Notes" $
+    it "backlinks ignore case and the page itself" $
+      backlinks
+        "Haskell"
+        [ Page "Haskell" [Block 0 "eu: [[Haskell]]"]
+        , Page "Tipos" [Block 0 "visto em [[haskell]]", Block 0 "nada"]
+        ]
+        `shouldBe` [Backlink "Tipos" "visto em [[haskell]]"]
 
   describe "Roadmap" $ do
     it "the curriculum is a DAG without broken references" $
@@ -111,8 +111,8 @@ main = hspec $ do
       forAll (elements [Hard, Good, Easy]) $ \grade ->
         forAll (listOf (elements [minBound .. maxBound])) $ \history ->
           let card = foldl (flip (review today)) (newCard today) (take 10 history)
-              after = review today grade card
-           in after.interval > card.interval || after.interval == 3650
+              reviewed = review today grade card
+           in reviewed.interval > card.interval || reviewed.interval == 3650
 
     it "a wrong answer brings the card back today" $
       (review today Again (newCard today)).due `shouldBe` today

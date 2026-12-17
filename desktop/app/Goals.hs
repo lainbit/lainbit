@@ -2,7 +2,7 @@ module Goals (goalList, heading, space) where
 
 import App (App)
 import App qualified
-import Control.Monad (forM_, when)
+import Control.Monad (forM_, void, when)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Lainbit.Roadmap (Topic (..))
@@ -38,7 +38,7 @@ heading :: Float -> Text -> NanoUI ()
 heading width = paragraph width (Prose.face 24 WeightBold Look.text)
 
 space :: Float -> NanoUI ()
-space height = () <$ canvas (fixedWH 1 height) (const (pure ()))
+space height = void $ canvas (fixedWH 1 height) (const (pure ()))
 
 goalList :: App -> State -> Float -> Color -> Topic -> NanoUI ()
 goalList app state width tone topic = forM_ topic.goals $ \goal -> withKey goal $ do

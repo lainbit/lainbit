@@ -25,7 +25,7 @@ module Parts
 
 import App (App (..), Grip (..))
 import App qualified
-import Control.Monad (forM, forM_, when)
+import Control.Monad (forM, forM_, void, when)
 import Data.Foldable (for_)
 import Data.IORef (readIORef, writeIORef)
 import Data.List (find)
@@ -110,7 +110,7 @@ heightOf width ink source = do
   pure (Prose.lineHeight ink * fromIntegral (length rows))
 
 paragraph :: Float -> Ink -> Text -> NanoUI ()
-paragraph width ink source = () <$ prose width ink.color ink [Plain source]
+paragraph width ink source = void $ prose width ink.color ink [Plain source]
 
 prose :: Float -> Color -> Ink -> [Token] -> NanoUI (Maybe PageName)
 prose width tone ink tokens = Wrap.wrap Prose.measure width (Prose.proseRuns tone ink tokens) >>= proseRows width ink

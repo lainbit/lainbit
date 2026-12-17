@@ -3,7 +3,7 @@ module JournalView (journalView) where
 import App (App (..))
 import App qualified
 import Blocks (blocks)
-import Control.Monad (forM_, when)
+import Control.Monad (forM_, unless, when)
 import Cover (Banner (..), cover, skyward)
 import Data.IORef (readIORef, writeIORef)
 import Data.Set qualified as Set
@@ -87,7 +87,7 @@ journalView app state room shades sky preedit = do
     layersWith (fixedWH room.column 60 . bare) $ do
       rowWith (place (-12) 0 358 60 . gap 6 . tight) $
         forM_ (lastDays 7 state.today) (weekDay app state)
-      when (not (null state.due)) . forM_ next $ \topic -> do
+      unless (null state.due) . forM_ next $ \topic -> do
         let ink = Prose.face 15 WeightSemiBold Look.muted
         label <- Prose.fitted ink (room.column - 380) (studyLabel state topic)
         width <- Prose.measure ink label
