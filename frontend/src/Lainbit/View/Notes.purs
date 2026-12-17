@@ -21,7 +21,7 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Autosave as Autosave
-import Lainbit.Dom.Event (fromSynthetic, prevent)
+import Lainbit.Dom.Event (fromSynthetic, isShifted, prevent)
 import Lainbit.Code as Code
 import Lainbit.Code.Snippet (Snippet)
 import Lainbit.Code.Snippet as Snippet
@@ -100,6 +100,7 @@ type Header =
   , rename :: String -> Effect Unit
   , remove :: Effect Unit
   , write :: Effect Unit
+  , enter :: Effect Unit
   , runAll :: Maybe (Effect Unit)
   }
 
@@ -463,6 +464,10 @@ mkNotes = do
       writeFirst = case Array.head doc.rows of
         Just row | row.text == "" -> moveTo { id: row.id, offset: 0 }
         Just _ -> apply (opening doc)
+        Nothing -> writeAtEnd
+
+      enterFirst = case Array.head doc.rows of
+        Just row -> moveTo { id: row.id, offset: prefixLength row.text }
         Nothing -> writeAtEnd
 
       endsBlank = map _.text (Array.last doc.rows) == Just ""
@@ -834,8 +839,13 @@ mkNotes = do
 
       display row = R.div
         { className: "block-text"
-        , onClick: onPoint (Rich.shown (Format.body row.text)) \{ start, end } ->
-            land (Shown start end) { id: row.id, offset: prefixLength row.text + end }
+        , onClick: mkEffectFn1 \event -> do
+            shifted <- isShifted (fromSynthetic event)
+            unless shifted $ runEffectFn1
+              ( onPoint (Rich.shown (Format.body row.text)) \{ start, end } ->
+                  land (Shown start end) { id: row.id, offset: prefixLength row.text + end }
+              )
+              event
         , children: rowContent row
         }
 
@@ -972,6 +982,7 @@ mkNotes = do
                 , rename
                 , remove
                 , write: writeFirst
+                , enter: enterFirst
                 , runAll: if Array.null (notebook.languages doc) then Nothing else Just (notebook.runAll doc)
                 }
             , if tools then toolbar (saveLabel saveState) actions else empty

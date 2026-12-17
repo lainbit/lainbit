@@ -25,7 +25,7 @@ import React.Basic.Hooks as React
 type Props = { name :: String, topic :: Maybe Topic, detail :: JSX, header :: Header, plain :: Boolean }
 
 mkCover :: Component Props
-mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties, set, rename, remove, write, runAll } } -> React.do
+mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties, set, rename, remove, write, enter, runAll } } -> React.do
   open /\ setOpen <- useState' false
 
   title /\ setTitle <- useState' (if isUntitled name then "" else name)
@@ -79,7 +79,7 @@ mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties,
                   , onBlur: handler_ commit
                   , onKeyDown: keyHandler \press -> case press.key of
                       "Enter" -> Just leave
-                      "ArrowDown" | press.last -> Just leave
+                      "ArrowDown" | press.last -> Just (if trim title == "" || trim title == name then enter else leave)
                       "Escape" -> Just (setTitle name)
                       _ -> Nothing
                   }
