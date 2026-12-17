@@ -335,8 +335,9 @@ onPress plain shifted = handling \event -> do
   pressed <- button event
   isControl <- hits "a, button, input, select" event
   isShift <- isShifted event
+  isTyping <- hits "textarea" event
   when (pressed == 0 && not isControl) do
-    if isShift then do
+    if isShift && not isTyping then do
       prevent event
       shifted
     else plain
