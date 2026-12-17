@@ -9,6 +9,7 @@ package:
     - arraybuffer-types
     - arrays
     - control
+    - datetime
     - effect
     - either
     - exceptions
@@ -16,7 +17,6 @@ package:
     - foldable-traversable
     - foreign
     - foreign-object
-    - functions
     - integers
     - js-date
     - js-intl
@@ -24,6 +24,7 @@ package:
     - js-uri
     - maybe
     - media-types
+    - newtype
     - now
     - nullable
     - numbers
@@ -37,6 +38,7 @@ package:
     - react-basic-hooks
     - refs
     - strings
+    - transformers
     - tuples
     - uint
     - unsafe-coerce
@@ -52,6 +54,9 @@ package:
     - web-storage
     - web-uievents
     - web-workers
+  build:
+    strict: true
+    pedanticPackages: true
   bundle:
     module: Main
     outfile: public/app.js

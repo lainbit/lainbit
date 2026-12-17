@@ -50,17 +50,28 @@ const styles = (): Promise<unknown> =>
     outfile: "public/style.css",
   });
 
-const ffi = async (): Promise<void> => {
-  const sources = globSync("src/**/*.ts");
-  run("oxfmt", ...sources);
-  run("tsrs", "-p", "tsconfig.json");
-  await esbuild.build({
-    entryPoints: sources.filter((file) => !file.endsWith(".d.ts")),
+const sources = (): string[] => globSync("src/**/*.ts");
+
+const foreign = (): Promise<unknown> =>
+  esbuild.build({
+    entryPoints: sources().filter((file) => !file.endsWith(".d.ts")),
     outdir: "src",
     outbase: "src",
     format: "esm",
     logLevel: "warning",
   });
+
+const ffi = async (): Promise<void> => {
+  run("oxfmt", ...sources());
+  run("tsrs", "-p", "tsconfig.json");
+  await foreign();
+};
+
+const check = async (): Promise<void> => {
+  run("oxfmt", "--check", "build.ts", ...sources());
+  run("tsrs", "-p", "tsconfig.json");
+  await foreign();
+  run("spago", "build");
 };
 
 const app = (): Promise<unknown> => {
@@ -171,8 +182,11 @@ const build = async (): Promise<void> => {
   await offline();
 };
 
-await build();
-
-if (process.argv.includes("site")) {
-  site();
+if (process.argv.includes("check")) {
+  await check();
+} else {
+  await build();
+  if (process.argv.includes("site")) {
+    site();
+  }
 }
