@@ -18,6 +18,7 @@ module Lainbit.Editor.Rows
   , besideFolded
   , dropFirst
   , cleared
+  , pastedAt
   , seamless
   , insideFence
   , fenceOf
@@ -139,6 +140,17 @@ seamless edit = maybe edit tidyRow (rowOf edit.caret.id edit.doc)
 
 cleared :: RowId -> Doc -> Edit
 cleared id doc = { doc: Outline.setText id "" doc, caret: { id, offset: 0 } }
+
+pastedAt :: Row -> String -> Rich.Range -> Doc -> Maybe Edit
+pastedAt row lines range doc = Outline.paste { id: row.id, start: at, end: at } (Outline.fromPlain lines) into
+  where
+  marker = Format.prefix (Format.kindOf row.text)
+  isBare = Format.body row.text == ""
+  { before, after } = Rich.parted (Format.body row.text) range
+  front = if range.start == 0 then "" else marker <> before
+  closed = if range.end == 0 then marker <> after else after
+  into = Outline.setText row.id (if isBare then "" else front <> closed) doc
+  at = if isBare then 0 else String.length front
 
 besideFolded :: Row -> Doc -> Edit
 besideFolded row doc = edit { caret = edit.caret { offset = length next } }

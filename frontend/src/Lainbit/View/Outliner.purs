@@ -34,7 +34,8 @@ import Lainbit.Editor.Command as Command
 import Lainbit.Editor.Focus (Landing(..))
 import Lainbit.Editor.Focus as Focus
 import Lainbit.Editor.Notebook (cellsUpTo, useNotebook)
-import Lainbit.Editor.Rows (cleared, familyOf, flipTask, followed, headingLevel, isFolded, isOpen, letterCount, linkSpan, nesting, opening, prefixLength, recolored, rowOf, textOf, turned, unlinked, wordCount)
+import Lainbit.Editor.Rows (cleared, pastedAt, familyOf, flipTask, followed, headingLevel, isFolded, isOpen, letterCount, linkSpan, nesting, opening, prefixLength, recolored, rowOf, textOf, turned, unlinked, wordCount)
+import Lainbit.Editor.Typing (Swap, typed)
 import Lainbit.Format as Format
 import Lainbit.Global (copyText, now)
 import Lainbit.History as History
@@ -145,7 +146,7 @@ mkOutliner = do
     pressed <- useRef (Nothing :: Maybe RowId)
     lastTyped <- useRef 0.0
     resting <- useRef (Nothing :: Maybe Caret)
-    lastSwap <- useRef (Nothing :: Maybe { id :: RowId, without :: String, literal :: { text :: String, caret :: Int } })
+    lastSwap <- useRef (Nothing :: Maybe Swap)
     styles <- useRef ([] :: Array Mark)
     latest <- useRef (Outline.fromBlocks [])
     menuReturn <- useRef (Nothing :: Maybe { id :: RowId, range :: Range })
@@ -577,16 +578,7 @@ mkOutliner = do
             launchAff_ (Picture.keep source file)
           Nothing -> runEffectFn1 (onPasteLines (pasted row)) event
 
-      pasted row lines range = do
-        let
-          marker = Format.prefix (Format.kindOf row.text)
-          isBare = Format.body row.text == ""
-          { before, after } = Rich.parted (Format.body row.text) range
-          front = if range.start == 0 then "" else marker <> before
-          closed = if range.end == 0 then marker <> after else after
-          into = Outline.setText row.id (if isBare then "" else front <> closed) doc
-          at = if isBare then 0 else length front
-        for_ (Outline.paste { id: row.id, start: at, end: at } (Outline.fromPlain lines) into) apply
+      pasted row lines range = for_ (pastedAt row lines range doc) apply
 
       pastedBeside lines = for_ span \chosen -> for_ (Outline.pasteBeside chosen (Outline.fromPlain lines) doc) apply
 
@@ -595,30 +587,16 @@ mkOutliner = do
         swapped <- readRef lastSwap
         pendingStyles <- readRef styles
         let
-          before = Format.prefix (Format.kindOf row.text)
-          retyped = Rich.retype
-            { source: Format.body row.text
-            , value
-            , caret: at
-            , resting: rested >>= \spot -> if spot.id == row.id then Just spot.offset else Nothing
-            , styles: pendingStyles
-            }
-          isTyping = length value == length (Rich.shown (Format.body row.text)) + 1
-          swap = if isTyping then Format.typography retyped else Nothing
-          restored = swapped >>= \previous -> if previous.id == row.id && retyped.text == previous.without then Just previous.literal else Nothing
-          result = fromMaybe (maybe retyped (\found -> { text: found.text, caret: found.caret }) swap) restored
-          typed = before <> result.text
-          text = Format.autoformat typed
-          offset = length before + result.caret + length text - length typed
-          new = Outline.setText row.id text doc
+          result = typed { row, value, caret: at, resting: rested, swapped, styles: pendingStyles }
+          new = Outline.setText row.id result.text doc
         typeIn row.id new
-        writeRef lastSwap (swap <#> \found -> { id: row.id, without: found.without, literal: retyped })
+        writeRef lastSwap result.swap
         writeRef styles []
-        writeRef resting (Just { id: row.id, offset: offset - prefixLength text })
-        case contentOf (row { text = text }) of
+        writeRef resting (Just { id: row.id, offset: result.offset - prefixLength result.text })
+        case contentOf (row { text = result.text }) of
           Equation inner -> moveIn new { id: row.id, offset: 2 + length inner }
-          _ | prefixLength text == length before && Rich.shown (Format.body text) == value -> setFocus (Focus.menuFor (Completion.detect text offset))
-          _ -> moveIn new { id: row.id, offset }
+          _ | result.isLiteral -> setFocus (Focus.menuFor (Completion.detect result.text result.offset))
+          _ -> moveIn new { id: row.id, offset: result.offset }
 
       sweepTo id = do
         origin <- readRef pressed
