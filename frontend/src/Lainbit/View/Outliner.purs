@@ -1,4 +1,4 @@
-module Lainbit.View.Notes (Props, Header, Live, LiveNote, mkNotes) where
+module Lainbit.View.Outliner (Props, Header, Live, LiveNote, mkOutliner) where
 
 import Prelude
 import Lainbit.Dom.Event (containing, fromSynthetic, isShifted, prevent, preventing, stopping)
@@ -60,13 +60,13 @@ import Lainbit.View.Bubble (mkBubble)
 import Lainbit.View.Finish (listFinish)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.MindMap as MindMap
-import Lainbit.View.Notes.CardTag (cardTag)
-import Lainbit.View.Notes.Completions (completions)
-import Lainbit.View.Notes.Contents (contents)
-import Lainbit.View.Notes.Equation (equation, mathPanel)
-import Lainbit.View.Notes.LinkCard (linkCard)
-import Lainbit.View.Notes.Marks as Marks
-import Lainbit.View.Notes.SelectionBar (selectionBar)
+import Lainbit.View.Outliner.CardTag (cardTag)
+import Lainbit.View.Outliner.Completions (completions)
+import Lainbit.View.Outliner.Contents (contents)
+import Lainbit.View.Outliner.Equation (equation, mathPanel)
+import Lainbit.View.Outliner.LinkCard (linkCard)
+import Lainbit.View.Outliner.Marks as Marks
+import Lainbit.View.Outliner.SelectionBar (selectionBar)
 import Lainbit.View.Picture (mkPicture)
 import Lainbit.View.Table (mkTable)
 import Lainbit.View.Toolbar (toolbar)
@@ -115,15 +115,15 @@ type LiveNote =
 
 type MathSpot = { id :: RowId, value :: String, caret :: Int }
 
-mkNotes :: Component Props
-mkNotes = do
+mkOutliner :: Component Props
+mkOutliner = do
   codeEditor <- Code.mkCodeEditor
   bubble <- mkBubble
   blockMenu <- mkBlockMenu
   tableEditor <- mkTable
   pictureView <- mkPicture
   today <- todayIso
-  component "Notes" \{ name, pages, onError, onSaved, onRenamed, onRemoved, onNewPage, live, tools, eager, tone, header, footer } -> React.do
+  component "Outliner" \{ name, pages, onError, onSaved, onRenamed, onRemoved, onNewPage, live, tools, eager, tone, header, footer } -> React.do
     loaded /\ setLoaded <- useState' Nothing
     history /\ setHistory <- useState (History.start (Outline.fromBlocks []))
     focus /\ setFocus <- useState Focus.none

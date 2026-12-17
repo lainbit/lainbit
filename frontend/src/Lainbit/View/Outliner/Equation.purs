@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.Equation
+module Lainbit.View.Outliner.Equation
   ( Spot
   , equation
   , mathPanel

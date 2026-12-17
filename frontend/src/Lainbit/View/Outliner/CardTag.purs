@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.CardTag (cardTag) where
+module Lainbit.View.Outliner.CardTag (cardTag) where
 
 import Prelude
 

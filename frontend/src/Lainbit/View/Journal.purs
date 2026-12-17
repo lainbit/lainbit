@@ -39,10 +39,10 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
   back /\ setBack <- useState 0
 
   let
-    { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } = workspace
+    { outliner, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } = workspace
     earlier = Array.reverse (Array.sort (Array.filter (_ /= today) (map _.name (Array.filter _.journal pages))))
 
-    day tools name = keyed name $ notes
+    day tools name = keyed name $ outliner
       { name, pages: map _.name pages, onError, onSaved, onRenamed, onRemoved, onNewPage: newPageIn name, live, tools, eager: tools, tone: const "", header: const empty, footer: const empty }
 
     pastDay name = R.section

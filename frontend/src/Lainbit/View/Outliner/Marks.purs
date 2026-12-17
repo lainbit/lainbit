@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.Marks
+module Lainbit.View.Outliner.Marks
   ( checkbox
   , bullet
   , numbered

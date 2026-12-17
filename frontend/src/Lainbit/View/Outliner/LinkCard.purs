@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.LinkCard (linkCard, shortUrl) where
+module Lainbit.View.Outliner.LinkCard (linkCard, shortUrl) where
 
 import Prelude
 

@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.Completions (completions) where
+module Lainbit.View.Outliner.Completions (completions) where
 
 import Prelude
 

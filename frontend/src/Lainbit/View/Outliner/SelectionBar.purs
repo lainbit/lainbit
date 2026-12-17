@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.SelectionBar (selectionBar) where
+module Lainbit.View.Outliner.SelectionBar (selectionBar) where
 
 import Prelude
 

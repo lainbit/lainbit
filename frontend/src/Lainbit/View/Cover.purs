@@ -13,7 +13,7 @@ import Lainbit.Look as Look
 import Lainbit.Properties as Properties
 import Lainbit.Types (Topic)
 import Lainbit.View.Icon as Icon
-import Lainbit.View.Notes (Header)
+import Lainbit.View.Outliner (Header)
 import Lainbit.View.Swatches (swatches)
 import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty)

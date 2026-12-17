@@ -19,7 +19,7 @@ import Lainbit.Types (Backlink, PageInfo, Roadmap, Topic)
 import Lainbit.View.Cover as Cover
 import Lainbit.Tree as Tree
 import Lainbit.View.Icon as Icon
-import Lainbit.View.Notes as Notes
+import Lainbit.View.Outliner as Outliner
 import Lainbit.View.PageMark (pageMark)
 import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty, keyed)
@@ -28,7 +28,7 @@ import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 
 type Workspace =
-  { notes :: Notes.Props -> JSX
+  { outliner :: Outliner.Props -> JSX
   , cover :: Cover.Props -> JSX
   , pages :: Array PageInfo
   , plan :: Roadmap
@@ -38,14 +38,14 @@ type Workspace =
   , onRemoved :: String -> Effect Unit
   , newPageIn :: String -> (String -> Effect Unit) -> Effect Unit
   , create :: Maybe String -> Effect Unit
-  , live :: Notes.Live
+  , live :: Outliner.Live
   }
 
 page :: Workspace -> String -> JSX
-page { notes, cover, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, create, live } name = R.article
+page { outliner, cover, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, create, live } name = R.article
   { className: "page"
   , children:
-      [ keyed name $ notes
+      [ keyed name $ outliner
           { name
           , pages: map _.name pages
           , onError
@@ -78,7 +78,7 @@ roomNotes :: Workspace -> Topic -> JSX
 roomNotes workspace topic = embedded workspace topic (const empty)
 
 embedded :: Workspace -> Topic -> (Array Backlink -> JSX) -> JSX
-embedded { notes, pages, onError, onSaved, onRenamed, onRemoved, newPageIn, live } topic footer = keyed topic.slug $ notes
+embedded { outliner, pages, onError, onSaved, onRenamed, onRemoved, newPageIn, live } topic footer = keyed topic.slug $ outliner
   { name: topic.title
   , pages: map _.name pages
   , onError
@@ -113,14 +113,14 @@ context plan pages create name links = React.fragment
     }
 
 beside :: Workspace -> Effect Unit -> String -> JSX
-beside { notes, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } close name = R.aside
+beside { outliner, pages, plan, onError, onSaved, onRenamed, onRemoved, newPageIn, live } close name = R.aside
   { className: "beside"
   , children:
       [ R.header_
           [ R.h2_ [ R.a { href: href (Page name), children: [ R.text (pageTitle name) ] } ]
           , R.button { type: "button", title: words.close, onClick: handler_ close, children: [ Icon.close ] }
           ]
-      , keyed name $ notes
+      , keyed name $ outliner
           { name
           , pages: map _.name pages
           , onError

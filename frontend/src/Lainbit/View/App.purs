@@ -55,7 +55,7 @@ import Lainbit.View.Finish (returning, topicFinish)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Journal (mkJournal)
 import Lainbit.View.Library (mkLibrary)
-import Lainbit.View.Notes (mkNotes)
+import Lainbit.View.Outliner (mkOutliner)
 import Lainbit.View.Places (mkFocusSwitch, places)
 import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
@@ -88,7 +88,7 @@ mkApp loaders = do
   journal <- mkJournal
   library <- mkLibrary
   review <- mkReview
-  notes <- mkNotes
+  outliner <- mkOutliner
   overview <- mkOverview
   palette <- mkPalette
   cover <- mkCover
@@ -339,7 +339,7 @@ mkApp loaders = do
           refreshPages
           Route.navigate (Page copy)
 
-      workspace = { notes, cover, pages, plan, newPageIn, create, live, onError, onSaved: refreshPages
+      workspace = { outliner, cover, pages, plan, newPageIn, create, live, onError, onSaved: refreshPages
         , onRenamed
         , onRemoved
         }

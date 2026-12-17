@@ -1,4 +1,4 @@
-module Lainbit.View.Notes.Contents (Entry, contents) where
+module Lainbit.View.Outliner.Contents (Entry, contents) where
 
 import Prelude
 
