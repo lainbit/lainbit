@@ -26,7 +26,7 @@ import Lainbit.Dom.Caret (KeyPress)
 import Lainbit.Dom.Event (Press)
 import Lainbit.Editor.Block (isWidget)
 import Lainbit.Editor.Focus (Landing(..), Menu, Selection)
-import Lainbit.Editor.Rows (besideFolded, caretIn, cleared, dropFirst, erased, fenceOf, insideFence, isFolded, isOpen, prefixLength, recolored, rowOf, turned)
+import Lainbit.Editor.Rows (besideFolded, caretIn, cleared, dropFirst, erased, fenceOf, insideFence, isFolded, isOpen, prefixLength, recolored, rowOf, seamless, turned)
 import Lainbit.Format as Format
 import Lainbit.Look as Look
 import Lainbit.Outline (Caret, Doc, Edit, Row, RowId, Span)
@@ -126,8 +126,8 @@ blockKey context@{ row, doc, visible, collapsed } press
       "Enter" | not press.shift && not (insideFence press) -> enter context { start: press.start, end: press.end }
       "Tab" -> Just (Restructure row.id ((if press.shift then Outline.outdentRow else Outline.indentRow) (caretIn row press) doc))
       "Backspace" | isStart && before > 0 -> Just (Replace (Outline.setText row.id (Format.body row.text) doc) { id: row.id, offset: 0 })
-      "Backspace" | isStart && not aboveIsWidget -> Apply <$> (Outline.mergeUp row.id doc <|> dropFirst row doc)
-      "Delete" | isEnd && not (isFolded collapsed row doc) && not belowIsWidget -> Apply <$> Outline.mergeDown row.id Format.body doc
+      "Backspace" | isStart && not aboveIsWidget -> Apply <$> (seamless <$> Outline.mergeUp row.id doc <|> dropFirst row doc)
+      "Delete" | isEnd && not (isFolded collapsed row doc) && not belowIsWidget -> Apply <<< seamless <$> Outline.mergeDown row.id Format.body doc
       "ArrowLeft" | isStart && not press.shift -> MoveTo <$> Outline.caretAbove row.id visible
       "ArrowRight" | isEnd && not press.shift -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
       "ArrowUp" | press.first ->

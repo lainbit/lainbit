@@ -16,6 +16,8 @@ module Lainbit.Rich
   , copied
   , parted
   , restsAtEdge
+  , joined
+  , spotFor
   ) where
 
 import Prelude
@@ -25,7 +27,8 @@ import Data.Array as Array
 import Data.Foldable (all, foldMap, foldl)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (Pattern(..), contains, toLower, toUpper, trim)
-import Data.String.CodeUnits (drop, dropRight, indexOf, indexOf', lastIndexOf, length, slice, take, takeRight)
+import Data.String.CodeUnits (drop, dropRight, indexOf, indexOf', lastIndexOf, length, slice, take, takeRight, toCharArray)
+import Data.Tuple (Tuple(..))
 
 data Mark = Bold | Italic | Strike | Highlight | Blank | Web String | Page | Code
 
@@ -517,3 +520,12 @@ parted source range = { before: half (take at.start source) before, after: half 
   at = sourceRange source range
   { before, after } = split range.start range.end (pieces source)
   half raw part = if shown raw == textOf part then raw else write part
+
+joined :: String -> String -> String
+joined first second = if sameMarks (lettersOf (pieces candidate)) (lettersOf both) then candidate else first <> second
+  where
+  both = pieces first <> pieces second
+  candidate = write both
+  lettersOf found = found >>= \piece -> map (\letter -> { letter, marks: piece.marks }) (toCharArray piece.text)
+  sameMarks one other = Array.length one == Array.length other && Array.all identical (Array.zip one other)
+  identical (Tuple left right) = left.letter == right.letter && Array.length left.marks == Array.length right.marks && all (\mark -> Array.elem mark right.marks) left.marks

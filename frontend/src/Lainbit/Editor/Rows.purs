@@ -18,6 +18,7 @@ module Lainbit.Editor.Rows
   , besideFolded
   , dropFirst
   , cleared
+  , seamless
   , insideFence
   , fenceOf
   , linkSpan
@@ -118,6 +119,23 @@ erased chosen visible doc = { doc: left, caret: above <|> first }
   left = Outline.remove chosen doc
   above = Outline.caretAbove chosen.first visible
   first = map (\row -> { id: row.id, offset: 0 }) (Array.head left.rows)
+
+seamless :: Edit -> Edit
+seamless edit = maybe edit tidyRow (rowOf edit.caret.id edit.doc)
+  where
+  tidyRow row =
+    let
+      lead = prefixLength row.text
+      seam = max lead edit.caret.offset
+      first = String.drop lead (String.take seam row.text)
+      second = String.drop seam row.text
+      tidy = Rich.joined first second
+    in
+      if tidy == first <> second then edit
+      else edit
+        { doc = Outline.setText row.id (String.take lead row.text <> tidy) edit.doc
+        , caret = edit.caret { offset = lead + Rich.spotFor tidy (String.length (Rich.shown first)) }
+        }
 
 cleared :: RowId -> Doc -> Edit
 cleared id doc = { doc: Outline.setText id "" doc, caret: { id, offset: 0 } }
