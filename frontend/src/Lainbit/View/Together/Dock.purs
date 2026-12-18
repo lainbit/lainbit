@@ -28,7 +28,7 @@ import React.Basic.Hooks (Component, component, memo', reactComponent, useState'
 import React.Basic.Hooks as React
 import Unsafe.Reference (unsafeRefEq)
 
-mkDock :: Component { room :: Room, moment :: Number, isAway :: Boolean, answer :: Maybe (Effect Unit) }
+mkDock :: Component { room :: Room, moment :: Number, isAway :: Boolean, answer :: Maybe { call :: String, open :: Effect Unit } }
 mkDock = do
   history <- mkHistory
   stickers <- mkStickers
@@ -82,7 +82,7 @@ mkDock = do
                       , children: [ Icon.chevron ]
                       }
                   , if isAway then R.button { type: "button", className: "together-jump is-time", title: words.toTree, onClick: handler_ (withId sceneId (scrollTo "start")), children: [ R.text (face (Room.leftAt moment room.clock)) ] }
-                    else foldMap (\act -> R.button { type: "button", className: "together-jump", onClick: handler_ act, children: [ R.text words.answer ] }) answer
+                    else foldMap (\{ call, open } -> R.button { type: "button", className: "together-jump", onClick: handler_ open, children: [ R.text call ] }) answer
                   ]
               }
           ]

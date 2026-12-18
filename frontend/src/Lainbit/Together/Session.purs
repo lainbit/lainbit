@@ -1,7 +1,11 @@
 module Lainbit.Together.Session
-  ( enter
+  ( begin
+  , enter
+  , finish
+  , handIn
   , leave
   , loadSelf
+  , mark
   , pick
   , place
   , quit
@@ -19,7 +23,7 @@ import Prelude
 import Data.Array as Array
 import Data.Foldable (any, for_, traverse_)
 import Data.Map as Map
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.Set as Set
 import Effect (Effect)
 import Effect.Aff (Aff)
@@ -33,7 +37,7 @@ import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Together.Cipher (randomCode)
 import Lainbit.Together.Mesh as Mesh
-import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase)
+import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase, Table(..))
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Stage as Stage
 import Lainbit.Together.Store (change, live, now, refused, revise, share, tell, withLive)
@@ -94,6 +98,7 @@ receive peer = case _ of
         unless (wasHere || moment - before.room.since < 8000.0)
           (for_ (Array.find (\person -> person.id == peer) (Room.present session.room)) (note Arrived))
         for_ (Room.recolour session.room) (share <<< const)
+        regainMarks
   Said text -> withLive \{ session } ->
     for_ (Array.find (\person -> person.id == peer) (Room.present session.room)) \person ->
       when (text /= "") do
@@ -137,6 +142,9 @@ tick = withLive \{ session } -> do
   case Room.advance moment session.room.clock of
     Just clock -> change _ { clock = clock } *> chime
     Nothing -> when (isFresh || isJust session.room.clock.until) tell
+  for_ (Room.expire moment session.room) \_ -> do
+    change \room -> fromMaybe room (Room.expire moment room)
+    chime
 
 setDoing :: String -> Effect Unit
 setDoing doing = share \room -> room { me = room.me { doing = Room.tidy 80 doing } }
@@ -157,11 +165,34 @@ say text = withLive \{ session, mesh } -> do
 
 place :: { file :: String, question :: String } -> Effect Unit
 place { file, question } = share \room -> room
-  { sheet = Just { stamp: Room.next room.self (maybeStamp room), file, question, shown: false }
+  { sheet = Just { stamp: Room.nextTable room, file, question, shown: false }
   , me = room.me { pick = Nothing }
   }
-  where
-  maybeStamp room = fromMaybe { count: 0, by: "" } (_.stamp <$> room.sheet)
+
+begin :: { topic :: String, items :: Array Room.Item, minutes :: Int } -> Effect Unit
+begin plan = now >>= \moment -> share (Room.begin moment plan)
+
+mark :: Int -> String -> Effect Unit
+mark index letter = share (Room.mark index letter) *> keepMarks
+
+handIn :: Effect Unit
+handIn = share Room.handIn *> keepMarks
+
+finish :: Effect Unit
+finish = share \room -> Room.finish room.self room
+
+keepMarks :: Effect Unit
+keepMarks = withLive \{ session: { room } } -> for_ room.me.marks (Storage.write marksKey)
+
+regainMarks :: Effect Unit
+regainMarks = withLive \{ session: { room } } -> case Room.table room of
+  Many round | isNothing (Room.marksIn round room.me) -> do
+    saved <- Storage.read marksKey
+    for_ saved \marks -> when (marks.round == round.id) (share \found -> found { me = found.me { marks = Just marks } })
+  _ -> pure unit
+
+marksKey :: Key Room.Marks
+marksKey = Storage.key "lainbit.together.marks"
 
 pick :: String -> Effect Unit
 pick letter = share \room -> case room.sheet of

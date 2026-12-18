@@ -3,6 +3,7 @@ module Lainbit.View.Together (mkTogether) where
 import Prelude
 
 import Data.Array as Array
+import Data.Foldable (for_)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), isJust, isNothing, maybe)
 import Effect (Effect)
@@ -13,6 +14,7 @@ import Lainbit.Global (copyText)
 import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Route(..), addressOf, navigate)
 import Lainbit.Stage as Stage
+import Lainbit.Together.Room (Table(..))
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Session as Session
 import Lainbit.Together.Store (Outcome(..))
@@ -48,6 +50,11 @@ modeIn { outcome } = case outcome of
   Inside session -> modeOf session
   _ -> Island
 
+resultOf :: View -> Maybe String
+resultOf { outcome } = case outcome of
+  Inside { room } -> _.id <$> Array.find _.shown (Array.fromFoldable room.round)
+  _ -> Nothing
+
 mkTogether :: Component Props
 mkTogether = do
   question <- mkQuestion
@@ -63,6 +70,7 @@ mkTogether = do
     copied /\ setCopied <- useState' false
     link /\ setLink <- useState' ""
     isAsking /\ setAsking <- useState' false
+    opened /\ setOpened <- useState' ""
 
     useEffectOnce do
       start <- look
@@ -85,6 +93,10 @@ mkTogether = do
               look >>= show'
       Store.listen (Ref.read isMoving >>= flip unless refresh)
 
+    useEffect (isAsking /\ (view >>= resultOf)) do
+      when isAsking (for_ (view >>= resultOf) setOpened)
+      pure (pure unit)
+
     useEffect code do
       addressOf (Together code) >>= setLink
       found <- Store.current
@@ -106,8 +118,14 @@ mkTogether = do
       inside { moment, isAway } session =
         let
           { room } = session
-          canAsk = isBrazilian && (isJust room.sheet || not (Array.null topics))
-          isWaiting = canAsk && maybe false (\sheet -> not sheet.shown && isNothing (Room.pickOf sheet room.me)) room.sheet
+          canAsk = isBrazilian && (isJust room.sheet || isJust room.round || not (Array.null topics))
+          call = if canAsk then pending else Nothing
+          pending = case Room.table room of
+            Single sheet | not sheet.shown && isNothing (Room.pickOf sheet room.me) -> Just words.answer
+            Many round
+              | not round.shown && not (Room.isDone round room.me) -> Just words.answer
+              | round.shown && isJust (Room.marksIn round room.me) && opened /= round.id -> Just words.results
+            _ -> Nothing
           ask = setAsking true
         in
           R.div
@@ -122,13 +140,13 @@ mkTogether = do
                     , quit
                     , grove
                     , film
-                    , question: if canAsk then Just { isWaiting, open: ask } else Nothing
+                    , question: if canAsk then Just { call, open: ask } else Nothing
                     , doing: keyed room.me.doing (doing { saved: room.me.doing })
                     , shown: case Room.presenter room of
                         Just { id, card } -> (\stream -> screen { name: card.name, tone: card.tone, isMine: id == room.self, stream }) <$> Map.lookup id session.pictures
                         Nothing -> Nothing
                     }
-                , dock { room, moment, isAway, answer: if isWaiting then Just ask else Nothing }
+                , dock { room, moment, isAway, answer: { call: _, open: ask } <$> call }
                 , if canAsk && isAsking then modal { label: words.question, close: setAsking false, content: question { room, topics, today, touch } } else empty
                 ]
             }

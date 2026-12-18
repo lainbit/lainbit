@@ -6,7 +6,7 @@ import Data.Array as Array
 import Data.Foldable (any, fold, foldMap)
 import Data.Int (toNumber)
 import Data.Map as Map
-import Data.Maybe (Maybe(..), isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Set as Set
 import Data.String (trim)
 import Effect (Effect)
@@ -58,7 +58,7 @@ type Scene =
   , quit :: Effect Unit
   , grove :: Grove -> JSX
   , film :: Film -> JSX
-  , question :: Maybe { isWaiting :: Boolean, open :: Effect Unit }
+  , question :: Maybe { call :: Maybe String, open :: Effect Unit }
   , doing :: JSX
   , shown :: Maybe JSX
   }
@@ -195,7 +195,7 @@ scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, is
           else tool { isOn: live.screen, kind: "is-screen", icon: Icon.screen, label: if live.screen then words.hideScreen else words.showScreen, act: Stage.toggleScreen }
         , if not Media.canRecord then empty
           else tool { isOn: live.recording, kind: "is-record", icon: Icon.record, label: if live.recording then words.endRecord else words.record, act: Stage.toggleRecording }
-        , foldMap (\{ isWaiting, open } -> tool { isOn: isWaiting, kind: "is-question", icon: Icon.choices, label: if isWaiting then words.answer else words.question, act: open }) question
+        , foldMap (\{ call, open } -> tool { isOn: isJust call, kind: "is-question", icon: Icon.choices, label: fromMaybe words.question call, act: open }) question
         ]
     }
 

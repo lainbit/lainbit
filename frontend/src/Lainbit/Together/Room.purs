@@ -38,6 +38,22 @@ module Lainbit.Together.Room
   , lengthOf
   , presenter
   , recorders
+  , Item
+  , Marks
+  , Round
+  , ToldRound
+  , Table(..)
+  , begin
+  , expire
+  , finish
+  , handIn
+  , isDone
+  , lettersIn
+  , mark
+  , marksIn
+  , nextTable
+  , secondsTo
+  , table
   , Live
   , Kind(..)
   ) where
@@ -60,9 +76,19 @@ type Stamp = { count :: Int, by :: String }
 
 type Pick = { question :: String, letter :: String }
 
+type Marks = { round :: String, letters :: Array String, done :: Boolean }
+
+type Item = { file :: String, question :: String }
+
+type Round = { stamp :: Stamp, id :: String, topic :: String, items :: Array Item, until :: Number, shown :: Boolean }
+
+type ToldRound = { stamp :: Stamp, id :: String, topic :: String, items :: Array Item, left :: Int, shown :: Boolean }
+
+data Table = Bare | Single Sheet | Many Round
+
 type Live = { voice :: Boolean, screen :: Boolean, recording :: Boolean, camera :: Maybe Boolean }
 
-type Card = { name :: String, tone :: String, doing :: String, pick :: Maybe Pick, live :: Live }
+type Card = { name :: String, tone :: String, doing :: String, pick :: Maybe Pick, live :: Live, marks :: Maybe Marks }
 
 type Person = { id :: String, card :: Card, waves :: Int, since :: Number }
 
@@ -90,12 +116,13 @@ type Room =
   , others :: Array Person
   , clock :: Clock
   , sheet :: Maybe Sheet
+  , round :: Maybe Round
   , talk :: Array Line
   }
 
 type Told = { stamp :: Stamp, phase :: String, pace :: Pace, left :: Int, running :: Boolean, done :: Int }
 
-type State = { card :: Card, here :: Number, clock :: Told, sheet :: Maybe Sheet }
+type State = { card :: Card, here :: Number, clock :: Told, sheet :: Maybe Sheet, round :: Maybe ToldRound }
 
 data Message = Present State | Said String | Waved | Full
 
@@ -104,10 +131,11 @@ fresh { self, name, tone, since } =
   { self
   , since
   , waves: 0
-  , me: { name: tidy 24 name, tone, doing: "", pick: Nothing, live: silent }
+  , me: { name: tidy 24 name, tone, doing: "", pick: Nothing, live: silent, marks: Nothing }
   , others: []
   , clock: { stamp: { count: 0, by: "" }, phase: Focusing, pace: { focus: 25, rest: 5 }, left: 25 * 60, until: Nothing, done: 0 }
   , sheet: Nothing
+  , round: Nothing
   , talk: []
   }
 
@@ -157,12 +185,13 @@ snapshot moment room = Present
       , done: room.clock.done
       }
   , sheet: room.sheet
+  , round: room.round <#> \{ stamp, id, topic, items, until, shown } -> { stamp, id, topic, items, left: secondsTo moment until, shown }
   }
 
 meet :: String -> Room -> Room
 meet id room
   | Array.any (\person -> person.id == id) room.others = room
-  | otherwise = room { others = Array.snoc room.others { id, card: { name: "", tone: "blue", doing: "", pick: Nothing, live: silent }, waves: 0, since: 0.0 } }
+  | otherwise = room { others = Array.snoc room.others { id, card: { name: "", tone: "blue", doing: "", pick: Nothing, live: silent, marks: Nothing }, waves: 0, since: 0.0 } }
 
 part :: String -> Room -> Room
 part id room = room { others = Array.filter (\person -> person.id /= id) room.others }
@@ -172,9 +201,10 @@ adopt moment id state room = room
   { others = map (\person -> if person.id == id then person { card = card, since = moment - state.here } else person) room.others
   , clock = fromMaybe room.clock (clockFrom moment state.clock >>= newer room.clock)
   , sheet = (state.sheet >>= \sheet -> maybe (Just sheet) (\mine -> newer mine sheet) room.sheet) <|> room.sheet
+  , round = (state.round >>= roundFrom moment >>= \round -> maybe (Just round) (\mine -> newer mine round) room.round) <|> room.round
   }
   where
-  card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick, live: state.card.live }
+  card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick, live: state.card.live, marks: state.card.marks <#> \marks -> marks { letters = map (String.take 1) (Array.take 20 marks.letters) } }
 
 newer :: forall r. { stamp :: Stamp | r } -> { stamp :: Stamp | r } -> Maybe { stamp :: Stamp | r }
 newer mine theirs
@@ -196,8 +226,16 @@ lengthOf phase pace = 60 * case phase of
   Focusing -> pace.focus
   Resting -> pace.rest
 
+roundFrom :: Number -> ToldRound -> Maybe Round
+roundFrom moment { stamp, id, topic, items, left, shown }
+  | Array.null items || Array.length items > 20 = Nothing
+  | otherwise = Just { stamp, id: String.take 60 id, topic: tidy 80 topic, items, until: moment + toNumber (clamp 0 7200 left) * 1000.0, shown }
+
+secondsTo :: Number -> Number -> Int
+secondsTo moment until = max 0 (ceil ((until - moment) / 1000.0))
+
 leftAt :: Number -> Clock -> Int
-leftAt moment clock = maybe clock.left (\until -> max 0 (ceil ((until - moment) / 1000.0))) clock.until
+leftAt moment clock = maybe clock.left (secondsTo moment) clock.until
 
 next :: String -> Stamp -> Stamp
 next by stamp = { count: stamp.count + 1, by }
@@ -261,6 +299,58 @@ explainer room
       where
       everyone = Array.sortWith _.id (Array.cons { id: room.self, card: room.me } (map (\person -> { id: person.id, card: person.card }) (present room)))
 
+table :: Room -> Table
+table { sheet, round } = case sheet, round of
+  Nothing, Nothing -> Bare
+  Just single, Nothing -> Single single
+  Nothing, Just many -> Many many
+  Just single, Just many -> if single.stamp.count > many.stamp.count then Single single else Many many
+
+nextTable :: Room -> Stamp
+nextTable room = { count: 1 + max (countIn room.sheet) (countIn room.round), by: room.self }
+  where
+  countIn :: forall r. Maybe { stamp :: Stamp | r } -> Int
+  countIn = maybe 0 _.stamp.count
+
+marksIn :: Round -> Card -> Maybe Marks
+marksIn round card = Array.find (\marks -> marks.round == round.id) (Array.fromFoldable card.marks)
+
+lettersIn :: Round -> Card -> Array String
+lettersIn round card = Array.mapWithIndex (\index _ -> fromMaybe "" (marksIn round card >>= \marks -> Array.index marks.letters index)) round.items
+
+isDone :: Round -> Card -> Boolean
+isDone round = maybe false _.done <<< marksIn round
+
+begin :: Number -> { topic :: String, items :: Array Item, minutes :: Int } -> Room -> Room
+begin moment { topic, items, minutes } room = room
+  { round = Just { stamp, id, topic: tidy 80 topic, items, until: moment + toNumber minutes * 60000.0, shown: false }
+  , me = room.me { marks = Just { round: id, letters: map (const "") items, done: false } }
+  }
+  where
+  stamp = nextTable room
+  id = show stamp.count <> "-" <> room.self
+
+mark :: Int -> String -> Room -> Room
+mark index letter = onRound \round room ->
+  if round.shown || isDone round room.me then room
+  else room { me = room.me { marks = Just { round: round.id, letters: fromMaybe [] (Array.updateAt index letter (lettersIn round room.me)), done: false } } }
+
+handIn :: Room -> Room
+handIn = onRound \round room -> room { me = room.me { marks = Just { round: round.id, letters: lettersIn round room.me, done: true } } }
+
+finish :: String -> Room -> Room
+finish by = onRound \round room -> if round.shown then room else room { round = Just round { stamp = next by round.stamp, shown = true } }
+
+expire :: Number -> Room -> Maybe Room
+expire moment room = case table room of
+  Many round | not round.shown && round.until <= moment -> Just (finish "" room)
+  _ -> Nothing
+
+onRound :: (Round -> Room -> Room) -> Room -> Room
+onRound change room = case table room of
+  Many round -> change round room
+  _ -> room
+
 presenter :: Room -> Maybe { id :: String, card :: Card }
 presenter room
   | room.me.live.screen = Just { id: room.self, card: room.me }
@@ -273,8 +363,9 @@ recorders :: Room -> Array Card
 recorders room = Array.filter _.live.recording (map _.card (present room))
 
 settle :: Room -> Room
-settle room = case room.sheet of
-  Just sheet | not sheet.shown && hasEveryone sheet -> room { sheet = Just sheet { stamp = next "" sheet.stamp, shown = true } }
+settle room = case table room of
+  Many round | not round.shown && Array.all (isDone round) (Array.cons room.me (map _.card (present room))) -> finish "" room
+  Single sheet | not sheet.shown && hasEveryone sheet -> room { sheet = Just sheet { stamp = next "" sheet.stamp, shown = true } }
   _ -> room
   where
   hasEveryone sheet = Array.all (isJust <<< pickOf sheet) (Array.cons room.me (map _.card (present room)))

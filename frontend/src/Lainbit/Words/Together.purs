@@ -75,6 +75,7 @@ type Words =
   , showingMine :: String
   , question :: String
   , answer :: String
+  , results :: String
   , resizeTalk :: String
   , close :: String
   , screenOf :: String -> String
@@ -155,6 +156,7 @@ pt =
   , showingMine: "Sua tela está aparecendo para a turma"
   , question: "Questão"
   , answer: "Responder"
+  , results: "Resultado"
   , resizeTalk: "Arraste para mudar a largura do chat"
   , close: "Fechar"
   , screenOf: \name -> name <> " está mostrando a tela"
@@ -232,6 +234,7 @@ en =
   , showingMine: "Your screen is showing to the group"
   , question: "Question"
   , answer: "Answer"
+  , results: "Results"
   , resizeTalk: "Drag to change the chat width"
   , close: "Close"
   , screenOf: \name -> name <> " is sharing the screen"
