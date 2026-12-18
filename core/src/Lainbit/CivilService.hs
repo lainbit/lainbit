@@ -1,11 +1,11 @@
-module Lainbit.Concursos
-  ( concursos
+module Lainbit.CivilService
+  ( civilService
   ) where
 
 import Lainbit.Roadmap (Resource (..), Topic (..), Track (..))
 
-concursos :: [Topic]
-concursos =
+civilService :: [Topic]
+civilService =
   concat [core, courts, police, revenue, banking, socialSecurity]
 
 core :: [Topic]

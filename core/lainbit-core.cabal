@@ -20,8 +20,8 @@ library
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Books
                       Lainbit.Calendar
+                      Lainbit.CivilService
                       Lainbit.Completion
-                      Lainbit.Concursos
                       Lainbit.Curriculum
                       Lainbit.Document
                       Lainbit.Editor
