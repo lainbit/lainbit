@@ -21,7 +21,7 @@ property source
   where
     (key, rest) = T.breakOn ":: " source
     value = T.strip (T.drop 3 rest)
-    known = ["icone", "cor", "capa", "fixada", "dentro", "ordem"]
+    known = ["icone", "cor", "capa", "fixada", "dentro", "ordem", "cover"]
 
 fromText :: Text -> Maybe Properties
 fromText source = Map.fromList <$> traverse property (T.splitOn "\n" source)
