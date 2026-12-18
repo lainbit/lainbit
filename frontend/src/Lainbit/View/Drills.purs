@@ -61,7 +61,8 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
     topicOf slug = Array.find (\t -> t.slug == slug) catalog
     titleOf slug = maybe slug _.title (topicOf slug)
 
-    examIds = Array.nub (map _.exam (Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves))
+    covering = Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves
+    examIds = Array.nub (map _.exam covering)
     loaded = fromMaybe [] questions
 
     fits q = (topic == "" || Array.elem topic q.topics)
@@ -224,7 +225,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       | maybe false _.carded (Object.lookup q.id answers) = R.span { className: "muted", children: [ R.text "Já virou cartão" ] }
       | otherwise = R.button { type: "button", className: "quiet", disabled: saving, onClick: handler_ (toCard q), children: [ R.text "Virar cartão" ] }
 
-    bancas = Array.nub (Array.mapMaybe Bank.bancaOf examIds)
+    bancas = Array.nub (Array.mapMaybe (\shelf -> Bank.bancaOf shelf.exam shelf.year) covering)
 
     credit =
       if Array.null bancas then empty

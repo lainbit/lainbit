@@ -161,7 +161,7 @@ cardOf :: Question -> Array Block
 cardOf question =
   [ { indent: 0, text: joinWith "\n\n" ([ originOf question ] <> context <> figureNote <> [ question.statement ] <> after) <> " #card" } ]
     <> Array.mapWithIndex option question.options
-    <> [ { indent: 1, text: "Gabarito oficial " <> keyOwner question.exam <> ": " <> answerLabel question } ]
+    <> [ { indent: 1, text: "Gabarito oficial " <> keyOwner question.exam question.year <> ": " <> answerLabel question } ]
   where
   textsOf pieces = Array.mapMaybe _.text (Array.filter (\piece -> piece.kind /= Just "source") pieces)
   texts = textsOf (fromMaybe [] question.support)
@@ -219,24 +219,39 @@ examName = case _ of
   "trt8analista" -> "TRT-8 (Analista)"
   "tcerj" -> "TCE-RJ"
   "banrisul" -> "Banrisul"
+  "banese" -> "Banese"
+  "trt13" -> "TRT-13"
+  "trt16" -> "TRT-16"
+  "csjt" -> "CSJT (Juiz do Trabalho)"
+  "cnu" -> "CNU"
+  "cnubloco4" -> "CNU (Bloco 4)"
+  "cnubloco8" -> "CNU (Bloco 8, tarde)"
+  "cnubloco8lp" -> "CNU (Bloco 8, manhã)"
+  "dpdf" -> "DPDF"
+  "pcma" -> "PC-MA"
+  "pcpe" -> "PC-PE"
+  "sefazce" -> "Sefaz-CE"
+  "tjrj" -> "TJ-RJ"
+  "tjpr" -> "TJ-PR"
   other -> String.toUpper other
 
 sourceName :: Question -> String
 sourceName question = examName question.exam <> maybe "" (\edition -> " " <> String.toUpper edition) question.edition
 
-keyOwner :: String -> String
-keyOwner = case _ of
+keyOwner :: String -> Int -> String
+keyOwner exam year = case exam of
   "enem" -> "do Inep"
   "fuvest" -> "da Fuvest"
   "unicamp" -> "da Comvest"
   "unesp" -> "da Vunesp"
-  other -> case bancaOf other of
+  other -> case bancaOf other year of
     Just "Cebraspe" -> "do Cebraspe"
     Just banca -> "da " <> banca
     Nothing -> "da " <> examName other
 
-bancaOf :: String -> Maybe String
-bancaOf = case _ of
+bancaOf :: String -> Int -> Maybe String
+bancaOf exam year = case exam of
+  "bnb" | year >= 2024 -> Just "Cesgranrio"
   "pf" -> Just "Cebraspe"
   "prf" -> Just "Cebraspe"
   "inss" -> Just "Cebraspe"
@@ -247,6 +262,14 @@ bancaOf = case _ of
   "receita" -> Just "FGV"
   "basa" -> Just "Cesgranrio"
   "banrisul" -> Just "Cesgranrio"
+  "banese" -> Just "Cesgranrio"
+  "cnu" -> Just "Cesgranrio"
+  "cnubloco4" -> Just "Cesgranrio"
+  "cnubloco8" -> Just "Cesgranrio"
+  "cnubloco8lp" -> Just "Cesgranrio"
+  "trt13" -> Just "FGV"
+  "trt16" -> Just "FGV"
+  "csjt" -> Just "FGV"
   "sefazes" -> Just "FGV"
   "pcam" -> Just "FGV"
   "tjdft" -> Just "FGV"
@@ -255,7 +278,7 @@ bancaOf = case _ of
     | String.take 3 other == "trt" -> Just "FCC"
     | otherwise -> Nothing
   where
-  cebraspe = [ "pfdelegado", "inssanalista", "anm", "bnb", "pcal", "pcro", "pcse", "stj", "tjam", "tjpa", "sefazal", "sefazdf", "sefazrs", "sefazse", "sefazse2", "pcdf", "pcpb", "depen", "stm", "trf1", "tjce", "trt7", "trt10", "trt8analista", "tcu", "tcerj" ]
+  cebraspe = [ "pfdelegado", "inssanalista", "anm", "bnb", "pcal", "pcro", "pcse", "stj", "tjam", "tjpa", "sefazal", "sefazdf", "sefazrs", "sefazse", "sefazse2", "pcdf", "pcpb", "depen", "stm", "trf1", "tjce", "trt7", "trt10", "trt8analista", "tcu", "tcerj", "dpu", "dpdf", "mpu", "pcma", "pcpe", "sefazce", "tjrj", "tjpr", "cnj" ]
 
 isJudgement :: Question -> Boolean
 isJudgement question = question.options == [ "Certo", "Errado" ]
