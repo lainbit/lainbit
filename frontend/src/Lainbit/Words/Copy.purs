@@ -61,8 +61,7 @@ type Words =
       , asking :: String
       , resume :: String
       , stop :: String
-      , sideDetail :: String
-      , sideAsk :: String -> String
+      , sidePaused :: String -> String
       , sideChoose :: String
       }
   }
@@ -151,8 +150,7 @@ pt =
       , asking: "O navegador pediu para confirmar."
       , resume: "Continuar salvando"
       , stop: "Parar de salvar"
-      , sideDetail: "Cada mudança vai para a pasta sozinha."
-      , sideAsk: \name -> "Continuar salvando em " <> name
+      , sidePaused: \name -> "Parou de salvar em " <> name
       , sideChoose: "Salvar numa pasta"
       }
   }
@@ -237,8 +235,7 @@ en =
       , asking: "The browser asked you to confirm."
       , resume: "Keep saving"
       , stop: "Stop saving"
-      , sideDetail: "Every change goes to the folder by itself."
-      , sideAsk: \name -> "Keep saving to " <> name
+      , sidePaused: \name -> "Stopped saving to " <> name
       , sideChoose: "Save to a folder"
       }
   }

@@ -183,13 +183,18 @@ folderNote { link, at, choose, resume } = case link of
             [ keyed (fromMaybe "" at) (R.span { className: "saving-mark", children: [ Icon.check ] })
             , R.text (words.folder.savingIn (name folder))
             ]
-        , R.p_ [ R.text words.folder.sideDetail ]
         ]
     }
-  Asking folder -> Just $ R.button
-    { type: "button"
-    , className: "local-only is-asking"
-    , onClick: handler_ resume
-    , children: [ R.strong_ [ R.text (words.folder.sideAsk (name folder)) ] ]
+  Asking folder -> Just $ R.div
+    { className: "local-only"
+    , children:
+        [ R.button
+            { type: "button"
+            , className: "local-only-folder"
+            , title: words.folder.sidePaused (name folder)
+            , onClick: handler_ resume
+            , children: [ Icon.folder, R.text words.folder.resume ]
+            }
+        ]
     }
   _ -> Nothing
