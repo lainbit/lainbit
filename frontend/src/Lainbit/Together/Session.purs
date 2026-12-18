@@ -1,6 +1,7 @@
 module Lainbit.Together.Session
   ( begin
   , enter
+  , entitle
   , finish
   , handIn
   , leave
@@ -39,6 +40,7 @@ import Lainbit.Together.Cipher (randomCode)
 import Lainbit.Together.Mesh as Mesh
 import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase, Table(..))
 import Lainbit.Together.Room as Room
+import Lainbit.Together.Rooms as Rooms
 import Lainbit.Together.Stage as Stage
 import Lainbit.Together.Store (change, live, now, refused, revise, share, tell, withLive)
 import Web.HTML (window)
@@ -53,9 +55,10 @@ enter code { name, tone } = do
     remember (Just code)
     self <- randomCode 20
     since <- now
+    saved <- Rooms.revisit code
     pulse <- setInterval 1000 tick
     unhook <- onWindow "pagehide" (const leave)
-    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, isBlocked: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
+    Ref.write (Just { session: { code, room: (Room.fresh { self, name, tone, since }) { title = saved >>= _.title }, inReach: false, isBlocked: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
     tell
     pure self
   mesh <- Mesh.join { code, self } (handlers self)
@@ -99,6 +102,7 @@ receive peer = case _ of
           (for_ (Array.find (\person -> person.id == peer) (Room.present session.room)) (note Arrived))
         for_ (Room.recolour session.room) (share <<< const)
         regainMarks
+        keepRoom
   Said text -> withLive \{ session } ->
     for_ (Array.find (\person -> person.id == peer) (Room.present session.room)) \person ->
       when (text /= "") do
@@ -148,6 +152,12 @@ tick = withLive \{ session } -> do
 
 setDoing :: String -> Effect Unit
 setDoing doing = share \room -> room { me = room.me { doing = Room.tidy 80 doing } }
+
+entitle :: String -> Effect Unit
+entitle text = share (Room.entitle text) *> keepRoom
+
+keepRoom :: Effect Unit
+keepRoom = withLive \{ session: { code, room } } -> Rooms.keep code room
 
 toggle :: Effect Unit
 toggle = now >>= share <<< Room.toggle

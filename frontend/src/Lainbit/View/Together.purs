@@ -26,7 +26,7 @@ import Lainbit.View.Together.Grove (mkGrove)
 import Lainbit.View.Together.Lobby (mkLobby)
 import Lainbit.View.Together.Modal (mkModal)
 import Lainbit.View.Together.Question (mkQuestion)
-import Lainbit.View.Together.Scene (Mode(..), mkDoing, modeOf, scene, sceneId)
+import Lainbit.View.Together.Scene (Mode(..), mkField, modeOf, scene, sceneId)
 import Lainbit.View.Together.Screen (mkScreen)
 import Lainbit.Words.Together (words)
 import React.Basic (empty, keyed)
@@ -61,7 +61,7 @@ mkTogether = do
   modal <- mkModal
   lobby <- mkLobby
   dock <- mkDock
-  doing <- mkDoing
+  field <- mkField
   screen <- mkScreen
   grove <- mkGrove
   film <- mkFilm
@@ -118,6 +118,7 @@ mkTogether = do
       inside { moment, isAway } session =
         let
           { room } = session
+          title = maybe "" _.text room.title
           canAsk = isBrazilian && (isJust room.sheet || isJust room.round || not (Array.null topics))
           call = if canAsk then pending else Nothing
           pending = case Room.table room of
@@ -141,7 +142,8 @@ mkTogether = do
                     , grove
                     , film
                     , question: if canAsk then Just { call, open: ask } else Nothing
-                    , doing: keyed room.me.doing (doing { saved: room.me.doing })
+                    , doing: keyed room.me.doing (field { kind: "together-doing", saved: room.me.doing, label: words.doing, hint: words.doingHint, limit: 80, keep: Session.setDoing })
+                    , title: keyed title (field { kind: "together-title", saved: title, label: words.roomName, hint: words.roomHint, limit: 40, keep: Session.entitle })
                     , shown: case Room.presenter room of
                         Just { id, card } -> (\stream -> screen { name: card.name, tone: card.tone, isMine: id == room.self, stream }) <$> Map.lookup id session.pictures
                         Nothing -> Nothing

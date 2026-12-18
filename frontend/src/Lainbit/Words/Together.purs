@@ -3,6 +3,7 @@ module Lainbit.Words.Together (Words, words) where
 import Prelude
 
 import Data.Array as Array
+import Data.Maybe (Maybe(..))
 import Data.String (joinWith)
 import Lainbit.Language (pick)
 
@@ -17,6 +18,11 @@ type Words =
   , namePlaceholder :: String
   , create :: String
   , join :: String
+  , rooms :: String
+  , withFriends :: Array String -> String
+  , forget :: String -> String
+  , roomName :: String
+  , roomHint :: String
   , full :: String
   , unsupported :: String
   , failed :: String
@@ -98,6 +104,11 @@ pt =
   , namePlaceholder: "Seu nome"
   , create: "Abrir sala"
   , join: "Sentar com a turma"
+  , rooms: "Suas salas"
+  , withFriends: \names -> "Com " <> listed " e " names
+  , forget: \room -> "Tirar " <> room <> " da lista"
+  , roomName: "Nome da sala"
+  , roomHint: "Dê um nome à sala"
   , full: "Essa sala já está cheia. Cabem 6 pessoas."
   , unsupported: "Este navegador não faz conexão direta, então a sala não funciona aqui."
   , failed: "Não deu para abrir a sala. Tente de novo."
@@ -176,6 +187,11 @@ en =
   , namePlaceholder: "Your name"
   , create: "Open room"
   , join: "Take a seat"
+  , rooms: "Your rooms"
+  , withFriends: \names -> "With " <> listed " and " names
+  , forget: \room -> "Remove " <> room <> " from the list"
+  , roomName: "Room name"
+  , roomHint: "Name this room"
   , full: "This room is full. It fits 6 people."
   , unsupported: "This browser can't connect directly to others, so rooms don't work here."
   , failed: "Couldn't open the room. Try again."
@@ -241,6 +257,11 @@ en =
   , enlarge: "Full screen"
   , recordedBy: \names -> joinWith " and " names <> if Array.length names == 1 then " is recording the room" else " are recording the room"
   }
+
+listed :: String -> Array String -> String
+listed and names = case Array.unsnoc names of
+  Just { init, last } | not (Array.null init) -> joinWith ", " init <> and <> last
+  _ -> joinWith "" names
 
 subject :: String -> String
 subject doing = if doing == "" then "o que estudou" else "“" <> doing <> "”"

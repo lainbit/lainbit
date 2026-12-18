@@ -1,4 +1,4 @@
-module Lainbit.View.Together.Scene (Mode(..), Scene, mkDoing, modeOf, scene, sceneId) where
+module Lainbit.View.Together.Scene (Mode(..), Scene, mkField, modeOf, scene, sceneId) where
 
 import Prelude
 
@@ -60,15 +60,17 @@ type Scene =
   , film :: Film -> JSX
   , question :: Maybe { call :: Maybe String, open :: Effect Unit }
   , doing :: JSX
+  , title :: JSX
   , shown :: Maybe JSX
   }
 
 scene :: Scene -> JSX
-scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, shown } = R.header
+scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, title, shown } = R.header
   { id: sceneId
   , className: "together-scene" <> if mode == Island then "" else " is-focused"
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
+      , if mode == Island then title else empty
       , recordingNote room
     ] <> (if mode == Island then island else focused) <>
       [ if isBlocked then R.p { className: "together-hint", role: "status", children: [ R.text words.blocked ] } else empty
@@ -275,22 +277,24 @@ recordingNote room = case Room.recorders room of
   [] -> empty
   cards -> R.p { className: "together-recording", role: "status", children: [ R.text (words.recordedBy (map _.name cards)) ] }
 
-mkDoing :: Component { saved :: String }
-mkDoing = component "TogetherDoing" \{ saved } -> React.do
+type Field = { kind :: String, saved :: String, label :: String, hint :: String, limit :: Int, keep :: String -> Effect Unit }
+
+mkField :: Component Field
+mkField = component "TogetherField" \{ kind, saved, label, hint: placeholder, limit, keep } -> React.do
   draft /\ setDraft <- useState' saved
-  let keep = when (trim draft /= saved) (Session.setDoing draft)
+  let save = when (trim draft /= saved) (keep draft)
   pure $ R.form
-    { className: "together-doing"
-    , onSubmit: preventing keep
+    { className: kind
+    , onSubmit: preventing save
     , children:
         [ R.input
             { type: "text"
             , value: draft
-            , maxLength: 80
-            , placeholder: words.doingHint
-            , _aria: Object.singleton "label" words.doing
+            , maxLength: limit
+            , placeholder
+            , _aria: Object.singleton "label" label
             , onChange: onEdit \{ value } -> setDraft value
-            , onBlur: handler_ keep
+            , onBlur: handler_ save
             }
         ]
     }

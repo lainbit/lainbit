@@ -43,6 +43,8 @@ module Lainbit.Together.Room
   , Round
   , ToldRound
   , Table(..)
+  , Title
+  , entitle
   , begin
   , expire
   , finish
@@ -74,6 +76,8 @@ import Data.String as String
 import Data.Tuple (Tuple(..))
 
 type Stamp = { count :: Int, by :: String }
+
+type Title = { stamp :: Stamp, text :: String }
 
 type Pick = { question :: String, letter :: String }
 
@@ -118,12 +122,13 @@ type Room =
   , clock :: Clock
   , sheet :: Maybe Sheet
   , round :: Maybe Round
+  , title :: Maybe Title
   , talk :: Array Line
   }
 
 type Told = { stamp :: Stamp, phase :: String, pace :: Pace, left :: Int, running :: Boolean, done :: Int }
 
-type State = { card :: Card, here :: Number, clock :: Told, sheet :: Maybe Sheet, round :: Maybe ToldRound }
+type State = { card :: Card, here :: Number, clock :: Told, sheet :: Maybe Sheet, round :: Maybe ToldRound, title :: Maybe Title }
 
 data Message = Present State | Said String | Waved | Full
 
@@ -137,6 +142,7 @@ fresh { self, name, tone, since } =
   , clock: { stamp: { count: 0, by: "" }, phase: Focusing, pace: { focus: 25, rest: 5 }, left: 25 * 60, until: Nothing, done: 0 }
   , sheet: Nothing
   , round: Nothing
+  , title: Nothing
   , talk: []
   }
 
@@ -187,6 +193,7 @@ snapshot moment room = Present
       }
   , sheet: room.sheet
   , round: room.round <#> \{ stamp, id, topic, items, until, shown } -> { stamp, id, topic, items, left: secondsTo moment until, shown }
+  , title: room.title
   }
 
 meet :: String -> Room -> Room
@@ -203,6 +210,7 @@ adopt moment id state room = room
   , clock = fromMaybe room.clock (clockFrom moment state.clock >>= newer room.clock)
   , sheet = (state.sheet >>= \sheet -> maybe (Just sheet) (\mine -> newer mine sheet) room.sheet) <|> room.sheet
   , round = (state.round >>= roundFrom moment >>= \round -> maybe (Just round) (\mine -> newer mine round) room.round) <|> room.round
+  , title = (state.title <#> (\title -> title { text = tidy 40 title.text }) >>= \title -> maybe (Just title) (\mine -> newer mine title) room.title) <|> room.title
   }
   where
   card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick, live: state.card.live, marks: state.card.marks <#> \marks -> marks { letters = map (String.take 1) (Array.take 20 marks.letters) } }
@@ -240,6 +248,9 @@ leftAt moment clock = maybe clock.left (secondsTo moment) clock.until
 
 next :: String -> Stamp -> Stamp
 next by stamp = { count: stamp.count + 1, by }
+
+entitle :: String -> Room -> Room
+entitle text room = room { title = Just { stamp: next room.self (maybe { count: 0, by: "" } _.stamp room.title), text: tidy 40 text } }
 
 toggle :: Number -> Room -> Room
 toggle moment room = room

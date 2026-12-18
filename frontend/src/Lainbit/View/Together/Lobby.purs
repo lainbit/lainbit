@@ -2,6 +2,7 @@ module Lainbit.View.Together.Lobby (mkLobby) where
 
 import Prelude
 
+import Data.Array as Array
 import Data.Maybe (Maybe(..), maybe)
 import Data.String (trim)
 import Foreign.Object as Object
@@ -12,8 +13,11 @@ import Lainbit.Route (Route(..), navigate)
 import Lainbit.Together.Cipher (randomCode)
 import Lainbit.Together.Relay as Relay
 import Lainbit.Together.Room as Room
+import Lainbit.Together.Rooms (Saved)
+import Lainbit.Together.Rooms as Rooms
 import Lainbit.Together.Session as Session
 import Lainbit.Together.Wire (isSupported)
+import Lainbit.View.Icon as Icon
 import Lainbit.View.Together.Grove (mkGrove, seat)
 import Lainbit.View.Together.Head (headOf)
 import Lainbit.Words.Together (words)
@@ -30,6 +34,7 @@ mkLobby = do
     name /\ setName <- useState' ""
     tone /\ setTone <- useState' "green"
     failed /\ setFailed <- useState' false
+    rooms /\ setRooms <- useState' ([] :: Array Saved)
 
     let
       isNew = code == ""
@@ -43,7 +48,14 @@ mkLobby = do
         when isNew (navigate (Together room))
         enter room { name: trim name, tone }
 
+      visit room = do
+        navigate (Together room)
+        when (trim name /= "") (enter room { name: trim name, tone })
+
+      drop room = Rooms.forget room *> Rooms.load >>= setRooms
+
     useEffect code do
+      Rooms.load >>= setRooms
       Relay.warm
       saved <- Session.loadSelf
       setName saved.name
@@ -53,6 +65,8 @@ mkLobby = do
       pure (pure unit)
 
     let
+      hasRooms = isSupported && isNew && not (Array.null rooms)
+
       warning
         | not isSupported = Just words.unsupported
         | full = Just words.full
@@ -71,6 +85,29 @@ mkLobby = do
         , children: [ headOf one ]
         }
 
+      saved room =
+        let
+          friends = room.friends
+          together = words.withFriends (map _.name friends)
+          given = maybe "" _.text room.title
+          label = if given == "" then together else given
+        in
+          R.li
+            { key: room.code
+            , children:
+                [ R.button
+                    { type: "button"
+                    , className: "together-visit"
+                    , onClick: handler_ (visit room.code)
+                    , children:
+                        [ R.span { className: "together-heads", children: map (\friend -> headOf friend.tone) (Array.take 3 friends) }
+                        , R.span_ [ R.strong_ [ R.text label ], if given == "" || Array.null friends then empty else R.small_ [ R.text together ] ]
+                        ]
+                    }
+                , R.button { type: "button", className: "together-forget", title: words.forget label, _aria: Object.singleton "label" (words.forget label), onClick: handler_ (drop room.code), children: [ Icon.close ] }
+                ]
+            }
+
       preview = R.li
         { className: "together-friend " <> seat 0
         , children:
@@ -83,7 +120,7 @@ mkLobby = do
       { className: "together"
       , children:
           [ R.header
-              { className: "together-scene is-lobby"
+              { className: "together-scene is-lobby" <> if hasRooms then " has-rooms" else ""
               , children:
                   [ R.div
                       { className: "together-stage"
@@ -115,6 +152,11 @@ mkLobby = do
                                   ]
                               }
                           ]
+                      }
+                  , if not hasRooms then empty
+                    else R.section
+                      { className: "together-rooms"
+                      , children: [ R.h2_ [ R.text words.rooms ], R.ul_ (map saved rooms) ]
                       }
                   ]
               }
