@@ -85,14 +85,14 @@ portuguese facts =
   { tag: "pt-BR"
   , address: "/"
   , title: "lainbit, estudo grátis para ENEM, vestibulares e concursos"
-  , description: "Estude grátis para o ENEM, vestibulares e concursos com " <> over facts.questions <> " questões de provas reais, aulas, cronograma, simulados e revisão. Sem cadastro."
+  , description: "Resolva grátis " <> over facts.questions <> " questões de vestibulares e concursos públicos, com gabarito oficial, aulas, cronograma para o ENEM, simulados e revisão."
   , social: { image: "/social/pt.jpg", alt: "lainbit, seu plano de estudos para o ENEM, de graça", locale: "pt_BR" }
   , other: { name: "English", address: "/en", tag: "en" }
   , open: "Abrir o app"
   , hero:
       { title: "Estude para o ENEM e concursos, de graça"
       , mark: "de graça"
-      , lead: "Treine com " <> over facts.questions <> " questões de provas reais, sem cadastro e com código aberto. Para o vestibular, o lainbit monta seu cronograma. Para concursos, reúne " <> grouped "pt-BR" facts.careerLessons <> " aulas gratuitas."
+      , lead: "Resolva " <> over facts.questions <> " questões de vestibulares e concursos públicos, com gabarito oficial. O que você errar vira revisão com um toque. Sem cadastro, sem anúncio e com código aberto."
       , start: "Começar a estudar"
       , source: "Ver o código-fonte"
       , logos: true
