@@ -524,7 +524,7 @@ mkApp loaders = do
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
         Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
         Careers track -> career { track, plan, teachers, prefer, questionsFor: \slug -> Bank.countFor slug shelves }
-        Drills slug -> drills { topic: slug, catalog: plan.topics, today: Days.toIso examDay, onError, onSaved: refreshPages, touch }
+        Drills slug -> drills { topic: slug, found: shelves, catalog: plan.topics, today: Days.toIso examDay, onError, onSaved: refreshPages, touch }
         Path -> path { plan, visits, today, pace: Settings.pace settings, setPace: \hours -> changeSettings (Settings.withPace hours settings) }
         Projects -> projects plan
         Room lesson -> lessonRoom lesson
@@ -747,6 +747,7 @@ breadcrumbs pages plan course = case _ of
 needsShelves :: Route -> Boolean
 needsShelves = case _ of
   Careers _ -> true
+  Drills _ -> true
   other -> onTopic other
 
 onTopic :: Route -> Boolean

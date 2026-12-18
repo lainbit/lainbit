@@ -320,11 +320,6 @@
   margin-bottom: 28px;
   padding-right: calc(var(--spot) + 300px);
 
-  @media (min-width: 761px) {
-    min-height: 300px;
-    padding-bottom: 92px;
-  }
-
   @media (max-width: 760px) {
     min-height: 236px;
     padding: 22px 20px 142px;
@@ -686,7 +681,6 @@
 
   @media (min-width: 761px) {
     .exam & {
-      min-height: 350px;
       padding-right: calc(var(--spot) + 400px);
     }
   }

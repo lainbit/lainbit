@@ -38,6 +38,7 @@ import React.Basic.Hooks as React
 
 type Props =
   { topic :: String
+  , found :: Array Shelf
   , catalog :: Array Topic
   , today :: String
   , onError :: String -> Effect Unit
@@ -47,6 +48,9 @@ type Props =
 
 area :: String
 area = "careers"
+
+ofArea :: Array Shelf -> Array Shelf
+ofArea = Array.filter \shelf -> shelf.area == area
 
 filtersKey :: Key { banca :: String, since :: Int, exam :: Maybe String }
 filtersKey = Storage.key "lainbit.drills.filters"
@@ -58,8 +62,8 @@ questionsAhead :: Int
 questionsAhead = 10
 
 mkDrills :: Component Props
-mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved, touch } -> React.do
-  shelves /\ setShelves <- useState' ([] :: Array Shelf)
+mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today, onError, onSaved, touch } -> React.do
+  shelves /\ setShelves <- useState' (ofArea preloaded)
   questions /\ setQuestions <- useState' Nothing
   waiting /\ setWaiting <- useState' ([] :: Array Shelf)
   answers /\ setAnswers <- useState' (Object.empty :: Answers)
@@ -85,8 +89,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       setChosenBanca kept.banca
       setSince (if Array.elem kept.since [ thisYear - 1, thisYear - 4 ] then kept.since else 0)
       setWantedExam (fromMaybe "" kept.exam)
-    Api.run onError Bank.shelves \all -> do
-      setShelves (Array.filter (\shelf -> shelf.area == area) all)
+    when (Array.null preloaded) (Api.run onError Bank.shelves (setShelves <<< ofArea))
     pure (pure unit)
 
   stamped <- useMemo (Array.length shelves) \_ ->
