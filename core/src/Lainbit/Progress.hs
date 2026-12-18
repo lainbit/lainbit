@@ -2,6 +2,7 @@ module Lainbit.Progress
   ( Progress (..)
   , Mark (..)
   , TopicProgress (..)
+  , Extra (..)
   , emptyProgress
   , learnedTopics
   , topicsInProgress
@@ -9,6 +10,8 @@ module Lainbit.Progress
   , recordReview
   , undoReview
   , recordNote
+  , allowMore
+  , allowedOn
   , renameCards
   , xp
   , levelFor
@@ -40,17 +43,26 @@ data TopicProgress = TopicProgress
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
+data Extra = Extra
+  { day :: Day
+  , count :: Int
+  }
+  deriving stock (Show, Eq, Generic)
+  deriving anyclass (ToJSON, FromJSON)
+
 data Progress = Progress
   { topics :: Map Slug TopicProgress
   , cards :: Map Text CardState
   , activity :: Map Day Int
   , reviews :: Int
+  , extra :: Maybe Extra
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
 emptyProgress :: Progress
-emptyProgress = Progress {topics = Map.empty, cards = Map.empty, activity = Map.empty, reviews = 0}
+emptyProgress =
+  Progress {topics = Map.empty, cards = Map.empty, activity = Map.empty, reviews = 0, extra = Nothing}
 
 learnedTopics :: Progress -> Set Slug
 learnedTopics p = Map.keysSet (Map.filter ((== Just Done) . (.mark)) p.topics)
@@ -91,6 +103,11 @@ undoReview day card before p =
 recordNote :: Day -> Progress -> Progress
 recordNote today p = p {activity = Map.insertWith max today 1 p.activity}
 
+allowMore :: Day -> Int -> Progress -> Progress
+allowMore today amount p = p {extra = Just (Extra today (allowedOn today p + amount))}
+
+allowedOn :: Day -> Progress -> Int
+allowedOn today p = sum [extra.count | Just extra <- [p.extra], extra.day == today]
 
 renameCards :: Text -> Text -> Progress -> Progress
 renameCards old new p =

@@ -1,10 +1,12 @@
 module StudySpec (spec) where
 
+import Data.Aeson qualified as Aeson
 import Data.List (sort)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (mapMaybe)
 import Data.Set qualified as Set
 import Data.Text (Text)
+import Data.Text qualified as T
 import Data.Time.Calendar (Day, DayOfWeek (Monday), dayOfWeek, fromGregorian)
 import Lainbit.Calendar (Sky (..), lastDays, nameOf, shortWeekdayOf, skyAt, titleOf)
 import Lainbit.Notes (Card (..), Page (Page), PageInfo (..), isJournal)
@@ -136,6 +138,30 @@ spec = do
               emptyProgress
               (Study.dueOn today emptyProgress pages)
       map (.front) (Study.dueOn today reviewed pages) `shouldBe` []
+
+    it "offers fifteen new cards a day and ten more when asked" $ do
+      let deck =
+            [Page "P" (concat [[Block 0 (T.pack (show n) <> " #card"), Block 1 "x"] | n <- [1 .. 40 :: Int]])]
+          counts progress = let plan = Study.planFor today progress deck in (length plan.queue, plan.waiting)
+          answerAll progress =
+            foldr
+              (\card -> recordReview today card.cardId Good)
+              progress
+              (Study.planFor today progress deck).queue
+          studied = answerAll emptyProgress
+          further = Study.learnMore today studied
+      counts emptyProgress `shouldBe` (15, 25)
+      counts studied `shouldBe` (0, 25)
+      counts further `shouldBe` (10, 15)
+      counts (Study.learnMore today further) `shouldBe` (20, 5)
+      let tomorrow = Study.planFor (succ today) further deck
+      tomorrow.waiting `shouldBe` 10
+
+    it "reads progress saved before extra cards existed" $ do
+      let old = "{\"topics\":{},\"cards\":{},\"activity\":{},\"reviews\":0}"
+      Aeson.decode old `shouldBe` Just emptyProgress
+      let more = Study.learnMore today emptyProgress
+      Aeson.decode (Aeson.encode more) `shouldBe` Just more
 
     it "undoes a review as if it never happened" $ do
       let once = recordReview today "p::a" Good emptyProgress

@@ -14,6 +14,10 @@ module Lainbit.Study
   , restarted
   , changeTopic
   , dueOn
+  , Plan (..)
+  , planFor
+  , learnMore
+  , moreAtOnce
   , requeue
   , heatmapDays
   , heat
@@ -127,6 +131,26 @@ dueOn :: Day -> Progress -> [Page] -> [Card]
 dueOn today progress pages = returning <> new
   where
     (returning, new) = dueAndNew today progress pages
+
+data Plan = Plan
+  { queue :: [Card]
+  , waiting :: Int
+  }
+  deriving stock (Show, Eq)
+
+planFor :: Day -> Progress -> [Page] -> Plan
+planFor today progress pages = Plan {queue = returning <> offered, waiting = length held}
+  where
+    (returning, new) = dueAndNew today progress pages
+    (offered, held) = splitAt (newPerDay + Progress.allowedOn today progress - started) new
+    started = length (filter ((== Just today) . (.born)) (Map.elems progress.cards))
+
+learnMore :: Day -> Progress -> Progress
+learnMore today = Progress.allowMore today moreAtOnce
+
+newPerDay, moreAtOnce :: Int
+newPerDay = 15
+moreAtOnce = 10
 
 dueAndNew :: Day -> Progress -> [Page] -> ([Card], [Card])
 dueAndNew today progress pages =
