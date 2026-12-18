@@ -96,7 +96,6 @@ save settings = do
 withDefaults :: Settings -> Settings
 withDefaults settings = Object.union settings (Object.fromFoldable (map (\s -> Tuple s.key (value settings s)) (sections >>= _.settings)))
 
-
 sections :: Array Section
 sections =
   [ { id: "colors"
@@ -104,7 +103,8 @@ sections =
     , settings:
         [ { key: "theme"
           , label: words.theme
-          , preview: Theme, standard: "noite"
+          , preview: Theme
+          , standard: "noite"
           , choices:
               [ choice "noite" words.themes.noite
               , choice "preto" words.themes.preto
@@ -118,7 +118,8 @@ sections =
           }
         , { key: "accent"
           , label: words.accent
-          , preview: Color, standard: "amarelo"
+          , preview: Color
+          , standard: "amarelo"
           , choices:
               [ choice "amarelo" words.accents.amarelo
               , choice "azul" words.accents.azul

@@ -396,7 +396,16 @@ mkApp loaders = do
           refreshPages
           Route.navigate (Page copy)
 
-      workspace = { outliner, cover, pages, plan, newPageIn, create, live, onError, onSaved: refreshPages
+      workspace =
+        { outliner
+        , cover
+        , pages
+        , plan
+        , newPageIn
+        , create
+        , live
+        , onError
+        , onSaved: refreshPages
         , onRenamed
         , onRemoved
         }
@@ -579,7 +588,8 @@ mkApp loaders = do
               , onCustomize: toggleCustomize
               }
           , if welcoming then empty else R.div { className: "peek" }
-          , if welcoming then empty else sidebar
+          , if welcoming then empty
+            else sidebar
               { route
               , pages
               , topics: plan.topics
@@ -643,7 +653,6 @@ mkApp loaders = do
 dayOf :: String -> Int
 dayOf = fromMaybe 0 <<< Days.fromIso
 
-
 customizeButton :: String
 customizeButton = "open-customize"
 
@@ -677,17 +686,20 @@ topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, custom
               [ tab (route == Journal) Journal words.journal empty
               , tab inPages Library words.pages empty
               , tab (route == Review) Review words.review (due stats)
-              , if not (studies Enem) then empty else R.a
+              , if not (studies Enem) then empty
+                else R.a
                   { className: if shownCourse == Just Enem then "tab is-active" else "tab"
                   , href: Route.href (Exam Today)
                   , children: [ R.text "Prova" ]
                   }
-              , if not (studies Computing) then empty else R.a
+              , if not (studies Computing) then empty
+                else R.a
                   { className: if shownCourse == Just Computing then "tab is-active" else "tab"
                   , href: Route.href Path
                   , children: [ R.text words.computing ]
                   }
-              , if not (studies CivilService) then empty else R.a
+              , if not (studies CivilService) then empty
+                else R.a
                   { className: if shownCourse == Just CivilService then "tab is-active" else "tab"
                   , href: Route.href (Careers "")
                   , children: [ R.text "Concursos" ]

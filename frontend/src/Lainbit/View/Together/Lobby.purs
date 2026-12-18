@@ -131,7 +131,8 @@ mkLobby = do
                           ]
                       }
                   , maybe empty (\text -> R.p { className: "together-warning", role: "alert", children: [ R.text text ] }) warning
-                  , if not isSupported then empty else R.form
+                  , if not isSupported then empty
+                    else R.form
                       { className: "together-entry"
                       , onSubmit: preventing go
                       , children:

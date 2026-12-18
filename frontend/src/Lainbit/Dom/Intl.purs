@@ -1,6 +1,5 @@
 module Lainbit.Dom.Intl (number, decimal, fixed, list, longDay, longMonth, shortWeekday, fullDate, fullDay) where
 
-
 import Data.JSDate (JSDate)
 import Effect.Unsafe (unsafePerformEffect)
 import JS.Intl.DateTimeFormat as Dates

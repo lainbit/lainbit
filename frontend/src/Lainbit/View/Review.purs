@@ -524,14 +524,14 @@ subjectChoice :: Roadmap -> Session -> (String -> Effect Unit) -> JSX
 subjectChoice plan session choose =
   if Array.length pages < 2 && session.only == "" then empty
   else select
-      { id: "deck-choice"
-      , className: "deck-choice"
-      , label: words.what
-      , align: Start
-      , value: session.only
-      , options: [ choice "" words.everything (Array.length session.queue) ] <> map subjectOption tracks <> map pageOption pages
-      , onChange: \value -> choose value *> blur "deck-choice"
-      }
+    { id: "deck-choice"
+    , className: "deck-choice"
+    , label: words.what
+    , align: Start
+    , value: session.only
+    , options: [ choice "" words.everything (Array.length session.queue) ] <> map subjectOption tracks <> map pageOption pages
+    , onChange: \value -> choose value *> blur "deck-choice"
+    }
   where
   pages = Array.nub (map _.page session.queue)
   tracks = Array.filter (\track -> countOf (trackKey plan) track > 0) (map (\t -> "track:" <> t.track) plan.tracks)

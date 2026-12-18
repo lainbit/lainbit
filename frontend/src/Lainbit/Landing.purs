@@ -39,13 +39,13 @@ pages sources = do
   pure $
     (sheets <#> \{ file, text } -> { file, text })
       <>
-    [ { file: "index.html", text: render (portuguese known.facts) }
-    , { file: "en.html", text: render (english known.facts) }
-    , { file: "llms.txt", text: llms site known }
-    , { file: "llms-full.txt", text: llmsFull site known }
-    , { file: "robots.txt", text: robots }
-    , { file: "sitemap.xml", text: sitemap addresses }
-    ]
+        [ { file: "index.html", text: render (portuguese known.facts) }
+        , { file: "en.html", text: render (english known.facts) }
+        , { file: "llms.txt", text: llms site known }
+        , { file: "llms-full.txt", text: llmsFull site known }
+        , { file: "robots.txt", text: robots }
+        , { file: "sitemap.xml", text: sitemap addresses }
+        ]
 
 robots :: String
 robots = "User-agent: *\nDisallow: /app\nSitemap: " <> site <> "/sitemap.xml\n"
@@ -439,9 +439,9 @@ colophon words =
         , R.nav_ $
             (words.footer.links <#> \link -> R.a { href: link.address, children: [ R.text link.name ] })
               <>
-            [ R.a { href: source, children: [ R.text words.footer.source ] }
-            , R.a { href: "/llms.txt", children: [ R.text "llms.txt" ] }
-            , R.a { href: words.other.address, hrefLang: words.other.tag, children: [ R.text words.other.name ] }
-            ]
+                [ R.a { href: source, children: [ R.text words.footer.source ] }
+                , R.a { href: "/llms.txt", children: [ R.text "llms.txt" ] }
+                , R.a { href: words.other.address, hrefLang: words.other.tag, children: [ R.text words.other.name ] }
+                ]
         ]
     }

@@ -402,59 +402,62 @@ toneOf id = maybe "tone-blue" _.tone (Array.find (\area -> area.id == id) areas)
 climb :: Int -> Int -> Array Mock -> JSX
 climb goal total mocks
   | Array.length mocks < 2 = empty
-  | otherwise = R.figure
-      { className: "climb"
-      , _aria: Object.singleton "label" ("Acertos em cada simulado: " <> joinWith ", " (map (show <<< hitsOf) mocks))
-      , children:
-          [ SVG.svg
-              { viewBox: "0 0 100 100"
-              , preserveAspectRatio: "none"
-              , children:
-                  [ if goal == 0 then empty else SVG.line { className: "climb-goal", x1: "0", x2: "100", y1: show (yOf goalPercent), y2: show (yOf goalPercent) }
-                  , SVG.polyline { className: "climb-path", points: joinWith " " (Array.mapWithIndex (\index mock -> show (xOf index) <> "," <> show (yOf (toNumber (percentOf mock)))) mocks) }
-                  ]
-              }
-          , if goal == 0 then empty else R.span { className: "climb-label", style: R.css { top: percent (yOf goalPercent) }, children: [ R.text ("meta " <> show goal) ] }
-          ] <> Array.mapWithIndex point mocks
-      }
-  where
-  goalPercent = 100.0 * toNumber goal / toNumber (max 1 total)
-  values = map (toNumber <<< percentOf) mocks <> if goal == 0 then [] else [ goalPercent ]
-  low = fromMaybe 0.0 (minimum values)
-  high = max (low + 10.0) (fromMaybe 100.0 (maximum values))
-  yOf value = 88.0 - (value - low) / (high - low) * 68.0
-  last = Array.length mocks - 1
-  xOf index = 6.0 + 86.0 * toNumber index / toNumber last
-  percent value = show value <> "%"
+  | otherwise =
+      R.figure
+        { className: "climb"
+        , _aria: Object.singleton "label" ("Acertos em cada simulado: " <> joinWith ", " (map (show <<< hitsOf) mocks))
+        , children:
+            [ SVG.svg
+                { viewBox: "0 0 100 100"
+                , preserveAspectRatio: "none"
+                , children:
+                    [ if goal == 0 then empty else SVG.line { className: "climb-goal", x1: "0", x2: "100", y1: show (yOf goalPercent), y2: show (yOf goalPercent) }
+                    , SVG.polyline { className: "climb-path", points: joinWith " " (Array.mapWithIndex (\index mock -> show (xOf index) <> "," <> show (yOf (toNumber (percentOf mock)))) mocks) }
+                    ]
+                }
+            , if goal == 0 then empty else R.span { className: "climb-label", style: R.css { top: percent (yOf goalPercent) }, children: [ R.text ("meta " <> show goal) ] }
+            ] <> Array.mapWithIndex point mocks
+        }
+      where
+      goalPercent = 100.0 * toNumber goal / toNumber (max 1 total)
+      values = map (toNumber <<< percentOf) mocks <> if goal == 0 then [] else [ goalPercent ]
+      low = fromMaybe 0.0 (minimum values)
+      high = max (low + 10.0) (fromMaybe 100.0 (maximum values))
+      yOf value = 88.0 - (value - low) / (high - low) * 68.0
+      last = Array.length mocks - 1
+      xOf index = 6.0 + 86.0 * toNumber index / toNumber last
+      percent value = show value <> "%"
 
-  point index mock = R.span
-    { key: mock.id
-    , className: "climb-point" <> if index == last then " is-last" else if index == 0 then " is-first" else ""
-    , style: R.css { left: percent (xOf index), top: percent (yOf (toNumber (percentOf mock))) }
-    , tabIndex: 0
-    , title: mock.name
-    , children: [ R.span { className: "climb-bear" }, R.span { className: "climb-value", children: [ R.text (show (hitsOf mock)) ] } ]
-    }
+      point index mock = R.span
+        { key: mock.id
+        , className: "climb-point" <> if index == last then " is-last" else if index == 0 then " is-first" else ""
+        , style: R.css { left: percent (xOf index), top: percent (yOf (toNumber (percentOf mock))) }
+        , tabIndex: 0
+        , title: mock.name
+        , children: [ R.span { className: "climb-bear" }, R.span { className: "climb-value", children: [ R.text (show (hitsOf mock)) ] } ]
+        }
 
 trend :: Array Mock -> JSX
-trend mocks = if Array.length scored < 2 then empty else R.figure
-      { className: "trend"
-      , _aria: Object.singleton "label" "Nota TRI por área em cada simulado"
-      , children:
-          [ R.h2_ [ R.text "Sua nota por área" ]
-          , R.div
-              { className: "trend-plot"
-              , children:
-                  [ SVG.svg
-                      { viewBox: "0 0 100 100"
-                      , preserveAspectRatio: "none"
-                      , children: map rule rules <> map line areas
-                      }
-                  ] <> map ruleLabel rules <> (areas >>= dots)
-              }
-          , R.ul { className: "trend-legend", children: map legend (Array.filter (\area -> not (Array.null (pointsOf area.id))) areas) }
-          ]
-      }
+trend mocks =
+  if Array.length scored < 2 then empty
+  else R.figure
+    { className: "trend"
+    , _aria: Object.singleton "label" "Nota TRI por área em cada simulado"
+    , children:
+        [ R.h2_ [ R.text "Sua nota por área" ]
+        , R.div
+            { className: "trend-plot"
+            , children:
+                [ SVG.svg
+                    { viewBox: "0 0 100 100"
+                    , preserveAspectRatio: "none"
+                    , children: map rule rules <> map line areas
+                    }
+                ] <> map ruleLabel rules <> (areas >>= dots)
+            }
+        , R.ul { className: "trend-legend", children: map legend (Array.filter (\area -> not (Array.null (pointsOf area.id))) areas) }
+        ]
+    }
   where
   scored = Array.filter (\mock -> maybe false (not <<< Object.isEmpty) mock.scores) mocks
   count = Array.length scored

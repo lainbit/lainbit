@@ -28,11 +28,11 @@ encode :: Focus -> String
 encode (Focus chosen)
   | chosen == [ Enem, Computing ] = "both"
   | otherwise = joinWith "," (map name chosen)
-  where
-  name = case _ of
-    Enem -> "exam"
-    Computing -> "computing"
-    CivilService -> "civil-service"
+      where
+      name = case _ of
+        Enem -> "exam"
+        Computing -> "computing"
+        CivilService -> "civil-service"
 
 decode :: String -> Maybe Focus
 decode = case _ of

@@ -61,9 +61,15 @@ runCell it state code = do
     lines = split (Pattern "\n") (replace (unsafeRegex "\\s+$" noFlags) "" code)
     tail = joinWith "\n" (Array.dropEnd 1 lines <> map ("return " <> _) (Array.takeEnd 1 lines))
     attempts = [ "return " <> code, tail, code ]
-  status <- Array.foldM (\found attempt -> if found == ok then pure found else do
-      when (found /= -1) (pop it state 1)
-      load it state attempt) (-1) attempts
+  status <- Array.foldM
+    ( \found attempt ->
+        if found == ok then pure found
+        else do
+          when (found /= -1) (pop it state 1)
+          load it state attempt
+    )
+    (-1)
+    attempts
   outcome <-
     if status == ok then call it state
     else pure status

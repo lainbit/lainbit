@@ -23,12 +23,14 @@ summary { facts } =
     <> " past exam questions. There is no account, and notes stay in the browser and export as Markdown."
 
 exams :: Array Exam -> String
-exams list = joinWith "\n" (names <#> \name ->
-  let
-    found = Array.filter (\exam -> exam.exam == name) list
-    years = Array.sort (Array.nub (found <#> _.year))
-  in
-    "- " <> examName name <> ", " <> show (sum (found <#> _.count)) <> " questions from " <> joinWith ", " (show <$> years))
+exams list = joinWith "\n"
+  ( names <#> \name ->
+      let
+        found = Array.filter (\exam -> exam.exam == name) list
+        years = Array.sort (Array.nub (found <#> _.year))
+      in
+        "- " <> examName name <> ", " <> show (sum (found <#> _.count)) <> " questions from " <> joinWith ", " (show <$> years)
+  )
   where
   names = Array.nub (list <#> _.exam)
 
@@ -81,7 +83,11 @@ discipline topic = lines
   , topic.summary
   , ""
   , foldMap (\source -> "- Lecture series, [" <> source.title <> "](" <> source.url <> ")\n") (Array.head (fromMaybe [] topic.resources))
-      <> "- " <> show (Array.length (fromMaybe [] topic.lessons)) <> " lectures, about " <> show (hours topic) <> " hours"
+      <> "- "
+      <> show (Array.length (fromMaybe [] topic.lessons))
+      <> " lectures, about "
+      <> show (hours topic)
+      <> " hours"
   , goals topic
   ]
 
@@ -109,17 +115,21 @@ school :: Roadmap -> String
 school roadmap = lines
   [ "## ENEM and vestibulares, in Portuguese"
   , ""
-  , lines (Array.filter (\track -> track.course == "Enem") roadmap.tracks <#> \track -> lines
-      [ "### " <> track.name
-      , ""
-      , lines (Array.filter (\topic -> topic.track == track.track) roadmap.topics <#> \topic -> lines
-          [ "#### " <> topic.title
+  , lines
+      ( Array.filter (\track -> track.course == "Enem") roadmap.tracks <#> \track -> lines
+          [ "### " <> track.name
           , ""
-          , topic.summary
-          , ""
-          , goals topic
-          ])
-      ])
+          , lines
+              ( Array.filter (\topic -> topic.track == track.track) roadmap.topics <#> \topic -> lines
+                  [ "#### " <> topic.title
+                  , ""
+                  , topic.summary
+                  , ""
+                  , goals topic
+                  ]
+              )
+          ]
+      )
   ]
 
 llmsFull :: String -> Found -> String

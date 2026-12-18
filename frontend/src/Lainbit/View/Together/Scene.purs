@@ -72,29 +72,29 @@ scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, is
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
       , if mode == Island then title else empty
       , recordingNote room
-    ] <> (if mode == Island then island else focused) <>
-      [ if isBlocked then R.p { className: "together-hint", role: "status", children: [ R.text words.blocked ] } else empty
-      , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
-      , if isCameraDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.cameraDenied ] } else empty
-      , hint
-      ]
+      ] <> (if mode == Island then island else focused) <>
+        [ if isBlocked then R.p { className: "together-hint", role: "status", children: [ R.text words.blocked ] } else empty
+        , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
+        , if isCameraDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.cameraDenied ] } else empty
+        , hint
+        ]
   }
   where
   island =
     [ R.div
-      { className: "together-stage"
-      , children:
-          [ tree
-          , R.div
-              { className: "together-moon"
-              , children:
-                  [ R.h1_ [ R.text heading ]
-                  , painted (face left)
-                  ]
-              }
-          , R.ul { className: "together-friends", children: [ mine ] <> Array.mapWithIndex friend others <> [ vacant ] }
-          ]
-      }
+        { className: "together-stage"
+        , children:
+            [ tree
+            , R.div
+                { className: "together-moon"
+                , children:
+                    [ R.h1_ [ R.text heading ]
+                    , painted (face left)
+                    ]
+                }
+            , R.ul { className: "together-friends", children: [ mine ] <> Array.mapWithIndex friend others <> [ vacant ] }
+            ]
+        }
     , R.div
         { className: "together-controls"
         , children:

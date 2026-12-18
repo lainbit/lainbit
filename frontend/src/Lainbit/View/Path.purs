@@ -102,7 +102,8 @@ path { plan, visits, today, pace, setPace } = R.div
                   Nothing -> maybe empty begin (nextOnPath plan)
               ]
           }
-      , if Array.null chapters || remaining == 0 then empty else R.div
+      , if Array.null chapters || remaining == 0 then empty
+        else R.div
           { className: "pace"
           , children:
               [ R.p_
@@ -121,7 +122,8 @@ path { plan, visits, today, pace, setPace } = R.div
               ]
           }
       , R.ol { className: "stages", children: map chapterView chapters }
-      , if Array.null chapters then empty else R.p
+      , if Array.null chapters then empty
+        else R.p
           { className: "path-more"
           , children:
               [ R.text (words.path.electives (Array.length optional))

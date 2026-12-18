@@ -32,10 +32,10 @@ data Content
 contentOf :: Row -> Content
 contentOf row = fromMaybe Prose
   $ (CodeBlock <$> Code.fromText row.text)
-  <|> (TableBlock <$> Table.fromText row.text)
-  <|> (SoundBlock <$> Sound.fromText row.text)
-  <|> (PictureBlock <$> Picture.fromText row.text)
-  <|> (Equation <$> equationOf row)
+      <|> (TableBlock <$> Table.fromText row.text)
+      <|> (SoundBlock <$> Sound.fromText row.text)
+      <|> (PictureBlock <$> Picture.fromText row.text)
+      <|> (Equation <$> equationOf row)
 
 equationOf :: Row -> Maybe String
 equationOf row

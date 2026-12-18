@@ -84,7 +84,8 @@ mkGroup = do
                   , if folded then count else countdown
                   ]
               }
-          , if folded then empty else R.ul_
+          , if folded then empty
+            else R.ul_
               ( map entry
                   [ { corner: Today, label: "Hoje", mark: "is-flame" }
                   , { corner: Week, label: "Semana", mark: "is-calendar" }

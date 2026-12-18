@@ -39,8 +39,8 @@ tip fact = case fact.drill of
         ("Dobre só as dezenas e ponha o zero. " <> n (tens / 10) <> " + " <> n (tens / 10) <> " = " <> n (tens / 5) <> ", então " <> n result <> ".")
         ("Double the tens and add the zero. " <> n (tens / 10) <> " + " <> n (tens / 10) <> " = " <> n (tens / 5) <> ", so " <> n result <> ".")
     | otherwise -> say
-    ("Dobre as dezenas e as unidades separado. " <> n tens <> " + " <> n tens <> " = " <> n (2 * tens) <> ", " <> n ones <> " + " <> n ones <> " = " <> n (2 * ones) <> ", junta e dá " <> n result <> ".")
-    ("Double the tens and the ones apart. " <> n tens <> " + " <> n tens <> " = " <> n (2 * tens) <> ", " <> n ones <> " + " <> n ones <> " = " <> n (2 * ones) <> ", together " <> n result <> ".")
+        ("Dobre as dezenas e as unidades separado. " <> n tens <> " + " <> n tens <> " = " <> n (2 * tens) <> ", " <> n ones <> " + " <> n ones <> " = " <> n (2 * ones) <> ", junta e dá " <> n result <> ".")
+        ("Double the tens and the ones apart. " <> n tens <> " + " <> n tens <> " = " <> n (2 * tens) <> ", " <> n ones <> " + " <> n ones <> " = " <> n (2 * ones) <> ", together " <> n result <> ".")
   Halves
     | ones == 0 && (left / 10) `mod` 2 == 0 -> say
         ("Ache a metade sem o zero e ponha ele de volta. Metade de " <> n (left / 10) <> " é " <> n (left / 20) <> ", então " <> n result <> ".")
@@ -118,17 +118,29 @@ tip fact = case fact.drill of
     | a == b = say
         ("Dobro de " <> n a <> " é " <> n result <> ".")
         ("Double " <> n a <> " is " <> n result <> ".")
-    | a == 9 || b == 9 = let other = if a == 9 then b else a in say
-        ("Somar 9 é somar 10 e tirar 1. " <> n other <> " + 10 = " <> n (other + 10) <> ", menos 1 dá " <> n result <> ".")
-        ("Adding 9 is adding 10 and taking 1 away. " <> n other <> " + 10 = " <> n (other + 10) <> ", minus 1 is " <> n result <> ".")
-    | a - b == 1 || b - a == 1 = let small = min a b in say
-        ("Use o dobro. " <> n small <> " + " <> n small <> " = " <> n (2 * small) <> ", mais 1 dá " <> n result <> ".")
-        ("Use the double. " <> n small <> " + " <> n small <> " = " <> n (2 * small) <> ", plus 1 is " <> n result <> ".")
-    | a + b > 10 && max a b < 10 = let big = max a b
-                                       small = min a b
-                                       gap = 10 - big in say
-        ("Complete o 10 primeiro. " <> n big <> " + " <> n gap <> " = 10, sobram " <> n (small - gap) <> ", dá " <> n result <> ".")
-        ("Make 10 first. " <> n big <> " + " <> n gap <> " = 10, " <> n (small - gap) <> " left over, so " <> n result <> ".")
+    | a == 9 || b == 9 =
+        let
+          other = if a == 9 then b else a
+        in
+          say
+            ("Somar 9 é somar 10 e tirar 1. " <> n other <> " + 10 = " <> n (other + 10) <> ", menos 1 dá " <> n result <> ".")
+            ("Adding 9 is adding 10 and taking 1 away. " <> n other <> " + 10 = " <> n (other + 10) <> ", minus 1 is " <> n result <> ".")
+    | a - b == 1 || b - a == 1 =
+        let
+          small = min a b
+        in
+          say
+            ("Use o dobro. " <> n small <> " + " <> n small <> " = " <> n (2 * small) <> ", mais 1 dá " <> n result <> ".")
+            ("Use the double. " <> n small <> " + " <> n small <> " = " <> n (2 * small) <> ", plus 1 is " <> n result <> ".")
+    | a + b > 10 && max a b < 10 =
+        let
+          big = max a b
+          small = min a b
+          gap = 10 - big
+        in
+          say
+            ("Complete o 10 primeiro. " <> n big <> " + " <> n gap <> " = 10, sobram " <> n (small - gap) <> ", dá " <> n result <> ".")
+            ("Make 10 first. " <> n big <> " + " <> n gap <> " = 10, " <> n (small - gap) <> " left over, so " <> n result <> ".")
     | otherwise = say
         ("Comece pelo maior e conte " <> n (min a b) <> " para frente. " <> n (max a b) <> ", depois " <> n result <> ".")
         ("Start from the bigger one and count " <> n (min a b) <> " up. " <> n (max a b) <> ", then " <> n result <> ".")
@@ -148,9 +160,13 @@ tip fact = case fact.drill of
     | base == 20 = say
         "20² é 2 × 2 com dois zeros, 400."
         "20² is 2 × 2 with two zeros, 400."
-    | otherwise = let unit = base `mod` 10 in say
-        ("De 11 a 19, some o número com a unidade, ponha um zero e some o quadrado da unidade. " <> n base <> " + " <> n unit <> " = " <> n (base + unit) <> ", vira " <> n ((base + unit) * 10) <> ", mais " <> n (unit * unit) <> " dá " <> n result <> ".")
-        ("From 11 to 19, add the ones digit, put a zero, then add the ones squared. " <> n base <> " + " <> n unit <> " = " <> n (base + unit) <> ", becomes " <> n ((base + unit) * 10) <> ", plus " <> n (unit * unit) <> " is " <> n result <> ".")
+    | otherwise =
+        let
+          unit = base `mod` 10
+        in
+          say
+            ("De 11 a 19, some o número com a unidade, ponha um zero e some o quadrado da unidade. " <> n base <> " + " <> n unit <> " = " <> n (base + unit) <> ", vira " <> n ((base + unit) * 10) <> ", mais " <> n (unit * unit) <> " dá " <> n result <> ".")
+            ("From 11 to 19, add the ones digit, put a zero, then add the ones squared. " <> n base <> " + " <> n unit <> " = " <> n (base + unit) <> ", becomes " <> n ((base + unit) * 10) <> ", plus " <> n (unit * unit) <> " is " <> n result <> ".")
 
   complement part whole = let step = whole / 10 in pieces part whole step
 
@@ -164,9 +180,13 @@ tip fact = case fact.drill of
     | (part / step + 1) * step == whole = say
         ("Falta pouco para " <> n whole <> ". " <> n part <> " + " <> n result <> " = " <> n whole <> ".")
         ("Almost " <> n whole <> ". " <> n part <> " + " <> n result <> " = " <> n whole <> ".")
-    | otherwise = let round = (part / step + 1) * step in say
-        ("Vá até a próxima " <> (if step == 10 then "dezena" else "centena") <> " e depois até " <> n whole <> ". " <> n part <> " + " <> n (round - part) <> " = " <> n round <> ", e " <> n round <> " + " <> n (whole - round) <> " = " <> n whole <> ". Total " <> n result <> ".")
-        ("Go up to the next " <> (if step == 10 then "ten" else "hundred") <> ", then to " <> n whole <> ". " <> n part <> " + " <> n (round - part) <> " = " <> n round <> ", and " <> n round <> " + " <> n (whole - round) <> " = " <> n whole <> ". Total " <> n result <> ".")
+    | otherwise =
+        let
+          round = (part / step + 1) * step
+        in
+          say
+            ("Vá até a próxima " <> (if step == 10 then "dezena" else "centena") <> " e depois até " <> n whole <> ". " <> n part <> " + " <> n (round - part) <> " = " <> n round <> ", e " <> n round <> " + " <> n (whole - round) <> " = " <> n whole <> ". Total " <> n result <> ".")
+            ("Go up to the next " <> (if step == 10 then "ten" else "hundred") <> ", then to " <> n whole <> ". " <> n part <> " + " <> n (round - part) <> " = " <> n round <> ", and " <> n round <> " + " <> n (whole - round) <> " = " <> n whole <> ". Total " <> n result <> ".")
 
   percent share base = case share of
     10 -> say

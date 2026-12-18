@@ -112,47 +112,48 @@ blockKey context@{ row, doc, visible, collapsed, languages } press
       "ArrowUp" -> Just (Restructure row.id (Outline.moveUp (caretIn row press) doc))
       "ArrowDown" -> Just (Restructure row.id (Outline.moveDown (caretIn row press) doc))
       _ -> Nothing
-  | otherwise = case press.key of
-      "Enter" | isRule -> Just (Apply (Outline.insertAfter row.id "" doc))
-      "Backspace" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
-      "Delete" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
-      "ArrowLeft" | isRule -> MoveTo <$> Outline.caretAbove row.id visible
-      "ArrowRight" | isRule -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
-      "Enter"
-        | not press.shift && isEnd, Just snippet <- fenceOf languages row.text ->
-            Just (Replace (Outline.setText row.id (Snippet.toText snippet) doc) { id: row.id, offset: String.length snippet.code })
-      "Enter" | not press.shift && isEnd && isFolded collapsed row doc && not onlyMark -> Just (Apply (besideFolded row doc))
-      "Enter" | not press.shift && Format.afterQuestion { text: row.text, start: before + at.start, end: before + at.end } -> Just (Apply (Outline.addChild row.id doc))
-      "Enter" | not press.shift && not (insideFence press) -> enter context { start: press.start, end: press.end }
-      "Tab" -> Just (Restructure row.id ((if press.shift then Outline.outdentRow else Outline.indentRow) (caretIn row press) doc))
-      "Backspace" | isStart && before > 0 -> Just (Replace (Outline.setText row.id (Format.body row.text) doc) { id: row.id, offset: 0 })
-      "Backspace" | isStart && not aboveIsWidget -> Apply <$> (seamless <$> Outline.mergeUp row.id doc <|> dropFirst row doc)
-      "Delete" | isEnd && not (isFolded collapsed row doc) && not belowIsWidget -> Apply <<< seamless <$> Outline.mergeDown row.id Format.body doc
-      "ArrowLeft" | isStart && not press.shift -> MoveTo <$> Outline.caretAbove row.id visible
-      "ArrowRight" | isEnd && not press.shift -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
-      "ArrowUp" | press.first ->
-        if press.shift then Just (selectRow row.id)
-        else Just case Outline.caretAbove row.id visible of
-          Just above -> Land OnLastLine above
-          Nothing -> FocusTitle
-      "ArrowDown" | press.last ->
-        if press.shift then Just (selectRow row.id)
-        else Land OnFirstLine <$> Outline.caretBelow row.id visible
-      "Escape" -> Just (selectRow row.id)
-      key | press.start /= press.end -> do
-        pair <- Format.pairOf key
-        pure (Reshape (Pair pair.open pair.close))
-      _ -> Nothing
-  where
-  before = prefixLength row.text
-  isRule = row.text == "---"
-  at = Rich.sourceRange (Format.body row.text) { start: press.start, end: press.end }
-  isStart = press.start == 0 && press.end == 0
-  isEnd = press.start == press.end && press.end == String.length press.value
-  onlyMark = maybe false _.isBare (Format.continuing row.text)
-  widgetAt caret = maybe false isWidget (caret >>= \{ id } -> rowOf id doc)
-  belowIsWidget = widgetAt (Outline.caretBelow row.id doc)
-  aboveIsWidget = row.text /= "" && widgetAt (Outline.caretAbove row.id doc)
+  | otherwise =
+      case press.key of
+        "Enter" | isRule -> Just (Apply (Outline.insertAfter row.id "" doc))
+        "Backspace" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
+        "Delete" | isRule && not (Outline.hasChildren row.id doc) -> Just (dropRow row.id visible doc)
+        "ArrowLeft" | isRule -> MoveTo <$> Outline.caretAbove row.id visible
+        "ArrowRight" | isRule -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
+        "Enter"
+          | not press.shift && isEnd, Just snippet <- fenceOf languages row.text ->
+              Just (Replace (Outline.setText row.id (Snippet.toText snippet) doc) { id: row.id, offset: String.length snippet.code })
+        "Enter" | not press.shift && isEnd && isFolded collapsed row doc && not onlyMark -> Just (Apply (besideFolded row doc))
+        "Enter" | not press.shift && Format.afterQuestion { text: row.text, start: before + at.start, end: before + at.end } -> Just (Apply (Outline.addChild row.id doc))
+        "Enter" | not press.shift && not (insideFence press) -> enter context { start: press.start, end: press.end }
+        "Tab" -> Just (Restructure row.id ((if press.shift then Outline.outdentRow else Outline.indentRow) (caretIn row press) doc))
+        "Backspace" | isStart && before > 0 -> Just (Replace (Outline.setText row.id (Format.body row.text) doc) { id: row.id, offset: 0 })
+        "Backspace" | isStart && not aboveIsWidget -> Apply <$> (seamless <$> Outline.mergeUp row.id doc <|> dropFirst row doc)
+        "Delete" | isEnd && not (isFolded collapsed row doc) && not belowIsWidget -> Apply <<< seamless <$> Outline.mergeDown row.id Format.body doc
+        "ArrowLeft" | isStart && not press.shift -> MoveTo <$> Outline.caretAbove row.id visible
+        "ArrowRight" | isEnd && not press.shift -> (\below -> Land (At 0 0) below { offset = 0 }) <$> Outline.caretBelow row.id visible
+        "ArrowUp" | press.first ->
+          if press.shift then Just (selectRow row.id)
+          else Just case Outline.caretAbove row.id visible of
+            Just above -> Land OnLastLine above
+            Nothing -> FocusTitle
+        "ArrowDown" | press.last ->
+          if press.shift then Just (selectRow row.id)
+          else Land OnFirstLine <$> Outline.caretBelow row.id visible
+        "Escape" -> Just (selectRow row.id)
+        key | press.start /= press.end -> do
+          pair <- Format.pairOf key
+          pure (Reshape (Pair pair.open pair.close))
+        _ -> Nothing
+      where
+      before = prefixLength row.text
+      isRule = row.text == "---"
+      at = Rich.sourceRange (Format.body row.text) { start: press.start, end: press.end }
+      isStart = press.start == 0 && press.end == 0
+      isEnd = press.start == press.end && press.end == String.length press.value
+      onlyMark = maybe false _.isBare (Format.continuing row.text)
+      widgetAt caret = maybe false isWidget (caret >>= \{ id } -> rowOf id doc)
+      belowIsWidget = widgetAt (Outline.caretBelow row.id doc)
+      aboveIsWidget = row.text /= "" && widgetAt (Outline.caretAbove row.id doc)
 
 enter :: Context -> { start :: Int, end :: Int } -> Maybe Command
 enter { row, doc, collapsed } range = case Format.continuing row.text of

@@ -64,7 +64,8 @@ mkEssay = component "ExamEssay" \{ timer, desk, id } -> React.do
                       , R.span_ ([ R.strong_ [ R.text step.title ] ] <> if index /= current && isAnswered index then [ R.span { className: "essay-said", children: [ R.text (answerAt index) ] } ] else [])
                       ]
                   }
-              , if index /= current then empty else R.div
+              , if index /= current then empty
+                else R.div
                   { className: "essay-answer"
                   , children:
                       [ R.p { className: "muted", children: [ R.text step.hint ] }
@@ -111,7 +112,8 @@ mkEssay = component "ExamEssay" \{ timer, desk, id } -> React.do
                                   , children: [ R.text "Terminei" ]
                                   }
                                 else R.button { type: "button", onClick: handler_ (revise _ { finished = Nothing }), children: [ R.text "Voltar para rascunho" ] }
-                              , if essay.text == "" then empty else R.button
+                              , if essay.text == "" then empty
+                                else R.button
                                   { type: "button"
                                   , onClick: handler_ (copyText (essay.theme <> "\n\n" <> essay.text) *> setCopied true)
                                   , children: [ Icon.copy, R.text (if copied then "Copiada" else "Copiar para enviar") ]
@@ -168,7 +170,8 @@ mkEssay = component "ExamEssay" \{ timer, desk, id } -> React.do
                       , art "Writing"
                       , if essay.source == "" then empty else R.p { className: "greeting", children: [ R.text essay.source ] }
                       , R.h1_ [ R.text essay.theme ]
-                      , if essay.finished /= Nothing then empty else R.div
+                      , if essay.finished /= Nothing then empty
+                        else R.div
                           { className: "actions"
                           , children: [ R.button { className: "primary", type: "button", onClick: handler_ (Clock.start "Redação" (href (Exam (EssayOn id))) 60), children: [ R.text "Marcar 1 hora" ] } ]
                           }

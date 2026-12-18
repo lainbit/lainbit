@@ -118,7 +118,7 @@ mkOutliner = do
         awaited <- isAwaited name
         if awaited then editing.apply (opening initial)
         else when (tools && eager && not small && Outline.isBlank initial) do
-            for_ (Array.head initial.rows) \row -> cursor.land Quietly { id: row.id, offset: 0 }
+          for_ (Array.head initial.rows) \row -> cursor.land Quietly { id: row.id, offset: 0 }
       stopListening <- onPageHide page.flush
       pure do
         stopListening

@@ -266,20 +266,24 @@ record today fact answered progress = Object.insert (factKey fact) next progress
   found = Object.lookup (factKey fact) progress
   next = case found of
     Nothing ->
-      let outcome = Memory.review grade 0 Nothing
-      in { memory: outcome.memory, first: today, last: today, due: today + outcome.days, right: if answered.correct then 1 else 0, wrong: if answered.correct then 0 else 1, missed: not answered.correct }
+      let
+        outcome = Memory.review grade 0 Nothing
+      in
+        { memory: outcome.memory, first: today, last: today, due: today + outcome.days, right: if answered.correct then 1 else 0, wrong: if answered.correct then 0 else 1, missed: not answered.correct }
     Just before
       | before.last == today && answered.correct -> before { right = before.right + 1, missed = false, due = max before.due (today + 1) }
       | otherwise ->
-          let outcome = Memory.review grade (today - before.last) (Just before.memory)
-          in before
-            { memory = outcome.memory
-            , last = today
-            , due = today + outcome.days
-            , right = before.right + if answered.correct then 1 else 0
-            , wrong = before.wrong + if answered.correct then 0 else 1
-            , missed = not answered.correct
-            }
+          let
+            outcome = Memory.review grade (today - before.last) (Just before.memory)
+          in
+            before
+              { memory = outcome.memory
+              , last = today
+              , due = today + outcome.days
+              , right = before.right + if answered.correct then 1 else 0
+              , wrong = before.wrong + if answered.correct then 0 else 1
+              , missed = not answered.correct
+              }
 
 newPerDay :: Int
 newPerDay = 10

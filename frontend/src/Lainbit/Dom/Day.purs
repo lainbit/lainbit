@@ -46,7 +46,6 @@ dateOf :: String -> Maybe JSDate
 dateOf name = partsOf name <#> \{ year, month, date } -> unsafePerformEffect $ JSDate.jsdateLocal
   { year: Int.toNumber year, month: Int.toNumber (month - 1), day: Int.toNumber date, hour: 0.0, minute: 0.0, second: 0.0, millisecond: 0.0 }
 
-
 pageTitle :: String -> String
 pageTitle name = maybe name (capital <<< Intl.longDay Language.tag) (dateOf name)
 

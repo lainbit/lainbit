@@ -49,19 +49,23 @@ start { focus, setFocus, ready } = R.div
       ]
   }
   where
-  area o = let look = paint o.course in R.button
-    { key: o.title
-    , type: "button"
-    , role: "checkbox"
-    , _aria: Object.singleton "checked" (if studies focus o.course then "true" else "false")
-    , className: "welcome-choice " <> look.tone <> if studies focus o.course then " is-chosen" else ""
-    , onClick: handler_ (setFocus (toggle o.course focus))
-    , children:
-        [ R.span { className: "welcome-art", children: [ art look.art ] }
-        , R.span { className: "welcome-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text look.hint ] ] }
-        , R.span { className: "focus-check", children: [ Icon.check ] }
-        ]
-    }
+  area o =
+    let
+      look = paint o.course
+    in
+      R.button
+        { key: o.title
+        , type: "button"
+        , role: "checkbox"
+        , _aria: Object.singleton "checked" (if studies focus o.course then "true" else "false")
+        , className: "welcome-choice " <> look.tone <> if studies focus o.course then " is-chosen" else ""
+        , onClick: handler_ (setFocus (toggle o.course focus))
+        , children:
+            [ R.span { className: "welcome-art", children: [ art look.art ] }
+            , R.span { className: "welcome-text", children: [ R.strong_ [ R.text o.title ], R.small_ [ R.text look.hint ] ] }
+            , R.span { className: "focus-check", children: [ Icon.check ] }
+            ]
+        }
 
   paint Enem = { tone: "tone-orange", art: "flame", hint: "Enem, Fuvest e outras provas, com um pouquinho por dia" }
   paint Computing = { tone: "tone-purple", art: "Algorithms", hint: "Tudo de uma faculdade de computação, em cursos gratuitos" }

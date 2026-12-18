@@ -142,15 +142,17 @@ mkFacts = do
           at <- now
           case next of
             Nothing -> finish round
-            Just found -> setStage (Playing round
-              { fact = found.fact
-              , queue = found.queue
-              , typed = ""
-              , fixing = false
-              , asked = asked
-              , started = at
-              , comeback = if isJust returning then Nothing else round.comeback
-              })
+            Just found -> setStage
+              ( Playing round
+                  { fact = found.fact
+                  , queue = found.queue
+                  , typed = ""
+                  , fixing = false
+                  , asked = asked
+                  , started = at
+                  , comeback = if isJust returning then Nothing else round.comeback
+                  }
+              )
 
       judge round typed = do
         at <- now
@@ -164,13 +166,15 @@ mkFacts = do
         Facts.save kept
         when (correct && combo results > 0 && combo results `mod` 5 == 0) Stage.petalsFrom
         if correct then advance kept round { results = results }
-        else setStage (Playing round
-          { typed = ""
-          , fixing = true
-          , results = results
-          , total = if round.daily then round.total + 1 else round.total
-          , comeback = Just { fact: round.fact, at: round.asked + 3 }
-          })
+        else setStage
+          ( Playing round
+              { typed = ""
+              , fixing = true
+              , results = results
+              , total = if round.daily then round.total + 1 else round.total
+              , comeback = Just { fact: round.fact, at: round.asked + 3 }
+              }
+          )
 
       typeIn round value = do
         let
@@ -413,7 +417,8 @@ setup { drill, chosen, pickDrill, toggleRow, everyRow, begin, ready } = R.sectio
           { className: "facts-tables"
           , children:
               map rowChip (Facts.rowsOf drill)
-                <> [ R.button
+                <>
+                  [ R.button
                       { type: "button"
                       , className: "facts-table is-every"
                       , onClick: handler_ everyRow

@@ -66,7 +66,6 @@ spoken = do
   one <- Navigator.language navigator
   pure (if Array.null many then [ one ] else many)
 
-
 language :: Language
 language = unsafePerformEffect (fromCode <$> detected)
   where

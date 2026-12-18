@@ -382,23 +382,23 @@ questionsView :: Seen -> Array Weak -> JSX
 questionsView seen weak = if total == 0 && Array.null facts then empty else shown
   where
   shown = section words.overview.questions
-      [ R.div
-          { className: "questions"
-          , children:
-              [ if total == 0 then empty
-                else R.p
-                  { className: "big-figure"
-                  , children: [ R.strong_ [ R.text (show (right * 100 / total) <> "%") ], R.span_ [ R.text (words.overview.hitRate total) ] ]
-                  }
-              , if Array.null facts then empty else R.dl { className: "facts", children: Array.concatMap fact facts }
-              ]
-          }
-      , if Array.null weak then empty
-        else R.div
-          { className: "weak-list"
-          , children: [ R.h3_ [ R.text words.overview.focusOn ], R.ul_ (map weakRow weak) ]
-          }
-      ]
+    [ R.div
+        { className: "questions"
+        , children:
+            [ if total == 0 then empty
+              else R.p
+                { className: "big-figure"
+                , children: [ R.strong_ [ R.text (show (right * 100 / total) <> "%") ], R.span_ [ R.text (words.overview.hitRate total) ] ]
+                }
+            , if Array.null facts then empty else R.dl { className: "facts", children: Array.concatMap fact facts }
+            ]
+        }
+    , if Array.null weak then empty
+      else R.div
+        { className: "weak-list"
+        , children: [ R.h3_ [ R.text words.overview.focusOn ], R.ul_ (map weakRow weak) ]
+        }
+    ]
   done = Array.fromFoldable seen.answers
   paper = Array.filter (\d -> d.origin == Paper) seen.exam.drills
   total = Array.length done + sum (map _.done paper)
