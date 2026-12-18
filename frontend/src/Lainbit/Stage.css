@@ -43,12 +43,20 @@
   view-transition-name: sidebar;
 }
 
-.is-travelling::view-transition-group(root), .is-travelling::view-transition-new(root) {
+.is-travelling::view-transition-old(root) {
   animation: none;
+  mix-blend-mode: normal;
 }
 
-.is-travelling::view-transition-old(root) {
-  display: none;
+.is-travelling::view-transition-new(root) {
+  animation: arrive 180ms ease-out both;
+  mix-blend-mode: normal;
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
 }
 
 .is-folding::view-transition-group(*) {
