@@ -17,7 +17,6 @@ import Lainbit.Teachers (Teachers)
 import Lainbit.Teachers as Teachers
 import Lainbit.Types (Course(..), Roadmap, Status(..), Topic, Track)
 import Lainbit.View.Drills.Subjects (counted, lookOf)
-import Lainbit.View.Icon as Icon
 import Lainbit.View.Parts (goalsDone)
 import Lainbit.View.Select (Align(..), select)
 import Lainbit.Words.Study (words)
@@ -63,13 +62,6 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
               , (Look.track chosen).art
               , R.h1_ [ R.text opening.title ]
               , R.p_ [ R.text opening.lead ]
-              , R.div
-                  { className: "actions"
-                  , children:
-                      [ maybe empty begin next
-                      , R.a { className: "button", href: href (Drills ""), children: [ R.text "Treinar questões" ] }
-                      ]
-                  }
               ]
           }
       , R.nav { className: "career-tabs", _aria: Object.singleton "label" "Carreiras", children: map tab own }
@@ -77,10 +69,11 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
           { className: "career-part"
           , children:
               [ R.header_
-                  [ R.h2_ [ R.text (if isCore then "Disciplinas básicas" else "Disciplinas") ]
+                  [ R.h2_ [ R.text "Disciplinas" ]
                   , teacherChoice
                   ]
-              , R.ul { className: "career-subjects", children: map subject mine }
+              , maybe empty featured next
+              , R.ul { className: "career-rows", children: map row (Array.filter (\topic -> map _.slug next /= Just topic.slug) mine) }
               ]
           }
       , if isCore then empty
@@ -88,7 +81,7 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
           { className: "career-part"
           , children:
               [ R.header_ [ R.h2_ [ R.text "A base que cai junto" ] ]
-              , R.ul { className: "career-base", children: map basic (within core) }
+              , R.ul { className: "career-rows", children: map row (within core) }
               ]
           }
       ]
@@ -102,12 +95,6 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
   within track = Array.filter (\topic -> topic.track == track) topics
   next = Array.find (\t -> t.status == Learning) mine <|> Array.find (\t -> t.status == Available) mine <|> Array.find (\t -> t.status /= Learned) mine
 
-  begin topic = R.a
-    { className: "button primary"
-    , href: href (Topic topic.slug)
-    , children: [ R.text ((if topic.status == Learning then words.path.continue else words.path.startWith) topic.title) ]
-    }
-
   tab :: Track -> JSX
   tab track = R.a
     { key: track.track
@@ -117,70 +104,63 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
     , children:
         [ look.art
         , R.strong_ [ R.text track.name ]
-        , R.small_ [ R.text (if track.learned == 0 then counted (Array.length (within track.track)) "disciplina" "disciplinas" else words.outOf track.learned (Array.length (within track.track))) ]
         ]
     }
     where
     look = Look.track track.track
 
-  subject :: Topic -> JSX
-  subject topic = R.li
+  featured :: Topic -> JSX
+  featured topic = R.div
     { key: topic.slug
-    , className: "career-subject " <> look.tone <> (if isNext then " is-suggested" else "")
+    , className: "career-featured " <> look.tone
     , children:
-        [ R.a { className: "drill-scene", href: href (Topic topic.slug), tabIndex: -1, _aria: Object.singleton "hidden" "true", children: [ prop look.scene ] }
+        [ scene look
         , R.div
             { className: "career-words"
             , children:
-                [ if isNext then R.span { className: "career-next", children: [ R.text (if topic.status == Learning then "Continue aqui" else "Comece por aqui") ] } else empty
-                , R.h3_ [ R.a { href: href (Topic topic.slug), children: [ R.text topic.title ] } ]
+                [ R.h3_ [ R.a { href: href (Topic topic.slug), children: [ R.text topic.title ] } ]
                 , R.p_ [ R.text topic.summary ]
-                , before topic
-                , progress topic
-                ]
-            }
-        , R.div
-            { className: "career-actions"
-            , children:
-                [ R.a { className: if isNext then "button primary" else "button", href: href (Topic topic.slug), children: [ R.text (studyLabel topic.status) ] }
-                , case questionsFor topic.slug of
-                    0 -> empty
-                    total -> R.a { className: "button", href: href (Drills topic.slug), children: [ R.text (counted total "questão" "questões") ] }
-                , case Array.find (\score -> score.slug == topic.slug) scores of
-                    Just score -> R.small_ [ R.text ("Acertou " <> show score.right <> " de " <> show score.total) ]
-                    Nothing -> empty
+                , facts topic
+                , R.div
+                    { className: "career-actions"
+                    , children:
+                        [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text (if topic.status == Learning then "Continuar" else "Estudar") ] }
+                        , drill topic
+                        ]
+                    }
                 ]
             }
         ]
     }
     where
     look = lookOf topic.slug
-    isNext = map _.slug next == Just topic.slug
 
-  basic topic = R.li
+  row :: Topic -> JSX
+  row topic = R.li
     { key: topic.slug
+    , className: "career-row " <> look.tone
     , children:
-        [ R.a
-            { className: "career-basic " <> look.tone
-            , href: href (Topic topic.slug)
-            , children:
-                [ R.span { className: "drill-scene", children: [ prop look.scene ] }
-                , R.span { className: "career-words", children: [ R.strong_ [ R.text topic.title ], R.small_ [ R.text (stateOf topic) ] ] }
-                ]
-            }
+        [ scene look
+        , R.div { className: "career-words", children: [ R.h3_ [ R.a { href: href (Topic topic.slug), children: [ R.text topic.title ] } ], facts topic ] }
+        , drill topic
         ]
     }
     where
     look = lookOf topic.slug
 
-  before topic = case Array.filter (\t -> Array.elem t.slug topic.prereqs && t.status /= Learned) topics of
-    [] -> empty
-    missing -> R.p
-      { className: "career-before"
-      , children:
-          [ R.text words.trail.easierAfter ] <> Array.intercalate [ R.text ", " ]
-            (map (\t -> [ R.a { key: t.slug, href: href (Topic t.slug), children: [ R.text t.title ] } ]) missing)
-      }
+  scene look = R.span { className: "drill-scene", children: [ prop look.scene ] }
+
+  drill topic = case questionsFor topic.slug of
+    0 -> empty
+    total -> R.a { className: "career-drill", href: href (Drills topic.slug), children: [ R.text (counted total "questão" "questões") ] }
+
+  facts topic = R.p
+    { className: "career-facts"
+    , children:
+        [ if percent topic == 0 then empty else R.span { className: "career-bar", style: R.css { "--done": show (percent topic) <> "%" } }
+        , R.span_ [ R.text (stateOf topic <> maybe "" (\score -> ", acertou " <> show score.right <> " de " <> show score.total) (Array.find (\score -> score.slug == topic.slug) scores)) ]
+        ]
+    }
 
   teacherChoice = case Teachers.available mine of
     [] -> empty
@@ -194,15 +174,6 @@ career { track: wanted, plan: { topics, tracks }, teachers, prefer, questionsFor
       , onChange: \name -> prefer chosen (if name == "" then Nothing else Just name)
       }
 
-progress :: Topic -> JSX
-progress topic = R.div
-  { className: "career-progress" <> (if topic.status == Learned then " is-done" else "")
-  , children:
-      [ R.span { className: "career-bar", style: R.css { "--done": show (percent topic) <> "%" } }
-      , R.small_ ([ R.text (stateOf topic) ] <> if topic.status == Learned then [ Icon.check ] else [])
-      ]
-  }
-
 percent :: Topic -> Int
 percent topic
   | topic.status == Learned = 100
@@ -213,12 +184,6 @@ stateOf topic
   | topic.status == Learned = "Concluída"
   | Array.null (goalsDone topic) = counted (Array.length topic.goals) "assunto" "assuntos"
   | otherwise = words.outOf (Array.length (goalsDone topic)) (Array.length topic.goals) <> " assuntos"
-
-studyLabel :: Status -> String
-studyLabel = case _ of
-  Learned -> "Rever"
-  Learning -> "Continuar"
-  _ -> "Estudar"
 
 core :: String
 core = "Core"
