@@ -19,9 +19,8 @@ import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
 import Data.Foldable (for_, traverse_)
 import Data.Int (toNumber)
-import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Number (cos, pi, sin, sqrt)
-import Data.String (Pattern(..), split)
 import Data.String.CodeUnits (length, slice)
 import Data.String.Regex (Regex, match)
 import Data.String.Regex.Flags (global)
@@ -52,14 +51,12 @@ import Web.Event.EventTarget (EventListener, addEventListener, eventListener, re
 import Web.HTML (window)
 import Web.HTML.HTMLDocument as HTMLDocument
 import Web.HTML.HTMLElement as HTMLElement
-import Web.HTML.Location as Location
 import Web.HTML.Window (document)
-import Web.HTML.Window as Window
 
 data Throw = Back | Away
 
 kinds :: Array String
-kinds = [ "is-repainting", "is-travelling", "is-diving", "is-forward", "is-backward", "is-folding", "is-dealing", "is-back", "is-away", "is-presenting" ]
+kinds = [ "is-repainting", "is-travelling", "is-folding", "is-dealing", "is-back", "is-away", "is-presenting" ]
 
 touched :: Ref (Maybe Element)
 touched = unsafePerformEffect (Ref.new Nothing)
@@ -74,12 +71,6 @@ follow = do
 
 running :: Ref (Maybe Transition)
 running = unsafePerformEffect (Ref.new Nothing)
-
-shown :: Ref String
-shown = unsafePerformEffect (currentHash >>= Ref.new)
-
-currentHash :: Effect String
-currentHash = window >>= Window.location >>= Location.hash
 
 wholePage :: Effect ParentNode
 wholePage = HTMLDocument.toParentNode <$> (window >>= document)
@@ -178,22 +169,6 @@ coverNow = do
   cover <- wholePage >>= first "main :is(.cover, .banner)"
   Array.head <$> Array.filterA isVisible (Array.fromFoldable cover)
 
-pictureTo :: String -> Effect (Maybe Element)
-pictureTo hash = do
-  links <- wholePage >>= every "main a" >>= Array.filterA (map (eq (Just hash)) <<< Element.getAttribute "href")
-  pictures <- traverse pictureOf links
-  Array.head <$> Array.filterA isVisible (Array.catMaybes pictures)
-  where
-  pictureOf link = artOf link >>= case _ of
-    Just own -> pure (Just own)
-    Nothing -> nearest ".subject" link >>= maybe (pure Nothing) artOf
-  artOf = first ":scope > .art" <<< Element.toParentNode
-
-placeOf :: String -> Int
-placeOf hash = fromMaybe (-1) (Array.elemIndex (fromMaybe "" (Array.index (split (Pattern "/") hash) 1)) places)
-  where
-  places = [ "", "vestibular", "notas", "mapa", "pagina", "trilha", "assunto", "revisao", "progresso" ]
-
 scenesOf :: Element -> Effect (Array String)
 scenesOf cover = do
   painted <- styled "background-image" cover
@@ -223,48 +198,26 @@ unnaming = unstyle "view-transition-name"
 
 travel :: Effect Unit -> Effect Unit
 travel update = do
-  from <- Ref.read shown
-  to <- currentHash
-  Ref.write to shown
-  named <- Ref.new []
-  let
-    name = traverse_ \element -> do
-      naming element
-      Ref.modify_ (flip Array.snoc element) named
-    clean = Ref.read named >>= traverse_ unnaming
-  cover <- coverNow
-  opened <- maybe (pure Nothing) (const (pictureTo to)) cover
+  named <- Ref.new Nothing
   canPlay <- Transition.isSupported
   isCalm <- isStill
-  when (canPlay && not isCalm) (name (opened <|> cover))
-  let direction = if placeOf to >= placeOf from then "is-forward" else "is-backward"
-  play [ "is-travelling", if isNothing opened then direction else "is-diving" ] (arrive { from, to, direction, isOpening: isJust opened, name, clean, update }) clean
+  let
+    clean = Ref.read named >>= traverse_ unnaming
+    name = do
+      clean
+      cover <- coverNow
+      traverse_ naming cover
+      Ref.write cover named
+  when (canPlay && not isCalm) name
+  play [ "is-travelling" ] (arrive name update) clean
 
-type Trip =
-  { from :: String
-  , to :: String
-  , direction :: String
-  , isOpening :: Boolean
-  , name :: Maybe Element -> Effect Unit
-  , clean :: Effect Unit
-  , update :: Effect Unit
-  }
-
-arrive :: Trip -> Aff Unit
-arrive { from, to, direction, isOpening, name, clean, update } = do
+arrive :: Effect Unit -> Effect Unit -> Aff Unit
+arrive name update = do
   flushed update
   playing <- liftEffect (Ref.read running)
   when (isJust playing) do
     coverReady 12
-    liftEffect do
-      clean
-      closed <- if isOpening then pure Nothing else pictureTo from
-      if isJust closed && placeOf to < placeOf from then do
-        everything <- root
-        toggled direction false everything
-        toggled "is-diving" true everything
-        name closed
-      else coverNow >>= name
+    liftEffect name
 
 fold :: Effect Unit -> Effect Unit
 fold update = do

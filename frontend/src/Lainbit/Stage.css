@@ -25,11 +25,11 @@
   }
 }
 
-.is-travelling, .is-folding {
-  & main :is(.cover, .banner) > .art {
-    view-transition-name: friend;
-  }
+.is-folding main :is(.cover, .banner) > .art {
+  view-transition-name: friend;
+}
 
+.is-travelling, .is-folding {
   & main :is(.cover, .banner) > .branch {
     view-transition-name: branch;
   }
@@ -47,17 +47,13 @@
   view-transition-name: sidebar;
 }
 
-:is(.is-travelling, .is-folding)::view-transition-group(*) {
-  animation-duration: 520ms;
+.is-travelling::view-transition-group(*), .is-travelling::view-transition-old(*), .is-travelling::view-transition-new(*) {
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+}
+
+.is-folding::view-transition-group(*) {
   animation-timing-function: cubic-bezier(0.5, 0, 0.15, 1);
-}
-
-.is-travelling::view-transition-old(root) {
-  animation-duration: 160ms;
-}
-
-.is-travelling::view-transition-new(root) {
-  animation-duration: 360ms;
 }
 
 ::view-transition-image-pair(land) {
@@ -68,43 +64,6 @@
   height: 100%;
   object-fit: cover;
   object-position: right bottom;
-}
-
-.is-forward, .is-backward {
-  &::view-transition-old(land), &::view-transition-new(land) {
-    animation: 520ms cubic-bezier(0.5, 0, 0.15, 1) both;
-    mix-blend-mode: normal;
-  }
-}
-
-.is-forward {
-  &::view-transition-old(land) {
-    animation-name: leave-left;
-  }
-
-  &::view-transition-new(land) {
-    animation-name: arrive-right;
-  }
-}
-
-.is-backward {
-  &::view-transition-old(land) {
-    animation-name: leave-right;
-  }
-
-  &::view-transition-new(land) {
-    animation-name: arrive-left;
-  }
-}
-
-.is-forward, .is-backward {
-  &::view-transition-old(land):only-child {
-    animation-name: vanish;
-  }
-
-  &::view-transition-new(land):only-child {
-    animation-name: appear;
-  }
 }
 
 ::view-transition-group(friend), ::view-transition-group(branch) {
@@ -136,24 +95,6 @@
   }
 }
 
-.is-diving::view-transition-group(land) {
-  border-radius: 16px;
-  overflow: clip;
-}
-
-.is-diving::view-transition-old(land), .is-diving::view-transition-new(land) {
-  animation-duration: 340ms;
-}
-
-::view-transition-image-pair(friend) {
-  animation: hop 520ms ease-in-out;
-}
-
-.is-travelling::view-transition-old(friend), .is-travelling::view-transition-new(friend) {
-  height: 100%;
-  object-fit: contain;
-}
-
 .is-dealing {
   & .flashcard {
     view-transition-name: card;
@@ -183,60 +124,6 @@
 
   &::view-transition-old(answer) {
     animation-duration: 140ms;
-  }
-}
-
-@keyframes leave-left {
-  to {
-    transform: translateX(-100%);
-  }
-}
-
-@keyframes arrive-right {
-  from {
-    transform: translateX(100%);
-  }
-}
-
-@keyframes leave-right {
-  to {
-    transform: translateX(100%);
-  }
-}
-
-@keyframes arrive-left {
-  from {
-    transform: translateX(-100%);
-  }
-}
-
-@keyframes appear {
-  from {
-    opacity: 0;
-  }
-}
-
-@keyframes vanish {
-  to {
-    opacity: 0;
-  }
-}
-
-@keyframes hop {
-  0%, 100% {
-    transform: none;
-  }
-
-  12% {
-    transform: translateY(5px) scale(1.05, 0.93);
-  }
-
-  48% {
-    transform: translateY(-46px) rotate(-5deg) scale(0.97, 1.04);
-  }
-
-  86% {
-    transform: translateY(4px) scale(1.06, 0.92);
   }
 }
 
