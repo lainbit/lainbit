@@ -1,6 +1,10 @@
-import numpy as np,cairo,math,sys
+import numpy as np,cairo,math,sys,os
 from PIL import Image,ImageFilter
-W,H,R,K=2600,420,800,2
+W,H,R=int(os.environ.get("PAINT_W","2600")),int(os.environ.get("PAINT_H","420")),800
+A=W*H/(2600*420)
+T=float(os.environ.get("PAINT_TREE",".74"))
+K=int(os.environ.get("PAINT_SCALE","2"))
+CRISP=os.environ.get("PAINT_CRISP")=="1"
 X=lambda r:W-R-r
 hexa=lambda h:np.array([int(h[i:i+2],16) for i in (1,3,5)],float)/255
 def ramp(stops,t):
@@ -102,14 +106,14 @@ def fallen(c,P,rng,tx):
         c.save();c.translate(x[i],y[i]);c.rotate(rng.normal(0,.5));c.scale(rng.uniform(1.6,3),rng.uniform(.7,1.2));c.arc(0,0,1,0,7);c.restore();c.set_source_rgba(*ramp(P['bloom'],rng.uniform(.25,.85)),.85);c.fill()
 def finish(s,rng,grain=.02):
     a=pixels(s)[...,:3].astype(float)/255;b=np.asarray(Image.fromarray((a*255).astype('u1')).filter(ImageFilter.GaussianBlur(14*K)),float)/255
-    lum=b.max(2,keepdims=True);a=1-(1-a)*(1-b*np.clip(lum-.5,0,1)*.45);g=rng.normal(0,1,(H*K//2,W*K//2));g=np.asarray(Image.fromarray(g.astype('f4')).resize((W*K,H*K),Image.BILINEAR));a+=(g*grain)[...,None]
+    lum=b.max(2,keepdims=True);a=1-(1-a)*(1-b*np.clip(lum-.5,0,1)*(0 if CRISP else .45));g=rng.normal(0,1,(H*K,W*K)) if CRISP else np.asarray(Image.fromarray(rng.normal(0,1,(H*K//2,W*K//2)).astype('f4')).resize((W*K,H*K),Image.BILINEAR));a+=(g*grain*(0 if CRISP else 1))[...,None]
     return Image.fromarray((np.clip(a,0,1)*255).astype('u1'))
 def scene(P,seed=4,with_tree=True):
     rng=np.random.default_rng(seed);f=underpaint(P,rng);s,c=surface(f)
-    strokes(c,f,rng,9000,30,11,.35,-.03,.1,.012);strokes(c,f,rng,26000,13,4.5,.42,-.03,.16,.016);stars(c,P,rng);orb(c,P);tx=X(24)
+    strokes(c,f,rng,int(9000*A),30,11,.35,-.03,.1,.012);strokes(c,f,rng,int(26000*A),13,4.5,.42,-.03,.16,.016);stars(c,P,rng);orb(c,P);tx=X(24)
     f2=pixels(s)[...,:3].astype(float)/255
     meadow(c,P,rng,tx if with_tree else -9999)
-    if with_tree: tree(c,P,rng,tx,H-knoll(tx)+6,.74);fallen(c,P,rng,tx)
+    if with_tree: tree(c,P,rng,tx,H-knoll(tx)+6,T);fallen(c,P,rng,tx)
     return finish(s,rng)
 NIGHT=dict(sky=['#14123a','#221d57','#3a2f7c','#5d4a9e','#8a68b4'],orb=(X(250),176),orb_size=36,halo='#ffe9c9',disc=('#fffdf2','#f3d9b4'),craters=True,glow='#c9a9e8',shine=.85,cloud=['#2c2566','#5b4a9c','#b493d6','#f3d3ee'],cloudiness=.6,stars=420,
  far=[(150,90,260,'#4a3f8a','#8d72bd'),(118,56,170,'#352d70','#6f5aa8'),(96,34,90,'#262157','#4c3f88')],
