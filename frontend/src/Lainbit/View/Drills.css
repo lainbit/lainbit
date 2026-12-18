@@ -92,22 +92,43 @@
   }
 }
 
-.drill-sticker {
+.drill-scene {
   position: relative;
-  display: grid;
+  display: block;
   flex: none;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--tone);
-  place-items: center;
+  height: 124px;
+  border-radius: 22px;
+  background: var(--thumb) center bottom / cover no-repeat, var(--air, var(--tone));
 
-  & .prop {
-    display: block;
-    width: 42px;
-    height: 42px;
+  & > :is(.prop, .art) {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    width: 104px;
+    height: 94px;
     object-fit: contain;
+    object-position: center bottom;
+    transform: translateX(-50%);
+    transition: transform 200ms ease-out;
     user-select: none;
+  }
+
+  & > .art {
+    width: 150px;
+    height: 104px;
+  }
+
+  .drill-top & {
+    width: 92px;
+    height: 72px;
+    margin-top: 8px;
+    border-radius: 18px;
+
+    & > .prop {
+      bottom: 8px;
+      width: 62px;
+      height: 54px;
+    }
   }
 }
 
@@ -126,12 +147,12 @@
 
 .drill-groups {
   display: grid;
-  gap: 32px;
+  gap: 40px;
 
   & h3 {
-    margin-bottom: 8px;
+    margin-bottom: 20px;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 600;
     letter-spacing: 0;
   }
@@ -266,27 +287,70 @@ main > .drill-training {
 
 .drill-subjects {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4px 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 18px;
 
   @media (max-width: 760px) {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+}
+
+.drill-tile.is-wide {
+  grid-column: span 2;
+
+  & .drill-scene {
+    background-position: center 48%;
+  }
+
+  @media (max-width: 760px) {
+    order: -1;
   }
 }
 
 .drill-subject {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  margin-inline: -12px;
-  padding: 10px 12px;
-  border-radius: 20px;
+  display: grid;
+  gap: 10px;
+  border-radius: 22px;
   color: var(--text);
-  transition: background-color 150ms ease-out;
 
   &:hover {
-    background: var(--raised);
     text-decoration: none;
+  }
+
+  & .drill-words {
+    gap: 2px;
+    padding-inline: 4px;
+  }
+
+  & strong {
+    font-size: 17px;
+  }
+
+  @media (hover: hover) {
+    &:hover .drill-scene > :is(.prop, .art) {
+      transform: translate(-50%, -6px);
+    }
+  }
+
+  @media (max-width: 760px) {
+    & .drill-scene {
+      height: 104px;
+    }
+
+    & .drill-scene > .prop {
+      width: 86px;
+      height: 78px;
+    }
+
+    & .drill-scene > .art {
+      width: 130px;
+      height: 90px;
+    }
+
+    & strong {
+      font-size: 16px;
+    }
   }
 }
 

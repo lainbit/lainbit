@@ -1,8 +1,10 @@
 module Lainbit.View.Drills.Subjects
   ( Subject
+  , Look
   , lookOf
-  , subjectRow
-  , sticker
+  , subjectTile
+  , mixedTile
+  , sceneView
   , goal
   , bears
   , thousands
@@ -16,61 +18,65 @@ import Data.Maybe (Maybe(..), maybe)
 import Data.String.CodeUnits as String
 import Data.Tuple (Tuple(..))
 import Foreign.Object as Object
-import Lainbit.Art (prop)
+import Lainbit.Art (art, prop)
 import Lainbit.Exam.Days (fromIso, toIso)
 import Lainbit.Exam.Questions (Answer)
 import Lainbit.Route (Route(..), href)
-import Lainbit.Tone (trackTone)
 import React.Basic (JSX)
 import React.Basic.DOM as R
 
-type Subject = { slug :: String, scene :: String, tone :: String, title :: String, fact :: String }
+type Subject = { slug :: String, look :: Look, title :: String, fact :: String }
 
 type Look = { scene :: String, tone :: String }
 
 lookOf :: String -> Look
-lookOf slug = { scene, tone: "tone-" <> trackTone scene }
+lookOf = case _ of
+  "portugues-concursos" -> dressed "Portuguese" "yellow"
+  "direito-administrativo" -> dressed "CivilService" "blue"
+  "administracao-publica" -> dressed "Software" "pink"
+  "direito-constitucional" -> dressed "History" "orange"
+  "informatica-concursos" -> dressed "Foundations" "lime"
+  "raciocinio-logico" -> dressed "Theory" "purple"
+  "matematica-concursos" -> dressed "SchoolMath" "green"
+  "redacao-concursos" -> dressed "Writing" "coral"
+  "direito-civil" -> dressed "Courts" "sand"
+  "processo-civil" -> dressed "calendar" "blue"
+  "direito-penal" -> dressed "Police" "coral"
+  "processo-penal" -> dressed "Networks" "yellow"
+  "legislacao-penal-especial" -> dressed "flask" "purple"
+  "direitos-humanos" -> dressed "Geography" "pink"
+  "direito-do-trabalho" -> dressed "Career" "green"
+  "processo-do-trabalho" -> dressed "clock" "orange"
+  "direito-previdenciario" -> dressed "SocialSecurity" "lime"
+  "direito-tributario" -> dressed "Revenue" "sand"
+  "contabilidade-geral" -> dressed "Core" "coral"
+  "estatistica-concursos" -> dressed "Mathematics" "blue"
+  "matematica-financeira" -> dressed "Algorithms" "lime"
+  "conhecimentos-bancarios" -> dressed "Banking" "purple"
+  "vendas-negociacao" -> dressed "Society" "green"
+  _ -> dressed "CivilService" "blue"
   where
-  scene = sceneOf slug
+  dressed scene tone = { scene, tone: "tone-" <> tone }
 
-sceneOf :: String -> String
-sceneOf = case _ of
-  "portugues-concursos" -> "Portuguese"
-  "raciocinio-logico" -> "Algorithms"
-  "matematica-concursos" -> "SchoolMath"
-  "informatica-concursos" -> "Foundations"
-  "direito-constitucional" -> "History"
-  "direito-administrativo" -> "Core"
-  "redacao-concursos" -> "Writing"
-  "direito-civil" -> "Courts"
-  "processo-civil" -> "Courts"
-  "direito-do-trabalho" -> "Career"
-  "processo-do-trabalho" -> "Career"
-  "direito-penal" -> "Police"
-  "processo-penal" -> "Police"
-  "legislacao-penal-especial" -> "Police"
-  "direitos-humanos" -> "Society"
-  "contabilidade-geral" -> "Revenue"
-  "direito-tributario" -> "Revenue"
-  "estatistica-concursos" -> "Mathematics"
-  "conhecimentos-bancarios" -> "Banking"
-  "matematica-financeira" -> "Banking"
-  "vendas-negociacao" -> "Society"
-  "direito-previdenciario" -> "SocialSecurity"
-  _ -> "CivilService"
+sceneView :: JSX -> JSX
+sceneView picture = R.span { className: "drill-scene", children: [ picture ] }
 
-sticker :: String -> JSX
-sticker scene = R.span { className: "drill-sticker", children: [ prop scene ] }
+subjectTile :: Subject -> JSX
+subjectTile { slug, look, title, fact } = tile "" { slug, tone: look.tone, picture: prop look.scene, title, fact }
 
-subjectRow :: Subject -> JSX
-subjectRow { slug, scene, tone, title, fact } = R.li
+mixedTile :: JSX
+mixedTile = tile " is-wide" { slug: "todas", tone: "tone-purple", picture: art "cards", title: "Tudo misturado", fact: "Deixe o ursinho sortear de todas as disciplinas" }
+
+tile :: String -> { slug :: String, tone :: String, picture :: JSX, title :: String, fact :: String } -> JSX
+tile kind { slug, tone, picture, title, fact } = R.li
   { key: slug
+  , className: "drill-tile" <> kind
   , children:
       [ R.a
           { className: "drill-subject " <> tone
           , href: href (Drills slug)
           , children:
-              [ sticker scene
+              [ sceneView picture
               , R.span { className: "drill-words", children: [ R.strong_ [ R.text title ], R.span_ [ R.text fact ] ] }
               ]
           }

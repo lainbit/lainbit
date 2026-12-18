@@ -15,7 +15,7 @@ import Effect (Effect)
 import Effect.Ref as Ref
 import Foreign.Object as Object
 import Lainbit.Api as Api
-import Lainbit.Art (art, edge)
+import Lainbit.Art (art, edge, prop)
 import Lainbit.Dom (onWindowKey)
 import Lainbit.Dom.Element as Element
 import Lainbit.Exam.Questions (Answers, Question, Shelf)
@@ -25,7 +25,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Types (Topic)
-import Lainbit.View.Drills.Subjects (bears, counted, goal, lookOf, sticker, subjectRow, thousands)
+import Lainbit.View.Drills.Subjects (Look, bears, counted, goal, lookOf, mixedTile, sceneView, subjectTile, thousands)
 import Lainbit.View.Exam.Paper (Mark(..), paperUnder)
 import Lainbit.View.Exam.Questions (addCard)
 import Lainbit.View.Icon as Icon
@@ -252,23 +252,20 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     onward = Array.catMaybes
       [ latest <#> \slug -> (subject slug) { title = "Continuar " <> titleOf slug, fact = hitsOf slug }
       , if missed == 0 then Nothing
-        else Just { slug: "erradas", scene: "pencil", tone: "tone-coral", title: "Refazer erradas", fact: counted missed "questão" "questões" <> " para acertar" }
+        else Just { slug: "erradas", look: retryLook, title: "Refazer erradas", fact: counted missed "questão" "questões" <> " para acertar" }
       , weakest <#> \slug -> (subject slug) { title = "Reforçar " <> titleOf slug, fact = hitsOf slug }
-      , Just { slug: "todas", scene: "cards", tone: "tone-lime", title: "Tudo misturado", fact: "Questões de todas as disciplinas" }
       ]
 
-    subject slug =
-      let
-        dressed = lookOf slug
-      in
-        { slug, scene: dressed.scene, tone: dressed.tone, title: titleOf slug, fact: counted (countOf slug) "questão" "questões" }
+    subject slug = { slug, look: lookOf slug, title: titleOf slug, fact: counted (countOf slug) "questão" "questões" }
 
     countOf slug = fromMaybe 0 (Object.lookup slug topicCounts)
 
-    onwardSection = R.section_
-      [ R.h2_ [ R.text (if Array.null mine then "Sem escolher" else "Para você agora") ]
-      , R.ul { className: "drill-subjects", children: map subjectRow onward }
-      ]
+    onwardSection =
+      if Array.null onward then empty
+      else R.section_
+        [ R.h2_ [ R.text "Para você agora" ]
+        , R.ul { className: "drill-subjects", children: map subjectTile onward }
+        ]
 
     chooser = R.section
       { className: "drill-chooser"
@@ -285,11 +282,11 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
         { key: group.name
         , children:
             [ R.h3_ [ R.text group.name ]
-            , R.ul { className: "drill-subjects", children: map (subjectRow <<< noted <<< subject) (Array.sortWith (negate <<< countOf) slugs) }
+            , R.ul { className: "drill-subjects", children: map (subjectTile <<< noted <<< subject) (Array.sortWith (negate <<< countOf) slugs) <> (if group.mixed then [ mixedTile ] else []) }
             ]
         }
 
-    noted row = row { fact = row.fact <> maybe "" (\s -> ", acertou " <> show s.right <> " de " <> show s.total) (scoreOf row.slug) }
+    noted row = row { fact = maybe row.fact (\s -> "Acertou " <> show s.right <> " de " <> show s.total) (scoreOf row.slug) }
 
     examChoice =
       if Array.length examOptions > 1 || chosenExam /= "" then select
@@ -432,8 +429,8 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       else R.p { className: "muted question-credit", children: [ R.text ("Provas e gabaritos oficiais de " <> listed bancas <> ".") ] }
 
     look
-      | retrying = { scene: "pencil", tone: "tone-coral" }
-      | topic == "" = { scene: "cards", tone: "tone-lime" }
+      | retrying = retryLook
+      | topic == "" = { scene: "cards", tone: "tone-purple" }
       | otherwise = lookOf topic
 
     name
@@ -448,7 +445,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
               { className: "cover tone-blue"
               , children: [ edge, art "CivilService", R.h1_ [ R.text "Questões de concursos" ], totalView ]
               }
-          , R.div { className: "sheet drills tone-blue", children: [ goal today mine ] <> (if Array.null mine then [ chooser, onwardSection ] else [ onwardSection, chooser ]) <> [ credit ] }
+          , R.div { className: "sheet drills tone-blue", children: [ goal today mine ] <> [ onwardSection, chooser, credit ] }
           ]
       }
 
@@ -459,7 +456,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
           , R.header
               { className: "drill-top"
               , children:
-                  [ sticker look.scene
+                  [ sceneView (prop look.scene)
                   , R.div { className: "drill-words", children: [ R.h1_ [ R.text name ], R.span_ [ R.text progress ] ] }
                   , bears today mine
                   ]
@@ -471,16 +468,22 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
 
   pure (if training then trainingView else choosingView)
 
-groups :: Array { name :: String, slugs :: Array String }
+retryLook :: Look
+retryLook = { scene: "pencil", tone: "tone-coral" }
+
+groups :: Array { name :: String, mixed :: Boolean, slugs :: Array String }
 groups =
   [ { name: "Caem em quase todo concurso"
+    , mixed: true
     , slugs: [ "portugues-concursos", "raciocinio-logico", "matematica-concursos", "informatica-concursos", "direito-constitucional", "direito-administrativo", "administracao-publica" ]
     }
   , { name: "Direito"
-    , slugs: [ "direito-civil", "processo-civil", "direito-penal", "processo-penal", "legislacao-penal-especial", "direitos-humanos", "direito-tributario", "direito-do-trabalho", "processo-do-trabalho", "direito-previdenciario" ]
+    , mixed: false
+    , slugs: [ "direito-civil", "processo-civil", "direito-penal", "processo-penal", "legislacao-penal-especial", "direitos-humanos", "direito-do-trabalho", "processo-do-trabalho", "direito-previdenciario" ]
     }
-  , { name: "Contas e bancos"
-    , slugs: [ "contabilidade-geral", "estatistica-concursos", "matematica-financeira", "conhecimentos-bancarios", "vendas-negociacao" ]
+  , { name: "Contas, impostos e bancos"
+    , mixed: false
+    , slugs: [ "contabilidade-geral", "direito-tributario", "estatistica-concursos", "matematica-financeira", "conhecimentos-bancarios", "vendas-negociacao" ]
     }
   ]
 
