@@ -1,0 +1,117 @@
+[
+ {
+  "id": "prefestanciainformatica-2022-32",
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O DNS (domain name system) permite a tradução de nomes de hospedeiro para endereços IP, provendo um serviço de diretório para a Internet. O DNS é um protocolo da camada de",
+  "options": [
+   "enlace.",
+   "transporte.",
+   "rede.",
+   "aplicação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_046_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_046_01.PDF"
+ },
+ {
+  "id": "prefestanciainformatica-2022-33",
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No sistema operacional Linux, os diretórios possuem funções específicas. Assinale a opção que apresenta o diretório que mantém arquivos de configuração específicos para o sistema operacional e serviços.",
+  "options": [
+   "/tmp",
+   "/root",
+   "/etc",
+   "/home"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_046_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_046_01.PDF"
+ },
+ {
+  "id": "prefestanciainformatica-2022-34",
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Windows permite integração com assistente de voz para a execução de uma série de tarefas, sem que seja necessário o uso do teclado ou do mouse. O assistente de voz do Windows é denominado",
+  "options": [
+   "Edge.",
+   "Cortana.",
+   "Explorer.",
+   "One Note."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_046_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_046_01.PDF"
+ },
+ {
+  "id": "prefestanciainformatica-2022-35",
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na arquitetura cliente-servidor, se uma aplicação está sendo provida para uma grande quantidade de usuários de uma empresa, então essa aplicação",
+  "options": [
+   "executa e armazena os dados gravados pelos usuários nas suas estações de trabalho.",
+   "executa em um computador central, que somente um usuário por vez pode utilizar.",
+   "não possui um computador servidor de banco de dados, sendo necessário processar e armazenar dados em arquivos textos na estação de trabalho de cada usuário.",
+   "possui banco de dados centralizado em um computador considerado servidor, que os usuários acessam por meio de um navegador de Internet."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_046_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_046_01.PDF"
+ },
+ {
+  "id": "prefestanciainformatica-2022-36",
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa disponibiliza o contracheque dos seus funcionários em um ambiente de computação em nuvem; cada funcionário necessita de um nome de usuário e senha para acessar um portal e ter acesso às informações do seu contracheque; eles somente conseguem o acesso se estiverem utilizando alguma estação de trabalho no escritório da empresa, que possui conexão privada ao ambiente de computação em nuvem."
+   }
+  ],
+  "statement": "Nessa situação, o formato utilizado é do tipo",
+  "options": [
+   "intranet.",
+   "Internet.",
+   "rede local.",
+   "banco de dados distribuído."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_046_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_046_01.PDF"
+ }
+]

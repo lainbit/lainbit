@@ -1,0 +1,112 @@
+[
+ {
+  "id": "apexauditoria-2022-57",
+  "exam": "apexauditoria",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Auditoria Interna)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O Tribunal de Contas da União (TCU) possui jurisdição sobre os responsáveis por entidades dotadas de personalidade jurídica de direito",
+  "options": [
+   "privado que recebem contribuições fiscais e que prestam atividades de interesse público, a exemplo do Sistema S.",
+   "público que recebem contribuições fiscais e que prestam serviço público ou social, a exemplo do Sistema S.",
+   "privado que recebem contribuições parafiscais e que prestam serviço de interesse público ou social, a exemplo do Sistema S.",
+   "privado que recebem contribuições parafiscais e que prestam qualquer tipo de atividade, a exemplo do Sistema S."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_002_01.PDF"
+ },
+ {
+  "id": "apexauditoria-2022-58",
+  "exam": "apexauditoria",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Auditoria Interna)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Sistema S consiste em entidades",
+  "options": [
+   "paraestatais sem fins lucrativos e que não pertencem à administração direta ou indireta.",
+   "estatais sem fins lucrativos e que pertencem à administração indireta.",
+   "paraestatais com fins lucrativos e que pertencem à administração indireta.",
+   "paraestatais sem fins lucrativos e que pertencem à administração indireta."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_002_01.PDF"
+ },
+ {
+  "id": "apexauditoria-2022-59",
+  "exam": "apexauditoria",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Auditoria Interna)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando as atividades de prestação de contas das entidades do Sistema S, em relação à jurisprudência do TCU, é correto afirmar que, na execução de suas despesas, as entidades devem",
+  "options": [
+   "adotar regulamentos próprios, livres do excesso de procedimentos burocráticos, em consonância com os princípios gerais que norteiam a execução da despesa pública.",
+   "adotar regulamentos próprios, livres do excesso de procedimentos burocráticos, em consonância com as atividades realizadas pelas entidades privadas.",
+   "seguir a Lei de Licitações aplicada ao serviço público regular.",
+   "seguir a Lei de Licitações apenas para despesas de grande vulto; as demais despesas podem seguir regulamentos próprios."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_002_01.PDF"
+ },
+ {
+  "id": "apexauditoria-2022-60",
+  "exam": "apexauditoria",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Auditoria Interna)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação à contratação de colaboradores por parte das entidades do Sistema S, à luz da jurisprudência do TCU, é correto afirmar que",
+  "options": [
+   "as entidades estão obrigadas a realizar concurso público para o provimento de suas vagas de trabalho.",
+   "a criação de vagas e cargos está condicionada às definições e aprovações impostas pela Secretaria das Estatais do Ministério da Economia, sendo facultativa a realização de processos seletivos externos e internos.",
+   "as entidades têm independência para a criação de seus cargos e, à sua discricionariedade, para a realização de processos seletivos externos e internos.",
+   "as entidades estão obrigadas a realizar concurso público e o limite de contratação está sujeito às definições impostas pela Secretaria das Estatais do Ministério da Economia."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_002_01.PDF"
+ },
+ {
+  "id": "apexauditoria-2022-69",
+  "exam": "apexauditoria",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Auditoria Interna)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O princípio básico voltado à segurança da informação que permite ao usuário recuperar uma informação em sua forma original é a",
+  "options": [
+   "confidencialidade.",
+   "autenticidade.",
+   "disponibilidade.",
+   "integralidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_002_01.PDF"
+ }
+]

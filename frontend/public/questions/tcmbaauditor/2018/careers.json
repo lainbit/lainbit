@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "tcmbaauditor-2018-1",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Com relação às ideias do texto 1A1AAA, assinale a opção correta.",
+  "options": [
+   "Infere-se do texto que seu autor considera a greve um crime moral, um delito contra a natureza do mundo e da sociedade.",
+   "Argumenta-se, no texto, em favor de uma lógica natural que explique a articulação das tensões sociais que a greve manifesta.",
+   "Conclui-se do texto que a intolerância com relação à greve advém da ignorância da complexidade de seus efeitos sobre os membros de uma sociedade.",
+   "De acordo com o texto, a percepção do senso comum sobre a burguesia é a de que esta é uma classe social cujos membros são caracterizados pelo comportamento tirânico e dominador.",
+   "Infere-se do texto que é inadequada a aplicação do pensamento racional à compreensão das relações sociais."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF",
+  "support": [
+   {
+    "text": "Texto 1A1AAA"
+   },
+   {
+    "text": "Ainda existem pessoas para as quais a greve é um “escândalo”: isto é, não só um erro, uma desordem ou um delito, mas também um crime moral, uma ação intolerável que perturba a própria natureza. “Inadmissível”, “escandalosa”, “revoltante”, dizem alguns leitores do Figaro, comentando uma greve recente. Para dizer a verdade, trata-se de uma linguagem do tempo da Restauração, que exprime a sua mentalidade profunda. É a época em que a burguesia, que assumira o poder havia pouco tempo, executa uma espécie de junção entre a moral e a natureza, oferecendo a uma a garantia da outra. Temendo-se a naturalização da moral, moraliza-se a natureza; finge-se confundir a ordem política e a ordem natural, e decreta-se imoral tudo o que conteste as leis estruturais da sociedade que se quer defender. Para os prefeitos de Carlos X, assim como para os leitores do Figaro de hoje, a greve constitui, em primeiro lugar, um desafio às prescrições da razão moralizada: “fazer greve é zombar de todos nós”, isto é, mais do que infringir uma legalidade cívica, é infringir uma legalidade “natural”, atentar contra o bom senso, misto de moral e lógica, fundamento filosófico da sociedade burguesa."
+   },
+   {
+    "text": "Nesse caso, o escândalo provém de uma ausência de lógica: a greve é escandalosa porque incomoda precisamente aqueles a quem ela não diz respeito. É a razão que sofre e se revolta: a causalidade direta, mecânica, essa causalidade é perturbada; o efeito se dispersa incompreensivelmente longe da causa, escapa-lhe, o que é intolerável e chocante. Ao contrário do que se poderia pensar sobre os sonhos da burguesia, essa classe tem uma concepção tirânica, infinitamente suscetível, da causalidade: o fundamento da moral que professa não é de modo algum mágico, mas, sim, racional. Simplesmente, trata-se de uma racionalidade linear, estreita, fundada, por assim dizer, numa correspondência numérica entre as causas e os efeitos. O que falta a essa racionalidade é, evidentemente, a ideia das funções complexas, a imaginação de um desdobramento longínquo dos determinismos, de uma solidariedade entre os acontecimentos, que a tradição materialista sistematizou sob o nome de totalidade."
+   },
+   {
+    "text": "Roland Barthes. O usuário da greve. In: R. Barthes. Mitologias. Tradução de Rita Buongermino, Pedro de Souza e Rejane Janowitzer. Rio de Janeiro: DIFEL, 2007, p. 135-6 (com adaptações).",
+    "kind": "source"
+   }
+  ]
+ },
+ {
+  "id": "tcmbaauditor-2018-8",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O diretor de uma montadora de veículos necessita tomar uma decisão acerca da continuidade ou não de um dos produtos vendidos no Brasil. Para tanto, solicitou um relatório sobre as vendas de carros da marca do último trimestre de 2018, por faixa de preço, região, modelo e cor. Nessa situação, no contexto de análise da informação, o relatório representa",
+  "options": [
+   "conhecimento.",
+   "inteligência.",
+   "dados.",
+   "informação.",
+   "sabedoria."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-9",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando os conceitos de banco de dados relacionais, assinale a opção correta a respeito das propriedades de uma tupla.",
+  "options": [
+   "A tupla tem o mesmo significado e as mesmas propriedades de uma tabela.",
+   "Os componentes de uma tupla são ordenados da esquerda para a direita.",
+   "Cada tupla contém exatamente um valor para cada um de seus atributos.",
+   "Um subconjunto de uma tupla não é considerado uma tupla.",
+   "Uma tupla nunca é vazia, seu grau pode variar de 1 até n."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-10",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A respeito de entidades, relacionamentos e tipos de chave, assinale a opção correta.",
+  "options": [
+   "Uma entidade fraca não possui seus próprios atributos chave.",
+   "Toda relação deve possuir somente uma chave primária de atributo único.",
+   "Um identificador ou chave é usado para determinar exclusivamente uma instância de um relacionamento entre entidades.",
+   "A abordagem entidade-relacionamento permite somente relacionamentos binários e dos tipos 1:1 e 1:n.",
+   "Uma entidade forte existe no banco de dados e possui atributos que a identificam sem que ela precise estar associada a outra entidade identificadora."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-11",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Acerca de modelagem dimensional, assinale a opção correta.",
+  "options": [
+   "As granularidades fundamentais para classificar todas as tabelas fato de um modelo dimensional são: transacional, snapshot periódico e snapshot acumulado.",
+   "Os fatos e dimensões não são tabelas do banco de dados, pois, no modelo dimensional, são componentes do cubo de um data warehouse.",
+   "No modelo estrela, as dimensões são normalizadas para tornar mais ágeis as consultas analíticas.",
+   "O modelo floco de neve (SnowFlake) aumenta o espaço de armazenamento dos dados dimensionais, pois acrescenta várias tabelas ao modelo, todavia torna mais simples a navegação por software que utilizarão o banco de dados.",
+   "Os códigos e as descrições associadas, usadas como nomes de colunas em relatórios e como filtros em consultas, não devem ser gravados em tabelas dimensionais."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-12",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção correta a respeito do CRISP-DM.",
+  "options": [
+   "CRISP-DM é uma suíte de ferramentas proprietárias que vem se tornando um padrão da indústria para mineração de dados, uma vez que fornece um plano completo e tecnologias para a realização de um projeto de mineração de dados.",
+   "A verificação da qualidade dos dados é uma atividade da fase de entendimento dos dados.",
+   "Durante a fase de preparação dos dados, é realizado um inventário de requisitos, suposições e restrições de recursos.",
+   "Na fase de avaliação dos dados, são realizadas as atividades de identificar valores especiais dos dados e catalogar seu significado.",
+   "Na fase de preparação dos dados, são realizadas as atividades de analisar o potencial de implantação de cada resultado e estimar o potencial de melhoria do processo atual."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-13",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A respeito das técnicas e(ou) métodos de mineração de dados, assinale a opção correta.",
+  "options": [
+   "O agrupamento (ou clustering) realiza identificação de grupos de dados que apresentam coocorrência.",
+   "A classificação realiza o aprendizado de uma função que pode ser usada para mapear os valores associados aos dados em um ou mais valores reais.",
+   "A regressão ou predição promove o aprendizado de uma função que pode ser usada para mapear dados em uma de várias classes discretas definidas previamente, bem como encontrar tendências que possam ser usadas para entender e explorar padrões de comportamento dos dados.",
+   "As regras de associação identificam grupos de dados, em que os dados têm características semelhantes aos do mesmo grupo e os grupos têm características diferentes entre si.",
+   "Os métodos de classificação supervisionada podem ser embasados em separabilidade (entropia), utilizando árvores de decisão e variantes, e em particionamento, utilizando SVM (support vector machines)."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-14",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Acerca de big data, assinale a opção correta.",
+  "options": [
+   "A utilização de big data nas organizações não é capaz de transformar os seus processos de gestão e cultura.",
+   "Sistemas de recomendação são métodos baseados em computação distribuída, que proveem uma interface para programação de clusters, a fim de recomendar os tipos certos de dados e processar grandes volumes de dados.",
+   "Pode-se recorrer a software conhecidos como scrapers para coletar automaticamente e visualizar dados que se encontram disponíveis em sítios de navegabilidade ruim ou em bancos de dados difíceis de manipular.",
+   "As ações inerentes ao processo de preparação de dados incluem detecção de anomalias, deduplicação, desambiguação de entradas e mineração de dados.",
+   "O termo big data se baseia em cinco Vs: velocidade, virtuosidade, volume, vantagem e valor."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-15",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Acerca de visualização e análise exploratória de dados, assinale a opção correta.",
+  "options": [
+   "As variáveis são características que podem ser observadas ou medidas em cada elemento pesquisado, sendo classificadas em inteiras, textuais ou imagens.",
+   "A entrada de dados deve assumir convenções tais como: os dados devem estar no formato de matriz; cada linha da matriz deve ter pelo menos um atributo identificador; e cada coluna da matriz deve ter um nome distinto.",
+   "A informação de uma ou mais variáveis que não estiver disponível (por exemplo, falta de resposta, rasura etc.) deve ser marcada (ou indicada) com zero.",
+   "Um arquivo csv (comma separated values), no qual as colunas de um conjunto de dados são separadas por vírgula, pode ser aberto em qualquer editor de texto ou planilha eletrônica.",
+   "A eliminação completa (casewise deletion) consiste em eliminar os arquivos que apresentem mais de um dado perdido."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-16",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O controle destinado a investigar a atividade administrativa bem como o resultado alcançado pelo ato praticado de acordo com a conveniência e oportunidade da administração é denominado controle",
+  "options": [
+   "administrativo.",
+   "legislativo.",
+   "de legalidade.",
+   "de mérito.",
+   "interno."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-17",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Carta Magna, em seu art. 74, determina que o sistema de controle interno deve ser mantido pelos três poderes de forma integrada, tendo como um dos seus principais alvos",
+  "options": [
+   "promover a padronização e a consolidação das contas nacionais.",
+   "exercer o controle das operações de crédito, avais e garantias bem como dos direitos e haveres da União.",
+   "apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal na administração direta e indireta.",
+   "elaborar e executar a programação financeira da União.",
+   "aplicar, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-18",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O exercício direto do controle parlamentar pode ser exercido",
+  "options": [
+   "pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União (TCU).",
+   "pelo Poder Judiciário, com a autorização do Senado.",
+   "pelo Congresso Nacional, com o auxílio do Ministério Público.",
+   "pelo Poder Judiciário, com o apoio da Controladoria Geral da República.",
+   "pelos próprios órgãos do Congresso Nacional, a exemplo das comissões parlamentares."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-19",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O controle da administração pública pelos tribunais de contas",
+  "options": [
+   "compreende, para fins de registro, a apreciação da legalidade dos atos de admissão de pessoal, a qualquer título, salvo os de nomeações para os cargos em comissão, bem como os atos de concessões de aposentadorias, reformas e pensões.",
+   "alcança os órgãos integrantes da administração direta, exceto aqueles que executem atividades meio do Poder Legislativo e do Judiciário.",
+   "abrange o julgamento anual das contas prestadas pelo presidente da República e a apreciação dos relatórios sobre a execução dos planos de governo.",
+   "envolve a aplicação de sanções em casos de ilegalidades ou irregularidades de contas, à exceção das multas, que devem ser aplicadas pelo Judiciário.",
+   "compreende a legalidade dos atos de que resultem a previsão da receita e a fixação da despesa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-20",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que concerne ao controle administrativo, o meio utilizado para denunciar irregularidades feitas na própria administração é denominado",
+  "options": [
+   "pedido de reconsideração.",
+   "representação.",
+   "recurso administrativo.",
+   "revisão.",
+   "reclamação administrativa."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-21",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O controle jurisdicional da administração pública",
+  "options": [
+   "ocorre apenas em relação aos atos e contratos realizados pela própria administração.",
+   "reavalia os critérios de conveniência e oportunidade dos atos que sejam privativos do administrador público.",
+   "pode ser realizado de forma ampla e irrestrita.",
+   "desencadeia-se por provocação e é realizado por juízes dotados de independência.",
+   "acompanha a realização do ato para verificar a regularidade da formação deste."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-22",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O controle financeiro exercido pelo Poder Legislativo e pelo tribunal de contas compreende",
+  "options": [
+   "a legalidade dos atos de que resultem a arrecadação da receita ou a realização da despesa.",
+   "a economicidade, a fim de verificar a boa utilização dos recursos públicos sem envolver questões de mérito.",
+   "os sistemas de controle externo, o qual compete ao Poder Legislativo com o auxílio da Controladoria Geral da União.",
+   "a legitimidade das despesas independentemente da ordem de prioridade estabelecida no plano plurianual.",
+   "a avaliação da aplicação de recursos públicos por entidades de direito privado."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-23",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O controle exercido pelo TCU",
+  "options": [
+   "é constituído por ações como o levantamento, a auditoria, a inspeção bem como o julgamento dos atos considerados ilegais.",
+   "ocorre unicamente por meio de ofício, se executado na fiscalização de editais de licitação de bens.",
+   "é complementado pelo controle interno exercido pelos órgãos de fiscalização próprios.",
+   "estende-se a todas as atividades realizadas pelas agências reguladoras, exceto a avaliação dos atos praticados em relação às concessões de serviço público.",
+   "abrange os atos do executivo, se exercido de modo prévio, a fim de verificar a legalidade de tais atos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-36",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considere que a administração pública deseje desfazer ato administrativo porque determinado destinatário descumpriu condições obrigatórias para que continuasse a desfrutar de determinada situação jurídica. Nessa situação, a administração deverá adotar a seguinte modalidade de desfazimento do ato:",
+  "options": [
+   "invalidação.",
+   "revogação.",
+   "cassação.",
+   "convalidação.",
+   "ratificação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-38",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Direito administrativo é o sistema dos princípios jurídicos que regulam a atividade do Estado para o cumprimento de seus fins, de utilidade pública."
+   },
+   {
+    "text": "Maria Sylvia Zanella Di Pietro. Direito administrativo. 22.ª ed. São Paulo: Atlas, 2009, p. 44 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No fragmento de texto precedente, define-se direito administrativo conforme",
+  "options": [
+   "a escola do serviço público.",
+   "o critério do Poder Executivo.",
+   "o critério negativo ou residual.",
+   "o critério teleológico.",
+   "o critério da administração pública."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-39",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Instaurou-se processo administrativo disciplinar para apurar suposta prática de ato ímprobo por servidor de determinado tribunal de contas. Encerrada a fase de instrução e de defesa do servidor, foi apresentado relatório da comissão processante propondo que lhe fosse aplicada suspensão de sessenta dias. Posteriormente, a autoridade julgadora, em decisão motivada, lavrou decisão impondo ao servidor pena de demissão, por entender ter sido comprovada a prática de ato de improbidade."
+   },
+   {
+    "text": "Nessa situação hipotética,"
+   },
+   {
+    "text": "I a autoridade julgadora não poderia ter agravado a pena indicada no relatório da comissão processante."
+   },
+   {
+    "text": "II a pena de demissão não poderia ter sido aplicada ao servidor, diante da ausência de decisão judicial condenatória em ação de improbidade."
+   },
+   {
+    "text": "III a autoridade estava vinculada quanto à aplicação da pena de demissão."
+   },
+   {
+    "text": "IV cabem pedido de reconsideração e recurso hierárquico em relação à decisão."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "III e IV.",
+   "I, II e IV.",
+   "II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-40",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A concessão de serviço público",
+  "options": [
+   "deve ser precedida de licitação, não lhe sendo aplicáveis as hipóteses de dispensa previstas na lei de licitações.",
+   "transfere ao concessionário a titularidade do serviço público concedido.",
+   "transfere ao concessionário a responsabilidade por prejuízos causados a terceiros, que é subjetiva nesse caso.",
+   "prevê a alteração unilateral do contrato pelo poder público no que se refere ao núcleo do objeto do empreendimento.",
+   "pressupõe o pagamento de remuneração ao concessionário, sendo vedada a alteração do valor originalmente pactuado."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-41",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "À luz das disposições constitucionais e doutrinárias a respeito de cargos e funções públicas, julgue os itens a seguir."
+   },
+   {
+    "text": "I Os cargos e as funções públicas são acessíveis a brasileiros e estrangeiros, na forma da lei."
+   },
+   {
+    "text": "II Função é o conjunto de atribuições exercidas pelo servidor, sem que lhe corresponda um cargo ou emprego público."
+   },
+   {
+    "text": "III Assim como ocorre com o cargo, o exercício da função exige a prévia realização de concurso público."
+   },
+   {
+    "text": "IV Os cargos em comissão devem ser preenchidos por servidores ocupantes de cargo efetivo."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "III e IV.",
+   "I, II e IV.",
+   "II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-45",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei n.º 8.666/1993 (Lei de Licitações), é inexigível a licitação na hipótese de",
+  "options": [
+   "guerra ou grave perturbação da ordem.",
+   "não acudirem interessados à licitação anterior e esta não puder ser repetida sem prejuízo para a administração.",
+   "compras de gêneros perecíveis no tempo necessário para a realização dos processos licitatórios correspondentes.",
+   "aquisição de materiais e equipamentos que só possam ser fornecidos por produtor ou empresa comercial exclusivos.",
+   "contratação de serviços de publicidade, de natureza singular, com profissionais de notória especialização."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-46",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme disposição expressa da Constituição Federal de 1988 (CF), os responsáveis pelo controle interno, ao tomarem conhecimento de ilegalidades, devem comunicar ao",
+  "options": [
+   "Conselho Nacional de Justiça, sob pena de responsabilização administrativa pela omissão funcional.",
+   "Conselho Nacional de Justiça, sob pena de responsabilidade subsidiária pelas ilegalidades.",
+   "Tribunal de Contas da União, sob pena de responsabilidade solidária pelas ilegalidades.",
+   "Tribunal de Contas da União, sob pena de responsabilidade subsidiária pelas ilegalidades.",
+   "Tribunal de Contas da União, sob pena de responsabilização administrativa pela omissão funcional, mas sem responsabilização vinculada à do infrator pelas ilegalidades."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-47",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Após emenda constitucional, a Constituição de determinado estado da Federação passou a definir os crimes de responsabilidade do governador e as respectivas normas de processo e julgamento. A referida emenda é",
+  "options": [
+   "constitucional, devido à autonomia do estado Federado.",
+   "inconstitucional, por vício de competência.",
+   "inconstitucional, pois a matéria é reservada ao poder constituinte originário.",
+   "inconstitucional quanto à definição de crimes de responsabilidade do governador, mas constitucional quanto à definição das normas de processo e julgamento.",
+   "constitucional quanto à definição de crimes de responsabilidade do governador, mas inconstitucional quanto à definição das normas de processo e julgamento."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-48",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que se refere ao exercício da competência privativa do presidente da República para dispor sobre a organização e o funcionamento da administração federal, assinale a opção correta.",
+  "options": [
+   "O presidente, como chefe de Estado, pode dispor sobre tal matéria mediante medida provisória nos casos de relevância e urgência.",
+   "O presidente, como chefe de governo, pode dispor sobre tal matéria mediante medida provisória se não houver aumento de despesa.",
+   "O presidente, como chefe de Estado, pode dispor sobre tal matéria mediante decreto regulamentar de lei prévia, desde que não extrapole os limites da lei e não haja aumento de despesa.",
+   "O presidente, como chefe de governo, pode dispor sobre tal matéria mediante decreto autônomo, desde que não haja aumento de despesa nem criação ou extinção de órgãos públicos.",
+   "O presidente, como chefe de governo, pode dispor sobre tal matéria mediante decreto autônomo em caso de urgência, mesmo que a proposta implique aumento de despesa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-49",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A CF proíbe a deliberação de proposta de emenda constitucional que tenda a abolir",
+  "options": [
+   "a forma federativa de governo, por se tratar de cláusula pétrea expressa.",
+   "a forma republicana de Estado, por se tratar de cláusula pétrea implícita.",
+   "a separação dos poderes, por se tratar de cláusula pétrea expressa.",
+   "o regime democrático e a autonomia municipal, por se tratar de cláusulas pétreas expressas.",
+   "o sistema presidencialista de governo, por se tratar de cláusula pétrea implícita."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-50",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos direitos individuais e coletivos, julgue os itens a seguir."
+   },
+   {
+    "text": "I O exercício do direito de reunião em locais abertos ao público depende de prévia autorização da autoridade competente."
+   },
+   {
+    "text": "II As associações só poderão ser compulsoriamente dissolvidas por decisão judicial com trânsito em julgado."
+   },
+   {
+    "text": "III As entidades associativas têm legitimidade para representar seus filiados judicial ou extrajudicialmente, independentemente de autorização expressa."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-51",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "As comissões parlamentares de inquérito",
+  "options": [
+   "podem promover diretamente a responsabilidade civil dos infratores, mas não a criminal.",
+   "têm poderes de investigação próprios das autoridades judiciais, vedada a previsão de outros poderes nos regimentos das casas parlamentares.",
+   "devem remeter suas conclusões ao Ministério Público se for necessário responsabilizar penal ou civilmente os infratores.",
+   "podem ser instituídas pelo Senado Federal ou pela Câmara dos Deputados, mas não pelas duas casas conjuntamente.",
+   "têm poderes para decretar a quebra de sigilo fiscal, mas não bancário."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-52",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O Poder Legislativo estadual, distrital e municipal no Brasil é",
+  "options": [
+   "bicameral.",
+   "unicameral e exercido, respectivamente, pela assembleia legislativa, pela câmara legislativa e pela câmara municipal.",
+   "unicameral nos estados e municípios, e bicameral no Distrito Federal, onde é exercido pela assembleia legislativa e pela câmara dos vereadores.",
+   "unicameral e exercido, respectivamente, pela câmara legislativa, pela assembleia legislativa e pela câmara dos vereadores.",
+   "unicameral e exercido, respectivamente, pela câmara legislativa, pela câmara dos vereadores e pela assembleia legislativa."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-53",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Pedro ajuizou demanda contra Renato com pedido único de indenização por danos materiais e, em sua defesa, o réu alegou a existência de prescrição. Posteriormente, acolhendo o argumento levantado por Renato, o magistrado pôs termo ao processo por meio de espécie de pronunciamento classificado como",
+  "options": [
+   "ato meramente ordinatório.",
+   "despacho.",
+   "decisão interlocutória.",
+   "decisão monocrática.",
+   "sentença."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-54",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com a Lei n.º 7.347/1985, são legitimados para propor ação civil pública e também firmar compromisso de ajustamento de conduta com os responsáveis por lesão a interesse coletivo apenas",
+  "options": [
+   "a defensoria pública e a União.",
+   "o Ministério Público e a associação civil.",
+   "o partido político e a autarquia.",
+   "a empresa pública e o sindicato.",
+   "a fundação privada e o município."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-55",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com norma presente no art. 286, inciso II do Código de Processo Civil (CPC), que trata da prevenção do juízo, devem ser distribuídas por dependência as causas de qualquer natureza “quando, tendo sido extinto o processo sem resolução de mérito, for reiterado o pedido, ainda que em litisconsórcio com outros autores ou que sejam parcialmente alterados os réus da demanda”. Essa regra objetiva dar efetividade ao princípio",
+  "options": [
+   "do contraditório.",
+   "da inércia.",
+   "da unidade.",
+   "do juiz natural.",
+   "da investidura."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-56",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "É possível a utilização de mandado de segurança para impugnar",
+  "options": [
+   "ato de gestão comercial praticado por empresa pública.",
+   "ato normativo que possua efeitos concretos.",
+   "sentença transitada em julgado que tenha sido prolatada por juiz impedido.",
+   "ato sujeito a recurso administrativo com efeito suspensivo que não exija caução.",
+   "qualquer decisão judicial liminar, desde que demonstrada a urgência do impetrante."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-57",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "A hipótese que indica conteúdo de sentença de mérito proferida em ação popular, mas sem eficácia de coisa julgada oponível erga omnes é",
+  "options": [
+   "a carência de ação em razão da ilegitimidade do autor.",
+   "o reconhecimento da existência de litispendência.",
+   "o julgamento de improcedência por deficiência de prova.",
+   "a determinação de obrigação à fazenda pública decorrente de controle judicial de ato administrativo.",
+   "a condenação do réu em sede de julgamento antecipado da lide."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-58",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne ao mandado de injunção, a ação de improbidade administrativa e a ação civil pública, julgue os seguintes itens."
+   },
+   {
+    "text": "I Ao tratar das chamadas condições da ação, o atual CPC expressamente se refere a três espécies distintas denominadas de legitimidade, interesse em agir e possibilidade jurídica do pedido."
+   },
+   {
+    "text": "II Pode ser utilizada a denominada ação declaratória para interpretação de tese ou questão de direito em abstrato, ou ainda para confirmar a ocorrência de qualquer fato ocorrido na vida do autor."
+   },
+   {
+    "text": "III Denomina-se de sucessor processual o terceiro que assume o lugar da parte que vier a falecer no curso de processo que tenha como objeto direito patrimonial transmissível."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-59",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "O princípio da seguridade social que estabelece a proporcionalidade da contribuição social para o sistema conforme a condição financeira dos seus contribuintes denomina-se",
+  "options": [
+   "universalidade da cobertura e do atendimento.",
+   "seletividade e distributividade.",
+   "equidade na forma de participação no custeio.",
+   "diversidade da base de financiamento.",
+   "uniformidade e equivalência de benefícios."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-60",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "No regime geral da previdência social (RGPS), os benefícios previdenciários acumuláveis são a(s)",
+  "options": [
+   "aposentadoria por tempo de contribuição e a pensão por morte.",
+   "aposentadoria por idade e o auxílio-doença.",
+   "aposentadoria por invalidez e o auxílio-doença.",
+   "aposentadoria por tempo de contribuição e a aposentadoria por invalidez.",
+   "duas pensões por morte deixadas por cônjuges ou companheiros distintos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-61",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "O RGPS garante aos segurados os benefícios",
+  "options": [
+   "do salário-maternidade, do auxílio-acidente e da pensão por morte.",
+   "do auxílio-doença, do salário-família e do auxílio-reclusão.",
+   "da aposentadoria por idade, do salário-maternidade e da pensão por morte.",
+   "do auxílio-reclusão, do auxílio-acidente e da aposentadoria especial.",
+   "do auxílio-doença, do salário-maternidade e da aposentadoria por invalidez."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-62",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Mateus, de dezoito anos de idade, empregado de uma empresa privada, e Gustavo, de vinte e três anos de idade, estudante e sem vínculo com a previdência social, vivem em união homoafetiva há três anos, e resolveram adotar uma criança recém-nascida. Considerando que o judiciário tenha deferido a guarda para fins de adoção, o salário-maternidade será",
+  "options": [
+   "indevido tanto para Mateus quanto para Gustavo.",
+   "devido apenas para Mateus.",
+   "devido apenas para Gustavo.",
+   "devido tanto para Mateus quanto para Gustavo.",
+   "devido somente para o companheiro que comprovar mudança de sexo com autorização judicial e averbação no cartório de registro civil de nascimento."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-63",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Determinado município do estado da Bahia aprovou e instituiu o regime próprio de previdência social (RPPS) para os seus servidores. Após diversos anos de déficit provenientes da má gestão, esse município pretende extinguir o seu regime de previdência. Nesse caso,",
+  "options": [
+   "será vedado ao município extinguir o regime de previdência por ele implementado.",
+   "será admitida a extinção do regime instituído, desde que haja a anuência dos beneficiários do sistema, sendo transferidos para o RGPS os benefícios até então concedidos pelo regime extinto.",
+   "será admitida a extinção do regime previdenciário, sendo do município que o instituiu a responsabilidade pelo pagamento dos benefícios concedidos durante a vigência do regime extinto, bem como daqueles benefícios cujos requisitos necessários à sua concessão tenham sido implementados anteriormente à sua extinção.",
+   "a extinção do regime só poderá ser admitida mediante aprovação dos membros dos conselhos administrativo e fiscal da entidade gestora, após estudo de viabilidade econômica, e ainda assim a extinção fica limitada para efeito de concessão de novos benefícios, pois permanecerão sob sua responsabilidade todos os benefícios ativos até então concedidos.",
+   "será admitida a extinção do regime previdenciário, independentemente da anuência dos seus beneficiários, desde que outro regime de previdência público ou particular aceite incorporar os direitos e as obrigações do regime em extinção."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-64",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos segurados, dependentes e período de carência, julgue os itens a seguir."
+   },
+   {
+    "text": "I O estudante de ensino superior que formalize contrato de estágio na forma da lei vigente será considerado segurado especial do RGPS."
+   },
+   {
+    "text": "II Um secretário municipal de educação que não exerça cargo efetivo no município será considerado segurado obrigatório do RGPS, ainda que o município possua RPPS."
+   },
+   {
+    "text": "III Em caso de morte de um segurado do RGPS, o seu enteado fará jus à pensão por morte independentemente da sua idade e da existência de filho biológico, companheiro ou esposa."
+   },
+   {
+    "text": "IV O dependente poderá proceder à sua inscrição junto ao INSS quando da sua habilitação a determinado benefício mesmo que isso aconteça após a morte do segurado."
+   },
+   {
+    "text": "V O benefício da pensão por morte será devido aos dependentes do segurado, independentemente de carência."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Estão certos apenas os itens I e II.",
+   "Estão certos apenas os itens I e III.",
+   "Estão certos apenas os itens II, IV e V.",
+   "Estão certos apenas os itens III, IV e V.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-91",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Comitê de Pronunciamentos Contábeis (CPC), na demonstração de fluxos de caixa, quando do pagamento de empréstimo bancário, a parcela relativa a juros e a parcela relativa a amortização do principal classificam-se como",
+  "options": [
+   "atividade operacional e atividade de investimento, respectivamente.",
+   "atividade de investimento e atividade de financiamento, respectivamente.",
+   "atividade operacional e atividade de financiamento, respectivamente.",
+   "atividade de financiamento, em ambos os casos.",
+   "atividade operacional, em ambos os casos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-92",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o CPC, constitui exemplo de fluxo de caixa associado a atividades de investimento",
+  "options": [
+   "o pagamento a fornecedores de mercadorias e serviços.",
+   "o recebimento de caixa decorrente de royalties.",
+   "o recebimento de caixa por seguradora de prêmios e sinistros.",
+   "o ganho ou a perda na alienação de imóveis.",
+   "o pagamento a empregados ou por conta de empregados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-93",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Segundo o CPC 25, um passivo deve ser reconhecido quando a sua ocorrência for provável, isto é, quando a probabilidade de sua ocorrência for",
+  "options": [
+   "igual a 20%.",
+   "superior a 20% e inferior a 30%.",
+   "superior a 30% e inferior a 40%.",
+   "superior a 40% e inferior a 50%.",
+   "superior a 50%."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-95",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A mensuração do valor justo de um ativo já registrado relaciona-se",
+  "options": [
+   "ao ponto de vista de um participante da gestão.",
+   "às premissas sobre risco, envolvendo a precificação.",
+   "ao total em nota fiscal de entrada na data da compra.",
+   "ao preço de transferência entre empresas coligadas.",
+   "à ausência de estimativa do mercado para a precificação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-96",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme o disposto na Lei n.º 6.404/1976, a participação de empregados no resultado líquido da empresa será efetivada se houver",
+  "options": [
+   "saldo positivo após a dedução de prejuízos e imposto sobre a renda.",
+   "constituição de reserva de lucros anterior à referida participação.",
+   "proposta de distribuição de resultado líquido do exercício.",
+   "constituição de reserva de legal anteriormente à referida participação.",
+   "constituição de reserva para contingências anteriormente à referida participação."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-97",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A empresa Catex S.A., quando da finalização de seu resultado ao final do ano, apresentava lucro de R$ 288.500, antes do imposto sobre a renda, o qual seria de R$ 43.275. Na empresa, há acordo de participação nos resultados para empregados e diretores nos percentuais de 10% e 5%, respectivamente."
+   }
+  ],
+  "statement": "Nessa situação hipotética, considerando-se o disposto na Lei n.º 6.404/1976, o valor total a ser distribuído aos diretores é igual a",
+  "options": [
+   "R$ 11.035,13.",
+   "R$ 14.425,00.",
+   "R$ 12.261,25.",
+   "R$ 24.522,50.",
+   "R$ 28.850,00."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-98",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Segundo o CPC 36, as demonstrações consolidadas devem ser apresentadas pela empresa",
+  "options": [
+   "coligada sem controle acionário.",
+   "investida de grande porte.",
+   "investidora sem controle acionário.",
+   "investida de médio porte.",
+   "investidora com controle acionário."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-99",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme alteração introduzida na Lei n.º 6.404/1976 pela Lei n.º 11.638/2007, determinada demonstração contábil passou a ser optativa para as companhias abertas. A referida demonstração contábil é o(a)",
+  "options": [
+   "balanço patrimonial.",
+   "demonstração de resultado do exercício.",
+   "demonstração dos fluxos de caixa.",
+   "demonstração de origens e aplicações de recursos.",
+   "demonstração do valor adicionado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ },
+ {
+  "id": "tcmbaauditor-2018-100",
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor Estadual de Controle Externo",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considere que o estatuto de determinada companhia aberta seja omisso quanto à distribuição de dividendos. Nesse caso, a Lei n.º 6.404/1976 prevê que, após a constituição das reservas, sobre o lucro líquido do exercício, os acionistas terão direito a",
+  "options": [
+   "10%.",
+   "20%.",
+   "35%.",
+   "45%.",
+   "50%."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/MATRIZ_381_TCMBA001__PAG_16.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCM_BA_17/arquivos/GAB_DEFINITIVO_381_TCMBA001.PDF"
+ }
+]

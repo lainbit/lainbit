@@ -1,0 +1,77 @@
+[
+ {
+  "id": "funprespestatistica-2025-78",
+  "exam": "funprespestatistica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Estatística e Ciência de Dados)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, a respeito de machine leaning."
+   }
+  ],
+  "statement": "Os algoritmos de regressão linear, por minimizarem a soma dos resíduos quadrados para ajustar os coeficientes, são sensíveis a outliers, que podem distorcer os coeficientes e comprometer a previsão do modelo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_008_01.PDF"
+ },
+ {
+  "id": "funprespestatistica-2025-81",
+  "exam": "funprespestatistica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Estatística e Ciência de Dados)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de análise quantitativa, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Amostras maiores tendem a fornecer estimativas mais precisas dos parâmetros de determinada população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_008_01.PDF"
+ },
+ {
+  "id": "funprespestatistica-2025-83",
+  "exam": "funprespestatistica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Estatística e Ciência de Dados)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de análise quantitativa, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A utilização de técnicas de análise quantitativa, como análise de séries temporais, pode revelar informações relevantes e tendências futuras acerca de determinado conjunto de dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_008_01.PDF"
+ }
+]

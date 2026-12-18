@@ -1,0 +1,413 @@
+[
+ {
+  "id": "caesbestatistico-2025-32",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma companhia de saneamento possui um sistema de monitoramento de qualidade da água. Durante uma inspeção, foi observado que a probabilidade de uma estação apresentar altos níveis de sólidos dissolvidos totais (A) é P(A) = 0,3, e que a probabilidade de essa mesma estação apresentar alto teor de nitratos (B) é P(B) = 0,4. Caso essa estação apresente altos níveis de sólidos dissolvidos totais, a probabilidade de ela apresentar altos níveis de nitratos aumentará para 0,5, ou seja, P(B|A) = 0,5. Com base nessas informações, é correto concluir que a probabilidade condicional P(A|B) é igual a",
+  "options": [
+   "0,375.",
+   "0,300.",
+   "0,500.",
+   "0,667.",
+   "0,750."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-46",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando o contexto da inferência estatística sob a abordagem clássica frequentista, assinale a opção em que são apresentadas as propriedades desejáveis de um estimador.",
+  "options": [
+   "viés, consistência, eficiência, suficiência e robustez",
+   "viés nulo, eficiência máxima, consistência, suficiência e simplicidade",
+   "viés, eficiência, consistência, suficiência e simplicidade",
+   "consistência, suficiência, eficiência e viés nulo",
+   "consistência, suficiência, eficiência, robustez e variância nula"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-47",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "De certa população normal, foi retirada uma amostra aleatória simples com reposição de tamanho n = 100, cuja média amostral é igual a 53 e cujo desvio padrão amostral é igual a 25. Com base nas informações precedentes, assinale a opção que corresponde ao intervalo de 95% de confiança para a média μ dessa população, considerando Z = 1,96 para esse intervalo de confiança.",
+  "options": [
+   "50,5 < μ <55,5",
+   "48,875 < μ < 57,125",
+   "48,1 < μ < 57,9",
+   "47,375 < μ < 58,625",
+   "46,55 < μ < 59,45"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-48",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando que se queira estimar, por meio de uma amostra, a mediana de uma população X que possua distribuição normal, assinale a opção correta.",
+  "options": [
+   "A mediana amostral será o melhor estimador nesse caso, qualquer que seja o critério escolhido.",
+   "A média amostral terá viés maior que a mediana amostral.",
+   "A mediana amostral terá viés maior que a média amostral.",
+   "A mediana amostral será mais precisa que a média amostral.",
+   "A média amostral será mais eficiente que a mediana amostral."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-49",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Ao estimar certo parâmetro populacional β da distribuição de uma variável aleatória X a partir de um estimador T baseado em uma amostra aleatória simples com reposição, um estatístico determinou que a variância e o viés de T são, respectivamente, iguais 25 e 9."
+   }
+  ],
+  "statement": "Considerando a situação hipotética precedente, assinale a opção que corresponde ao erro quadrático médio do estimador T.",
+  "options": [
+   "14",
+   "16",
+   "34",
+   "106",
+   "225"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-50",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Ao estudar o tempo de chegada, em minutos, de clientes ao caixa de uma farmácia, um pesquisador modelou essa variável por uma distribuição exponencial. A fim de estimar o parâmetro da distribuição, tomou a seguinte amostra: 2, 3, 1, 5, 1, 6."
+   }
+  ],
+  "statement": "A partir da situação hipotética precedente, assinale a opção em que é apresentada, para essa amostra, a estimativa de máxima verossimilhança do desvio padrão populacional.",
+  "options": [
+   "1",
+   "2,5",
+   "3",
+   "5",
+   "18"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-60",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma pesquisa científica foi realizada para investigar a relação entre o tempo médio, por dia, que um indivíduo gasta navegando nas redes sociais (em minutos) e sua idade (em anos). Os dados foram obtidos em uma entrevista com os usuários, que responderam sua idade e seu tempo de navegação diário nas redes. A partir dos dados observados experimentalmente, um pesquisador elaborou o seguinte modelo de regressão linear simples ajustado, em que I corresponde à idade e T, ao tempo."
+   },
+   {
+    "text": "T = 163,12 − 0,9532 × I"
+   },
+   {
+    "text": "Considerando a situação hipotética precedente, julgue os itens a seguir."
+   },
+   {
+    "text": "I A correlação entre as variáveis T e I é linear positiva."
+   },
+   {
+    "text": "II T é uma variável dependente de I."
+   },
+   {
+    "text": "III Se uma pessoa de 20 anos de idade responder que gasta diariamente 152 minutos nas redes sociais, então o erro, ou seja, a diferença entre o valor efetivo e o valor previsto, será superior a 7 minutos."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-61",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As técnicas de amostragem podem ser classificadas em probabilísticas (aleatórias) ou não probabilísticas (não aleatórias). Assinale a opção em que são apresentados apenas exemplos de técnicas de amostragem aleatória.",
+  "options": [
+   "amostragem sistemática, amostragem estratificada e amostragem por cotas",
+   "amostragem aleatória simples, amostragem por julgamento e amostragem a esmo",
+   "amostragem aleatória simples, amostragem estratificada e amostragem por conglomerados",
+   "amostragem a esmo, amostragem intencional e amostragem por cotas",
+   "amostragem por julgamento, amostragem por conglomerado e amostragem sistemática"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-62",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um professor fará uma pesquisa amostral de tamanho 5 em uma sala de aula, que possui 50 alunos. Para a seleção da amostra probabilística, o professor utilizou a lista de presença, organizada em ordem alfabética, dividindo a relação de nomes em 5 grupos de 10 alunos. Do primeiro grupo de 10 alunos, ele selecionou um nome de forma aleatória e verificou a posição dele na lista de chamada. A seleção dos demais foi feita adicionando-se 10 unidades à posição do nome anteriormente selecionado."
+   }
+  ],
+  "statement": "É correto concluir das informações apresentadas na situação precedente que a pesquisa estatística em apreço utilizará a metodologia de amostragem",
+  "options": [
+   "sistemática.",
+   "por cotas.",
+   "estratificada.",
+   "aleatória simples.",
+   "intencional."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-63",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que, no ajuste de uma reta de regressão linear simples de uma variável Y em uma variável X, o coeficiente de determinação observado tenha sido igual a 0,1296. Nesse caso, o módulo do coeficiente de correlação amostral entre X e Y é igual a",
+  "options": [
+   "0,75.",
+   "0,64.",
+   "0,51.",
+   "0,42.",
+   "0,36."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-64",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que, em uma pesquisa realizada com 500 consumidores, se pretenda estimar a porcentagem daqueles satisfeitos com o abastecimento de água de uma região administrativa do Distrito Federal. Nessa situação, o tamanho mínimo que a amostra aleatória simples deve apresentar para que o erro amostral não seja superior a 5% é",
+  "options": [
+   "inferior a 100 e superior ou igual a 50.",
+   "inferior a 150 e superior ou igual a 100.",
+   "inferior a 250 e superior ou igual a 200.",
+   "inferior a 350 e superior ou igual a 300.",
+   "inferior a 450 e superior ou igual a 400."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-66",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estatístico está desenvolvendo um modelo de regressão linear simples para prever o valor de uma variável dependente Y com base em uma variável independente X. Ele obteve a seguinte equação estimada."
+   },
+   {
+    "text": "Y = 3 + 2X"
+   }
+  ],
+  "statement": "Com base nessas informações, assinale a opção correta.",
+  "options": [
+   "O coeficiente angular da reta é 3, o que significa que, para cada unidade de aumento em X, Y aumenta em 3 unidades.",
+   "O coeficiente linear da reta é 2, que é o valor esperado de Y quando X = 0.",
+   "Quando X for igual a 0, o valor estimado de Y será 3.",
+   "O coeficiente angular da reta indica que Y diminui 2 unidades para cada unidade de aumento em X.",
+   "O modelo de regressão apresentado não pode ser usado para previsão, pois não apresenta um coeficiente de determinação (r²)."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-67",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A análise de variância (ANOVA) é uma técnica estatística amplamente utilizada para comparar as médias de diferentes grupos. Acerca da ANOVA, assinale a opção correta.",
+  "options": [
+   "A ANOVA só pode ser utilizada quando há exatamente dois grupos para comparação.",
+   "O pressuposto de homocedasticidade (igualdade de variâncias entre os grupos) não é necessário para se realizar a ANOVA.",
+   "O teste F na ANOVA avalia se as variâncias entre os grupos são iguais.",
+   "A ANOVA de uma via permite testar se as médias de três ou mais grupos são significativamente diferentes entre si.",
+   "A ANOVA só é válida quando os tamanhos dos grupos são exatamente iguais."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-68",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Acerca dos critérios de mínimos quadrados ordinários (MQO) e de máxima verossimilhança (MV), amplamente utilizados na estimação de parâmetros em modelos estatísticos, assinale a opção correta.",
+  "options": [
+   "O critério de MQO é sempre preferível ao critério de MV, pois não faz pressupostos sobre a distribuição dos erros.",
+   "O critério de MV requer que os erros sigam uma distribuição normal, para ser aplicado em qualquer situação.",
+   "Os critérios de MQO e de MV fornecem os mesmos resultados em todos os casos, independentemente das suposições feitas sobre os erros ou da forma do modelo.",
+   "O critério de MV é usado exclusivamente para modelos lineares, enquanto o critério de MQO pode ser usado em qualquer tipo de modelo.",
+   "O critério de MQO minimiza a soma dos quadrados dos resíduos, enquanto o critério de MV maximiza a probabilidade (ou a densidade) de se observarem os dados amostrais, conforme os parâmetros do modelo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-69",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A análise de resíduos é uma etapa essencial na validação de modelos estatísticos, especialmente em regressão linear. Acerca dos resíduos e da sua análise, assinale a opção correta.",
+  "options": [
+   "Em estatística, resíduos são as diferenças entre os valores previstos pelo modelo e os valores ajustados.",
+   "A análise de resíduos é usada para verificar se o modelo atende aos pressupostos de linearidade, homocedasticidade, normalidade e independência.",
+   "Resíduos padronizados são calculados por meio da divisão de cada resíduo pela soma total dos resíduos.",
+   "Em um gráfico de resíduos versus valores ajustados, a presença de resíduos não aleatórios indica que o modelo é apropriado.",
+   "Se os resíduos seguem uma distribuição uniforme, o pressuposto de normalidade é considerado atendido."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ },
+ {
+  "id": "caesbestatistico-2025-70",
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Estatístico)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação aos modelos de regressão linear simples sob o método de mínimos quadrados ordinários, assinale a opção correta.",
+  "options": [
+   "A regressão linear simples é usada para modelar a relação entre uma variável dependente e duas ou mais variáveis independentes.",
+   "O coeficiente angular da equação de regressão representa o valor previsto da variável dependente quando a variável independente é igual a zero.",
+   "A equação de regressão linear simples pode ser expressa como y = β₀ + β₁x + ϵ, onde β₀ é o intercepto, β₁ é o coeficiente angular, e ϵ é o termo de erro.",
+   "Um dos pressupostos da regressão linear simples é que os resíduos apresentem variâncias diferentes ao longo dos valores previstos.",
+   "A principal medida para avaliar o ajuste de um modelo de regressão linear simples é a mediana dos resíduos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_017_00.pdf"
+ }
+]

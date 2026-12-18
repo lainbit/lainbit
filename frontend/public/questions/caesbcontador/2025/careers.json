@@ -1,0 +1,632 @@
+[
+ {
+  "id": "caesbcontador-2025-31",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com base na Lei n.º 6.404/1976, que dispõe sobre as sociedades por ações, julgue os itens que se seguem."
+   },
+   {
+    "text": "I A demonstração do valor adicionado está entre as demonstrações que devem ser obrigatoriamente elaboradas pelas companhias abertas."
+   },
+   {
+    "text": "II A lei estipula a segregação do ativo e do passivo em circulante e não circulante."
+   },
+   {
+    "text": "III A reserva de lucros a realizar somente poderá ser utilizada para pagamento do dividendo obrigatório."
+   },
+   {
+    "text": "IV O valor que se pode obter em um mercado ativo, em decorrência de transação não compulsória realizada entre partes independentes, é o valor justo para instrumentos financeiros."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens I, II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-32",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O conjunto completo de demonstrações contábeis de cada período previsto no CPC 26 diverge do rol de demonstrações contábeis obrigatórias constante da Lei n.º 6.404/1976 ao incluir a demonstração",
+  "options": [
+   "dos fluxos de caixa.",
+   "do valor adicionado.",
+   "do resultado do período.",
+   "das mutações do patrimônio líquido.",
+   "dos lucros ou prejuízos acumulados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-33",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Aplicações financeiras de curto prazo e de alta liquidez que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um insignificante risco de mudança de valor são denominadas",
+  "options": [
+   "caixa.",
+   "ganho.",
+   "receita.",
+   "fluxos de caixa.",
+   "equivalentes de caixa."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-34",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um item patrimonial cuja liquidação se espera realizar durante o ciclo operacional normal da entidade deve ser classificado no",
+  "options": [
+   "ativo circulante.",
+   "ativo não circulante.",
+   "passivo circulante.",
+   "passivo não circulante.",
+   "patrimônio líquido."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-35",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A demonstração contábil que contenha transações e outros eventos que não tenham derivado de transações com os sócios da entidade na sua qualidade de proprietários e que tenham provocado mutações no patrimônio líquido durante determinado período denomina-se",
+  "options": [
+   "demonstração de mutações do patrimônio líquido.",
+   "demonstração do resultado do exercício.",
+   "demonstração de valor adicionado.",
+   "demonstração de fluxos de caixa.",
+   "balanço patrimonial."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-36",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A alteração no valor justo atribuível a mudanças no risco de crédito de um passivo específico designado como ao valor justo por meio do resultado deve ser evidenciada na demonstração",
+  "options": [
+   "do resultado abrangente.",
+   "do resultado do período.",
+   "dos fluxos de caixa.",
+   "das mutações do patrimônio líquido.",
+   "dos lucros ou prejuízos acumulados."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-37",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma transação realizada para a aquisição de determinado ativo nem sempre tem um custo que coincide com o valor justo do ativo adquirido, mas essa convergência de valores é favorecida caso",
+  "options": [
+   "a transação seja realizada entre partes relacionadas e seu custo seja divergente do custo do mercado principal do ativo.",
+   "um vendedor em dificuldades financeiras seja obrigado a aceitar o preço oferecido, claramente inferior ao do mercado.",
+   "a transação inclua custos de transação incomuns no mercado.",
+   "a transação seja realizada no mercado habitual do ativo, por valor convergente com esse mercado.",
+   "o mercado no qual a transação ocorre seja diferente do mercado principal ou mais vantajoso para esse ativo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-38",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A influência significativa de um investidor em uma companhia é geralmente evidenciada caso ele",
+  "options": [
+   "detenha pelo menos 10% das ações que dão direito a voto.",
+   "seja parte relacionada de membro da diretoria da companhia.",
+   "detenha operações imateriais com a investida.",
+   "intercambie dirigentes com a companhia.",
+   "seja grande fornecedor da companhia."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-39",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 15A1"
+   },
+   {
+    "text": "Os dados a seguir, fornecidos em milhões de reais, refletem a situação patrimonial de uma entidade nos dois últimos exercícios sociais, sendo X0 o ano inicial e X1 o ano final."
+   },
+   {
+    "text": "X1 X0"
+   },
+   {
+    "text": "ativo circulante cíclico 155 135"
+   },
+   {
+    "text": "ativo circulante financeiro 160 145"
+   },
+   {
+    "text": "ativo não circulante 210 190"
+   },
+   {
+    "text": "passivo circulante cíclico 65 50"
+   },
+   {
+    "text": "passivo circulante financeiro 130 120"
+   },
+   {
+    "text": "passivo não circulante 330 300"
+   },
+   {
+    "text": "O patrimônio líquido da entidade integra o passivo não circulante e foi de R$ 245 milhões, em X0, e de R$ 260 milhões, em X1."
+   }
+  ],
+  "statement": "No ano X1, o endividamento geral da entidade a que se refere o texto 15A1 foi",
+  "options": [
+   "inferior a 50%.",
+   "superior a 50% e inferior a 65%.",
+   "superior a 65% e inferior a 80%.",
+   "superior a 80% e inferior a 95%.",
+   "superior a 95%."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-40",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 15A1"
+   },
+   {
+    "text": "Os dados a seguir, fornecidos em milhões de reais, refletem a situação patrimonial de uma entidade nos dois últimos exercícios sociais, sendo X0 o ano inicial e X1 o ano final."
+   },
+   {
+    "text": "X1 X0"
+   },
+   {
+    "text": "ativo circulante cíclico 155 135"
+   },
+   {
+    "text": "ativo circulante financeiro 160 145"
+   },
+   {
+    "text": "ativo não circulante 210 190"
+   },
+   {
+    "text": "passivo circulante cíclico 65 50"
+   },
+   {
+    "text": "passivo circulante financeiro 130 120"
+   },
+   {
+    "text": "passivo não circulante 330 300"
+   },
+   {
+    "text": "O patrimônio líquido da entidade integra o passivo não circulante e foi de R$ 245 milhões, em X0, e de R$ 260 milhões, em X1."
+   }
+  ],
+  "statement": "No ano X0, a relação entre as fontes de recursos da entidade mencionada no texto 15A1 foi um número",
+  "options": [
+   "inferior a 0,90.",
+   "superior a 0,90 e inferior a 0,99.",
+   "igual à unidade.",
+   "superior a 1,01 e inferior a 1,05.",
+   "superior a 1,05."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-41",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 15A1"
+   },
+   {
+    "text": "Os dados a seguir, fornecidos em milhões de reais, refletem a situação patrimonial de uma entidade nos dois últimos exercícios sociais, sendo X0 o ano inicial e X1 o ano final."
+   },
+   {
+    "text": "X1 X0"
+   },
+   {
+    "text": "ativo circulante cíclico 155 135"
+   },
+   {
+    "text": "ativo circulante financeiro 160 145"
+   },
+   {
+    "text": "ativo não circulante 210 190"
+   },
+   {
+    "text": "passivo circulante cíclico 65 50"
+   },
+   {
+    "text": "passivo circulante financeiro 130 120"
+   },
+   {
+    "text": "passivo não circulante 330 300"
+   },
+   {
+    "text": "O patrimônio líquido da entidade integra o passivo não circulante e foi de R$ 245 milhões, em X0, e de R$ 260 milhões, em X1."
+   }
+  ],
+  "statement": "Entre os exercícios sociais analisados no texto 15A1, verifica-se que a relação entre os investimentos de curto prazo totais e as fontes de curto prazo totais da entidade apresenta",
+  "options": [
+   "estabilidade.",
+   "variação absoluta superior a 15%.",
+   "variação absoluta inferior a 15% e superior a 10%.",
+   "variação absoluta inferior a 10% e superior a 5%.",
+   "variação absoluta inferior a 5%."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-42",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 15A1"
+   },
+   {
+    "text": "Os dados a seguir, fornecidos em milhões de reais, refletem a situação patrimonial de uma entidade nos dois últimos exercícios sociais, sendo X0 o ano inicial e X1 o ano final."
+   },
+   {
+    "text": "X1 X0"
+   },
+   {
+    "text": "ativo circulante cíclico 155 135"
+   },
+   {
+    "text": "ativo circulante financeiro 160 145"
+   },
+   {
+    "text": "ativo não circulante 210 190"
+   },
+   {
+    "text": "passivo circulante cíclico 65 50"
+   },
+   {
+    "text": "passivo circulante financeiro 130 120"
+   },
+   {
+    "text": "passivo não circulante 330 300"
+   },
+   {
+    "text": "O patrimônio líquido da entidade integra o passivo não circulante e foi de R$ 245 milhões, em X0, e de R$ 260 milhões, em X1."
+   }
+  ],
+  "statement": "Ainda no que concerne à situação apresentada no texto 15A1, em relação ao uso de fontes de recursos onerosas no financiamento dos investimentos, constata-se, no período analisado, uma variação",
+  "options": [
+   "inferior a 3%.",
+   "superior a 3% e inferior a 6%.",
+   "superior a 6% e inferior a 9%.",
+   "superior a 9% e inferior a 12%.",
+   "superior a 12%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-55",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma fábrica produz, por dia, 1.200 peças em 8 horas de trabalho, com 20 máquinas funcionando continuamente."
+   }
+  ],
+  "statement": "Na situação hipotética apresentada, se a fábrica mantiver a mesma produtividade e operar com 25 máquinas por 10 horas contínuas, a quantidade de peças produzidas por dia será igual a",
+  "options": [
+   "1.875.",
+   "2.500.",
+   "3.000.",
+   "3.750.",
+   "4.500."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-56",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se João investir R$ 5.000 em uma aplicação que rende juros simples de 9% ao ano, então, após 2 anos e 5 meses, o montante total acumulado será",
+  "options": [
+   "inferior a R$ 6.000,00.",
+   "superior ou igual a R$ 6.000 e inferior a R$ 6.300,00.",
+   "superior ou igual a R$ 6.300 e inferior a R$ 6.600,00.",
+   "superior ou igual a R$ 6.600 e inferior a R$ 6.900,00.",
+   "superior ou igual a R$ 6.900."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-57",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Maria realizou um empréstimo no valor de R$ 8.000 à taxa nominal de 12% ao ano, com capitalização semestral, cujo pagamento deverá ser feito em parcela única um ano após o recebimento do valor."
+   }
+  ],
+  "statement": "Na situação hipotética precedente, se o empréstimo tiver sido feito em janeiro de 2025, o valor a ser pago em janeiro de 2026 será",
+  "options": [
+   "inferior a R$ 8.960,00.",
+   "superior ou igual a R$ 8.980,00 e inferior a R$ 9.000,00.",
+   "superior ou igual a R$ 9.000,00 e inferior a R$ 9.265,50.",
+   "superior ou igual a R$ 9.265,50 e inferior a R$ 9.886,40.",
+   "superior ou igual a R$ 10.035,20."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-59",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Uma pessoa planeja investir mensalmente R$ 2.000 durante 5 anos em uma aplicação que oferece uma taxa de juros composta de 1% ao mês."
+   }
+  ],
+  "statement": "Nessa situação hipotética, considerando-se que o montante gerado ao final do período siga a fórmula de uma renda uniforme postecipada e que 1,01 20 = 1,22, o valor do montante ao final dos 5 anos será",
+  "options": [
+   "superior a R$ 120.000 e inferior ou igual a R$ 140.000.",
+   "superior a R$ 140.000 e inferior ou igual a R$ 160.000.",
+   "superior a R$ 160.000 e inferior ou igual a R$ 180.000.",
+   "superior a R$ 180.000 e inferior ou igual a R$ 200.000.",
+   "superior a R$ 200.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-60",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Em relação aos modelos de amortização utilizados em operações financeiras, julgue os itens subsequentes."
+   },
+   {
+    "text": "I No sistema de amortização constante (SAC), as parcelas têm valores decrescentes ao longo do tempo, pois a amortização é constante e os juros incidem sobre o saldo devedor remanescente."
+   },
+   {
+    "text": "II No sistema de amortização price (tabela price), as parcelas possuem valores fixos ao longo do tempo, sendo os juros no início do período mais elevados, enquanto a amortização aumenta gradativamente."
+   },
+   {
+    "text": "III No sistema de amortização misto, cada prestação (pagamento) é a média aritmética das prestações respectivas no sistema price e no sistema de amortização constante (SAC)."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-61",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Acerca da taxa interna de retorno (TIR), julgue os itens a seguir."
+   },
+   {
+    "text": "I Calcula-se por meio da TIR a taxa de desconto que um fluxo de caixa deve ter para que seu valor presente líquido (VPL) seja zerado."
+   },
+   {
+    "text": "II A TIR permite que se avalie a saúde financeira de uma empresa, pois revela as potenciais perdas referentes às aplicações realizadas."
+   },
+   {
+    "text": "III Se o valor presente dos fluxos de caixa for maior que o do investimento inicial, a TIR será positiva, e o investimento será considerado rentável e vantajoso."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ },
+ {
+  "id": "caesbcontador-2025-62",
+  "exam": "caesbcontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Contador)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Marta, Maria e Márcia uniram suas economias, que totalizaram R$ 107,00, e saíram de casa para comprar sorvete. Sabe-se que a razão entre o valor levado por Marta e o valor levado por Maria é igual a 4/7 e que a diferença entre os valores dessas duas é igual a R$ 15,00."
+   }
+  ],
+  "statement": "Na situação hipotética apresentada, o valor que Márcia levou é igual a",
+  "options": [
+   "R$ 20,00.",
+   "R$ 35,00.",
+   "R$ 47,00.",
+   "R$ 52,00.",
+   "R$ 64,00."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_015_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_015_00.pdf"
+ }
+]

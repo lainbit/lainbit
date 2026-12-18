@@ -1,0 +1,625 @@
+[
+ {
+  "id": "caesbadministrador-2025-31",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue se cada item a seguir descreve corretamente uma função básica da administração de materiais."
+   },
+   {
+    "text": "I Garantir a aquisição de produtos de menor preço, independentemente da qualidade ou necessidade de organização."
+   },
+   {
+    "text": "II Planejar, controlar e distribuir os recursos de forma eficiente, atendendo às necessidades da organização com o menor custo e melhor qualidade."
+   },
+   {
+    "text": "III Focar exclusivamente na gestão patrimonial, garantindo o controle absoluto do acervo de bens imóveis e móveis da organização."
+   },
+   {
+    "text": "IV Priorizar o consumo imediato dos materiais, dispensando qualquer tipo de armazenamento ou controle de estoque."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Apenas os itens I, II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-32",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes acerca das interações da área de administração de materiais com as outras áreas da organização."
+   },
+   {
+    "text": "I A área de administração de materiais contribui para o planejamento da produção garantindo o abastecimento de insumos necessários no momento certo."
+   },
+   {
+    "text": "II A gestão de materiais não interage com a área financeira, por esta trabalhar exclusivamente com questões de fluxo de caixa e receitas."
+   },
+   {
+    "text": "III A área de vendas fornece informações significativas à administração de materiais, contribuindo para o planejamento de compras e a gestão do estoque."
+   },
+   {
+    "text": "IV A interação entre o setor de administração de materiais e a área de produção visa evitar interrupções no processo produtivo devido à falta de recursos."
+   },
+   {
+    "text": "V O setor de administração de materiais é responsável apenas pela armazenagem dos itens adquiridos, não tendo influência sobre decisões estratégicas de organização."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I, II e III.",
+   "I, II e V.",
+   "I, III e IV.",
+   "II, IV e V.",
+   "III, IV e V."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-33",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale, entre as opções seguintes, a que apresenta corretamente a definição de estoque de produtos em processo.",
+  "options": [
+   "É composto por materiais prontos para a venda, armazenados em estoque final, aguardando a entrega ao cliente.",
+   "Corresponde a materiais que ainda não foram entregues pelo fornecedor e não passaram por etapa de produção, sendo considerados como matérias-primas.",
+   "É formado por todos os materiais em uso no processo de fabricação, os quais, geralmente, constituem-se em produtos parcialmente acabados em algum estágio intermediário de produção.",
+   "Envolve exclusivamente os produtos acabados e com avarias, não vendidos, mas prontos a serem enviados ao cliente.",
+   "Representa os itens devolvidos pelos clientes, que passam por inspeção e reutilização no processo produtivo."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-34",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No âmbito de suas múltiplas funções, o planejamento de estoques deve ser continuamente atualizado e deve ter a flexibilidade necessária para se adaptar às mudanças do mercado. Nesse contexto, julgue se cada item seguinte apresenta um objetivo da gestão de estoque."
+   },
+   {
+    "text": "I Garantir o fornecimento de materiais e insumos necessários ao processo de fabricação."
+   },
+   {
+    "text": "II Prevenir condições de falta ou excesso de estoque em relação à demanda de vendas."
+   },
+   {
+    "text": "III Fornecer dados concretos para o planejamento de curto, médio e longo prazo das necessidades de estoque."
+   },
+   {
+    "text": "IV Manter os custos de estoque nos níveis mais baixos possíveis, considerando volumes de vendas, prazos e recursos."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens I, II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-35",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Informações quantitativas e qualitativas são essenciais para definição do processo de previsão de demanda. Nesse sentido, julgue se cada item seguinte apresenta um exemplo de informação quantitativa."
+   },
+   {
+    "text": "I evolução das vendas ao longo do tempo"
+   },
+   {
+    "text": "II variações decorrentes da situação econômica"
+   },
+   {
+    "text": "III crescimento populacional"
+   },
+   {
+    "text": "IV opinião de especialistas sobre tendências futuras"
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens I, II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-36",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Acerca da classificação de bens patrimoniais, assinale a opção correta.",
+  "options": [
+   "Envolve materiais permanentes e bens imóveis.",
+   "Abarca apenas equipamentos, como máquinas operatrizes e veículos.",
+   "Abrange somente os prédios e terrenos, excluindo jazidas e equipamentos.",
+   "Abrange ferramentas especiais e móveis, sem considerar outras classificações.",
+   "Envolve exclusivamente os bens móveis, como computadores e caldeiras."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-37",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Acerca do conceito de patrimônio imobilizado, assinale a opção correta.",
+  "options": [
+   "É constituído pelos bens móveis e consumíveis, como materiais de escritório e estoque de produtos acabados.",
+   "É formado pelos recursos financeiros disponíveis em contas bancárias para uso imediato.",
+   "É formado pelos bens tangíveis e intangíveis que são utilizados nas operações da organização e possuem vida útil prolongada.",
+   "É constituído pelos produtos destinados à venda imediata, como mercadorias em estoque.",
+   "É formado pelos materiais de curta permanência em estoque, como insumos e suprimentos complementares."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-38",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale, entre as opções apresentadas a seguir, a que melhor descreve a função do almoxarifado nas organizações.",
+  "options": [
+   "O almoxarifado é responsável apenas pela armazenagem de produtos acabados, sem envolvimento nas etapas anteriores de produção.",
+   "O almoxarifado serve apenas para armazenar materiais obsoletos, que estão aguardando sua destinação final.",
+   "O almoxarifado realiza exclusivamente a distribuição de materiais para os clientes, sem interagir com outros setores da empresa.",
+   "O almoxarifado é o local onde os materiais são recebidos, armazenados, controlados e distribuídos, conforme a demanda da organização.",
+   "O almoxarifado gerencia o estoque de produtos acabados prontos para a venda, sem se preocupar com as matérias-primas ou produtos em processo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-39",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta acerca das atividades típicas da seção de compras de uma organização.",
+  "options": [
+   "A seção de compras se limita à análise de mercado e à negociação de contratos, não sendo responsável pelo acompanhamento do recebimento de materiais ou pela escolha de fontes de fornecimento.",
+   "A seção de compras realiza apenas a pesquisa de mercado e a seleção de fornecedores, não envolvendo-se na efetuação das encomendas ou no acompanhamento do recebimento de materiais.",
+   "As atividades da seção de compras incluem pesquisa de mercado, análise de custos, negociação de contratos, conferência de requisições, efetuação de encomendas e acompanhamento do recebimento de materiais.",
+   "A seção de compras é responsável somente pela análise dos materiais necessários, sem envolvimento nas atividades de negociação ou aquisição dos itens.",
+   "A seção de compras se ocupa exclusivamente da negociação com fornecedores e do controle financeiro das compras, não sendo responsável pela pesquisa ou pela aquisição de materiais."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-41",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Acerca dos critérios de departamentalização, assinale a opção correta.",
+  "options": [
+   "O critério do cliente deve ser evitado quando a organização atende a diferentes tipos de clientes com necessidades muito distintas.",
+   "Quando se usa o critério geográfico de departamentalização, cada unidade de trabalho é dividida de acordo com o critério de produto ou serviço.",
+   "A departamentalização por produtos facilita a comunicação e a coordenação entre os diferentes departamentos.",
+   "A departamentalização funcional atribui a cada uma das unidades de trabalho a responsabilidade por uma função organizacional.",
+   "A organização por áreas do conhecimento promove a concentração de pessoas com as mesmas competências e eleva os custos a longo prazo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-42",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A função administrativa por meio da qual as atividades a serem realizadas são desenhadas e os resultados a serem obtidos são fixados é denominada de",
+  "options": [
+   "organização.",
+   "planejamento.",
+   "direção.",
+   "controle.",
+   "avaliação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-43",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta no que se refere à gestão de processos organizacionais.",
+  "options": [
+   "Os processos primários são multifuncionais, pois são usados para medir, monitorar e controlar atividades de negócios.",
+   "A cadeia de valor de processos de negócio tem o papel de mapear os processos sem determinar, especificamente, como serão medidos os resultados.",
+   "Os processos de gestão conferem valor diretamente aos clientes e garantem que a organização opere com eficiência e eficácia.",
+   "A modelagem de processos tem como objetivo melhorar a compreensão do funcionamento de uma organização, bem como utilizar e explicitar o conhecimento adquirido e a experiência para aplicações futuras.",
+   "Os mapas de processos são menos precisos que os diagramas na representação visual do fluxo de um processo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-44",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "São características da fase de iniciação de um projeto",
+  "options": [
+   "o equacionamento e a definição do problema, bem como a determinação de objetivos e metas a serem alcançados.",
+   "a avaliação da viabilidade de atingimento dos objetivos e a estruturação do sistema de comunicação e de decisão a ser adotado.",
+   "o treinamento dos envolvidos no projeto e a definição do gerente do projeto.",
+   "a elaboração da memória técnica do projeto, bem como de relatórios, e a transferência dos resultados do projeto.",
+   "a identificação dos stakeholders e a estruturação analítica do projeto."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-45",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A respeito do planejamento estratégico, é correto afirmar que",
+  "options": [
+   "o ambiente interno da empresa envolve o público interno, representado pelos colaboradores e fornecedores.",
+   "a definição da missão refere-se às decisões relacionadas ao(s) setor(es) em que a organização atua e(ou) pretende atuar.",
+   "os planos de ação tratam do detalhamento do processo de planejamento estratégico por meio do desdobramento em atividades de natureza tática e operacional.",
+   "a visão, também chamada de razão de ser ou propósito fundamental, expressa o verdadeiro motivo pelo qual uma organização existe.",
+   "a análise externa visa identificar forças e fraquezas da organização, de modo a possibilitar a tomada de decisões estratégicas com base em um entendimento mais profundo de seus pontos fortes e fracos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-46",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Os indicadores de desempenho utilizados para avaliar a capacidade de atingir os objetivos propostos são os de",
+  "options": [
+   "eficiência.",
+   "efetividade.",
+   "economicidade.",
+   "satisfação.",
+   "eficácia."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-47",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção que apresenta, corretamente, uma convergência entre a gestão pública e a gestão privada.",
+  "options": [
+   "foco no bem-estar social, na prestação de serviços à população e no cumprimento de leis e políticas públicas",
+   "influência de legislações, processos burocráticos e necessidade de transparência e accountability perante a sociedade",
+   "flexibilidade e orientação direta para o mercado e autonomia para tomar decisões rápidas",
+   "geração de valor para a sociedade e formas de garantir o desenvolvimento sustentável, sem perder de vista a obrigação de utilizar os recursos de forma eficiente",
+   "objetivo principal centrado no alcance da eficiência, da eficácia e da satisfação dos stakeholders"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-48",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O paradigma do cliente na gestão pública representa uma mudança de foco que visa à",
+  "options": [
+   "priorização do cidadão como o principal beneficiário dos serviços públicos, com o objetivo de atender às suas necessidades e expectativas.",
+   "eficiência e produtividade, de maneira que o cidadão é visto apenas como contribuinte.",
+   "satisfação do cliente, de maneira que o cidadão é visto como um consumidor de serviços públicos.",
+   "melhoria dos serviços prestados aos cidadãos, sem qualquer participação destes no processo.",
+   "primazia da eficiência dos processos internos, mediante implementação de processos burocráticos, para garantir a formalidade dos serviços."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-49",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção que representa corretamente um princípio fundamental da sustentabilidade pública aliado à acessibilidade.",
+  "options": [
+   "direcionamento dos recursos, de forma exclusiva, às áreas urbanas, para assegurar uma gestão pública mais eficiente",
+   "desenvolvimento de políticas públicas que assegurem o acesso universal a serviços essenciais, de modo a promover a inclusão social e a utilização sustentável dos recursos",
+   "corte de investimentos em infraestrutura, para reduzir os gastos públicos, mesmo que isso restrinja o acesso da população aos serviços essenciais",
+   "aumento do consumo de recursos, tais como água e energia, e excesso na compra de produtos que atendam às necessidades de todos os cidadãos, independentemente de suas características físicas ou cognitivas",
+   "concentração de esforços unicamente na sustentabilidade ambiental, mesmo que isso implique uma menor atenção às necessidades de acessibilidade social"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-65",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com J. S. Dutra, a gestão de pessoas pode ser definida como um conjunto de políticas e práticas que permite a conciliação de expectativas entre a organização e as pessoas, a fim de que ambas possam realizar tais expectativas ao longo do tempo. Com base na definição de Dutra, é correto afirmar que as políticas que integram a gestão de pessoas nas organizações referem-se a",
+  "options": [
+   "princípios e diretrizes que balizam decisões e comportamentos da organização, bem como das pessoas em sua relação com a organização.",
+   "procedimentos, métodos e técnicas utilizados para a implementação de decisões na organização.",
+   "princípios e diretrizes que norteiam as ações no âmbito da organização e em sua relação com o ambiente externo.",
+   "procedimentos, métodos e técnicas utilizados pelas pessoas para a completa entrega de seu potencial na organização.",
+   "princípios e diretrizes que permitem a priorização de expectativas da organização em detrimento das expectativas das pessoas."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-66",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Os princípios da administração científica de Frederick A. Taylor, bem como os princípios da administração geral e industrial de Henry Fayol, influenciaram fortemente a evolução da gestão de pessoas no Brasil. Considerando-se essa influência, é correto afirmar que foram fortemente influenciadas pelos pensamentos taylorista e fayolista as fases",
+  "options": [
+   "tecnicista e administrativa da gestão de pessoas.",
+   "contábil e legal da gestão de pessoas.",
+   "administrativa e estratégica da gestão de pessoas.",
+   "tecnicista e contábil da gestão de pessoas.",
+   "tecnicista e estratégica da gestão de pessoas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-67",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O modelo contingencial de Fiedler estabelece que a liderança depende de dois fatores inter-relacionados: o grau com que a situação fornece ao líder controle e influência, e a motivação básica do líder. Conforme o referido modelo, a liderança motivada pela tarefa é resultante de",
+  "options": [
+   "boa relação líder-membro, baixa estrutura da tarefa e fraco poder de posição.",
+   "fraca relação líder-membro, alta estrutura da tarefa e forte poder de posição.",
+   "boa relação líder-membro, alta estrutura da tarefa e forte poder de posição.",
+   "boa relação líder-membro, alta estrutura da tarefa e fraco poder de posição.",
+   "fraca relação líder-membro, baixa estrutura da tarefa e forte poder de posição."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-68",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A motivação, segundo a teoria da expectância de Victor Vroom, se resume à decisão relativa ao esforço que se deve empreender em determinada situação específica de tarefa. Com base nessa teoria, é correto afirmar que os fatores que influenciam as percepções de expectância de um funcionário são",
+  "options": [
+   "autoeficácia; informações necessárias para completar a tarefa; e resultado contingente ao desempenho.",
+   "ajuda recebida dos outros; bons materiais e equipamentos de trabalho; e valência positiva dos resultados.",
+   "autoeficácia; valência positiva dos resultados; e resultado contingente ao desempenho.",
+   "autoestima; sucesso prévio na tarefa; e ajuda recebida dos outros.",
+   "bons materiais e equipamentos de trabalho; resultado contingente ao desempenho; e valor positivo dos resultados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-69",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere que, em uma situação de conflito no trabalho, as partes interessadas tenham confrontado a questão e identificado cooperativamente o problema, ponderando soluções alternativas e selecionando, juntas, uma solução viável. Nesse caso, o estilo de gerenciamento de conflito adotado foi o de",
+  "options": [
+   "acatar.",
+   "dominar.",
+   "evitar.",
+   "acordar.",
+   "integrar."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ },
+ {
+  "id": "caesbadministrador-2025-70",
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Suporte ao Negócio (Administrador)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No âmbito das organizações, a avaliação de desempenho é orientada ao desenvolvimento quando visa",
+  "options": [
+   "reconhecer o desempenho individual dos funcionários.",
+   "subsidiar decisões sobre progressões e promoções.",
+   "validar critérios de seleção de candidatos.",
+   "avaliar programas de treinamento.",
+   "subsidiar decisões sobre movimentações no trabalho."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_013_00_Com%20Justificativas_OK.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/Gab_Definitivo_MATRIZ_039_CAESB_013_00.pdf"
+ }
+]

@@ -1,0 +1,923 @@
+[
+ {
+  "id": "sdspeescrivao-2016-21",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Uma autoridade pública de determinado estado da Federação negou-se a emitir certidão com informações necessárias à defesa de direito de determinado cidadão. A informação requerida não era sigilosa e o referido cidadão havia demonstrado os fins e as razões de seu pedido."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o remédio constitucional apropriado para impugnar a negativa estatal é o(a)",
+  "options": [
+   "ação popular.",
+   "mandado de segurança.",
+   "habeas data.",
+   "habeas corpus.",
+   "mandado de injunção."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-22",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Quanto ao grau de aplicabilidade das normas constitucionais, as normas no texto constitucional classificam-se conforme seu grau de eficácia. Segundo a classificação doutrinária, a norma constitucional segundo a qual é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer é classificada como norma constitucional",
+  "options": [
+   "de eficácia limitada.",
+   "diferida ou programática.",
+   "de eficácia exaurida.",
+   "de eficácia plena.",
+   "de eficácia contida."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-23",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A respeito das funções institucionais do Ministério Público (MP), assinale a opção correta de acordo com os dispositivos da Constituição Federal de 1988 (CF).",
+  "options": [
+   "Como não está inserido na parte da CF que trata da segurança pública, o MP não pode exercer controle sobre a atividade policial.",
+   "Indicados os fundamentos jurídicos de suas manifestações processuais, o MP pode requisitar a instauração de inquérito policial.",
+   "O rol de funções institucionais do MP previstos na CF é taxativo.",
+   "Independentemente do tipo penal, compete exclusivamente ao MP a promoção da ação penal.",
+   "O MP pode promover o inquérito civil e a ação civil pública para a proteção de interesse meramente individual disponível."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-25",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A respeito do processo legislativo, julgue os itens a seguir."
+   },
+   {
+    "text": "I Dispositivo do Código Penal relativo ao inquérito policial não pode ser alterado por medida provisória."
+   },
+   {
+    "text": "II O procedimento de edição de lei complementar segue o modelo padrão do processo legislativo ordinário; a única diferença é o quórum para aprovação, que, para a lei complementar, será de maioria absoluta."
+   },
+   {
+    "text": "III Emenda constitucional pode alterar a CF para incluir, no ordenamento jurídico pátrio, a pena de caráter perpétuo."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Todos os itens estão certos.",
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-26",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Assinale a opção correta a respeito da defensoria e da advocacia públicas.",
+  "options": [
+   "A independência funcional no desempenho das atribuições previstas aos membros da defensoria pública garante a vitaliciedade no cargo.",
+   "Os procuradores do estado representam, judicial e administrativamente, as respectivas unidades federadas, suas autarquias, fundações, empresas públicas e sociedades de economia mista.",
+   "O defensor público, estadual ou federal, que presta orientação jurídica a necessitados pode também exercer a advocacia fora de suas atribuições institucionais.",
+   "À defensoria pública, instituição permanente essencial à função jurisdicional do Estado, incumbe a orientação jurídica e a defesa dos direitos individuais e coletivos, de forma integral e gratuita, a necessitados, em todos os graus de jurisdição e instâncias administrativas.",
+   "A defensoria pública não está legitimada para propor ação civil pública: o constituinte concedeu essa atribuição apenas ao MP."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-27",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Acerca do Poder Judiciário e das competências de seus órgãos, assinale a opção correta.",
+  "options": [
+   "Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis.",
+   "A disputa sobre direitos indígenas será processada e julgada perante a justiça estadual.",
+   "Os crimes contra a organização do trabalho serão processados e julgados perante a justiça do trabalho.",
+   "Não é necessário que decisões administrativas dos tribunais do Poder Judiciário sejam motivadas.",
+   "Compete ao Conselho Nacional de Justiça apreciar, de ofício, a legalidade dos atos administrativos praticados por servidores do Poder Judiciário."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-28",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que se refere aos direitos e às garantias fundamentais, assinale a opção correta.",
+  "options": [
+   "O direito fundamental ao contraditório não se aplica aos inquéritos policiais.",
+   "O início de execução da pena criminal condenatória após a confirmação da sentença em segundo grau ofende o princípio constitucional de presunção da inocência.",
+   "Os direitos e as garantias individuais não são assegurados às pessoas jurídicas, uma vez que elas possuem dimensão coletiva.",
+   "O sigilo de correspondência e o sigilo das comunicações telefônicas são invioláveis ressalvadas as hipóteses legais, por ordem judicial ou administrativa devidamente motivada.",
+   "O tribunal do júri tem competência para o julgamento dos crimes culposos e dolosos contra a vida."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-29",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com relação à possibilidade de acumulação de cargos públicos, assinale a opção correta.",
+  "options": [
+   "Mesmo havendo compatibilidade de horários, o servidor público da administração direta que passar a exercer mandato de vereador ficará afastado do cargo.",
+   "Não é possível a acumulação remunerada de cargos públicos, sendo a cumulação permitida apenas se o serviço for prestado ao Estado de forma gratuita.",
+   "É possível a acumulação remunerada de um cargo público de professor com cargo técnico ou científico, não havendo limite remuneratório mensal, sob pena de violação do direito à irredutibilidade salarial.",
+   "É possível a acumulação remunerada de dois cargos públicos de professor, independentemente de compatibilidade de horários.",
+   "A proibição de acumular se estende a empregos e funções públicas e abrange autarquias, fundações, empresas públicas, sociedades de economia mista e suas subsidiárias e sociedades controladas, direta ou indiretamente, pelo poder público."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-30",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No regime presidencialista brasileiro, o presidente da República é o chefe de Estado e de governo da República Federativa do Brasil. As competências constitucionais do presidente da República incluem",
+  "options": [
+   "editar decretos autônomos, nas hipóteses previstas na CF, atribuição que pode ser delegada ao advogado-geral da União.",
+   "nomear, após aprovação pelo Senado Federal, o advogado-geral da União.",
+   "celebrar tratados, convenções e atos internacionais, independentemente de aprovação do Congresso Nacional.",
+   "dar, de forma privativa, início ao processo legislativo de leis que disponham sobre criação de todo cargo, emprego e função dos Poderes da República.",
+   "expedir decretos orçamentários que inovem a ordem jurídica."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-31",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca de conceitos inerentes ao direito administrativo e à administração pública, assinale a opção correta.",
+  "options": [
+   "O objeto do direito administrativo são as relações de natureza eminentemente privada.",
+   "A divisão de poderes no Estado, segundo a clássica teoria de Montesquieu, é adotada pelo ordenamento jurídico brasileiro, com divisão absoluta de funções.",
+   "Segundo o delineamento constitucional, os poderes do Estado são independentes e harmônicos entre si e suas funções são reciprocamente indelegáveis.",
+   "A jurisprudência e os costumes não são fontes do direito administrativo.",
+   "Pelo critério legalista, o direito administrativo compreende os direitos respectivos e as obrigações mútuas da administração e dos administrados."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-32",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta a respeito dos atos administrativos.",
+  "options": [
+   "A competência administrativa pode ser transferida e prorrogada pela vontade dos interessados.",
+   "A alteração da finalidade expressa na norma legal ou implícita no ordenamento da administração caracteriza desvio de poder que dá causa à invalidação do ato.",
+   "O princípio da presunção de legitimidade do ato administrativo impede que haja a transferência do ônus da prova de sua invalidade para quem a invoca.",
+   "O ato administrativo típico é uma manifestação volitiva do administrado frente ao poder público.",
+   "O motivo constitui requisito dispensável na formação do ato administrativo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-33",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Ainda a respeito dos atos administrativos, assinale a opção correta.",
+  "options": [
+   "A convalidação é o suprimento da invalidade de um ato com efeitos retroativos.",
+   "O controle judicial dos atos administrativos é de legalidade e mérito.",
+   "A revogação pressupõe um ato administrativo ilegal ou imperfeito.",
+   "Os atos administrativos normativos são leis em sentido formal.",
+   "O ato anulável e o ato nulo produzem efeitos, independentemente do trânsito em julgado de sentença constitutiva negativa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-34",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta acerca da administração pública.",
+  "options": [
+   "O mandado de segurança não constitui meio adequado para o controle judicial de ato administrativo eivado de ilegalidade.",
+   "O ato complexo é o que resulta da vontade única de um órgão, mas depende da verificação por parte de outro para se tornar exequível.",
+   "A licença é exemplo de ato administrativo enunciativo.",
+   "A possibilidade que tem a administração pública de, nos termos da lei, constituir terceiros em obrigações mediante atos unilaterais constitui aplicação do princípio da supremacia do interesse público.",
+   "O poder discricionário é aquele que é concedido à administração, de modo explícito ou implícito, para a prática de atos administrativos com liberdade na escolha de sua conveniência, oportunidade, conteúdo, forma e finalidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-35",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito do controle dos atos e contratos administrativos, assinale a opção correta.",
+  "options": [
+   "No controle externo da administração financeira e orçamentária, os tribunais de contas devem realizar o controle prévio dos atos ou contratos da administração direta ou indireta.",
+   "É vedado ao Poder Judiciário realizar o controle de mérito de atos discricionários que não contrariarem qualquer princípio administrativo.",
+   "O controle de legalidade ou legitimidade do ato administrativo, no sistema brasileiro, compete privativamente ao Poder Judiciário.",
+   "No controle de legalidade ou de legitimidade, o ato administrativo ilegal só pode ser revogado.",
+   "No controle administrativo, a administração pode anular seus próprios atos, mas não revogá-los."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-36",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta a respeito dos serviços públicos.",
+  "options": [
+   "Os serviços públicos gerais (ou uti universi) são indivisíveis e devem ser mantidos por impostos.",
+   "Os serviços públicos individuais (ou uti singuli) não são mensuráveis relativamente aos seus destinatários.",
+   "O serviço público desconcentrado é aquele em que o poder público transfere sua titularidade, ou, simplesmente, sua execução, por outorga ou delegação.",
+   "Os serviços de utilidade pública não admitem delegação.",
+   "Os serviços públicos propriamente ditos admitem delegação."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-37",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com referência à administração pública direta e indireta, assinale a opção correta.",
+  "options": [
+   "Os serviços sociais autônomos, por possuírem personalidade jurídica de direito público, são mantidos por dotações orçamentárias ou por contribuições parafiscais.",
+   "A fundação pública não tem capacidade de autoadministração.",
+   "Como pessoa jurídica de direito público, a autarquia realiza atividades típicas da administração pública.",
+   "A sociedade de economia mista tem personalidade jurídica de direito público e destina-se à exploração de atividade econômica.",
+   "A empresa pública tem personalidade jurídica de direito privado e controle acionário majoritário da União ou outra entidade da administração indireta."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-38",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta relativamente a licitação e contratos públicos.",
+  "options": [
+   "Constitui atentado ao princípio da igualdade entre os licitantes o estabelecimento de requisitos mínimos de participação no edital da licitação.",
+   "O contrato administrativo é sempre consensual e, em regra, formal, oneroso, comutativo e realizado intuitu personae.",
+   "A exceção de contrato não cumprido se aplica aos contratos administrativos, quando a falta é da administração.",
+   "O controle do contrato administrativo por parte da administração exige cláusula expressa.",
+   "As empresas estatais exploradoras de atividade econômica de produção ou comercialização de bens ou de prestação de serviços estão dispensadas de observar os princípios da licitação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-39",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta com referência a improbidade administrativa e à Lei de Improbidade Administrativa (Lei n.° 8.429/1992).",
+  "options": [
+   "A aplicação administrativa da pena de demissão prevista em lei reguladora de carreira pública exige que se aguarde o trânsito em julgado da ação de improbidade administrativa.",
+   "Os atos de improbidade descritos no art. 11 da Lei n.° 8.429'1992 não exigem a presença do dolo para sua configuração.",
+   "Os atos de improbidade descritos no art. 11 da Lei n.° 8.429'1992, para sua configuração, exigem a demonstração da ocorrência de dano para a administração pública ou enriquecimento ilícito do agente.",
+   "A punição administrativa do servidor faltoso impede a aplicação das penas previstas na Lei de Improbidade Administrativa (Lei n.° 8.429/1992).",
+   "O atentado à vida e à liberdade individual de particulares, se praticado por agentes públicos armados, pode configurar improbidade administrativa."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-40",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta a respeito de direito administrativo.",
+  "options": [
+   "A administração exerce atividade política e discricionária.",
+   "A administração pública é o objeto precípuo do direito administrativo.",
+   "O âmbito espacial de validade da lei administrativa não está submetido ao princípio da territorialidade.",
+   "As instruções normativas podem ser expedidas apenas por ministros de Estado para a execução de leis, decretos e regulamentos.",
+   "O regimento administrativo obriga os particulares em geral."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-41",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Um crime de extorsão mediante sequestro perdura há meses e, nesse período, nova lei penal entrou em vigor, prevendo causa de aumento de pena que se enquadra perfeitamente no caso em apreço."
+   }
+  ],
+  "statement": "Nessa situação hipotética,",
+  "options": [
+   "a lei penal mais grave não poderá ser aplicada: o ordenamento jurídico não admite a novatio legis in pejus.",
+   "a lei penal menos grave deverá ser aplicada, já que o crime teve início durante a sua vigência e a legislação, em relação ao tempo do crime, aplica a teoria da atividade.",
+   "a lei penal mais grave deverá ser aplicada, pois a atividade delitiva prolongou-se até a entrada em vigor da nova legislação, antes da cessação da permanência do crime.",
+   "a aplicação da pena deverá ocorrer na forma prevista pela nova lei, dada a incidência do princípio da ultratividade da lei penal.",
+   "a aplicação da pena ocorrerá na forma prevista pela lei anterior, mais branda, em virtude da incidência do princípio da irretroatividade da lei penal."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-42",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "No que se refere a crime consumado e a crime tentado, assinale a opção correta.",
+  "options": [
+   "No iter criminis, a aquisição de uma corda a ser utilizada para amarrar a vítima que se pretende sequestrar é ato executório do crime de sequestro.",
+   "Os atos preparatórios de um crime de homicídio, a ser executado com o emprego de arma de fogo que possui a numeração raspada, não caracterizam a tentativa e não podem constituir crime autônomo.",
+   "Situação hipotética: Policiais surpreenderam João portando uma chave-mestra enquanto circulava próximo a uma loja no interior de um shopping center em atitude suspeita. Assertiva: Nesse caso, João responderá por tentativa de furto, pois, devido ao porte da chave-mestra, os policiais puderam inferir que ele pretendia furtar um veículo no estacionamento.",
+   "Situação hipotética: José deu seis tiros em seu desafeto, que foi socorrido e sobreviveu, por circunstâncias alheias à vontade de José. Assertiva: Nesse caso, está configurada a tentativa imperfeita.",
+   "Situação hipotética: Maria entrou em uma loja de cosméticos e furtou um frasco de creme hidratante, em um momento de descuido da vendedora. Assertiva: Nesse caso, a consumação do crime ocorreu com a mera detenção do bem subtraído."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-43",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação à imputabilidade penal, assinale a opção correta.",
+  "options": [
+   "Situação hipotética: João, namorado de Maria e por ela apaixonado, não aceitou a proposta dela de romper o compromisso afetivo porque ela iria estudar fora do país, e resolveu mantê-la em cárcere privado. Assertiva: Nessa situação, a atitude de João enseja o reconhecimento da inimputabilidade, já que o seu estado psíquico foi abalado pela paixão.",
+   "Na situação em que o agente, com o fim precípuo de cometer um roubo, embriaga-se para ter coragem suficiente para a execução do ato, não se aplica a teoria da actio libera in causa ou da ação livre na causa.",
+   "Situação hipotética: Elizeu ingeriu, sem saber, bebida alcoólica, pensando tratar-se de medicamento que costumava guardar em uma garrafa, e perdeu totalmente sua capacidade de entendimento e de autodeterminação. Em seguida, entrou em uma farmácia e praticou um furto. Assertiva: Nesse caso, Elizeu será isento de pena, por estar configurada a sua inimputabilidade.",
+   "Situação hipotética: Paulo foi obrigado a ingerir álcool por coação física e moral irresistível, o que afetou parcialmente o controle sobre suas ações e o levou a esfaquear um antigo desafeto. Assertiva: Nesse caso, a retirada parcial da capacidade de entendimento e de autodeterminação de Paulo não enseja a redução da sua pena no caso de eventual condenação.",
+   "Situação hipotética: Em uma festa de aniversário, Elias, no intuito de perder a inibição e conquistar Maria, se embriagou e, devido ao seu estado, provocado pela imprudência na ingestão da bebida, agrediu fisicamente o aniversariante. Assertiva: Nessa situação, Elias não será punido pelo crime de lesões corporais por ausência total de sua capacidade de entendimento e de autodeterminação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-44",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "A respeito do concurso de pessoas, assinale a opção correta.",
+  "options": [
+   "Em relação à participação no concurso de pessoas, a legislação penal brasileira adota a teoria da acessoriedade mínima.",
+   "Situação hipotética: José, gerente de loja, mesmo ciente de que um dos vendedores subtraía dinheiro do caixa, nada fez para impedir o crime, agindo sem liame subjetivo e intenção de obter vantagem econômica. Assertiva: Nessa situação, o gerente responderá em coautoria pelo crime de furto, com ação omissiva.",
+   "Em se tratando de crimes plurissubjetivos, como, por exemplo, o crime de rixa, não há que se falar em participação, já que a pluralidade de agentes integra o tipo penal: todos são autores.",
+   "Situação hipotética: O motorista João e sua mulher, Maria, trafegavam por uma rodovia, quando ambos, deliberadamente, deixaram de prestar socorro a uma pessoa gravemente ferida, sem que houvesse risco pessoal para qualquer um deles. João foi instigado por Maria, que estava no banco do carona, a não parar o veículo, e, por fim, em acordo de vontades com Maria, assim efetivamente procedeu. Assertiva: Nessa situação, João responderá como autor pelo crime de omissão de socorro e Maria será tida como inimputável.",
+   "Haverá participação culposa em crime doloso na situação em que um médico, agindo com negligência, fornece ao enfermeiro substância letal para ser ministrada a um paciente, e o enfermeiro, embora percebendo o equívoco, decide ministrá-la com a intenção de matar o paciente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-45",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação aos crimes contra a pessoa e à imputabilidade penal, assinale a opção correta.",
+  "options": [
+   "Situação hipotética: João, em estado de embriaguez voluntária, motivado por ciúme de sua ex-mulher, matou Paulo. Assertiva: Nessa situação, o fato de João estar embriagado afasta o reconhecimento da motivação fútil, haja vista que a embriaguez reduziu a capacidade de entender o caráter ilícito de sua conduta.",
+   "Comete o crime de infanticídio a gestante que, não estando sob influência do estado puerperal, mata o nascituro.",
+   "O perdão judicial será concedido ao autor que tenha cometido crime de homicídio doloso se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.",
+   "De acordo com o Código Penal, no crime de homicídio qualificado pelo feminicídio, a pena é aumentada de um terço até a metade se o crime for praticado na presença de descendente ou de ascendente da vítima.",
+   "A qualificadora de feminicídio no crime de homicídio fica caracterizada se o delito for praticado contra a mulher por razões de sua convicção religiosa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-46",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Acerca de crimes contra a pessoa e contra o patrimônio, assinale a opção correta.",
+  "options": [
+   "O juiz poderá deixar de aplicar a pena ao autor que tenha cometido crime de roubo contra ascendente por razões de política criminal, concedendo-lhe o perdão judicial.",
+   "Situação hipotética: João sequestrou Sandra e exigiu de sua família o pagamento do resgate. Após manter a vítima em cárcere privado por uma semana, João a libertou, embora não tenha recebido a quantia exigida como pagamento. Assertiva: Nessa situação, está configurado o crime de extorsão mediante sequestro qualificado.",
+   "Situação hipotética: Maria, Lúcia e Paula furtaram medicamentos em uma farmácia, sem que o vendedor percebesse, tendo sido, contudo, flagradas pelas câmeras de segurança. Assertiva: Nessa situação, Maria, Lúcia e Paula responderão pelo crime de furto simples.",
+   "Situação hipotética: Alexandre adquiriu mercadorias em um supermercado e pagou as compras com um cheque subtraído de terceiro. No caixa, Alexandre apresentou-se como titular da conta corrente, preencheu e falsificou a assinatura na cártula. Assertiva: Nessa situação, Alexandre responderá pelo crime de furto mediante fraude.",
+   "Situação hipotética: Na tentativa de subtrair o veículo de Paulo, José desferiu uma facada em Paulo e saiu correndo do local, sem levar o veículo, após gritos de socorro da vítima e da recusa desta em entregar-lhe as chaves do carro. Paulo faleceu em decorrência do ferimento. Assertiva: Nessa situação, José responderá pelo crime de homicídio doloso qualificado pelo motivo fútil."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-47",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação aos crimes contra a dignidade sexual e contra a família, assinale a opção correta.",
+  "options": [
+   "Situação hipotética: Mário, aliciador de garotas de programa, induziu Bruna, de quinze anos de idade, a manter relações sexuais com várias pessoas, com a promessa de uma vida luxuosa. Bruna decidiu não se prostituir e voltou a estudar. Assertiva: Nessa situação, é atípica a conduta de Mário.",
+   "Considere que em uma casa de prostituição, uma garota de dezessete anos de idade tenha sido explorada sexualmente. Nesse caso, o cliente que praticar conjunção carnal com essa garota responderá pelo crime de favorecimento à prostituição ou outra forma de exploração sexual de vulnerável.",
+   "Situação hipotética: Em uma boate, João, segurança do local, sorrateiramente colocou entorpecente na bebida de Maria, o que a levou a perder os sentidos. Aproveitando-se da situação, João levou Maria até seu veículo, onde praticou sexo com ela, sem qualquer resistência, dada a condição da vítima. Assertiva: Nessa situação, João responderá pelo crime de violação sexual mediante fraude.",
+   "Indivíduo que mantiver conjunção carnal com menor de quinze anos de idade responderá pelo crime de estupro de vulnerável, ainda que tenha cometido o ato sem o emprego de violência e com o consentimento da menor.",
+   "No caso de crime de violação sexual mediante fraude, o fato de o ofensor ser o filho mais velho do tio da vítima fará incidir a causa especial de aumento de pena por exercer relação de autoridade sobre a vítima, de acordo com o Código Penal."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-48",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação aos crimes contra a administração pública, assinale a opção correta.",
+  "options": [
+   "Embora o crime de peculato admita a forma dolosa, ele não pune a conduta culposa, que consiste na ação do agente público em concorrer, por imperícia, imprudência ou negligência, para que outrem se aproprie, desvie ou subtraia dinheiro, bem ou valores pertencentes à administração pública.",
+   "A inserção, alteração ou exclusão de dados nos sistemas informatizados ou nos bancos de dados da administração pública é crime material, de modo que a consumação só ocorre quando há prejuízo para a administração pública e(ou) ao administrado, em benefício próprio ou de outrem.",
+   "É material o crime de peculato-desvio, uma vez que se consuma no exato momento do efetivo desvio do bem que o agente público detém ou possui em razão de seu cargo, com a necessidade da ocorrência de dano para a administração pública.",
+   "O crime de peculato-furto ocorre quando o funcionário público, embora não tendo a posse do dinheiro, do valor ou do bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se da facilidade que lhe proporciona a qualidade de funcionário.",
+   "O crime de denunciação caluniosa consiste em dar causa à instauração de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-se a esse alguém infração administrativa de que o sabe inocente."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-49",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "A respeito das penas restritivas de direito especificamente aplicáveis aos crimes ambientais, assinale a opção correta.",
+  "options": [
+   "Na prestação pecuniária, que consiste no pagamento em dinheiro a vítima ou a entidade pública ou privada com fim social por crime ambiental, o valor pago não será deduzido do montante de eventual reparação civil a que for condenado o infrator.",
+   "A prestação de serviços à comunidade consiste na atribuição ao condenado de tarefas gratuitas junto a hospitais públicos e dependências asilares de atendimento a idosos.",
+   "A suspensão parcial ou total de atividade, exclusivamente para pessoas jurídicas, será aplicada quando a empresa não estiver cumprindo as normas ambientais.",
+   "As penas de interdição temporária de direito incluem a proibição de o condenado participar de licitações, pelo prazo de cinco anos, no caso de crimes dolosos, e de três anos, no de crimes culposos.",
+   "O recolhimento domiciliar inclui a obrigação de o condenado trabalhar sob rígida vigilância, e de permanecer recolhido todos os dias em local diferente de sua moradia habitual."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-50",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Em relação à Lei de Abuso de Autoridade — Lei n.º 4.898/1965 —, assinale a opção correta.",
+  "options": [
+   "Para os efeitos da referida lei, são considerados autoridade aqueles que exercem um munus público, como, por exemplo, tutores e curadores dativos, inventariantes, síndicos e depositários judiciais.",
+   "Nessa lei, há condutas tipificadas que caracterizam crimes próprios e crimes impróprios, admitindo-se as modalidades dolosa e culposa.",
+   "O particular coautor ou partícipe, juntamente com o agente público, em concurso de pessoas, responderá por outro crime, uma vez que a qualidade de autoridade é elementar do tipo.",
+   "Se uma autoridade policial determinar a seu subordinado que submeta pessoa presa a constrangimento não autorizado por lei, e se esse subordinado cumprir a ordem manifestamente ilegal, ambos responderão pelo crime de abuso de autoridade.",
+   "Não há crime de abuso de autoridade por conduta omissiva, já que, para tanto, deve ocorrer a prática de ação abusiva pelo agente público."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-51",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "O inquérito policial",
+  "options": [
+   "não pode ser iniciado se a representação não tiver sido oferecida e a ação penal dela depender.",
+   "é válido somente se, em seu curso, tiver sido assegurado o contraditório ao indiciado.",
+   "será instaurado de ofício pelo juiz se tratar-se de crime de ação penal pública incondicionada.",
+   "será requisitado pelo ofendido ou pelo Ministério Público se tratar-se de crime de ação penal privada.",
+   "é peça prévia e indispensável para a instauração de ação penal pública incondicionada."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-52",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "No que se refere ao arquivamento do inquérito policial, assinale a opção correta.",
+  "options": [
+   "Membro do Ministério Público ordenará o arquivamento do inquérito policial se verificar que o fato investigado é atípico.",
+   "Cabe à autoridade policial ordenar o arquivamento quando a requisição de instauração recebida não fornecer o mínimo indispensável para se proceder à investigação.",
+   "Sendo o crime de ação penal privada, o arquivamento do inquérito policial depende de decisão do juiz, após pedido do Ministério Público.",
+   "O inquérito pode ser arquivado pela autoridade policial se ela verificar ter havido a extinção da punibilidade do indiciado.",
+   "Sendo o arquivamento ordenado em razão da ausência de elementos para basear a denúncia, a autoridade policial poderá empreender novas investigações se receber notícia de novas provas."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-53",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "A ação penal pública incondicionada é regida pelos princípios da",
+  "options": [
+   "disponibilidade e da indivisibilidade.",
+   "indisponibilidade e da oportunidade.",
+   "divisibilidade e da obrigatoriedade.",
+   "indivisibilidade e da transcendência.",
+   "oficialidade e da intranscendência."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-54",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "No que se refere ao lugar da infração, a competência será determinada",
+  "options": [
+   "pelo domicílio do réu, no caso de infração permanente praticada no território de duas ou mais jurisdições conhecidas.",
+   "pela prevenção, no caso de infração continuada praticada em território de duas ou mais jurisdições conhecidas.",
+   "de regra, pelo local onde tiver sido iniciada a execução da infração, ainda que a consumação tenha ocorrido em outro local.",
+   "pelo local onde tiver começado o iter criminis, no caso de tentativa.",
+   "pelo lugar em que tiver sido iniciada a execução no Brasil, se a infração se consumar fora do território nacional."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-55",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Com relação ao exame de corpo de delito, assinale a opção correta.",
+  "options": [
+   "O exame de corpo de delito poderá ser suprido indiretamente pela confissão do acusado se os vestígios já tiverem desaparecido.",
+   "Não tendo a infração deixado vestígios, será realizado o exame de corpo de delito de modo indireto.",
+   "Tratando-se de lesões corporais, a falta de exame complementar poderá ser suprida pela prova testemunhal.",
+   "Depende de mandado judicial a realização de exame de corpo de delito durante o período noturno.",
+   "Requerido, pelas partes, o exame de corpo de delito, o juiz poderá negar a sua realização, se entender que é desnecessário ao esclarecimento da verdade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-56",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "A respeito da confissão, assinale a opção correta.",
+  "options": [
+   "Será divisível e o juiz poderá considerar apenas certas partes do que foi confessado.",
+   "Será qualificada quando o réu admitir a prática do crime e delatar um outro comparsa.",
+   "Tem valor absoluto e se sobrepõe aos demais elementos de prova existentes nos autos.",
+   "Ficará caracterizada diante do silêncio do reú durante o seu interrogatório judicial.",
+   "Será irretratável após realizada pelo réu durante o interrogatório judicial e na presença do seu defensor."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-57",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Cabe prisão temporária de acusado pela prática de crimes de",
+  "options": [
+   "resistência e cárcere privado.",
+   "tráfico internacional de pessoa para fins de exploração sexual e homicídio qualificado.",
+   "quadrilha ou bando e contra o sistema financeiro.",
+   "roubo e concussão.",
+   "extorsão e corrupção passiva."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-58",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "A prisão preventiva pode ser decretada se houver indícios suficientes da autoria e prova da existência do crime e se for necessária, por exemplo, para assegurar a aplicação da lei penal. Presentes esses requisitos, a prisão preventiva será admitida",
+  "options": [
+   "ainda que configurada alguma excludente de ilicitude.",
+   "de ofício, pelo juiz, durante a fase de investigação policial.",
+   "se o agente for acusado da prática de crime doloso e tiver sido condenado pela prática de outro crime doloso em sentença transitada em julgado menos de cinco anos antes.",
+   "em caso de acusação pela prática de crimes culposos e preterdolosos punidos com pena privativa de liberdade máxima superior a quatro anos.",
+   "em qualquer circunstância se o crime envolver violência doméstica e familiar contra a mulher."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-59",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Com base no disposto na Lei de Investigação Criminal (Lei n.º 12.830/2013), assinale a opção correta.",
+  "options": [
+   "Exigido o indiciamento por meio de requisição do Ministério Público, o delegado de polícia ficará dispensado de fundamentá-lo.",
+   "O indiciamento realiza-se mediante análise técnico-jurídica do fato, devendo indicar pelo menos a materialidade do crime se a autoria permanecer incerta.",
+   "O indiciamento é ato obrigatório para a conclusão do inquérito policial e necessário para o oferecimento da denúncia.",
+   "A apuração de infrações penais realizada por delegado de polícia por meio de inquérito policial é de natureza administrativa, dada a ausência de contraditório.",
+   "Cabe ao delegado de polícia, durante a investigação criminal, a requisição de perícias e informações que interessem à apuração do fato."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ },
+ {
+  "id": "sdspeescrivao-2016-60",
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Escrivão de Polícia",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Com relação ao interrogatório do acusado, assinale a opção correta.",
+  "options": [
+   "O acusado poderá ser interrogado sem a presença de seu defensor se assim desejar e deixar consignado no termo.",
+   "Não sendo possível a presença em juízo do acusado preso por falta de escolta para conduzi-lo, poderá o interrogatório ser realizado por sistema de videoconferência.",
+   "Mesmo após o encerramento da instrução criminal, a defesa poderá requerer ao juiz novo interrogatório do acusado, devendo indicar as razões que o justifiquem.",
+   "Havendo mais de um acusado, eles serão interrogados conjuntamente, exceto se manifestarem acusações recíprocas.",
+   "O interrogatório deve ser realizado no início da instrução criminal, antes da oitiva de testemunhas de acusação e de defesa."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_258_SDS_PE_002_01.PDF"
+ }
+]

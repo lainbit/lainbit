@@ -1,0 +1,728 @@
+[
+ {
+  "id": "emprelsistemas-2023-1",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No primeiro parágrafo do texto CG2A1-I, o fato de as pessoas confiarem acriticamente em sistemas que usam IA e o fato de elas atribuírem a responsabilidade aos artefatos tecnológicos em vez de a seus construtores são apresentados como",
+  "options": [
+   "causas da ilusão de haver um ser senciente por trás das mídias sintéticas.",
+   "consequências da ilusão de haver um ser senciente por trás das mídias sintéticas.",
+   "finalidades da ilusão de haver um ser senciente por trás das mídias sintéticas.",
+   "condições da ilusão de haver um ser senciente por trás das mídias sintéticas.",
+   "concessões da ilusão de haver um ser senciente por trás das mídias sintéticas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-2",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção correta no que se refere à estrutura argumentativa do texto CG2A1-I.",
+  "options": [
+   "No primeiro parágrafo, identifica-se o problema de se atribuir ingenuamente capacidade de agir à IA; no segundo, inicia-se a defesa da atual ausência de responsabilização dos construtores dessa tecnologia; no terceiro, articulam-se as ideias dos parágrafos anteriores para apontar o real problema no desenvolvimento dos experimentos de IA.",
+   "No primeiro parágrafo, identifica-se o problema de se atribuir ilusoriamente à IA capacidade de agir; no segundo, desenvolve-se a questão da atual ausência de regulamentação que imponha transparência a essa tecnologia digital e de responsabilização dos construtores de artefatos tecnológicos; no terceiro, as ideias dos parágrafos anteriores são articuladas para apontar o real problema no desenvolvimento dos experimentos de IA.",
+   "No primeiro parágrafo, critica-se a confiança excessiva das pessoas nos sistemas de IA; no segundo, é introduzida a questão da atual ausência de responsabilização dos artefatos tecnológicos e de seus criadores; no terceiro, retoma-se o problema abordado no primeiro parágrafo, vinculando-o à necessidade de regulamentação da IA.",
+   "No primeiro parágrafo, identifica-se o problema de se atribuir indevidamente poder de ação à IA; no segundo, aborda-se a questão da atual ausência de responsabilização de seus construtores, destacando-se que eles superestimam os lucros de seus produtos; no terceiro, é retomado o problema abordado no primeiro parágrafo, vinculando-o à necessidade de regulamentação da IA.",
+   "No primeiro parágrafo, critica-se a antropomorfização dos sistemas automatizados de IA; no segundo, desenvolve-se a ideia da necessidade de responsabilização dos construtores da IA e de sua regulamentação; no terceiro, as ideias dos parágrafos anteriores são resumidas para apontar o real problema no desenvolvimento dos experimentos de IA."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-3",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nos sentidos do texto CG2A1-I, julgue os itens a seguir."
+   },
+   {
+    "text": "I Entende-se do texto que a ilusão que antropomorfiza a IA e transforma a corrida rumo a seu desenvolvimento em um destino inescapável beneficia as corporações que lucram com a IA."
+   },
+   {
+    "text": "II No segundo parágrafo, a afirmação de que a garantia de segurança no uso da tecnologia digital deveria recair sobre as empresas é uma proposta que responde à demanda por transparência."
+   },
+   {
+    "text": "III No terceiro parágrafo, identifica-se uma contraposição entre os interesses das corporações e os das pessoas comuns."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-4",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que se resumem corretamente as relações estabelecidas, no segundo parágrafo do texto CG2A1-I, entre regulamentação, transparência e responsabilização na construção, implementação e segurança de uso da IA.",
+  "options": [
+   "Regulamentação acarretaria transparência e transparência acarretaria responsabilização.",
+   "Transparência acarretaria regulamentação e regulamentação acarretaria responsabilização.",
+   "Regulamentação acarretaria transparência e responsabilização.",
+   "Responsabilização acarretaria regulamentação e regulamentação acarretaria transparência.",
+   "Responsabilização acarretaria regulamentação e transparência."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-5",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que o vocábulo indicado expressa, no texto CG2A1-I, uma ação ainda não realizada.",
+  "options": [
+   "“infla” (segundo período do primeiro parágrafo)",
+   "“promete” (primeiro período do primeiro parágrafo)",
+   "“produzidos” (último período do segundo parágrafo)",
+   "“afirmam” (último período do terceiro parágrafo)",
+   "“imponha” (primeiro período do segundo parágrafo)"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-6",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto CG2A1-I, as formas pronominais “os”, em “os antropomorfiza” (segundo período do primeiro parágrafo), e “las”, em “construí-las” (final do terceiro parágrafo) referem-se, respectivamente, a",
+  "options": [
+   "“sistemas automatizados” (segundo período do primeiro parágrafo) e ‘poderosas mentes digitais’ (penúltimo período do terceiro parágrafo).",
+   "“futuro ‘florescente’ ou um futuro ‘potencialmente catastrófico’” (primeiro período do primeiro parágrafo) e “empresas” (último período do terceiro parágrafo).",
+   "“um ser senciente” (segundo período do primeiro parágrafo) e “práticas de exploração” (último período do terceiro parágrafo).",
+   "“sistemas automatizados” (segundo período do primeiro parágrafo) e “práticas de exploração” (último período do terceiro parágrafo).",
+   "“um futuro ‘florescente’ ou um futuro ‘potencialmente catastrófico’” (primeiro período do primeiro parágrafo) e ‘poderosas mentes digitais’ (penúltimo período do terceiro parágrafo)."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-7",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que a proposta de reescrita do trecho “mas também a lhes atribuírem” (terceiro período do primeiro parágrafo) é gramaticalmente correta e coerente com as ideias do texto CG2A1-I.",
+  "options": [
+   "entretanto a atribuírem àquelas",
+   "embora a atribuam aqueles",
+   "como também a atribuírem a eles",
+   "quanto à atribuírem a estes",
+   "contudo a atribuírem àqueles"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-8",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que a proposta de substituição para o trecho “o que significa que” (último período do segundo parágrafo) preservaria tanto os sentidos do texto CG2A1-I quanto a sua correção gramatical.",
+  "options": [
+   "ou seja,",
+   "por exemplo,",
+   "entretanto,",
+   "além disso,",
+   "por que"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-9",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto CG2A1-I, o vocábulo “senciente” (segundo período do primeiro parágrafo) significa",
+  "options": [
+   "inexistente no mundo real.",
+   "desprovido de consciência.",
+   "criado de forma artificial.",
+   "diferente do ser humano.",
+   "capaz de perceber pelos sentidos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-10",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É perigoso nos distrairmos com uma fantasia utópica ou apocalíptica possibilitada pela inteligência artificial (IA), que promete ou um futuro “florescente” ou um futuro “potencialmente catastrófico”. Essa ilusão, que infla as capacidades dos sistemas automatizados e os antropomorfiza, induz as pessoas a pensar que existe um ser senciente por trás das mídias sintéticas. Isso seduz as pessoas a não apenas confiarem acriticamente em sistemas como o ChatGPT, mas também a lhes atribuírem erroneamente a capacidade de agir. A responsabilização propriamente dita não cabe aos artefatos tecnológicos, mas a seus construtores."
+   },
+   {
+    "text": "O que precisamos é de regulamentação que imponha transparência a essa tecnologia digital. Isso deve ficar sempre claro quando nos deparamos com mídias sintéticas, e as organizações que constroem esses sistemas também deveriam ser obrigadas a documentar e a divulgar os dados de treinamento e as arquiteturas de modelo. Além disso, o ônus de criar instrumentos seguros de uso dessas tecnologias deveria recair sobre as empresas que constroem e implantam sistemas generativos, o que significa que os construtores desses sistemas deveriam ser responsabilizados pelos resultados produzidos por seus produtos."
+   },
+   {
+    "text": "A corrida atual rumo a “experimentos de IA” cada vez maiores não é um caminho predeterminado no qual a nossa única escolha é o quão rápido devemos correr, mas uma série de decisões impulsionadas pelo lucro. As ações e as escolhas das corporações devem ser moldadas por regulamentação que proteja os direitos e os interesses das pessoas. O foco da nossa preocupação não deveriam ser as “poderosas mentes digitais” imaginárias. Em vez disso, deveríamos focar nas práticas de exploração muito reais e muito presentes das empresas que afirmam construí-las."
+   },
+   {
+    "text": "Timnit Gebru et al. Papagaios estocásticos: o pedido de moratória para a IA e os riscos em jogo.",
+    "kind": "source"
+   },
+   {
+    "text": "Internet: <ihu.unisinos.br> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "No que se refere à concordância nominal e verbal, estaria mantida a correção gramatical do texto CG2A1-I caso se substituísse"
+   },
+   {
+    "text": "I “ser” (segundo período do terceiro parágrafo) por serem."
+   },
+   {
+    "text": "II “impulsionadas” (primeiro período do terceiro parágrafo) por impulsionada."
+   },
+   {
+    "text": "III “deveriam” (penúltimo período do terceiro parágrafo) por deveria."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-11",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "O diálogo a seguir apresenta uma discussão sobre futebol."
+   },
+   {
+    "text": "Alvin: Seu time é muito ruim..."
+   },
+   {
+    "text": "Bruno: Você está errado, pois meu time é multicampeão de inúmeros torneios."
+   },
+   {
+    "text": "Alvin: [seu time] nunca foi campeão da Champions League."
+   },
+   {
+    "text": "Bruno: [meu time] foi campeão da Champions League todas as vezes que disputou esse campeonato."
+   }
+  ],
+  "statement": "O número de linhas da tabela-verdade associada à primeira afirmação de Bruno no texto CG2A2-I é igual a",
+  "options": [
+   "2.",
+   "4.",
+   "8.",
+   "16.",
+   "32."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-12",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "O diálogo a seguir apresenta uma discussão sobre futebol."
+   },
+   {
+    "text": "Alvin: Seu time é muito ruim..."
+   },
+   {
+    "text": "Bruno: Você está errado, pois meu time é multicampeão de inúmeros torneios."
+   },
+   {
+    "text": "Alvin: [seu time] nunca foi campeão da Champions League."
+   },
+   {
+    "text": "Bruno: [meu time] foi campeão da Champions League todas as vezes que disputou esse campeonato."
+   }
+  ],
+  "statement": "A partir do texto CG2A2-I e sabendo-se que o time de Bruno nunca disputou a Champions League, assinale a opção correta.",
+  "options": [
+   "A segunda afirmação de Alvin é verdadeira, mas a segunda afirmação de Bruno é falsa.",
+   "A segunda afirmação de Alvin é falsa, mas a segunda afirmação de Bruno é verdadeira.",
+   "A segunda afirmação de Alvin e a segunda afirmação de Bruno são ambas falsas.",
+   "Não é possível determinar o valor lógico de pelo menos uma dentre as segundas afirmações de Alvin e Bruno.",
+   "A segunda afirmação de Alvin e a segunda afirmação de Bruno são ambas verdadeiras."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-13",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "O diálogo a seguir apresenta uma discussão sobre futebol."
+   },
+   {
+    "text": "Alvin: Seu time é muito ruim..."
+   },
+   {
+    "text": "Bruno: Você está errado, pois meu time é multicampeão de inúmeros torneios."
+   },
+   {
+    "text": "Alvin: [seu time] nunca foi campeão da Champions League."
+   },
+   {
+    "text": "Bruno: [meu time] foi campeão da Champions League todas as vezes que disputou esse campeonato."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta a contrária da proposição condicional que corresponde à primeira afirmação de Bruno no texto CG2A2-I.",
+  "options": [
+   "Como meu time é multicampeão de inúmeros torneios, você está errado.",
+   "Se meu time é multicampeão de inúmeros torneios, você está errado.",
+   "Meu time é multicampeão de inúmeros torneios, você está, pois, errado.",
+   "Você não está errado, pois meu time não é multicampeão de inúmeros torneios.",
+   "Meu time é multicampeão de inúmeros torneios, pois você está errado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-14",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Assinale a opção que apresenta corretamente uma negação da proposição “Se nunca foi campeão da Champions League, seu time é muito ruim”.",
+  "options": [
+   "Se sempre foi campeão da Champions League, seu time é muito bom.",
+   "Se nunca foi campeão da Champions League, seu time não é muito ruim.",
+   "Se seu time não é muito ruim, ele sempre foi campeão da Champions League.",
+   "Nunca foi campeão da Champions League, mas seu time não é muito ruim.",
+   "Mesmo seu time sendo muito bom, ele nunca será campeão da Champions League."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-15",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "No mercado financeiro, é possível comprar opções de ações de dois tipos: calls ou puts. Para qualquer tipo, é escolhida uma data de vencimento, sempre na terceira sexta-feira do mês, então ainda há seis possibilidades este ano. Para cada tipo e data, há vinte strikes possíveis (preço pré-acordado de execução da compra ou da venda do ativo-objeto)."
+   }
+  ],
+  "statement": "Na situação precedente, o número de maneiras possíveis de escolher uma opção de ações para comprar com vencimento este ano é igual a",
+  "options": [
+   "2.",
+   "12.",
+   "28.",
+   "120.",
+   "240."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-17",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Uma turma da universidade possui 99 estudantes, numerados de 1 a 99. Todos os estudantes que possuem algum algarismo ímpar em sua numeração estavam presentes em um dado dia, e os demais faltaram."
+   }
+  ],
+  "statement": "Nessa situação, o número de estudantes que estavam presentes naquele dia é igual a",
+  "options": [
+   "49.",
+   "50.",
+   "75.",
+   "79.",
+   "96."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-20",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em conformidade com a Lei n.º 13.303/2016, a empresa pública deve"
+   },
+   {
+    "text": "I lançar debêntures ou outros títulos ou valores mobiliários, conversíveis em ações."
+   },
+   {
+    "text": "II divulgar toda e qualquer forma de remuneração dos administradores."
+   },
+   {
+    "text": "III emitir partes beneficiárias."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-22",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Conforme a CLT, na contagem de tempo de serviço para efeito de indenização e estabilidade, são computados os afastamentos",
+  "options": [
+   "por motivo de doença grave.",
+   "para tratamento de saúde aprovado por junta médica.",
+   "por qualquer motivo de saúde que impeça a frequência ao trabalho.",
+   "por motivo de acidente do trabalho.",
+   "para acompanhamento de filho menor acometido de doença grave."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ },
+ {
+  "id": "emprelsistemas-2023-23",
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "De acordo com a CLT, desde que não se caracterize como trabalho externo, é considerado teletrabalho",
+  "options": [
+   "aquele realizado necessariamente fora das dependências do empregador, com a utilização de tecnologias de informação e de comunicação.",
+   "aquele realizado necessariamente fora das dependências do empregador, ainda que sem utilização de tecnologias de informação e de comunicação.",
+   "aquele realizado necessariamente na residência do empregado, com a utilização de tecnologias de informação e de comunicação.",
+   "aquele realizado preponderantemente na residência do empregado, com a utilização de tecnologias de informação e de comunicação.",
+   "aquele realizado preponderantemente fora das dependências do empregador, com a utilização de tecnologias de informação e de comunicação."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/GAB_DEFINITIVO_863_EMPREL_CG2_01.PDF"
+ }
+]

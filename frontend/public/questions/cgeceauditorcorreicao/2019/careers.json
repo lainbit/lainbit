@@ -1,0 +1,713 @@
+[
+ {
+  "id": "cgeceauditorcorreicao-2019-61",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com o Código de Processo Civil, a gratuidade da justiça poderá ser concedida",
+  "options": [
+   "somente em relação a algum dos atos processuais, o que implica isenção do beneficiário da gratuidade do pagamento, ao final, de multas processuais que lhe sejam impostas.",
+   "em relação a todos os atos processuais, mas isso não isenta o beneficiário da gratuidade do pagamento, ao final, das multas processuais que lhe sejam impostas.",
+   "somente em relação a algum dos atos processuais, mas isso não isenta o beneficiário da gratuidade do pagamento, ao final, das multas processuais que lhe sejam impostas.",
+   "em relação a todos os atos processuais, o que implica a isenção do beneficiário da gratuidade do pagamento, ao final, de multas processuais que lhe sejam impostas.",
+   "somente em relação a algum dos atos processuais, afastando-se a possibilidade de aplicação de multas processuais ao beneficiário da gratuidade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-62",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Em razão de problemas técnicos no sistema informatizado, a contestação apresentada pelo réu no processo eletrônico não foi juntada aos autos e, posteriormente, foi registrado o andamento de decurso do prazo para esse ato processual de defesa."
+   }
+  ],
+  "statement": "Acerca das consequências decorrentes do referido problema técnico, é correto afirmar que, nessa situação hipotética,",
+  "options": [
+   "extingue-se o direito de praticar o ato processual de defesa e produzem-se os efeitos da revelia.",
+   "não se extingue o direito de praticar o ato processual de defesa, mas se produzem os efeitos da revelia.",
+   "caracteriza-se hipótese de justa causa, cabendo ao juiz permitir ao réu a prática do ato no prazo que lhe estipular.",
+   "não está configurada hipótese de justa causa, mas não se converte o réu em revel.",
+   "não se verifica hipótese de justa causa, mas se produzem os efeitos da revelia."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-63",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "No caso de decisão de mérito transitada em julgado que tenha sido proferida em decorrência de concussão do juiz, caberá",
+  "options": [
+   "ação civil pública.",
+   "reclamação.",
+   "ação rescisória.",
+   "agravo de instrumento.",
+   "incidente de assunção de competência."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-64",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com o Código de Processo Civil, contra a decisão denegatória de mandado de segurança que tenha sido decidido em única instância por tribunal regional federal caberá",
+  "options": [
+   "recurso especial.",
+   "apelação.",
+   "agravo de instrumento.",
+   "recurso extraordinário.",
+   "recurso ordinário."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-65",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Em se tratando de causa em que a fase instrutória seja dispensada, o pedido da parte que contrariar acórdão proferido pelo STJ em julgamento de recursos repetitivos será julgado",
+  "options": [
+   "liminarmente improcedente, após a necessária citação do réu.",
+   "liminarmente procedente, independentemente de citação do réu.",
+   "liminarmente procedente, após a necessária citação do réu.",
+   "liminarmente improcedente, independentemente de citação do réu.",
+   "somente após o prosseguimento do processo com a citação do réu."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-66",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "À luz dos direitos da personalidade, é correto afirmar que a disposição do próprio corpo é",
+  "options": [
+   "permitida, sem exigência médica, mesmo que o ato implique redução permanente da integridade física.",
+   "vedada para depois da morte, mesmo que seja para fins científicos.",
+   "permitida com fins altruísticos, vedada a possibilidade de revogação do ato de disposição.",
+   "permitida para depois da morte, para fins científicos, vedada a possibilidade de revogação do ato de disposição.",
+   "vedada caso implique redução permanente da integridade física, salvo por exigência médica."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-67",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Uma pessoa inexperiente e premida por imediata necessidade assumiu obrigação explicitamente desproporcional ao valor da prestação oposta."
+   }
+  ],
+  "statement": "De acordo com o Código Civil, a situação apresentada configura hipótese de",
+  "options": [
+   "fraude contra credores.",
+   "estado de perigo.",
+   "dolo.",
+   "lesão.",
+   "coação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-68",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "O ato de entrega de bem móvel de consignante para consignatário, ficando este autorizado a vendê-lo pelo preço acordado ou, se preferir, restituir o bem consignado, constitui hipótese de",
+  "options": [
+   "retrovenda.",
+   "preempção.",
+   "venda a contento.",
+   "contrato estimatório.",
+   "doação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-69",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Um produtor agrícola e uma companhia que produz derivados de sementes de soja pactuaram que a companhia compraria a próxima safra colhida pelo produtor, ficando o negócio jurídico condicionado à efetivação da colheita."
+   }
+  ],
+  "statement": "A cláusula em questão constitui",
+  "options": [
+   "uma condição resolutiva.",
+   "um encargo.",
+   "uma condição suspensiva.",
+   "uma condição impossível.",
+   "um encargo ilícito."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-70",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Considere a hipótese de que o objeto de determinado contrato corresponda a coisas ou fatos futuros cujo risco de que não venham a existir seja assumido pelo contratante, o que acarreta o direito do contratado de receber integralmente o que lhe tiver sido prometido, desde que não aja com dolo ou culpa, ainda que nada do que tiver sido pactuado venha a existir. Essa hipótese descreve",
+  "options": [
+   "promessa de fato de terceiro.",
+   "estipulação em favor de terceiro.",
+   "contrato com pessoa a declarar.",
+   "evicção.",
+   "contrato aleatório."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-81",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "O desvio punível não é o que, por características intrínsecas ou ontológicas, é reconhecido em cada ocasião como imoral, como naturalmente anormal, como socialmente lesivo ou coisa semelhante. É aquele formal e previamente indicado pela lei como pressuposto necessário para a aplicação de uma pena."
+   },
+   {
+    "text": "Luigi Ferrajoli. Direito e razão: teoria do garantismo penal. 3.ª ed. São Paulo: RT, 2002, p. 30 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto precedente faz referência, principalmente, aos princípios penais da",
+  "options": [
+   "legalidade e da anterioridade.",
+   "anterioridade e da individualização da pena.",
+   "culpabilidade e da extra-atividade da lei penal.",
+   "individualização da pena e da culpabilidade.",
+   "extra-atividade da lei penal e da legalidade."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-82",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "A respeito da lei penal no tempo e no espaço, julgue os seguintes itens, tendo como referência o Código Penal e a jurisprudência dos tribunais superiores."
+   },
+   {
+    "text": "I A lei penal mais benéfica retroagirá em benefício do réu, de acordo com o princípio da retroatividade benéfica penal."
+   },
+   {
+    "text": "II Em relação ao tempo do crime, o direito penal brasileiro adota a teoria da atividade."
+   },
+   {
+    "text": "III Em relação ao lugar do crime, o direito penal brasileiro adota a teoria do resultado."
+   },
+   {
+    "text": "IV A lei penal mais benéfica aplica-se ao crime continuado ou ao crime permanente, ainda que ocorra superveniência de lei penal mais gravosa ao longo da atividade delitiva."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II e III.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-83",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Mário, servidor público, subtraiu da administração um bem que estava sob sua posse e passou a tratá-lo como sua propriedade por um mês em sua residência. Convencido por sua esposa, Mário restituiu o bem, intacto, à administração pública."
+   }
+  ],
+  "statement": "Considerando-se que, nessa situação hipotética, a conduta do servidor consista em peculato-apropriação e que, até a restituição da coisa subtraída, não tenha havido indiciamento nem denúncia, é correto afirmar que Mário",
+  "options": [
+   "não deverá responder pelo crime, uma vez que ocorreu a desistência voluntária.",
+   "deverá responder pelo crime, pois a desistência não foi voluntária, mas determinada por terceiro.",
+   "não deverá responder pelo crime, visto que agiu com arrependimento eficaz.",
+   "deverá responder pelo crime, estando, porém, sujeito a redução de pena em razão do arrependimento posterior.",
+   "deverá responder pelo crime na modalidade tentada, uma vez que o crime não se consumou por circunstâncias alheias à sua vontade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-84",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "A Lei de Licitações e Contratos — Lei n.º 8.666/1993 — impõe pena de detenção de três anos a cinco anos e multa ao agente que dispensar ou inexigir licitação fora das hipóteses previstas em lei, ou deixar de observar as formalidades pertinentes à dispensa ou à inexigibilidade. Em situação concreta, conforme a jurisprudência dos tribunais superiores, a dispensa indevida de licitação constitui",
+  "options": [
+   "crime de mera conduta, que, portanto, não admite a modalidade tentada.",
+   "crime material cujo resultado é a própria celebração do contrato licitatório.",
+   "crime para cuja configuração é exigido o dolo específico de auferir vantagem indevida para si ou para outrem.",
+   "crime de concurso necessário entre servidor público e particular que celebre o contrato licitatório.",
+   "crime material para cuja configuração é exigida a demonstração do prejuízo à administração pública."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-85",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Milton, valendo-se de sua condição de servidor público e cedendo a pedido de amigo íntimo, deixou de cumprir seu dever funcional ao não ter promovido ação para apurar infração de determinada empresa vinculada à administração pública."
+   }
+  ],
+  "statement": "Nessa situação hipotética, apurada a conduta de Milton, ele deverá responder pelo crime de",
+  "options": [
+   "advocacia administrativa qualificada.",
+   "corrupção passiva privilegiada.",
+   "corrupção ativa.",
+   "concussão.",
+   "condescendência criminosa."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-86",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Hélio, servidor público, sem antecedentes criminais e com circunstâncias pessoais favoráveis, foi indiciado pelo crime de prevaricação, cuja pena máxima é de detenção de um ano. Nessa situação hipotética, ao receber o inquérito policial que indicia Hélio, o Ministério Público poderá",
+  "options": [
+   "oferecer denúncia em razão do princípio da obrigatoriedade da ação penal.",
+   "oferecer a suspensão condicional do processo, haja vista as condições pessoais favoráveis do agente.",
+   "oferecer a transação penal, haja vista as condições pessoais do agente e o baixo potencial ofensivo do crime.",
+   "requerer ao juízo a suspensão condicional da pena, haja vista as condições pessoais favoráveis do agente.",
+   "proceder ao arquivamento de ofício do inquérito, haja vista as condições pessoais favoráveis do agente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-87",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Com base no Código Penal e na jurisprudência dos tribunais superiores, julgue os itens seguintes, a respeito de crimes contra a fé pública, crimes contra a administração pública e dos efeitos da condenação."
+   },
+   {
+    "text": "I Se o falso se exaurir no estelionato, sem outras potencialidades lesivas, será por este absorvido."
+   },
+   {
+    "text": "II A falsificação de documento público, ainda que grosseira, pode ensejar a modalidade tentada no crime de falsificação de documento público."
+   },
+   {
+    "text": "III Contador que fizer afirmação falsa em processo administrativo praticará crime de falso testemunho."
+   },
+   {
+    "text": "IV A condenação superior a quatro anos de detenção por crime funcional tem como efeito automático a perda do cargo público."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "II e IV.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-88",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "De acordo com a Lei n.º 9.296/1996, a interceptação de comunicações telefônicas",
+  "options": [
+   "poderá ser determinada de ofício por delegado.",
+   "não será admitida se a prova puder ser obtida por outros meios disponíveis.",
+   "será admitida somente nos casos de crimes em que a pena mínima for igual ou superior a dois anos de detenção.",
+   "será conduzida por membro do Ministério Público, com vistas ao delegado, que poderá acompanhar os procedimentos.",
+   "poderá ser prorrogada a cada trinta dias, desde que respeitado o prazo máximo legal de trezentos e sessenta dias."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-89",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Acerca do crime de organização criminosa, julgue os itens a seguir, tendo como referência a Lei n.º 12.850/2013."
+   },
+   {
+    "text": "I Considera-se organização criminosa a associação composta por, pelo menos, três participantes que tenham por objetivo obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais."
+   },
+   {
+    "text": "II Uma organização criminosa tem como característica elementar a estrutura ordenada e a divisão de tarefas."
+   },
+   {
+    "text": "III A associação de pessoas com o fim de cometer infrações penais cujas penas cominadas forem inferiores a quatro anos será reconhecida como organização criminosa somente se pelo menos um de seus membros for servidor público."
+   },
+   {
+    "text": "IV Para a consumação do crime de organização criminosa, é prescindível a prática de outros atos criminosos pela organização."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e IV estão certos.",
+   "Apenas os itens III e IV estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-90",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Zilda, funcionária pública responsável por certame licitatório, admitiu à licitação empresa declarada inidônea, vindo a praticar conduta prevista como crime na Lei de Licitações e Contratos. Ao tempo do fato, Zilda não tinha conhecimento da declaração de inidoneidade da empresa por condições alheias à sua vontade."
+   }
+  ],
+  "statement": "Nessa situação hipotética, Zilda",
+  "options": [
+   "deverá responder na modalidade culposa por crime previsto na Lei de Licitações e Contratos, uma vez que agiu com negligência por não ter tomado conhecimento da declaração de inidoneidade.",
+   "deverá responder na modalidade dolosa por crime previsto na Lei de Licitações e Contratos, uma vez que agiu assumindo o risco de incorrer no tipo penal.",
+   "não deverá responder pelo crime, uma vez que agiu em erro de proibição, por desconhecimento da condição proibitiva.",
+   "deverá responder por crime previsto na Lei de Licitações e Contratos, mas com isenção de pena, uma vez que agiu em descriminante putativa, supondo situação de fato que, se existisse, tornaria sua ação legítima.",
+   "não deverá responder por crime previsto na Lei de Licitações e Contratos, uma vez que agiu em erro de tipo, por desconhecimento de elemento constitutivo do tipo penal."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-92",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Com o objetivo de resguardar a probidade administrativa, os princípios da legalidade, da impessoalidade, da moralidade e da eficiência, além do normal funcionamento e do decoro da administração pública, o Código Penal tipifica condutas que, praticadas por servidor público, se consubstanciam em crimes contra a administração pública. A respeito desse assunto, assinale a opção correta.",
+  "options": [
+   "Para fins penais, o conceito de administração pública tem sentido restrito: não alcança os servidores contratados por empresas privadas prestadoras de serviço tipicamente público.",
+   "Representante de conselho fiscal que se apropriar indevidamente de valores que estejam em sua posse em razão do cargo que exerce terá praticado o crime de peculato.",
+   "O sujeito ativo do crime de prevaricação pode ser um particular, desde que aja em concurso com servidor público, mesmo que aquele desconheça a condição funcional do coautor.",
+   "O ato de servidor público exigir para si vantagem indevida em razão de sua função pública configura o crime de corrupção passiva.",
+   "A reparação do dano no caso de peculato culposo, mesmo que ocorra em momento posterior à prolação da sentença penal irrecorrível, extingue a punibilidade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-93",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Acerca do crime de lavagem de dinheiro — previsto na Lei n.º 9.613/1998 —, assinale a opção correta, de acordo com a legislação de regência e o atual entendimento do STF.",
+  "options": [
+   "O conceito de infração penal anterior apresentado na Lei n.º 9.613/1998 é restrito: ele exclui os crimes de menor potencial ofensivo.",
+   "Para a configuração do crime de lavagem de dinheiro, é indispensável que a organização criminosa tenha concorrido, de qualquer modo, para a prática da infração penal anterior.",
+   "O crime de lavagem de dinheiro é crime material: a ocultação de valores provenientes de infração penal anterior só produz resultado depois de esses valores serem introduzidos no sistema financeiro pela organização criminosa.",
+   "O crime de lavagem de dinheiro é crime plurissubjetivo: fica configurado quando a operação de ocultar bens ou valores provenientes de infração penal anterior for realizada especificamente por organização criminosa.",
+   "O crime de lavagem de dinheiro será crime permanente se for praticado na modalidade de ocultar os valores provenientes de infração penal anterior, estendendo-se a sua execução até que os objetos materiais da lavagem se tornem conhecidos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-94",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Apesar da independência entre as instâncias administrativa e penal, há situações em que a sentença penal absolutória decorrente de suposta falta cometida por servidor público afasta a sua responsabilidade administrativa-disciplinar. Caracteriza uma dessas situações",
+  "options": [
+   "o cometimento de falta que não constitua infração penal.",
+   "o reconhecimento de excludente de ilicitude.",
+   "a negativa de autoria do fato delituoso pelo réu.",
+   "a conclusão, na seara penal, pela ocorrência de falta residual.",
+   "a prova de que o réu concorreu para a infração penal."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-95",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com observância do contraditório e da ampla defesa e com a autorização judicial competente, é possível que a prova seja emprestada do processo penal para o processo administrativo disciplinar. Nesse sentido, o empréstimo de provas",
+  "options": [
+   "restringe-se a processos em que figurem partes idênticas.",
+   "exige o trânsito em julgado do processo penal.",
+   "é cabível quando envolver prova produzida de interceptação telefônica.",
+   "restringe-se às provas testemunhais.",
+   "é vedado quando envolver o empréstimo de prova produzida em inquérito policial."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-97",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Constitui característica ou atributo do direito da personalidade",
+  "options": [
+   "o mínimo existencial.",
+   "a proporcionalidade.",
+   "a livre expressão.",
+   "a alteridade.",
+   "o caráter extrapatrimonial."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-99",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As sociedades empresárias e as fundações brasileiras ou estrangeiras sediadas no território brasileiro serão responsabilizadas objetivamente pelos atos lesivos que praticarem, desde que",
+  "options": [
+   "sejam direta e exclusivamente beneficiárias do ato.",
+   "os atos decorram de incorporação societária, sendo afastada a responsabilização no caso de fusão societária.",
+   "ocorra a responsabilização individual das pessoas físicas que compõem a pessoa jurídica.",
+   "a responsabilidade das consorciadas se limite à obrigação de pagamento de multa e reparação integral do dano causado.",
+   "a cisão societária preveja a responsabilidade da pessoa jurídica."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ },
+ {
+  "id": "cgeceauditorcorreicao-2019-100",
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Auditor de Controle Interno (Correição)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito de acordos de leniência e de responsabilização nos crimes previstos na Lei n.º 12.846/2013 — que dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira —, assinale a opção correta.",
+  "options": [
+   "Celebrado o acordo de leniência, a pessoa jurídica fica automaticamente isenta do pagamento integral de eventuais multas.",
+   "O acordo de leniência exime a pessoa jurídica da obrigação de reparar integralmente o dano causado.",
+   "A competência para instauração e julgamento de processo administrativo de apuração de responsabilidade de pessoa jurídica poderá ser delegada.",
+   "A Advocacia-Geral da União tem competência para avocar processos instaurados com fundamento na referida lei.",
+   "As sanções aplicáveis incluem a suspensão das atividades da pessoa jurídica, mas não preveem a sua dissolução compulsória."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/MATRIZ_441_CGECE004_PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CGE_CE_18/arquivos/6_GAB_DEFINITIVO_MATRIZ_441_CGECE004_PAG_6.PDF"
+ }
+]

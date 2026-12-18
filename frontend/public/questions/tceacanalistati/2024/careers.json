@@ -1,0 +1,102 @@
+[
+ {
+  "id": "tceacanalistati-2024-16",
+  "exam": "tceacanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, relacionados à lógica proposicional, considerando os símbolos lógicos comuns e as letras maiúsculas como representativas de proposições lógicas simples."
+   }
+  ],
+  "statement": "A proposição lógica P ˄ Q representa corretamente a sentença “Uma sociedade civil que não adota como valor a exigência de que todos os órgãos públicos façam uma prestação de contas detalhada nunca vencerá o demônio da corrupção, além disso, a sociedade deve também exigir que a lei seja aplicada em todo o seu rigor na punição dos agentes públicos promotores de corrupção.”",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_CB1_01.PDF"
+ },
+ {
+  "id": "tceacanalistati-2024-33",
+  "exam": "tceacanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Em relação aos direitos e às garantias fundamentais na Constituição Federal de 1988, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Nos termos da jurisprudência do Supremo Tribunal Federal, os direitos e as garantias fundamentais representam limites ao poder estatal, não tendo eficácia, nem mesmo de forma indireta, nas relações privadas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_CB1_01.PDF"
+ },
+ {
+  "id": "tceacanalistati-2024-37",
+  "exam": "tceacanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca de noções de direito administrativo, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Suponha que um servidor público tenha obtido vantagem econômica para intermediar a liberação de verba pública e que outro servidor tenha recebido, indiretamente, vantagem econômica para omitir ato de ofício a que estava obrigado. Nessa situação hipotética, nos termos da Lei n.º 8.429/1992, os dois servidores públicos somente estarão sujeitos a responder por ato de improbidade administrativa se houverem praticado dolosamente as mencionadas condutas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_CB1_01.PDF"
+ },
+ {
+  "id": "tceacanalistati-2024-48",
+  "exam": "tceacanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Em relação às funções da administração, a estrutura e comportamento organizacional e a competência interpessoal e gerenciamento de conflitos, julgue os próximos itens."
+   }
+  ],
+  "statement": "O poder da comunicação interpessoal está na obtenção de pontos de vista diferenciados, terreno fértil para soluções criativas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_CB1_01.PDF"
+ }
+]

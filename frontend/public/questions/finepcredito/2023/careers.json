@@ -1,0 +1,811 @@
+[
+ {
+  "id": "finepcredito-2023-31",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "x: 0, 1, 2, 3, 4, 5"
+   },
+   {
+    "text": "y: 0, 1, 3, 13, 14, 25"
+   }
+  ],
+  "statement": "Considerando que a tabela precedente exibe uma amostra aleatória bivariada (x, y) de tamanho n = 6, na qual y representa uma variável dependente e x denota uma variável regressora, assinale a opção que apresenta uma curva de regressão (ŷ) ajustada para esse conjunto de dados mediante aplicação do método de mínimos quadrados ordinários.",
+  "options": [
+   "ŷ = 0,5x² + 12,5",
+   "ŷ = 5x − 2",
+   "ŷ = x²",
+   "ŷ = 3,73x",
+   "ŷ = 11,2"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-32",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "De uma amostra aleatória simples de tamanho n = 400 retirada de uma população normal, obteve-se as seguintes estatísticas."
+   },
+   {
+    "text": "média amostral: 17"
+   },
+   {
+    "text": "desvio padrão amostral: 40"
+   }
+  ],
+  "statement": "Deseja-se testar a hipótese H0: μ ≥ 20 contra a hipótese H1: μ < 20 com nível de significância de 5%, na qual μ denota a média populacional. Sabendo que P(Z < 1,645) = 0,95, em que Z é uma variável aleatória normal padrão, assinale a opção correta.",
+  "options": [
+   "O nível descritivo do teste é igual a 5%.",
+   "O poder do teste é igual a 0,95 para a hipótese H1, e é igual a 0,05 para a hipótese H0.",
+   "Com nível de significância de 5%, a hipótese nula deve ser rejeitada.",
+   "A probabilidade de ocorrência do erro de decisão do tipo I é igual a 0,05.",
+   "O erro do tipo II nesse teste de hipóteses pode ocorrer com uma probabilidade constante."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-33",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Duas variáveis, X e Y, possuem a mesma variância; se a correlação linear de Pearson entre elas for 0,8, e se a covariância entre X e Y for 2, então a variância de X será",
+  "options": [
+   "0,40.",
+   "0,20.",
+   "2,50.",
+   "2,00.",
+   "1,25."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-36",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando-se uma empresa com índice de endividamento de 0,90, é correto afirmar que",
+  "options": [
+   "a participação do capital próprio nos investimentos da empresa é de 10%.",
+   "a empresa possui uma boa rentabilidade.",
+   "a empresa está excessivamente imobilizada.",
+   "a empresa possui relevante participação dos recursos dos sócios alocada no financiamento das atividades empresariais.",
+   "a participação dos recursos próprios nos investimentos é de 90%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-37",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A2"
+   },
+   {
+    "text": "ativo circulante financeiro: R$ 40.000"
+   },
+   {
+    "text": "ativo circulante operacional: R$ 120.000"
+   },
+   {
+    "text": "ativo não circulante: R$ 100.000"
+   },
+   {
+    "text": "receita bruta: R$ 200.000"
+   },
+   {
+    "text": "receita operacional líquida: R$ 140.000"
+   },
+   {
+    "text": "lucro operacional: R$ 40.000"
+   },
+   {
+    "text": "passivo circulante financeiro: R$ 40.000"
+   },
+   {
+    "text": "passivo circulante operacional: R$ 180.000"
+   },
+   {
+    "text": "passivo não circulante: R$ 40.000"
+   },
+   {
+    "text": "lucro líquido: R$ 10.000"
+   },
+   {
+    "text": "As informações da tabela precedente referem-se a determinada empresa que não possui dívidas de longo prazo, sendo seu passivo não circulante igual ao seu patrimônio líquido."
+   }
+  ],
+  "statement": "Com base nas informações do texto 2A2, é correto afirmar que a rentabilidade do ativo da empresa é de",
+  "options": [
+   "10,4%.",
+   "15,4%.",
+   "20,4%.",
+   "25,4%.",
+   "30,4%."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-38",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A2"
+   },
+   {
+    "text": "ativo circulante financeiro: R$ 40.000"
+   },
+   {
+    "text": "ativo circulante operacional: R$ 120.000"
+   },
+   {
+    "text": "ativo não circulante: R$ 100.000"
+   },
+   {
+    "text": "receita bruta: R$ 200.000"
+   },
+   {
+    "text": "receita operacional líquida: R$ 140.000"
+   },
+   {
+    "text": "lucro operacional: R$ 40.000"
+   },
+   {
+    "text": "passivo circulante financeiro: R$ 40.000"
+   },
+   {
+    "text": "passivo circulante operacional: R$ 180.000"
+   },
+   {
+    "text": "passivo não circulante: R$ 40.000"
+   },
+   {
+    "text": "lucro líquido: R$ 10.000"
+   },
+   {
+    "text": "As informações da tabela precedente referem-se a determinada empresa que não possui dívidas de longo prazo, sendo seu passivo não circulante igual ao seu patrimônio líquido."
+   }
+  ],
+  "statement": "Com base nas informações do texto 2A2, é correto concluir que a rentabilidade dos capitais próprios investidos e a margem operacional da empresa são respectivamente iguais a",
+  "options": [
+   "20,0% e 25,0%.",
+   "25,0% e 28,6%.",
+   "28,6% e 30,0%.",
+   "30,0% e 32,6%.",
+   "32,6% e 35,0%."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-41",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A taxa de juros que faz com que o valor presente líquido (VPL) seja zero é denominada",
+  "options": [
+   "taxa SELIC.",
+   "taxa de mínima atratividade.",
+   "retorno sobre investimentos.",
+   "taxa de payback.",
+   "taxa interna de retorno."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-42",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa está avaliando a compra de uma máquina no valor de R$ 160.000. A vida útil do equipamento é de 3 anos e o valor residual é estimado em R$ 25.289. Os fluxos líquidos gerados pela máquina, ao final de cada ano, são de R$ 49.500, R$ 75.020 e R$ 49.912,50, respectivamente."
+   }
+  ],
+  "statement": "Com base nessa situação hipotética, considerando-se uma taxa mínima de atratividade de 10% e supondo-se que 1,1² = 1,210 e que 1,1³ = 1,331, é correto afirmar que o VPL",
+  "options": [
+   "é economicamente inviável à taxa mínima de atratividade de 10% ao ano.",
+   "é de R$ 3.500.",
+   "é de R$ 163.500.",
+   "apresenta valor presente líquido negativo.",
+   "apresenta valor presente líquido igual a zero."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-44",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Na avaliação de certa empresa com base no método do fluxo de caixa descontado, sabe-se que o fluxo de caixa operacional estimado para o próximo ano é de R$ 200.000, que a taxa de crescimento estimada desse fluxo para os próximos anos é de 0% ao ano e que o custo médio ponderado de capital é de 5%."
+   }
+  ],
+  "statement": "Com base nessa situação hipotética, é correto afirmar que o valuation da empresa é de",
+  "options": [
+   "R$ 200.000.",
+   "R$ 2.000.000.",
+   "R$ 3.000.000.",
+   "R$ 4.000.000.",
+   "R$ 4.000.000/1,05."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-45",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere-se que se pretenda calcular o valor de uma empresa pelo método da perpetuidade do fluxo de caixa e que não haja informações disponíveis acerca das condições do fluxo de caixa — se constante ou crescente —, sendo necessário levantar hipóteses a esse respeito. Nessa situação, supondo-se que a taxa de desconto utilizada na economia seja de 20% ao ano e que a taxa de crescimento estimada seja de 10% ao ano, a razão entre o resultado do cálculo do valor presente da empresa da série com crescimento e do valor presente da série constante é igual a",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-50",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, acerca do Acordo de Basileia."
+   },
+   {
+    "text": "I O referido acordo busca tornar mais variada a gestão de balanço dos bancos, especificamente dos ativos, a partir da dispensa de um de requerimento mínimo de capital de risco."
+   },
+   {
+    "text": "II O aludido acordo estabelece requisitos mínimos de capital que os bancos devem manter para garantir a estabilidade financeira e a capacidade de absorver perdas, evitando crises financeiras."
+   },
+   {
+    "text": "III No mencionado acordo, a ponderação de risco dos ativos é determinada pela média das operações e por classificações fornecidas pelo mercado."
+   },
+   {
+    "text": "IV Os acordos de capital de Basileia aplicam-se aos bancos de desenvolvimento, sendo, portanto, um marco relevante para a formulação de uma política de gestão de risco."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas o item IV está certo."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-51",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "O percentual dos depósitos captados pelas instituições financeiras que, conforme definição do Banco Central do Brasil (BACEN), deve ficar retido nas contas de reservas bancárias denomina-se",
+  "options": [
+   "senhoriagem.",
+   "operação em mercado aberto.",
+   "compulsório.",
+   "regulamentação e controle de crédito.",
+   "redesconto."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-52",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Assinale a opção correta a respeito das funções do BACEN.",
+  "options": [
+   "É responsabilidade do BACEN manter a inflação dentro da meta, aumentando ou reduzindo o custo do dinheiro no mercado monetário por meio do controle da taxa de redesconto.",
+   "O BACEN executa a política de preços mínimos na agricultura, além de funcionar como típico banco comercial.",
+   "O BACEN atua como um banco para os bancos comerciais, influenciando o fluxo de dinheiro e de crédito na economia, exceto para concessão de empréstimos.",
+   "Além de implementar a política monetária do Brasil, o BACEN é responsável por imprimir e emitir a moeda circulante no país.",
+   "O BACEN é responsável pela política cambial e mantém a conta de reservas internacionais, que é o resultado do balanço de pagamentos internacionais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-53",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "No processo de elaboração de uma régua de cobrança, o primeiro passo que se realiza é",
+  "options": [
+   "o acionamento do departamento jurídico para a execução do título.",
+   "o envio de mensagem de cobrança ao banco emissor do boleto.",
+   "a determinação das datas de pagamento.",
+   "a emissão dos boletos aos sacados (pagadores).",
+   "o envio de mensagem de cobrança por email ou correio."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-54",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Um dos riscos mais prementes na gestão de tesouraria de uma instituição bancária decorre da variação da taxa de juros, devido principalmente ao fato de as instituições não operarem totalmente casadas. A melhor solução para mitigar esse risco consiste em zerar o hiato de",
+  "options": [
+   "vencimentos de ativos e passivos.",
+   "ativos.",
+   "taxas de juros.",
+   "passivos e ativos.",
+   "durations."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-55",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A4-I"
+   },
+   {
+    "text": "As operações de empréstimo feitas pelos bancos normalmente exigem garantias que assegurem o reembolso das instituições financeiras em caso de inadimplência dos tomadores de empréstimo. A garantia não substitui o pagamento, mas, como o nome sugere, garante que, caso ele não ocorra, esse instrumento colateral, ao ser recebido, minimize a perda."
+   },
+   {
+    "text": "A alienação fiduciária é uma modalidade de garantia muito usada no financiamento de veículos, por exemplo. Ao financiar um carro por meio de alienação fiduciária, o comprador (e tomador do empréstimo) ficará de posse do bem, o qual será de propriedade do banco financiador até a quitação das parcelas do financiamento. Com isso, o próprio veículo adquirido com o valor financiado é a garantia oferecida pelo devedor."
+   },
+   {
+    "text": "E. Fortuna Mercado financeiro: produtos e serviços. 20.ª ed. Rio de Janeiro: Qualitymark, 2015, p. 261 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No que se refere às garantias de empréstimos, assunto tratado no texto 2A4-I, é possível classificá-las em garantias reais e garantias fidejussórias. É exemplo de garantia fidejussória",
+  "options": [
+   "o aval.",
+   "a caução de direitos creditórios.",
+   "o penhor.",
+   "a hipoteca.",
+   "a caução de títulos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-56",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A4-I"
+   },
+   {
+    "text": "As operações de empréstimo feitas pelos bancos normalmente exigem garantias que assegurem o reembolso das instituições financeiras em caso de inadimplência dos tomadores de empréstimo. A garantia não substitui o pagamento, mas, como o nome sugere, garante que, caso ele não ocorra, esse instrumento colateral, ao ser recebido, minimize a perda."
+   },
+   {
+    "text": "A alienação fiduciária é uma modalidade de garantia muito usada no financiamento de veículos, por exemplo. Ao financiar um carro por meio de alienação fiduciária, o comprador (e tomador do empréstimo) ficará de posse do bem, o qual será de propriedade do banco financiador até a quitação das parcelas do financiamento. Com isso, o próprio veículo adquirido com o valor financiado é a garantia oferecida pelo devedor."
+   },
+   {
+    "text": "E. Fortuna Mercado financeiro: produtos e serviços. 20.ª ed. Rio de Janeiro: Qualitymark, 2015, p. 261 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "A respeito da alienação fiduciária, tratada no texto 2A4-I, julgue os itens a seguir."
+   },
+   {
+    "text": "I Bens imóveis não podem ser objeto de alienação fiduciária, mas, sim, de hipoteca, apenas."
+   },
+   {
+    "text": "II O credor fiduciário somente é obrigado a pagar tributos a partir da aquisição da posse plena do bem alienado."
+   },
+   {
+    "text": "III Em caso de não pagamento da dívida garantida por alienação fiduciária, a consolidação da propriedade pelo credor fiduciário implicará a quitação plena da dívida do devedor."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-57",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com base na Resolução n.º 2.682/1999 do Banco Central do Brasil, que regulamenta a classificação das operações de crédito de acordo com o risco, bem como a constituição de provisões para operações de crédito duvidosas, julgue os próximos itens."
+   },
+   {
+    "text": "I Em se tratando das operações com maior risco (nível H), 100% de seus valores devem ser provisionados para fazer face a perdas prováveis na sua realização."
+   },
+   {
+    "text": "II Todas as operações, inclusive as de menor risco (nível AA), devem ter um percentual de seus valores provisionado para fazer face a perdas prováveis na sua realização."
+   },
+   {
+    "text": "III Uma operação objeto de renegociação pode reduzir o percentual provisionado de seu valor, a depender do novo prazo total negociado para a operação."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-58",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A fim de tornar mais rápida a análise de contratos de maior saldo devedor, João montou uma planilha no Microsoft Excel. Para verificar rapidamente quais contratos em sua carteira têm saldo maior que R$ 12.000,00, ele deseja usar uma ferramenta que, automaticamente, faça que as células do saldo devedor com essa característica sejam coloridas com fundo amarelo."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a ferramenta apropriada para fazer o que João deseja é",
+  "options": [
+   "a fórmula CONT.SE.",
+   "a formatação condicional.",
+   "o pincel de formatação.",
+   "o botão Colar formatação.",
+   "o painel de estilos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-63",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção em que é corretamente indicado o aplicativo que permite fazer ligações telefônicas, conversar por chat, realizar reuniões, compartilhar a tela, fazer chamadas de vídeo, criar equipes, compartilhar e armazenar arquivos do pacote Office (Word, Excel, Power Point), e que ainda integra diversas aplicações das mais variadas origens.",
+  "options": [
+   "Microsoft Teams",
+   "SharePoint",
+   "Skype for Business",
+   "Microsoft OneDrive",
+   "WhatsApp"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-65",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca de estratégia empresarial, julgue os itens seguintes."
+   },
+   {
+    "text": "I Estratégia empresarial diz respeito ao padrão de decisões que determina e revela os objetivos, propósitos ou metas de uma empresa."
+   },
+   {
+    "text": "II A estratégia empresarial abrange a produção das principais políticas e planos para atingir as metas definidas pela empresa."
+   },
+   {
+    "text": "III A estratégia empresarial envolve a definição da escala de negócios em que a empresa deve envolver- se."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-66",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "vendas-negociacao"
+  ],
+  "statement": "A diferença percebida entre o valor total para o cliente e o custo total recebido denomina-se",
+  "options": [
+   "mais-valia.",
+   "excedente do consumidor.",
+   "valor entregue a um cliente.",
+   "benefício disfuncional.",
+   "custo total."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-67",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Considerando-se o conceito multidimensional de risco (de crédito, de mercado, de liquidez e operacional), é correto afirmar que o risco de mercado",
+  "options": [
+   "depende do volume transacionado.",
+   "está relacionado à possível degradação da garantia de crédito.",
+   "depende do comportamento do preço do ativo diante das condições de mercado.",
+   "está relacionado a possíveis perdas como resultado de sistemas e(ou) controles inadequados, falhas de gerenciamento e erros humanos.",
+   "está relacionado a possíveis perdas quando um contrato não pode ser legalmente amparado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-68",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Em relação a avaliação e mitigação de riscos, julgue os itens a seguir."
+   },
+   {
+    "text": "I Quanto maior for a diversificação da carteira de crédito, maior será a exposição ao risco de cada ativo individual, por isso a diversificação das atividades em uma empresa não contribui para a mitigação de riscos."
+   },
+   {
+    "text": "II A introdução de flexibilidade nas operações de crédito possibilita aos administradores tomar decisões para expandir o valor das oportunidades de investimento do negócio, ou seja, a possibilidade de maximização dos ganhos em situações favoráveis e minimização das perdas em condições adversas."
+   },
+   {
+    "text": "III A melhoria de processos internos é complexa e multidisciplinar, abarcando o gerenciamento de recursos físicos, humanos e de informações, e também a prevenção, o controle e a redução de perdas, por exemplo."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-69",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O gráfico utilizado para controlar variáveis, no qual há uma medida central (média) e duas faixas (superior e inferior) que representam uma variação aceitável ao redor da média, é denominado",
+  "options": [
+   "5W2H.",
+   "gráfico de Parrete.",
+   "diagrama de Ishikawa.",
+   "matriz SWOT.",
+   "gráfico de controle para variáveis."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ },
+ {
+  "id": "finepcredito-2023-70",
+  "exam": "finepcredito",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista – Crédito, Finanças e Orçamento",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A gestão da qualidade total é caracterizada",
+  "options": [
+   "pelo foco no cliente.",
+   "pela racionalização limitada aos custos fixos.",
+   "pelo desprezo da não conformidade.",
+   "pela análise de processos de forma isolada.",
+   "pela retificação apenas de erros contornáveis."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/GAB_DEFINITIVO_931_FINEP_002_01.PDF"
+ }
+]

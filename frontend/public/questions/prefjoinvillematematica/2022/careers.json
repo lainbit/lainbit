@@ -1,0 +1,454 @@
+[
+ {
+  "id": "prefjoinvillematematica-2022-31",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a opção que apresenta, respectivamente, o quociente e resto da divisão euclidiana de −254 por −6.",
+  "options": [
+   "42 e 2",
+   "−42 e 2",
+   "43 e 4",
+   "42 e –2",
+   "−43 e −4"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-32",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante uma aula em que se discute o algoritmo da divisão entre números inteiros, um estudante apresenta o seguinte questionamento:"
+   },
+   {
+    "text": "\"Professor, por que em alguns casos, durante o processo divisão euclidiana, eu preciso acrescentar, no quociente, zero e vírgula, e, em outros casos, eu só acrescento vírgula?\""
+   }
+  ],
+  "statement": "Assinale a opção em que a divisão entre dividendo e divisor, na ordem apresentada, exemplifica o primeiro caso descrito na pergunta apresentada no texto 11A1-I.",
+  "options": [
+   "537 e 5",
+   "385 e 6",
+   "322 e 4",
+   "486 e 5",
+   "251 e 4"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-33",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante uma aula em que se discute o algoritmo da divisão entre números inteiros, um estudante apresenta o seguinte questionamento:"
+   },
+   {
+    "text": "\"Professor, por que em alguns casos, durante o processo divisão euclidiana, eu preciso acrescentar, no quociente, zero e vírgula, e, em outros casos, eu só acrescento vírgula?\""
+   }
+  ],
+  "statement": "Assinale a opção que apresenta uma explicação correta para a dúvida expressa no texto.",
+  "options": [
+   "O zero será acrescentado somente em situações em que o divisor é um produto de potências de 2 e de 5.",
+   "Como a vírgula marca a separação entre a classe das unidades e a dos décimos, o zero só deve ser acrescentado nos casos de divisões inexatas.",
+   "O zero deverá ser acrescentado sempre que o número obtido a partir do dividendo, suprimindo lhe seu algarismo das unidades, for divisível pelo divisor.",
+   "Considerando a divisão como uma multiplicação do dividendo pelo inverso do divisor e separando, no dividendo, o último algarismo do restante do número por meio da adição, a inclusão ou não do zero se explica pela aplicação da propriedade associativa.",
+   "O zero poderá ser acrescentado sempre que o operador desejar, como forma de facilitar o processo de divisão."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-34",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere os números"
+   },
+   {
+    "text": "m = 2⁶ × 5⁴ × 7²"
+   },
+   {
+    "text": "e"
+   },
+   {
+    "text": "n = 3⁵ × 5² × 7³ × 11³."
+   }
+  ],
+  "statement": "Com base nessas informações, assinale a opção que representa o mínimo múltiplo comum entre m e n.",
+  "options": [
+   "2 × 3 × 5 × 7 × 11",
+   "2⁶ × 3⁵ × 5⁴ × 7³ × 11³",
+   "2⁶ × 3⁵ × 5 × 7² × 11³",
+   "5² × 7²",
+   "5⁴ × 7³"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-35",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere a função f(x)= mx + n que passa pelos pontos (3, 1) e (8, 2). Nesse caso, é correto afirmar que f(-2) é igual a",
+  "options": [
+   "-4.",
+   "4.",
+   "10.",
+   "-10.",
+   "0."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-36",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a opção em que está descrito um recipiente que possui o volume mais próximo ao volume de uma caixa cúbica de um decímetro de lado.",
+  "options": [
+   "balão de festa em formato esférico com 10 cm de diâmetro",
+   "frasco de amaciantes de roupas de 1,5 L",
+   "coador de café em formato de cone circular reto com 10 cm de diâmetro e 10 cm de altura",
+   "lata de refrigerante de 350 mL",
+   "pote de azeitonas em formato cilíndrico com 5 cm de diâmetro e 15 cm de altura"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-37",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Na conversão de coordenadas entre dois sistemas referenciais inerciais, segundo as transformações de Lorentz, utiliza-se o fator γ (gama), que é determinado pela função de v, a velocidade relativa entre os dois sistemas, pela expressão γ(v) = 1/√(1 − v²/c²), em que c corresponde à velocidade da luz. Desconsiderando-se os aspectos físicos envolvidos, assinale a opção que corresponde ao domínio da função γ(v).",
+  "options": [
+   "]–∞, +∞[",
+   "[0, +c]",
+   "]–c ,+c[",
+   "[–c, +c]",
+   "[0, +c["
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-38",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere uma função real de valores reais"
+   },
+   {
+    "text": "f:]–∞, +∞[ → ]–∞, +∞[."
+   }
+  ],
+  "statement": "Se f é função ímpar, então",
+  "options": [
+   "o gráfico de f é simétrico em relação ao eixo das ordenadas.",
+   "o gráfico de f passa necessariamente pela origem.",
+   "f é necessariamente crescente.",
+   "f é necessariamente decrescente.",
+   "o gráfico de f é simétrico em relação ao eixo das abscissas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-39",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere que uma função do segundo grau possui vértice no ponto (2,5) e que passa pelo ponto (3,6). Nesse caso, o valor da função no ponto de abscissa 5 é",
+  "options": [
+   "8.",
+   "14.",
+   "11.",
+   "5.",
+   "2."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-40",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Motivada pelo período de copa do mundo de futebol, uma professora do sétimo ano pediu a seus estudantes que desenhassem, com régua e compasso, a bandeira do Brasil. Considerando que as formas desenhadas pelos estudantes tenham sido perfeitas, acerca da área, nessa bandeira, da região interna ao retângulo e externa ao círculo, é correto afirmar que",
+  "options": [
+   "será a diferença entre a área do retângulo e a do círculo, desconsiderando as posições relativas e o diâmetro do círculo.",
+   "será a diferença entre a área do retângulo e a do círculo, independentemente das posições relativas entre os dois.",
+   "será a diferença entre a área do retângulo e a do círculo, se, e somente se, este estiver centralizado naquele.",
+   "será a diferença entre a área do retângulo e a do círculo, desde que este seja interior àquele, e que seu diâmetro seja menor que a largura daquele.",
+   "será a diferença entre a área do retângulo e a do círculo, se, e somente se, o diâmetro deste for menor que a largura daquele."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-42",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em cada um dos cinco primeiros dias do mês, um representante comercial visitou, respectivamente, 21, 24, 27, 30 e 33 clientes. Entretanto, a meta mínima de visitas diárias estabelecidas pela empresa é igual a 40 clientes ao dia. Sabendo disso o representante passou a visitar, a partir do sexto dia, 45 clientes ao dia. Dessa forma, a média diária tornou-se igual à meta mínima estabelecida pela empresa no",
+  "options": [
+   "décimo terceiro dia do mês.",
+   "oitavo dia do mês.",
+   "décimo oitavo dia do mês.",
+   "nono dia do mês.",
+   "décimo primeiro dia do mês."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-43",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A tabela as seguir apresenta a idade dos estudantes de uma sala de aula e a quantidade de estudantes com a respectiva idade."
+   },
+   {
+    "text": "idade (anos) quantidade de estudantes"
+   },
+   {
+    "text": "10 1"
+   },
+   {
+    "text": "11 1"
+   },
+   {
+    "text": "12 3"
+   },
+   {
+    "text": "13 9"
+   },
+   {
+    "text": "14 9"
+   },
+   {
+    "text": "15 7"
+   }
+  ],
+  "statement": "A mediana das idades desses estudantes é igual a",
+  "options": [
+   "15 anos.",
+   "14 anos.",
+   "13 anos.",
+   "13,5 anos.",
+   "12,5 anos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-44",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Suponha que uma progressão aritmética e uma progressão geométrica têm os primeiros termos iguais a 12 e suas razões, respectivamente, r e q são números inteiros positivos. Se os sétimos termos de ambas as progressões são também iguais então podemos concluir que o número r será",
+  "options": [
+   "um número par apenas quando q for um número ímpar.",
+   "um número ímpar independente se o valor de q for par ou ímpar.",
+   "um número par independente se o valor de q for par ou ímpar.",
+   "um número ímpar apenas quando q for um número ímpar.",
+   "um número par apenas quando q for um número par."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-45",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Paulo, Mateus, Elisa e Cristina são quatro amigos que juntaram as economias para abrir uma lanchonete. Os valores investidos pelos amigos são dados na tabela a seguir."
+   },
+   {
+    "text": "nome valor investido na lanchonete"
+   },
+   {
+    "text": "Paulo R$ 10.000,00"
+   },
+   {
+    "text": "Mateus R$ 20.000,00"
+   },
+   {
+    "text": "Elisa R$ 30.000,00"
+   },
+   {
+    "text": "Cristina R$ 40.000,00"
+   }
+  ],
+  "statement": "Dois anos após a abertura da lanchonete, Elisa precisou sair da empresa e, de comum acordo, os outros três decidiram comprar a parte dela. Considerando que, após os dois anos, o patrimônio líquido (PL) do negócio foi avaliado em R$ 180.000,00 e sendo a parte de cada um dos amigos no PL diretamente proporcional ao valor investido, conclui-se que o valor a ser pago a Elisa será igual a",
+  "options": [
+   "R$ 45.000,00.",
+   "R$ 50.000,00.",
+   "R$ 24.000,00.",
+   "R$ 37.500,00.",
+   "R$ 54.000,00."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-46",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Márcia comprou um vestido e um par de sapatos que estavam em promoção na vitrine de uma loja. O vestido custava R$ 300,00 e o par de sapatos R$ 200,00. A promoção indicava que o vestido teria desconto comercial de 20% enquanto o par de sapatos teria desconto racional de 25%. O valor pago por Márcia na compra dos dois itens correspondeu a",
+  "options": [
+   "R$ 275,00.",
+   "R$ 410,00.",
+   "R$ 400,00.",
+   "R$ 390,00.",
+   "R$ 387,50."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ },
+ {
+  "id": "prefjoinvillematematica-2022-47",
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor (Matemática)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Dois estudantes foram aleatoriamente escolhidos em uma sala de aula com 30 estudantes. Nessa sala 5 estudantes têm menos de 13 anos de idade e os demais têm pelo menos 13 anos de idade. Na situação considerada, a probabilidade da dupla ter pelo menos um estudante com idade inferior a 13 anos é igual a",
+  "options": [
+   "25/87.",
+   "9/29.",
+   "5/36.",
+   "25/174.",
+   "1/6."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_011_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/GAB_DEFINITIVO_767_PREF_JOINVILLE_011_01.PDF"
+ }
+]

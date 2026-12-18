@@ -1,0 +1,413 @@
+[
+ {
+  "id": "cbmtocadete-2023-1",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Infere-se das ideias do texto 1A1-I que uma diferença entre conhecimento pseudocientífico e conhecimento científico reside no fato de este último ser",
+  "options": [
+   "contrário ao ceticismo.",
+   "incontestável.",
+   "estruturado metodologicamente.",
+   "respaldado por evidências."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-2",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Julgue os itens a seguir, acerca dos sentidos veiculados no texto 1A1-I."
+   },
+   {
+    "text": "I O autor defende que as pessoas leigas tenham acesso à metodologia de produção do conhecimento científico em vez de apenas memorizarem seus conteúdos."
+   },
+   {
+    "text": "II Depreende-se do texto que o conhecimento científico proporciona benefícios para a humanidade porque, entre outras razões, fornece verdades absolutas sobre o universo."
+   },
+   {
+    "text": "III Infere-se do texto que admirar a ciência relaciona-se à compreensão dos princípios do conhecimento científico."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-3",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Com base nas relações de coesão estabelecidas no primeiro parágrafo do texto 1A1-I, é correto afirmar que a forma pronominal",
+  "options": [
+   "“ela” (segundo período) retoma “uma coleção de argumentos” (segundo período).",
+   "“isso” (último período) retoma “aplicação do método” (penúltimo período).",
+   "“eles” (terceiro período) retoma “defensores” (terceiro período).",
+   "“la”, em “criticá-la” (terceiro período), retoma “a matéria” (terceiro período)."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-4",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Entende-se do texto 1A1-I que o autor duvida que",
+  "options": [
+   "as crianças e os adolescentes admirem a ciência.",
+   "as predições astrológicas sejam válidas para explicar a realidade.",
+   "a população em geral possa compreender os princípios do funcionamento da ciência.",
+   "as pessoas tenham a capacidade de julgar com maior relatividade as próprias crenças."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-5",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Cada uma das opções a seguir apresenta um trecho do texto 1A1-I seguido de uma proposta de reescrita. No que diz respeito à colocação dos pronomes átonos, assinale a opção em que a proposta de reescrita preserva a correção gramatical do texto.",
+  "options": [
+   "“o torna científico” (primeiro período do primeiro parágrafo): torná-lo científico",
+   "“Associo-me a Sagan” (penúltimo período do segundo parágrafo): Me associo a Sagan",
+   "“criticá-la” (terceiro período do primeiro parágrafo): a criticar",
+   "“nos dar ferramentas” (terceiro período do segundo parágrafo): dar-nos ferramentas"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-6",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção correta acerca das relações de concordância no texto 1A1-I.",
+  "options": [
+   "No penúltimo período do segundo parágrafo, o termo “permitam” concorda com “crianças” e “adolescentes”.",
+   "No segundo período do primeiro parágrafo, o termo “articulada” concorda com “racionalmente”.",
+   "No terceiro período do primeiro parágrafo, o termo “desqualificarem” concorda com “críticos”.",
+   "No segundo período do segundo parágrafo, o termo “tratadas” concorda com “crenças”."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-7",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Sem alteração dos sentidos e da correção gramatical do texto 1A1-I, o vocábulo “como” (segundo período do primeiro parágrafo) poderia ser substituído pela expressão",
+  "options": [
+   "por exemplo, seguida de vírgula.",
+   "pelo.",
+   "de acordo com.",
+   "devido."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-8",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que a proposta de reescrita do último período do primeiro parágrafo do texto 1A1-I mantém a correção gramatical do texto.",
+  "options": [
+   "É claro que acrescida a isso está a robusta falta de evidências para sustentar que possam haver nas predições astrológicas explicações válidas para a realidade.",
+   "É claro que junto a isso está a robusta falta de evidências para sustentar que as predições astrológicas podem, de algum modo, ser válidas para explicar a realidade.",
+   "É claro que agregado a isso está a robusta falta de evidências para sustentar que as predições astrológicas valhem algo para explicar a realidade.",
+   "É claro que acrescida a isso está a robusta falta de evidências para sustentar que as predições astrológicas tem alguma serventia para explicarem a realidade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-9",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A aparência científica de um sistema de crença não necessariamente o torna científico. Os defensores da astrologia utilizam uma coleção de argumentos comuns para defender o status científico da disciplina, como o fato de ela estudar o movimento dos planetas, basear-se em cálculos matemáticos para a compreensão do movimento dos astros, possuir softwares específicos para a constituição das predições, além de ter um conjunto rebuscado de pressupostos e relações complexas entre eventos, apresentados de forma racionalmente articulada. Além disso, também é comum em muitas pseudociências os seus defensores desqualificarem os críticos, argumentando que eles desconhecem a matéria e não estão aptos a criticá-la. Saber reconhecer os parâmetros que caracterizam o conhecimento científico é suficiente, na maioria dos casos, para identificar a qualidade da produção das evidências por meio da aplicação do método, para compreender a qualidade do que produzem a astrologia e outras pseudociências. É claro que somada a isso está a robusta falta de evidências para sustentar que as predições astrológicas sejam de alguma valia para explicar a realidade."
+   },
+   {
+    "text": "Por motivos como esse, julgo fundamental que os cientistas devam sempre se esforçar para divulgar as características de como a ciência funciona. Estou seguro de que, se tais princípios pudessem ser amplamente compreendidos pela população geral, mesmo aquela que não tem oportunidade de passar por uma formação científica, diversas crenças em sistemas pseudocientíficos seriam tratadas com maior ceticismo. As pessoas poderiam ser capazes de julgar com maior relatividade as próprias crenças, o que é um dos motivos mais relevantes de por que a ciência é um empreendimento tão eficiente em melhorar nossa condição de vida e nos dar ferramentas úteis para responder as questões que fazemos sobre o universo. Associo-me a Sagan quando ele argumenta, em O mundo assombrado pelos demônios, que faltam, nas escolas de nossas crianças e de nossos adolescentes, estratégias que permitam admirar a ciência, mais do que simplesmente decorar o conhecimento científico. É fundamental ensinar desde cedo a identificar as características essenciais de falseabilidade e a buscar evidências que validem nossas crenças."
+   },
+   {
+    "text": "Ronaldo Pilati. Ciência e pseudociência: por que acreditamos apenas naquilo em que queremos acreditar. São Paulo: Contexto, 2018, p. 110 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No segundo parágrafo do texto 1A1-I, o vocábulo “ceticismo” tem o mesmo sentido de",
+  "options": [
+   "cinismo.",
+   "racionalidade.",
+   "incredulidade.",
+   "realismo."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-10",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "De acordo com o Manual de Redação da Presidência da República, nos atos e nas comunicações oficiais, o jargão burocrático deve ser",
+  "options": [
+   "evitado, pois sua compreensão pelo destinatário sempre será limitada.",
+   "evitado, pois admite vícios de linguagem incompatíveis com a norma padrão.",
+   "aplicado, pois reflete uma tradição consagrada no emprego de certas expressões.",
+   "aplicado, pois se vincula à necessidade de uniformidade nas comunicações."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-42",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em determinada área florestal, durante o período de seca, um incêndio florestal que acometia inicialmente uma área de 10 m² levou 4 horas para atingir uma área de 100 m²."
+   }
+  ],
+  "statement": "Com base na situação hipotética apresentada e considerando que a área afetada pelo incêndio cresça de maneira exponencial, o tempo para que o incêndio chegue a 300 m², em horas, será numericamente igual a",
+  "options": [
+   "log₁₀(81) + 8.",
+   "12.",
+   "log₁₀(3) + 1.",
+   "log₁₀(81) + 4."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-43",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere que em certo quartel haja sete soldados e cinco cabos disponíveis. A quantidade de equipes diferentes de seis pessoas, com três cabos e três soldados, que podem ser formadas a partir dos militares disponíveis nesse quartel é igual a",
+  "options": [
+   "350.",
+   "665.280.",
+   "924.",
+   "2.520."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ },
+ {
+  "id": "cbmtocadete-2023-44",
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cadete",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um veículo tanque autobomba é capaz de armazenar 5 mil litros de água, o que equivale a",
+  "options": [
+   "5.000.000 m³.",
+   "0,005 m³.",
+   "5 m³.",
+   "5.000 m³."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/GAB_DEFINITIVO_795_CBM_TO_001_01.PDF"
+ }
+]

@@ -1,0 +1,731 @@
+[
+ {
+  "id": "tcerjti-2021-109",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a Big Data, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Os fatores críticos de sucesso da análise de Big Data incluem uma sólida infraestrutura de dados, além de ferramentas analíticas e pessoal habilitado para lidar com elas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-110",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a Big Data, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Volume, variedade e visualização são as três características, conhecidas como 3 Vs, utilizadas para definir Big Data.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-111",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de mineração de dados, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Os principais métodos de análise de agrupamentos em mineração de dados incluem redes neurais, lógica difusa, métodos estatísticos e algoritmos genéticos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-112",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de mineração de dados, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O fator de suporte e o fator de confiança são dois índices utilizados para definir o grau de certeza de uma regra de associação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-113",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de mineração de dados, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No método de mineração de dados por agrupamento (clustering), são utilizados algoritmos com heurísticas para fins de descoberta de agregações naturais entre objetos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-114",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de mineração de dados, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No método de classificação para mineração de dados, a filiação dos objetos é obtida por meio de um processo não supervisionado de aprendizado, em que somente as variáveis de entrada são apresentadas para o algoritmo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-122",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 122,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de arquitetura e aplicações de data warehousing, ETL e Olap, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A operação cube na cláusula group by permite que uma consulta resulte em uma tabela com três dimensões: colunas, linhas e metadados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-123",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 123,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de arquitetura e aplicações de data warehousing, ETL e Olap, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No ambiente de data warehouse a atualização de dados em uma arquitetura controlada por destino ocorre quando o data warehouse envia periodicamente solicitações por novos dados às fontes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-124",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 124,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito das técnicas de modelagem e otimização de bases de dados multidimensionais, julgue o próximo item."
+   }
+  ],
+  "statement": "O esquema de estrela é formado por uma tabela de fatos e várias tabelas auxiliares, denominadas tabelas dimensionais. A consulta ocorre inicialmente nas tabelas dimensionais e depois na tabela de fatos, por meio de uma estrutura de chaves estrangeiras.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-162",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 162,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base na Lei n.º 12.527/2011 (Lei de Acesso à Informação), julgue o item a seguir."
+   }
+  ],
+  "statement": "O direito de acesso a informação estende-se à informação custodiada a pessoa física ou entidade privada em razão de seu vínculo com órgão público, mesmo que esse vínculo já tenha cessado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-163",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 163,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de redes de computadores, endereçamento e protocolos da família TCP/IP e gerenciamento de redes TCP/IP, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Quanto à alocação de recursos em uma rede de computadores, denomina-se controle de congestionamento a capacidade de impedir que um transmissor rápido envie uma quantidade excessiva de dados a um receptor mais lento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-164",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 164,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de redes de computadores, endereçamento e protocolos da família TCP/IP e gerenciamento de redes TCP/IP, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Detecção e correção de erros são mecanismos que acrescentam informações redundantes ao tráfego da rede de computadores, com o objetivo de viabilizar a identificação e a mitigação de eventuais falhas nos dados recebidos da transmissão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-165",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 165,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de redes de computadores, endereçamento e protocolos da família TCP/IP e gerenciamento de redes TCP/IP, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Apesar de não ser orientado a conexão, o UDP (user datagram protocol) disponibiliza opcionalmente checksum e controle de fluxo para fornecer confiabilidade adicional ao protocolo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-166",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 166,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de redes de computadores, endereçamento e protocolos da família TCP/IP e gerenciamento de redes TCP/IP, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A utilização de uma MIB privada previamente estabelecida e disponibilizada pelo fabricante de um equipamento de rede que utilize SNMP como protocolo de gerenciamento é capaz, por exemplo, de verificar a ocorrência de falhas no ventilador de resfriamento desse equipamento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-167",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 167,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a redes sem fio, julgue o próximo item."
+   }
+  ],
+  "statement": "Considerando-se o framework EAP, o PEAP (protected extensible authentication protocol) fornece um método para transportar dados de autenticação em redes Wi-fi padrão IEEE 802.11 por meio de tunelamento entre clientes PEAP e um servidor de autenticação, de modo que os clientes são autenticados por meio de certificados somente do lado do servidor.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-168",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 168,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de segurança em redes de computadores e criptografia, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Os ataques de phishing caracterizam-se pelo envio de mensagens eletrônicas que despertam a atenção de usuários por meio da sugestão de vantagens ou ameaças de prejuízos e também por induzirem os usuários a fornecer dados pessoais e(ou) financeiros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-169",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 169,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de segurança em redes de computadores e criptografia, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No que se refere à prevenção e ao tratamento de incidentes, um dos papéis do CSIRT (computer security incident response team) é investigar criminalmente os incidentes ocorridos e decidir sobre o acionamento da justiça em cada caso.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-170",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 170,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de segurança em redes de computadores e criptografia, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O objetivo principal de um ataque DDoS é invadir bases de dados para coletar informações sensíveis; para isso, ele realiza a sobrecarga dos recursos do servidor, por meio do envio de excessiva quantidade de requisições ou por meio da geração de grande tráfego de dados na rede.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-171",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 171,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de segurança em redes de computadores e criptografia, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O algoritmo criptográfico RC4, cifra de fluxo com tamanho de chave variável, é utilizado nos padrões SSL/TLS (secure socket layer / transport layer security) definidos para a comunicação entre programas navegadores e servidores web.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-172",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 172,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos sistemas operacionais Windows e Linux e da interoperabilidade entre esses sistemas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No processo de inicialização de um sistema Linux, a função de carregar e descompactar a imagem do kernel é responsabilidade do carregador de boot de primeiro estágio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-173",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 173,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos sistemas operacionais Windows e Linux e da interoperabilidade entre esses sistemas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O WSL (subsistema Windows para Linux), em sua última versão, viabiliza a chamada de binários do Windows no console do Linux e a chamada de binários do Linux no console do Windows.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-174",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 174,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de cloud computing, virtualização, servidores de aplicação e tecnologias e arquiteturas de data center."
+   }
+  ],
+  "statement": "Em cloud computing, nuvem comunitária refere-se a uma composição de duas ou mais nuvens que se mantêm como entidades individuais, embora estejam vinculadas por tecnologias padronizadas ou proprietárias que viabilizam a portabilidade de dados e aplicações.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-175",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 175,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de cloud computing, virtualização, servidores de aplicação e tecnologias e arquiteturas de data center."
+   }
+  ],
+  "statement": "Os sistemas de RAID nível 4 gravam os dados e as informações de paridade distribuídas em todos os discos do volume, o que aumenta a tolerância a falhas e permite a rápida substituição e recuperação do conteúdo de um disco danificado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-176",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 176,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de cloud computing, virtualização, servidores de aplicação e tecnologias e arquiteturas de data center."
+   }
+  ],
+  "statement": "A realização de becape com deduplicação de destino caracteriza-se pela realização do processamento e da remoção dos dados redundantes após o envio dos dados do ambiente de produção para o sistema servidor de becape.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-197",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 197,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "X | frequência absoluta"
+   },
+   {
+    "text": "0 | 5"
+   },
+   {
+    "text": "1 | 10"
+   },
+   {
+    "text": "2 | 20"
+   },
+   {
+    "text": "3 | 15"
+   },
+   {
+    "text": "total | 50"
+   },
+   {
+    "text": "Considerando que a tabela precedente mostra a distribuição de frequências de uma variável quantitativa X, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A moda e a mediana da variável X são, respectivamente, iguais a 2 e 1,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-198",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 198,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "X | frequência absoluta"
+   },
+   {
+    "text": "0 | 5"
+   },
+   {
+    "text": "1 | 10"
+   },
+   {
+    "text": "2 | 20"
+   },
+   {
+    "text": "3 | 15"
+   },
+   {
+    "text": "total | 50"
+   },
+   {
+    "text": "Considerando que a tabela precedente mostra a distribuição de frequências de uma variável quantitativa X, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A média amostral da variável em tela é inferior a 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ },
+ {
+  "id": "tcerjti-2021-199",
+  "exam": "tcerjti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Tecnologia da Informação)",
+  "number": 199,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "X | frequência absoluta"
+   },
+   {
+    "text": "0 | 5"
+   },
+   {
+    "text": "1 | 10"
+   },
+   {
+    "text": "2 | 20"
+   },
+   {
+    "text": "3 | 15"
+   },
+   {
+    "text": "total | 50"
+   },
+   {
+    "text": "Considerando que a tabela precedente mostra a distribuição de frequências de uma variável quantitativa X, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A variância amostral de X é superior a 0,89.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/CARGO_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RJ_20/arquivos/GAB_DEFINITIVO_MATRIZ_524_TCERJ004__PAG_5.PDF"
+ }
+]

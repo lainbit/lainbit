@@ -1,0 +1,165 @@
+[
+ {
+  "id": "pmtosoldado-2021-31",
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Aluno-Soldado QPE",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Texto 1A6-I"
+   },
+   {
+    "text": "Cinco pessoas (Arnaldo, Bernardo, Cláudio, Diógenes e Ernesto), suspeitas de determinada contravenção, são chamadas para acareação por uma autoridade policial. Exatamente dois deles são culpados, e as seguintes declarações foram feitas durante o depoimento:"
+   },
+   {
+    "text": "I Arnaldo disse que os culpados não foram Ernesto nem Bernardo;"
+   },
+   {
+    "text": "II Bernardo disse que os culpados não foram Arnaldo nem Cláudio;"
+   },
+   {
+    "text": "III Cláudio disse que os culpados não foram Bernardo nem Diógenes."
+   }
+  ],
+  "statement": "Se as 3 declarações I, II e III do texto 1A6-I forem falsas, então, imediatamente, haverá dois inocentes, que são",
+  "options": [
+   "Arnaldo e Bernardo.",
+   "Arnaldo e Cláudio.",
+   "Diógenes e Bernardo.",
+   "Ernesto e Bernardo.",
+   "Ernesto e Diógenes."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/MATRIZ_572PMTO002.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/GAB_DEFINITIVO_572_PMTO_MATRIZ.PDF"
+ },
+ {
+  "id": "pmtosoldado-2021-33",
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Aluno-Soldado QPE",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Texto 1A6-I"
+   },
+   {
+    "text": "Cinco pessoas (Arnaldo, Bernardo, Cláudio, Diógenes e Ernesto), suspeitas de determinada contravenção, são chamadas para acareação por uma autoridade policial. Exatamente dois deles são culpados, e as seguintes declarações foram feitas durante o depoimento:"
+   },
+   {
+    "text": "I Arnaldo disse que os culpados não foram Ernesto nem Bernardo;"
+   },
+   {
+    "text": "II Bernardo disse que os culpados não foram Arnaldo nem Cláudio;"
+   },
+   {
+    "text": "III Cláudio disse que os culpados não foram Bernardo nem Diógenes."
+   }
+  ],
+  "statement": "Se, no texto 1A6-I, a declaração II for a única declaração verdadeira entre as declarações I, II e III, então",
+  "options": [
+   "Arnaldo ou Cláudio é culpado.",
+   "Arnaldo e Cláudio são culpados.",
+   "Arnaldo e Cláudio são inocentes.",
+   "ou Arnaldo ou Cláudio é culpado.",
+   "ou Arnaldo ou Cláudio é inocente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/MATRIZ_572PMTO002.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/GAB_DEFINITIVO_572_PMTO_MATRIZ.PDF"
+ },
+ {
+  "id": "pmtosoldado-2021-35",
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Aluno-Soldado QPE",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A proposição “Se André é culpado então Bruno não é suspeito” é equivalente à",
+  "options": [
+   "“Se Bruno é suspeito então André é inocente”.",
+   "“Se Bruno não é suspeito então André é culpado”.",
+   "“Se Bruno é suspeito então André não é inocente”.",
+   "“Se André é inocente então Bruno é culpado”.",
+   "“Se André não é culpado então Bruno é suspeito”."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/MATRIZ_572PMTO002.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/GAB_DEFINITIVO_572_PMTO_MATRIZ.PDF"
+ },
+ {
+  "id": "pmtosoldado-2021-38",
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Aluno-Soldado QPE",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação de “Algum agente que trabalha no distrito policial tem tipo sanguíneo igual a O − ” é",
+  "options": [
+   "“Todo agente que trabalha no distrito policial tem tipo sanguíneo igual a O + ”.",
+   "“Algum agente que trabalha no distrito policial tem tipo sanguíneo diferente de O − ”.",
+   "“Todo agente que trabalha no distrito policial tem tipo sanguíneo diferente de O − ”.",
+   "“Algum agente que trabalha no distrito policial tem tipo sanguíneo igual a O + ”.",
+   "“Todo agente que trabalha no distrito policial tem tipo sanguíneo igual a O − ”."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/MATRIZ_572PMTO002.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/GAB_DEFINITIVO_572_PMTO_MATRIZ.PDF"
+ },
+ {
+  "id": "pmtosoldado-2021-40",
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Aluno-Soldado QPE",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Suponha que Heitor, Luís e Marcos sejam agentes policiais cujas alturas são iguais a 1,70 m, 1,80 m e 1,85 m e idades iguais a 22, 25 e 32 anos, mas não necessariamente nessa ordem. Sabe-se, ainda, que"
+   },
+   {
+    "text": "I Heitor não é o mais alto nem o mais novo;"
+   },
+   {
+    "text": "II o mais baixo não é o mais velho dos três;"
+   },
+   {
+    "text": "III o que tem 25 anos de idade é o mais alto."
+   }
+  ],
+  "statement": "Com base nessas informações, é correto afirmar que Heitor tem",
+  "options": [
+   "1,70 m de altura e 22 anos de idade.",
+   "1,70 m de altura e 32 anos de idade.",
+   "1,80 m de altura e 22 anos de idade.",
+   "1,80 m de altura e 25 anos de idade.",
+   "1,80 m de altura e 32 anos de idade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/MATRIZ_572PMTO002.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PM_TO_20_QPE/arquivos/GAB_DEFINITIVO_572_PMTO_MATRIZ.PDF"
+ }
+]

@@ -3240,6 +3240,329 @@
   }
  },
  {
+  "exam": "abinagente",
+  "year": 2018,
+  "area": "careers",
+  "file": "abinagente/2018/careers.json",
+  "count": 47,
+  "topics": {
+   "portugues-concursos": 3,
+   "direito-administrativo": 10,
+   "direito-constitucional": 8,
+   "raciocinio-logico": 1,
+   "direito-penal": 15,
+   "legislacao-penal-especial": 10
+  }
+ },
+ {
+  "exam": "abinoficial",
+  "year": 2018,
+  "area": "careers",
+  "file": "abinoficial/2018/careers.json",
+  "count": 41,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 17,
+   "direito-constitucional": 4,
+   "raciocinio-logico": 5,
+   "direitos-humanos": 2,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 2
+  }
+ },
+ {
+  "exam": "adaparprassistente",
+  "year": 2021,
+  "area": "careers",
+  "file": "adaparprassistente/2021/careers.json",
+  "count": 11,
+  "topics": {
+   "portugues-concursos": 3,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "adaparprfiscal",
+  "year": 2021,
+  "area": "careers",
+  "file": "adaparprfiscal/2021/careers.json",
+  "count": 10,
+  "topics": {
+   "portugues-concursos": 1,
+   "raciocinio-logico": 4,
+   "estatistica-concursos": 1,
+   "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "aebanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "aebanalista/2025/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 5,
+   "direito-administrativo": 11,
+   "informatica-concursos": 4,
+   "administracao-publica": 14,
+   "direito-constitucional": 5
+  }
+ },
+ {
+  "exam": "agermtadministrador",
+  "year": 2023,
+  "area": "careers",
+  "file": "agermtadministrador/2023/careers.json",
+  "count": 23,
+  "topics": {
+   "administracao-publica": 18,
+   "direito-administrativo": 5
+  }
+ },
+ {
+  "exam": "agermtanalista",
+  "year": 2023,
+  "area": "careers",
+  "file": "agermtanalista/2023/careers.json",
+  "count": 17,
+  "topics": {
+   "portugues-concursos": 7,
+   "raciocinio-logico": 1,
+   "matematica-concursos": 2,
+   "informatica-concursos": 2,
+   "direito-administrativo": 2,
+   "direito-constitucional": 3
+  }
+ },
+ {
+  "exam": "agermtcontador",
+  "year": 2023,
+  "area": "careers",
+  "file": "agermtcontador/2023/careers.json",
+  "count": 27,
+  "topics": {
+   "contabilidade-geral": 11,
+   "direito-tributario": 6,
+   "matematica-financeira": 4,
+   "direito-administrativo": 6
+  }
+ },
+ {
+  "exam": "agermtdireito",
+  "year": 2023,
+  "area": "careers",
+  "file": "agermtdireito/2023/careers.json",
+  "count": 33,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-administrativo": 7,
+   "direito-civil": 10,
+   "processo-civil": 8
+  }
+ },
+ {
+  "exam": "agermttecnico",
+  "year": 2023,
+  "area": "careers",
+  "file": "agermttecnico/2023/careers.json",
+  "count": 29,
+  "topics": {
+   "direito-administrativo": 19,
+   "administracao-publica": 10
+  }
+ },
+ {
+  "exam": "aguadvogado",
+  "year": 2015,
+  "area": "careers",
+  "file": "aguadvogado/2015/careers.json",
+  "count": 101,
+  "topics": {
+   "direito-administrativo": 21,
+   "direito-constitucional": 24,
+   "direito-tributario": 9,
+   "direito-civil": 12,
+   "direitos-humanos": 3,
+   "direito-penal": 12,
+   "processo-penal": 5,
+   "direito-previdenciario": 15
+  }
+ },
+ {
+  "exam": "aguadvogado",
+  "year": 2023,
+  "area": "careers",
+  "file": "aguadvogado/2023/careers.json",
+  "count": 67,
+  "topics": {
+   "direito-constitucional": 15,
+   "direito-administrativo": 10,
+   "direito-tributario": 4,
+   "direito-civil": 7,
+   "processo-civil": 16,
+   "direitos-humanos": 1,
+   "direito-penal": 4,
+   "processo-penal": 1,
+   "direito-do-trabalho": 2,
+   "processo-do-trabalho": 2,
+   "direito-previdenciario": 5
+  }
+ },
+ {
+  "exam": "agupfnprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "agupfnprocurador/2023/careers.json",
+  "count": 84,
+  "topics": {
+   "direito-tributario": 20,
+   "direito-constitucional": 20,
+   "conhecimentos-bancarios": 3,
+   "direito-previdenciario": 4,
+   "processo-civil": 21,
+   "direito-civil": 2,
+   "direito-penal": 1,
+   "processo-penal": 1,
+   "direito-do-trabalho": 1,
+   "processo-do-trabalho": 1,
+   "direito-administrativo": 10
+  }
+ },
+ {
+  "exam": "aguprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "aguprocurador/2023/careers.json",
+  "count": 69,
+  "topics": {
+   "direito-constitucional": 15,
+   "processo-civil": 12,
+   "direito-administrativo": 16,
+   "direito-tributario": 6,
+   "direito-previdenciario": 9,
+   "direito-civil": 5,
+   "processo-penal": 1,
+   "legislacao-penal-especial": 1,
+   "direito-penal": 2,
+   "processo-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "alceadministrador",
+  "year": 2021,
+  "area": "careers",
+  "file": "alceadministrador/2021/careers.json",
+  "count": 38,
+  "topics": {
+   "direito-administrativo": 3,
+   "direito-constitucional": 3,
+   "administracao-publica": 32
+  }
+ },
+ {
+  "exam": "alceanalista",
+  "year": 2021,
+  "area": "careers",
+  "file": "alceanalista/2021/careers.json",
+  "count": 2,
+  "topics": {
+   "raciocinio-logico": 2
+  }
+ },
+ {
+  "exam": "alceconsultor",
+  "year": 2021,
+  "area": "careers",
+  "file": "alceconsultor/2021/careers.json",
+  "count": 38,
+  "topics": {
+   "portugues-concursos": 9,
+   "administracao-publica": 5,
+   "direito-constitucional": 16,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "alcecontador",
+  "year": 2021,
+  "area": "careers",
+  "file": "alcecontador/2021/careers.json",
+  "count": 14,
+  "topics": {
+   "contabilidade-geral": 14
+  }
+ },
+ {
+  "exam": "alcecontrole",
+  "year": 2021,
+  "area": "careers",
+  "file": "alcecontrole/2021/careers.json",
+  "count": 24,
+  "topics": {
+   "direito-administrativo": 8,
+   "administracao-publica": 2,
+   "direito-civil": 4,
+   "processo-civil": 3,
+   "legislacao-penal-especial": 1,
+   "direito-penal": 3,
+   "processo-penal": 3
+  }
+ },
+ {
+  "exam": "alcedireito",
+  "year": 2021,
+  "area": "careers",
+  "file": "alcedireito/2021/careers.json",
+  "count": 34,
+  "topics": {
+   "direito-administrativo": 8,
+   "direito-civil": 6,
+   "direito-constitucional": 9,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 1,
+   "processo-civil": 5
+  }
+ },
+ {
+  "exam": "alceeconomista",
+  "year": 2021,
+  "area": "careers",
+  "file": "alceeconomista/2021/careers.json",
+  "count": 10,
+  "topics": {
+   "matematica-financeira": 5,
+   "estatistica-concursos": 5
+  }
+ },
+ {
+  "exam": "alcerevisor",
+  "year": 2021,
+  "area": "careers",
+  "file": "alcerevisor/2021/careers.json",
+  "count": 54,
+  "topics": {
+   "direito-administrativo": 2,
+   "direito-constitucional": 2,
+   "portugues-concursos": 50
+  }
+ },
+ {
+  "exam": "alcetecnico",
+  "year": 2021,
+  "area": "careers",
+  "file": "alcetecnico/2021/careers.json",
+  "count": 52,
+  "topics": {
+   "portugues-concursos": 8,
+   "informatica-concursos": 4,
+   "raciocinio-logico": 2,
+   "administracao-publica": 14,
+   "direito-administrativo": 13,
+   "direito-constitucional": 11
+  }
+ },
+ {
   "exam": "ana",
   "year": 2024,
   "area": "careers",
@@ -3336,6 +3659,18 @@
   }
  },
  {
+  "exam": "anmespecialista",
+  "year": 2022,
+  "area": "careers",
+  "file": "anmespecialista/2022/careers.json",
+  "count": 32,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-constitucional": 5,
+   "direito-administrativo": 15
+  }
+ },
+ {
   "exam": "antt",
   "year": 2024,
   "area": "careers",
@@ -3382,6 +3717,186 @@
    "portugues-concursos": 7,
    "administracao-publica": 3,
    "informatica-concursos": 1
+  }
+ },
+ {
+  "exam": "anvisatecnico",
+  "year": 2016,
+  "area": "careers",
+  "file": "anvisatecnico/2016/careers.json",
+  "count": 90,
+  "topics": {
+   "portugues-concursos": 14,
+   "informatica-concursos": 8,
+   "raciocinio-logico": 8,
+   "direito-administrativo": 28,
+   "administracao-publica": 13,
+   "direito-constitucional": 19
+  }
+ },
+ {
+  "exam": "apexanalista",
+  "year": 2021,
+  "area": "careers",
+  "file": "apexanalista/2021/careers.json",
+  "count": 52,
+  "topics": {
+   "portugues-concursos": 10,
+   "administracao-publica": 8,
+   "informatica-concursos": 7,
+   "direito-constitucional": 6,
+   "direito-administrativo": 7,
+   "processo-civil": 5,
+   "processo-do-trabalho": 5,
+   "direito-tributario": 4
+  }
+ },
+ {
+  "exam": "apexanalista",
+  "year": 2022,
+  "area": "careers",
+  "file": "apexanalista/2022/careers.json",
+  "count": 19,
+  "topics": {
+   "portugues-concursos": 8,
+   "administracao-publica": 6,
+   "informatica-concursos": 5
+  }
+ },
+ {
+  "exam": "apexanalistacontabil",
+  "year": 2021,
+  "area": "careers",
+  "file": "apexanalistacontabil/2021/careers.json",
+  "count": 23,
+  "topics": {
+   "contabilidade-geral": 10,
+   "direito-tributario": 5,
+   "direito-do-trabalho": 5,
+   "matematica-financeira": 3
+  }
+ },
+ {
+  "exam": "apexauditoria",
+  "year": 2022,
+  "area": "careers",
+  "file": "apexauditoria/2022/careers.json",
+  "count": 5,
+  "topics": {
+   "direito-constitucional": 1,
+   "direito-administrativo": 3,
+   "informatica-concursos": 1
+  }
+ },
+ {
+  "exam": "apexbrasilanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "apexbrasilanalista/2024/careers.json",
+  "count": 29,
+  "topics": {
+   "portugues-concursos": 7,
+   "administracao-publica": 2,
+   "estatistica-concursos": 1,
+   "informatica-concursos": 3,
+   "processo-civil": 2,
+   "direito-constitucional": 1,
+   "direito-tributario": 2,
+   "direito-administrativo": 4,
+   "direito-civil": 3,
+   "direito-do-trabalho": 1,
+   "vendas-negociacao": 3
+  }
+ },
+ {
+  "exam": "apexbrasilcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "apexbrasilcontabil/2024/careers.json",
+  "count": 17,
+  "topics": {
+   "contabilidade-geral": 7,
+   "direito-tributario": 5,
+   "matematica-financeira": 5
+  }
+ },
+ {
+  "exam": "apexcontabil",
+  "year": 2022,
+  "area": "careers",
+  "file": "apexcontabil/2022/careers.json",
+  "count": 27,
+  "topics": {
+   "contabilidade-geral": 12,
+   "direito-tributario": 4,
+   "direito-previdenciario": 1,
+   "matematica-financeira": 10
+  }
+ },
+ {
+  "exam": "apexgestao",
+  "year": 2022,
+  "area": "careers",
+  "file": "apexgestao/2022/careers.json",
+  "count": 31,
+  "topics": {
+   "administracao-publica": 28,
+   "vendas-negociacao": 3
+  }
+ },
+ {
+  "exam": "apexpessoal",
+  "year": 2022,
+  "area": "careers",
+  "file": "apexpessoal/2022/careers.json",
+  "count": 39,
+  "topics": {
+   "direito-do-trabalho": 19,
+   "direito-previdenciario": 18,
+   "processo-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "arsaladministrador",
+  "year": 2026,
+  "area": "careers",
+  "file": "arsaladministrador/2026/careers.json",
+  "count": 25,
+  "topics": {
+   "administracao-publica": 8,
+   "direito-administrativo": 17
+  }
+ },
+ {
+  "exam": "arsalanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "arsalanalista/2026/careers.json",
+  "count": 76,
+  "topics": {
+   "portugues-concursos": 20,
+   "informatica-concursos": 9,
+   "direito-administrativo": 6,
+   "administracao-publica": 3,
+   "contabilidade-geral": 21,
+   "matematica-financeira": 17
+  }
+ },
+ {
+  "exam": "arsaldireito",
+  "year": 2026,
+  "area": "careers",
+  "file": "arsaldireito/2026/careers.json",
+  "count": 104,
+  "topics": {
+   "portugues-concursos": 20,
+   "informatica-concursos": 8,
+   "direito-administrativo": 22,
+   "administracao-publica": 2,
+   "direito-constitucional": 14,
+   "direito-civil": 12,
+   "processo-civil": 12,
+   "direito-do-trabalho": 14
   }
  },
  {
@@ -3436,6 +3951,30 @@
    "vendas-negociacao": 17,
    "legislacao-penal-especial": 1,
    "direitos-humanos": 2
+  }
+ },
+ {
+  "exam": "banrisultecnico",
+  "year": 2025,
+  "area": "careers",
+  "file": "banrisultecnico/2025/careers.json",
+  "count": 17,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 6,
+   "direitos-humanos": 1
+  }
+ },
+ {
+  "exam": "banrisulti",
+  "year": 2022,
+  "area": "careers",
+  "file": "banrisulti/2022/careers.json",
+  "count": 30,
+  "topics": {
+   "portugues-concursos": 17,
+   "raciocinio-logico": 4,
+   "direitos-humanos": 9
   }
  },
  {
@@ -3533,6 +4072,23 @@
   }
  },
  {
+  "exam": "bdmganalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "bdmganalista/2025/careers.json",
+  "count": 98,
+  "topics": {
+   "portugues-concursos": 12,
+   "matematica-financeira": 6,
+   "estatistica-concursos": 3,
+   "informatica-concursos": 6,
+   "direito-administrativo": 10,
+   "direitos-humanos": 5,
+   "conhecimentos-bancarios": 46,
+   "contabilidade-geral": 10
+  }
+ },
+ {
   "exam": "bnb",
   "year": 2018,
   "area": "careers",
@@ -3575,6 +4131,161 @@
   }
  },
  {
+  "exam": "caesbadministrador",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesbadministrador/2025/careers.json",
+  "count": 24,
+  "topics": {
+   "administracao-publica": 24
+  }
+ },
+ {
+  "exam": "caesbadvogado",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesbadvogado/2025/careers.json",
+  "count": 43,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 1,
+   "matematica-concursos": 1,
+   "informatica-concursos": 1,
+   "direito-administrativo": 8,
+   "legislacao-penal-especial": 3,
+   "direito-civil": 4,
+   "processo-civil": 3,
+   "direito-do-trabalho": 3,
+   "direito-constitucional": 3,
+   "direito-previdenciario": 1,
+   "direito-tributario": 1,
+   "processo-do-trabalho": 4
+  }
+ },
+ {
+  "exam": "caesbassistente",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesbassistente/2025/careers.json",
+  "count": 51,
+  "topics": {
+   "portugues-concursos": 16,
+   "matematica-concursos": 2,
+   "informatica-concursos": 2,
+   "direito-administrativo": 10,
+   "legislacao-penal-especial": 3,
+   "administracao-publica": 18
+  }
+ },
+ {
+  "exam": "caesbcontador",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesbcontador/2025/careers.json",
+  "count": 19,
+  "topics": {
+   "contabilidade-geral": 12,
+   "matematica-concursos": 2,
+   "matematica-financeira": 5
+  }
+ },
+ {
+  "exam": "caesbestatistico",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesbestatistico/2025/careers.json",
+  "count": 16,
+  "topics": {
+   "estatistica-concursos": 16
+  }
+ },
+ {
+  "exam": "caesboperador",
+  "year": 2025,
+  "area": "careers",
+  "file": "caesboperador/2025/careers.json",
+  "count": 21,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 2,
+   "informatica-concursos": 2,
+   "direito-administrativo": 4,
+   "legislacao-penal-especial": 3
+  }
+ },
+ {
+  "exam": "cagepaadministrador",
+  "year": 2024,
+  "area": "careers",
+  "file": "cagepaadministrador/2024/careers.json",
+  "count": 31,
+  "topics": {
+   "administracao-publica": 23,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "cagepaadvogado",
+  "year": 2024,
+  "area": "careers",
+  "file": "cagepaadvogado/2024/careers.json",
+  "count": 46,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 4,
+   "direito-constitucional": 4,
+   "direito-administrativo": 4,
+   "raciocinio-logico": 1,
+   "matematica-concursos": 2,
+   "direito-civil": 6,
+   "processo-civil": 4,
+   "direito-tributario": 5,
+   "direito-do-trabalho": 6
+  }
+ },
+ {
+  "exam": "cagepaatuario",
+  "year": 2024,
+  "area": "careers",
+  "file": "cagepaatuario/2024/careers.json",
+  "count": 5,
+  "topics": {
+   "direito-previdenciario": 2,
+   "direito-constitucional": 1,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "cagepacontador",
+  "year": 2024,
+  "area": "careers",
+  "file": "cagepacontador/2024/careers.json",
+  "count": 26,
+  "topics": {
+   "contabilidade-geral": 11,
+   "direito-tributario": 10,
+   "direito-constitucional": 1,
+   "matematica-financeira": 3,
+   "matematica-concursos": 1
+  }
+ },
+ {
+  "exam": "cagepatecnico",
+  "year": 2024,
+  "area": "careers",
+  "file": "cagepatecnico/2024/careers.json",
+  "count": 26,
+  "topics": {
+   "portugues-concursos": 9,
+   "informatica-concursos": 5,
+   "direito-constitucional": 3,
+   "direitos-humanos": 1,
+   "direito-administrativo": 5,
+   "raciocinio-logico": 2,
+   "matematica-concursos": 1
+  }
+ },
+ {
   "exam": "caixa",
   "year": 2021,
   "area": "careers",
@@ -3607,6 +4318,72 @@
   }
  },
  {
+  "exam": "camaramaceioanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "camaramaceioanalista/2024/careers.json",
+  "count": 76,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 12,
+   "direito-constitucional": 5,
+   "administracao-publica": 49
+  }
+ },
+ {
+  "exam": "camaramaceioapoio",
+  "year": 2024,
+  "area": "careers",
+  "file": "camaramaceioapoio/2024/careers.json",
+  "count": 81,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 24,
+   "direito-constitucional": 7,
+   "informatica-concursos": 4,
+   "administracao-publica": 36
+  }
+ },
+ {
+  "exam": "camaramaceioapoiolegislativo",
+  "year": 2024,
+  "area": "careers",
+  "file": "camaramaceioapoiolegislativo/2024/careers.json",
+  "count": 55,
+  "topics": {
+   "administracao-publica": 35,
+   "direito-administrativo": 20
+  }
+ },
+ {
+  "exam": "camaramaceiolegislativo",
+  "year": 2024,
+  "area": "careers",
+  "file": "camaramaceiolegislativo/2024/careers.json",
+  "count": 50,
+  "topics": {
+   "administracao-publica": 35,
+   "direito-administrativo": 15
+  }
+ },
+ {
+  "exam": "camaramaceioprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "camaramaceioprocurador/2024/careers.json",
+  "count": 71,
+  "topics": {
+   "direito-administrativo": 12,
+   "direito-constitucional": 17,
+   "direito-civil": 5,
+   "processo-civil": 6,
+   "direito-previdenciario": 6,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 10,
+   "direito-tributario": 10
+  }
+ },
+ {
   "exam": "capes",
   "year": 2024,
   "area": "careers",
@@ -3629,6 +4406,338 @@
    "contabilidade-geral": 19,
    "administracao-publica": 20,
    "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "cbmaloficial",
+  "year": 2017,
+  "area": "careers",
+  "file": "cbmaloficial/2017/careers.json",
+  "count": 40,
+  "topics": {
+   "portugues-concursos": 5,
+   "direitos-humanos": 5,
+   "informatica-concursos": 4,
+   "matematica-concursos": 1,
+   "raciocinio-logico": 3,
+   "direito-constitucional": 14,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "cbmaloficial",
+  "year": 2021,
+  "area": "careers",
+  "file": "cbmaloficial/2021/careers.json",
+  "count": 50,
+  "topics": {
+   "portugues-concursos": 13,
+   "informatica-concursos": 3,
+   "matematica-concursos": 5,
+   "raciocinio-logico": 5,
+   "direitos-humanos": 4,
+   "direito-administrativo": 10,
+   "direito-constitucional": 10
+  }
+ },
+ {
+  "exam": "cbmalsoldado",
+  "year": 2017,
+  "area": "careers",
+  "file": "cbmalsoldado/2017/careers.json",
+  "count": 20,
+  "topics": {
+   "portugues-concursos": 6,
+   "direitos-humanos": 4,
+   "informatica-concursos": 5,
+   "matematica-concursos": 2,
+   "raciocinio-logico": 3
+  }
+ },
+ {
+  "exam": "cbmalsoldado",
+  "year": 2021,
+  "area": "careers",
+  "file": "cbmalsoldado/2021/careers.json",
+  "count": 66,
+  "topics": {
+   "portugues-concursos": 28,
+   "informatica-concursos": 8,
+   "matematica-concursos": 13,
+   "estatistica-concursos": 3,
+   "raciocinio-logico": 7,
+   "direitos-humanos": 6,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "cbmpacfo",
+  "year": 2024,
+  "area": "careers",
+  "file": "cbmpacfo/2024/careers.json",
+  "count": 22,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 2,
+   "raciocinio-logico": 3,
+   "direito-administrativo": 7
+  }
+ },
+ {
+  "exam": "cbmpasoldado",
+  "year": 2024,
+  "area": "careers",
+  "file": "cbmpasoldado/2024/careers.json",
+  "count": 25,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 8,
+   "direito-constitucional": 4,
+   "direito-administrativo": 3
+  }
+ },
+ {
+  "exam": "cbmroengenheiro",
+  "year": 2022,
+  "area": "careers",
+  "file": "cbmroengenheiro/2022/careers.json",
+  "count": 23,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 6,
+   "informatica-concursos": 7
+  }
+ },
+ {
+  "exam": "cbmrooficial",
+  "year": 2022,
+  "area": "careers",
+  "file": "cbmrooficial/2022/careers.json",
+  "count": 45,
+  "topics": {
+   "direito-penal": 5,
+   "processo-penal": 5,
+   "direito-civil": 5,
+   "direito-administrativo": 15,
+   "direito-constitucional": 10,
+   "portugues-concursos": 5
+  }
+ },
+ {
+  "exam": "cbmtocadete",
+  "year": 2021,
+  "area": "careers",
+  "file": "cbmtocadete/2021/careers.json",
+  "count": 14,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 4
+  }
+ },
+ {
+  "exam": "cbmtocadete",
+  "year": 2023,
+  "area": "careers",
+  "file": "cbmtocadete/2023/careers.json",
+  "count": 13,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 2,
+   "raciocinio-logico": 1
+  }
+ },
+ {
+  "exam": "cbmtopraca",
+  "year": 2021,
+  "area": "careers",
+  "file": "cbmtopraca/2021/careers.json",
+  "count": 28,
+  "topics": {
+   "portugues-concursos": 9,
+   "matematica-concursos": 9,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "cbmtopraca",
+  "year": 2023,
+  "area": "careers",
+  "file": "cbmtopraca/2023/careers.json",
+  "count": 19,
+  "topics": {
+   "portugues-concursos": 8,
+   "matematica-concursos": 4,
+   "raciocinio-logico": 1,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "cdanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "cdanalista/2026/careers.json",
+  "count": 132,
+  "topics": {
+   "portugues-concursos": 25,
+   "raciocinio-logico": 7,
+   "estatistica-concursos": 3,
+   "direito-administrativo": 22,
+   "administracao-publica": 45,
+   "direito-constitucional": 13,
+   "informatica-concursos": 17
+  }
+ },
+ {
+  "exam": "cdtecnico",
+  "year": 2026,
+  "area": "careers",
+  "file": "cdtecnico/2026/careers.json",
+  "count": 68,
+  "topics": {
+   "direito-constitucional": 12,
+   "administracao-publica": 18,
+   "direito-administrativo": 20,
+   "informatica-concursos": 10,
+   "estatistica-concursos": 8
+  }
+ },
+ {
+  "exam": "cgealanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "cgealanalista/2026/careers.json",
+  "count": 73,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-constitucional": 10,
+   "direito-administrativo": 23,
+   "matematica-financeira": 3,
+   "estatistica-concursos": 3,
+   "raciocinio-logico": 3,
+   "informatica-concursos": 5,
+   "direito-penal": 8,
+   "direito-tributario": 8
+  }
+ },
+ {
+  "exam": "cgeceauditor",
+  "year": 2019,
+  "area": "careers",
+  "file": "cgeceauditor/2019/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 3,
+   "administracao-publica": 9,
+   "raciocinio-logico": 2,
+   "estatistica-concursos": 1,
+   "direito-administrativo": 15,
+   "direito-constitucional": 6,
+   "contabilidade-geral": 8
+  }
+ },
+ {
+  "exam": "cgeceauditorcontrolesocial",
+  "year": 2019,
+  "area": "careers",
+  "file": "cgeceauditorcontrolesocial/2019/careers.json",
+  "count": 22,
+  "topics": {
+   "administracao-publica": 10,
+   "direitos-humanos": 8,
+   "direito-constitucional": 1,
+   "processo-civil": 1,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "cgeceauditorcorreicao",
+  "year": 2019,
+  "area": "careers",
+  "file": "cgeceauditorcorreicao/2019/careers.json",
+  "count": 27,
+  "topics": {
+   "processo-civil": 5,
+   "direito-civil": 6,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 5,
+   "processo-penal": 1,
+   "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "cgerjauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "cgerjauditor/2024/careers.json",
+  "count": 65,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-constitucional": 7,
+   "direito-administrativo": 17,
+   "matematica-financeira": 6,
+   "estatistica-concursos": 3,
+   "raciocinio-logico": 4,
+   "informatica-concursos": 2,
+   "direito-penal": 7,
+   "direito-tributario": 7
+  }
+ },
+ {
+  "exam": "cgmportovelhoauditor",
+  "year": 2026,
+  "area": "careers",
+  "file": "cgmportovelhoauditor/2026/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 9,
+   "matematica-concursos": 2,
+   "raciocinio-logico": 1,
+   "direito-administrativo": 13,
+   "administracao-publica": 11,
+   "matematica-financeira": 1,
+   "direito-constitucional": 3,
+   "informatica-concursos": 4
+  }
+ },
+ {
+  "exam": "cgmportovelhocontador",
+  "year": 2026,
+  "area": "careers",
+  "file": "cgmportovelhocontador/2026/careers.json",
+  "count": 43,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 6,
+   "administracao-publica": 3,
+   "direito-constitucional": 3,
+   "informatica-concursos": 4,
+   "contabilidade-geral": 17,
+   "conhecimentos-bancarios": 1
+  }
+ },
+ {
+  "exam": "cgmportovelhotecnico",
+  "year": 2026,
+  "area": "careers",
+  "file": "cgmportovelhotecnico/2026/careers.json",
+  "count": 8,
+  "topics": {
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "cmboavistaprocurador",
+  "year": 2026,
+  "area": "careers",
+  "file": "cmboavistaprocurador/2026/careers.json",
+  "count": 46,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-constitucional": 7,
+   "direito-tributario": 8,
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-administrativo": 8
   }
  },
  {
@@ -3668,6 +4777,65 @@
    "legislacao-penal-especial": 15,
    "processo-penal": 5,
    "direitos-humanos": 5
+  }
+ },
+ {
+  "exam": "cnpqadministracao",
+  "year": 2024,
+  "area": "careers",
+  "file": "cnpqadministracao/2024/careers.json",
+  "count": 33,
+  "topics": {
+   "administracao-publica": 22,
+   "direito-administrativo": 11
+  }
+ },
+ {
+  "exam": "cnpqanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "cnpqanalista/2024/careers.json",
+  "count": 41,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 13,
+   "raciocinio-logico": 5,
+   "direito-constitucional": 6,
+   "administracao-publica": 5
+  }
+ },
+ {
+  "exam": "cnpqcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "cnpqcontabil/2024/careers.json",
+  "count": 20,
+  "topics": {
+   "contabilidade-geral": 20
+  }
+ },
+ {
+  "exam": "cnpqpessoal",
+  "year": 2024,
+  "area": "careers",
+  "file": "cnpqpessoal/2024/careers.json",
+  "count": 65,
+  "topics": {
+   "informatica-concursos": 5,
+   "administracao-publica": 43,
+   "direito-administrativo": 2,
+   "direito-do-trabalho": 8,
+   "direito-previdenciario": 7
+  }
+ },
+ {
+  "exam": "cnpqpoliticas",
+  "year": 2024,
+  "area": "careers",
+  "file": "cnpqpoliticas/2024/careers.json",
+  "count": 32,
+  "topics": {
+   "administracao-publica": 32
   }
  },
  {
@@ -3719,6 +4887,83 @@
   }
  },
  {
+  "exam": "codevasfadm",
+  "year": 2024,
+  "area": "careers",
+  "file": "codevasfadm/2024/careers.json",
+  "count": 69,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-administrativo": 15,
+   "informatica-concursos": 8,
+   "administracao-publica": 31,
+   "contabilidade-geral": 1
+  }
+ },
+ {
+  "exam": "codevasfadministrador",
+  "year": 2021,
+  "area": "careers",
+  "file": "codevasfadministrador/2021/careers.json",
+  "count": 44,
+  "topics": {
+   "administracao-publica": 44
+  }
+ },
+ {
+  "exam": "codevasfassessor",
+  "year": 2021,
+  "area": "careers",
+  "file": "codevasfassessor/2021/careers.json",
+  "count": 86,
+  "topics": {
+   "portugues-concursos": 20,
+   "direito-administrativo": 16,
+   "informatica-concursos": 6,
+   "direito-constitucional": 7,
+   "direito-civil": 4,
+   "processo-civil": 5,
+   "direito-penal": 5,
+   "processo-penal": 5,
+   "direito-tributario": 5,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 4,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "codevasfcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "codevasfcontabil/2024/careers.json",
+  "count": 28,
+  "topics": {
+   "contabilidade-geral": 15,
+   "direito-tributario": 13
+  }
+ },
+ {
+  "exam": "codevasfcontador",
+  "year": 2021,
+  "area": "careers",
+  "file": "codevasfcontador/2021/careers.json",
+  "count": 18,
+  "topics": {
+   "contabilidade-geral": 13,
+   "direito-tributario": 5
+  }
+ },
+ {
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "area": "careers",
+  "file": "codevasfestatistico/2024/careers.json",
+  "count": 53,
+  "topics": {
+   "estatistica-concursos": 53
+  }
+ },
+ {
   "exam": "cpnuje",
   "year": 2024,
   "area": "careers",
@@ -3748,6 +4993,18 @@
   }
  },
  {
+  "exam": "cprmtecnico",
+  "year": 2016,
+  "area": "careers",
+  "file": "cprmtecnico/2016/careers.json",
+  "count": 15,
+  "topics": {
+   "portugues-concursos": 1,
+   "informatica-concursos": 5,
+   "matematica-concursos": 9
+  }
+ },
+ {
   "exam": "csjt",
   "year": 2023,
   "area": "careers",
@@ -3763,6 +5020,18 @@
    "processo-civil": 12,
    "direito-previdenciario": 4,
    "direitos-humanos": 3
+  }
+ },
+ {
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "area": "careers",
+  "file": "ctitecnologista/2024/careers.json",
+  "count": 29,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 9,
+   "informatica-concursos": 10
   }
  },
  {
@@ -3817,6 +5086,44 @@
   }
  },
  {
+  "exam": "depenagente",
+  "year": 2015,
+  "area": "careers",
+  "file": "depenagente/2015/careers.json",
+  "count": 41,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 7,
+   "direitos-humanos": 5,
+   "direito-constitucional": 4,
+   "legislacao-penal-especial": 15
+  }
+ },
+ {
+  "exam": "depenespecialista",
+  "year": 2015,
+  "area": "careers",
+  "file": "depenespecialista/2015/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 7,
+   "direito-constitucional": 4,
+   "direitos-humanos": 7,
+   "legislacao-penal-especial": 16
+  }
+ },
+ {
+  "exam": "depentecnico",
+  "year": 2015,
+  "area": "careers",
+  "file": "depentecnico/2015/careers.json",
+  "count": 10,
+  "topics": {
+   "legislacao-penal-especial": 10
+  }
+ },
+ {
   "exam": "dpdf",
   "year": 2022,
   "area": "careers",
@@ -3834,6 +5141,112 @@
   }
  },
  {
+  "exam": "dpdfdefensor",
+  "year": 2019,
+  "area": "careers",
+  "file": "dpdfdefensor/2019/careers.json",
+  "count": 110,
+  "topics": {
+   "direito-administrativo": 11,
+   "direito-constitucional": 13,
+   "processo-penal": 17,
+   "direito-civil": 12,
+   "processo-civil": 28,
+   "direito-penal": 11,
+   "legislacao-penal-especial": 5,
+   "direitos-humanos": 13
+  }
+ },
+ {
+  "exam": "dpeacdefensor",
+  "year": 2017,
+  "area": "careers",
+  "file": "dpeacdefensor/2017/careers.json",
+  "count": 66,
+  "topics": {
+   "direito-civil": 9,
+   "processo-civil": 9,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 5,
+   "processo-penal": 9,
+   "direito-constitucional": 8,
+   "direito-tributario": 1,
+   "direito-administrativo": 10,
+   "direitos-humanos": 8
+  }
+ },
+ {
+  "exam": "dpeacdefensor",
+  "year": 2024,
+  "area": "careers",
+  "file": "dpeacdefensor/2024/careers.json",
+  "count": 64,
+  "topics": {
+   "direito-civil": 6,
+   "processo-civil": 9,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 2,
+   "processo-penal": 8,
+   "direito-constitucional": 16,
+   "direito-administrativo": 7,
+   "direitos-humanos": 9
+  }
+ },
+ {
+  "exam": "dpealdefensor",
+  "year": 2017,
+  "area": "careers",
+  "file": "dpealdefensor/2017/careers.json",
+  "count": 69,
+  "topics": {
+   "direito-administrativo": 11,
+   "direito-civil": 9,
+   "direito-constitucional": 9,
+   "processo-civil": 11,
+   "direito-penal": 9,
+   "legislacao-penal-especial": 7,
+   "direito-previdenciario": 6,
+   "processo-penal": 7
+  }
+ },
+ {
+  "exam": "dpepadefensor",
+  "year": 2022,
+  "area": "careers",
+  "file": "dpepadefensor/2022/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-civil": 6,
+   "direito-penal": 4,
+   "legislacao-penal-especial": 7,
+   "processo-civil": 11,
+   "processo-penal": 5,
+   "direito-administrativo": 3,
+   "direito-previdenciario": 6,
+   "direito-tributario": 5,
+   "direitos-humanos": 3
+  }
+ },
+ {
+  "exam": "dpepedefensor",
+  "year": 2018,
+  "area": "careers",
+  "file": "dpepedefensor/2018/careers.json",
+  "count": 71,
+  "topics": {
+   "direito-administrativo": 4,
+   "direito-constitucional": 10,
+   "direito-civil": 9,
+   "legislacao-penal-especial": 7,
+   "direitos-humanos": 10,
+   "direito-penal": 7,
+   "processo-civil": 9,
+   "processo-penal": 10,
+   "direito-tributario": 5
+  }
+ },
+ {
   "exam": "dpero",
   "year": 2022,
   "area": "careers",
@@ -3848,6 +5261,25 @@
    "direito-penal": 6,
    "legislacao-penal-especial": 5,
    "processo-penal": 3
+  }
+ },
+ {
+  "exam": "dperodefensor",
+  "year": 2023,
+  "area": "careers",
+  "file": "dperodefensor/2023/careers.json",
+  "count": 58,
+  "topics": {
+   "direitos-humanos": 8,
+   "direito-constitucional": 8,
+   "direito-administrativo": 4,
+   "direito-tributario": 3,
+   "legislacao-penal-especial": 8,
+   "direito-penal": 7,
+   "processo-penal": 4,
+   "direito-civil": 3,
+   "processo-civil": 12,
+   "direito-previdenciario": 1
   }
  },
  {
@@ -3883,6 +5315,24 @@
    "direito-administrativo": 5,
    "direitos-humanos": 9,
    "direito-previdenciario": 1
+  }
+ },
+ {
+  "exam": "dpetodefensor",
+  "year": 2022,
+  "area": "careers",
+  "file": "dpetodefensor/2022/careers.json",
+  "count": 56,
+  "topics": {
+   "direito-constitucional": 7,
+   "direitos-humanos": 9,
+   "direito-administrativo": 6,
+   "direito-tributario": 6,
+   "direito-civil": 6,
+   "processo-civil": 5,
+   "legislacao-penal-especial": 10,
+   "direito-penal": 3,
+   "processo-penal": 4
   }
  },
  {
@@ -3959,6 +5409,480 @@
   }
  },
  {
+  "exam": "emapadministrativo",
+  "year": 2018,
+  "area": "careers",
+  "file": "emapadministrativo/2018/careers.json",
+  "count": 68,
+  "topics": {
+   "administracao-publica": 45,
+   "direito-administrativo": 23
+  }
+ },
+ {
+  "exam": "emapassistente",
+  "year": 2018,
+  "area": "careers",
+  "file": "emapassistente/2018/careers.json",
+  "count": 76,
+  "topics": {
+   "direito-administrativo": 35,
+   "direito-constitucional": 12,
+   "raciocinio-logico": 5,
+   "administracao-publica": 24
+  }
+ },
+ {
+  "exam": "emapfinanceiro",
+  "year": 2018,
+  "area": "careers",
+  "file": "emapfinanceiro/2018/careers.json",
+  "count": 31,
+  "topics": {
+   "contabilidade-geral": 23,
+   "direito-tributario": 6,
+   "direito-previdenciario": 2
+  }
+ },
+ {
+  "exam": "emapjuridico",
+  "year": 2018,
+  "area": "careers",
+  "file": "emapjuridico/2018/careers.json",
+  "count": 91,
+  "topics": {
+   "direito-administrativo": 20,
+   "direito-constitucional": 16,
+   "raciocinio-logico": 5,
+   "direito-tributario": 9,
+   "direito-civil": 6,
+   "processo-civil": 8,
+   "direito-do-trabalho": 6,
+   "processo-do-trabalho": 7,
+   "direito-penal": 8,
+   "direito-previdenciario": 6
+  }
+ },
+ {
+  "exam": "embrapaanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "embrapaanalista/2025/careers.json",
+  "count": 15,
+  "topics": {
+   "portugues-concursos": 12,
+   "raciocinio-logico": 2,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "embrapaanalista2",
+  "year": 2025,
+  "area": "careers",
+  "file": "embrapaanalista2/2025/careers.json",
+  "count": 16,
+  "topics": {
+   "portugues-concursos": 12,
+   "estatistica-concursos": 2,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "embrapaassistente",
+  "year": 2025,
+  "area": "careers",
+  "file": "embrapaassistente/2025/careers.json",
+  "count": 21,
+  "topics": {
+   "portugues-concursos": 11,
+   "matematica-concursos": 7,
+   "raciocinio-logico": 3
+  }
+ },
+ {
+  "exam": "embrapapesquisador",
+  "year": 2025,
+  "area": "careers",
+  "file": "embrapapesquisador/2025/careers.json",
+  "count": 11,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "embrapatecnico",
+  "year": 2025,
+  "area": "careers",
+  "file": "embrapatecnico/2025/careers.json",
+  "count": 20,
+  "topics": {
+   "portugues-concursos": 18,
+   "matematica-concursos": 1,
+   "matematica-financeira": 1
+  }
+ },
+ {
+  "exam": "emprelanalista",
+  "year": 2023,
+  "area": "careers",
+  "file": "emprelanalista/2023/careers.json",
+  "count": 21,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 7,
+   "direito-administrativo": 2,
+   "direito-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "emprelsistemas",
+  "year": 2023,
+  "area": "careers",
+  "file": "emprelsistemas/2023/careers.json",
+  "count": 19,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 1,
+   "direito-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "finepcredito",
+  "year": 2023,
+  "area": "careers",
+  "file": "finepcredito/2023/careers.json",
+  "count": 26,
+  "topics": {
+   "estatistica-concursos": 3,
+   "contabilidade-geral": 3,
+   "matematica-financeira": 4,
+   "conhecimentos-bancarios": 10,
+   "informatica-concursos": 2,
+   "administracao-publica": 3,
+   "vendas-negociacao": 1
+  }
+ },
+ {
+  "exam": "finepgestao",
+  "year": 2023,
+  "area": "careers",
+  "file": "finepgestao/2023/careers.json",
+  "count": 39,
+  "topics": {
+   "administracao-publica": 35,
+   "direito-administrativo": 2,
+   "vendas-negociacao": 2
+  }
+ },
+ {
+  "exam": "finepjuridico",
+  "year": 2023,
+  "area": "careers",
+  "file": "finepjuridico/2023/careers.json",
+  "count": 51,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 11,
+   "raciocinio-logico": 5,
+   "direito-civil": 5,
+   "processo-civil": 5,
+   "direito-constitucional": 5,
+   "direito-tributario": 4,
+   "direito-do-trabalho": 4,
+   "processo-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "fndeespecialista",
+  "year": 2023,
+  "area": "careers",
+  "file": "fndeespecialista/2023/careers.json",
+  "count": 45,
+  "topics": {
+   "portugues-concursos": 19,
+   "matematica-concursos": 4,
+   "raciocinio-logico": 9,
+   "informatica-concursos": 10,
+   "direito-administrativo": 3
+  }
+ },
+ {
+  "exam": "fndeespecialistaespecificos",
+  "year": 2023,
+  "area": "careers",
+  "file": "fndeespecialistaespecificos/2023/careers.json",
+  "count": 70,
+  "topics": {
+   "direito-administrativo": 34,
+   "direito-constitucional": 6,
+   "administracao-publica": 30
+  }
+ },
+ {
+  "exam": "fubadministracao",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubadministracao/2025/careers.json",
+  "count": 105,
+  "topics": {
+   "portugues-concursos": 18,
+   "direito-administrativo": 37,
+   "informatica-concursos": 8,
+   "direito-constitucional": 9,
+   "administracao-publica": 33
+  }
+ },
+ {
+  "exam": "fubadministrador",
+  "year": 2022,
+  "area": "careers",
+  "file": "fubadministrador/2022/careers.json",
+  "count": 81,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-administrativo": 28,
+   "direito-constitucional": 6,
+   "informatica-concursos": 8,
+   "administracao-publica": 24
+  }
+ },
+ {
+  "exam": "fubassistente",
+  "year": 2016,
+  "area": "careers",
+  "file": "fubassistente/2016/careers.json",
+  "count": 54,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 24,
+   "direito-constitucional": 4,
+   "informatica-concursos": 10,
+   "matematica-concursos": 12
+  }
+ },
+ {
+  "exam": "fubassistente",
+  "year": 2022,
+  "area": "careers",
+  "file": "fubassistente/2022/careers.json",
+  "count": 62,
+  "topics": {
+   "portugues-concursos": 11,
+   "direito-administrativo": 18,
+   "direito-constitucional": 7,
+   "direito-previdenciario": 1,
+   "informatica-concursos": 8,
+   "administracao-publica": 16,
+   "matematica-concursos": 1
+  }
+ },
+ {
+  "exam": "fubassistente",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubassistente/2025/careers.json",
+  "count": 93,
+  "topics": {
+   "portugues-concursos": 21,
+   "direito-administrativo": 12,
+   "informatica-concursos": 8,
+   "direito-constitucional": 10,
+   "administracao-publica": 36,
+   "matematica-concursos": 6
+  }
+ },
+ {
+  "exam": "fubauditor",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubauditor/2025/careers.json",
+  "count": 20,
+  "topics": {
+   "direito-administrativo": 10,
+   "direito-constitucional": 10
+  }
+ },
+ {
+  "exam": "fubauxiliar",
+  "year": 2016,
+  "area": "careers",
+  "file": "fubauxiliar/2016/careers.json",
+  "count": 63,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 35,
+   "direito-constitucional": 6,
+   "informatica-concursos": 7,
+   "administracao-publica": 6
+  }
+ },
+ {
+  "exam": "fubcontador",
+  "year": 2022,
+  "area": "careers",
+  "file": "fubcontador/2022/careers.json",
+  "count": 28,
+  "topics": {
+   "contabilidade-geral": 23,
+   "direito-tributario": 5
+  }
+ },
+ {
+  "exam": "fubcontador",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubcontador/2025/careers.json",
+  "count": 43,
+  "topics": {
+   "contabilidade-geral": 25,
+   "direito-tributario": 18
+  }
+ },
+ {
+  "exam": "fubestatistico",
+  "year": 2022,
+  "area": "careers",
+  "file": "fubestatistico/2022/careers.json",
+  "count": 46,
+  "topics": {
+   "estatistica-concursos": 43,
+   "informatica-concursos": 3
+  }
+ },
+ {
+  "exam": "fubmedio",
+  "year": 2018,
+  "area": "careers",
+  "file": "fubmedio/2018/careers.json",
+  "count": 19,
+  "topics": {
+   "direito-administrativo": 6,
+   "direito-constitucional": 5,
+   "informatica-concursos": 8
+  }
+ },
+ {
+  "exam": "fubmusico",
+  "year": 2023,
+  "area": "careers",
+  "file": "fubmusico/2023/careers.json",
+  "count": 36,
+  "topics": {
+   "portugues-concursos": 17,
+   "direito-administrativo": 7,
+   "direito-constitucional": 12
+  }
+ },
+ {
+  "exam": "fubsuperior",
+  "year": 2016,
+  "area": "careers",
+  "file": "fubsuperior/2016/careers.json",
+  "count": 31,
+  "topics": {
+   "portugues-concursos": 7,
+   "direito-administrativo": 11,
+   "direito-constitucional": 4,
+   "informatica-concursos": 9
+  }
+ },
+ {
+  "exam": "fubsuperior",
+  "year": 2023,
+  "area": "careers",
+  "file": "fubsuperior/2023/careers.json",
+  "count": 33,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-administrativo": 10,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "fubsuperior2",
+  "year": 2018,
+  "area": "careers",
+  "file": "fubsuperior2/2018/careers.json",
+  "count": 18,
+  "topics": {
+   "direito-administrativo": 6,
+   "direito-constitucional": 6,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "fubtecnico",
+  "year": 2016,
+  "area": "careers",
+  "file": "fubtecnico/2016/careers.json",
+  "count": 5,
+  "topics": {
+   "direito-administrativo": 4,
+   "direito-constitucional": 1
+  }
+ },
+ {
+  "exam": "fubtecnico",
+  "year": 2023,
+  "area": "careers",
+  "file": "fubtecnico/2023/careers.json",
+  "count": 40,
+  "topics": {
+   "portugues-concursos": 20,
+   "direito-administrativo": 8,
+   "direito-constitucional": 12
+  }
+ },
+ {
+  "exam": "fubtecnicocontabil",
+  "year": 2022,
+  "area": "careers",
+  "file": "fubtecnicocontabil/2022/careers.json",
+  "count": 43,
+  "topics": {
+   "contabilidade-geral": 37,
+   "matematica-financeira": 2,
+   "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "fubtecnicocontabil",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubtecnicocontabil/2025/careers.json",
+  "count": 107,
+  "topics": {
+   "portugues-concursos": 16,
+   "direito-administrativo": 5,
+   "informatica-concursos": 8,
+   "direito-constitucional": 10,
+   "contabilidade-geral": 68
+  }
+ },
+ {
+  "exam": "fubtecnicoti",
+  "year": 2018,
+  "area": "careers",
+  "file": "fubtecnicoti/2018/careers.json",
+  "count": 4,
+  "topics": {
+   "direito-administrativo": 2,
+   "direito-constitucional": 2
+  }
+ },
+ {
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "area": "careers",
+  "file": "fubtecnicoti/2025/careers.json",
+  "count": 16,
+  "topics": {
+   "informatica-concursos": 16
+  }
+ },
+ {
   "exam": "funpresp",
   "year": 2022,
   "area": "careers",
@@ -3988,6 +5912,425 @@
    "direito-administrativo": 26,
    "administracao-publica": 35,
    "direito-previdenciario": 3
+  }
+ },
+ {
+  "exam": "funprespatuaria",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespatuaria/2025/careers.json",
+  "count": 4,
+  "topics": {
+   "matematica-financeira": 4
+  }
+ },
+ {
+  "exam": "funprespcomercial",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespcomercial/2025/careers.json",
+  "count": 24,
+  "topics": {
+   "vendas-negociacao": 19,
+   "conhecimentos-bancarios": 5
+  }
+ },
+ {
+  "exam": "funprespcontabil",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespcontabil/2025/careers.json",
+  "count": 19,
+  "topics": {
+   "contabilidade-geral": 16,
+   "direito-tributario": 3
+  }
+ },
+ {
+  "exam": "funprespestatistica",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespestatistica/2025/careers.json",
+  "count": 3,
+  "topics": {
+   "estatistica-concursos": 3
+  }
+ },
+ {
+  "exam": "funprespinvestimentos",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespinvestimentos/2025/careers.json",
+  "count": 14,
+  "topics": {
+   "estatistica-concursos": 5,
+   "matematica-financeira": 6,
+   "conhecimentos-bancarios": 3
+  }
+ },
+ {
+  "exam": "funprespjudadvogado",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudadvogado/2026/careers.json",
+  "count": 100,
+  "topics": {
+   "portugues-concursos": 18,
+   "informatica-concursos": 15,
+   "direito-constitucional": 10,
+   "direito-administrativo": 18,
+   "direito-civil": 11,
+   "processo-civil": 7,
+   "direito-do-trabalho": 10,
+   "direito-tributario": 1,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "funprespjudanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudanalista/2026/careers.json",
+  "count": 71,
+  "topics": {
+   "direito-previdenciario": 33,
+   "direito-administrativo": 7,
+   "vendas-negociacao": 17,
+   "administracao-publica": 14
+  }
+ },
+ {
+  "exam": "funprespjudassistente",
+  "year": 2016,
+  "area": "careers",
+  "file": "funprespjudassistente/2016/careers.json",
+  "count": 75,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 18,
+   "raciocinio-logico": 6,
+   "direito-previdenciario": 12,
+   "administracao-publica": 35
+  }
+ },
+ {
+  "exam": "funprespjudauditoria",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudauditoria/2026/careers.json",
+  "count": 20,
+  "topics": {
+   "direito-previdenciario": 5,
+   "administracao-publica": 15
+  }
+ },
+ {
+  "exam": "funprespjudcontabil",
+  "year": 2016,
+  "area": "careers",
+  "file": "funprespjudcontabil/2016/careers.json",
+  "count": 20,
+  "topics": {
+   "contabilidade-geral": 20
+  }
+ },
+ {
+  "exam": "funprespjudcontabilidade",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudcontabilidade/2026/careers.json",
+  "count": 13,
+  "topics": {
+   "contabilidade-geral": 10,
+   "direito-tributario": 3
+  }
+ },
+ {
+  "exam": "funprespjudcontador",
+  "year": 2016,
+  "area": "careers",
+  "file": "funprespjudcontador/2016/careers.json",
+  "count": 41,
+  "topics": {
+   "direito-previdenciario": 3,
+   "contabilidade-geral": 34,
+   "conhecimentos-bancarios": 4
+  }
+ },
+ {
+  "exam": "funprespjuddireito",
+  "year": 2016,
+  "area": "careers",
+  "file": "funprespjuddireito/2016/careers.json",
+  "count": 77,
+  "topics": {
+   "portugues-concursos": 5,
+   "direito-administrativo": 26,
+   "raciocinio-logico": 9,
+   "direito-constitucional": 10,
+   "direito-civil": 10,
+   "processo-civil": 10,
+   "direito-previdenciario": 7
+  }
+ },
+ {
+  "exam": "funprespjudgestao",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudgestao/2026/careers.json",
+  "count": 54,
+  "topics": {
+   "administracao-publica": 34,
+   "direito-administrativo": 6,
+   "matematica-financeira": 14
+  }
+ },
+ {
+  "exam": "funprespjudinvestimentos",
+  "year": 2026,
+  "area": "careers",
+  "file": "funprespjudinvestimentos/2026/careers.json",
+  "count": 13,
+  "topics": {
+   "estatistica-concursos": 7,
+   "matematica-financeira": 2,
+   "conhecimentos-bancarios": 4
+  }
+ },
+ {
+  "exam": "funprespjuridico",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespjuridico/2025/careers.json",
+  "count": 105,
+  "topics": {
+   "portugues-concursos": 20,
+   "raciocinio-logico": 10,
+   "direito-previdenciario": 26,
+   "direito-constitucional": 6,
+   "direito-administrativo": 7,
+   "direito-civil": 15,
+   "direito-do-trabalho": 10,
+   "processo-civil": 11
+  }
+ },
+ {
+  "exam": "funprespprevidencia",
+  "year": 2025,
+  "area": "careers",
+  "file": "funprespprevidencia/2025/careers.json",
+  "count": 36,
+  "topics": {
+   "direito-previdenciario": 36
+  }
+ },
+ {
+  "exam": "ibamaadministrativo",
+  "year": 2025,
+  "area": "careers",
+  "file": "ibamaadministrativo/2025/careers.json",
+  "count": 75,
+  "topics": {
+   "portugues-concursos": 12,
+   "informatica-concursos": 4,
+   "administracao-publica": 31,
+   "direito-administrativo": 14,
+   "direito-previdenciario": 1,
+   "direito-constitucional": 7,
+   "direito-tributario": 6
+  }
+ },
+ {
+  "exam": "ibamaambiental",
+  "year": 2021,
+  "area": "careers",
+  "file": "ibamaambiental/2021/careers.json",
+  "count": 25,
+  "topics": {
+   "portugues-concursos": 8,
+   "informatica-concursos": 4,
+   "direito-administrativo": 10,
+   "direito-constitucional": 3
+  }
+ },
+ {
+  "exam": "ibamaambiental",
+  "year": 2025,
+  "area": "careers",
+  "file": "ibamaambiental/2025/careers.json",
+  "count": 34,
+  "topics": {
+   "portugues-concursos": 12,
+   "informatica-concursos": 3,
+   "direito-administrativo": 8,
+   "administracao-publica": 5,
+   "direito-constitucional": 6
+  }
+ },
+ {
+  "exam": "ibamatecnico",
+  "year": 2021,
+  "area": "careers",
+  "file": "ibamatecnico/2021/careers.json",
+  "count": 36,
+  "topics": {
+   "portugues-concursos": 9,
+   "informatica-concursos": 9,
+   "direito-administrativo": 9,
+   "matematica-concursos": 6,
+   "matematica-financeira": 3
+  }
+ },
+ {
+  "exam": "icmbioambiental",
+  "year": 2025,
+  "area": "careers",
+  "file": "icmbioambiental/2025/careers.json",
+  "count": 28,
+  "topics": {
+   "portugues-concursos": 17,
+   "direito-administrativo": 8,
+   "informatica-concursos": 3
+  }
+ },
+ {
+  "exam": "icmbioanalista",
+  "year": 2022,
+  "area": "careers",
+  "file": "icmbioanalista/2022/careers.json",
+  "count": 22,
+  "topics": {
+   "portugues-concursos": 8,
+   "administracao-publica": 4,
+   "direito-administrativo": 6,
+   "informatica-concursos": 4
+  }
+ },
+ {
+  "exam": "icmbioanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "icmbioanalista/2025/careers.json",
+  "count": 77,
+  "topics": {
+   "portugues-concursos": 20,
+   "direito-administrativo": 26,
+   "informatica-concursos": 4,
+   "administracao-publica": 27
+  }
+ },
+ {
+  "exam": "icmbiotecnico",
+  "year": 2022,
+  "area": "careers",
+  "file": "icmbiotecnico/2022/careers.json",
+  "count": 22,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 7,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "infrasaadministrador",
+  "year": 2026,
+  "area": "careers",
+  "file": "infrasaadministrador/2026/careers.json",
+  "count": 24,
+  "topics": {
+   "administracao-publica": 16,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "infrasaanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "infrasaanalista/2026/careers.json",
+  "count": 28,
+  "topics": {
+   "portugues-concursos": 20,
+   "raciocinio-logico": 1,
+   "direito-administrativo": 7
+  }
+ },
+ {
+  "exam": "infrasacontador",
+  "year": 2026,
+  "area": "careers",
+  "file": "infrasacontador/2026/careers.json",
+  "count": 15,
+  "topics": {
+   "direito-tributario": 15
+  }
+ },
+ {
+  "exam": "infrasaeconomista",
+  "year": 2026,
+  "area": "careers",
+  "file": "infrasaeconomista/2026/careers.json",
+  "count": 26,
+  "topics": {
+   "matematica-concursos": 3,
+   "matematica-financeira": 12,
+   "estatistica-concursos": 11
+  }
+ },
+ {
+  "exam": "inpianalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "inpianalista/2024/careers.json",
+  "count": 68,
+  "topics": {
+   "portugues-concursos": 24,
+   "direito-administrativo": 15,
+   "direito-constitucional": 8,
+   "direito-civil": 11,
+   "direito-tributario": 10
+  }
+ },
+ {
+  "exam": "inpianalistaadm",
+  "year": 2024,
+  "area": "careers",
+  "file": "inpianalistaadm/2024/careers.json",
+  "count": 34,
+  "topics": {
+   "administracao-publica": 22,
+   "direito-administrativo": 12
+  }
+ },
+ {
+  "exam": "inpianalistacontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "inpianalistacontabil/2024/careers.json",
+  "count": 29,
+  "topics": {
+   "direito-administrativo": 23,
+   "contabilidade-geral": 6
+  }
+ },
+ {
+  "exam": "inpianalistaeconomia",
+  "year": 2024,
+  "area": "careers",
+  "file": "inpianalistaeconomia/2024/careers.json",
+  "count": 2,
+  "topics": {
+   "matematica-financeira": 2
+  }
+ },
+ {
+  "exam": "inpitecnologista",
+  "year": 2024,
+  "area": "careers",
+  "file": "inpitecnologista/2024/careers.json",
+  "count": 41,
+  "topics": {
+   "raciocinio-logico": 36,
+   "estatistica-concursos": 5
   }
  },
  {
@@ -4036,6 +6379,193 @@
   }
  },
  {
+  "exam": "ipaamadministracao",
+  "year": 2026,
+  "area": "careers",
+  "file": "ipaamadministracao/2026/careers.json",
+  "count": 20,
+  "topics": {
+   "administracao-publica": 19,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "ipaamassistente",
+  "year": 2026,
+  "area": "careers",
+  "file": "ipaamassistente/2026/careers.json",
+  "count": 27,
+  "topics": {
+   "portugues-concursos": 10,
+   "administracao-publica": 10,
+   "direito-administrativo": 6,
+   "matematica-concursos": 1
+  }
+ },
+ {
+  "exam": "ipaamdireito",
+  "year": 2026,
+  "area": "careers",
+  "file": "ipaamdireito/2026/careers.json",
+  "count": 55,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 12,
+   "administracao-publica": 1,
+   "direito-constitucional": 10,
+   "direito-civil": 10,
+   "processo-civil": 10
+  }
+ },
+ {
+  "exam": "iphantecnico",
+  "year": 2018,
+  "area": "careers",
+  "file": "iphantecnico/2018/careers.json",
+  "count": 20,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 6,
+   "administracao-publica": 4
+  }
+ },
+ {
+  "exam": "mectecnico",
+  "year": 2023,
+  "area": "careers",
+  "file": "mectecnico/2023/careers.json",
+  "count": 55,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-administrativo": 13,
+   "direito-constitucional": 8,
+   "administracao-publica": 19
+  }
+ },
+ {
+  "exam": "mmaanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "mmaanalista/2024/careers.json",
+  "count": 26,
+  "topics": {
+   "portugues-concursos": 9,
+   "administracao-publica": 4,
+   "direito-administrativo": 9,
+   "direito-constitucional": 4
+  }
+ },
+ {
+  "exam": "mmeadministrador",
+  "year": 2023,
+  "area": "careers",
+  "file": "mmeadministrador/2023/careers.json",
+  "count": 117,
+  "topics": {
+   "portugues-concursos": 25,
+   "raciocinio-logico": 10,
+   "direito-administrativo": 30,
+   "administracao-publica": 52
+  }
+ },
+ {
+  "exam": "mpacpromotor",
+  "year": 2022,
+  "area": "careers",
+  "file": "mpacpromotor/2022/careers.json",
+  "count": 72,
+  "topics": {
+   "direito-penal": 7,
+   "legislacao-penal-especial": 12,
+   "processo-penal": 7,
+   "direito-constitucional": 9,
+   "direito-administrativo": 12,
+   "direito-civil": 5,
+   "processo-civil": 10,
+   "direito-tributario": 5,
+   "direitos-humanos": 5
+  }
+ },
+ {
+  "exam": "mpampromotor",
+  "year": 2023,
+  "area": "careers",
+  "file": "mpampromotor/2023/careers.json",
+  "count": 74,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-tributario": 1,
+   "direito-administrativo": 13,
+   "direito-civil": 11,
+   "processo-civil": 11,
+   "direito-penal": 4,
+   "legislacao-penal-especial": 9,
+   "processo-penal": 10,
+   "direitos-humanos": 3
+  }
+ },
+ {
+  "exam": "mpapanalista",
+  "year": 2021,
+  "area": "careers",
+  "file": "mpapanalista/2021/careers.json",
+  "count": 23,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 8,
+   "direito-constitucional": 6
+  }
+ },
+ {
+  "exam": "mpappromotor",
+  "year": 2021,
+  "area": "careers",
+  "file": "mpappromotor/2021/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-constitucional": 5,
+   "direito-administrativo": 11,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 4,
+   "processo-penal": 8,
+   "direito-civil": 4,
+   "processo-civil": 14,
+   "direito-tributario": 2,
+   "direitos-humanos": 5
+  }
+ },
+ {
+  "exam": "mpaptecnico",
+  "year": 2021,
+  "area": "careers",
+  "file": "mpaptecnico/2021/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 14,
+   "direito-constitucional": 6,
+   "administracao-publica": 3,
+   "informatica-concursos": 7
+  }
+ },
+ {
+  "exam": "mpbapromotor",
+  "year": 2023,
+  "area": "careers",
+  "file": "mpbapromotor/2023/careers.json",
+  "count": 65,
+  "topics": {
+   "direito-constitucional": 7,
+   "direito-administrativo": 6,
+   "direito-civil": 10,
+   "processo-civil": 11,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 6,
+   "processo-penal": 12,
+   "direitos-humanos": 7
+  }
+ },
+ {
   "exam": "mpce",
   "year": 2025,
   "area": "careers",
@@ -4066,6 +6596,62 @@
   }
  },
  {
+  "exam": "mpceanalista",
+  "year": 2020,
+  "area": "careers",
+  "file": "mpceanalista/2020/careers.json",
+  "count": 86,
+  "topics": {
+   "portugues-concursos": 11,
+   "direito-administrativo": 17,
+   "direito-constitucional": 10,
+   "direito-civil": 12,
+   "processo-civil": 12,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 7,
+   "processo-penal": 11
+  }
+ },
+ {
+  "exam": "mpceanalistaadm",
+  "year": 2020,
+  "area": "careers",
+  "file": "mpceanalistaadm/2020/careers.json",
+  "count": 44,
+  "topics": {
+   "administracao-publica": 42,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "mpceanalistacontabil",
+  "year": 2020,
+  "area": "careers",
+  "file": "mpceanalistacontabil/2020/careers.json",
+  "count": 22,
+  "topics": {
+   "contabilidade-geral": 22
+  }
+ },
+ {
+  "exam": "mpcepromotor",
+  "year": 2020,
+  "area": "careers",
+  "file": "mpcepromotor/2020/careers.json",
+  "count": 66,
+  "topics": {
+   "direito-penal": 5,
+   "processo-penal": 10,
+   "legislacao-penal-especial": 8,
+   "direito-administrativo": 9,
+   "direito-constitucional": 9,
+   "direito-civil": 6,
+   "processo-civil": 11,
+   "direito-tributario": 3,
+   "direitos-humanos": 5
+  }
+ },
+ {
   "exam": "mpcetecnico",
   "year": 2025,
   "area": "careers",
@@ -4084,6 +6670,38 @@
   }
  },
  {
+  "exam": "mpcetecnico2",
+  "year": 2020,
+  "area": "careers",
+  "file": "mpcetecnico2/2020/careers.json",
+  "count": 76,
+  "topics": {
+   "portugues-concursos": 8,
+   "direito-administrativo": 13,
+   "direito-constitucional": 8,
+   "administracao-publica": 14,
+   "direito-civil": 6,
+   "processo-civil": 9,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 10
+  }
+ },
+ {
+  "exam": "mpcmpasubprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "mpcmpasubprocurador/2022/careers.json",
+  "count": 55,
+  "topics": {
+   "direito-administrativo": 12,
+   "direito-constitucional": 11,
+   "direito-tributario": 15,
+   "direito-previdenciario": 10,
+   "processo-civil": 7
+  }
+ },
+ {
   "exam": "mpcpa",
   "year": 2019,
   "area": "careers",
@@ -4099,6 +6717,20 @@
   }
  },
  {
+  "exam": "mpcpaprocurador",
+  "year": 2019,
+  "area": "careers",
+  "file": "mpcpaprocurador/2019/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-administrativo": 15,
+   "direito-constitucional": 15,
+   "direito-previdenciario": 7,
+   "processo-civil": 11,
+   "direito-tributario": 12
+  }
+ },
+ {
   "exam": "mpcsc",
   "year": 2022,
   "area": "careers",
@@ -4111,6 +6743,25 @@
    "direito-constitucional": 19,
    "direito-previdenciario": 2,
    "processo-civil": 6
+  }
+ },
+ {
+  "exam": "mpcscprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "mpcscprocurador/2022/careers.json",
+  "count": 101,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-administrativo": 14,
+   "direito-civil": 5,
+   "legislacao-penal-especial": 4,
+   "direito-penal": 13,
+   "direito-previdenciario": 4,
+   "processo-civil": 11,
+   "processo-penal": 9,
+   "portugues-concursos": 13,
+   "raciocinio-logico": 10
   }
  },
  {
@@ -4142,6 +6793,83 @@
   }
  },
  {
+  "exam": "mppapromotor",
+  "year": 2023,
+  "area": "careers",
+  "file": "mppapromotor/2023/careers.json",
+  "count": 68,
+  "topics": {
+   "direito-constitucional": 5,
+   "direito-administrativo": 10,
+   "direito-civil": 8,
+   "processo-civil": 9,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 5,
+   "processo-penal": 9,
+   "direito-tributario": 4,
+   "direitos-humanos": 12
+  }
+ },
+ {
+  "exam": "mppianalista",
+  "year": 2018,
+  "area": "careers",
+  "file": "mppianalista/2018/careers.json",
+  "count": 23,
+  "topics": {
+   "direito-administrativo": 11,
+   "direito-constitucional": 12
+  }
+ },
+ {
+  "exam": "mppiprocessual",
+  "year": 2018,
+  "area": "careers",
+  "file": "mppiprocessual/2018/careers.json",
+  "count": 64,
+  "topics": {
+   "portugues-concursos": 8,
+   "direito-administrativo": 15,
+   "direito-constitucional": 9,
+   "direito-civil": 8,
+   "processo-civil": 8,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 2,
+   "processo-penal": 8
+  }
+ },
+ {
+  "exam": "mppipromotor",
+  "year": 2019,
+  "area": "careers",
+  "file": "mppipromotor/2019/careers.json",
+  "count": 48,
+  "topics": {
+   "direito-constitucional": 8,
+   "legislacao-penal-especial": 3,
+   "direito-penal": 5,
+   "processo-penal": 7,
+   "direito-civil": 7,
+   "processo-civil": 7,
+   "direito-administrativo": 7,
+   "direito-tributario": 4
+  }
+ },
+ {
+  "exam": "mppitecnico",
+  "year": 2018,
+  "area": "careers",
+  "file": "mppitecnico/2018/careers.json",
+  "count": 58,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-administrativo": 24,
+   "direito-constitucional": 9,
+   "informatica-concursos": 8,
+   "administracao-publica": 15
+  }
+ },
+ {
   "exam": "mpro",
   "year": 2023,
   "area": "careers",
@@ -4166,6 +6894,25 @@
   }
  },
  {
+  "exam": "mprrpromotor",
+  "year": 2017,
+  "area": "careers",
+  "file": "mprrpromotor/2017/careers.json",
+  "count": 54,
+  "topics": {
+   "direito-administrativo": 7,
+   "legislacao-penal-especial": 3,
+   "direito-constitucional": 7,
+   "direito-civil": 7,
+   "processo-civil": 8,
+   "direito-penal": 3,
+   "processo-penal": 7,
+   "direito-tributario": 8,
+   "direitos-humanos": 2,
+   "portugues-concursos": 2
+  }
+ },
+ {
   "exam": "mps",
   "year": 2025,
   "area": "careers",
@@ -4180,6 +6927,83 @@
   }
  },
  {
+  "exam": "mpscpromotor",
+  "year": 2021,
+  "area": "careers",
+  "file": "mpscpromotor/2021/careers.json",
+  "count": 155,
+  "topics": {
+   "direito-constitucional": 19,
+   "direito-administrativo": 19,
+   "direito-tributario": 5,
+   "direito-penal": 28,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 28,
+   "direito-civil": 26,
+   "processo-civil": 27
+  }
+ },
+ {
+  "exam": "mpscpromotor",
+  "year": 2023,
+  "area": "careers",
+  "file": "mpscpromotor/2023/careers.json",
+  "count": 159,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-administrativo": 18,
+   "legislacao-penal-especial": 31,
+   "direito-tributario": 4,
+   "direito-penal": 9,
+   "processo-penal": 23,
+   "direito-civil": 27,
+   "processo-civil": 29
+  }
+ },
+ {
+  "exam": "mpscpromotorp2",
+  "year": 2021,
+  "area": "careers",
+  "file": "mpscpromotorp2/2021/careers.json",
+  "count": 89,
+  "topics": {
+   "portugues-concursos": 39,
+   "processo-civil": 7,
+   "direitos-humanos": 20,
+   "direito-administrativo": 23
+  }
+ },
+ {
+  "exam": "mpscpromotortarde",
+  "year": 2023,
+  "area": "careers",
+  "file": "mpscpromotortarde/2023/careers.json",
+  "count": 106,
+  "topics": {
+   "portugues-concursos": 45,
+   "processo-civil": 15,
+   "direito-administrativo": 22,
+   "direitos-humanos": 24
+  }
+ },
+ {
+  "exam": "mpsepromotor",
+  "year": 2022,
+  "area": "careers",
+  "file": "mpsepromotor/2022/careers.json",
+  "count": 67,
+  "topics": {
+   "direito-constitucional": 10,
+   "direitos-humanos": 6,
+   "direito-penal": 9,
+   "legislacao-penal-especial": 4,
+   "processo-penal": 8,
+   "direito-administrativo": 11,
+   "direito-civil": 10,
+   "processo-civil": 9
+  }
+ },
+ {
   "exam": "mpto",
   "year": 2024,
   "area": "careers",
@@ -4189,6 +7013,24 @@
    "portugues-concursos": 10,
    "direito-administrativo": 9,
    "direito-constitucional": 9
+  }
+ },
+ {
+  "exam": "mptopromotor",
+  "year": 2022,
+  "area": "careers",
+  "file": "mptopromotor/2022/careers.json",
+  "count": 55,
+  "topics": {
+   "direito-constitucional": 6,
+   "direito-administrativo": 6,
+   "direito-tributario": 5,
+   "direito-civil": 7,
+   "processo-civil": 9,
+   "legislacao-penal-especial": 8,
+   "direito-penal": 6,
+   "processo-penal": 7,
+   "direitos-humanos": 1
   }
  },
  {
@@ -4222,6 +7064,46 @@
    "processo-civil": 6,
    "direito-penal": 7,
    "processo-penal": 8
+  }
+ },
+ {
+  "exam": "mpuanalista",
+  "year": 2015,
+  "area": "careers",
+  "file": "mpuanalista/2015/careers.json",
+  "count": 54,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 17,
+   "contabilidade-geral": 15,
+   "matematica-financeira": 10
+  }
+ },
+ {
+  "exam": "mpuanalistafinancas",
+  "year": 2015,
+  "area": "careers",
+  "file": "mpuanalistafinancas/2015/careers.json",
+  "count": 34,
+  "topics": {
+   "matematica-financeira": 3,
+   "direito-tributario": 11,
+   "contabilidade-geral": 20
+  }
+ },
+ {
+  "exam": "mputecnico",
+  "year": 2015,
+  "area": "careers",
+  "file": "mputecnico/2015/careers.json",
+  "count": 45,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 16,
+   "direito-penal": 3,
+   "legislacao-penal-especial": 2,
+   "direitos-humanos": 13,
+   "direito-constitucional": 7
   }
  },
  {
@@ -4267,6 +7149,35 @@
    "direito-civil": 13,
    "direitos-humanos": 1,
    "legislacao-penal-especial": 7
+  }
+ },
+ {
+  "exam": "pcalagente",
+  "year": 2021,
+  "area": "careers",
+  "file": "pcalagente/2021/careers.json",
+  "count": 93,
+  "topics": {
+   "portugues-concursos": 18,
+   "direito-administrativo": 15,
+   "direitos-humanos": 11,
+   "informatica-concursos": 7,
+   "direito-constitucional": 12,
+   "direito-penal": 15,
+   "processo-penal": 15
+  }
+ },
+ {
+  "exam": "pcalescrivao",
+  "year": 2021,
+  "area": "careers",
+  "file": "pcalescrivao/2021/careers.json",
+  "count": 55,
+  "topics": {
+   "direito-administrativo": 14,
+   "direito-constitucional": 11,
+   "direito-penal": 15,
+   "processo-penal": 15
   }
  },
  {
@@ -4320,6 +7231,32 @@
   }
  },
  {
+  "exam": "pcdfanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "pcdfanalista/2025/careers.json",
+  "count": 74,
+  "topics": {
+   "portugues-concursos": 21,
+   "raciocinio-logico": 8,
+   "direito-administrativo": 10,
+   "legislacao-penal-especial": 3,
+   "administracao-publica": 32
+  }
+ },
+ {
+  "exam": "pcdfcontador",
+  "year": 2025,
+  "area": "careers",
+  "file": "pcdfcontador/2025/careers.json",
+  "count": 39,
+  "topics": {
+   "matematica-concursos": 7,
+   "matematica-financeira": 2,
+   "contabilidade-geral": 30
+  }
+ },
+ {
   "exam": "pcdfescrivao",
   "year": 2021,
   "area": "careers",
@@ -4335,6 +7272,19 @@
    "informatica-concursos": 13,
    "raciocinio-logico": 7,
    "matematica-concursos": 2
+  }
+ },
+ {
+  "exam": "pcdfgestor",
+  "year": 2025,
+  "area": "careers",
+  "file": "pcdfgestor/2025/careers.json",
+  "count": 32,
+  "topics": {
+   "portugues-concursos": 20,
+   "raciocinio-logico": 7,
+   "direito-administrativo": 2,
+   "legislacao-penal-especial": 3
   }
  },
  {
@@ -4384,6 +7334,39 @@
    "direito-penal": 9,
    "processo-penal": 9,
    "legislacao-penal-especial": 4
+  }
+ },
+ {
+  "exam": "pcmadelegado",
+  "year": 2018,
+  "area": "careers",
+  "file": "pcmadelegado/2018/careers.json",
+  "count": 71,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-civil": 5,
+   "processo-civil": 3,
+   "direito-tributario": 2,
+   "legislacao-penal-especial": 14,
+   "direito-administrativo": 12,
+   "direito-constitucional": 7,
+   "direito-penal": 13,
+   "processo-penal": 13
+  }
+ },
+ {
+  "exam": "pcmgtpag",
+  "year": 2026,
+  "area": "careers",
+  "file": "pcmgtpag/2026/careers.json",
+  "count": 22,
+  "topics": {
+   "portugues-concursos": 6,
+   "informatica-concursos": 4,
+   "raciocinio-logico": 3,
+   "matematica-concursos": 1,
+   "direitos-humanos": 7,
+   "direito-administrativo": 1
   }
  },
  {
@@ -4563,6 +7546,227 @@
   }
  },
  {
+  "exam": "pgdfadministrador",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgdfadministrador/2021/careers.json",
+  "count": 24,
+  "topics": {
+   "administracao-publica": 16,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "pgdfanalista",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgdfanalista/2021/careers.json",
+  "count": 59,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 7,
+   "direito-constitucional": 5,
+   "direito-civil": 5,
+   "processo-civil": 7,
+   "direito-do-trabalho": 6,
+   "processo-do-trabalho": 5,
+   "direito-penal": 4,
+   "processo-penal": 3,
+   "direito-previdenciario": 2,
+   "direito-tributario": 5
+  }
+ },
+ {
+  "exam": "pgdfprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgdfprocurador/2022/careers.json",
+  "count": 123,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-tributario": 23,
+   "direito-administrativo": 10,
+   "processo-civil": 18,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 8,
+   "direito-civil": 13,
+   "direito-do-trabalho": 13,
+   "processo-do-trabalho": 12
+  }
+ },
+ {
+  "exam": "pgdftecnico",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgdftecnico/2021/careers.json",
+  "count": 18,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 9
+  }
+ },
+ {
+  "exam": "pgealprocurador",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgealprocurador/2021/careers.json",
+  "count": 68,
+  "topics": {
+   "direito-constitucional": 13,
+   "direito-administrativo": 10,
+   "processo-do-trabalho": 5,
+   "direito-do-trabalho": 6,
+   "direito-civil": 6,
+   "processo-civil": 10,
+   "direito-tributario": 7,
+   "legislacao-penal-especial": 1,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "pgeamprocurador",
+  "year": 2016,
+  "area": "careers",
+  "file": "pgeamprocurador/2016/careers.json",
+  "count": 78,
+  "topics": {
+   "direito-constitucional": 16,
+   "direito-administrativo": 13,
+   "direito-tributario": 13,
+   "direito-civil": 14,
+   "processo-civil": 15,
+   "direito-previdenciario": 7
+  }
+ },
+ {
+  "exam": "pgeceprocurador",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgeceprocurador/2021/careers.json",
+  "count": 78,
+  "topics": {
+   "direito-constitucional": 7,
+   "direito-tributario": 8,
+   "direito-administrativo": 9,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 2,
+   "processo-penal": 10,
+   "direito-civil": 10,
+   "processo-civil": 10,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "pgeesprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgeesprocurador/2023/careers.json",
+  "count": 83,
+  "topics": {
+   "direito-constitucional": 11,
+   "direito-administrativo": 11,
+   "direito-tributario": 8,
+   "direito-previdenciario": 10,
+   "direito-civil": 12,
+   "processo-civil": 12,
+   "direito-do-trabalho": 10,
+   "processo-do-trabalho": 9
+  }
+ },
+ {
+  "exam": "pgeesprocurador",
+  "year": 2025,
+  "area": "careers",
+  "file": "pgeesprocurador/2025/careers.json",
+  "count": 68,
+  "topics": {
+   "direito-constitucional": 10,
+   "direito-administrativo": 8,
+   "direito-tributario": 9,
+   "direito-previdenciario": 10,
+   "direito-civil": 8,
+   "direitos-humanos": 1,
+   "processo-civil": 7,
+   "direito-do-trabalho": 8,
+   "processo-do-trabalho": 7
+  }
+ },
+ {
+  "exam": "pgemsprocurador",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgemsprocurador/2021/careers.json",
+  "count": 80,
+  "topics": {
+   "direito-constitucional": 15,
+   "direito-previdenciario": 4,
+   "direito-administrativo": 19,
+   "direito-tributario": 14,
+   "direito-do-trabalho": 2,
+   "processo-do-trabalho": 2,
+   "processo-civil": 16,
+   "direito-civil": 8
+  }
+ },
+ {
+  "exam": "pgepaprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgepaprocurador/2022/careers.json",
+  "count": 68,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-administrativo": 12,
+   "direito-tributario": 11,
+   "processo-civil": 11,
+   "direito-civil": 8,
+   "direito-do-trabalho": 1,
+   "processo-do-trabalho": 4,
+   "direito-penal": 2,
+   "processo-penal": 3,
+   "direitos-humanos": 4
+  }
+ },
+ {
+  "exam": "pgepaprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgepaprocurador/2023/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-constitucional": 9,
+   "direito-tributario": 9,
+   "direito-administrativo": 6,
+   "processo-civil": 12,
+   "direito-civil": 6,
+   "processo-do-trabalho": 5,
+   "direito-do-trabalho": 3,
+   "direito-penal": 1,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 2,
+   "direitos-humanos": 6
+  }
+ },
+ {
+  "exam": "pgepbprocurador",
+  "year": 2021,
+  "area": "careers",
+  "file": "pgepbprocurador/2021/careers.json",
+  "count": 80,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-tributario": 14,
+   "direito-administrativo": 17,
+   "processo-civil": 19,
+   "direito-civil": 8,
+   "processo-do-trabalho": 3,
+   "direito-do-trabalho": 1
+  }
+ },
+ {
   "exam": "pgepe",
   "year": 2019,
   "area": "careers",
@@ -4578,6 +7782,375 @@
    "direito-penal": 8,
    "direito-previdenciario": 7,
    "direito-tributario": 7
+  }
+ },
+ {
+  "exam": "pgepiprocurador",
+  "year": 2025,
+  "area": "careers",
+  "file": "pgepiprocurador/2025/careers.json",
+  "count": 59,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-administrativo": 12,
+   "direito-civil": 6,
+   "processo-civil": 9,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 4,
+   "direito-tributario": 10,
+   "direito-previdenciario": 5
+  }
+ },
+ {
+  "exam": "pgeprprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "pgeprprocurador/2024/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-constitucional": 10,
+   "direito-administrativo": 6,
+   "direito-previdenciario": 5,
+   "direito-tributario": 7,
+   "legislacao-penal-especial": 1,
+   "processo-civil": 10,
+   "direito-civil": 6,
+   "direito-do-trabalho": 6,
+   "processo-do-trabalho": 7
+  }
+ },
+ {
+  "exam": "pgerjanalista",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgerjanalista/2022/careers.json",
+  "count": 95,
+  "topics": {
+   "portugues-concursos": 15,
+   "informatica-concursos": 7,
+   "administracao-publica": 7,
+   "direito-administrativo": 19,
+   "direito-constitucional": 19,
+   "processo-civil": 7,
+   "direito-civil": 4,
+   "direito-tributario": 6,
+   "direito-do-trabalho": 8,
+   "direito-previdenciario": 3
+  }
+ },
+ {
+  "exam": "pgerjcontabil",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgerjcontabil/2022/careers.json",
+  "count": 32,
+  "topics": {
+   "contabilidade-geral": 13,
+   "direito-tributario": 9,
+   "matematica-financeira": 8,
+   "matematica-concursos": 2
+  }
+ },
+ {
+  "exam": "pgerjtecnico",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgerjtecnico/2022/careers.json",
+  "count": 79,
+  "topics": {
+   "portugues-concursos": 15,
+   "informatica-concursos": 7,
+   "administracao-publica": 20,
+   "direito-administrativo": 11,
+   "direito-constitucional": 10,
+   "processo-civil": 16
+  }
+ },
+ {
+  "exam": "pgernanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "pgernanalista/2026/careers.json",
+  "count": 48,
+  "topics": {
+   "portugues-concursos": 5,
+   "informatica-concursos": 4,
+   "direito-constitucional": 8,
+   "direito-administrativo": 9,
+   "direito-civil": 9,
+   "processo-civil": 10,
+   "direito-tributario": 3
+  }
+ },
+ {
+  "exam": "pgernprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "pgernprocurador/2024/careers.json",
+  "count": 65,
+  "topics": {
+   "direito-constitucional": 7,
+   "direito-administrativo": 4,
+   "direito-civil": 10,
+   "processo-civil": 8,
+   "direito-do-trabalho": 4,
+   "processo-do-trabalho": 5,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 1,
+   "direito-tributario": 8,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "pgeroprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgeroprocurador/2022/careers.json",
+  "count": 53,
+  "topics": {
+   "direito-constitucional": 5,
+   "direitos-humanos": 6,
+   "direito-administrativo": 10,
+   "direito-tributario": 6,
+   "direito-civil": 10,
+   "processo-civil": 7,
+   "direito-previdenciario": 4,
+   "direito-do-trabalho": 2,
+   "processo-do-trabalho": 3
+  }
+ },
+ {
+  "exam": "pgerrprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgerrprocurador/2023/careers.json",
+  "count": 98,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-administrativo": 14,
+   "direito-previdenciario": 5,
+   "direito-tributario": 15,
+   "direito-civil": 12,
+   "processo-civil": 20,
+   "direito-do-trabalho": 8,
+   "processo-do-trabalho": 6
+  }
+ },
+ {
+  "exam": "pgeseprocurador",
+  "year": 2017,
+  "area": "careers",
+  "file": "pgeseprocurador/2017/careers.json",
+  "count": 57,
+  "topics": {
+   "direito-administrativo": 8,
+   "direito-constitucional": 9,
+   "direito-civil": 7,
+   "processo-civil": 10,
+   "direito-penal": 3,
+   "processo-penal": 3,
+   "legislacao-penal-especial": 2,
+   "direito-previdenciario": 7,
+   "direito-tributario": 8
+  }
+ },
+ {
+  "exam": "pgeseprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgeseprocurador/2023/careers.json",
+  "count": 69,
+  "topics": {
+   "direito-administrativo": 9,
+   "direito-constitucional": 10,
+   "direito-civil": 7,
+   "processo-civil": 8,
+   "direito-penal": 6,
+   "processo-penal": 3,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "direito-previdenciario": 6,
+   "direito-tributario": 9,
+   "legislacao-penal-especial": 1
+  }
+ },
+ {
+  "exam": "pgmaracajuprocurador",
+  "year": 2025,
+  "area": "careers",
+  "file": "pgmaracajuprocurador/2025/careers.json",
+  "count": 87,
+  "topics": {
+   "direito-constitucional": 19,
+   "direito-administrativo": 16,
+   "direito-tributario": 10,
+   "legislacao-penal-especial": 1,
+   "processo-civil": 14,
+   "direito-civil": 8,
+   "direito-previdenciario": 5,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "direito-penal": 4
+  }
+ },
+ {
+  "exam": "pgmcuiabaprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "pgmcuiabaprocurador/2024/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-administrativo": 10,
+   "direito-tributario": 10,
+   "direito-civil": 6,
+   "processo-civil": 10,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "pgmfortalezaprocurador",
+  "year": 2017,
+  "area": "careers",
+  "file": "pgmfortalezaprocurador/2017/careers.json",
+  "count": 123,
+  "topics": {
+   "direito-administrativo": 28,
+   "direito-constitucional": 21,
+   "direito-tributario": 31,
+   "direito-civil": 13,
+   "processo-civil": 30
+  }
+ },
+ {
+  "exam": "pgmjpprocurador",
+  "year": 2018,
+  "area": "careers",
+  "file": "pgmjpprocurador/2018/careers.json",
+  "count": 67,
+  "topics": {
+   "direito-administrativo": 13,
+   "direito-civil": 4,
+   "processo-civil": 14,
+   "direito-constitucional": 13,
+   "direito-do-trabalho": 4,
+   "processo-do-trabalho": 1,
+   "direito-previdenciario": 5,
+   "direito-tributario": 13
+  }
+ },
+ {
+  "exam": "pgmmanausprocurador",
+  "year": 2018,
+  "area": "careers",
+  "file": "pgmmanausprocurador/2018/careers.json",
+  "count": 109,
+  "topics": {
+   "direito-administrativo": 15,
+   "direito-civil": 16,
+   "processo-civil": 16,
+   "direito-constitucional": 19,
+   "direito-do-trabalho": 11,
+   "processo-do-trabalho": 12,
+   "direito-previdenciario": 11,
+   "direito-tributario": 9
+  }
+ },
+ {
+  "exam": "pgmmsprocurador",
+  "year": 2019,
+  "area": "careers",
+  "file": "pgmmsprocurador/2019/careers.json",
+  "count": 88,
+  "topics": {
+   "direito-administrativo": 12,
+   "direito-civil": 3,
+   "processo-civil": 13,
+   "direito-constitucional": 9,
+   "direito-tributario": 15,
+   "direito-do-trabalho": 12,
+   "processo-do-trabalho": 14,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "pgmrecifeprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "pgmrecifeprocurador/2022/careers.json",
+  "count": 79,
+  "topics": {
+   "direito-constitucional": 20,
+   "direito-administrativo": 20,
+   "processo-civil": 11,
+   "direito-tributario": 12,
+   "direito-civil": 6,
+   "direito-previdenciario": 5,
+   "direito-do-trabalho": 3,
+   "processo-do-trabalho": 2
+  }
+ },
+ {
+  "exam": "pgmrnprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgmrnprocurador/2023/careers.json",
+  "count": 66,
+  "topics": {
+   "direito-constitucional": 13,
+   "direito-administrativo": 7,
+   "direito-previdenciario": 8,
+   "direito-tributario": 8,
+   "direito-civil": 7,
+   "processo-civil": 7,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 3,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 3
+  }
+ },
+ {
+  "exam": "pgmrrprocurador",
+  "year": 2019,
+  "area": "careers",
+  "file": "pgmrrprocurador/2019/careers.json",
+  "count": 80,
+  "topics": {
+   "portugues-concursos": 7,
+   "direito-administrativo": 17,
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-constitucional": 7,
+   "direito-do-trabalho": 6,
+   "processo-do-trabalho": 7,
+   "direito-penal": 6,
+   "processo-penal": 6,
+   "legislacao-penal-especial": 1,
+   "direito-tributario": 4,
+   "direito-previdenciario": 6
+  }
+ },
+ {
+  "exam": "pgmspprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "pgmspprocurador/2023/careers.json",
+  "count": 64,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-tributario": 10,
+   "direito-administrativo": 10,
+   "direito-civil": 6,
+   "processo-penal": 1,
+   "processo-civil": 13,
+   "direito-previdenciario": 4,
+   "direito-do-trabalho": 3,
+   "processo-do-trabalho": 1,
+   "direito-penal": 2,
+   "legislacao-penal-especial": 2
   }
  },
  {
@@ -4615,6 +8188,138 @@
   }
  },
  {
+  "exam": "pmalsoldado",
+  "year": 2017,
+  "area": "careers",
+  "file": "pmalsoldado/2017/careers.json",
+  "count": 71,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 11,
+   "direito-penal": 5,
+   "direitos-humanos": 10,
+   "processo-penal": 10,
+   "direito-constitucional": 9,
+   "direito-administrativo": 10,
+   "matematica-concursos": 6
+  }
+ },
+ {
+  "exam": "pmalsoldado",
+  "year": 2018,
+  "area": "careers",
+  "file": "pmalsoldado/2018/careers.json",
+  "count": 61,
+  "topics": {
+   "portugues-concursos": 7,
+   "informatica-concursos": 10,
+   "direito-administrativo": 9,
+   "direito-constitucional": 10,
+   "processo-penal": 9,
+   "direitos-humanos": 10,
+   "direito-penal": 3,
+   "matematica-concursos": 3
+  }
+ },
+ {
+  "exam": "pmbcassistente",
+  "year": 2020,
+  "area": "careers",
+  "file": "pmbcassistente/2020/careers.json",
+  "count": 9,
+  "topics": {
+   "administracao-publica": 8,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "pmbcauditor",
+  "year": 2020,
+  "area": "careers",
+  "file": "pmbcauditor/2020/careers.json",
+  "count": 12,
+  "topics": {
+   "portugues-concursos": 4,
+   "raciocinio-logico": 4,
+   "contabilidade-geral": 2,
+   "direito-tributario": 2
+  }
+ },
+ {
+  "exam": "pmbcfiscal",
+  "year": 2020,
+  "area": "careers",
+  "file": "pmbcfiscal/2020/careers.json",
+  "count": 15,
+  "topics": {
+   "portugues-concursos": 5,
+   "raciocinio-logico": 3,
+   "matematica-concursos": 1,
+   "direito-tributario": 6
+  }
+ },
+ {
+  "exam": "pmmaoficial",
+  "year": 2017,
+  "area": "careers",
+  "file": "pmmaoficial/2017/careers.json",
+  "count": 10,
+  "topics": {
+   "portugues-concursos": 2,
+   "raciocinio-logico": 4,
+   "informatica-concursos": 4
+  }
+ },
+ {
+  "exam": "pmmasoldado",
+  "year": 2017,
+  "area": "careers",
+  "file": "pmmasoldado/2017/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 5,
+   "raciocinio-logico": 4,
+   "informatica-concursos": 30
+  }
+ },
+ {
+  "exam": "pmpaoficial",
+  "year": 2023,
+  "area": "careers",
+  "file": "pmpaoficial/2023/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 12,
+   "informatica-concursos": 7,
+   "direito-civil": 2,
+   "direito-administrativo": 3,
+   "direito-constitucional": 3,
+   "direito-penal": 4,
+   "processo-penal": 3,
+   "legislacao-penal-especial": 5,
+   "direitos-humanos": 5
+  }
+ },
+ {
+  "exam": "pmpapraca",
+  "year": 2023,
+  "area": "careers",
+  "file": "pmpapraca/2023/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 8,
+   "informatica-concursos": 4,
+   "matematica-concursos": 1,
+   "raciocinio-logico": 3,
+   "direito-constitucional": 4,
+   "direito-administrativo": 4,
+   "direito-penal": 5,
+   "processo-penal": 3,
+   "legislacao-penal-especial": 5,
+   "direitos-humanos": 2
+  }
+ },
+ {
   "exam": "pmro",
   "year": 2022,
   "area": "careers",
@@ -4644,6 +8349,24 @@
   }
  },
  {
+  "exam": "pmscoficial",
+  "year": 2023,
+  "area": "careers",
+  "file": "pmscoficial/2023/careers.json",
+  "count": 51,
+  "topics": {
+   "direito-constitucional": 7,
+   "direito-administrativo": 7,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 5,
+   "direito-civil": 6,
+   "portugues-concursos": 8,
+   "raciocinio-logico": 5,
+   "informatica-concursos": 5
+  }
+ },
+ {
   "exam": "pmto",
   "year": 2021,
   "area": "careers",
@@ -4658,6 +8381,752 @@
    "legislacao-penal-especial": 1,
    "direitos-humanos": 2,
    "raciocinio-logico": 5
+  }
+ },
+ {
+  "exam": "pmtoenfermagem",
+  "year": 2021,
+  "area": "careers",
+  "file": "pmtoenfermagem/2021/careers.json",
+  "count": 1,
+  "topics": {
+   "direitos-humanos": 1
+  }
+ },
+ {
+  "exam": "pmtosoldado",
+  "year": 2021,
+  "area": "careers",
+  "file": "pmtosoldado/2021/careers.json",
+  "count": 5,
+  "topics": {
+   "raciocinio-logico": 5
+  }
+ },
+ {
+  "exam": "polcalpapiloscopista",
+  "year": 2023,
+  "area": "careers",
+  "file": "polcalpapiloscopista/2023/careers.json",
+  "count": 66,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 4,
+   "raciocinio-logico": 4,
+   "processo-penal": 24,
+   "direito-penal": 10,
+   "direito-administrativo": 4,
+   "direito-constitucional": 5,
+   "matematica-concursos": 5
+  }
+ },
+ {
+  "exam": "polcalperito",
+  "year": 2023,
+  "area": "careers",
+  "file": "polcalperito/2023/careers.json",
+  "count": 29,
+  "topics": {
+   "direito-penal": 6,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 3,
+   "direitos-humanos": 6,
+   "direito-administrativo": 3,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "polcalperitocontabil",
+  "year": 2023,
+  "area": "careers",
+  "file": "polcalperitocontabil/2023/careers.json",
+  "count": 10,
+  "topics": {
+   "contabilidade-geral": 10
+  }
+ },
+ {
+  "exam": "polcaltecnico",
+  "year": 2023,
+  "area": "careers",
+  "file": "polcaltecnico/2023/careers.json",
+  "count": 36,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 3,
+   "raciocinio-logico": 1,
+   "processo-penal": 7,
+   "direito-penal": 5,
+   "direito-administrativo": 5,
+   "direito-constitucional": 5
+  }
+ },
+ {
+  "exam": "politecroagente",
+  "year": 2022,
+  "area": "careers",
+  "file": "politecroagente/2022/careers.json",
+  "count": 37,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-constitucional": 4,
+   "direito-penal": 4,
+   "processo-penal": 2,
+   "matematica-concursos": 4,
+   "raciocinio-logico": 4,
+   "informatica-concursos": 9
+  }
+ },
+ {
+  "exam": "politecroperito",
+  "year": 2022,
+  "area": "careers",
+  "file": "politecroperito/2022/careers.json",
+  "count": 13,
+  "topics": {
+   "raciocinio-logico": 3,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "prefandradinaprocurador",
+  "year": 2025,
+  "area": "careers",
+  "file": "prefandradinaprocurador/2025/careers.json",
+  "count": 93,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 18,
+   "direito-constitucional": 12,
+   "direito-tributario": 18,
+   "direito-civil": 9,
+   "processo-civil": 8,
+   "direito-penal": 6,
+   "processo-penal": 3,
+   "legislacao-penal-especial": 2,
+   "direito-previdenciario": 5
+  }
+ },
+ {
+  "exam": "prefaracajuauditor",
+  "year": 2021,
+  "area": "careers",
+  "file": "prefaracajuauditor/2021/careers.json",
+  "count": 72,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 6,
+   "direito-constitucional": 5,
+   "direito-penal": 4,
+   "legislacao-penal-especial": 1,
+   "estatistica-concursos": 4,
+   "matematica-financeira": 5,
+   "contabilidade-geral": 12,
+   "informatica-concursos": 8,
+   "direito-civil": 3,
+   "direito-tributario": 14
+  }
+ },
+ {
+  "exam": "prefbhprocurador",
+  "year": 2017,
+  "area": "careers",
+  "file": "prefbhprocurador/2017/careers.json",
+  "count": 51,
+  "topics": {
+   "direito-administrativo": 11,
+   "direito-constitucional": 11,
+   "direito-tributario": 9,
+   "processo-civil": 13,
+   "direito-penal": 2,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 2,
+   "direito-civil": 2
+  }
+ },
+ {
+  "exam": "prefboavistaguarda",
+  "year": 2023,
+  "area": "careers",
+  "file": "prefboavistaguarda/2023/careers.json",
+  "count": 56,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-constitucional": 4,
+   "direito-administrativo": 6,
+   "direito-penal": 5,
+   "processo-penal": 5,
+   "legislacao-penal-especial": 11,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "prefcachoeiroagente",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroagente/2024/careers.json",
+  "count": 64,
+  "topics": {
+   "portugues-concursos": 15,
+   "informatica-concursos": 10,
+   "matematica-concursos": 5,
+   "direito-administrativo": 22,
+   "direito-constitucional": 4,
+   "administracao-publica": 8
+  }
+ },
+ {
+  "exam": "prefcachoeiroauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroauditor/2024/careers.json",
+  "count": 61,
+  "topics": {
+   "portugues-concursos": 15,
+   "informatica-concursos": 10,
+   "raciocinio-logico": 4,
+   "matematica-concursos": 1,
+   "direito-administrativo": 11,
+   "direito-constitucional": 5,
+   "direito-tributario": 15
+  }
+ },
+ {
+  "exam": "prefcachoeiroauxiliar",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroauxiliar/2024/careers.json",
+  "count": 52,
+  "topics": {
+   "portugues-concursos": 22,
+   "matematica-concursos": 13,
+   "direito-administrativo": 12,
+   "administracao-publica": 5
+  }
+ },
+ {
+  "exam": "prefcachoeirocontador",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeirocontador/2024/careers.json",
+  "count": 20,
+  "topics": {
+   "contabilidade-geral": 20
+  }
+ },
+ {
+  "exam": "prefcachoeiroengenheiro",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroengenheiro/2024/careers.json",
+  "count": 8,
+  "topics": {
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "prefcachoeiroguarda",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroguarda/2024/careers.json",
+  "count": 69,
+  "topics": {
+   "portugues-concursos": 12,
+   "matematica-concursos": 5,
+   "direito-constitucional": 12,
+   "direitos-humanos": 3,
+   "direito-administrativo": 13,
+   "direito-penal": 9,
+   "processo-penal": 8,
+   "legislacao-penal-especial": 7
+  }
+ },
+ {
+  "exam": "prefcachoeiroposturas",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroposturas/2024/careers.json",
+  "count": 29,
+  "topics": {
+   "administracao-publica": 27,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "prefcachoeiroprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroprocurador/2024/careers.json",
+  "count": 83,
+  "topics": {
+   "portugues-concursos": 13,
+   "informatica-concursos": 5,
+   "direito-constitucional": 10,
+   "direito-administrativo": 9,
+   "direito-tributario": 10,
+   "direito-civil": 3,
+   "processo-civil": 7,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "processo-penal": 4,
+   "direito-penal": 2,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "prefcachoeiroprofessor",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeiroprofessor/2024/careers.json",
+  "count": 45,
+  "topics": {
+   "portugues-concursos": 20,
+   "informatica-concursos": 9,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 2,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "prefcachoeirosaude",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeirosaude/2024/careers.json",
+  "count": 48,
+  "topics": {
+   "portugues-concursos": 20,
+   "informatica-concursos": 9,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 5,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "prefcachoeirotecnico",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcachoeirotecnico/2024/careers.json",
+  "count": 49,
+  "topics": {
+   "portugues-concursos": 20,
+   "informatica-concursos": 10,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 5,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "prefcamacariassistente",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcamacariassistente/2024/careers.json",
+  "count": 41,
+  "topics": {
+   "portugues-concursos": 12,
+   "informatica-concursos": 4,
+   "direito-constitucional": 9,
+   "matematica-concursos": 12,
+   "administracao-publica": 2,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "prefcamacarimedico",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcamacarimedico/2024/careers.json",
+  "count": 10,
+  "topics": {
+   "portugues-concursos": 6,
+   "informatica-concursos": 2,
+   "direito-constitucional": 1,
+   "matematica-concursos": 1
+  }
+ },
+ {
+  "exam": "prefcamacariprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcamacariprocurador/2024/careers.json",
+  "count": 73,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-administrativo": 10,
+   "direito-tributario": 14,
+   "direito-civil": 7,
+   "processo-civil": 6,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 8,
+   "direito-penal": 3,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 4,
+   "direito-previdenciario": 5
+  }
+ },
+ {
+  "exam": "prefcamacaritecnico",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefcamacaritecnico/2024/careers.json",
+  "count": 34,
+  "topics": {
+   "portugues-concursos": 8,
+   "informatica-concursos": 4,
+   "direito-constitucional": 5,
+   "raciocinio-logico": 1,
+   "contabilidade-geral": 4,
+   "direito-administrativo": 8,
+   "direito-tributario": 4
+  }
+ },
+ {
+  "exam": "prefestanciaadministrador",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciaadministrador/2022/careers.json",
+  "count": 10,
+  "topics": {
+   "administracao-publica": 9,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "prefestanciacontador",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciacontador/2022/careers.json",
+  "count": 5,
+  "topics": {
+   "contabilidade-geral": 5
+  }
+ },
+ {
+  "exam": "prefestanciainformatica",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciainformatica/2022/careers.json",
+  "count": 5,
+  "topics": {
+   "informatica-concursos": 5
+  }
+ },
+ {
+  "exam": "prefestanciamotorista",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciamotorista/2022/careers.json",
+  "count": 12,
+  "topics": {
+   "portugues-concursos": 8,
+   "matematica-concursos": 3,
+   "raciocinio-logico": 1
+  }
+ },
+ {
+  "exam": "prefestanciaprofessor",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciaprofessor/2022/careers.json",
+  "count": 14,
+  "topics": {
+   "portugues-concursos": 8,
+   "raciocinio-logico": 2,
+   "informatica-concursos": 4
+  }
+ },
+ {
+  "exam": "prefestanciatecnico",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefestanciatecnico/2022/careers.json",
+  "count": 13,
+  "topics": {
+   "portugues-concursos": 8,
+   "raciocinio-logico": 1,
+   "informatica-concursos": 4
+  }
+ },
+ {
+  "exam": "prefjoinvilleauxiliar",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefjoinvilleauxiliar/2022/careers.json",
+  "count": 29,
+  "topics": {
+   "portugues-concursos": 15,
+   "matematica-concursos": 13,
+   "raciocinio-logico": 1
+  }
+ },
+ {
+  "exam": "prefjoinvilleauxiliar",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefjoinvilleauxiliar/2024/careers.json",
+  "count": 19,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-concursos": 6,
+   "raciocinio-logico": 2,
+   "direito-constitucional": 1
+  }
+ },
+ {
+  "exam": "prefjoinvillematematica",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefjoinvillematematica/2022/careers.json",
+  "count": 16,
+  "topics": {
+   "matematica-concursos": 14,
+   "estatistica-concursos": 1,
+   "matematica-financeira": 1
+  }
+ },
+ {
+  "exam": "prefjoinvillematematica",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefjoinvillematematica/2024/careers.json",
+  "count": 6,
+  "topics": {
+   "matematica-concursos": 5,
+   "matematica-financeira": 1
+  }
+ },
+ {
+  "exam": "prefjoinvilleportugues",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefjoinvilleportugues/2022/careers.json",
+  "count": 10,
+  "topics": {
+   "portugues-concursos": 10
+  }
+ },
+ {
+  "exam": "prefjoinvilleprofessor",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefjoinvilleprofessor/2022/careers.json",
+  "count": 9,
+  "topics": {
+   "portugues-concursos": 5,
+   "matematica-concursos": 4
+  }
+ },
+ {
+  "exam": "prefjoinvilleprofessor",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefjoinvilleprofessor/2024/careers.json",
+  "count": 23,
+  "topics": {
+   "portugues-concursos": 19,
+   "matematica-concursos": 3,
+   "direito-constitucional": 1
+  }
+ },
+ {
+  "exam": "prefjpauditor",
+  "year": 2018,
+  "area": "careers",
+  "file": "prefjpauditor/2018/careers.json",
+  "count": 33,
+  "topics": {
+   "direito-constitucional": 11,
+   "direito-tributario": 2,
+   "direito-administrativo": 20
+  }
+ },
+ {
+  "exam": "prefjptecnico",
+  "year": 2018,
+  "area": "careers",
+  "file": "prefjptecnico/2018/careers.json",
+  "count": 50,
+  "topics": {
+   "portugues-concursos": 3,
+   "direito-constitucional": 14,
+   "direito-administrativo": 25,
+   "informatica-concursos": 8
+  }
+ },
+ {
+  "exam": "prefmossoroanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroanalista/2024/careers.json",
+  "count": 99,
+  "topics": {
+   "portugues-concursos": 26,
+   "informatica-concursos": 10,
+   "matematica-concursos": 5,
+   "raciocinio-logico": 7,
+   "direito-constitucional": 8,
+   "direito-administrativo": 9,
+   "direito-civil": 5,
+   "processo-civil": 5,
+   "direito-tributario": 7,
+   "direito-previdenciario": 7,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 3
+  }
+ },
+ {
+  "exam": "prefmossoroanalistacontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroanalistacontabil/2024/careers.json",
+  "count": 25,
+  "topics": {
+   "contabilidade-geral": 20,
+   "direito-tributario": 5
+  }
+ },
+ {
+  "exam": "prefmossoroauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroauditor/2024/careers.json",
+  "count": 66,
+  "topics": {
+   "portugues-concursos": 16,
+   "informatica-concursos": 9,
+   "direito-administrativo": 9,
+   "direito-constitucional": 8,
+   "contabilidade-geral": 12,
+   "direito-tributario": 7,
+   "direito-civil": 5
+  }
+ },
+ {
+  "exam": "prefmossoroauditorcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroauditorcontabil/2024/careers.json",
+  "count": 6,
+  "topics": {
+   "contabilidade-geral": 6
+  }
+ },
+ {
+  "exam": "prefmossoroauditordireito",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroauditordireito/2024/careers.json",
+  "count": 17,
+  "topics": {
+   "direito-civil": 9,
+   "processo-civil": 8
+  }
+ },
+ {
+  "exam": "prefmossoroprocurador",
+  "year": 2024,
+  "area": "careers",
+  "file": "prefmossoroprocurador/2024/careers.json",
+  "count": 87,
+  "topics": {
+   "direito-constitucional": 13,
+   "direito-administrativo": 15,
+   "direito-tributario": 14,
+   "direito-civil": 6,
+   "processo-civil": 6,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 6,
+   "legislacao-penal-especial": 5,
+   "direito-penal": 3,
+   "processo-penal": 2,
+   "direito-previdenciario": 10
+  }
+ },
+ {
+  "exam": "prefpiresrioprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "prefpiresrioprocurador/2022/careers.json",
+  "count": 85,
+  "topics": {
+   "portugues-concursos": 20,
+   "direito-administrativo": 17,
+   "direito-constitucional": 7,
+   "direito-civil": 7,
+   "processo-civil": 6,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 7,
+   "direito-penal": 5,
+   "processo-penal": 2,
+   "direito-previdenciario": 7
+  }
+ },
+ {
+  "exam": "prefportoalegreanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "prefportoalegreanalista/2026/careers.json",
+  "count": 66,
+  "topics": {
+   "portugues-concursos": 9,
+   "raciocinio-logico": 3,
+   "matematica-concursos": 1,
+   "informatica-concursos": 5,
+   "direito-constitucional": 11,
+   "legislacao-penal-especial": 2,
+   "direito-administrativo": 9,
+   "processo-civil": 12,
+   "direito-tributario": 6,
+   "direito-civil": 8
+  }
+ },
+ {
+  "exam": "prefsaocristovaoguarda",
+  "year": 2023,
+  "area": "careers",
+  "file": "prefsaocristovaoguarda/2023/careers.json",
+  "count": 47,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 5,
+   "matematica-concursos": 1,
+   "raciocinio-logico": 2,
+   "direito-constitucional": 14,
+   "direito-previdenciario": 3,
+   "direito-administrativo": 3,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 3
+  }
+ },
+ {
+  "exam": "prefsaocristovaosuperior",
+  "year": 2023,
+  "area": "careers",
+  "file": "prefsaocristovaosuperior/2023/careers.json",
+  "count": 17,
+  "topics": {
+   "portugues-concursos": 10,
+   "informatica-concursos": 5,
+   "raciocinio-logico": 2
+  }
+ },
+ {
+  "exam": "prefsaoluistecnico",
+  "year": 2017,
+  "area": "careers",
+  "file": "prefsaoluistecnico/2017/careers.json",
+  "count": 12,
+  "topics": {
+   "portugues-concursos": 12
+  }
+ },
+ {
+  "exam": "prefsaoluistecnicomedio",
+  "year": 2017,
+  "area": "careers",
+  "file": "prefsaoluistecnicomedio/2017/careers.json",
+  "count": 9,
+  "topics": {
+   "portugues-concursos": 9
   }
  },
  {
@@ -4715,6 +9184,134 @@
    "direito-previdenciario": 6,
    "administracao-publica": 9,
    "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "sdspeagente",
+  "year": 2016,
+  "area": "careers",
+  "file": "sdspeagente/2016/careers.json",
+  "count": 49,
+  "topics": {
+   "portugues-concursos": 5,
+   "informatica-concursos": 8,
+   "direito-constitucional": 9,
+   "direito-administrativo": 8,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 10
+  }
+ },
+ {
+  "exam": "sdspeauxiliar",
+  "year": 2016,
+  "area": "careers",
+  "file": "sdspeauxiliar/2016/careers.json",
+  "count": 14,
+  "topics": {
+   "portugues-concursos": 3,
+   "direito-penal": 3,
+   "processo-penal": 2,
+   "legislacao-penal-especial": 1,
+   "raciocinio-logico": 3,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "sdspedelegado",
+  "year": 2016,
+  "area": "careers",
+  "file": "sdspedelegado/2016/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-penal": 8,
+   "legislacao-penal-especial": 8,
+   "processo-penal": 10,
+   "direito-constitucional": 9,
+   "direito-administrativo": 9,
+   "direito-civil": 6,
+   "direito-tributario": 8
+  }
+ },
+ {
+  "exam": "sdspeescrivao",
+  "year": 2016,
+  "area": "careers",
+  "file": "sdspeescrivao/2016/careers.json",
+  "count": 39,
+  "topics": {
+   "direito-constitucional": 9,
+   "direito-administrativo": 10,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 2,
+   "processo-penal": 10
+  }
+ },
+ {
+  "exam": "sdspeperito",
+  "year": 2016,
+  "area": "careers",
+  "file": "sdspeperito/2016/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 6,
+   "raciocinio-logico": 3,
+   "contabilidade-geral": 27
+  }
+ },
+ {
+  "exam": "secontesauditor",
+  "year": 2022,
+  "area": "careers",
+  "file": "secontesauditor/2022/careers.json",
+  "count": 43,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 5,
+   "informatica-concursos": 2,
+   "estatistica-concursos": 3,
+   "direito-constitucional": 6,
+   "direito-tributario": 1,
+   "direito-administrativo": 7,
+   "administracao-publica": 9
+  }
+ },
+ {
+  "exam": "secontescontabil",
+  "year": 2022,
+  "area": "careers",
+  "file": "secontescontabil/2022/careers.json",
+  "count": 5,
+  "topics": {
+   "contabilidade-geral": 5
+  }
+ },
+ {
+  "exam": "seconteseconomista",
+  "year": 2022,
+  "area": "careers",
+  "file": "seconteseconomista/2022/careers.json",
+  "count": 4,
+  "topics": {
+   "matematica-financeira": 3,
+   "direito-tributario": 1
+  }
+ },
+ {
+  "exam": "secontesjuridico",
+  "year": 2022,
+  "area": "careers",
+  "file": "secontesjuridico/2022/careers.json",
+  "count": 25,
+  "topics": {
+   "direito-penal": 4,
+   "processo-penal": 3,
+   "direito-civil": 4,
+   "processo-civil": 4,
+   "direito-administrativo": 10
   }
  },
  {
@@ -4782,6 +9379,34 @@
    "direito-tributario": 22,
    "contabilidade-geral": 9,
    "informatica-concursos": 9,
+   "raciocinio-logico": 5
+  }
+ },
+ {
+  "exam": "sefazalauditor",
+  "year": 2020,
+  "area": "careers",
+  "file": "sefazalauditor/2020/careers.json",
+  "count": 74,
+  "topics": {
+   "portugues-concursos": 1,
+   "direito-administrativo": 10,
+   "direito-constitucional": 14,
+   "direito-civil": 5,
+   "direito-penal": 5,
+   "direito-tributario": 24,
+   "contabilidade-geral": 8,
+   "informatica-concursos": 2,
+   "raciocinio-logico": 5
+  }
+ },
+ {
+  "exam": "sefazalauditorfinancas",
+  "year": 2020,
+  "area": "careers",
+  "file": "sefazalauditorfinancas/2020/careers.json",
+  "count": 5,
+  "topics": {
    "raciocinio-logico": 5
   }
  },
@@ -4864,6 +9489,42 @@
   }
  },
  {
+  "exam": "sefazrjanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "sefazrjanalista/2025/careers.json",
+  "count": 31,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-constitucional": 4,
+   "direito-administrativo": 5,
+   "matematica-financeira": 2,
+   "estatistica-concursos": 3,
+   "raciocinio-logico": 3
+  }
+ },
+ {
+  "exam": "sefazrjanalistaadm",
+  "year": 2025,
+  "area": "careers",
+  "file": "sefazrjanalistaadm/2025/careers.json",
+  "count": 61,
+  "topics": {
+   "administracao-publica": 48,
+   "direito-administrativo": 13
+  }
+ },
+ {
+  "exam": "sefazrjanalistacontabil",
+  "year": 2025,
+  "area": "careers",
+  "file": "sefazrjanalistacontabil/2025/careers.json",
+  "count": 15,
+  "topics": {
+   "contabilidade-geral": 15
+  }
+ },
+ {
   "exam": "sefazrn",
   "year": 2026,
   "area": "careers",
@@ -4879,6 +9540,25 @@
    "matematica-financeira": 5,
    "estatistica-concursos": 5,
    "direito-tributario": 39
+  }
+ },
+ {
+  "exam": "sefazrrauditor",
+  "year": 2021,
+  "area": "careers",
+  "file": "sefazrrauditor/2021/careers.json",
+  "count": 61,
+  "topics": {
+   "portugues-concursos": 10,
+   "matematica-financeira": 1,
+   "estatistica-concursos": 2,
+   "administracao-publica": 1,
+   "direito-constitucional": 5,
+   "direito-administrativo": 6,
+   "direito-civil": 3,
+   "direito-penal": 3,
+   "contabilidade-geral": 7,
+   "direito-tributario": 23
   }
  },
  {
@@ -4901,6 +9581,71 @@
    "raciocinio-logico": 6,
    "matematica-financeira": 2,
    "matematica-concursos": 5
+  }
+ },
+ {
+  "exam": "sefazrsassistente",
+  "year": 2018,
+  "area": "careers",
+  "file": "sefazrsassistente/2018/careers.json",
+  "count": 59,
+  "topics": {
+   "portugues-concursos": 5,
+   "direito-administrativo": 14,
+   "informatica-concursos": 10,
+   "direito-penal": 6,
+   "direito-constitucional": 12,
+   "matematica-concursos": 4,
+   "raciocinio-logico": 5,
+   "matematica-financeira": 3
+  }
+ },
+ {
+  "exam": "sefazrsauditor",
+  "year": 2018,
+  "area": "careers",
+  "file": "sefazrsauditor/2018/careers.json",
+  "count": 75,
+  "topics": {
+   "administracao-publica": 8,
+   "direito-administrativo": 10,
+   "legislacao-penal-especial": 2,
+   "direitos-humanos": 1,
+   "contabilidade-geral": 19,
+   "portugues-concursos": 5,
+   "direito-constitucional": 10,
+   "direito-tributario": 8,
+   "matematica-concursos": 3,
+   "matematica-financeira": 9
+  }
+ },
+ {
+  "exam": "sefazrstecnico",
+  "year": 2018,
+  "area": "careers",
+  "file": "sefazrstecnico/2018/careers.json",
+  "count": 53,
+  "topics": {
+   "portugues-concursos": 11,
+   "direito-administrativo": 3,
+   "informatica-concursos": 19,
+   "matematica-concursos": 10,
+   "matematica-financeira": 4,
+   "raciocinio-logico": 6
+  }
+ },
+ {
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "area": "careers",
+  "file": "sefazrstecnico2/2018/careers.json",
+  "count": 59,
+  "topics": {
+   "contabilidade-geral": 16,
+   "direito-administrativo": 15,
+   "direito-constitucional": 8,
+   "direito-penal": 10,
+   "direito-tributario": 10
   }
  },
  {
@@ -4962,6 +9707,132 @@
   }
  },
  {
+  "exam": "sefinfortalezaadm",
+  "year": 2023,
+  "area": "careers",
+  "file": "sefinfortalezaadm/2023/careers.json",
+  "count": 59,
+  "topics": {
+   "administracao-publica": 49,
+   "direito-administrativo": 10
+  }
+ },
+ {
+  "exam": "sefinfortalezaanalista",
+  "year": 2023,
+  "area": "careers",
+  "file": "sefinfortalezaanalista/2023/careers.json",
+  "count": 104,
+  "topics": {
+   "portugues-concursos": 10,
+   "raciocinio-logico": 4,
+   "direito-administrativo": 20,
+   "direito-constitucional": 20,
+   "informatica-concursos": 8,
+   "administracao-publica": 7,
+   "direito-civil": 10,
+   "processo-civil": 10,
+   "direito-tributario": 7,
+   "direito-penal": 8
+  }
+ },
+ {
+  "exam": "sefinfortalezaauditor",
+  "year": 2023,
+  "area": "careers",
+  "file": "sefinfortalezaauditor/2023/careers.json",
+  "count": 93,
+  "topics": {
+   "portugues-concursos": 9,
+   "raciocinio-logico": 4,
+   "direito-administrativo": 14,
+   "direito-constitucional": 8,
+   "informatica-concursos": 8,
+   "administracao-publica": 16,
+   "direito-tributario": 7,
+   "contabilidade-geral": 13,
+   "direito-civil": 7,
+   "estatistica-concursos": 7
+  }
+ },
+ {
+  "exam": "sefinfortalezacontabil",
+  "year": 2023,
+  "area": "careers",
+  "file": "sefinfortalezacontabil/2023/careers.json",
+  "count": 29,
+  "topics": {
+   "contabilidade-geral": 23,
+   "direito-tributario": 6
+  }
+ },
+ {
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "area": "careers",
+  "file": "sefinfortalezaeconomia/2023/careers.json",
+  "count": 11,
+  "topics": {
+   "direito-previdenciario": 1,
+   "estatistica-concursos": 3,
+   "conhecimentos-bancarios": 7
+  }
+ },
+ {
+  "exam": "semaamanalista",
+  "year": 2026,
+  "area": "careers",
+  "file": "semaamanalista/2026/careers.json",
+  "count": 51,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 9,
+   "raciocinio-logico": 5,
+   "administracao-publica": 27
+  }
+ },
+ {
+  "exam": "semaamassistente",
+  "year": 2026,
+  "area": "careers",
+  "file": "semaamassistente/2026/careers.json",
+  "count": 40,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 13,
+   "raciocinio-logico": 3,
+   "administracao-publica": 10,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "semaamjuridico",
+  "year": 2026,
+  "area": "careers",
+  "file": "semaamjuridico/2026/careers.json",
+  "count": 46,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-civil": 12,
+   "processo-civil": 11,
+   "direito-do-trabalho": 11
+  }
+ },
+ {
+  "exam": "semaamtecnico",
+  "year": 2026,
+  "area": "careers",
+  "file": "semaamtecnico/2026/careers.json",
+  "count": 53,
+  "topics": {
+   "portugues-concursos": 10,
+   "direito-administrativo": 8,
+   "raciocinio-logico": 2,
+   "matematica-concursos": 2,
+   "administracao-publica": 31
+  }
+ },
+ {
   "exam": "sepladdf",
   "year": 2023,
   "area": "careers",
@@ -4976,6 +9847,142 @@
    "raciocinio-logico": 1,
    "contabilidade-geral": 8,
    "conhecimentos-bancarios": 2
+  }
+ },
+ {
+  "exam": "seplagalcontador",
+  "year": 2026,
+  "area": "careers",
+  "file": "seplagalcontador/2026/careers.json",
+  "count": 14,
+  "topics": {
+   "administracao-publica": 14
+  }
+ },
+ {
+  "exam": "seplagalespecialista",
+  "year": 2026,
+  "area": "careers",
+  "file": "seplagalespecialista/2026/careers.json",
+  "count": 108,
+  "topics": {
+   "portugues-concursos": 22,
+   "informatica-concursos": 10,
+   "direito-administrativo": 12,
+   "administracao-publica": 64
+  }
+ },
+ {
+  "exam": "seplagalplanejamento",
+  "year": 2026,
+  "area": "careers",
+  "file": "seplagalplanejamento/2026/careers.json",
+  "count": 53,
+  "topics": {
+   "administracao-publica": 53
+  }
+ },
+ {
+  "exam": "seplagceanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "seplagceanalista/2024/careers.json",
+  "count": 54,
+  "topics": {
+   "direitos-humanos": 3,
+   "direito-constitucional": 9,
+   "portugues-concursos": 7,
+   "estatistica-concursos": 2,
+   "administracao-publica": 18,
+   "informatica-concursos": 5,
+   "direito-administrativo": 10
+  }
+ },
+ {
+  "exam": "seplagcecontador",
+  "year": 2024,
+  "area": "careers",
+  "file": "seplagcecontador/2024/careers.json",
+  "count": 10,
+  "topics": {
+   "contabilidade-geral": 10
+  }
+ },
+ {
+  "exam": "seplagcegovernanca",
+  "year": 2024,
+  "area": "careers",
+  "file": "seplagcegovernanca/2024/careers.json",
+  "count": 31,
+  "topics": {
+   "administracao-publica": 24,
+   "direito-administrativo": 7
+  }
+ },
+ {
+  "exam": "seplagcepessoas",
+  "year": 2024,
+  "area": "careers",
+  "file": "seplagcepessoas/2024/careers.json",
+  "count": 43,
+  "topics": {
+   "direito-constitucional": 3,
+   "administracao-publica": 36,
+   "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "seplagceplanejamento",
+  "year": 2024,
+  "area": "careers",
+  "file": "seplagceplanejamento/2024/careers.json",
+  "count": 10,
+  "topics": {
+   "administracao-publica": 8,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "seplanrranalista",
+  "year": 2023,
+  "area": "careers",
+  "file": "seplanrranalista/2023/careers.json",
+  "count": 64,
+  "topics": {
+   "portugues-concursos": 13,
+   "raciocinio-logico": 2,
+   "direito-constitucional": 13,
+   "direito-administrativo": 8,
+   "direito-tributario": 14,
+   "administracao-publica": 14
+  }
+ },
+ {
+  "exam": "seplanrranalistati",
+  "year": 2023,
+  "area": "careers",
+  "file": "seplanrranalistati/2023/careers.json",
+  "count": 11,
+  "topics": {
+   "administracao-publica": 11
+  }
+ },
+ {
+  "exam": "serespeagente",
+  "year": 2017,
+  "area": "careers",
+  "file": "serespeagente/2017/careers.json",
+  "count": 49,
+  "topics": {
+   "portugues-concursos": 6,
+   "informatica-concursos": 2,
+   "raciocinio-logico": 2,
+   "direito-administrativo": 9,
+   "direito-constitucional": 8,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 5,
+   "processo-penal": 8,
+   "direitos-humanos": 2
   }
  },
  {
@@ -5008,6 +10015,61 @@
    "raciocinio-logico": 8,
    "direito-administrativo": 3,
    "legislacao-penal-especial": 1
+  }
+ },
+ {
+  "exam": "serproanalista",
+  "year": 2021,
+  "area": "careers",
+  "file": "serproanalista/2021/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 20,
+   "raciocinio-logico": 5,
+   "direito-administrativo": 6,
+   "estatistica-concursos": 8
+  }
+ },
+ {
+  "exam": "sesaualmedio",
+  "year": 2021,
+  "area": "careers",
+  "file": "sesaualmedio/2021/careers.json",
+  "count": 18,
+  "topics": {
+   "portugues-concursos": 18
+  }
+ },
+ {
+  "exam": "sesaualsuperior",
+  "year": 2021,
+  "area": "careers",
+  "file": "sesaualsuperior/2021/careers.json",
+  "count": 18,
+  "topics": {
+   "portugues-concursos": 18
+  }
+ },
+ {
+  "exam": "sludfadministrador",
+  "year": 2019,
+  "area": "careers",
+  "file": "sludfadministrador/2019/careers.json",
+  "count": 48,
+  "topics": {
+   "administracao-publica": 43,
+   "direito-administrativo": 5
+  }
+ },
+ {
+  "exam": "sludfcontador",
+  "year": 2019,
+  "area": "careers",
+  "file": "sludfcontador/2019/careers.json",
+  "count": 40,
+  "topics": {
+   "portugues-concursos": 5,
+   "contabilidade-geral": 35
   }
  },
  {
@@ -5049,6 +10111,62 @@
    "processo-penal": 8,
    "direito-previdenciario": 9,
    "direito-tributario": 8
+  }
+ },
+ {
+  "exam": "stjanalista",
+  "year": 2015,
+  "area": "careers",
+  "file": "stjanalista/2015/careers.json",
+  "count": 69,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-constitucional": 8,
+   "informatica-concursos": 5,
+   "direito-administrativo": 19,
+   "administracao-publica": 23
+  }
+ },
+ {
+  "exam": "stjcontadoria",
+  "year": 2015,
+  "area": "careers",
+  "file": "stjcontadoria/2015/careers.json",
+  "count": 22,
+  "topics": {
+   "contabilidade-geral": 20,
+   "direito-tributario": 2
+  }
+ },
+ {
+  "exam": "stjseguranca",
+  "year": 2015,
+  "area": "careers",
+  "file": "stjseguranca/2015/careers.json",
+  "count": 43,
+  "topics": {
+   "direito-administrativo": 6,
+   "direito-constitucional": 1,
+   "processo-penal": 2,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 3,
+   "administracao-publica": 3,
+   "direitos-humanos": 20
+  }
+ },
+ {
+  "exam": "stjtecnico",
+  "year": 2015,
+  "area": "careers",
+  "file": "stjtecnico/2015/careers.json",
+  "count": 69,
+  "topics": {
+   "portugues-concursos": 13,
+   "informatica-concursos": 6,
+   "direito-constitucional": 5,
+   "raciocinio-logico": 6,
+   "direito-administrativo": 16,
+   "administracao-publica": 23
   }
  },
  {
@@ -5125,6 +10243,75 @@
   }
  },
  {
+  "exam": "tbgauditoria",
+  "year": 2023,
+  "area": "careers",
+  "file": "tbgauditoria/2023/careers.json",
+  "count": 31,
+  "topics": {
+   "direito-administrativo": 9,
+   "contabilidade-geral": 18,
+   "direito-tributario": 4
+  }
+ },
+ {
+  "exam": "tbgcontabil",
+  "year": 2023,
+  "area": "careers",
+  "file": "tbgcontabil/2023/careers.json",
+  "count": 79,
+  "topics": {
+   "portugues-concursos": 19,
+   "contabilidade-geral": 46,
+   "direito-tributario": 13,
+   "matematica-financeira": 1
+  }
+ },
+ {
+  "exam": "tbggestao",
+  "year": 2023,
+  "area": "careers",
+  "file": "tbggestao/2023/careers.json",
+  "count": 45,
+  "topics": {
+   "administracao-publica": 25,
+   "matematica-financeira": 2,
+   "informatica-concursos": 3,
+   "contabilidade-geral": 10,
+   "matematica-concursos": 5
+  }
+ },
+ {
+  "exam": "tbgjuridico",
+  "year": 2023,
+  "area": "careers",
+  "file": "tbgjuridico/2023/careers.json",
+  "count": 79,
+  "topics": {
+   "portugues-concursos": 20,
+   "direito-constitucional": 9,
+   "direito-tributario": 7,
+   "direito-administrativo": 20,
+   "direito-civil": 10,
+   "processo-civil": 3,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 3,
+   "legislacao-penal-especial": 2
+  }
+ },
+ {
+  "exam": "tbgtecnico",
+  "year": 2023,
+  "area": "careers",
+  "file": "tbgtecnico/2023/careers.json",
+  "count": 23,
+  "topics": {
+   "portugues-concursos": 20,
+   "matematica-concursos": 1,
+   "raciocinio-logico": 2
+  }
+ },
+ {
   "exam": "tcdf",
   "year": 2021,
   "area": "careers",
@@ -5166,6 +10353,237 @@
   }
  },
  {
+  "exam": "tcdfauditor",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcdfauditor/2021/careers.json",
+  "count": 69,
+  "topics": {
+   "direito-constitucional": 3,
+   "direito-administrativo": 14,
+   "direito-civil": 7,
+   "processo-civil": 5,
+   "direito-penal": 8,
+   "direito-tributario": 8,
+   "direito-previdenciario": 4,
+   "administracao-publica": 11,
+   "contabilidade-geral": 9
+  }
+ },
+ {
+  "exam": "tcdfauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "tcdfauditor/2024/careers.json",
+  "count": 57,
+  "topics": {
+   "portugues-concursos": 7,
+   "legislacao-penal-especial": 4,
+   "estatistica-concursos": 2,
+   "raciocinio-logico": 4,
+   "administracao-publica": 10,
+   "direito-administrativo": 10,
+   "direito-constitucional": 10,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "tcdfauditorpsicologia",
+  "year": 2024,
+  "area": "careers",
+  "file": "tcdfauditorpsicologia/2024/careers.json",
+  "count": 4,
+  "topics": {
+   "direito-administrativo": 4
+  }
+ },
+ {
+  "exam": "tcdfauditorti",
+  "year": 2024,
+  "area": "careers",
+  "file": "tcdfauditorti/2024/careers.json",
+  "count": 4,
+  "topics": {
+   "direito-administrativo": 2,
+   "direito-constitucional": 2
+  }
+ },
+ {
+  "exam": "tcdfprocurador",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcdfprocurador/2021/careers.json",
+  "count": 112,
+  "topics": {
+   "direito-civil": 11,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 5,
+   "direito-previdenciario": 8,
+   "direito-do-trabalho": 9,
+   "direito-administrativo": 22,
+   "direito-tributario": 11,
+   "direito-constitucional": 26,
+   "processo-civil": 14
+  }
+ },
+ {
+  "exam": "tcdfprocurador2",
+  "year": 2024,
+  "area": "careers",
+  "file": "tcdfprocurador2/2024/careers.json",
+  "count": 118,
+  "topics": {
+   "direito-constitucional": 18,
+   "direito-administrativo": 12,
+   "direito-civil": 13,
+   "processo-civil": 14,
+   "direito-penal": 10,
+   "legislacao-penal-especial": 9,
+   "direito-do-trabalho": 14,
+   "direito-previdenciario": 14,
+   "direito-tributario": 14
+  }
+ },
+ {
+  "exam": "tceacanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacanalista/2024/careers.json",
+  "count": 82,
+  "topics": {
+   "portugues-concursos": 8,
+   "raciocinio-logico": 1,
+   "direito-constitucional": 19,
+   "direito-administrativo": 24,
+   "administracao-publica": 4,
+   "informatica-concursos": 6,
+   "direito-civil": 10,
+   "processo-civil": 10
+  }
+ },
+ {
+  "exam": "tceacanalistaadm",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacanalistaadm/2024/careers.json",
+  "count": 66,
+  "topics": {
+   "administracao-publica": 49,
+   "direito-administrativo": 17
+  }
+ },
+ {
+  "exam": "tceacanalistacontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacanalistacontabil/2024/careers.json",
+  "count": 23,
+  "topics": {
+   "contabilidade-geral": 23
+  }
+ },
+ {
+  "exam": "tceacanalistati",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacanalistati/2024/careers.json",
+  "count": 4,
+  "topics": {
+   "raciocinio-logico": 1,
+   "direito-constitucional": 1,
+   "direito-administrativo": 1,
+   "administracao-publica": 1
+  }
+ },
+ {
+  "exam": "tceacauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacauditor/2024/careers.json",
+  "count": 73,
+  "topics": {
+   "portugues-concursos": 7,
+   "raciocinio-logico": 4,
+   "direito-constitucional": 15,
+   "direito-administrativo": 21,
+   "administracao-publica": 5,
+   "informatica-concursos": 5,
+   "direito-civil": 8,
+   "processo-civil": 8
+  }
+ },
+ {
+  "exam": "tceacauditoradm",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacauditoradm/2024/careers.json",
+  "count": 35,
+  "topics": {
+   "administracao-publica": 25,
+   "direito-administrativo": 9,
+   "direito-constitucional": 1
+  }
+ },
+ {
+  "exam": "tceacauditorcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacauditorcontabil/2024/careers.json",
+  "count": 24,
+  "topics": {
+   "contabilidade-geral": 12,
+   "matematica-financeira": 10,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "tceacministerial",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacministerial/2024/careers.json",
+  "count": 14,
+  "topics": {
+   "direito-administrativo": 12,
+   "direito-constitucional": 2
+  }
+ },
+ {
+  "exam": "tceacministerialadm",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceacministerialadm/2024/careers.json",
+  "count": 10,
+  "topics": {
+   "direito-administrativo": 4,
+   "direito-constitucional": 6
+  }
+ },
+ {
+  "exam": "tceactecnico",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceactecnico/2024/careers.json",
+  "count": 82,
+  "topics": {
+   "portugues-concursos": 12,
+   "matematica-financeira": 6,
+   "informatica-concursos": 5,
+   "direito-administrativo": 15,
+   "administracao-publica": 44
+  }
+ },
+ {
+  "exam": "tceactecnicoti",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceactecnicoti/2024/careers.json",
+  "count": 3,
+  "topics": {
+   "portugues-concursos": 2,
+   "matematica-financeira": 1
+  }
+ },
+ {
   "exam": "tcemg",
   "year": 2026,
   "area": "careers",
@@ -5184,6 +10602,31 @@
   }
  },
  {
+  "exam": "tcemgadministracao",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcemgadministracao/2018/careers.json",
+  "count": 39,
+  "topics": {
+   "portugues-concursos": 3,
+   "direito-administrativo": 7,
+   "direito-constitucional": 10,
+   "contabilidade-geral": 2,
+   "administracao-publica": 17
+  }
+ },
+ {
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcemgcontabeis/2018/careers.json",
+  "count": 19,
+  "topics": {
+   "direito-tributario": 10,
+   "contabilidade-geral": 9
+  }
+ },
+ {
   "exam": "tcemgcontador",
   "year": 2026,
   "area": "careers",
@@ -5191,6 +10634,223 @@
   "count": 10,
   "topics": {
    "contabilidade-geral": 10
+  }
+ },
+ {
+  "exam": "tcemgdireito",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcemgdireito/2018/careers.json",
+  "count": 41,
+  "topics": {
+   "direito-civil": 5,
+   "processo-civil": 5,
+   "direito-penal": 4,
+   "direito-administrativo": 18,
+   "direito-previdenciario": 1,
+   "direito-constitucional": 8
+  }
+ },
+ {
+  "exam": "tcemsanalista",
+  "year": 2025,
+  "area": "careers",
+  "file": "tcemsanalista/2025/careers.json",
+  "count": 42,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 6,
+   "direito-constitucional": 5,
+   "direito-tributario": 6,
+   "direito-previdenciario": 6,
+   "direito-civil": 3,
+   "processo-civil": 4
+  }
+ },
+ {
+  "exam": "tcemsauditor",
+  "year": 2025,
+  "area": "careers",
+  "file": "tcemsauditor/2025/careers.json",
+  "count": 54,
+  "topics": {
+   "portugues-concursos": 24,
+   "direito-administrativo": 6,
+   "direito-constitucional": 13,
+   "direito-civil": 5,
+   "processo-civil": 5,
+   "legislacao-penal-especial": 1
+  }
+ },
+ {
+  "exam": "tcemsauditorcontabil",
+  "year": 2025,
+  "area": "careers",
+  "file": "tcemsauditorcontabil/2025/careers.json",
+  "count": 34,
+  "topics": {
+   "direito-administrativo": 8,
+   "direito-constitucional": 8,
+   "contabilidade-geral": 13,
+   "matematica-concursos": 2,
+   "matematica-financeira": 3
+  }
+ },
+ {
+  "exam": "tcemsprocurador",
+  "year": 2023,
+  "area": "careers",
+  "file": "tcemsprocurador/2023/careers.json",
+  "count": 59,
+  "topics": {
+   "direito-constitucional": 13,
+   "direito-tributario": 9,
+   "direito-administrativo": 9,
+   "direito-civil": 10,
+   "processo-civil": 9,
+   "direito-penal": 5,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "tcepaadministrativa",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaadministrativa/2016/careers.json",
+  "count": 33,
+  "topics": {
+   "portugues-concursos": 17,
+   "direito-administrativo": 9,
+   "direito-constitucional": 7
+  }
+ },
+ {
+  "exam": "tcepaauditor",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaauditor/2016/careers.json",
+  "count": 26,
+  "topics": {
+   "portugues-concursos": 8,
+   "direito-administrativo": 11,
+   "direito-constitucional": 7
+  }
+ },
+ {
+  "exam": "tcepaauxiliar",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaauxiliar/2016/careers.json",
+  "count": 68,
+  "topics": {
+   "portugues-concursos": 6,
+   "direito-administrativo": 22,
+   "informatica-concursos": 5,
+   "direito-constitucional": 19,
+   "direito-civil": 16
+  }
+ },
+ {
+  "exam": "tcepaauxiliarinformatica",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaauxiliarinformatica/2016/careers.json",
+  "count": 4,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-administrativo": 2
+  }
+ },
+ {
+  "exam": "tcepacontabilidade",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepacontabilidade/2016/careers.json",
+  "count": 18,
+  "topics": {
+   "contabilidade-geral": 18
+  }
+ },
+ {
+  "exam": "tcepadireito",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepadireito/2016/careers.json",
+  "count": 40,
+  "topics": {
+   "direito-administrativo": 4,
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-constitucional": 7,
+   "direito-penal": 3,
+   "legislacao-penal-especial": 3,
+   "direito-tributario": 6,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaestatistica/2016/careers.json",
+  "count": 44,
+  "topics": {
+   "estatistica-concursos": 44
+  }
+ },
+ {
+  "exam": "tcepafiscalizacaocontabil",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepafiscalizacaocontabil/2016/careers.json",
+  "count": 10,
+  "topics": {
+   "contabilidade-geral": 10
+  }
+ },
+ {
+  "exam": "tcepafiscalizacaodireito",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepafiscalizacaodireito/2016/careers.json",
+  "count": 40,
+  "topics": {
+   "direito-administrativo": 6,
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-constitucional": 6,
+   "legislacao-penal-especial": 2,
+   "direito-penal": 4,
+   "direito-tributario": 5,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "tcepafiscalizacaoestatistica",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepafiscalizacaoestatistica/2016/careers.json",
+  "count": 43,
+  "topics": {
+   "estatistica-concursos": 43
+  }
+ },
+ {
+  "exam": "tcepaprocuradoria",
+  "year": 2016,
+  "area": "careers",
+  "file": "tcepaprocuradoria/2016/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-administrativo": 6,
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-constitucional": 7,
+   "direito-penal": 2,
+   "legislacao-penal-especial": 3,
+   "direito-tributario": 6,
+   "direito-previdenciario": 5
   }
  },
  {
@@ -5212,6 +10872,189 @@
   }
  },
  {
+  "exam": "tcepbagente",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcepbagente/2018/careers.json",
+  "count": 24,
+  "topics": {
+   "portugues-concursos": 3,
+   "direito-constitucional": 7,
+   "direito-administrativo": 6,
+   "administracao-publica": 3,
+   "informatica-concursos": 5
+  }
+ },
+ {
+  "exam": "tcepbauditor",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcepbauditor/2018/careers.json",
+  "count": 60,
+  "topics": {
+   "portugues-concursos": 1,
+   "direito-administrativo": 16,
+   "direito-constitucional": 7,
+   "administracao-publica": 6,
+   "direito-tributario": 1,
+   "direito-previdenciario": 7,
+   "direito-penal": 8,
+   "contabilidade-geral": 5,
+   "matematica-financeira": 5,
+   "informatica-concursos": 3,
+   "estatistica-concursos": 1
+  }
+ },
+ {
+  "exam": "tcepeanalista",
+  "year": 2017,
+  "area": "careers",
+  "file": "tcepeanalista/2017/careers.json",
+  "count": 62,
+  "topics": {
+   "portugues-concursos": 6,
+   "direito-administrativo": 19,
+   "administracao-publica": 7,
+   "direito-constitucional": 12,
+   "direito-previdenciario": 7,
+   "contabilidade-geral": 3,
+   "estatistica-concursos": 2,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "tcepeauditor",
+  "year": 2017,
+  "area": "careers",
+  "file": "tcepeauditor/2017/careers.json",
+  "count": 76,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-administrativo": 17,
+   "administracao-publica": 11,
+   "direito-constitucional": 10,
+   "direito-previdenciario": 7,
+   "direito-penal": 4,
+   "contabilidade-geral": 7,
+   "matematica-financeira": 5,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "tcepegestao",
+  "year": 2017,
+  "area": "careers",
+  "file": "tcepegestao/2017/careers.json",
+  "count": 90,
+  "topics": {
+   "portugues-concursos": 7,
+   "direito-administrativo": 31,
+   "administracao-publica": 27,
+   "direito-constitucional": 25
+  }
+ },
+ {
+  "exam": "tcepejulgamento",
+  "year": 2017,
+  "area": "careers",
+  "file": "tcepejulgamento/2017/careers.json",
+  "count": 91,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-administrativo": 26,
+   "administracao-publica": 11,
+   "direito-constitucional": 25,
+   "processo-civil": 24,
+   "direito-penal": 1
+  }
+ },
+ {
+  "exam": "tceprauditor",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceprauditor/2024/careers.json",
+  "count": 26,
+  "topics": {
+   "portugues-concursos": 9,
+   "direito-constitucional": 4,
+   "direito-administrativo": 4,
+   "administracao-publica": 5,
+   "raciocinio-logico": 2,
+   "matematica-concursos": 2
+  }
+ },
+ {
+  "exam": "tceprauditor2",
+  "year": 2016,
+  "area": "careers",
+  "file": "tceprauditor2/2016/careers.json",
+  "count": 50,
+  "topics": {
+   "administracao-publica": 9,
+   "contabilidade-geral": 7,
+   "direito-administrativo": 8,
+   "direito-civil": 4,
+   "direito-constitucional": 7,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 1,
+   "direito-tributario": 5,
+   "direito-previdenciario": 4
+  }
+ },
+ {
+  "exam": "tceprauditoradm",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceprauditoradm/2024/careers.json",
+  "count": 47,
+  "topics": {
+   "administracao-publica": 40,
+   "contabilidade-geral": 1,
+   "estatistica-concursos": 6
+  }
+ },
+ {
+  "exam": "tceprauditorcontabil",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceprauditorcontabil/2024/careers.json",
+  "count": 23,
+  "topics": {
+   "contabilidade-geral": 8,
+   "matematica-financeira": 10,
+   "estatistica-concursos": 5
+  }
+ },
+ {
+  "exam": "tceprauditoreconomia",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceprauditoreconomia/2024/careers.json",
+  "count": 8,
+  "topics": {
+   "direito-previdenciario": 1,
+   "direito-tributario": 1,
+   "conhecimentos-bancarios": 4,
+   "matematica-financeira": 2
+  }
+ },
+ {
+  "exam": "tceprauditorjuridico",
+  "year": 2024,
+  "area": "careers",
+  "file": "tceprauditorjuridico/2024/careers.json",
+  "count": 40,
+  "topics": {
+   "direito-administrativo": 7,
+   "direito-constitucional": 7,
+   "direito-previdenciario": 5,
+   "direito-penal": 5,
+   "direito-civil": 6,
+   "processo-civil": 6,
+   "direito-tributario": 4
+  }
+ },
+ {
   "exam": "tcerj",
   "year": 2022,
   "area": "careers",
@@ -5221,6 +11064,90 @@
    "portugues-concursos": 20,
    "direito-administrativo": 32,
    "direito-constitucional": 21
+  }
+ },
+ {
+  "exam": "tcerjanalista",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcerjanalista/2022/careers.json",
+  "count": 70,
+  "topics": {
+   "portugues-concursos": 39,
+   "direito-administrativo": 14,
+   "direito-constitucional": 17
+  }
+ },
+ {
+  "exam": "tcerjcontabil",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcerjcontabil/2021/careers.json",
+  "count": 35,
+  "topics": {
+   "contabilidade-geral": 35
+  }
+ },
+ {
+  "exam": "tcerjcontrole",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcerjcontrole/2021/careers.json",
+  "count": 36,
+  "topics": {
+   "administracao-publica": 3,
+   "direito-administrativo": 18,
+   "legislacao-penal-especial": 1,
+   "informatica-concursos": 14
+  }
+ },
+ {
+  "exam": "tcerjdireito",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcerjdireito/2021/careers.json",
+  "count": 136,
+  "topics": {
+   "portugues-concursos": 8,
+   "administracao-publica": 14,
+   "direito-constitucional": 22,
+   "direito-administrativo": 23,
+   "informatica-concursos": 12,
+   "direito-civil": 11,
+   "processo-civil": 12,
+   "direito-tributario": 10,
+   "direito-penal": 12,
+   "direito-previdenciario": 12
+  }
+ },
+ {
+  "exam": "tcerjprocurador",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcerjprocurador/2022/careers.json",
+  "count": 116,
+  "topics": {
+   "direito-administrativo": 17,
+   "direito-constitucional": 18,
+   "direito-tributario": 21,
+   "direito-civil": 18,
+   "processo-civil": 13,
+   "direito-penal": 11,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 1,
+   "direito-previdenciario": 14
+  }
+ },
+ {
+  "exam": "tcerjti",
+  "year": 2021,
+  "area": "careers",
+  "file": "tcerjti/2021/careers.json",
+  "count": 27,
+  "topics": {
+   "informatica-concursos": 23,
+   "direito-administrativo": 1,
+   "estatistica-concursos": 3
   }
  },
  {
@@ -5236,6 +11163,25 @@
    "raciocinio-logico": 7,
    "administracao-publica": 24,
    "direito-constitucional": 10
+  }
+ },
+ {
+  "exam": "tcernassessor",
+  "year": 2015,
+  "area": "careers",
+  "file": "tcernassessor/2015/careers.json",
+  "count": 83,
+  "topics": {
+   "portugues-concursos": 8,
+   "direito-administrativo": 18,
+   "informatica-concursos": 8,
+   "raciocinio-logico": 10,
+   "direito-constitucional": 11,
+   "direito-civil": 10,
+   "direito-previdenciario": 4,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 1,
+   "direito-tributario": 7
   }
  },
  {
@@ -5272,6 +11218,80 @@
   }
  },
  {
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "area": "careers",
+  "file": "tcerninspetor/2015/careers.json",
+  "count": 33,
+  "topics": {
+   "matematica-financeira": 5,
+   "estatistica-concursos": 5,
+   "direito-constitucional": 5,
+   "direito-administrativo": 8,
+   "direito-penal": 5,
+   "direito-previdenciario": 5
+  }
+ },
+ {
+  "exam": "tceroauditoradministracao",
+  "year": 2019,
+  "area": "careers",
+  "file": "tceroauditoradministracao/2019/careers.json",
+  "count": 32,
+  "topics": {
+   "administracao-publica": 30,
+   "contabilidade-geral": 1,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "tceroauditorcontabil",
+  "year": 2019,
+  "area": "careers",
+  "file": "tceroauditorcontabil/2019/careers.json",
+  "count": 16,
+  "topics": {
+   "direito-administrativo": 3,
+   "direito-constitucional": 3,
+   "contabilidade-geral": 10
+  }
+ },
+ {
+  "exam": "tceroauditordireito",
+  "year": 2019,
+  "area": "careers",
+  "file": "tceroauditordireito/2019/careers.json",
+  "count": 38,
+  "topics": {
+   "portugues-concursos": 2,
+   "direito-constitucional": 5,
+   "direito-administrativo": 8,
+   "direito-civil": 4,
+   "processo-civil": 5,
+   "direito-tributario": 4,
+   "legislacao-penal-especial": 1,
+   "direito-penal": 3,
+   "administracao-publica": 3,
+   "informatica-concursos": 3
+  }
+ },
+ {
+  "exam": "tceroprocurador",
+  "year": 2019,
+  "area": "careers",
+  "file": "tceroprocurador/2019/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-administrativo": 14,
+   "direito-constitucional": 14,
+   "direito-civil": 5,
+   "processo-civil": 10,
+   "direito-penal": 5,
+   "direito-previdenciario": 6,
+   "direito-tributario": 6
+  }
+ },
+ {
   "exam": "tcers",
   "year": 2025,
   "area": "careers",
@@ -5285,6 +11305,105 @@
    "direito-constitucional": 5,
    "direito-administrativo": 21,
    "administracao-publica": 20
+  }
+ },
+ {
+  "exam": "tcescadministracao",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcescadministracao/2022/careers.json",
+  "count": 38,
+  "topics": {
+   "administracao-publica": 29,
+   "direito-administrativo": 9
+  }
+ },
+ {
+  "exam": "tcescauditor",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcescauditor/2022/careers.json",
+  "count": 16,
+  "topics": {
+   "portugues-concursos": 7,
+   "direito-administrativo": 6,
+   "direito-constitucional": 3
+  }
+ },
+ {
+  "exam": "tcesccontabil",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcesccontabil/2022/careers.json",
+  "count": 40,
+  "topics": {
+   "contabilidade-geral": 26,
+   "direito-administrativo": 14
+  }
+ },
+ {
+  "exam": "tcescdireito",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcescdireito/2022/careers.json",
+  "count": 62,
+  "topics": {
+   "portugues-concursos": 1,
+   "direito-administrativo": 12,
+   "direito-constitucional": 8,
+   "direito-civil": 9,
+   "processo-civil": 7,
+   "direito-tributario": 8,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 8
+  }
+ },
+ {
+  "exam": "tcesceconomia",
+  "year": 2022,
+  "area": "careers",
+  "file": "tcesceconomia/2022/careers.json",
+  "count": 13,
+  "topics": {
+   "matematica-financeira": 10,
+   "estatistica-concursos": 3
+  }
+ },
+ {
+  "exam": "tcmbaauditor",
+  "year": 2018,
+  "area": "careers",
+  "file": "tcmbaauditor/2018/careers.json",
+  "count": 51,
+  "topics": {
+   "portugues-concursos": 1,
+   "informatica-concursos": 8,
+   "direito-administrativo": 14,
+   "direito-constitucional": 7,
+   "processo-civil": 6,
+   "direito-previdenciario": 6,
+   "contabilidade-geral": 9
+  }
+ },
+ {
+  "exam": "tcrnauditor",
+  "year": 2015,
+  "area": "careers",
+  "file": "tcrnauditor/2015/careers.json",
+  "count": 90,
+  "topics": {
+   "portugues-concursos": 4,
+   "direito-constitucional": 11,
+   "direito-tributario": 9,
+   "direito-previdenciario": 8,
+   "direito-administrativo": 14,
+   "direito-civil": 8,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 4,
+   "matematica-financeira": 2,
+   "administracao-publica": 10,
+   "contabilidade-geral": 15
   }
  },
  {
@@ -5324,6 +11443,21 @@
   }
  },
  {
+  "exam": "tcuprocurador",
+  "year": 2015,
+  "area": "careers",
+  "file": "tcuprocurador/2015/careers.json",
+  "count": 49,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-administrativo": 12,
+   "direito-civil": 6,
+   "direito-tributario": 7,
+   "direito-previdenciario": 6,
+   "direito-penal": 6
+  }
+ },
+ {
   "exam": "tcutecnico",
   "year": 2015,
   "area": "careers",
@@ -5335,6 +11469,223 @@
    "direito-administrativo": 16,
    "informatica-concursos": 10,
    "administracao-publica": 12
+  }
+ },
+ {
+  "exam": "telebrasadministrativo",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrasadministrativo/2026/careers.json",
+  "count": 39,
+  "topics": {
+   "direito-constitucional": 12,
+   "direito-administrativo": 25,
+   "administracao-publica": 2
+  }
+ },
+ {
+  "exam": "telebrasadministrativo2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasadministrativo2/2022/careers.json",
+  "count": 34,
+  "topics": {
+   "administracao-publica": 23,
+   "direito-administrativo": 11
+  }
+ },
+ {
+  "exam": "telebrasadvogado",
+  "year": 2015,
+  "area": "careers",
+  "file": "telebrasadvogado/2015/careers.json",
+  "count": 48,
+  "topics": {
+   "portugues-concursos": 18,
+   "direito-constitucional": 8,
+   "direito-tributario": 1,
+   "direito-administrativo": 11,
+   "direito-civil": 10
+  }
+ },
+ {
+  "exam": "telebrasadvogado",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrasadvogado/2026/careers.json",
+  "count": 85,
+  "topics": {
+   "portugues-concursos": 15,
+   "raciocinio-logico": 5,
+   "direito-administrativo": 18,
+   "direito-constitucional": 10,
+   "direito-civil": 8,
+   "processo-civil": 8,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 8,
+   "direito-tributario": 6
+  }
+ },
+ {
+  "exam": "telebrasadvogado2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasadvogado2/2022/careers.json",
+  "count": 56,
+  "topics": {
+   "portugues-concursos": 5,
+   "direito-administrativo": 11,
+   "direito-constitucional": 7,
+   "direito-tributario": 8,
+   "direito-civil": 4,
+   "processo-civil": 7,
+   "direito-do-trabalho": 7,
+   "processo-do-trabalho": 7
+  }
+ },
+ {
+  "exam": "telebrasanalista",
+  "year": 2015,
+  "area": "careers",
+  "file": "telebrasanalista/2015/careers.json",
+  "count": 19,
+  "topics": {
+   "direito-administrativo": 13,
+   "informatica-concursos": 6
+  }
+ },
+ {
+  "exam": "telebrasanalista2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasanalista2/2022/careers.json",
+  "count": 25,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-administrativo": 10
+  }
+ },
+ {
+  "exam": "telebrasassistente2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasassistente2/2022/careers.json",
+  "count": 65,
+  "topics": {
+   "portugues-concursos": 18,
+   "direito-administrativo": 13,
+   "informatica-concursos": 10,
+   "matematica-concursos": 13,
+   "direito-constitucional": 11
+  }
+ },
+ {
+  "exam": "telebrasauditor2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasauditor2/2022/careers.json",
+  "count": 17,
+  "topics": {
+   "contabilidade-geral": 17
+  }
+ },
+ {
+  "exam": "telebrascomercial",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrascomercial/2026/careers.json",
+  "count": 27,
+  "topics": {
+   "vendas-negociacao": 27
+  }
+ },
+ {
+  "exam": "telebrascomercial2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrascomercial2/2022/careers.json",
+  "count": 46,
+  "topics": {
+   "vendas-negociacao": 34,
+   "informatica-concursos": 12
+  }
+ },
+ {
+  "exam": "telebrascontador",
+  "year": 2015,
+  "area": "careers",
+  "file": "telebrascontador/2015/careers.json",
+  "count": 46,
+  "topics": {
+   "contabilidade-geral": 46
+  }
+ },
+ {
+  "exam": "telebrascontador",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrascontador/2026/careers.json",
+  "count": 47,
+  "topics": {
+   "contabilidade-geral": 25,
+   "direito-tributario": 21,
+   "direito-administrativo": 1
+  }
+ },
+ {
+  "exam": "telebrascontador2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrascontador2/2022/careers.json",
+  "count": 27,
+  "topics": {
+   "contabilidade-geral": 15,
+   "direito-tributario": 12
+  }
+ },
+ {
+  "exam": "telebrasestatistico",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrasestatistico/2026/careers.json",
+  "count": 47,
+  "topics": {
+   "estatistica-concursos": 47
+  }
+ },
+ {
+  "exam": "telebrasfinancas",
+  "year": 2026,
+  "area": "careers",
+  "file": "telebrasfinancas/2026/careers.json",
+  "count": 23,
+  "topics": {
+   "contabilidade-geral": 23
+  }
+ },
+ {
+  "exam": "telebrasfinancas2",
+  "year": 2022,
+  "area": "careers",
+  "file": "telebrasfinancas2/2022/careers.json",
+  "count": 21,
+  "topics": {
+   "matematica-financeira": 5,
+   "contabilidade-geral": 16
+  }
+ },
+ {
+  "exam": "telebrastecnico",
+  "year": 2015,
+  "area": "careers",
+  "file": "telebrastecnico/2015/careers.json",
+  "count": 38,
+  "topics": {
+   "portugues-concursos": 13,
+   "raciocinio-logico": 5,
+   "matematica-concursos": 3,
+   "informatica-concursos": 10,
+   "direito-administrativo": 7
   }
  },
  {
@@ -5355,6 +11706,23 @@
   }
  },
  {
+  "exam": "tjbajuiz",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjbajuiz/2019/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-civil": 6,
+   "processo-civil": 6,
+   "legislacao-penal-especial": 5,
+   "direito-penal": 6,
+   "processo-penal": 12,
+   "direito-constitucional": 9,
+   "direito-tributario": 5,
+   "direito-administrativo": 11
+  }
+ },
+ {
   "exam": "tjce",
   "year": 2023,
   "area": "careers",
@@ -5368,6 +11736,23 @@
    "direito-administrativo": 6,
    "processo-civil": 10,
    "processo-penal": 10
+  }
+ },
+ {
+  "exam": "tjcejuiz",
+  "year": 2018,
+  "area": "careers",
+  "file": "tjcejuiz/2018/careers.json",
+  "count": 59,
+  "topics": {
+   "direito-civil": 9,
+   "processo-civil": 7,
+   "direito-administrativo": 10,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 1,
+   "processo-penal": 11,
+   "direito-constitucional": 11,
+   "direito-tributario": 4
   }
  },
  {
@@ -5406,6 +11791,77 @@
   }
  },
  {
+  "exam": "tjdftcartorios",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjdftcartorios/2019/careers.json",
+  "count": 43,
+  "topics": {
+   "direito-constitucional": 4,
+   "direito-administrativo": 6,
+   "direito-tributario": 3,
+   "direito-previdenciario": 1,
+   "direito-civil": 9,
+   "processo-civil": 5,
+   "direito-penal": 6,
+   "processo-penal": 6,
+   "legislacao-penal-especial": 2,
+   "direito-do-trabalho": 1
+  }
+ },
+ {
+  "exam": "tjdftcartoriosremocao",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjdftcartoriosremocao/2019/careers.json",
+  "count": 45,
+  "topics": {
+   "direito-constitucional": 5,
+   "direito-administrativo": 6,
+   "direito-tributario": 5,
+   "direito-civil": 5,
+   "processo-civil": 9,
+   "direito-penal": 7,
+   "processo-penal": 7,
+   "legislacao-penal-especial": 1
+  }
+ },
+ {
+  "exam": "tjdftjuiz",
+  "year": 2023,
+  "area": "careers",
+  "file": "tjdftjuiz/2023/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-civil": 7,
+   "processo-civil": 13,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 4,
+   "processo-penal": 7,
+   "direito-constitucional": 9,
+   "direito-administrativo": 8,
+   "direito-tributario": 6
+  }
+ },
+ {
+  "exam": "tjdftjuiz2",
+  "year": 2016,
+  "area": "careers",
+  "file": "tjdftjuiz2/2016/careers.json",
+  "count": 59,
+  "topics": {
+   "direito-civil": 11,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 5,
+   "direitos-humanos": 1,
+   "processo-penal": 8,
+   "direito-constitucional": 11,
+   "conhecimentos-bancarios": 1,
+   "direito-tributario": 3,
+   "direito-administrativo": 11
+  }
+ },
+ {
   "exam": "tjdfttecnico",
   "year": 2015,
   "area": "careers",
@@ -5438,6 +11894,24 @@
    "processo-civil": 15,
    "direito-penal": 10,
    "processo-penal": 9
+  }
+ },
+ {
+  "exam": "tjmajuiz",
+  "year": 2022,
+  "area": "careers",
+  "file": "tjmajuiz/2022/careers.json",
+  "count": 46,
+  "topics": {
+   "direito-civil": 6,
+   "processo-civil": 7,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 7,
+   "direito-constitucional": 6,
+   "direito-tributario": 5,
+   "direito-administrativo": 6,
+   "direitos-humanos": 1
   }
  },
  {
@@ -5478,6 +11952,24 @@
   }
  },
  {
+  "exam": "tjpajuiz",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjpajuiz/2019/careers.json",
+  "count": 62,
+  "topics": {
+   "direito-civil": 9,
+   "processo-civil": 10,
+   "direito-penal": 5,
+   "legislacao-penal-especial": 7,
+   "processo-penal": 9,
+   "direito-constitucional": 7,
+   "direitos-humanos": 1,
+   "direito-tributario": 5,
+   "direito-administrativo": 9
+  }
+ },
+ {
   "exam": "tjpaoficial",
   "year": 2025,
   "area": "careers",
@@ -5491,6 +11983,58 @@
    "direito-penal": 12,
    "processo-penal": 9,
    "legislacao-penal-especial": 1
+  }
+ },
+ {
+  "exam": "tjpbjuiz",
+  "year": 2015,
+  "area": "careers",
+  "file": "tjpbjuiz/2015/careers.json",
+  "count": 57,
+  "topics": {
+   "direito-civil": 10,
+   "direito-penal": 14,
+   "legislacao-penal-especial": 3,
+   "processo-penal": 12,
+   "direito-constitucional": 6,
+   "direito-tributario": 4,
+   "direito-administrativo": 8
+  }
+ },
+ {
+  "exam": "tjpecartorios",
+  "year": 2024,
+  "area": "careers",
+  "file": "tjpecartorios/2024/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-constitucional": 10,
+   "direito-administrativo": 8,
+   "direito-tributario": 6,
+   "direito-previdenciario": 1,
+   "direito-civil": 20,
+   "processo-civil": 4,
+   "legislacao-penal-especial": 1,
+   "direito-penal": 3,
+   "processo-penal": 5
+  }
+ },
+ {
+  "exam": "tjpecartoriosremocao",
+  "year": 2024,
+  "area": "careers",
+  "file": "tjpecartoriosremocao/2024/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-constitucional": 9,
+   "direito-administrativo": 9,
+   "direito-tributario": 6,
+   "direito-previdenciario": 1,
+   "direito-civil": 20,
+   "processo-civil": 5,
+   "legislacao-penal-especial": 2,
+   "direito-penal": 3,
+   "processo-penal": 5
   }
  },
  {
@@ -5509,6 +12053,42 @@
    "processo-civil": 3,
    "processo-penal": 1,
    "informatica-concursos": 5
+  }
+ },
+ {
+  "exam": "tjprjuiz",
+  "year": 2017,
+  "area": "careers",
+  "file": "tjprjuiz/2017/careers.json",
+  "count": 66,
+  "topics": {
+   "direito-civil": 10,
+   "processo-civil": 12,
+   "direitos-humanos": 1,
+   "legislacao-penal-especial": 5,
+   "direito-penal": 2,
+   "processo-penal": 11,
+   "direito-constitucional": 9,
+   "direito-tributario": 6,
+   "direito-administrativo": 10
+  }
+ },
+ {
+  "exam": "tjprjuiz",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjprjuiz/2019/careers.json",
+  "count": 65,
+  "topics": {
+   "direito-civil": 10,
+   "processo-civil": 12,
+   "direito-penal": 10,
+   "processo-penal": 9,
+   "legislacao-penal-especial": 1,
+   "direito-constitucional": 6,
+   "direitos-humanos": 1,
+   "direito-tributario": 7,
+   "direito-administrativo": 9
   }
  },
  {
@@ -5545,6 +12125,57 @@
   }
  },
  {
+  "exam": "tjsccartorios",
+  "year": 2023,
+  "area": "careers",
+  "file": "tjsccartorios/2023/careers.json",
+  "count": 54,
+  "topics": {
+   "direito-constitucional": 8,
+   "direito-administrativo": 8,
+   "direito-tributario": 5,
+   "direito-civil": 4,
+   "processo-civil": 10,
+   "legislacao-penal-especial": 6,
+   "direito-penal": 7,
+   "processo-penal": 6
+  }
+ },
+ {
+  "exam": "tjsccartoriosremocao",
+  "year": 2023,
+  "area": "careers",
+  "file": "tjsccartoriosremocao/2023/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-constitucional": 10,
+   "direito-administrativo": 10,
+   "direito-tributario": 7,
+   "direito-civil": 3,
+   "processo-civil": 9,
+   "direito-penal": 8,
+   "legislacao-penal-especial": 2,
+   "processo-penal": 9
+  }
+ },
+ {
+  "exam": "tjscjuiz",
+  "year": 2019,
+  "area": "careers",
+  "file": "tjscjuiz/2019/careers.json",
+  "count": 58,
+  "topics": {
+   "direito-civil": 7,
+   "processo-civil": 7,
+   "legislacao-penal-especial": 4,
+   "direito-penal": 10,
+   "processo-penal": 9,
+   "direito-constitucional": 8,
+   "direito-tributario": 4,
+   "direito-administrativo": 9
+  }
+ },
+ {
   "exam": "treba",
   "year": 2017,
   "area": "careers",
@@ -5561,6 +12192,63 @@
    "processo-civil": 6,
    "direito-penal": 4,
    "processo-penal": 5
+  }
+ },
+ {
+  "exam": "trepeadministrativo",
+  "year": 2017,
+  "area": "careers",
+  "file": "trepeadministrativo/2017/careers.json",
+  "count": 21,
+  "topics": {
+   "direito-administrativo": 8,
+   "direito-constitucional": 5,
+   "direito-previdenciario": 1,
+   "administracao-publica": 7
+  }
+ },
+ {
+  "exam": "trepeanalista",
+  "year": 2017,
+  "area": "careers",
+  "file": "trepeanalista/2017/careers.json",
+  "count": 38,
+  "topics": {
+   "portugues-concursos": 1,
+   "direito-administrativo": 9,
+   "informatica-concursos": 1,
+   "direito-constitucional": 3,
+   "direito-civil": 5,
+   "processo-civil": 5,
+   "direito-penal": 6,
+   "processo-penal": 3,
+   "administracao-publica": 5
+  }
+ },
+ {
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "area": "careers",
+  "file": "trepecontabilidade/2017/careers.json",
+  "count": 20,
+  "topics": {
+   "contabilidade-geral": 8,
+   "direito-tributario": 9,
+   "direito-previdenciario": 3
+  }
+ },
+ {
+  "exam": "trepetecnico",
+  "year": 2017,
+  "area": "careers",
+  "file": "trepetecnico/2017/careers.json",
+  "count": 33,
+  "topics": {
+   "portugues-concursos": 1,
+   "direito-administrativo": 20,
+   "informatica-concursos": 2,
+   "direito-constitucional": 9,
+   "administracao-publica": 1
   }
  },
  {
@@ -5596,6 +12284,136 @@
    "processo-civil": 11,
    "direito-penal": 10,
    "processo-penal": 11
+  }
+ },
+ {
+  "exam": "trf5juiz",
+  "year": 2017,
+  "area": "careers",
+  "file": "trf5juiz/2017/careers.json",
+  "count": 60,
+  "topics": {
+   "direito-constitucional": 10,
+   "direito-tributario": 3,
+   "processo-civil": 9,
+   "direito-previdenciario": 5,
+   "direito-penal": 7,
+   "legislacao-penal-especial": 4,
+   "processo-penal": 5,
+   "direito-civil": 8,
+   "direito-administrativo": 8,
+   "direitos-humanos": 1
+  }
+ },
+ {
+  "exam": "trf6analista",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6analista/2025/careers.json",
+  "count": 81,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-administrativo": 17,
+   "raciocinio-logico": 8,
+   "direitos-humanos": 8,
+   "direito-constitucional": 12,
+   "administracao-publica": 22
+  }
+ },
+ {
+  "exam": "trf6contador",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6contador/2025/careers.json",
+  "count": 22,
+  "topics": {
+   "contabilidade-geral": 10,
+   "direito-tributario": 5,
+   "direito-administrativo": 7
+  }
+ },
+ {
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6estatistico/2025/careers.json",
+  "count": 26,
+  "topics": {
+   "estatistica-concursos": 26
+  }
+ },
+ {
+  "exam": "trf6judiciaria",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6judiciaria/2025/careers.json",
+  "count": 99,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-administrativo": 15,
+   "raciocinio-logico": 8,
+   "direitos-humanos": 10,
+   "direito-constitucional": 8,
+   "direito-civil": 8,
+   "processo-civil": 6,
+   "direito-penal": 6,
+   "legislacao-penal-especial": 5,
+   "processo-penal": 5,
+   "direito-tributario": 7,
+   "direito-previdenciario": 7
+  }
+ },
+ {
+  "exam": "trf6medico",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6medico/2025/careers.json",
+  "count": 37,
+  "topics": {
+   "portugues-concursos": 12,
+   "direito-administrativo": 10,
+   "raciocinio-logico": 8,
+   "direitos-humanos": 7
+  }
+ },
+ {
+  "exam": "trf6policiajudicial",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6policiajudicial/2025/careers.json",
+  "count": 34,
+  "topics": {
+   "direitos-humanos": 16,
+   "direito-penal": 10,
+   "processo-penal": 6,
+   "legislacao-penal-especial": 2
+  }
+ },
+ {
+  "exam": "trf6tecnico",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6tecnico/2025/careers.json",
+  "count": 87,
+  "topics": {
+   "portugues-concursos": 13,
+   "direito-administrativo": 20,
+   "raciocinio-logico": 8,
+   "direitos-humanos": 8,
+   "direito-constitucional": 11,
+   "administracao-publica": 27
+  }
+ },
+ {
+  "exam": "trf6tecnicocontabil",
+  "year": 2025,
+  "area": "careers",
+  "file": "trf6tecnicocontabil/2025/careers.json",
+  "count": 37,
+  "topics": {
+   "administracao-publica": 17,
+   "direito-administrativo": 3,
+   "contabilidade-geral": 17
   }
  },
  {
@@ -5726,6 +12544,34 @@
    "direito-do-trabalho": 3,
    "processo-do-trabalho": 6,
    "administracao-publica": 2
+  }
+ },
+ {
+  "exam": "tstanalista",
+  "year": 2024,
+  "area": "careers",
+  "file": "tstanalista/2024/careers.json",
+  "count": 19,
+  "topics": {
+   "portugues-concursos": 12,
+   "matematica-concursos": 1,
+   "raciocinio-logico": 1,
+   "direitos-humanos": 3,
+   "direito-constitucional": 1,
+   "processo-do-trabalho": 1
+  }
+ },
+ {
+  "exam": "tsttecnico",
+  "year": 2024,
+  "area": "careers",
+  "file": "tsttecnico/2024/careers.json",
+  "count": 21,
+  "topics": {
+   "portugues-concursos": 12,
+   "matematica-concursos": 3,
+   "raciocinio-logico": 2,
+   "direitos-humanos": 4
   }
  }
 ]

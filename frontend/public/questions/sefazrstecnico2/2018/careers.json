@@ -1,0 +1,1540 @@
+[
+ {
+  "id": "sefazrstecnico2-2018-2",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação a valor justo e suas características de mensuração ou de reconhecimento, assinale a opção correta.",
+  "options": [
+   "O reconhecimento inicial pelo preço comercializado e a manutenção desse valor nos registos dos anos subsequentes à transação dispensam a aplicação anual de técnicas de avaliação.",
+   "As condições do mercado são secundárias na mensuração do valor justo: o risco de um ativo ser descontinuado depende diretamente das atividades operacionais do próprio negócio.",
+   "A busca exaustiva por todos os possíveis mercados a fim de se identificar o mercado principal para se mensurar determinado ativo é desnecessária, mas se devem observar todas as informações que estiverem disponíveis.",
+   "A capacidade de geração de benefício econômico futuro não deve ser considerada para fins de mensuração do valor justo de ativos não financeiros.",
+   "As técnicas de avaliação devem ser utilizadas de maneira consistente, observando-se a percepção do mercado sobre possível preço de compra e venda, excluindo-se premissas de risco."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-4",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Chuvas intensas na região oeste do Rio Grande do Sul causaram perdas em uma propriedade rural que cultiva e armazena grãos de soja. No ano, entre os gastos adicionais da propriedade inclui-se o gasto com a contratação de serviço de consultoria administrativa para definir ações de mitigação de risco do negócio. Nas demonstrações contábeis da propriedade, o referido gasto deverá ser registrado na conta de",
+  "options": [
+   "perdas e danos.",
+   "produtos em elaboração.",
+   "direitos a receber.",
+   "despesa antecipada.",
+   "despesa do exercício."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-5",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em consonância com a estrutura conceitual para elaboração e divulgação de relatório contábil-financeiro, prevista pelo Comitê de Pronunciamentos Contábeis, assinale a opção correta, com relação a ativos.",
+  "options": [
+   "Mesmo que incertos, os ativos devem ser reconhecidos; entretanto, não se deve, nesse caso, observar sua relação de benefício econômico futuro.",
+   "O grau de incerteza do ativo e o seu fluxo de benefícios econômicos futuros devem ser avaliados de maneira conjunta.",
+   "Os ativos não deverão ser reconhecidos em casos de incertezas, independentemente do seu benefício econômico futuro.",
+   "Na ausência de informações sobre seu benefício econômico futuro, os ativos devem ser avaliados com medidas subjetivas.",
+   "Os ativos poderão ser reconhecidos mesmo que não haja informação sobre o seu benefício econômico futuro."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-7",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-I"
+   },
+   {
+    "text": "Para investimentos em títulos negociados no mercado, uma corretora oferece as opções I e II, ambas de fluxos contínuos e positivos, com as seguintes características:"
+   },
+   {
+    "text": "opção I: livre de risco, com fluxo positivo de cinco anos e taxa anual de juros de 8%;"
+   },
+   {
+    "text": "opção II: com certo grau de risco, com remuneração à taxa de juros de 8,8% ao ano."
+   },
+   {
+    "text": "A tabela a seguir mostra dois investimentos em títulos negociados no mercado, o primeiro seguindo a opção I e o segundo, a opção II."
+   },
+   {
+    "text": "opção I opção II"
+   },
+   {
+    "text": "valor investido valor investido"
+   },
+   {
+    "text": "1.º ano R$ 10.000 R$ 20.000"
+   },
+   {
+    "text": "2.º ano R$ 10.000 R$ 5.000"
+   },
+   {
+    "text": "3.º ano R$ 10.000 R$ 5.000"
+   },
+   {
+    "text": "4.º ano R$ 10.000 R$ 5.000"
+   },
+   {
+    "text": "5.º ano R$ 10.000 R$ 15.000"
+   },
+   {
+    "text": "total R$ 50.000 R$ 50.000"
+   }
+  ],
+  "statement": "Conforme o texto 2A1-I, no investimento que segue a opção II, há uma variação no fluxo de caixa durante os cinco anos. Considerando que 0,9191, 2,3348 e 0,6560 sejam, respectivamente, valores aproximados para 1,088⁻¹, para [1,088⁻² + 1,088⁻³ + 1,088⁻⁴] e para 1,088⁻⁵, comparando as opções I e II e admitindo que as informações sejam as expectativas mais precisas sobre os fluxos de caixa futuro, assinale a opção correta, adotando evidenciação em R$ 1.000.",
+  "options": [
+   "O valor presente para registro segundo a opção I é menor que na opção II.",
+   "O valor presente a ser evidenciado será equivalente em ambas as opções.",
+   "O valor presente a ser evidenciado segundo a opção II será menor que na opção I.",
+   "Se houver inflação de 0,5% no período, o valor presente segundo a opção II será menor que no caso de não existir inflação.",
+   "Se a taxa de juros segundo a opção II aumentar, o valor presente nessa opção também aumentará."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-8",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um ativo torna-se desvalorizado quando o valor contábil excede o valor recuperável. Nesse caso, o Pronunciamento Técnico n.º 01 (CPC-01) estabelece que o ágio pago por expectativa de rentabilidade futura (goodwill) em combinação de negócios deve ser testado a cada",
+  "options": [
+   "semestre.",
+   "ano.",
+   "dois anos.",
+   "três anos.",
+   "cinco anos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-9",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sabe-se que o valor recuperável de uma unidade geradora de caixa é o maior valor entre valor justo líquido de despesas de venda e valor em uso. Nesse sentido, assinale a opção que apresenta uma possível unidade geradora de caixa, no caso de se determinar o montante recuperável.",
+  "options": [
+   "veículo",
+   "empréstimo",
+   "financiamento",
+   "capital social",
+   "receita de vendas"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-11",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a legislação vigente, adiantamentos em dinheiro de uma empresa a seus fornecedores nacionais de mercadorias devem ser contabilizados",
+  "options": [
+   "no grupo de estoques, no ativo.",
+   "nas contas a receber, no ativo.",
+   "na conta de fornecedores, no passivo.",
+   "em resultados de exercícios futuros, no passivo.",
+   "como despesa, no resultado do exercício."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-12",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em muitos casos, a colocação de debêntures no mercado demanda a contratação de instituições financeiras para coordenar o processo, o que gera os chamados gastos com colocação de debêntures. Esses gastos",
+  "options": [
+   "são reconhecidos como despesas do período em que tiver sido feita a emissão dos títulos.",
+   "são registrados como despesas antecipadas, apropriadas ao resultado proporcionalmente ao prazo de vencimento das debêntures.",
+   "integram os encargos financeiros e devem ser amortizados durante o prazo de vigência das debêntures.",
+   "são reconhecidos como ativos financeiros e serão baixados à medida que as debêntures forem quitadas.",
+   "integram o ativo intangível e são amortizados quando do pagamento das debêntures."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-13",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Um técnico tributário, ao analisar ações judiciais nas quais a empresa XYZ S.A. figura como ré, identificou um processo decorrente de uma autuação fiscal no valor total de R$ 1.000.000 e cujo julgamento final estava próximo. Considerando que a perda do processo pela XYZ S.A. era provável, os advogados da empresa e peritos independentes estimaram quatro cenários de probabilidades de desembolsos futuros, como mostra o quadro seguinte."
+   },
+   {
+    "text": "cenário desembolso probabilidade"
+   },
+   {
+    "text": "R$ 1.000.000 5%"
+   },
+   {
+    "text": "R$ 800.000 70%"
+   },
+   {
+    "text": "R$ 500.000 10%"
+   },
+   {
+    "text": "R$ 300.000 15%"
+   }
+  ],
+  "statement": "Nesse caso, a empresa XYZ S.A. deverá reconhecer uma provisão de",
+  "options": [
+   "R$ 300.000.",
+   "R$ 500.000.",
+   "R$ 705.000.",
+   "R$ 800.000.",
+   "R$ 1.000.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-14",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação ao tratamento contábil, um passivo contingente com “probabilidade possível” de saída de recursos deve",
+  "options": [
+   "ser reconhecido no passivo, na conta de provisões.",
+   "ser divulgado em notas explicativas.",
+   "ser reconhecido no patrimônio líquido, na conta de reservas.",
+   "ser reconhecido no passivo, na conta de ajustes de avaliação patrimonial.",
+   "não ser reconhecido no balanço patrimonial nem divulgado em notas explicativas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-15",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A contrapartida da saída financeira de uma operação de aquisição de ações da própria empresa (ações em tesouraria) deve ser reconhecida em uma conta de natureza",
+  "options": [
+   "devedora, no patrimônio líquido.",
+   "credora, no patrimônio líquido.",
+   "credora, no passivo circulante.",
+   "credora, no ativo não circulante.",
+   "devedora, no ativo não circulante."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-16",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a legislação vigente, em uma combinação de negócios sem a presença de transações forçadas, o adquirente deve mensurar os ativos identificáveis adquiridos e os passivos assumidos",
+  "options": [
+   "pelos custos históricos.",
+   "pelos custos correntes corrigidos na data da operação.",
+   "pelos valores justos na data da aquisição.",
+   "com base na correção integral das demonstrações contábeis.",
+   "pelos valores de liquidação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-17",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A empresa Maquinário S.A. vendeu para a empresa Tapetes S.A. uma máquina própria para a confecção de tapetes de couro. A tabela seguinte mostra os eventos ocorridos nessa transação de compra e venda."
+   },
+   {
+    "text": "data evento"
+   },
+   {
+    "text": "Tapetes S.A. contata Maquinário S.A., por email, 10/1/2018 interessada na compra da máquina para a confecção de"
+   },
+   {
+    "text": "tapetes"
+   },
+   {
+    "text": "assinatura do contrato de compra e venda da máquina; 15/1/2018 entrega do produto: 15/3/2018; pagamento em duas"
+   },
+   {
+    "text": "parcelas: em 15/2/2018 e em 16/4/2018"
+   },
+   {
+    "text": "15/2/2018 pagamento da primeira parcela"
+   },
+   {
+    "text": "15/3/2018 entrega da máquina, em plenas condições de uso"
+   },
+   {
+    "text": "16/4/2018 pagamento da segunda parcela"
+   }
+  ],
+  "statement": "Nesse caso, a data correta para o reconhecimento da receita pela Maquinário S.A. é",
+  "options": [
+   "10/1/2018.",
+   "15/1/2018.",
+   "15/2/2018.",
+   "15/3/2018.",
+   "16/4/2018."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-18",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O método de custeio que permite alocar aos produtos custos e outros gastos da empresa, como despesas administrativas, operacionais e financeiras e juros sobre o capital próprio, denomina-se",
+  "options": [
+   "custeio real por absorção.",
+   "custeio direto.",
+   "custo-padrão.",
+   "custeio baseado em atividades (ABC).",
+   "RKW."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-19",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme a legislação vigente, no balanço patrimonial consolidado, a participação dos acionistas não controladores é apresentada, de forma destacada, no",
+  "options": [
+   "ativo circulante.",
+   "ativo não circulante.",
+   "passivo circulante.",
+   "passivo não circulante.",
+   "patrimônio líquido."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-20",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Na fiscalização dos estoques de uma empresa, o técnico tributário responsável recebeu apenas as seguintes informações:"
+   },
+   {
+    "text": "a empresa possui R$ 100 de passivo não circulante;"
+   },
+   {
+    "text": "a empresa possui R$ 100 de ativo não circulante (realizável a longo prazo);"
+   },
+   {
+    "text": "a empresa não possui despesas pagas antecipadamente."
+   },
+   {
+    "text": "Os índices de liquidez são os mostrados na tabela seguinte."
+   },
+   {
+    "text": "índice valor calculado"
+   },
+   {
+    "text": "geral 2,0"
+   },
+   {
+    "text": "corrente 4,0"
+   },
+   {
+    "text": "seca 2,8"
+   },
+   {
+    "text": "imediata 2,8"
+   }
+  ],
+  "statement": "Nesse caso, o valor dos estoques da empresa é igual a",
+  "options": [
+   "R$ 50.",
+   "R$ 60.",
+   "R$ 100.",
+   "R$ 140.",
+   "R$ 200."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-21",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com relação a agentes públicos, assinale a opção correta, considerando as disposições da Constituição Federal de 1988 (CF).",
+  "options": [
+   "Pessoa indevidamente investida em cargo público deve ser exonerada e obrigada a devolver os recursos que tiver recebido em razão do desempenho irregular da função.",
+   "O teto remuneratório previsto na CF aplica-se a agentes públicos das sociedades de economia mista que recebam recursos do Estado para pagamento de despesas de pessoal ou de custeio em geral.",
+   "Nos casos em que a CF permite a cumulação de cargos, empregos e funções públicas, o teto remuneratório é considerado em relação ao somatório das remunerações acumuladas.",
+   "A CF permite, em regra, a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.",
+   "Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário poderão ser superiores aos pagos pelo Poder Executivo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-22",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que tange a bens públicos, assinale a opção correta.",
+  "options": [
+   "As terras devolutas pertencem à União, que poderá cedê-las aos estados e municípios para fins de gestão ou afetação pública.",
+   "Ilhas costeiras são de propriedade da União, salvo aquelas que contêm sede de município.",
+   "Os bens públicos dominicais podem ser alienados, nos termos da lei, bem como estão sujeitos a usucapião.",
+   "As ilhas lacustres estaduais, enquanto terras tradicionalmente ocupadas por indígenas, são de propriedade dos estados.",
+   "As ilhas que consistam em terras tradicionalmente ocupadas por indígenas são de propriedade da comunidade indígena."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-23",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Os serviços sociais autônomos",
+  "options": [
+   "integram a administração indireta.",
+   "não dependem de lei autorizativa para serem criados.",
+   "não recebem recursos derivados de contribuições compulsórias.",
+   "podem visar ao lucro.",
+   "são submetidos a supervisão ministerial."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-24",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O fenômeno conhecido como deslegalização consiste",
+  "options": [
+   "no excesso de decretos regulamentares existentes.",
+   "na edição indiscriminada de medidas provisórias.",
+   "na possibilidade de o Poder Executivo editar normas de caráter geral.",
+   "na permissão do Poder Legislativo ao Poder Executivo de editar normas de caráter técnico, de maneira inovadora.",
+   "na edição de ato regulamentar que extrapole a norma regulamentada."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-27",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca da prestação de serviço público, assinale a opção correta.",
+  "options": [
+   "A desconcentração é o ato pelo qual se atribui determinado serviço público, ou parte dele, a um novo ente personalizado.",
+   "A centralização de serviços públicos consiste na aglutinação de órgãos públicos do mesmo setor, visando-se melhorar a prestação de serviços públicos.",
+   "Um município pode delegar o serviço local de gás canalizado a uma autarquia municipal.",
+   "A delegação de serviço público a pessoa estranha à administração direta é vedada por contrato administrativo.",
+   "A prestação de serviço público por meio de parceria da administração pública com entidades do terceiro setor é permitida."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-28",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As agências reguladoras possuem",
+  "options": [
+   "poder normativo técnico, que consiste na possibilidade de editar atos regulamentares, desde que não criem obrigação nova.",
+   "autonomia decisória, com a possibilidade de recursos hierárquicos próprios e impróprios.",
+   "independência administrativa, mas são submetidas a supervisão ministerial.",
+   "responsabilidade civil subjetiva com culpa presumida.",
+   "regime especial de autarquias, mas também podem constituir-se em fundações de direito público."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-29",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A propósito da administração indireta, assinale a opção correta.",
+  "options": [
+   "As empresas públicas gozam de privilégio fiscal, uma vez que são extensões do ente político instituidor.",
+   "A CF permite que uma pessoa ocupe função administrativa em uma sociedade de economia mista e, concomitantemente, outra em empresa pública, desde que haja compatibilidade de horário.",
+   "Não depende de autorização legislativa a criação de subsidiárias de sociedade de economia mista.",
+   "Depende de autorização legislativa a participação de sociedade de economia mista em empresa privada.",
+   "Sociedades de economia mista são isentas da obrigação de realizar procedimento licitatório."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-30",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A revogação de ato administrativo",
+  "options": [
+   "decorre de vício de legalidade.",
+   "opera efeitos ex tunc.",
+   "não repristina ato já revogado, salvo se houver disposição expressa em contrário.",
+   "não pode ser objeto de revisão judicial.",
+   "não demanda observância ao contraditório e à ampla defesa, caso gere efeitos favoráveis ao administrado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-31",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma vez que o direito administrativo brasileiro foi influenciado pelo direito estrangeiro, é correto afirmar que exprime a força do direito alemão no direito administrativo pátrio",
+  "options": [
+   "a submissão da administração pública ao controle jurisdicional.",
+   "o conceito nacional de serviço público.",
+   "o conceito nacional de autarquia e de entidade paraestatal.",
+   "a forma de aplicação do princípio da segurança jurídica.",
+   "o mandado de segurança."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-32",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O direito administrativo é formado por muitos conceitos, princípios, elementos, fontes e poderes. As principais fontes formais do direito administrativo, segundo a doutrina majoritária, são",
+  "options": [
+   "os princípios gerais de direito, a jurisprudência, a lei e os atos normativos da administração.",
+   "os costumes, a lei e os atos normativos da administração.",
+   "a Constituição, a lei e os costumes.",
+   "a doutrina, a jurisprudência e a Constituição.",
+   "a Constituição, a lei e os atos normativos da administração pública."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-33",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As agências reguladoras, pessoas jurídicas de direito público interno cuja finalidade é regular e fiscalizar a atividade de determinado setor da economia do país, são criadas a partir do processo de",
+  "options": [
+   "concessão.",
+   "descentralização.",
+   "desconcentração.",
+   "autorização.",
+   "permissão."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-35",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Um técnico tributário da secretaria de fazenda de determinado estado, no exercício de suas atividades regulares, verificou, em um veículo transportador, carga sem o devido documento fiscal obrigatório para o seu transporte. Por esse motivo, descarregou todas as mercadorias que estavam no veículo, para averiguar se havia outras irregularidades."
+   }
+  ],
+  "statement": "Nessa situação, o servidor público exerceu o poder",
+  "options": [
+   "disciplinar, que consiste em atos preventivos, de caráter concreto e de natureza vinculada, e que se caracteriza pela coercibilidade.",
+   "de polícia, que consiste em atos repressivos, normativos e gerais, e que se caracteriza pela coercibilidade.",
+   "disciplinar, que consiste em atos repressivos, normativos e concretos, e que se caracteriza pela coercibilidade e pela autoexecutoriedade.",
+   "de polícia, que consiste em atos preventivos e repressivos, normativos e concretos, e que se caracteriza pela autoexecutoriedade e pela coercibilidade.",
+   "de polícia, que consiste em atos repressivos, concretos e discricionários, e que se caracteriza pela delegabilidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-36",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que indica o atributo conforme o qual o ato administrativo deve corresponder a uma figura definida previamente pela lei como apta a produzir determinados resultados.",
+  "options": [
+   "presunção de legitimidade",
+   "autoexecutoriedade",
+   "imperatividade",
+   "coercibilidade",
+   "tipicidade"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-37",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "São inerentes ao regime jurídico dos serviços públicos os princípios",
+  "options": [
+   "da imutabilidade das tarifas e da modicidade de tarifas.",
+   "da continuidade do serviço público e da diferenciação entre usuários.",
+   "da não concorrência e da modicidade de tarifas.",
+   "da continuidade do serviço público, da mutabilidade do regime jurídico e da igualdade dos usuários.",
+   "da generalidade e da precariedade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-41",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O aplicador do direito, ao interpretar as normas constitucionais pretendendo otimizar-lhes a eficácia, sem alterar o seu conteúdo, lança mão do princípio da",
+  "options": [
+   "máxima efetividade.",
+   "interpretação conforme a Constituição.",
+   "concordância prática.",
+   "eficácia integradora.",
+   "correção funcional."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-42",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição que dificulte o processo tendente a modificá-la, ainda que permita emenda ou reforma, classifica-se como",
+  "options": [
+   "flexível.",
+   "rígida.",
+   "sintética.",
+   "formal.",
+   "eclética."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-43",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A União e o estado do Rio Grande do Sul poderão legislar concorrentemente sobre",
+  "options": [
+   "direito marítimo.",
+   "direito econômico.",
+   "trânsito.",
+   "sorteios.",
+   "informática."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-44",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "É fundamento da República Federativa do Brasil",
+  "options": [
+   "a igualdade entre homens e mulheres.",
+   "a defesa da paz.",
+   "o valor social da livre iniciativa.",
+   "o repúdio ao racismo.",
+   "a solução pacífica de conflitos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-45",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Iniciada a audiência de instrução, o juiz determinou que o réu da ação penal fosse algemado."
+   }
+  ],
+  "statement": "Nesse caso, de acordo com o Supremo Tribunal Federal, o juiz agiu licitamente se comprovado que",
+  "options": [
+   "o crime tenha sido cometido com violência.",
+   "a vítima estava na sala de audiência.",
+   "o crime é punível com pena de reclusão.",
+   "o réu tem transtorno psicológico.",
+   "a segurança do próprio réu estava em risco."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-46",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A respeito do mandado de segurança, julgue os itens a seguir."
+   },
+   {
+    "text": "I Entidade de classe tem legitimação para o mandado de segurança, mesmo que a pretensão veiculada interesse apenas a uma parte da respectiva categoria."
+   },
+   {
+    "text": "II Controvérsia sobre matéria de direito impede concessão de mandado de segurança."
+   },
+   {
+    "text": "III Concessão de mandado de segurança produz efeitos patrimoniais em relação a período pretérito."
+   },
+   {
+    "text": "IV Não cabe mandado de segurança contra ato judicial passível de correição."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II e III.",
+   "II e IV.",
+   "III e IV."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-47",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Ato judicial determinou a nomeação de aprovados em concurso público estadual por ter sido preterida a ordem classificatória."
+   }
+  ],
+  "statement": "Nesse caso, a promoção funcional",
+  "options": [
+   "retroagirá à última nomeação.",
+   "retroagirá à data final de validade do concurso.",
+   "retroagirá à data em que o servidor deveria ter sido nomeado.",
+   "retroagirá à data do ajuizamento da ação.",
+   "terá efeitos ex nunc."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-48",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Os atos administrativos são imputáveis ao órgão em nome do qual age o agente público, por força do princípio constitucional da",
+  "options": [
+   "autonomia gerencial.",
+   "responsabilidade.",
+   "participação.",
+   "impessoalidade.",
+   "finalidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-49",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição Federal de 1988 poderá ser emendada para incluir garantia social mediante proposta",
+  "options": [
+   "da maioria simples dos membros da Câmara dos Deputados.",
+   "de três quintos dos membros do Senado Federal.",
+   "do presidente da República.",
+   "de organização sindical, se a proposta for relativa a direito dos trabalhadores.",
+   "do presidente da OAB Federal."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-51",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Um indivíduo agiu prevendo o resultado naturalístico adverso de sua ação, mas esperava que este não viesse a ocorrer. Nesse caso, a conduta do indivíduo corresponde ao conceito jurídico de",
+  "options": [
+   "culpa consciente.",
+   "dolo eventual.",
+   "dolo de segundo grau.",
+   "culpa presumida.",
+   "dolo de perigo."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-52",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Situação hipotética I: João, durante abordagem por um policial militar, atribuiu a si nome diverso, a fim de se esquivar de mandado de prisão pendente de cumprimento."
+   },
+   {
+    "text": "Situação hipotética II: Caio, durante abordagem em blitz policial, apresentou documento de identidade falso, estando ciente da falsidade do documento."
+   }
+  ],
+  "statement": "Considerando as situações hipotéticas I e II, assinale a opção correta.",
+  "options": [
+   "Apenas Caio praticou crime, porque a conduta de João está coberta pelo direito de ampla defesa.",
+   "Ambos praticaram crime de falsa identidade.",
+   "João praticou crime de estelionato.",
+   "Caio praticou crime de falsa identidade; e João, crime de falsidade ideológica.",
+   "João praticou crime de falsa identidade; e Caio, crime de uso de documento falso."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-53",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação a crime de peculato doloso, é correto afirmar que",
+  "options": [
+   "a punibilidade será extinta se o agente reparar o dano até o trânsito em julgado.",
+   "tal transgressão constitui crime formal.",
+   "não admite participação de terceiros estranhos ao serviço público, por ser crime próprio.",
+   "não engloba o peculato de uso, que é atípico no direito brasileiro.",
+   "admite participação culposa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-54",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Para efeitos penais, o conceito de funcionário público",
+  "options": [
+   "engloba somente os empregados públicos regidos pela CLT das empresas públicas.",
+   "abrange empregado de empresa prestadora de serviço público contratada pelo poder público.",
+   "não abrange aquele que exerce função pública de forma transitória.",
+   "não abrange aquele que exerce função pública de forma gratuita, sem remuneração.",
+   "não abrange ocupante de cargo eletivo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-55",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "O crime de concussão",
+  "options": [
+   "consuma-se somente com a obtenção da vantagem ilícita.",
+   "admite modalidade culposa.",
+   "admite tentativa.",
+   "é crime comum.",
+   "é crime permanente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-56",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Considerando-se o conceito analítico de crime, exclui-se a conduta quando",
+  "options": [
+   "presente coação moral irresistível.",
+   "presentes caso fortuito e força maior.",
+   "presente doença mental do agente da conduta.",
+   "presente coação física, seja resistível, seja irresistível.",
+   "presente embriaguez preordenada."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-57",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "É causa de exclusão da culpabilidade",
+  "options": [
+   "a embriaguez preordenada.",
+   "o erro de tipo invencível.",
+   "o agir sob violenta emoção.",
+   "a embriaguez culposa.",
+   "o erro de proibição escusável."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-58",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "O único tipo de crime que admite tentativa é o",
+  "options": [
+   "culposo.",
+   "permanente.",
+   "preterdoloso.",
+   "unissubsistente.",
+   "habitual."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-59",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "A respeito do estado de necessidade, assinale a opção correta.",
+  "options": [
+   "O estado de necessidade recíproco não é aceito no direito brasileiro.",
+   "O Código Penal brasileiro admite o estado de necessidade exculpante como causa excludente de ilicitude.",
+   "Considera-se em estado de necessidade aquele que ofende bem jurídico de terceiros, ainda que haja outro modo de evitar a lesão.",
+   "Havendo mais de um agente, o estado de necessidade de um se estende aos demais.",
+   "No estado de necessidade justificante, o bem jurídico sacrificado é de maior valor que o bem jurídico preservado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-60",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "O único tipo de crime que se consuma com a ocorrência do resultado naturalístico é o crime",
+  "options": [
+   "material.",
+   "de mera conduta.",
+   "formal.",
+   "omissivo próprio.",
+   "habitual."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-61",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O alto quantitativo de cidadãos inadimplentes em um município afetou sua arrecadação tributária, por culpa exclusiva dos contribuintes."
+   },
+   {
+    "text": "Em razão disso, foi publicado decreto municipal que estabelecia a majoração de multas e juros e a instituição de taxa extraordinária."
+   },
+   {
+    "text": "A alegação do Poder Executivo local para a criação da taxa baseou-se nos custos com a geração de novas guias de recolhimento tributário."
+   },
+   {
+    "text": "O valor referente às taxas começou a ser destacado nos documentos de cobrança 45 dias após a publicação do texto normativo no Diário Oficial da União, ocorrida no último dia útil do primeiro semestre daquele ano."
+   }
+  ],
+  "statement": "Considerando-se o conceito de tributo, seus princípios e suas definições correlatas, é correto afirmar, em relação à situação hipotética apresentada, que",
+  "options": [
+   "a taxa extraordinária é de interesse exclusivo da administração e não tem natureza tributária.",
+   "o fato gerador da taxa extraordinária é a prestação de serviços públicos aos cidadãos inadimplentes.",
+   "o termo inicial observou os princípios da anterioridade e da legalidade.",
+   "a matéria é de competência exclusiva do Poder Legislativo local.",
+   "a norma jurídica utilizada está hierarquicamente em conformidade com a exigida pelo controle de sua constitucionalidade."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-62",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No que diz respeito à administração tributária, assinale a opção correta.",
+  "options": [
+   "A administração de tributos exercida pelas autoridades públicas competentes restringe-se à arrecadação.",
+   "As pessoas jurídicas beneficiadas com o instituto da imunidade são submetidas ao cumprimento de obrigações tributárias.",
+   "O ISSQN referente a empresa de pequeno porte deve ser retido no local de prestação dos serviços.",
+   "É vedada a identificação do devedor na certidão de dívida ativa de fazenda pública estadual.",
+   "A receita dos impostos estaduais apurados deve ser vinculada às despesas dos órgãos que os arrecadam."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-63",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A prestação de informações tributárias relativas a bens, negócios ou atividades de terceiros, quando de intimação por escrito pela autoridade administrativa, independentemente de arguição do dever de sigilo, é obrigação de",
+  "options": [
+   "advogados.",
+   "médicos.",
+   "empresas de administração de bens.",
+   "microempresas optantes pelo Simples Nacional.",
+   "psicólogos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-64",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção que indica o princípio tributário segundo o qual o cidadão brasileiro tem o direito de não ser surpreendido com a criação de novo tributo.",
+  "options": [
+   "princípio da irretroatividade",
+   "princípio da vedação ao confisco",
+   "princípio da isonomia",
+   "princípio da anterioridade nonagesimal",
+   "princípio da capacidade contributiva"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-65",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A contribuição de melhoria é",
+  "options": [
+   "uma espécie de imposto sobre contribuição social.",
+   "de competência exclusiva da União.",
+   "uma taxa extraordinária fixada para custeio do regime previdenciário.",
+   "de capacidade tributária delegável.",
+   "relacionada à valorização de imóveis, que, por sua vez, decorre da execução de obra pública."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-66",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito da repartição das receitas tributárias da União, é correto afirmar que",
+  "options": [
+   "o imposto territorial rural (ITR) será integralmente repassado ao município se este assumir o encargo de fiscalizar e cobrar esse tributo; caso contrário, o repasse se resumirá a 50%.",
+   "o repasse do imposto sobre operação financeira OURO (IOF OURO), quando este for considerado ativo financeiro ou instrumento cambial, será feito em percentual idêntico para estados e municípios.",
+   "os impostos residuais serão repartidos entre os municípios, em percentual não inferior a 35%.",
+   "o repasse do imposto de renda dos servidores municipais e estaduais será de 70% da receita retida na fonte.",
+   "o repasse da contribuição de intervenção no domínio econômico combustível (CIDE Combustível) será de 100% do total arrecadado destinado aos municípios para melhoria na infraestrutura de transportes."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-67",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A interpretação da norma tributária tem evoluído de tal forma que se vem majorando a proteção dos direitos e das garantias fundamentais do cidadão ante a atuação estatal, fomentando-se o que se intitula in dubio pro contribuinte."
+   }
+  ],
+  "statement": "A partir dessas informações, é correto afirmar que a integração e a acepção da legislação tributária devem ser promovidas, mesmo em casos de lacunas, sob a perspectiva da",
+  "options": [
+   "dispensa de pagamento de tributos devidos pelo emprego da equidade.",
+   "aplicação da analogia, ressalvando-se a exigência de tributo sem o cumprimento do devido processo legislativo que resulte em lei própria e específica.",
+   "utilização dos princípios gerais de direito público em precedência às demais formas de integração da norma tributária.",
+   "presunção de culpa em procedimentos públicos inconclusos, em razão de dúvidas não esclarecidas que culminem em infrações ou penalidades ao contributário.",
+   "abstração das exceções aos princípios gerais do direito tributário e do direito privado para a definição de efeitos tributários."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-68",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Em regra, os atos normativos expedidos pelas autoridades administrativas, segundo disposições do Código Tributário Nacional (CTN), devem entrar em vigor",
+  "options": [
+   "cinco dias após sua publicação.",
+   "trinta dias após sua publicação.",
+   "na data de sua publicação.",
+   "noventa dias após sua publicação.",
+   "no exercício seguinte ao da sua publicação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-69",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "À luz do CTN, assinale a opção correta.",
+  "options": [
+   "A sujeição passiva de pessoas naturais restringe-se ao critério da idade.",
+   "As sociedades comerciais irregulares quanto à forma de constituição não se sujeitam a incidências tributárias.",
+   "Podem figurar no polo passivo a União, os estados, os municípios e o Distrito Federal, caso instituam impostos para o exercício regular do poder de polícia.",
+   "A capacidade ativa de arrecadação tributária pode ser transferida a título precário a outras pessoas jurídicas de direito público.",
+   "A responsabilidade solidária atribuída a particular para arrecadar tributos representa delegação de competência."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ },
+ {
+  "id": "sefazrstecnico2-2018-70",
+  "exam": "sefazrstecnico2",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico Tributário",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Caso o contribuinte não faça a escolha de seu domicílio tributário na fazenda pública, será considerado(a) como sua localidade contribuinte, de acordo com o CTN,",
+  "options": [
+   "o Distrito Federal.",
+   "o município de seu nascimento, se pessoa natural.",
+   "a localidade de seu alistamento militar, se reservista.",
+   "o domicílio de quaisquer de seus sócios cotistas, em se tratando de sociedades anônimas.",
+   "a repartição mantida no território do sujeito ativo, caso se trate de pessoa jurídica de direito público."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/MATRIZ_423_SEFAZRSTTRE002_PAG_13.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RS_18_TECNICO/arquivos/GAB_DEFINITIVO_423_SEFAZRS_TTRE_002_00_MATRIZ_P2.PDF"
+ }
+]

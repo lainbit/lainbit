@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "tcepaestatistica-2016-57",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se o tempo de espera por atendimento (T, em minutos) em determinada repartição pública segue uma distribuição exponencial com média igual a 30 minutos, então"
+   }
+  ],
+  "statement": "o desvio padrão da variável aleatória T é igual a 30 minutos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-58",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se o tempo de espera por atendimento (T, em minutos) em determinada repartição pública segue uma distribuição exponencial com média igual a 30 minutos, então"
+   }
+  ],
+  "statement": "a probabilidade de ocorrer o evento [T = 30], isto é, P([T=30]), é igual a zero.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-59",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se o tempo de espera por atendimento (T, em minutos) em determinada repartição pública segue uma distribuição exponencial com média igual a 30 minutos, então"
+   }
+  ],
+  "statement": "a moda da distribuição do tempo de espera T é igual a 30 minutos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-60",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se o tempo de espera por atendimento (T, em minutos) em determinada repartição pública segue uma distribuição exponencial com média igual a 30 minutos, então"
+   }
+  ],
+  "statement": "P(T > 35 | T > 30) = P(T > 35).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-61",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se o tempo de espera por atendimento (T, em minutos) em determinada repartição pública segue uma distribuição exponencial com média igual a 30 minutos, então"
+   }
+  ],
+  "statement": "a transformação exp(−T/30) resulta em uma distribuição uniforme.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-62",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se as variáveis aleatórias X e Y seguem distribuições de Bernoulli, tais que P[X = 1] = P[Y = 0] = 0,9, então"
+   }
+  ],
+  "statement": "a distribuição de X² é Bernoulli com média igual a 0,81.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-63",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se as variáveis aleatórias X e Y seguem distribuições de Bernoulli, tais que P[X = 1] = P[Y = 0] = 0,9, então"
+   }
+  ],
+  "statement": "as variâncias de X e Y são iguais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-64",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se as variáveis aleatórias X e Y seguem distribuições de Bernoulli, tais que P[X = 1] = P[Y = 0] = 0,9, então"
+   }
+  ],
+  "statement": "a média de Y é superior a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-65",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se as variáveis aleatórias X e Y seguem distribuições de Bernoulli, tais que P[X = 1] = P[Y = 0] = 0,9, então"
+   }
+  ],
+  "statement": "P[X = 0, Y = 0] > 0,2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-66",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se as variáveis aleatórias X e Y seguem distribuições de Bernoulli, tais que P[X = 1] = P[Y = 0] = 0,9, então"
+   }
+  ],
+  "statement": "X + Y segue uma distribuição binomial com parâmetros n = 2 e p = 0,3, se X e Y forem variáveis aleatórias independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-67",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "A variância de X̄ é igual a 100.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-68",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "A média amostral segue uma distribuição t de Student com n − 1 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-69",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "P(X̄ − 10 > 0) ≤ 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-70",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "A estatística X̄² segue uma distribuição quiquadrado com 1 grau de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-71",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "A estatística 0,1 (X̄ − 10)√n segue uma distribuição normal padrão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-72",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples X1, X2, ..., Xn foi retirada de uma população normal com média e desvio padrão iguais a 10. Julgue os próximos itens, a respeito da média amostral X̄ = [X1 + X2 + ... + Xn]/n."
+   }
+  ],
+  "statement": "O valor esperado da média amostral é igual a 10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-73",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de uma variável aleatória contínua U, uniformemente distribuída no intervalo [0, 1], julgue os seguintes itens."
+   }
+  ],
+  "statement": "A variância de U é inferior a 1/10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-74",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de uma variável aleatória contínua U, uniformemente distribuída no intervalo [0, 1], julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se U1, U2, ..., Un é uma amostra aleatória simples retirada da distribuição U, então, para n suficientemente grande, a soma U1 + U2 + ... + Un segue aproximadamente uma distribuição normal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-75",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de uma variável aleatória contínua U, uniformemente distribuída no intervalo [0, 1], julgue os seguintes itens."
+   }
+  ],
+  "statement": "P(U > 1/10) = 0,9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-76",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Em um intervalo de 95% de confiança para a média populacional em questão, caso se aumente o tamanho da amostra em 100 vezes (passando a 1.600 observações), a largura total do intervalo de confiança será reduzida à metade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-77",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A potência de um teste de hipóteses corresponde à probabilidade de se rejeitar a hipótese nula, dado que a hipótese nula é correta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-78",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Para essa amostra aleatória simples, o valor esperado da média amostral é igual à média populacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-79",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se a média populacional verdadeira for igual a 1,8 e o tamanho da amostra utilizada for n = 16, a estatística (m − 1,8)/(s/4), em que m é a média amostral e s é o desvio padrão amostral, terá distribuição t-Student com 15 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-80",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso, em uma amostra aleatória de tamanho n = 4, os valores amostrados sejam A = {2, 3, 0, 1}, a estimativa de máxima verossimilhança para a variância populacional será igual a 5/3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-81",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se a média amostral for igual a 3,2 e a variância amostral, igual a 4,0, o estimador de máxima verossimilhança para a média populacional será igual a 1,6.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-82",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória, com n = 16 observações independentes e identicamente distribuídas (IID), foi obtida a partir de uma população infinita, com média e desvio padrão desconhecidos e distribuição normal. Tendo essa informação como referência inicial, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se a variância amostral for igual a 4,0, o erro padrão da média amostral será igual a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-83",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para uma amostra aleatória estratificada, quanto mais homogêneos forem os valores populacionais dentro de cada estrato, menor será o tamanho de amostra necessário para se obter determinado nível de precisão das estimativas da média populacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-84",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considere uma amostragem com três estratos, cujos pesos populacionais sejam 0,2, 0,3 e 0,5. Considere, ainda, que os tamanhos das amostras em cada estrato correspondam, respectivamente, a n1 = 20, n2 = 30 e n3 = 50, e que as médias amostrais sejam 12 kg, 6 kg e 8 kg, respectivamente. Nessa situação, a estimativa pontual da média populacional, com base nessa amostra, é igual a 8,2 kg.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-85",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se uma amostra aleatória simples, sem reposição, for obtida de uma população finita constituída por N = 45 indivíduos, o fator de correção para população finita não será considerado na definição do tamanho da amostra para a estimação da média.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-86",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em uma amostragem aleatória simples, sem reposição das observações selecionadas no conjunto de observações para sorteio, a amostra final resultante apresenta dependência entre os valores amostrados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-87",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Um processo de amostragem sistemática pode ser compreendido como um processo de amostragem por conglomerados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-88",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma população finita em que a média da variável de interesse seja desconhecida, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se os totais de observações na amostra dos processos de amostragem aleatória simples e de amostragem aleatória estratificada forem iguais, o desvio padrão do estimador da média por amostragem aleatória simples será menor que o por amostragem estratificada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-89",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "Para uma amostra de tamanho n = 25, em que a covariância amostral para o par de variáveis X e Y seja Cov(X, Y) = 20,0, a variância amostral para a variável Y seja Var(Y) = 4,0 e a variância amostral para a variável X seja Var(X) = 5,0, a estimativa via estimador de mínimos quadrados ordinários para o coeficiente b é igual a 5,0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-90",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "Se, em uma amostra de tamanho n = 25, o coeficiente de correlação entre as variáveis X e Y for igual a 0,8, o coeficiente de determinação da regressão estimada via mínimos quadrados ordinários, com base nessa amostra, terá valor R² = 0,64.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-91",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "Considere que as estimativas via método de mínimos quadrados ordinários para o parâmetro a seja igual a 2,5 e, para o parâmetro b, seja igual a 3,5. Nessa situação, assumindo que X = 4,0, o valor predito para Y será igual a 16,5, se for utilizada a reta de regressão estimada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-92",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "Considere que, em uma amostra aleatória de tamanho n = 20, tenham sido estimados os parâmetros da regressão linear em questão e que tenha sido realizado um teste de hipóteses com hipótese nula H0: b = 3, para o parâmetro b, utilizando-se a estatística teste t. Nessa situação, supondo-se que a hipótese nula seja verdadeira, é correto afirmar que a estatística t tem distribuição t-Student com 19 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-93",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "Se, depois de realizado um teste de hipóteses com hipótese nula H0: b = 0 para o coeficiente b, for encontrado um p-valor menor que 0,000001, não existirá uma relação linear estatisticamente significante entre as variáveis X e Y.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-94",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear simples é expressa por Y = a + b × X + e, em que o termo e corresponde ao erro aleatório da regressão e os parâmetros a e b são desconhecidos e devem ser estimados a partir de uma amostra disponível. Assumindo que a variável X é não correlacionada com o erro e, julgue os itens subsecutivos, nos quais os resíduos das amostras consideradas são IID, com distribuição normal, média zero e variância constante."
+   }
+  ],
+  "statement": "A variável Y é denominada variável explicativa, e a variável X é denominada variável dependente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-95",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma regressão linear múltipla é expressa por Y = a + b × X + c × W + e, em que a, b e c são parâmetros desconhecidos e o termo e representa o erro aleatório. A regressão é calculada com base em uma amostra de n observações, IID, com distribuição normal, média zero e variância constante. Considerando que e não se correlacione com X ou W, julgue o próximo item."
+   }
+  ],
+  "statement": "É possível testar a significância estatística conjunta dos coeficientes b e c utilizando-se a estatística F = ((TSS − RSS)/2)/(RSS/(n − 3)), em que TSS é a soma total dos quadrados dos desvios de Y em relação à sua média; RSS é a soma dos quadrados dos resíduos e n é o tamanho da amostra.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-96",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um processo de amostragem de uma população finita cuja variável de interesse seja binária e assuma valor 0 ou 1, sendo a proporção de indivíduos com valor 1 igual a p = 0,3. Considere, ainda, que a probabilidade de cada indivíduo ser sorteado seja a mesma para todos os indivíduos da amostragem e que, após cada sorteio, haja reposição do indivíduo selecionado na amostragem. A partir dessas informações, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se, em uma amostra de tamanho n = 10, os valores observados forem A = {1, 0, 1, 0, 1, 0, 0, 1, 0, 0}, o erro padrão da média amostral será igual a (0,5×0,5)/10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-97",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um processo de amostragem de uma população finita cuja variável de interesse seja binária e assuma valor 0 ou 1, sendo a proporção de indivíduos com valor 1 igual a p = 0,3. Considere, ainda, que a probabilidade de cada indivíduo ser sorteado seja a mesma para todos os indivíduos da amostragem e que, após cada sorteio, haja reposição do indivíduo selecionado na amostragem. A partir dessas informações, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Para amostras de mesmo tamanho n, o erro padrão da estimativa da média populacional decrescerá, à medida que for se aproximando de 0 a probabilidade estimada de cada indivíduo ser sorteado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-98",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um processo de amostragem de uma população finita cuja variável de interesse seja binária e assuma valor 0 ou 1, sendo a proporção de indivíduos com valor 1 igual a p = 0,3. Considere, ainda, que a probabilidade de cada indivíduo ser sorteado seja a mesma para todos os indivíduos da amostragem e que, após cada sorteio, haja reposição do indivíduo selecionado na amostragem. A partir dessas informações, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se, dessa população, for coletada uma amostra aleatória de tamanho n = 1, a probabilidade de um indivíduo apresentar valor 1 é igual a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-99",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um processo de amostragem de uma população finita cuja variável de interesse seja binária e assuma valor 0 ou 1, sendo a proporção de indivíduos com valor 1 igual a p = 0,3. Considere, ainda, que a probabilidade de cada indivíduo ser sorteado seja a mesma para todos os indivíduos da amostragem e que, após cada sorteio, haja reposição do indivíduo selecionado na amostragem. A partir dessas informações, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se for coletada uma amostra de tamanho n = 20, o número total de observações sorteadas com valor 1 terá distribuição binomial com parâmetros n e p.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ },
+ {
+  "id": "tcepaestatistica-2016-100",
+  "exam": "tcepaestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (Administrativa, Estatística)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um processo de amostragem de uma população finita cuja variável de interesse seja binária e assuma valor 0 ou 1, sendo a proporção de indivíduos com valor 1 igual a p = 0,3. Considere, ainda, que a probabilidade de cada indivíduo ser sorteado seja a mesma para todos os indivíduos da amostragem e que, após cada sorteio, haja reposição do indivíduo selecionado na amostragem. A partir dessas informações, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Caso, em uma amostra de tamanho n = 10, os valores observados sejam A = {1, 0, 1, 0, 1, 0, 0, 1, 0, 0}, a estimativa via estimador de máxima verossimilhança para a média populacional será igual a 0,4.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/251TCEPA_012_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PA_16/arquivos/Gab_Definitivo_251TCEPA_012_01.pdf"
+ }
+]

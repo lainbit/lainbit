@@ -1,0 +1,377 @@
+[
+ {
+  "id": "alceeconomista-2021-61",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Texto 5A7-I"
+   },
+   {
+    "text": "Há um relativo consenso entre especialistas no sentido de que, para enfrentamento da crise econômica decorrente do novo Coronavírus, será necessária volumosa aplicação de recursos públicos por todas as esferas de governo. Nesse sentido, para prover uma fonte de recursos para os governos locais, o governo central autorizou os bancos oficiais a ofertarem uma linha de crédito nas condições a seguir:"
+   },
+   {
+    "text": "• empréstimo com valor das prestações determinado pelo SAC no período de amortização;"
+   },
+   {
+    "text": "• prestações mensais;"
+   },
+   {
+    "text": "• carência de 12 meses;"
+   },
+   {
+    "text": "• taxa nominal anual de 3%."
+   },
+   {
+    "text": "Considere que o estado do Ceará tomou um empréstimo de R$ 10 milhões nessa linha de crédito, para amortização em 25 anos."
+   },
+   {
+    "text": "Assuma, quando necessário, que 1,0025¹² = 1,03041595."
+   }
+  ],
+  "statement": "Considerando-se as informações do texto 5A7-I, infere-se que a taxa efetiva anual da linha de crédito ofertada pelos bancos oficiais é",
+  "options": [
+   "inferior a 3,1%.",
+   "superior a 3,1% e inferior a 3,2%.",
+   "superior a 3,2% e inferior a 3,3%.",
+   "superior a 3,3% e inferior a 3,4%.",
+   "superior a 3,4%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-62",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Texto 5A7-I"
+   },
+   {
+    "text": "Há um relativo consenso entre especialistas no sentido de que, para enfrentamento da crise econômica decorrente do novo Coronavírus, será necessária volumosa aplicação de recursos públicos por todas as esferas de governo. Nesse sentido, para prover uma fonte de recursos para os governos locais, o governo central autorizou os bancos oficiais a ofertarem uma linha de crédito nas condições a seguir:"
+   },
+   {
+    "text": "• empréstimo com valor das prestações determinado pelo SAC no período de amortização;"
+   },
+   {
+    "text": "• prestações mensais;"
+   },
+   {
+    "text": "• carência de 12 meses;"
+   },
+   {
+    "text": "• taxa nominal anual de 3%."
+   },
+   {
+    "text": "Considere que o estado do Ceará tomou um empréstimo de R$ 10 milhões nessa linha de crédito, para amortização em 25 anos."
+   },
+   {
+    "text": "Assuma, quando necessário, que 1,0025¹² = 1,03041595."
+   }
+  ],
+  "statement": "Na situação descrita no texto 5A7-I, considere que o estado do Ceará não efetuou o pagamento de juros no período de carência e que estes foram incorporados ao saldo devedor segundo o regime de juros compostos. Nesse caso, o valor dos juros a serem cobrados na ocasião do pagamento da primeira prestação da fase de amortizações será",
+  "options": [
+   "inferior a R$ 25.500.",
+   "superior a R$ 25.500 e inferior a R$ 26.000.",
+   "superior a R$ 26.000 e inferior a R$ 26.500.",
+   "superior a R$ 26.500 e inferior a R$ 27.000.",
+   "superior a R$ 27.000."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-63",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Texto 5A7-I"
+   },
+   {
+    "text": "Há um relativo consenso entre especialistas no sentido de que, para enfrentamento da crise econômica decorrente do novo Coronavírus, será necessária volumosa aplicação de recursos públicos por todas as esferas de governo. Nesse sentido, para prover uma fonte de recursos para os governos locais, o governo central autorizou os bancos oficiais a ofertarem uma linha de crédito nas condições a seguir:"
+   },
+   {
+    "text": "• empréstimo com valor das prestações determinado pelo SAC no período de amortização;"
+   },
+   {
+    "text": "• prestações mensais;"
+   },
+   {
+    "text": "• carência de 12 meses;"
+   },
+   {
+    "text": "• taxa nominal anual de 3%."
+   },
+   {
+    "text": "Considere que o estado do Ceará tomou um empréstimo de R$ 10 milhões nessa linha de crédito, para amortização em 25 anos."
+   },
+   {
+    "text": "Assuma, quando necessário, que 1,0025¹² = 1,03041595."
+   }
+  ],
+  "statement": "A partir das informações do texto 5A7-I e considerando-se que haja pagamento dos juros no período de carência, infere-se que o valor das prestações pagas pelo tomador de empréstimo nesse período",
+  "options": [
+   "variará conforme as garantias que tenham sido oferecidas pelo tomador no ato da contratação.",
+   "oscilará com a variação da taxa SELIC no período.",
+   "permanecerá constante.",
+   "diminuirá.",
+   "aumentará."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-64",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Texto 5A7-I"
+   },
+   {
+    "text": "Há um relativo consenso entre especialistas no sentido de que, para enfrentamento da crise econômica decorrente do novo Coronavírus, será necessária volumosa aplicação de recursos públicos por todas as esferas de governo. Nesse sentido, para prover uma fonte de recursos para os governos locais, o governo central autorizou os bancos oficiais a ofertarem uma linha de crédito nas condições a seguir:"
+   },
+   {
+    "text": "• empréstimo com valor das prestações determinado pelo SAC no período de amortização;"
+   },
+   {
+    "text": "• prestações mensais;"
+   },
+   {
+    "text": "• carência de 12 meses;"
+   },
+   {
+    "text": "• taxa nominal anual de 3%."
+   },
+   {
+    "text": "Considere que o estado do Ceará tomou um empréstimo de R$ 10 milhões nessa linha de crédito, para amortização em 25 anos."
+   },
+   {
+    "text": "Assuma, quando necessário, que 1,0025¹² = 1,03041595."
+   }
+  ],
+  "statement": "Considerando-se que, na situação descrita no texto 5A7-I, haja pagamento dos juros pelo estado do Ceará no período de carência, infere-se que o valor da primeira prestação da fase de amortizações será",
+  "options": [
+   "inferior a R$ 56.000.",
+   "superior a R$ 56.000 e inferior a R$ 57.000.",
+   "superior a R$ 57.000 e inferior a R$ 58.000.",
+   "superior a R$ 58.000 e inferior a R$ 59.000.",
+   "superior a R$ 59.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-65",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Texto 5A7-I"
+   },
+   {
+    "text": "Há um relativo consenso entre especialistas no sentido de que, para enfrentamento da crise econômica decorrente do novo Coronavírus, será necessária volumosa aplicação de recursos públicos por todas as esferas de governo. Nesse sentido, para prover uma fonte de recursos para os governos locais, o governo central autorizou os bancos oficiais a ofertarem uma linha de crédito nas condições a seguir:"
+   },
+   {
+    "text": "• empréstimo com valor das prestações determinado pelo SAC no período de amortização;"
+   },
+   {
+    "text": "• prestações mensais;"
+   },
+   {
+    "text": "• carência de 12 meses;"
+   },
+   {
+    "text": "• taxa nominal anual de 3%."
+   },
+   {
+    "text": "Considere que o estado do Ceará tomou um empréstimo de R$ 10 milhões nessa linha de crédito, para amortização em 25 anos."
+   },
+   {
+    "text": "Assuma, quando necessário, que 1,0025¹² = 1,03041595."
+   }
+  ],
+  "statement": "Considere que, na situação descrita no texto 5A7-I, haja pagamento dos juros no período de carência e que o estado do Ceará decida quitar antecipadamente o financiamento imediatamente após pagar a 12.ª prestação da fase de amortização. Nesse caso, o valor a ser pago para liquidação do empréstimo será",
+  "options": [
+   "inferior a R$ 9,2 milhões.",
+   "superior a R$ 9,2 milhões e inferior a R$ 9,3 milhões.",
+   "superior a R$ 9,3 milhões e inferior a R$ 9,4 milhões.",
+   "superior a R$ 9,4 milhões e inferior a R$ 9,5 milhões.",
+   "superior a R$ 9,5 milhões."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-66",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se uma variável aleatória X segue distribuição normal com média e desvio padrão iguais a 9, é correto afirmar que",
+  "options": [
+   "a razão (X − 9)/3 remete a uma distribuição normal padrão.",
+   "P(X ≥ 9) + P(X ≤ 9) + 3 × P(X = 3) = 1.",
+   "o coeficiente de variação dessa distribuição é igual a 81.",
+   "a variável aleatória Y = X + 1 segue uma distribuição com desvio padrão igual a 10.",
+   "a mediana de X é igual ou inferior a 6."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-67",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Nesse modelo, o valor do coeficiente de determinação (R²) é igual a",
+  "options": [
+   "0,07.",
+   "0,21.",
+   "0,93.",
+   "0,42.",
+   "0,79."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF",
+  "support": [
+   {
+    "text": "Um modelo de regressão linear simples tem a forma y = ax + b + ϵ, em que y denota a variável resposta, x é a variável regressora, a e b são os coeficientes do modelo, e ϵ representa um erro aleatório com média 0 e variância υ. Com base em uma amostra aleatória simples de tamanho n = 51, pelo método dos mínimos quadrados ordinários, a estimativa da variância υ foi igual 3. A variância amostral da variável y é 42."
+   }
+  ]
+ },
+ {
+  "id": "alceeconomista-2021-68",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma série temporal é gerada por um modelo na forma Xₜ = 0,23Xₜ₋₁ + aₜ − 0,23aₜ₋₁, em que t ∈ ℤ é um índice que representa o tempo; aₜ é um ruído branco no tempo t, tendo média nula e variância constante; e Xₜ denota que a variável aleatória X é observada no instante de tempo t."
+   }
+  ],
+  "statement": "Com base nessas informações, infere-se que a correlação linear entre Xₜ e Xₜ₋₁ é igual a",
+  "options": [
+   "−0,46.",
+   "+ 0,46.",
+   "−0,23.",
+   "0,00.",
+   "+ 0,23."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-69",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma amostra aleatória simples de tamanho n = 5 foi retirada de uma distribuição cuja função de densidade de probabilidade é dada por f(x) = e^(−(x−τ)), se x ≥ τ; e f(x) = 0, se x < τ. Se essa amostra for constituída pelos números 5,7; 4,3; 3,9; 3,0 e 3,1, então o valor da estimativa de máxima verossimilhança do parâmetro τ é igual a",
+  "options": [
+   "3,0.",
+   "3,9.",
+   "4,0.",
+   "5,7.",
+   "4,3."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ },
+ {
+  "id": "alceeconomista-2021-70",
+  "exam": "alceeconomista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo (Ciências Econômicas)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho 225 será retirada de uma distribuição normal, com média desconhecida μ e desvio padrão igual a 15, com o propósito de se testar a hipótese nula H₀: μ ≤ 20 contra a hipótese alternativa H₁: μ > 20 sob o nível de significância α = 2,5%."
+   }
+  ],
+  "statement": "Com respeito a essa situação, sabendo que a média amostral foi igual a 21 e que P(Z ≤ 1,96) = 0,975, em que Z denota a distribuição normal padrão, assinale a opção correta.",
+  "options": [
+   "A probabilidade de ocorrência do erro do tipo I no referido teste de hipóteses é igual ou inferior a 0,02.",
+   "Sob o nível de significância α = 2,5%, conclui-se que a hipótese nula deve ser rejeitada, já que o valor da média amostral foi superior a 20.",
+   "No teste de hipóteses em tela, a probabilidade de ocorrer o erro do tipo II é um valor constante, igual a 0,025.",
+   "O nível descritivo do teste (P-valor) foi superior a 0,025.",
+   "Os resultados do teste de hipóteses em questão permitem concluir, com 97,5% de confiança, que o valor do parâmetro desconhecido μ está no intervalo [18,04; 21,96]."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_005_01.PDF"
+ }
+]

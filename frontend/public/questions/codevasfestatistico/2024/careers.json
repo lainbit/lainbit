@@ -1,0 +1,1558 @@
+[
+ {
+  "id": "codevasfestatistico-2024-61",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Sabendo que Z₁ e Z₂ são cópias independentes de uma distribuição normal padrão e considerando a razão R = Z₁/Z₂, julgue os próximos itens."
+   }
+  ],
+  "statement": "A diferença D = Z₁ − Z₂ e a soma S = Z₁ + Z₂ são variáveis aleatórias normais independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-62",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Sabendo que Z₁ e Z₂ são cópias independentes de uma distribuição normal padrão e considerando a razão R = Z₁/Z₂, julgue os próximos itens."
+   }
+  ],
+  "statement": "P(R² > 1) = 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-63",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Sabendo que Z₁ e Z₂ são cópias independentes de uma distribuição normal padrão e considerando a razão R = Z₁/Z₂, julgue os próximos itens."
+   }
+  ],
+  "statement": "A soma dos quadrados Z₁² + Z₂² se distribui conforme uma distribuição χ² com dois graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-64",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Sabendo que Z₁ e Z₂ são cópias independentes de uma distribuição normal padrão e considerando a razão R = Z₁/Z₂, julgue os próximos itens."
+   }
+  ],
+  "statement": "A média da distribuição da razão R é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-65",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Sabendo que Z₁ e Z₂ são cópias independentes de uma distribuição normal padrão e considerando a razão R = Z₁/Z₂, julgue os próximos itens."
+   }
+  ],
+  "statement": "A variância do quadrado da razão, R², é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-66",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que X seja uma variável aleatória absolutamente contínua cuja função de distribuição acumulada seja representada por F(x), na qual x ∈ ℝ, julgue os próximos itens, referentes à transformação Y = F(X)."
+   }
+  ],
+  "statement": "P(Y < 0,95) = 0,90.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-67",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que X seja uma variável aleatória absolutamente contínua cuja função de distribuição acumulada seja representada por F(x), na qual x ∈ ℝ, julgue os próximos itens, referentes à transformação Y = F(X)."
+   }
+  ],
+  "statement": "E[ln(Y)] ≥ −0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-68",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que X seja uma variável aleatória absolutamente contínua cuja função de distribuição acumulada seja representada por F(x), na qual x ∈ ℝ, julgue os próximos itens, referentes à transformação Y = F(X)."
+   }
+  ],
+  "statement": "A variância de Y é igual a 0,25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-69",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que X seja uma variável aleatória absolutamente contínua cuja função de distribuição acumulada seja representada por F(x), na qual x ∈ ℝ, julgue os próximos itens, referentes à transformação Y = F(X)."
+   }
+  ],
+  "statement": "A mediana de Y é igual a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-70",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que X seja uma variável aleatória absolutamente contínua cuja função de distribuição acumulada seja representada por F(x), na qual x ∈ ℝ, julgue os próximos itens, referentes à transformação Y = F(X)."
+   }
+  ],
+  "statement": "Y⁴ segue uma distribuição beta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-76",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para verificar o número x de famílias que seriam atendidas com a instalação de cisternas, foi feito um levantamento por amostragem aleatória simples em 20 municípios, tendo sido obtidos os resultados a seguir."
+   },
+   {
+    "text": "Σ xᵢ = 90 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Σ xᵢ² = 460 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Com base nessas informações e sabendo que os dados apresentam distribuição normal, julgue os itens que se seguem, considerando que: P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(T₁₉ > 2,093) = 0,025, P(T₁₉ > 1,729) = 0,05, P(T₂₀ > 2,086) = 0,025, P(T₂₀ > 1,725) = 0,05, em que Z denota uma variável aleatória normal padrão e Tg representa uma distribuição t de Student com g graus de liberdade."
+   }
+  ],
+  "statement": "Caso se pretenda testar que a média populacional é igual a 5, então a estatística do teste teria 20 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-77",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para verificar o número x de famílias que seriam atendidas com a instalação de cisternas, foi feito um levantamento por amostragem aleatória simples em 20 municípios, tendo sido obtidos os resultados a seguir."
+   },
+   {
+    "text": "Σ xᵢ = 90 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Σ xᵢ² = 460 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Com base nessas informações e sabendo que os dados apresentam distribuição normal, julgue os itens que se seguem, considerando que: P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(T₁₉ > 2,093) = 0,025, P(T₁₉ > 1,729) = 0,05, P(T₂₀ > 2,086) = 0,025, P(T₂₀ > 1,725) = 0,05, em que Z denota uma variável aleatória normal padrão e Tg representa uma distribuição t de Student com g graus de liberdade."
+   }
+  ],
+  "statement": "Em média, a instalação das cisternas beneficiaria mais de 4 famílias por município.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-78",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para verificar o número x de famílias que seriam atendidas com a instalação de cisternas, foi feito um levantamento por amostragem aleatória simples em 20 municípios, tendo sido obtidos os resultados a seguir."
+   },
+   {
+    "text": "Σ xᵢ = 90 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Σ xᵢ² = 460 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Com base nessas informações e sabendo que os dados apresentam distribuição normal, julgue os itens que se seguem, considerando que: P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(T₁₉ > 2,093) = 0,025, P(T₁₉ > 1,729) = 0,05, P(T₂₀ > 2,086) = 0,025, P(T₂₀ > 1,725) = 0,05, em que Z denota uma variável aleatória normal padrão e Tg representa uma distribuição t de Student com g graus de liberdade."
+   }
+  ],
+  "statement": "O limite inferior do intervalo de 95% de confiança para a média populacional é menor que 4 e o limite superior é maior que 5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-79",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para verificar o número x de famílias que seriam atendidas com a instalação de cisternas, foi feito um levantamento por amostragem aleatória simples em 20 municípios, tendo sido obtidos os resultados a seguir."
+   },
+   {
+    "text": "Σ xᵢ = 90 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Σ xᵢ² = 460 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Com base nessas informações e sabendo que os dados apresentam distribuição normal, julgue os itens que se seguem, considerando que: P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(T₁₉ > 2,093) = 0,025, P(T₁₉ > 1,729) = 0,05, P(T₂₀ > 2,086) = 0,025, P(T₂₀ > 1,725) = 0,05, em que Z denota uma variável aleatória normal padrão e Tg representa uma distribuição t de Student com g graus de liberdade."
+   }
+  ],
+  "statement": "A estimativa da variância da média estimada é maior que 0,2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-80",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para verificar o número x de famílias que seriam atendidas com a instalação de cisternas, foi feito um levantamento por amostragem aleatória simples em 20 municípios, tendo sido obtidos os resultados a seguir."
+   },
+   {
+    "text": "Σ xᵢ = 90 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Σ xᵢ² = 460 (soma para i = 1 a 20)"
+   },
+   {
+    "text": "Com base nessas informações e sabendo que os dados apresentam distribuição normal, julgue os itens que se seguem, considerando que: P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(T₁₉ > 2,093) = 0,025, P(T₁₉ > 1,729) = 0,05, P(T₂₀ > 2,086) = 0,025, P(T₂₀ > 1,725) = 0,05, em que Z denota uma variável aleatória normal padrão e Tg representa uma distribuição t de Student com g graus de liberdade."
+   }
+  ],
+  "statement": "Caso fosse necessário escolher entre a média amostral e a mediana amostral para a estimação da média populacional, a mediana seria a melhor escolha visto que ela melhor representa a tendência central dos dados, além de possuir as quatro propriedades desejáveis de um estimador: não-viesado, suficiente, consistente e eficiente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-81",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na tabela a seguir, são apresentados os dados coletados em um estudo realizado com o objetivo de verificar a associação entre a escolaridade dos produtores rurais e a participação destes em programas de auxílio financeiro do governo federal."
+   },
+   {
+    "text": "participa de programas | escolaridade: até nível fundamental | nível médio | nível superior"
+   },
+   {
+    "text": "sim | 20 | 10 | 5"
+   },
+   {
+    "text": "não | 12 | 20 | 30"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No total foram avaliadas mais de 95 pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-82",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na tabela a seguir, são apresentados os dados coletados em um estudo realizado com o objetivo de verificar a associação entre a escolaridade dos produtores rurais e a participação destes em programas de auxílio financeiro do governo federal."
+   },
+   {
+    "text": "participa de programas | escolaridade: até nível fundamental | nível médio | nível superior"
+   },
+   {
+    "text": "sim | 20 | 10 | 5"
+   },
+   {
+    "text": "não | 12 | 20 | 30"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A estatística qui-quadrado do teste de independência entre as variáveis “participa de programas” e “escolaridade” possui 2 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-83",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na tabela a seguir, são apresentados os dados coletados em um estudo realizado com o objetivo de verificar a associação entre a escolaridade dos produtores rurais e a participação destes em programas de auxílio financeiro do governo federal."
+   },
+   {
+    "text": "participa de programas | escolaridade: até nível fundamental | nível médio | nível superior"
+   },
+   {
+    "text": "sim | 20 | 10 | 5"
+   },
+   {
+    "text": "não | 12 | 20 | 30"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No teste qui-quadrado para a avaliação da independência entre as variáveis “participa de programas” e “escolaridade”, a hipótese nula desse teste é que tais variáveis sejam mutuamente dependentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-84",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na tabela a seguir, são apresentados os dados coletados em um estudo realizado com o objetivo de verificar a associação entre a escolaridade dos produtores rurais e a participação destes em programas de auxílio financeiro do governo federal."
+   },
+   {
+    "text": "participa de programas | escolaridade: até nível fundamental | nível médio | nível superior"
+   },
+   {
+    "text": "sim | 20 | 10 | 5"
+   },
+   {
+    "text": "não | 12 | 20 | 30"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se o p-valor do teste qui-quadrado de independência for inferior a 1%, então, para um nível de significância de 5%, a hipótese nula deverá ser rejeitada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-85",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na tabela a seguir, são apresentados os dados coletados em um estudo realizado com o objetivo de verificar a associação entre a escolaridade dos produtores rurais e a participação destes em programas de auxílio financeiro do governo federal."
+   },
+   {
+    "text": "participa de programas | escolaridade: até nível fundamental | nível médio | nível superior"
+   },
+   {
+    "text": "sim | 20 | 10 | 5"
+   },
+   {
+    "text": "não | 12 | 20 | 30"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Caso o critério escolaridade fosse dividido em apenas duas categorias — “nível médio” e “nível superior” —, então a estatística Z (normal padrão) que compara a proporção de pessoas que participam de algum programa de auxílio financeiro do governo federal com a das pessoas que possuem nível superior é igual à estatística qui-quadrado, uma vez que esta é uma extensão do teste de comparação de duas proporções.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-86",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base em estudos de alguns pesquisadores, acredita-se que os açudes de certa região brasileira possuem profundidade média igual ou inferior a 1,5 m. A fim de verificar essa informação, um instituto independente, que acredita que a profundidade média é maior que o relatado, mediu as profundidades de uma amostra de 10 açudes, escolhidos aleatoriamente, obtendo os dados a seguir, em metros."
+   },
+   {
+    "text": "2,0 | 1,0 | 1,5 | 1,0 | 1,5 | 2,0 | 1,0 | 1,5 | 1,0 | 0,5"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No caso de a média populacional ser μ = 2, basta calcular poder = 1 − P(x̄ ≥ 1,5|μ = 2) para se determinar o poder do teste, independentemente do nível de significância do teste.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-87",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base em estudos de alguns pesquisadores, acredita-se que os açudes de certa região brasileira possuem profundidade média igual ou inferior a 1,5 m. A fim de verificar essa informação, um instituto independente, que acredita que a profundidade média é maior que o relatado, mediu as profundidades de uma amostra de 10 açudes, escolhidos aleatoriamente, obtendo os dados a seguir, em metros."
+   },
+   {
+    "text": "2,0 | 1,0 | 1,5 | 1,0 | 1,5 | 2,0 | 1,0 | 1,5 | 1,0 | 0,5"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Quanto mais distante a média hipotética estiver da média populacional verdadeira, maior será o poder do teste.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-88",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base em estudos de alguns pesquisadores, acredita-se que os açudes de certa região brasileira possuem profundidade média igual ou inferior a 1,5 m. A fim de verificar essa informação, um instituto independente, que acredita que a profundidade média é maior que o relatado, mediu as profundidades de uma amostra de 10 açudes, escolhidos aleatoriamente, obtendo os dados a seguir, em metros."
+   },
+   {
+    "text": "2,0 | 1,0 | 1,5 | 1,0 | 1,5 | 2,0 | 1,0 | 1,5 | 1,0 | 0,5"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A profundidade média dos açudes, conforme a amostra, é superior a 1,5 m.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-89",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base em estudos de alguns pesquisadores, acredita-se que os açudes de certa região brasileira possuem profundidade média igual ou inferior a 1,5 m. A fim de verificar essa informação, um instituto independente, que acredita que a profundidade média é maior que o relatado, mediu as profundidades de uma amostra de 10 açudes, escolhidos aleatoriamente, obtendo os dados a seguir, em metros."
+   },
+   {
+    "text": "2,0 | 1,0 | 1,5 | 1,0 | 1,5 | 2,0 | 1,0 | 1,5 | 1,0 | 0,5"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Uma hipótese alternativa de um teste para a média populacional poderia ser escrita como H₁: x̄ ≤ 1,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-90",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base em estudos de alguns pesquisadores, acredita-se que os açudes de certa região brasileira possuem profundidade média igual ou inferior a 1,5 m. A fim de verificar essa informação, um instituto independente, que acredita que a profundidade média é maior que o relatado, mediu as profundidades de uma amostra de 10 açudes, escolhidos aleatoriamente, obtendo os dados a seguir, em metros."
+   },
+   {
+    "text": "2,0 | 1,0 | 1,5 | 1,0 | 1,5 | 2,0 | 1,0 | 1,5 | 1,0 | 0,5"
+   },
+   {
+    "text": "Com base nessas informações e nos conceitos de testes de hipóteses, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Considerando-se que os dados seguem uma distribuição normal e sabendo-se que Σ(xᵢ − x̄)² = 2,1 (soma para i = 1 a 10), é correto afirmar que a estatística do teste t de Student para a média populacional é inferior a 1, em valor absoluto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-91",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à estimação pontual e intervalar, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Os intervalos de confiança e de credibilidade propiciam a mesma interpretação do ponto de vista estatístico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-93",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à estimação pontual e intervalar, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso um intervalo de 95% de confiança para determinada característica média seja dado por [22,5; 27,5], então a estimativa pontual é igual a 25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-94",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à estimação pontual e intervalar, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se um intervalo de 95% de confiança para uma dada proporção for dado por [0,25; 0,35], então o erro amostral será de 5%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-95",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à estimação pontual e intervalar, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se um intervalo de 95% de confiança para determinada característica média for dado por [30; 50], então, do ponto de vista frequentista, a probabilidade de a média populacional estar nesse intervalo é de 90%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-96",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear simples na forma M̂ = −10 + 3 × N, em que N denote o número de mãos por cacho produzido por um tipo de bananeira e M̂ represente a massa do cacho ajustada pelo método de mínimos quadrados ordinários, e sabendo que seu coeficiente de explicação é igual a 0,90 e que o tamanho da amostra é de 102 cachos, julgue os próximos itens."
+   }
+  ],
+  "statement": "90% da variação do número de mãos por cacho pode ser explicada pela massa do cacho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-97",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear simples na forma M̂ = −10 + 3 × N, em que N denote o número de mãos por cacho produzido por um tipo de bananeira e M̂ represente a massa do cacho ajustada pelo método de mínimos quadrados ordinários, e sabendo que seu coeficiente de explicação é igual a 0,90 e que o tamanho da amostra é de 102 cachos, julgue os próximos itens."
+   }
+  ],
+  "statement": "A estimativa da variância do coeficiente angular do modelo ajustado é igual a 0,01.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-98",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear simples na forma M̂ = −10 + 3 × N, em que N denote o número de mãos por cacho produzido por um tipo de bananeira e M̂ represente a massa do cacho ajustada pelo método de mínimos quadrados ordinários, e sabendo que seu coeficiente de explicação é igual a 0,90 e que o tamanho da amostra é de 102 cachos, julgue os próximos itens."
+   }
+  ],
+  "statement": "O desvio padrão das massas dos cachos é inferior ao desvio padrão dos números de mãos por cacho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-99",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear simples na forma M̂ = −10 + 3 × N, em que N denote o número de mãos por cacho produzido por um tipo de bananeira e M̂ represente a massa do cacho ajustada pelo método de mínimos quadrados ordinários, e sabendo que seu coeficiente de explicação é igual a 0,90 e que o tamanho da amostra é de 102 cachos, julgue os próximos itens."
+   }
+  ],
+  "statement": "A correlação entre M̂ e N é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-101",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "fonte de variação | soma dos quadrados"
+   },
+   {
+    "text": "regressão | 281"
+   },
+   {
+    "text": "erro | 39"
+   },
+   {
+    "text": "total | 320"
+   },
+   {
+    "text": "A tabela de análise de variância precedente diz respeito ao ajuste de um modelo de regressão linear na forma y = β₀ + β₁x₁ + β₂x₂ + ε, em que β₀, β₁ e β₂ denotam os coeficientes do modelo e ε se refere a um erro aleatório normal com média zero e desvio padrão σ. O ajuste é feito pelo critério de mínimos quadrados ordinários e o tamanho da amostra é igual a 81."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O valor da razão F do teste linear geral, cuja hipótese nula é H₀: β₀ = β₁ = β₂ = 0, é igual ou inferior a 10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-102",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "fonte de variação | soma dos quadrados"
+   },
+   {
+    "text": "regressão | 281"
+   },
+   {
+    "text": "erro | 39"
+   },
+   {
+    "text": "total | 320"
+   },
+   {
+    "text": "A tabela de análise de variância precedente diz respeito ao ajuste de um modelo de regressão linear na forma y = β₀ + β₁x₁ + β₂x₂ + ε, em que β₀, β₁ e β₂ denotam os coeficientes do modelo e ε se refere a um erro aleatório normal com média zero e desvio padrão σ. O ajuste é feito pelo critério de mínimos quadrados ordinários e o tamanho da amostra é igual a 81."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A correlação linear entre y e x₁ é superior a 0,95.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-103",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "fonte de variação | soma dos quadrados"
+   },
+   {
+    "text": "regressão | 281"
+   },
+   {
+    "text": "erro | 39"
+   },
+   {
+    "text": "total | 320"
+   },
+   {
+    "text": "A tabela de análise de variância precedente diz respeito ao ajuste de um modelo de regressão linear na forma y = β₀ + β₁x₁ + β₂x₂ + ε, em que β₀, β₁ e β₂ denotam os coeficientes do modelo e ε se refere a um erro aleatório normal com média zero e desvio padrão σ. O ajuste é feito pelo critério de mínimos quadrados ordinários e o tamanho da amostra é igual a 81."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O coeficiente de explicação ajustado é igual a 0,875.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-104",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "fonte de variação | soma dos quadrados"
+   },
+   {
+    "text": "regressão | 281"
+   },
+   {
+    "text": "erro | 39"
+   },
+   {
+    "text": "total | 320"
+   },
+   {
+    "text": "A tabela de análise de variância precedente diz respeito ao ajuste de um modelo de regressão linear na forma y = β₀ + β₁x₁ + β₂x₂ + ε, em que β₀, β₁ e β₂ denotam os coeficientes do modelo e ε se refere a um erro aleatório normal com média zero e desvio padrão σ. O ajuste é feito pelo critério de mínimos quadrados ordinários e o tamanho da amostra é igual a 81."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A estimativa de σ é igual ou superior a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-105",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "fonte de variação | soma dos quadrados"
+   },
+   {
+    "text": "regressão | 281"
+   },
+   {
+    "text": "erro | 39"
+   },
+   {
+    "text": "total | 320"
+   },
+   {
+    "text": "A tabela de análise de variância precedente diz respeito ao ajuste de um modelo de regressão linear na forma y = β₀ + β₁x₁ + β₂x₂ + ε, em que β₀, β₁ e β₂ denotam os coeficientes do modelo e ε se refere a um erro aleatório normal com média zero e desvio padrão σ. O ajuste é feito pelo critério de mínimos quadrados ordinários e o tamanho da amostra é igual a 81."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O desvio padrão amostral da variável resposta é igual a 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-106",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso o órgão governamental tenha o cadastro das pessoas participantes do estudo, então o plano de amostragem aleatória simples será o mais indicado, pois a existência desse cadastro por si só permite excluir outras possibilidades de planos amostrais, como a amostragem estratificada e sistemática.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-107",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso o órgão governamental tenha o cadastro dos participantes do estudo e esse cadastro esteja ordenado pelo CPF ou por ordem alfabética, então os resultados (estimativa pontual e variância) das técnicas amostragem aleatória simples e sistemática podem ser equivalentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-108",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Como a opinião dos moradores é uma variável qualitativa, apenas variando nas categorias de “satisfeito” ou “insatisfeito”, então, para efeitos de cálculo do tamanho amostral de uma amostragem aleatória simples, a variância máxima seria igual a 0,25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-109",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Dada a possibilidade de os dados das pessoas estarem alinhados à unidade da Federação (UF) e dado o fato de não se ter ideia da proporção de pessoas “satisfeitas” ou “insatisfeitas” com a transposição do Rio São Francisco, então o tamanho da amostra de uma amostragem estratificada por UF, com alocação proporcional, seria menor que o tamanho da amostra de uma amostragem aleatória simples.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-110",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Considerando-se que a pesquisa tenha um custo elevado e que não se tem ideia da proporção de pessoas “satisfeitas” ou “insatisfeitas” com a transposição do Rio São Francisco, o tamanho da amostra mínima de uma amostragem aleatória simples, com 95% de confiança e 5% de margem de erro, seria superior a 400 pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-111",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso o questionário aplicado na pesquisa também contemple perguntas de variável quantitativa, como renda e número de dependentes, então o tamanho amostral de uma amostragem aleatória simples, se for utilizada uma proporção de 0,5 para as variáveis dicotômicas, será maior que o tamanho amostral de uma amostragem aleatória simples caso o coeficiente de variação das variáveis quantitativas seja inferior a 50%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-112",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um órgão governamental está desenvolvendo um estudo para avaliar a opinião dos moradores da região Nordeste do Brasil sobre a mudança de sua qualidade de vida após a transposição do Rio São Francisco. Na coleta de dados da pesquisa, feita por meio de questionário, os moradores participantes devem responder apenas se estão satisfeitos ou insatisfeitos com a transposição."
+   },
+   {
+    "text": "Com base nessa situação hipotética e nos conceitos de amostragem e considerando que P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05 e P(Z > 1,28) = 0,10, em que Z representa a distribuição normal padrão, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Considere que o banco de dados disponível para o sorteio da amostra esteja ordenado por alguma variável altamente correlacionada com a opinião dos moradores sobre a mudança em sua qualidade de vida após a transposição do Rio São Francisco. Nesse caso, a variância da amostragem sistemática seria tão ou mais eficiente que uma amostragem aleatória simples.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-113",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O fato de serem selecionados domicílios e o de as características a serem investigadas pertencerem a pessoas fazem que o plano conglomerado seja o mais indicado no estudo, uma vez que cada domicílio é um conglomerado de pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-114",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Suponha que uma das variáveis investigadas no estudo seja a renda e que o erro padrão para essa variável seja igual a 10, calculado como se fosse uma amostragem aleatória simples nessa mesma pesquisa; suponha, ainda, que o efeito do planejamento seja igual a 2. Nesse caso, a variância da amostragem por conglomerados para essa mesma variável seria inferior a 100.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-115",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se todas as pessoas dos domicílios da amostra forem entrevistadas, ou apenas uma amostra dessas pessoas em cada domicílio for entrevistada, então haverá uma amostragem conglomerada em 1 estágio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-116",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O peso amostral do i-ésimo domicílio amostrado, sabendo-se que nele moram 5 pessoas e fazendo-se uma seleção com probabilidade proporcional ao tamanho, é inferior a 100.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-117",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Em uma amostragem por conglomerados em dois estágios, em que as unidades primárias de seleção são selecionadas com probabilidade proporcional ao tamanho, uma forma de fazer o plano amostral autoponderado, ou seja, com o mesmo peso para todas as unidades, é selecionar uma quantidade fixa de unidades secundárias de seleção.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-118",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se os domicílios amostrados tivessem 2,5 moradores, em média, então o peso amostral do plano de amostragem aleatória simples seria superior a 1.000.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-119",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se o efeito do planejamento for igual a 2 e se os domicílios amostrados tiverem 2,5 moradores, em média, então o tamanho de uma amostra aleatória simples com os mesmos parâmetros do estudo domiciliar será superior a 1.000 pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ },
+ {
+  "id": "codevasfestatistico-2024-120",
+  "exam": "codevasfestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista (Estatística)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo, foram investigadas diversas características de famílias em uma amostra de 400 domicílios, a fim de o governo melhor direcionar as políticas sociais desenvolvidas em prol da população, que é de 2 milhões de pessoas. Com base nessa situação hipotética, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Ao se calcular o tamanho da amostra em uma amostragem por conglomerados em dois estágios, não existe diferença em se calcular, em primeiro lugar, ou a quantidade de unidades primárias de seleção ou a quantidade de unidades secundárias de seleção.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/989_CODEVASF_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CODEVASF_24/arquivos/GAB_DEFINITIVO_989_CODEVASF_007_01.PDF"
+ }
+]

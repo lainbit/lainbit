@@ -1,0 +1,53 @@
+[
+ {
+  "id": "alceanalista-2021-18",
+  "exam": "alceanalista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Uma urna contém 10 bolas idênticas, exceto pela cor: duas bolas são da cor azul e as outras 8 bolas são da cor vermelha. As bolas encontram-se misturadas, aleatoriamente, dentro da urna. Retirando-se, simultaneamente e aleatoriamente, cinco bolas da urna, a probabilidade de a amostra contemplar, exatamente, 1 bola da cor azul e 4 bolas da cor vermelha é igual a"
+   }
+  ],
+  "statement": "\u0002",
+  "options": [
+   "1/5.",
+   "1/4.",
+   "5/9.",
+   "256/625.",
+   "256/3.125."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_CG3_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_CG3_01.PDF"
+ },
+ {
+  "id": "alceanalista-2021-19",
+  "exam": "alceanalista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere um experimento aleatório cujo espaço amostral seja representado por Ω e, ainda, dois eventos aleatórios A e B, tais que A ⊂ B ⊂ Ω. Se as probabilidades de ocorrência dos eventos A e B forem P(A) = 0,2 e P(B) = 0,3, então P(A ∪ B) é igual a",
+  "options": [
+   "0,06.",
+   "0,1.",
+   "0,2.",
+   "0,3.",
+   "0,5."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_CG3_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_CG3_01.PDF"
+ }
+]

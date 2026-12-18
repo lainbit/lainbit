@@ -1,0 +1,887 @@
+[
+ {
+  "id": "ctitecnologista-2024-1",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nas ideias veiculadas no texto CG1A1, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No texto, o exemplo dos problemas relativos à privacidade dos usuários de mídias sociais ilustra uma questão ética restrita à IA.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-2",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nas ideias veiculadas no texto CG1A1, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O primeiro parágrafo do texto versa sobre problemas éticos comuns à IA e a outras tecnologias, bem como sobre problemas éticos decorrentes da sobreposição da IA a outras tecnologias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-3",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nas ideias veiculadas no texto CG1A1, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Segundo o texto, são inéditos os dilemas éticos suscitados pelas inovações empreendidas pela IA.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-4",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nas ideias veiculadas no texto CG1A1, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A argumentação no texto é desenvolvida no sentido de relativizar o papel da IA na geração dos problemas éticos relacionados à tecnologia na atualidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-5",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com base nas ideias veiculadas no texto CG1A1, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Entende-se do texto que a invisibilidade da IA decorre de sua frequente conexão com outras tecnologias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-6",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca de aspectos linguísticos do texto CG1A1, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Sem prejuízo da correção gramatical e dos sentidos do texto, o segmento “combinadas com a IA” (penúltimo período do primeiro parágrafo) poderia ser reescrito como combinadas à IA.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-7",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca de aspectos linguísticos do texto CG1A1, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A coerência das ideias do terceiro período do primeiro parágrafo seria mantida caso a expressão “no entanto” fosse substituída por não obstante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-8",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca de aspectos linguísticos do texto CG1A1, julgue os seguintes itens."
+   }
+  ],
+  "statement": "No último período do texto, a forma verbal “levante” está flexionada no modo imperativo devido ao emprego da conjunção “Embora”.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-9",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca de aspectos linguísticos do texto CG1A1, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A inserção de uma vírgula imediatamente após “lugar” (segundo período do segundo parágrafo), além de gramaticalmente correta, preservaria as relações coesivas e de sentido do texto original.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-10",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Alguns problemas éticos com a inteligência artificial (IA) não são específicos dela. Por exemplo, existem paralelos com outras tecnologias de automação. Considere os robôs industriais que são programados e não são considerados IA, mas que, no entanto, acarretam consequências sociais quando levam ao desemprego. Não só isso, alguns dos problemas da IA estão relacionados às tecnologias com as quais ela está conectada, como mídias sociais e Internet, que, quando combinadas com a IA, nos apresentam novos desafios. É o caso das plataformas de mídia social que usam IA para saber mais sobre seus usuários, o que gera preocupações com a privacidade."
+   },
+   {
+    "text": "Essa ligação com outras tecnologias também significa que muitas vezes a IA não é visível. Isso é assim em primeiro lugar porque já se tornou uma parte arraigada de nossa vida cotidiana. A IA é frequentemente anunciada em aplicativos novos e espetaculares. Mas não devemos nos esquecer da IA que já alimenta plataformas de mídia social, mecanismos de busca e outras mídias e tecnologias que se tornaram parte de nossa experiência cotidiana. A IA está em todo lugar. A linha entre a IA propriamente dita e outras formas de tecnologia pode ser confusa, tornando-se a IA invisível: se os sistemas de IA estão incorporados à tecnologia, tendemos a não os notar. E, se sabemos que há IA envolvida, é difícil dizer se é a IA que cria o problema ou o impacto, ou se é a outra tecnologia conectada à IA."
+   },
+   {
+    "text": "Em certo sentido, não há IA em si: a IA sempre depende de outras tecnologias e está inserida em práticas e procedimentos científicos e tecnológicos mais amplos. Embora ela também levante problemas éticos próprios e específicos, qualquer ética da IA deve estar conectada à ética mais geral das tecnologias de informação e comunicação digital, ética computacional, e assim por diante."
+   },
+   {
+    "text": "Mark Coeckelberg, Ética na inteligência artificial. São Paulo: Ubu Editora, 2023, p. 78 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca de aspectos linguísticos do texto CG1A1, julgue os seguintes itens."
+   }
+  ],
+  "statement": "No segmento “tendemos a não os notar” (penúltimo período do segundo parágrafo), a anteposição da forma pronominal “os” ao verbo “notar” é obrigatória, não sendo admitida a ênclise pronominal, em razão do emprego do vocábulo “não”.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-21",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando a proposição P: Eu topo assumir o cargo, mas só se meu salário aumentar em 100%."
+   }
+  ],
+  "statement": "A negação da proposição P pode ser escrita como: Ou eu topo assumir o cargo, ou meu salário aumenta em 100%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-22",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando a proposição P: Eu topo assumir o cargo, mas só se meu salário aumentar em 100%."
+   }
+  ],
+  "statement": "A negação da proposição P pode ser escrita como: Eu topo assumir o cargo, não só se meu salário aumentar em 100%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-23",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando a proposição P: Eu topo assumir o cargo, mas só se meu salário aumentar em 100%."
+   }
+  ],
+  "statement": "A proposição P é equivalente a: Eu topo assumir o cargo se, e somente se, meu salário aumentar em 100%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-24",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando a proposição P: Eu topo assumir o cargo, mas só se meu salário aumentar em 100%."
+   }
+  ],
+  "statement": "A tabela-verdade da proposição P possui 8 linhas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-25",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Dos 150 servidores de certo órgão, 85 realizam atividades relacionadas à análise de projetos voltados a desenvolvimento científico, e 75 realizam atividades relacionadas à análise de projetos ligados ao progresso tecnológico. Pode haver servidores do órgão que realizam atividades de ambos os tipos de projetos, mas também servidores que não realizam atividades relacionadas a nenhum desses tipos de projetos. Com relação à situação hipotética apresentada, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Pelo menos 10 servidores realizam atividades relacionadas a ambos os tipos de projetos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-27",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Um jogo entre duas pessoas A e B consiste em ambos exporem em riste, simultaneamente, os dedos das duas mãos em quantidades escolhidas por cada jogador. Conta-se o número de dedos em riste e, se tal número for inferior a dez, vence o jogador A; caso contrário, vence o jogador B. É permitido a cada jogador expor as mãos fechadas, situação em que se contabiliza o número de dedos daquele jogador como zero. Tendo como referência a situação hipotética precedente, e considerando que A e B são pessoas normais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Existe uma estratégia que, se adotada pelo jogador B, fará que ele tenha 100% de probabilidade de vencer o jogo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-28",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Um jogo entre duas pessoas A e B consiste em ambos exporem em riste, simultaneamente, os dedos das duas mãos em quantidades escolhidas por cada jogador. Conta-se o número de dedos em riste e, se tal número for inferior a dez, vence o jogador A; caso contrário, vence o jogador B. É permitido a cada jogador expor as mãos fechadas, situação em que se contabiliza o número de dedos daquele jogador como zero. Tendo como referência a situação hipotética precedente, e considerando que A e B são pessoas normais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O espaço amostral associado ao experimento aleatório correspondente a uma realização do jogo possui 20 elementos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-29",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Um jogo entre duas pessoas A e B consiste em ambos exporem em riste, simultaneamente, os dedos das duas mãos em quantidades escolhidas por cada jogador. Conta-se o número de dedos em riste e, se tal número for inferior a dez, vence o jogador A; caso contrário, vence o jogador B. É permitido a cada jogador expor as mãos fechadas, situação em que se contabiliza o número de dedos daquele jogador como zero. Tendo como referência a situação hipotética precedente, e considerando que A e B são pessoas normais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Se cada jogador escolher aleatoriamente a quantidade de dedos que irá expor, ambos possuirão a mesma probabilidade de serem vencedores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-30",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Um jogo entre duas pessoas A e B consiste em ambos exporem em riste, simultaneamente, os dedos das duas mãos em quantidades escolhidas por cada jogador. Conta-se o número de dedos em riste e, se tal número for inferior a dez, vence o jogador A; caso contrário, vence o jogador B. É permitido a cada jogador expor as mãos fechadas, situação em que se contabiliza o número de dedos daquele jogador como zero. Tendo como referência a situação hipotética precedente, e considerando que A e B são pessoas normais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O número de maneiras distintas de os jogadores exporem seus dedos, antes da contagem, é igual a 100.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-31",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos básicos de hardware e software, de rede de computadores e de noções de sistemas operacionais, julgue os próximos itens."
+   }
+  ],
+  "statement": "A capacidade de um computador de processar informação é inversamente proporcional à quantidade de núcleos do processador.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-32",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos básicos de hardware e software, de rede de computadores e de noções de sistemas operacionais, julgue os próximos itens."
+   }
+  ],
+  "statement": "Um sistema operacional tem como função principal gerenciar e dar suporte a operações de software, de hardware e de redes de computação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-33",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos básicos de hardware e software, de rede de computadores e de noções de sistemas operacionais, julgue os próximos itens."
+   }
+  ],
+  "statement": "A unidade central de processamento (CPU) de um computador possui uma unidade de controle, que interpreta as instruções, e uma unidade lógica aritmética, que executa as operações básicas e lógicas nos dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-34",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Análise de dados descritiva refere-se ao tipo de análise que se baseia em técnicas estatísticas e mineração de dados para prever o que vai acontecer em um contexto organizacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-35",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se uma empresa fizer o levantamento da altura de certa população, então, nesse caso, a altura será considerada um dado numérico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-36",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e n.º 14.129/2021, bem como na Instrução Normativa SGD/ME n.º 94/2022, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No processo de contratação de soluções de tecnologia da informação e comunicação de acordo com a Instrução Normativa SGD/ME n.º 94/2022, primeiramente é feita a seleção do fornecedor, em seguida, o planejamento da contratação e, por fim, a gestão do contrato.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-37",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e n.º 14.129/2021, bem como na Instrução Normativa SGD/ME n.º 94/2022, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Instrução Normativa SGD/ME n.º 94/2022 proíbe a contratação de mais de uma solução de tecnologia da informação e comunicação em um único contrato.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-38",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e n.º 14.129/2021, bem como na Instrução Normativa SGD/ME n.º 94/2022, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Conforme a LGPD, o tratamento de dados pessoais consiste em toda operação realizada com dados pessoais, como as que se refiram a coleta, produção, acesso, transmissão, processamento e eliminação desses dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-39",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e n.º 14.129/2021, bem como na Instrução Normativa SGD/ME n.º 94/2022, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A LGPD se aplica, entre outros casos, ao tratamento de dados realizado para fins exclusivos de segurança pública ou defesa nacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ },
+ {
+  "id": "ctitecnologista-2024-40",
+  "exam": "ctitecnologista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Pesquisador e Tecnologista",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e n.º 14.129/2021, bem como na Instrução Normativa SGD/ME n.º 94/2022, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O incentivo à participação social no controle e na fiscalização da administração pública está incluído entre os princípios e diretrizes do Governo Digital e da eficiência pública.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/922_MCTI_RENATO_ARCHER_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CTI_23/arquivos/GAB_DEFINITIVO_922_MCTI_RENATO_ARCHER_CG1_01.PDF"
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "id": "fubtecnicoti-2025-24",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca do sistema operacional Windows, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No Windows, ao mover um arquivo de uma pasta para outra dentro do mesmo disco, o arquivo é duplicado e permanece nas duas pastas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-25",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca do sistema operacional Windows, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O atalho Ctrl + Z pode ser utilizado no Windows Explorer para desfazer a última ação realizada, como as ações de exclusão ou movimentação de arquivos, por exemplo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-26",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca do sistema operacional Windows, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Um backup incremental copia novamente todos os arquivos do sistema, independentemente de terem sido modificados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-28",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca do sistema operacional Windows, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No Windows Explorer, selecionando-se a opção Detalhes no menu Visualizar, é possível visualizar detalhes dos arquivos, como data de modificação, tipo e tamanho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-32",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao Microsoft Office 365, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Reuniões gravadas no Teams não ficam disponíveis automaticamente no OneDrive ou no SharePoint.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-33",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao Microsoft Office 365, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Outlook permite configurar regras automáticas para mover, marcar ou responder e-mails conforme critérios definidos pelo usuário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-34",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao Microsoft Office 365, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No Excel, ao aplicar o recurso de proteção a uma planilha, não é possível permitir que determinados usuários insiram dados em células específicas sem compartilhar a senha de proteção.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-35",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao Microsoft Office 365, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As funções XLOOKUP e FILTER do Excel do Office 365 são compatíveis com todas as versões anteriores do Excel.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-36",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao Microsoft Office 365, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Não é possível inserir vídeos em apresentações do PowerPoint; apenas imagens e textos podem ser adicionados aos slides.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-37",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de redes de computadores, julgue os próximos itens."
+   }
+  ],
+  "statement": "No Google, o sitemap é uma representação gráfica das funcionalidades disponíveis em uma URL.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-38",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de redes de computadores, julgue os próximos itens."
+   }
+  ],
+  "statement": "Quando identifica URLs diferentes mas com o mesmo conteúdo, o rastreador do Google cria uma nova URL que será incorporada ao seu índice.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-40",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de redes de computadores, julgue os próximos itens."
+   }
+  ],
+  "statement": "O rastreador Googlebot faz uma análise de conteúdo e significado das páginas web indexadas pelo Google.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-41",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a vírus e antivírus, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Um vírus multipartite utiliza diversos métodos para infectar o computador, começando pela memória e se espalhando pelos demais componentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-42",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a vírus e antivírus, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Rootkit é um tipo de vírus que liberam acesso ao computador para softwares não autorizados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-44",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de firewall e aplicativos de segurança, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A filtragem por pacote, oferecida exclusivamente nos firewalls de hardware, compara cada pacote a uma lista de permissões.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ },
+ {
+  "id": "fubtecnicoti-2025-46",
+  "exam": "fubtecnicoti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico de Tecnologia da Informação",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de firewall e aplicativos de segurança, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O firewall do tipo proxy espelha o computador, fornecendo uma barreira de proteção contra invasores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_CB4_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_CB4_01.pdf"
+ }
+]

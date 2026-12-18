@@ -1,0 +1,702 @@
+[
+ {
+  "id": "apexcontabil-2022-51",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A ciência contábil enquanto ciência da gestão patrimonial é concepção atribuída à escola de doutrinadores contábeis denominada",
+  "options": [
+   "contismo.",
+   "controlismo.",
+   "patrimonialismo.",
+   "personalismo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-52",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um instrumento patrimonial emitido por uma entidade, ao ser recomprado pelo seu emitente, deve ser registrado contabilmente no",
+  "options": [
+   "ativo.",
+   "patrimônio líquido.",
+   "resultado.",
+   "passivo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-53",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em dado exercício social, uma entidade apresentou passivo a descoberto."
+   }
+  ],
+  "statement": "Nessa situação,",
+  "options": [
+   "o passivo é insuficiente para financiar todo o ativo.",
+   "a soma modular do ativo com o patrimônio líquido é igual ao passivo.",
+   "o montante do patrimônio líquido supera o do passivo.",
+   "a diferença entre o total do ativo e o total do passivo é igual a zero."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-54",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Um evento foi escriturado corretamente conforme se segue."
+   },
+   {
+    "text": "debite – contas a pagar"
+   },
+   {
+    "text": "credite – caixa"
+   },
+   {
+    "text": "credite – desconto obtido"
+   }
+  ],
+  "statement": "Essa contabilização expressa um fato patrimonial",
+  "options": [
+   "modificativo aumentativo.",
+   "misto.",
+   "permutativo.",
+   "modificativo diminutivo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-55",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Considere o conjunto de contas a seguir, extraído do plano de contas de determinada entidade."
+   },
+   {
+    "text": "caixa"
+   },
+   {
+    "text": "contas a receber"
+   },
+   {
+    "text": "estoques"
+   },
+   {
+    "text": "ajuste de ativo a valor presente"
+   },
+   {
+    "text": "imobilizado"
+   },
+   {
+    "text": "depreciação acumulada"
+   },
+   {
+    "text": "duplicatas descontadas"
+   },
+   {
+    "text": "contas a pagar"
+   },
+   {
+    "text": "juros passivos a transcorrer"
+   },
+   {
+    "text": "capital social"
+   },
+   {
+    "text": "ações em tesouraria"
+   }
+  ],
+  "statement": "No rol de contas apresentado, existem",
+  "options": [
+   "seis contas de natureza credora.",
+   "quatro contas retificadoras ou redutoras.",
+   "sete contas de natureza devedora e uma de dupla natureza.",
+   "sete contas do ativo e duas contas do passivo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-56",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um plano de contas contábil, para ser completo, deve conter, pelo menos,",
+  "options": [
+   "o elenco de contas.",
+   "a descrição e a forma de escrituração das contas.",
+   "o elenco e a função das contas.",
+   "a descrição e o elenco de contas."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-57",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada entidade apurou seus indicadores econômico-financeiros em um momento em que seus itens de caráter permanente (imobilizado, intangível e outros) somavam R$ 2,5 milhões, valor idêntico ao do seu patrimônio líquido. O ativo total representava três vezes esse valor."
+   }
+  ],
+  "statement": "Nessas condições, a liquidez geral dessa entidade no momento analisado era igual a",
+  "options": [
+   "0,25.",
+   "0,50.",
+   "0,75.",
+   "1,00."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-59",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta o método de contabilização e avaliação de investimentos pelo qual uma participação societária é inicialmente avaliada pelo seu custo de aquisição e que, posteriormente, é ajustado para refletir a participação do investidor sobre os ativos líquidos da investida.",
+  "options": [
+   "método de valor justo",
+   "método de equivalência patrimonial",
+   "método do custo histórico atualizado",
+   "método do custo como base de valor"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-61",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção que apresenta características que dizem respeito à contribuição de melhoria.",
+  "options": [
+   "tributo vinculado, fiscal, com caráter redistributivo",
+   "tributo não vinculado, fiscal, sem caráter redistributivo",
+   "tributo não vinculado, extrafiscal, sem caráter redistributivo",
+   "tributo vinculado, extrafiscal, com caráter redistributivo"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-62",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Caracteriza-se como um fato gerador para a cobrança de taxa decorrente do exercício do poder de polícia",
+  "options": [
+   "a utilização de propriedade pertencente ao Estado por parte de empresas privadas.",
+   "a concessão de licença para a localização e o funcionamento de estabelecimento comercial em um município.",
+   "o fornecimento de energia elétrica à população por parte do Estado em caráter compulsório.",
+   "a execução de obras de abastecimento de água potável por parte do Estado que resulte valorização de imóveis de propriedade privada."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-63",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 32 – Tributos sobre o lucro, o passivo fiscal diferido tem como origem",
+  "options": [
+   "o tributo devido sobre o lucro tributável do período.",
+   "as diferenças temporárias tributáveis.",
+   "as diferenças temporárias dedutíveis.",
+   "a compensação futura de prejuízos fiscais não utilizados."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-64",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O imposto de renda incidente sobre os salários dos empregados deverá ser retido na fonte pelo empregador, o qual, no momento da retenção, efetuará um lançamento contábil",
+  "options": [
+   "a débito de despesas de imposto de renda e crédito de imposto de renda a pagar.",
+   "a débito de imposto de renda a pagar e a crédito de despesas de imposto de renda.",
+   "a débito de imposto de renda a recolher e a crédito de despesas com salários.",
+   "a débito de despesas com salários e a crédito de imposto de renda a recolher."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-65",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, com base na legislação que disciplina a arrecadação e o recolhimento das contribuições devidas à Seguridade Social."
+   },
+   {
+    "text": "I As empresas são responsáveis pela arrecadação das contribuições de trabalhadores avulsos que a elas prestem serviços."
+   },
+   {
+    "text": "II As contribuições dos segurados empregados devem ser recolhidas pela empresa empregadora até o dia 20 do mês subsequente ao da competência."
+   },
+   {
+    "text": "III As empresas integrantes do mesmo grupo econômico devem responder, solidariamente, pela arrecadação e pelo recolhimento de contribuições devidas à Seguridade Social."
+   },
+   {
+    "text": "IV As empresas devem informar aos empregados, mensalmente, os valores recolhidos sobre o total de sua remuneração ao INSS."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Apenas os itens III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-66",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que corresponde ao tributo que deve ser contemplado no cálculo do custo da matéria-prima utilizada no processo produtivo de uma empresa industrial, cujo produto será posto à venda aos seus clientes quando do término da sua fabricação.",
+  "options": [
+   "Contribuição para o Financiamento da Seguridade Social (COFINS) não cumulativo",
+   "Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS)",
+   "Imposto de importação (II)",
+   "Imposto sobre Produtos Industrializados (IPI)"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-67",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. ABC contraiu um empréstimo referenciado em dólar junto a uma instituição financeira no exterior. No mês seguinte à obtenção do empréstimo, o real valorizou-se em relação ao dólar, gerando, para a referida empresa, receitas financeiras decorrentes de variações monetárias."
+   }
+  ],
+  "statement": "Nessa situação hipotética, considerando-se que a Cia. ABC está sujeita ao regime de apuração não cumulativa da Contribuição para Financiamento da Seguridade Social (COFINS), será correto afirmar que as receitas financeiras obtidas pela empresa no mês seguinte à obtenção do empréstimo estarão",
+  "options": [
+   "sujeitas à cobrança da COFINS com base na alíquota zero.",
+   "sujeitas à exclusão da base de cálculo da COFINS.",
+   "isentas da cobrança da COFINS.",
+   "sujeitas à cobrança da COFINS com base na alíquota de 4%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-68",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Descreve uma receita que deve ser contemplada na base de cálculo da contribuição para o Programa de Integração Social (PIS), com a incidência não cumulativa,",
+  "options": [
+   "os ganhos decorrentes da avaliação de ativos e passivos a valor justo.",
+   "os lucros obtidos na venda de bens classificados no ativo circulante.",
+   "os dividendos derivados de participações societárias que tenham sido reconhecidos como receitas.",
+   "o resultado positivo da avaliação de investimentos pelo método da equivalência patrimonial."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-69",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com a Lei Complementar n.º 116/2003, para se tornar fato gerador do Imposto Sobre Serviços de Qualquer Natureza, um serviço",
+  "options": [
+   "deve constituir-se como atividade preponderante do prestador.",
+   "não deve contemplar o fornecimento de mercadorias.",
+   "não deve ser proveniente do exterior do país.",
+   "deve enquadrar-se em uma lista de serviços sujeitos à incidência do imposto, independentemente da denominação que o referido serviço tenha recebido do seu prestador."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-71",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se um investidor desejar fazer uma aplicação que resulte em maior rendimento ao final de um período, para uma taxa de juros expressa ao ano, então o sistema que melhor atenderá a esse objetivo será o",
+  "options": [
+   "sistema de capitalização composto, que sempre proporciona maior retorno do que o de juros simples, independentemente do prazo.",
+   "sistema de juros simples ou o sistema de juros compostos, que proporcionam retornos equivalentes para um mesmo prazo.",
+   "sistema de juros simples, que proporciona maiores retornos para prazos inferiores a um ano.",
+   "sistema de juros compostos, que proporciona maiores retornos para prazos inferiores a um ano."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-72",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Para uma aplicação prefixada, de único resgate e sujeita a juros compostos, o valor dos juros será",
+  "options": [
+   "igual ao valor do resgate menos o valor da aplicação.",
+   "igual ao valor da aplicação, deduzido o valor do resgate.",
+   "igual à taxa de juros multiplicada pelo prazo da operação.",
+   "igual à taxa de juros multiplicada pelo prazo da operação e somada ao valor do resgate."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-73",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se um empréstimo de R$ 100.000, feito à taxa de juros de 2% ao mês no regime de capitalização simples, for amortizado cinco meses após a contratação, então o valor a ser pago ao final desse período será",
+  "options": [
+   "R$ 100.002.",
+   "R$ 102.000.",
+   "R$ 110.000.",
+   "R$ 120.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-74",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Duas taxas de juros são proporcionais quando",
+  "options": [
+   "são taxas de juros simples.",
+   "são taxas de juros compostos.",
+   "são taxas de juros simples e geram o mesmo rendimento para igual período.",
+   "são taxas de juros compostos e uma é um múltiplo da outra."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-75",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere que determinada empresa tenha contraído um empréstimo de R$ 200.000 e, após seis meses, tenha pagado R$ 260.000 por esse empréstimo. Nesse caso, a taxa equivalente ao ano foi de",
+  "options": [
+   "30%.",
+   "69%.",
+   "79%.",
+   "90%."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-76",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se, em oito meses, uma aplicação render uma taxa equivalente a 20% ao ano, então, assumindo-se 1,20^(8/12) = 1,13, a taxa proporcional dessa aplicação em 12 meses será",
+  "options": [
+   "superior a 19% e inferior a 20%.",
+   "superior a 18% e inferior a 19%.",
+   "superior a 20%.",
+   "inferior a 18%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-77",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um investidor comprou, por R$ 800, um título com valor futuro de R$ 1.000 e ficou com ele por 600 dias úteis."
+   }
+  ],
+  "statement": "Nesse caso, admitindo-se que um ano possua 252 dias úteis, a taxa efetiva ao ano dessa operação foi de",
+  "options": [
+   "1,25^(252/600) − 1.",
+   "1,25^(252/600).",
+   "1,25^(600/252).",
+   "800 × 1,25¹²."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-78",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa possui dívida bancária estruturada em três parcelas, à taxa de juros de 2% ao mês, da seguinte forma:"
+   },
+   {
+    "text": "a primeira no valor de R$ 3.000, com vencimento em 1 mês e valor presente igual a R$ 2.941;"
+   },
+   {
+    "text": "a segunda no valor de R$ 2.000, com vencimento em 3 meses e valor presente igual a R$ 1.884; e"
+   },
+   {
+    "text": "a terceira no valor de R$ 1.000, com vencimento em 10 meses e valor presente igual a R$ 888."
+   },
+   {
+    "text": "Prevendo dificuldades em seu fluxo de caixa, a empresa propôs renegociação para pagar sua dívida em duas parcelas iguais, uma com vencimento em 9 meses e a outra com vencimento em 17 meses."
+   }
+  ],
+  "statement": "A partir dessas informações, e considerando-se que 1,02⁹ ≈ 1,2 e 1,02¹⁷ ≈ 1,4, é correto afirmar que o valor de cada parcela da dívida renegociada estará entre",
+  "options": [
+   "R$ 2.000 e R$ 2.500.",
+   "R$ 2.500 e R$ 3.000.",
+   "R$ 3.000 e R$ 3.500.",
+   "R$ 3.500 e R$ 4.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-79",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se um investidor tiver aplicado R$ 1.000 em um título que rende 10% ao ano em juros simples, então o prazo necessário para que o valor investido triplique será de",
+  "options": [
+   "5 anos.",
+   "10 anos.",
+   "20 anos.",
+   "25 anos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ },
+ {
+  "id": "apexcontabil-2022-80",
+  "exam": "apexcontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Processos Contábeis)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Para uma mesma taxa nominal expressa ao ano, é preferível um empréstimo em que a frequência de capitalização seja realizada",
+  "options": [
+   "mensalmente.",
+   "bimestralmente.",
+   "semestralmente.",
+   "anualmente."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/GAB_DEFINITIVO_710_APEX_BRASIL_003_01.PDF"
+ }
+]

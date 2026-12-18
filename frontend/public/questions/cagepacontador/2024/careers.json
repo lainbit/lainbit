@@ -1,0 +1,736 @@
+[
+ {
+  "id": "cagepacontador-2024-34",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme a mais recente estrutura conceitual da contabilidade, assinale a opção que apresenta um conjunto de demonstrações contábeis.",
+  "options": [
+   "Demonstração da posição financeira, balanço patrimonial, demonstração do resultado do exercício, demonstração das mutações do patrimônio líquido, demonstração de lucros ou prejuízos acumulados e notas explicativas.",
+   "Balanço patrimonial, demonstração do resultado do exercício, demonstração do fluxo de caixa, demonstração das mutações do patrimônio líquido e demonstração do resultado abrangente.",
+   "Balanço patrimonial, demonstração do resultado abrangente, demonstração dos fluxos de caixa, demonstração das mutações do patrimônio líquido, demonstração de lucros ou prejuízos acumulados e notas explicativas.",
+   "Demonstração da posição financeira, demonstração do resultado abrangente, demonstração dos fluxos de caixa, demonstração das mutações do patrimônio líquido, balanço social e notas explicativas.",
+   "Demonstração da posição financeira, demonstração do resultado abrangente, demonstração dos fluxos de caixa, demonstração das mutações do patrimônio líquido, demonstração das origens e aplicações de recursos e notas explicativas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-35",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme a mais recente estrutura conceitual da contabilidade, além de ser resultado de eventos passados e de ter capacidade de geração de benefícios futuros, o ativo de uma entidade deve ser",
+  "options": [
+   "de uso da entidade.",
+   "de propriedade da entidade.",
+   "controlado pela entidade.",
+   "de posse da entidade.",
+   "de domínio da entidade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-36",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A demonstração do resultado abrangente deve incluir, no mínimo:"
+   },
+   {
+    "text": "I as receitas e os rendimentos ganhos no período corrente ou período anterior, independentemente da sua realização em moeda."
+   },
+   {
+    "text": "II o resultado abrangente do período."
+   },
+   {
+    "text": "III o resultado líquido do período."
+   },
+   {
+    "text": "IV cada item dos outros resultados abrangentes classificados conforme sua natureza."
+   },
+   {
+    "text": "V a parcela dos outros resultados abrangentes de empresas investidas reconhecidas por meio do método de equivalência patrimonial."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens I, III e V estão certos.",
+   "Apenas os itens I, IV e V estão certos.",
+   "Apenas os itens I, II, III e IV estão certos.",
+   "Apenas os itens II, III, IV e V estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-37",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "À luz da mais recente estrutura conceitual da contabilidade, assinale a opção correta.",
+  "options": [
+   "Os ativos e passivos devem ser reconhecidos na mesma linha dentro do relatório contábil.",
+   "As demonstrações contábeis elaboradas no pressuposto da premissa da continuidade foram alteradas, considerando o denominado princípio da continuidade.",
+   "Os ativos de longo prazo deixaram de ser classificados dentro das demonstrações contábeis.",
+   "Os ativos e passivos são classificados em circulante e não circulante.",
+   "Foi mantida na íntegra a estrutura prevista na Lei n. o 6.404/1976."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-38",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme a mais recente estrutura conceitual da contabilidade, o balanço patrimonial",
+  "options": [
+   "é um retrato estático das informações de eventos passados da entidade.",
+   "representa de forma exata a realidade da entidade.",
+   "é produzido sem qualquer tipo de estimativa.",
+   "representa os fluxos de caixa passados da entidade.",
+   "é uma projeção dinâmica das informações futuras da entidade."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-39",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Conforme o CPC, a demonstração do resultado abrangente apresenta receitas, despesas e outras mutações que afetam o patrimônio líquido, mas que ainda não foram reconhecidas na demonstração do resultado do exercício. Nesse sentido, também conforme o CPC, os itens que devem ser reconhecidos na DRA incluem:"
+   },
+   {
+    "text": "I o ajuste de avaliação patrimonial relativo a efetiva parcela de ganhos e perdas de instrumentos de hedge em hedge de fluxo de caixa."
+   },
+   {
+    "text": "II despesas antecipadas contabilizadas no ativo circulante e reconhecidas à medida que o tempo transcorre e em estrita obediência ao regime de competência."
+   },
+   {
+    "text": "III os ganhos e perdas originados da conversão de demonstrações contábeis de empresas com operações com o exterior."
+   },
+   {
+    "text": "IV os ajustes originados de avaliação patrimonial relativos aos ganhos e perdas na mensuração de ativos financeiros disponíveis para venda."
+   },
+   {
+    "text": "V os ganhos e perdas atuariais em planos de pensão que gerem benefícios a empregados."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e V estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Apenas os itens III, IV e V estão certos.",
+   "Apenas os itens I, II, III e V estão certos.",
+   "Apenas os itens I, III, IV e V estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-40",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária apresentou as seguintes informações referentes aos exercícios sociais findos em 31/12/2022 e 31/12/2023."
+   },
+   {
+    "text": "2022 (R$) 2023 (R$)"
+   },
+   {
+    "text": "ativo"
+   },
+   {
+    "text": "ativo circulante 7.000 8.000"
+   },
+   {
+    "text": "ativo não circulante 13.000 13.500"
+   },
+   {
+    "text": "ativo total 20.000 21.500"
+   },
+   {
+    "text": "passivo"
+   },
+   {
+    "text": "passivo circulante 5.000 4.000"
+   },
+   {
+    "text": "passivo não circulante 6.000 8.500"
+   },
+   {
+    "text": "patrimônio líquido 9.000 9.000"
+   },
+   {
+    "text": "passivo total 20.000 21.500"
+   }
+  ],
+  "statement": "Com base nessas informações, e considerando as técnicas de análise das demonstrações contábeis, assinale a opção correta.",
+  "options": [
+   "O perfil da dívida da empresa, representado pela relação entre a dívida de curto prazo e a de longo prazo, era de 0,23 em 2023.",
+   "Em 2023, aproximadamente 58% dos ativos da empresa eram financiados com capital de terceiros.",
+   "A análise vertical em 2023 evidencia redução de 2% de participação do ativo circulante no ativo total da empresa em relação a 2022.",
+   "A análise horizontal em 2023 evidencia redução de 20% no capital de terceiros da entidade em relação a 2022.",
+   "Em 2022, a empresa era mais dependente de capital próprio para financiar suas aplicações."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-41",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O Pronunciamento Técnico CPC 46 estabelece uma hierarquia de valor justo em que as informações utilizadas no processo de mensuração do valor justo são classificadas em três níveis distintos. Com relação à essa hierarquia, assinale a opção correta.",
+  "options": [
+   "O nível 1 da categoria de valor justo engloba todos os dados observáveis.",
+   "Os dados não observáveis para ativos e passivos são classificados no nível 3 da hierarquia de valor justo.",
+   "A hierarquia de valor justo leva em consideração a técnica de avaliação utilizada.",
+   "Os preços cotados em mercados ativos para ativos e passivos idênticos são classificados no nível 1, independentemente de serem ajustados.",
+   "Um dado observável que exige um ajuste que utilize um dado não observável resultará em um valor justo classificado no nível 2 da hierarquia de valor justo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-42",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme o que estabelece a Lei n.º 6.404/1976 com relação ao balanço patrimonial,",
+  "options": [
+   "o grupo do patrimônio líquido não faz parte do passivo da empresa.",
+   "as aplicações de recursos em despesas do exercício seguinte são classificadas no ativo não circulante.",
+   "as contas do ativo devem ser dispostas em ordem crescente de liquidez.",
+   "as participações permanentes em outras sociedades devem ser classificadas no intangível.",
+   "se o ciclo operacional da empresa tem duração de seis meses, as obrigações da companhia são classificadas no passivo circulante, quando vencerem no exercício social subsequente."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-43",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 03, a demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento. Conforme o que estabelece esse pronunciamento,",
+  "options": [
+   "as atividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no capital de terceiros da entidade.",
+   "os movimentos entre itens que constituem caixa ou equivalentes de caixa devem ser considerados na demonstração dos fluxos de caixa.",
+   "os recebimentos de caixa resultantes da emissão de debêntures são classificados no fluxo de caixa das atividades de investimento.",
+   "o fluxo de caixa das atividades operacionais deve ser apurado pela entidade, utilizando-se, exclusivamente, o método direto.",
+   "a entidade que utiliza o método indireto para apurar o fluxo de caixa das atividades operacionais deve apresentar a conciliação entre o lucro líquido e o fluxo de caixa líquido das atividades operacionais."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-44",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O usuário da informação contábil que desejar compreender o montante dos resultados apurados que vem sendo distribuído pela empresa aos acionistas na forma de dividendos obterá tal informação ao consultar",
+  "options": [
+   "o relatório dos auditores independentes.",
+   "a demonstração dos resultados abrangentes.",
+   "o relatório da administração.",
+   "a demonstração das mutações do patrimônio líquido.",
+   "a demonstração do resultado do exercício."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-56",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com referência ao princípio da capacidade contributiva, assinale a opção correta.",
+  "options": [
+   "A capacidade contributiva é um princípio que se aplica exclusivamente aos impostos indiretos.",
+   "O princípio em consideração impede a progressividade na tributação.",
+   "O princípio em questão permite a discriminação arbitrária entre contribuintes com a mesma capacidade econômica.",
+   "A capacidade contributiva é um princípio aplicável apenas aos impostos diretos.",
+   "O princípio em apreço determina que a tributação deve ser proporcional à capacidade econômica do contribuinte."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-57",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Conforme o princípio da legalidade tributária, previsto na Constituição Federal de 1988 (CF), tributos",
+  "options": [
+   "podem ser criados por resolução do Senado Federal.",
+   "podem ser instituídos por portarias ministeriais.",
+   "podem ser instituídos por decretos executivos.",
+   "só podem ser instituídos ou aumentados por lei.",
+   "podem ser cobrados retroativamente."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-58",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, relativos a tributos."
+   },
+   {
+    "text": "I Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada."
+   },
+   {
+    "text": "II Imposto é uma espécie de tributo que tem como fato gerador uma atuação estatal específica, diretamente referida ao contribuinte."
+   },
+   {
+    "text": "III Taxa é uma espécie de tributo que tem como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-59",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Ainda com relação a tributos, julgue os itens que se seguem."
+   },
+   {
+    "text": "I A contribuição de melhoria é uma espécie de tributo cujo fato gerador é a valorização imobiliária decorrente de obra pública."
+   },
+   {
+    "text": "II Empréstimos compulsórios são tributos cuja cobrança pode ocorrer em situações excepcionais, como calamidade pública, guerra externa ou sua iminência, conforme previsto na CF."
+   },
+   {
+    "text": "III As contribuições especiais são destinadas ao financiamento da seguridade social e, por isso, são consideradas como impostos."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-60",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com a Lei Complementar n.º 87/1996, conhecida como Lei Kandir, o ICMS",
+  "options": [
+   "pode ser submetido à compensação do valor do imposto devido em cada operação com o montante cobrado nas anteriores, sendo um imposto não-cumulativo.",
+   "incide exclusivamente sobre mercadorias importadas e ativos digitais.",
+   "é um imposto cumulativo que incide em cada etapa de comercialização.",
+   "não permite a compensação do valor do imposto devido em operações anteriores.",
+   "tem suas alíquotas fixadas pela União."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-61",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "À luz das disposições da Lei Complementar n. o 116/2003, julgue os próximos itens, pertinentes ao ISS."
+   },
+   {
+    "text": "I O ISS é devido no local do estabelecimento prestador, exceto em algumas hipóteses específicas previstas em lei."
+   },
+   {
+    "text": "II O ISS não incide sobre a prestação de serviços de administração de fundos quaisquer e de consórcios."
+   },
+   {
+    "text": "III A lista de serviços sujeitos ao ISS está contida na própria lei em apreço e pode ser alterada por lei ordinária municipal."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II está certo.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-62",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O PIS/PASEP",
+  "options": [
+   "incide sobre a folha de salários de todas as empresas.",
+   "incide sobre a receita bruta das empresas, podendo ser apurado pelo regime cumulativo ou não cumulativo.",
+   "incide apenas sobre as receitas de exportação.",
+   "é de competência dos estados.",
+   "tem a mesma alíquota para todas as empresas, independentemente do regime de apuração."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-63",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com a legislação vigente, uma empresa de médio porte pode optar por apurar o IRPJ pelo lucro real. Nesse caso, a periodicidade mínima de apuração do lucro real poderá ser",
+  "options": [
+   "trimestral.",
+   "mensal.",
+   "anual.",
+   "semestral.",
+   "bimestral."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-64",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Conforme a legislação vigente, o percentual da receita bruta que deve ser considerado como base para o cálculo do RIPJ de uma empresa comercial de revenda de mercadorias que opte pelo regime de lucro presumido é igual a",
+  "options": [
+   "20%.",
+   "15%.",
+   "8%.",
+   "12%.",
+   "32%."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-65",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, acerca do regime de tributação pelo lucro arbitrado."
+   },
+   {
+    "text": "I O lucro arbitrado pode ser utilizado quando a empresa deixa de cumprir as obrigações acessórias relativas à escrituração contábil."
+   },
+   {
+    "text": "II A base de cálculo do lucro arbitrado é determinada pela aplicação de percentuais fixados pela legislação sobre a receita bruta ou sobre outra base de cálculo definida."
+   },
+   {
+    "text": "III O lucro arbitrado é opcional para as empresas, independentemente de qualquer situação específica."
+   }
+  ],
+  "statement": "Assinale opção correta.",
+  "options": [
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-66",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a CF, é assegurada, nos termos da lei, à União, aos estados, ao DF e aos municípios a participação no resultado da exploração de recursos",
+  "options": [
+   "florestais.",
+   "marítimos.",
+   "agrícolas e dos oriundos de energia atômica.",
+   "naturais renováveis.",
+   "hídricos para fins de geração de energia elétrica e recursos minerais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-67",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Se um empréstimo de R$ 315.000 for pago em duas parcelas anuais e consecutivas com uma taxa de juros de 10% ao ano, utilizando-se o sistema francês de amortização, então, nesse caso, o valor da prestação desse empréstimo será igual a",
+  "options": [
+   "R$ 157.500.",
+   "R$ 181.500.",
+   "R$ 185.250.",
+   "R$ 189.000.",
+   "R$ 190.575."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-68",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um investimento de R$ 30.000 foi realizado em um fundo que teve rentabilidade de 10% ao ano nos dois primeiros anos. No início do terceiro ano de investimento, um aporte adicional foi realizado no valor de R$ 15.000."
+   }
+  ],
+  "statement": "Nessa situação hipotética, supondo que, no terceiro ano, o fundo teve rentabilidade de 20% ao ano e que a capitalização ocorra no regime de juros compostos, então o montante ao final do terceiro ano será igual a",
+  "options": [
+   "R$ 65.340.",
+   "R$ 64.800.",
+   "R$ 63.000.",
+   "R$ 61.560.",
+   "R$ 54.300."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-69",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para a produção de 200 unidades do produto X, no período de trabalho de 4 dias, uma empresa necessita de 10 empregados trabalhando 8 h por dia. Nas proximidades do período de festas, a empresa precisa triplicar a produção de X e, para isso, ela aumenta o número de empregados, mantém a jornada de 8 h por dia e amplia o período de trabalho para 6 dias. Nessa situação hipotética, a quantidade de novos empregados que empresa precisará alocar para atender à demanda triplicada (600 unidades de X) é igual a",
+  "options": [
+   "10.",
+   "15.",
+   "20.",
+   "35.",
+   "45."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ },
+ {
+  "id": "cagepacontador-2024-70",
+  "exam": "cagepacontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "No âmbito dos métodos para avaliação econômica de projetos, o termo payback descontado identifica",
+  "options": [
+   "o tempo necessário que o fluxo de caixa de um investimento leva para igualar o investimento inicial, porém desconsiderando o valor do dinheiro no tempo.",
+   "a diferença entre o valor presente dos fluxos de caixa futuros gerados por um investimento e o valor do investimento inicial.",
+   "a taxa de desconto que torna o valor presente dos fluxos de caixa futuros de um investimento igual ao valor do investimento inicial, resultando em um valor presente líquido nulo.",
+   "a taxa mínima de retorno que um investidor define e espera obter de um investimento para considerá-lo viável.",
+   "o tempo que os fluxos de caixa descontados de um investimento, baseados em uma taxa mínima de atratividade, levam para recuperar o investimento inicial, levando em consideração o valor do dinheiro ao longo do tempo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/GAB_DEFINITIVO_992_CAGEPA_008_01.PDF"
+ }
+]

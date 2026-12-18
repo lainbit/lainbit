@@ -1,0 +1,820 @@
+[
+ {
+  "id": "trf6estatistico-2025-51",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que, em certo tribunal regional, a duração de 1.000 processos encerrados nos últimos dois anos variou entre dois e sessenta meses, com quartis, para os dados levantados, iguais a 12, 18 e 24 meses."
+   }
+  ],
+  "statement": "Se os dados em questão fossem agrupados em intervalos de classe, cujos limites coincidem com os seus quartis, então a média amostral seria superior a 18.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-52",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que, em certo tribunal regional, a duração de 1.000 processos encerrados nos últimos dois anos variou entre dois e sessenta meses, com quartis, para os dados levantados, iguais a 12, 18 e 24 meses."
+   }
+  ],
+  "statement": "O desvio padrão amostral da duração dos 1.000 processos foi igual ou inferior a 36 meses.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-53",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que, em certo tribunal regional, a duração de 1.000 processos encerrados nos últimos dois anos variou entre dois e sessenta meses, com quartis, para os dados levantados, iguais a 12, 18 e 24 meses."
+   }
+  ],
+  "statement": "A duração dos processos, entre 2 e 60 meses, compõe os chamados valores adjacentes, pois todos os dados observados se encontram compreendidos entre os limites inferior e superior do diagrama esquemático (box-plot).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-54",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que, em certo tribunal regional, a duração de 1.000 processos encerrados nos últimos dois anos variou entre dois e sessenta meses, com quartis, para os dados levantados, iguais a 12, 18 e 24 meses."
+   }
+  ],
+  "statement": "O coeficiente quartílico de assimetria é igual a zero.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-56",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duzentos cidadãos foram entrevistados para avaliarem o grau de satisfação por certo serviço público. Nessa pesquisa, cada entrevistado atribuiu uma nota entre zero e 5, em que zero e 5 expressam, respectivamente, o menor e o maior grau de satisfação por esse serviço, sendo a frequência absoluta das notas apresentada na tabela a seguir."
+   },
+   {
+    "text": "nota: frequência absoluta"
+   },
+   {
+    "text": "0: 20"
+   },
+   {
+    "text": "1: 20"
+   },
+   {
+    "text": "2: 30"
+   },
+   {
+    "text": "3: 30"
+   },
+   {
+    "text": "4: 40"
+   },
+   {
+    "text": "5: 60"
+   },
+   {
+    "text": "Com base nesse conjunto de dados, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Para esse caso em particular, a curtose representa uma medida que poderia indicar quão próximos os dados se encontram da hipótese de normalidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-57",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duzentos cidadãos foram entrevistados para avaliarem o grau de satisfação por certo serviço público. Nessa pesquisa, cada entrevistado atribuiu uma nota entre zero e 5, em que zero e 5 expressam, respectivamente, o menor e o maior grau de satisfação por esse serviço, sendo a frequência absoluta das notas apresentada na tabela a seguir."
+   },
+   {
+    "text": "nota: frequência absoluta"
+   },
+   {
+    "text": "0: 20"
+   },
+   {
+    "text": "1: 20"
+   },
+   {
+    "text": "2: 30"
+   },
+   {
+    "text": "3: 30"
+   },
+   {
+    "text": "4: 40"
+   },
+   {
+    "text": "5: 60"
+   },
+   {
+    "text": "Com base nesse conjunto de dados, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A média das notas é igual ou inferior a 3,0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-58",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duzentos cidadãos foram entrevistados para avaliarem o grau de satisfação por certo serviço público. Nessa pesquisa, cada entrevistado atribuiu uma nota entre zero e 5, em que zero e 5 expressam, respectivamente, o menor e o maior grau de satisfação por esse serviço, sendo a frequência absoluta das notas apresentada na tabela a seguir."
+   },
+   {
+    "text": "nota: frequência absoluta"
+   },
+   {
+    "text": "0: 20"
+   },
+   {
+    "text": "1: 20"
+   },
+   {
+    "text": "2: 30"
+   },
+   {
+    "text": "3: 30"
+   },
+   {
+    "text": "4: 40"
+   },
+   {
+    "text": "5: 60"
+   },
+   {
+    "text": "Com base nesse conjunto de dados, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Esse conjunto de dados apresenta assimetria positiva.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-59",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duzentos cidadãos foram entrevistados para avaliarem o grau de satisfação por certo serviço público. Nessa pesquisa, cada entrevistado atribuiu uma nota entre zero e 5, em que zero e 5 expressam, respectivamente, o menor e o maior grau de satisfação por esse serviço, sendo a frequência absoluta das notas apresentada na tabela a seguir."
+   },
+   {
+    "text": "nota: frequência absoluta"
+   },
+   {
+    "text": "0: 20"
+   },
+   {
+    "text": "1: 20"
+   },
+   {
+    "text": "2: 30"
+   },
+   {
+    "text": "3: 30"
+   },
+   {
+    "text": "4: 40"
+   },
+   {
+    "text": "5: 60"
+   },
+   {
+    "text": "Com base nesse conjunto de dados, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O valor do segundo quartil referente à distribuição das notas observadas na amostra em questão é igual a 3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-60",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duzentos cidadãos foram entrevistados para avaliarem o grau de satisfação por certo serviço público. Nessa pesquisa, cada entrevistado atribuiu uma nota entre zero e 5, em que zero e 5 expressam, respectivamente, o menor e o maior grau de satisfação por esse serviço, sendo a frequência absoluta das notas apresentada na tabela a seguir."
+   },
+   {
+    "text": "nota: frequência absoluta"
+   },
+   {
+    "text": "0: 20"
+   },
+   {
+    "text": "1: 20"
+   },
+   {
+    "text": "2: 30"
+   },
+   {
+    "text": "3: 30"
+   },
+   {
+    "text": "4: 40"
+   },
+   {
+    "text": "5: 60"
+   },
+   {
+    "text": "Com base nesse conjunto de dados, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A variância amostral foi superior a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-69",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de probabilidade, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Sendo X uma variável aleatória com variância σ², ao se adicionar uma constante k aos valores da variável, a variância resultante será σ² + k.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-71",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de probabilidade, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em um experimento determinístico, independentemente do número de vezes que o experimento seja repetido nas mesmas condições, os resultados serão sempre os mesmos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-72",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um tribunal do júri é comporto por 25 pessoas, sendo 15 do sexo masculino e 10 do sexo feminino, conforme características descritas na tabela a seguir."
+   },
+   {
+    "text": "masculino: casado, 10; ensino superior completo, 12; com filhos, 8"
+   },
+   {
+    "text": "feminino: casado, 6; ensino superior completo, 10; com filhos, 5"
+   },
+   {
+    "text": "totais: casado, 16; ensino superior completo, 22; com filhos, 13"
+   },
+   {
+    "text": "A partir dessas informações, julgue os próximos itens, sobre probabilidade."
+   }
+  ],
+  "statement": "Sorteando uma pessoa ao acaso, a probabilidade de essa pessoa ser do sexo masculino e possuir filho é de 53,33%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-73",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um tribunal do júri é comporto por 25 pessoas, sendo 15 do sexo masculino e 10 do sexo feminino, conforme características descritas na tabela a seguir."
+   },
+   {
+    "text": "masculino: casado, 10; ensino superior completo, 12; com filhos, 8"
+   },
+   {
+    "text": "feminino: casado, 6; ensino superior completo, 10; com filhos, 5"
+   },
+   {
+    "text": "totais: casado, 16; ensino superior completo, 22; com filhos, 13"
+   },
+   {
+    "text": "A partir dessas informações, julgue os próximos itens, sobre probabilidade."
+   }
+  ],
+  "statement": "Sorteando uma pessoa ao acaso, a probabilidade de essa pessoa ser do sexo masculino com ensino superior ou do sexo feminino com filhos é de 60%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-74",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um tribunal do júri é comporto por 25 pessoas, sendo 15 do sexo masculino e 10 do sexo feminino, conforme características descritas na tabela a seguir."
+   },
+   {
+    "text": "masculino: casado, 10; ensino superior completo, 12; com filhos, 8"
+   },
+   {
+    "text": "feminino: casado, 6; ensino superior completo, 10; com filhos, 5"
+   },
+   {
+    "text": "totais: casado, 16; ensino superior completo, 22; com filhos, 13"
+   },
+   {
+    "text": "A partir dessas informações, julgue os próximos itens, sobre probabilidade."
+   }
+  ],
+  "statement": "Sorteando uma pessoa ao acaso, a probabilidade de essa pessoa não ser casada é de 36%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-76",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um tribunal do júri é comporto por 25 pessoas, sendo 15 do sexo masculino e 10 do sexo feminino, conforme características descritas na tabela a seguir."
+   },
+   {
+    "text": "masculino: casado, 10; ensino superior completo, 12; com filhos, 8"
+   },
+   {
+    "text": "feminino: casado, 6; ensino superior completo, 10; com filhos, 5"
+   },
+   {
+    "text": "totais: casado, 16; ensino superior completo, 22; com filhos, 13"
+   },
+   {
+    "text": "A partir dessas informações, julgue os próximos itens, sobre probabilidade."
+   }
+  ],
+  "statement": "Sorteando uma pessoa ao acaso, a probabilidade de essa pessoa ter filhos, sabendo que ela é do sexo feminino, é de 50%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-77",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de distribuição de probabilidade, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Para uma variável discreta X, que admite valores entre 1 e 3, e cuja distribuição de probabilidade P seja P(X) = 2·K/X, o valor de K será 3/11.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-78",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de distribuição de probabilidade, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Em uma distribuição binomial, as séries de tentativas, ou observações, são constituídas de eventos independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-79",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de distribuição de probabilidade, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "A probabilidade de sair ao menos uma cara em três lançamentos consecutivos de uma moeda não viciada é de aproximadamente 95%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-80",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos conceitos de distribuição de probabilidade, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "As distribuições Normal e de Poisson são exemplos de modelos de distribuição contínua de probabilidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-81",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, em relação à distribuição normal."
+   }
+  ],
+  "statement": "Em uma distribuição normal, sendo Z uma variável aleatória contínua, se a probabilidade P(0 < Z < 2,00) = 0,4772, então P(Z > −2,00) = 0,8544.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-82",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, em relação à distribuição normal."
+   }
+  ],
+  "statement": "Em uma distribuição normal, com função definida por f(x), sendo x uma variável aleatória contínua, o máximo de f(x) é obtido fazendo-se x = m, em que m é a média da normal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-83",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, em relação à distribuição normal."
+   }
+  ],
+  "statement": "Se as notas de um teste se distribuem normalmente em torno da média 74, com o desvio padrão 12, então a nota padronizada correspondente à nota 86 é 1,0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-85",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostras e distribuição de probabilidade, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A distribuição t de Student é utilizada para inferências estatísticas, quando se tem amostras com tamanhos inferiores a 30 elementos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-105",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, em relação às técnicas de amostragem."
+   }
+  ],
+  "statement": "A amostragem sistemática envolve a partição da população em grupos internamente homogêneos de igual tamanho, para evitar viés na estimativa dos parâmetros populacionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-106",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, em relação às técnicas de amostragem."
+   }
+  ],
+  "statement": "Uma amostra aleatória é representativa se for formada por elementos da população que se apresentem voluntariamente para fazer parte do experimento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ },
+ {
+  "id": "trf6estatistico-2025-107",
+  "exam": "trf6estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, em relação às técnicas de amostragem."
+   }
+  ],
+  "statement": "Na amostragem por conglomerados, espera-se que os conglomerados repliquem, o máximo possível, a heterogeneidade da população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_012_01.PDF"
+ }
+]

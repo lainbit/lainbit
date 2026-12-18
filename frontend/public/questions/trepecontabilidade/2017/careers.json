@@ -1,0 +1,472 @@
+[
+ {
+  "id": "trepecontabilidade-2017-24",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base na NBC TG 27 (ativo imobilizado), assinale a opção correta, em relação à depreciação, ao valor depreciável e ao período de depreciação.",
+  "options": [
+   "Os normativos contábeis não permitem que o valor residual de um ativo imobilizado seja aumentado depois de estabelecido.",
+   "A obsolescência técnica proveniente de mudanças ou as melhorias na produção não são consideradas na determinação de vida útil de um ativo.",
+   "O valor depreciável de um ativo imobilizado deve ser apropriado de forma eventual ao longo de sua vida útil.",
+   "A depreciação de um ativo imobilizado deve ser interrompida caso ele seja classificado como ativo mantido para venda.",
+   "O valor depreciável dos ativos imobilizados é determinado pelo seu valor histórico, antes da dedução de seu valor residual."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-25",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "O Tribunal Regional Eleitoral de Pernambuco (TRE/PE) possui, no rol de seus ativos imobilizados, um bem de custo histórico igual a R$ 50.000 e cuja depreciação acumulada equivale a 30% desse valor. Para esse ativo, o TRE/PE apurou um valor justo líquido de despesas de venda de R$ 20.000 e um valor de uso de R$ 28.000."
+   }
+  ],
+  "statement": "Considerando essa situação hipotética, assinale a opção correta de acordo com a NBC TG 01 (redução ao valor recuperável de ativos).",
+  "options": [
+   "Na contabilização da depreciação do ativo imobilizado, faz-se necessário deduzir a perda por desvalorização do ativo, que na situação apresentada é igual a R$ 28.000.",
+   "Na situação apresentada, o custo histórico do ativo equivale a R$ 15.000.",
+   "O tribunal deverá registrar como perda por desvalorização do ativo o valor de R$ 7.000.",
+   "Por ser o custo histórico superior ao valor recuperável, a perda não deve ser contabilizada.",
+   "O valor recuperável do ativo é igual ao valor mínimo entre o valor justo e o valor de uso, ou seja, R$ 20.000 nessa situação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-26",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No dia 31/8/2015, determinada empresa pública firmou contrato de seguros para cobertura de seus ativos para o período equivalente a 1.º/9/2015 a 31/8/2016. Na referida data, a entidade pagou o montante total de R$ 18.000. Em caso de sinistro, o valor da franquia equivale a R$ 1.800 e a empresa poderá receber indenização no montante de até dez vezes o prêmio pago. As demonstrações contábeis da empresa foram feitas de acordo com a legislação societária em 31/12/2015."
+   }
+  ],
+  "statement": "Com base nessas informações, é correto afirmar que",
+  "options": [
+   "a conta Despesas Pagas Antecipadamente, integrante do grupo ativo não circulante, foi apresentada no balanço patrimonial, com saldo de R$ 18.000.",
+   "a conta Seguros a Vencer, integrante do grupo ativo circulante, foi apresentada no balanço patrimonial, com saldo de R$ 12.000.",
+   "o balanço patrimonial apresentou a conta Seguros a Receber, no ativo não circulante, com saldo de R$ 180.000.",
+   "a DRE continha o valor de R$ 4.500, referente à conta Despesas com Seguros, no rol de despesas operacionais.",
+   "a DRE continha o valor de R$ 1.800, referente à conta Despesas com Seguros, no rol de despesas não operacionais."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-27",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a NBC TG Estrutura Conceitual, assinale a opção correta, acerca das características qualitativas da informação contábil.",
+  "options": [
+   "Uma informação contábil é relevante se privilegia a essência contábil sobre a forma legal.",
+   "Uma informação contábil possui os atributos de melhoria se pode ser utilizada por todos os usuários da informação.",
+   "A informação contábil relevante pode ser capaz de fazer diferença na tomada de decisões pelos usuários, mesmo que eles não a levem em consideração.",
+   "A representação fidedigna determina que uma informação contábil deve ser passível de comparação com outras demonstrações contábeis.",
+   "São características qualitativas fundamentais da informação contábil a comparabilidade, a compreensibilidade e a essência sobre a forma."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-29",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "No que se refere aos instrumentos financeiros e às recomendações descritas no Comitê de Pronunciamentos Contábeis, assinale a opção correta.",
+  "options": [
+   "Ativos financeiros ou derivativos cujos pagamentos tenham vencimentos previamente definidos e que satisfaçam as condições de contas a receber devem ser classificados como investimentos mantidos até o vencimento.",
+   "Empréstimos não podem ser classificados como ativos financeiros, em razão de seus valores não serem cotados em mercado ativo.",
+   "O valor de reconhecimento inicial do ativo financeiro, deduzido dos reembolsos de capital, determina o custo de transação.",
+   "Derivativos são instrumentos financeiros que derivam em decorrência específica de alterações das taxas de câmbio, determinando ganho ou perda em relação ao valor de contratação inicial.",
+   "Ativo financeiro adquirido com a finalidade de venda em curto espaço de tempo deverá ser classificado como ativo mantido para negociação."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-30",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando que a demonstração dos fluxos de caixa (DFC) apresenta informações relevantes sobre a capacidade das entidades na geração de caixa, assinale a opção correta.",
+  "options": [
+   "Compõem o fluxo de atividades de investimento os recebimentos de caixa decorrentes de royalties, honorários e comissões, que não entram na apuração do lucro líquido da entidade.",
+   "O valor da venda de ativos de longo prazo não incluídos nos equivalentes de caixa deve ser classificado na DFC como fluxo das atividades de investimento.",
+   "O fluxo de caixa de uma entidade é representado pelo cálculo de entradas de caixa ou equivalentes de caixa em determinado espaço de tempo.",
+   "Uma entidade comercial, tendo adquirido mercadorias para revenda no valor de R$ 80.000, pagando 50% no ato, deverá registrar na DFC uma atividade de financiamento que consumiu caixa no valor de R$ 40.000.",
+   "Caso uma sociedade empresária tenha sido constituída com capital de R$ 200.000, dos quais R$ 100.000 tenham sido integralizados em dinheiro e R$ 60.000 em terrenos, com o saldo restante em capital a integralizar, a DFC deverá apresentar atividades de financiamento que geraram caixa no valor de R$ 140.000."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-31",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O patrimônio líquido é o interesse residual nos ativos da entidade depois de deduzidos todos os seus passivos. A respeito do patrimônio líquido e das contas que o integram, assinale a opção correta.",
+  "options": [
+   "Ações em tesouraria são contas redutoras de patrimônio líquido, por representarem o prejuízo assumido pela entidade ao recomprar suas próprias ações.",
+   "A conta denominada ajuste de avaliação patrimonial tem como função apresentar as diferenças (positivas ou negativas) decorrentes da reavaliação de ativos imobilizados, fixos ou instrumentos financeiros.",
+   "A reserva legal, constituída a partir da retenção de lucros anuais, poderá ser utilizada para compensar a redução de lucros em períodos futuros, em percentual previamente determinado em estatuto.",
+   "A diferença positiva entre o valor nominal de uma ação negociada em bolsa e o valor pago pelo comprador configura a contabilização de uma reserva de capital.",
+   "No patrimônio líquido, capital a subscrever e capital a integralizar são contas sinônimas: ambas representam parcela do capital já subscrito e ainda não transferido à entidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-32",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando que, na correta contabilização de ativos intangíveis, os analistas contábeis devem ter atenção especial aos critérios de reconhecimento e mensuração, assinale a opção correta.",
+  "options": [
+   "Os valores aplicados em softwares, patentes, direitos autorais, listas de clientes, quotas de importação e franquias devem ser reconhecidos como ativos intangíveis integrantes do patrimônio da entidade.",
+   "A perda por redução ao valor recuperável não se aplica a ativos intangíveis.",
+   "Gastos aplicados em pesquisa e desenvolvimento são reconhecidos como ativos intangíveis independentemente da geração de expectativa de benefícios econômicos futuros.",
+   "Ativos intangíveis não podem ser classificados como mantidos para venda, mesmo que se destinem a alienação.",
+   "Um dos critérios para a identificação de um ativo intangível diz respeito à possibilidade de separação deste ativo dos demais pertencentes à entidade, de forma que ele possa ser vendido, transferido, licenciado ou alugado."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-49",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito de tributo, assinale a opção correta.",
+  "options": [
+   "É vedado o pagamento de tributos com títulos da dívida mobiliária.",
+   "Tributo deve ser criado por lei ou por qualquer norma que tenha força de lei.",
+   "O tributo pode ser instituído por procedimentos administrativos que não sejam proibidos por lei.",
+   "O tributo constitui direito real do Estado perante o contribuinte.",
+   "A vontade do sujeito passivo é irrelevante na relação tributária."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-50",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O princípio tributário que transfere o ônus fiscal do contribuinte de direito para o contribuinte de fato é o princípio do(a)",
+  "options": [
+   "seletividade.",
+   "isonomia ou da igualdade tributária.",
+   "anterioridade da legislação.",
+   "não confisco.",
+   "não cumulatividade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-51",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considerando que o prejuízo fiscal apurado por determinada entidade optante pelo regime de tributação do imposto de renda sobre o lucro real poderá ser compensado com os lucros líquidos ajustados pelas adições e exclusões previstas na legislação, assinale a opção correta.",
+  "options": [
+   "O recolhimento do tributo já reconhecido pode ser postergado em determinadas situações até o recebimento da receita correspondente.",
+   "É vedada a cobrança de acréscimos de qualquer natureza no caso de imposto apurado após a compensação.",
+   "O percentual máximo de compensação para entidades que apuram o lucro real anual é diferente do das entidades que apuram esse lucro trimestralmente.",
+   "O livro contábil essencial para a apuração do lucro que será objeto de compensação é o livro razão.",
+   "No caso de recolhimento mensal dos tributos, é vedada a dedução do imposto pago na apuração do tributo de cada mês."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-52",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção correta a respeito do IRPJ.",
+  "options": [
+   "O período de incidência do IRPJ é sempre anual, ainda que a apuração obedeça a outro período.",
+   "O lucro presumido é o método de lançamento realizado pela autoridade fiscal.",
+   "O lucro arbitrado consiste na aplicação de coeficientes definidos pelo legislador sobre a receita bruta anual.",
+   "O imposto em questão pode incidir sobre pessoas físicas.",
+   "A cobrança do IRPJ deve ser feita no local onde a renda foi auferida."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-53",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com referência à CSLL, assinale a opção correta.",
+  "options": [
+   "O regime de tributação da CSLL pode ser diferente do regime do IRPJ, a depender da opção feita pelo contribuinte.",
+   "Os lucros decorrentes de participações societárias integram a base de cálculo da CSLL, independentemente de sua natureza.",
+   "A majoração da CSLL somente poderá ser cobrada no exercício financeiro seguinte ao da lei que aprovar o aumento.",
+   "O fato gerador da CSLL está definido em legislação específica, a partir de autorização dada em lei complementar.",
+   "Para usufruir da isenção da CSLL, as instituições de caráter filantrópico devem aplicar integralmente seus recursos na manutenção e no desenvolvimento dos seus objetivos sociais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-54",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A contribuição para o PIS incidente sobre a importação de bens ou serviços terá como contribuinte na qualidade de sujeito passivo da obrigação principal",
+  "options": [
+   "o transportador, quando este transportar bens procedentes do exterior ou sob controle aduaneiro.",
+   "o representante, no país, do transportador estrangeiro.",
+   "a pessoa incumbida da custódia de bem sob controle aduaneiro.",
+   "o subcontratado para a realização do transporte multimodal.",
+   "o beneficiário do serviço, caso o contratante seja residente ou domiciliado no exterior."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-55",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com relação à incidência da COFINS sobre operações, realizadas por pessoa jurídica, de aquisição de imóveis para venda, para a promoção de empreendimento de desmembramento e para loteamento de terrenos, assinale a opção correta.",
+  "options": [
+   "A receita da venda deve ser descontada dos custos vinculados à unidade vendida e incorridos após a venda.",
+   "Ocorrendo modificação do valor do custo orçado antes do término do melhoramento do imóvel, a compensação incidirá sobre a média aritmética entre o valor orçado original e o valor efetivo final.",
+   "A pessoa jurídica que utilizar o crédito presumido da COFINS deve determinar a diferença entre o custo orçado e o efetivamente realizado.",
+   "Na hipótese de venda de unidade imobiliária não concluída, é vedada a utilização de crédito de qualquer espécie relativo à COFINS.",
+   "O crédito presumido deve ser calculado mediante a aplicação da alíquota sobre o valor do custo do imóvel, permitida tão somente a exclusão de encargos trabalhistas pagos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-56",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção correta com relação aos procedimentos de lançamento do ISS.",
+  "options": [
+   "A revisão do lançamento será ineficaz no caso de inexatidão das informações.",
+   "Profissionais autônomos devem efetuar o lançamento ainda que não tenham exercido a atividade.",
+   "O lançamento do ISS é exclusivamente mensal.",
+   "O lançamento regularmente notificado pode ser modificado.",
+   "O contribuinte é responsável pelo lançamento em todas as modalidades e deve comunicá-lo à secretaria de fazenda."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-57",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Sobre a contribuição previdenciária (INSS) a cargo da empresa, assinale a opção correta.",
+  "options": [
+   "Os valores referentes à subsistência de membros de ordens religiosas devem ser excluídos da base de cálculo da contribuição.",
+   "A parcela da remuneração devida, mas ainda pendente de pagamento, deve ser excluída da base de cálculo da contribuição.",
+   "Os agentes autônomos de seguros privados estão isentos da contribuição relativa ao empregador.",
+   "O enquadramento de empresas com atividade de risco que implique contribuição adicional somente pode ser modificado por lei.",
+   "No caso de transporte rodoviário por condutor autônomo, a contribuição é devida pelo contratante."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-58",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Acerca das disposições especiais relativas aos contribuintes da previdência social, assinale a opção correta.",
+  "options": [
+   "No caso do exercício concomitante de mais de uma atividade remunerada, a contribuição para a previdência será obrigatória em relação a cada uma dessas atividades, exceto quando a contribuição atingir o limite máximo em uma das atividades.",
+   "O estrangeiro que for contratado para prestar serviços no Brasil será contribuinte obrigatório da contribuição previdenciária, ainda que a contratação seja por tempo determinado.",
+   "O segurado eleito para cargo de direção de conselho mantém a categoria de segurado previamente existente no tocante à remuneração recebida em razão do cargo.",
+   "O trabalhador autônomo contratado pela União por tempo determinado é equiparado ao contribuinte do regime próprio de previdência dos servidores públicos.",
+   "O aposentado por qualquer regime é dispensado da contribuição da previdência em qualquer caso."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-59",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Em relação às obrigações acessórias das empresas, dos contribuintes equiparados a empresa e dos segurados da previdência social, assinale a opção correta.",
+  "options": [
+   "A empresa prestadora de serviços está obrigada a destacar nas notas fiscais, nas faturas ou nos recibos de prestação de serviços emitidos o valor da retenção para a previdência social.",
+   "A certidão de prova de regularidade fiscal previdenciária poderá ser emitida, se as contribuições devidas tiverem sido pagas, ainda que a guia respectiva não tenha sido entregue no prazo.",
+   "A inscrição na previdência social é responsabilidade do segurado empregado, devendo ser efetuada mediante preenchimento dos documentos que o habilitem ao exercício da atividade.",
+   "Os registros da folha de pagamentos de obras de construção civil podem ser mantidos centralizados na sede da empresa construtora.",
+   "Os códigos ou abreviaturas que identifiquem as respectivas rubricas utilizadas na elaboração das folhas de pagamento devem obedecer ao padrão determinado pela Receita Federal do Brasil."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ },
+ {
+  "id": "trepecontabilidade-2017-60",
+  "exam": "trepecontabilidade",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O ISS",
+  "options": [
+   "é devido por serviços prestados que não constituam atividade preponderante do prestador.",
+   "é de competência da União, com arrecadação destinada aos municípios.",
+   "exclui a cobrança sobre serviços cuja prestação se tenha iniciado no exterior.",
+   "pode ser cobrado em conjunto com o ICMS.",
+   "tem sua incidência condicionada à denominação dada ao serviço prestado."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/283_TREPE_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_PE_16/arquivos/Gab_Definitivo_283_TREPE_002_01.pdf"
+ }
+]

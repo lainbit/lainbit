@@ -1,0 +1,52 @@
+[
+ {
+  "id": "inpianalistaeconomia-2024-113",
+  "exam": "inpianalistaeconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Planejamento (Economia)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando um empréstimo hipotético no valor R$ 100 mil, com taxa de juros de 1% ao mês, a ser amortizado em 100 prestações pelo sistema de amortização constante, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Caso o tomador do crédito tivesse optado pelo sistema francês de amortização em vez do sistema de amortização constante, no período inicial do contrato as prestações do financiamento consumiriam parcela menor de seus recursos financeiros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/GAB_DEFINITIVO_930_INPI_004_01.PDF"
+ },
+ {
+  "id": "inpianalistaeconomia-2024-114",
+  "exam": "inpianalistaeconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Planejamento (Economia)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando um empréstimo hipotético no valor R$ 100 mil, com taxa de juros de 1% ao mês, a ser amortizado em 100 prestações pelo sistema de amortização constante, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O valor da última prestação será igual a R$ 1.010.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/GAB_DEFINITIVO_930_INPI_004_01.PDF"
+ }
+]

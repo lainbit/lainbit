@@ -1,0 +1,967 @@
+[
+ {
+  "id": "tceprauditor-2024-1",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto CG1A1, o método desenvolvido na UFF",
+  "options": [
+   "tem-se mostrado promissor no que diz respeito à avaliação da confiabilidade do conteúdo veiculado nas redes sociais.",
+   "detecta notícias falsas veiculadas nas redes sociais e envia uma notificação aos usuários.",
+   "foi testado por meio de diferentes metodologias, que levaram a diferentes resultados quanto à sua eficácia.",
+   "responde à demanda da sociedade atual de combate às fake news em circulação.",
+   "está restrito ao uso acadêmico ainda, mas seus criadores pretendem popularizá-lo."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-2",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo as ideias veiculadas no texto CG1A1, as fake news",
+  "options": [
+   "cresceram exponencialmente na última década.",
+   "podem ser diferenciadas das notícias que veiculam fatos com base, por exemplo, na ocorrência de erros de português.",
+   "consistem em notícias cuja veracidade é incerta.",
+   "são veiculadas somente em ambiente virtual.",
+   "representam 94% das mensagens que circulam nas redes sociais."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-4",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A correção gramatical do texto CG1A1 e a coerência de suas ideias seriam preservadas caso o segmento “para detecção de notícias falsas” (primeiro período do primeiro parágrafo) fosse substituído por",
+  "options": [
+   "para se detetar de notícias falsas.",
+   "para que se detete de notícias falsas.",
+   "para detetar notícias falsas.",
+   "para que fosse detectadas notícias falsas.",
+   "para que seja detectado notícias falsas."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-5",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Cada uma das próximas opções apresenta um trecho do texto CG1A1 seguido de uma proposta de reescrita. Assinale a opção em que a proposta de reescrita apresentada preserva o sentido e a correção gramatical do texto, considerando as regras de colocação pronominal.",
+  "options": [
+   "“Aquelas que não se encaixavam” (segundo período do quinto parágrafo): Aquelas que não encaixavam-se",
+   "“no que se refere à análise textual” (sexto parágrafo): no que remete-se à análise textual",
+   "‘utilizar ambas em conjunto’ (segundo período do quarto parágrafo): utilizar elas em conjunto",
+   "“treinar o algoritmo” (primeiro período do quinto parágrafo): treiná-lo",
+   "“para reconhecer essas notícias” (primeiro período do quinto parágrafo): para reconhecerem-nas"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-6",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No quinto parágrafo do texto CG1A1, a oração “para reconhecer essas notícias” expressa circunstância de",
+  "options": [
+   "conformidade.",
+   "causa.",
+   "explicação.",
+   "condição.",
+   "finalidade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-7",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A correção gramatical e o sentido do segundo parágrafo do texto CG1A1 seriam mantidos se o verbo “diferenciar” fosse substituído por",
+  "options": [
+   "discernir.",
+   "contrariar.",
+   "deferir.",
+   "cotejar.",
+   "discrepar."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-8",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Mantendo-se o sentido e a correção gramatical do sétimo parágrafo do texto CG1A1, o vocábulo “assim” poderia ser substituído por",
+  "options": [
+   "porquanto.",
+   "dessa maneira.",
+   "por tanto.",
+   "sobretudo.",
+   "adicionalmente."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-9",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto CG1A1, a palavra ‘assertiva’ (segundo período do último parágrafo) está empregada com o mesmo sentido de",
+  "options": [
+   "pungente.",
+   "suspeita.",
+   "equivocada.",
+   "ambígua.",
+   "categórica."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-10",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG1A1"
+   },
+   {
+    "text": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade."
+   },
+   {
+    "text": "O estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%."
+   },
+   {
+    "text": "Isso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet."
+   },
+   {
+    "text": "“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues."
+   },
+   {
+    "text": "A primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news."
+   },
+   {
+    "text": "A outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news."
+   },
+   {
+    "text": "Os resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação."
+   },
+   {
+    "text": "“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues."
+   },
+   {
+    "text": "Internet: <www.cartacapital.com.br> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No último parágrafo do texto CG1A1, seria maior o grau de formalidade do trecho ‘Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa’, garantidos a correção gramatical e o sentido original do texto, se tal trecho fosse reescrito da seguinte maneira:",
+  "options": [
+   "É possível, também, de fazer uma aplicação na própria Web, que a pessoa cola o texto da notícia e a mesma, imediatamente, avalia se aquilo assemelha-se ou não com uma notícia falsa.",
+   "É também possível se fazer uma aplicação na própria Web, onde o usuário cola o texto da notícia e ela diz-lhe se aquilo se assemelha ou não a uma notícia falsa.",
+   "Também há a possibilidade de fazer, na própria Web, uma aplicação na qual o usuário cole o texto da notícia e receba a informação de que aquilo se assemelha ou não a uma notícia falsa.",
+   "Há, também, a possibilidade de fazer uma aplicação na própria Web. Ao colar o texto da notícia na aplicação, ela lhe informa se aquilo se assemelha ou não a uma notícia falsa.",
+   "Também há a possibilidade de fazer uma aplicação na própria Web na qual, ao colar o texto da notícia, essa aplicação te diz se aquilo se parece ou não com uma notícia falsa."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-11",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Considere o seguinte dispositivo da Constituição Federal de 1988."
+   },
+   {
+    "text": "“Art. 3.º Constituem objetivos fundamentais da República Federativa do Brasil:"
+   },
+   {
+    "text": "I - construir uma sociedade livre, justa e solidária; (...)”."
+   }
+  ],
+  "statement": "Esse dispositivo é considerado norma constitucional",
+  "options": [
+   "de aplicação imediata.",
+   "de eficácia contida.",
+   "imperfeita.",
+   "programática.",
+   "de eficácia plena."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-12",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Se um estado da Federação publicar uma lei que regule, de forma geral, a proteção e o tratamento de dados pessoais, essa lei será",
+  "options": [
+   "constitucional, pois legislar acerca desse tema é competência exclusiva dos estados.",
+   "inconstitucional, pois legislar acerca desse tema é competência privativa da União.",
+   "constitucional, pois legislar acerca desse tema é competência concorrente da União, dos estados ou do Distrito Federal, e dos municípios.",
+   "constitucional, pois legislar acerca desse tema é competência concorrente da União e dos estados ou do Distrito Federal.",
+   "inconstitucional, pois legislar acerca desse tema é competência dos municípios."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-14",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Três aposentados, Cláudio, Lucas e Pedro, prestaram concurso público e foram aprovados para determinado cargo público no estado do Paraná. Cláudio é aposentado de sociedade de economia mista; Lucas, aposentado de empresa pública; e Pedro, servidor público aposentado do estado do Paraná."
+   }
+  ],
+  "statement": "Acerca da situação hipotética precedente, assinale a opção correta, com base na Constituição Federal de 1988.",
+  "options": [
+   "Somente Lucas e Pedro poderão acumular os proventos da aposentadoria com a remuneração do novo cargo.",
+   "Somente Pedro e Cláudio poderão acumular os proventos da aposentadoria com a remuneração do novo cargo.",
+   "Nenhum dos três aprovados poderá acumular os proventos da aposentadoria com a remuneração do novo cargo.",
+   "Os três aprovados poderão acumular os proventos da aposentadoria com a remuneração do novo cargo.",
+   "Somente Cláudio e Lucas poderão acumular os proventos da aposentadoria com a remuneração do novo cargo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-15",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal de 1988, compete ao Sistema Único de Saúde, além de outras atribuições, a",
+  "options": [
+   "proteção à maternidade, especialmente à gestante.",
+   "proteção à família e à maternidade.",
+   "colaboração na proteção do meio ambiente.",
+   "reabilitação de pessoas com deficiência.",
+   "proteção à infância e à velhice."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-17",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Um servidor público foi punido disciplinarmente por ter adotado conduta desidiosa, definida em norma como infração disciplinar. Em sua defesa administrativa, ele alegou que a punição era indevida, porque a descrição legal se mostrava excessivamente vaga. Além da punição, a autoridade competente enviou cópia do processo disciplinar ao Ministério Público, por entender presentes indícios de crime."
+   }
+  ],
+  "statement": "Em referência a essa situação hipotética, assinale a opção correta, acerca do poder disciplinar.",
+  "options": [
+   "As normas que tipificam infrações disciplinares podem ser mais abertas do que as da legislação criminal.",
+   "Descabe o envio de cópia do processo disciplinar ao Ministério Público, pois isso implica dupla punição pelo mesmo ato (bis in idem).",
+   "No caso de infrações disciplinares leves, a autoridade pode deixar de instaurar procedimento administrativo.",
+   "Qualquer pessoa no gozo dos direitos políticos está sujeita ao poder disciplinar da administração pública.",
+   "O processo administrativo disciplinar apresenta o mesmo grau de formalidade das ações penais."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-18",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Certa prefeitura, com o objetivo de realizar reparo em pequeno trecho de via pública, interditou parcela muito maior desta do que a necessária ao serviço, o que causou prejuízo à circulação das pessoas e perdas econômicas importantes ao comércio local."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a inadequação da restrição excessiva a direitos promovida com o ato da prefeitura caracteriza, de maneira mais específica, lesão ao princípio da",
+  "options": [
+   "eficiência.",
+   "economicidade.",
+   "legalidade.",
+   "proporcionalidade.",
+   "moralidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-19",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito das entidades paraestatais e do terceiro setor, assinale a opção correta.",
+  "options": [
+   "As organizações da sociedade civil de interesse público (OSCIP) devem atuar com base em contratos de gestão firmados com a administração pública.",
+   "Consoante o entendimento majoritário da doutrina, as entidades paraestatais têm natureza de autarquia.",
+   "Os serviços sociais autônomos prestam serviço público por delegação estatal prevista em lei.",
+   "As entidades de apoio são instituídas por lei e adotam, necessariamente, a forma jurídica de fundação.",
+   "Entidades do terceiro setor são, em linhas gerais, pessoas jurídicas de direito privado, não estatais, sem fins lucrativos e que desempenham atividade de interesse público."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-21",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando a Lei n.º 14.133/2021, que dispõe sobre licitações e contratos administrativos, assinale a opção correta.",
+  "options": [
+   "Com a finalidade de evitar nulidades e aumentar a eficiência do procedimento licitatório, a Lei n.º 14.133/2021 adota o conceito de linhas de defesa, as quais envolvem, entre outros, agentes de licitação e órgãos de assessoramento jurídico e de controle.",
+   "O credenciamento, na hipótese de inexigibilidade de licitação, destina-se a casos em que o profissional a ser contratado detém notória especialização.",
+   "Os concursos, como modalidade destinada à escolha de trabalhos intelectuais, devem ser abertos a qualquer pessoa interessada.",
+   "A fim de dar celeridade ao procedimento de licitação, atualmente a fase de habilitação é sempre posterior à de julgamento.",
+   "Quando a licitação adotar julgamento por técnica e preço, cada um dos fatores deverá ter peso de 50%."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-41",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considerando que os gestores de uma instituição encontrem-se em fase de elaboração de planos de ação e devam partir da premissa de que tais planos devem conter a definição de tarefas de maneira eficaz, com possibilidade de seu acompanhamento de maneira simples e ágil, assinale a opção que indica a ferramenta adequada para o cumprimento desse requisito.",
+  "options": [
+   "ciclo PDCA",
+   "5W2H",
+   "administração por objetivos (APO)",
+   "matriz GUT",
+   "matriz SWOT"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-42",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A equipe de gestão de projetos de uma instituição deve atuar em um projeto pioneiro, utilizando-se de uma metodologia ágil que permita identificar e eliminar desperdícios, bem como otimizar processos organizacionais com vistas a agregar valor ao cliente."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta a metodologia recomendável à necessidade indicada na situação hipotética precedente.",
+  "options": [
+   "Smart",
+   "Design Sprint",
+   "Scrum",
+   "Lean",
+   "Kanban"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-43",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Uma organização necessita estabelecer indicadores de desempenho com a finalidade de avaliar os impactos dos resultados alcançados junto à clientela atendida pelos serviços prestados e pelos produtos comercializados, mensurando o grau de satisfação e atendimento das necessidades dos clientes."
+   }
+  ],
+  "statement": "Nessa situação, a organização necessita estabelecer indicadores",
+  "options": [
+   "de economicidade.",
+   "de eficiência.",
+   "de eficácia.",
+   "estratégicos.",
+   "de efetividade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-44",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Uma instituição pública está atuando na elaboração de uma política pública e, no momento, está promovendo a viabilização das estruturas de governança, dos controles internos, da gestão de risco e da alocação de recursos financeiros."
+   }
+  ],
+  "statement": "Assinale a opção que corresponde à fase do ciclo da política pública em elaboração retratada na situação apresentada.",
+  "options": [
+   "avaliação",
+   "construção de agenda",
+   "implementação",
+   "formulação",
+   "processo decisório"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-45",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca de transparência na administração pública, controle social e accountability, julgue os seguintes itens."
+   },
+   {
+    "text": "I A instituição de mecanismos que possibilitem a responsabilização de gestores, por exemplo, modelos de supervisão, controle e auditoria, é iniciativa que promove o enfrentamento à corrupção."
+   },
+   {
+    "text": "II Para que o controle social seja efetivo, é imprescindível que a participação do cidadão ocorra por intermédio de grupos organizados."
+   },
+   {
+    "text": "III Considerando a accountability, o agente público deve prestar contas da sua atuação, evidenciando o ideal tratamento da coisa pública, e assumir integralmente as consequências dos seus atos e de suas eventuais omissões."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-46",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Em seu relatório ao fim de um trabalho de auditoria, um auditor afirmou que não foram encontradas distorções materiais nas demonstrações financeiras da entidade auditada. Receoso de que sua opinião profissional quanto ao estado do objeto de sua auditoria, descrito em seu relatório, fosse diferente da situação real do objeto, o auditor avaliou em 10% a probabilidade de que, devido a possíveis limitações no processo produtivo das informações contábeis, as demonstrações financeiras da entidade auditada difiram materialmente da realidade. Por outro lado, dada a qualidade dos métodos empregados na auditoria, ele avaliou em 80% a probabilidade de conseguir encontrar, caso existam, distorções materiais nas demonstrações financeiras da entidade auditada."
+   }
+  ],
+  "statement": "Com base nessas informações e considerando que não existam outros fatores que influenciem a situação descrita, assinale a opção em que é apresentada a probabilidade de que a opinião do auditor consignada em relatório não reflita a real situação do objeto de auditoria.",
+  "options": [
+   "2%",
+   "8%",
+   "10%",
+   "70%",
+   "72%"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-47",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Ao analisar uma amostra de 130 contratos, um auditor concluiu que em 12 deles havia algum vício grave, passível de ensejar o vencimento antecipado do contrato; em 26 havia algum vício médio, cuja correção permitiria a execução do contrato até o fim; e em 43 havia algum vício leve, que não precisaria de correção para a execução do contrato."
+   }
+  ],
+  "statement": "Nessa situação, o maior número possível de contratos em que não havia nenhum dos vícios mencionados é igual a",
+  "options": [
+   "49.",
+   "81.",
+   "87.",
+   "104.",
+   "118."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-48",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa instalou quatro câmeras de segurança em um depósito retangular com dimensões de 80 metros de comprimento e 60 metros de largura. As câmeras foram instaladas na altura do solo, para não serem facilmente percebidas, e ficam no centro de cada uma das paredes do depósito. Todas as câmeras são idênticas e possuem campo de visão na forma de um semicírculo com 40 metros de diâmetro. Em relação a essa situação hipotética, assinale a opção correta.",
+  "options": [
+   "A área não coberta pelas câmeras é (4.800 − 160π) m².",
+   "As quatro câmeras são capazes de cobrir toda a área do depósito.",
+   "O campo de alcance das câmeras é capaz de cobrir toda a área do depósito.",
+   "A área total que as câmeras cobrem é superior a 2.400 m².",
+   "A imagem de uma pessoa que estiver no centro do depósito será captada pelas quatro câmeras."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ },
+ {
+  "id": "tceprauditor-2024-50",
+  "exam": "tceprauditor",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Nessa situação hipotética, o tempo durante o qual o servidor B deverá se dedicar ao projeto é igual a",
+  "options": [
+   "30% de t.",
+   "33% de t.",
+   "42% de t.",
+   "50% de t.",
+   "84% de t."
+  ],
+  "answer": "A",
+  "support": [
+   {
+    "text": "Três auditores, A, B e C, estão trabalhando juntos em um projeto e estimam gastar nele um tempo total de t horas. Eles combinaram que o tempo durante o qual cada servidor irá se dedicar ao projeto, do total t, deve ser diretamente proporcional ao tempo de serviço de cada um deles. Sabe-se que o tempo de serviço do auditor A é o dobro do tempo de serviço do auditor B. Além disso, o tempo de serviço do auditor C é 1/3 do tempo do servidor B."
+   }
+  ],
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/990_TCEPR_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_PR_24_AUDITOR/arquivos/GAB_DEFINITIVO_990_TCEPR_CG1_01.PDF"
+ }
+]

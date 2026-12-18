@@ -1,0 +1,358 @@
+[
+ {
+  "id": "politecroperito-2022-18",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Ainda com base na figura CG1A3-I e nas informações a ela pertinentes, considere que mais policiais tenham sido convocados para essa busca, de maneira que a equipe agora tenha 135 policiais. Além disso, considere que três caminhos tenham sido selecionados como os mais prováveis de se encontrar as drogas escondidas. Esses caminhos foram denominados de R, S e T. Foi dada a liberdade para que cada policial escolhesse quais caminhos percorrer e, ao final de 5 horas, todos retornaram ao ponto de encontro. O seguinte relatório foi compilado: 70 policiais percorreram o caminho S; 40 percorreram somente o caminho T; 30 percorreram somente os caminhos R e S; 20 percorreram somente os caminhos S e T; 10 percorreram somente os caminhos R e T; e somente 10 percorreram os três caminhos."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o número de policiais que percorreram somente o caminho R é igual a",
+  "options": [
+   "13.",
+   "15.",
+   "17.",
+   "19.",
+   "21."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-19",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Tabela CG1A3-I"
+   },
+   {
+    "text": "conjunção ∧; condicional ⇒; disjunção ∨; bicondicional ⇔; negação ~"
+   },
+   {
+    "text": "Considere que as proposições lógicas simples sejam representadas por letras maiúsculas e os símbolos lógicos usuais sejam representados de acordo com a tabela precedente."
+   }
+  ],
+  "statement": "Considerando a tabela CG1A3-I e as informações a ela relacionadas, é correto afirmar que a proposição lógica ~(((Q∨R)∧T) ⇒ (P∧S)) é equivalente à proposição lógica",
+  "options": [
+   "~((Q∨R)∧T)∨~(P∧S)).",
+   "((Q∧T)∨(R∧T))∧(~P∨~S).",
+   "~((Q∨R)∧T) ⇒ ~(P∧S)).",
+   "~(P∧S) ⇒ ~((Q∨R)∧T).",
+   "~(P∧S) ⇒ ~((Q∨T)∧(R∨T))."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-20",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Tabela CG1A3-I"
+   },
+   {
+    "text": "conjunção ∧; condicional ⇒; disjunção ∨; bicondicional ⇔; negação ~"
+   },
+   {
+    "text": "Considere que as proposições lógicas simples sejam representadas por letras maiúsculas e os símbolos lógicos usuais sejam representados de acordo com a tabela precedente."
+   },
+   {
+    "text": "Considerando a tabela CG1A3-I, as informações a ela relacionadas e que as primeiras três colunas da tabela-verdade da proposição lógica P∧(Q ⇒ R) sejam iguais a"
+   },
+   {
+    "text": "P Q R"
+   },
+   {
+    "text": "V V V"
+   },
+   {
+    "text": "V V F"
+   },
+   {
+    "text": "V F V"
+   },
+   {
+    "text": "V F F"
+   },
+   {
+    "text": "F V V"
+   },
+   {
+    "text": "F V F"
+   },
+   {
+    "text": "F F V"
+   },
+   {
+    "text": "F F F"
+   }
+  ],
+  "statement": "a última coluna dessa tabela-verdade apresenta valores V ou F, tomados de cima para baixo, na sequência",
+  "options": [
+   "V – F – V – V – F – F – F – F.",
+   "V – F – F – F – V – F – F – F.",
+   "V – V – F – F – V – V – F – F.",
+   "V – V – V – F – V – F – V – F.",
+   "V – F – V – F – V – F – V – F."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-21",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Entre as funções de um sistema operacional, destaca-se a de exposição para o usuário de que o computador está executando várias tarefas simultaneamente. Essa exposição é chamada de",
+  "options": [
+   "gerenciamento de memória.",
+   "interface gráfica de usuário.",
+   "gerenciamento de processos.",
+   "entrada e saída de dados.",
+   "sistema de arquivos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-22",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No MS Excel, a referência do endereço da célula L6 que fixa a linha e permite a variação da coluna é",
+  "options": [
+   "6$L.",
+   "L$6.",
+   "$6L.",
+   "$L6.",
+   "$L$6."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-23",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação aos serviços de cloud computing, as suítes de escritório, como MS Office 365, são exemplos de",
+  "options": [
+   "Integrated Development Environment.",
+   "Infrastructure as a Service.",
+   "Plataform as a Service.",
+   "Azure Cloud Services.",
+   "Software as a Service."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-24",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A praga virtual que bloqueia o computador, impedindo o acesso a seus arquivos, com o objetivo de exigir-se pagamento para liberação é conhecida como",
+  "options": [
+   "bot.",
+   "trojan.",
+   "ransomware.",
+   "vírus.",
+   "worm."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-25",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção que apresenta o tipo de backup utilizado como referência para os demais.",
+  "options": [
+   "incremental",
+   "completo",
+   "progressivo",
+   "diferencial",
+   "periódico"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-26",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando as técnicas de criptografia, assinale a opção que apresenta mecanismo que garante a identidade do emissor e é certificado por uma autoridade.",
+  "options": [
+   "criptografia de chave simétrica",
+   "certificado digital",
+   "assinatura digital",
+   "função hash",
+   "criptografia de chave assimétrica"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-27",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma característica própria dos serviços de armazenamento de dados em nuvem (cloud storage) é a",
+  "options": [
+   "garantia de espaço ilimitado.",
+   "execução de aplicações remotas.",
+   "garantia de gratuidade.",
+   "mobilidade facilitada para o usuário.",
+   "codificação de linguagens de programação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-28",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um sistema antivírus pode funcionar como um IDS (Intruder Detection System), identificando desvios de comportamento no sistema computacional para gerar alertas de atividade maliciosa. Quando isso ocorre, o antivírus está atuando",
+  "options": [
+   "como detector de mau uso.",
+   "com base em rede.",
+   "com base em host.",
+   "como detector de anomalias.",
+   "de forma ativa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-29",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quando a primeira parte de um bloco de arquivo aponta para o bloco seguinte, o sistema de arquivos é de",
+  "options": [
+   "sequenciamento.",
+   "alocação por lista encadeada.",
+   "alocação contínua.",
+   "i-nodes.",
+   "alocação por tabela em memória."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ },
+ {
+  "id": "politecroperito-2022-30",
+  "exam": "politecroperito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Perito Criminal",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção que apresenta a topologia de rede em que os hosts são conectados a um ponto central compartilhado.",
+  "options": [
+   "em barramento",
+   "hierárquica",
+   "em anel",
+   "em estrela",
+   "em malha"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_CG1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/GAB_DEFINITIVO_697_POLITEC_PERITO_CG1_01.PDF"
+ }
+]

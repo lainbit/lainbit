@@ -1,0 +1,286 @@
+[
+ {
+  "id": "sefinfortalezaeconomia-2023-89",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Acerca da previdência social, política pública que integra, com a assistência social e a saúde, as ações de seguridade social promovidas pelo Estado, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No Brasil, grande parcela da população rural beneficiária está na condição de “segurado especial”, o que significa que esse grupo recebe aposentadoria sem ter contribuído compulsoriamente com o Instituto Nacional do Seguro Social (INSS).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-111",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um escritório de contabilidade fez estimativas do tempo gasto com a declaração de imposto de renda de seus clientes. Ao pegar uma amostra de 100 clientes, observou-se que o tempo médio de trabalho foi de 25,6 horas por declaração e que o desvio-padrão amostral foi de 5 horas."
+   },
+   {
+    "text": "A partir dessa situação hipotética e considerando que o tempo gasto com a declaração de imposto de um cliente seja normalmente distribuído, que Z é a variável normal padronizada e que Pr(Z < 1,96) = 0,975, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Com 95% de confiança, espera-se que o tempo para fazer uma declaração de imposto de renda de um cliente desse escritório esteja entre 15,8 e 35,4 horas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-112",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um escritório de contabilidade fez estimativas do tempo gasto com a declaração de imposto de renda de seus clientes. Ao pegar uma amostra de 100 clientes, observou-se que o tempo médio de trabalho foi de 25,6 horas por declaração e que o desvio-padrão amostral foi de 5 horas."
+   },
+   {
+    "text": "A partir dessa situação hipotética e considerando que o tempo gasto com a declaração de imposto de um cliente seja normalmente distribuído, que Z é a variável normal padronizada e que Pr(Z < 1,96) = 0,975, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Caso o escritório decida estimar o tempo médio gasto com a declaração de imposto de renda de seus clientes, poderá fazê-lo por meio do teorema central do limite, o qual permite usar a distribuição qui-quadrado (χ²) para estimar a média da população a partir da média amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-113",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um escritório de contabilidade fez estimativas do tempo gasto com a declaração de imposto de renda de seus clientes. Ao pegar uma amostra de 100 clientes, observou-se que o tempo médio de trabalho foi de 25,6 horas por declaração e que o desvio-padrão amostral foi de 5 horas."
+   },
+   {
+    "text": "A partir dessa situação hipotética e considerando que o tempo gasto com a declaração de imposto de um cliente seja normalmente distribuído, que Z é a variável normal padronizada e que Pr(Z < 1,96) = 0,975, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para se estimar um intervalo de confiança para o desvio-padrão populacional das horas de trabalho por declaração, usa-se a distribuição t de Student.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-121",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 121,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca das operações e dos instrumentos do mercado financeiro e de capitais, da estrutura a termo de taxa de juros (ETTJ) e da renda fixa, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A ETTJ, utilizada como referência em operações de renda fixa, move-se de forma paralela no curto e no longo prazos em resposta a alterações das expectativas dos agentes econômicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-122",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 122,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca das operações e dos instrumentos do mercado financeiro e de capitais, da estrutura a termo de taxa de juros (ETTJ) e da renda fixa, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Securitização é o processo por meio do qual um grupo relativamente homogêneo de ativos é convertido em títulos mobiliários passíveis de negociação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-123",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 123,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca das operações e dos instrumentos do mercado financeiro e de capitais, da estrutura a termo de taxa de juros (ETTJ) e da renda fixa, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Títulos públicos federais prefixados, como a LTN e a NTN-F, proporcionam rentabilidade garantida ao investidor, sem volatilidade de preço, ainda que vendidos antes do seu prazo de vencimento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-124",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 124,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à relação entre risco e retorno em finanças e à maneira como essa dinâmica afeta o apreçamento de ativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O risco total de uma carteira de investimentos aumenta conforme se amplia a diversificação dessa carteira por meio da inclusão de mais títulos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-125",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 125,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à relação entre risco e retorno em finanças e à maneira como essa dinâmica afeta o apreçamento de ativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A performance do modelo APT é superior à do modelo CAPM no caso de empresa que apresente sensibilidade a outros fatores de risco dissociados do risco de mercado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-126",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 126,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à relação entre risco e retorno em finanças e à maneira como essa dinâmica afeta o apreçamento de ativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O VaR (value-at-risk) mede a probabilidade de perda máxima de uma carteira de investimentos com determinada probabilidade de ocorrência.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ },
+ {
+  "id": "sefinfortalezaeconomia-2023-127",
+  "exam": "sefinfortalezaeconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Fazendário Municipal (Ciências Econômicas)",
+  "number": 127,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à relação entre risco e retorno em finanças e à maneira como essa dinâmica afeta o apreçamento de ativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A duration é definida como a média ponderada dos prazos de um fluxo de pagamentos e, quanto maior for essa média, menor será o efeito de variações da taxa de mercado no preço de um título de renda fixa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/GAB_DEFINITIVO_848_SEFIN_CE_ANALISTA_003_01.PDF"
+ }
+]

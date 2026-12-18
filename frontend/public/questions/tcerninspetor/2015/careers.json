@@ -1,0 +1,842 @@
+[
+ {
+  "id": "tcerninspetor-2015-51",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que 0,7, 0,05 e 1,8 sejam os valores aproximados, respectivamente, de ln2, ln1,05 e 1,05¹², julgue os itens a seguir, referentes a juros."
+   }
+  ],
+  "statement": "Se, no regime de juros compostos, a taxa de juros efetiva for de 5% ao mês, será necessário um período superior a 15 meses para que o valor de um capital inicial dobre.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-52",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que 0,7, 0,05 e 1,8 sejam os valores aproximados, respectivamente, de ln2, ln1,05 e 1,05¹², julgue os itens a seguir, referentes a juros."
+   }
+  ],
+  "statement": "Se um capital inicial de R$ 1.000 for aplicado por 1 ano a uma taxa de juros de 5% ao mês, tanto no regime de juros compostos quanto no regime de juros simples, então, ao final do referido período, o montante auferido no regime de juros compostos será superior ao montante auferido no regime de juros simples.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-53",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que 0,7, 0,05 e 1,8 sejam os valores aproximados, respectivamente, de ln2, ln1,05 e 1,05¹², julgue os itens a seguir, referentes a juros."
+   }
+  ],
+  "statement": "A taxa nominal de 2% ao mês é proporcional à taxa de 24% ao ano.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-54",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao sistema de amortização constante (SAC) e ao sistema de amortização francês — tabela Price —, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Situação hipotética: Um empréstimo de R$ 18.000 foi quitado, com base no sistema de amortização francês — tabela Price —, em 10 prestações mensais, consecutivas e iguais, à taxa de juros de 24% ao ano, tendo a primeira prestação sido paga 1 mês após a contratação do empréstimo. Assertiva: Nessa situação, se 0,82 tiver sido considerado o valor aproximado de 1,02⁻¹⁰, então o valor da prestação foi superior a R$ 1.950.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-55",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao sistema de amortização constante (SAC) e ao sistema de amortização francês — tabela Price —, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Se um empréstimo de R$ 1.200 for contratado para ser pago em 12 parcelas mensais e consecutivas pelo SAC à taxa de juros de 2% ao mês, e se a primeira prestação for paga 1 mês após a contratação, o valor da terceira prestação será de R$ 122.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-56",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A quantidade de recursos desperdiçados diariamente por uma empresa é representada por um indicador X. Um estudo mostrou que esse indicador é uma variável aleatória cuja densidade de probabilidade é expressa por f(x) = 1/L, em que L é o parâmetro dessa distribuição e 0 < x < L."
+   },
+   {
+    "text": "Considerando que X₁, X₂,..., X₁₀ representa uma amostra aleatória simples desse indicador, julgue os próximos itens."
+   }
+  ],
+  "statement": "Se M for o maior valor a ser observado na amostra aleatória X₁, X₂,..., X₁₀, então M será estimador suficiente do parâmetro L.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-57",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A quantidade de recursos desperdiçados diariamente por uma empresa é representada por um indicador X. Um estudo mostrou que esse indicador é uma variável aleatória cuja densidade de probabilidade é expressa por f(x) = 1/L, em que L é o parâmetro dessa distribuição e 0 < x < L."
+   },
+   {
+    "text": "Considerando que X₁, X₂,..., X₁₀ representa uma amostra aleatória simples desse indicador, julgue os próximos itens."
+   }
+  ],
+  "statement": "O estimador de máxima verossimilhança do parâmetro L é igual a 2X̄, em que X̄ = (1/10) Σᵢ₌₁¹⁰ Xᵢ representa a média amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-58",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para k = 1, ⋯, 5, um modelo de regressão linear é dado por yₖ = axₖ + εₖ em que yₖ e xₖ representam, respectivamente, os valores da variável resposta e da variável regressora do k-ésimo elemento da amostra, e εₖ representa o erro aleatório. Os erros aleatórios ε₁, ⋯, ε₅ são independentes e identicamente distribuídos. Cada erro εₖ segue uma distribuição normal com média zero e variância V."
+   },
+   {
+    "text": "Sabendo que Σₖ₌₁⁵ xₖ = 10, Σₖ₌₁⁵ yₖ = 10, Σₖ₌₁⁵ yₖ² = 26, Σₖ₌₁⁵ xₖ² = 30 e Σₖ₌₁⁵ xₖyₖ = 25, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A estimativa da variância V é igual ou inferior a 1,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-59",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para k = 1, ⋯, 5, um modelo de regressão linear é dado por yₖ = axₖ + εₖ em que yₖ e xₖ representam, respectivamente, os valores da variável resposta e da variável regressora do k-ésimo elemento da amostra, e εₖ representa o erro aleatório. Os erros aleatórios ε₁, ⋯, ε₅ são independentes e identicamente distribuídos. Cada erro εₖ segue uma distribuição normal com média zero e variância V."
+   },
+   {
+    "text": "Sabendo que Σₖ₌₁⁵ xₖ = 10, Σₖ₌₁⁵ yₖ = 10, Σₖ₌₁⁵ yₖ² = 26, Σₖ₌₁⁵ xₖ² = 30 e Σₖ₌₁⁵ xₖyₖ = 25, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A variável aleatória yₖ, para k = 1, ⋯, 5, segue uma distribuição normal com variância V.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-60",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para k = 1, ⋯, 5, um modelo de regressão linear é dado por yₖ = axₖ + εₖ em que yₖ e xₖ representam, respectivamente, os valores da variável resposta e da variável regressora do k-ésimo elemento da amostra, e εₖ representa o erro aleatório. Os erros aleatórios ε₁, ⋯, ε₅ são independentes e identicamente distribuídos. Cada erro εₖ segue uma distribuição normal com média zero e variância V."
+   },
+   {
+    "text": "Sabendo que Σₖ₌₁⁵ xₖ = 10, Σₖ₌₁⁵ yₖ = 10, Σₖ₌₁⁵ yₖ² = 26, Σₖ₌₁⁵ xₖ² = 30 e Σₖ₌₁⁵ xₖyₖ = 25, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A estimativa de mínimos quadrados ordinários do coeficiente a é igual ou superior a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-61",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições constitucionais e na jurisprudência do STF a respeito dos servidores públicos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Funções de confiança e cargos em comissão destinam-se a atribuições de direção, chefia e assessoramento. Distinguem-se, entretanto, quanto aos requisitos de seus ocupantes: a função de confiança é destinada, exclusivamente, a servidor de cargo efetivo; os cargos em comissão podem ser desempenhados por agentes públicos em caráter precário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-62",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições constitucionais e na jurisprudência do STF a respeito dos servidores públicos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A investidura em cargo público depende de aprovação prévia em concurso público de provas ou de provas e títulos. A pontuação dos títulos, entretanto, deve servir como critério de classificação do candidato, mas não como fator de aprovação ou de reprovação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-63",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições constitucionais e na jurisprudência do STF a respeito dos servidores públicos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Limite de idade fixado, exclusivamente, no edital do concurso público não supre a exigência constitucional de que o requisito seja estabelecido em lei.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-64",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, acerca da aplicabilidade das normas constitucionais e dos direitos e garantias fundamentais."
+   }
+  ],
+  "statement": "Comumente, confundem-se os princípios da legalidade e da reserva legal. O primeiro, contudo, é mais abrangente e representa o dever de submissão e respeito à lei. O segundo, por sua vez, consiste na imposição constitucional de que determinadas matérias sejam regulamentadas por lei formal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-65",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, acerca da aplicabilidade das normas constitucionais e dos direitos e garantias fundamentais."
+   }
+  ],
+  "statement": "Em regra, as normas que consubstanciam os direitos e as garantias fundamentais são de eficácia e aplicabilidade imediatas. Em razão disso, havendo conflito entre um direito fundamental e outro direito constitucionalmente previsto, o primeiro deverá prevalecer.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-68",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos atos administrativos, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Um ato administrativo praticado por pessoa que não tenha competência para tal não poderá ser convalidado, pois, assim como os vícios de motivo e objeto, o vício de competência é insanável.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-69",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos atos administrativos, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O ato mediante o qual a administração pública consente a utilização privativa de uso de bem público por um particular é ato unilateral e, como regra, discricionário e precário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-70",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue o próximo item, referente ao poder de polícia."
+   }
+  ],
+  "statement": "O imóvel que determinado indivíduo, de forma deliberada, construir em área pública municipal sem o consentimento da administração estará sujeito à demolição, tendo o indivíduo direito líquido e certo apenas à retenção e à indenização, pelo município, de eventuais benfeitorias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-71",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Relativamente aos serviços públicos e à concessão e permissão de serviço público, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Tanto a concessão como a permissão de serviço público têm a natureza de contrato de adesão; nesse sentido, são formalizadas por contrato administrativo e não dispensam licitação prévia.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-72",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Relativamente aos serviços públicos e à concessão e permissão de serviço público, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Classificam-se como indelegáveis aqueles serviços que só podem ser prestados diretamente pelo estado, de que são exemplos os serviços de defesa nacional e segurança pública.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-73",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que tange às organizações sociais e aos serviços sociais autônomos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Embora não integrem a administração pública, os serviços sociais autônomos, ou pessoas de cooperação governamental, são pessoas jurídicas de direito público que produzem benefícios para grupos sociais ou categorias profissionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-74",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que tange às organizações sociais e aos serviços sociais autônomos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A qualificação de uma entidade como organização social resulta de critério discricionário do ministério competente para supervisionar ou regular a área de atividade correspondente ao objeto social.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-75",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Considerando as disposições da Lei de Improbidade Administrativa, julgue o próximo item."
+   }
+  ],
+  "statement": "Os sujeitos ativos do ato de improbidade administrativa restringem-se aos agentes públicos que concorram para a prática da conduta de improbidade perpetrada contra a administração ou a induzam.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-76",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Acerca do concurso de pessoas e dos princípios de direito penal, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Segundo o princípio da intervenção mínima, o direito penal somente deverá cuidar da proteção dos bens mais relevantes e imprescindíveis à vida social.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-77",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Acerca do concurso de pessoas e dos princípios de direito penal, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No concurso de pessoas, o auxílio prestado ao agente, quando não iniciada a execução do crime, é passível de punição.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-78",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes acerca dos delitos previstos na parte especial do Código Penal."
+   }
+  ],
+  "statement": "Para fins penais, pode ser considerado como funcionário público o voluntário que, transitoriamente, auxilia como enfermeiro em hospital público da administração direta municipal, em razão de excepcional estado de calamidade pública e da insuficiência de cargos públicos preenchidos pelo hospital na especialidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-79",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes acerca dos delitos previstos na parte especial do Código Penal."
+   }
+  ],
+  "statement": "O furto praticado por um irmão em desfavor do outro deve ser considerado isento de pena, por expressa previsão legal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-80",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes acerca dos delitos previstos na parte especial do Código Penal."
+   }
+  ],
+  "statement": "A fabricação de aparelho destinado à falsificação de moeda é fato criminoso, assim como a fabricação de objeto destinado à confecção de documentos particulares falsos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-81",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à seguridade social e ao regime geral de previdência social."
+   }
+  ],
+  "statement": "A concessão de auxílio-doença independe de carência nos casos em que o segurado ficar incapacitado para seu trabalho por mais de quinze dias consecutivos devido a alguma doença profissional ou a um acidente de qualquer natureza.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-82",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à seguridade social e ao regime geral de previdência social."
+   }
+  ],
+  "statement": "O servidor público ocupante de cargo em comissão é segurado obrigatório da previdência social na condição de contribuinte individual.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-84",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições legais referentes ao regime geral de previdência social (RGPS), julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Uma ação que tenha por objetivo haver prestações vencidas devidas pela previdência social está sujeita a prescrição decenal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-85",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições legais referentes ao regime geral de previdência social (RGPS), julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Situação hipotética: Aline, segurada da previdência social, sofreu um acidente de trânsito enquanto se deslocava de sua residência para o seu local de trabalho, onde exerce a função de balconista. Assertiva: Nessa situação, o acidente do qual Aline foi vítima equipara-se a acidente do trabalho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ },
+ {
+  "id": "tcerninspetor-2015-86",
+  "exam": "tcerninspetor",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Inspetor de Controle Externo",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com base nas disposições legais referentes ao regime geral de previdência social (RGPS), julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Situação hipotética: Um trabalhador urbano, segurado do RGPS, completou sessenta e cinco anos de idade no corrente ano de 2015 e pretende se aposentar por idade. Assertiva: Nessa situação, esse trabalhador terá direito ao benefício desejado desde que comprove ter contribuído para a providência social por, pelo menos, trinta anos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/206TCERN_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_RN_15_SERVIDOR/arquivos/Gab_Definitivo_206TCERN_003_01.PDF"
+ }
+]

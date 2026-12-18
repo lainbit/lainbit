@@ -1,0 +1,548 @@
+[
+ {
+  "id": "tcemgcontabeis-2018-41",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Determinado município da Federação, ao instituir contribuição para o custeio do serviço de iluminação pública e contribuição de melhoria, decorrente de obra pública, exerce, respectivamente,",
+  "options": [
+   "competência residual e competência privativa.",
+   "competência privativa e competência residual.",
+   "competência comum e competência privativa.",
+   "competência privativa e competência comum.",
+   "competência comum e competência comum."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-42",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Um estado da Federação atribuiu a função de arrecadar tributos de sua competência a ente privado."
+   }
+  ],
+  "statement": "Considerando-se essa situação hipotética bem como a doutrina e o Código Tributário Nacional (CTN), é correto afirmar que o tribunal de contas local deverá julgar que o referido ato foi",
+  "options": [
+   "legal, porque se admite a transferência da atribuição de arrecadar para entidade privada.",
+   "ilegal, mas a revogação do ato só poderá ser realizada bilateralmente para garantir a segurança jurídica.",
+   "ilegal, porque é vedada a delegação de competência tributária.",
+   "legal, porque o ente privado passou a ser sujeito ativo direto.",
+   "legal, porque o ente privado pode deter competência tributária."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-43",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O Tribunal de Contas do Estado verificou que determinado estado da Federação deixou de recolher imposto sobre doação a filhos menores, embora a legislação considere o donatário como contribuinte."
+   }
+  ],
+  "statement": "Nessa situação hipotética, os pais",
+  "options": [
+   "terão responsabilidade pessoal.",
+   "terão responsabilidade por substituição.",
+   "terão responsabilidade solidária.",
+   "não serão responsáveis tributários.",
+   "terão responsabilidade subsidiária."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-44",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Um auditor de contas verificou que lei tributária havia entrado em vigência quando o fato gerador teve início, mas que este ainda não havia sido concluído."
+   }
+  ],
+  "statement": "Nessa situação hipotética, conforme o CTN,",
+  "options": [
+   "deverá ser aplicada a legislação tributária se esta impuser pena menos severa que a prevista na lei vigente ao tempo da prática do ato, desde que a nova lei seja expressamente interpretativa.",
+   "deverá ser aplicada a lei tributária em razão da omissão legal quanto ao tratamento dado aos fatos geradores pendentes.",
+   "deverá ser aplicada a legislação tributária imediatamente, mesmo que não se trate de lei interpretativa.",
+   "não deverá ser aplicada a lei tributária, que se impõe exclusivamente para fatos geradores futuros.",
+   "deverá ser aplicada a legislação tributária somente se se tratar de lei interpretativa."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-45",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No que se refere à periodicidade, o IPVA e o ICMS possuem, respectivamente, fato gerador classificado como",
+  "options": [
+   "continuado e instantâneo.",
+   "instantâneo e continuado.",
+   "complexivo e instantâneo.",
+   "continuado e complexivo.",
+   "instantâneo e complexivo."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-46",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Um auditor de contas verificou que determinados municípios estavam deixando de auferir receita de ITBI em operações nas quais imóveis eram incorporados ao patrimônio de pessoas jurídicas, mas para uso próprio de particulares, o que ocorria com a finalidade de dissimular a ocorrência do fato gerador do tributo."
+   }
+  ],
+  "statement": "Nessa situação hipotética, de acordo com o CTN,",
+  "options": [
+   "a autoridade administrativa poderá desconsiderar o referido negócio jurídico e realizar a exação tributária.",
+   "não há previsão legal para a autoridade administrativa desconsiderar o negócio jurídico realizado.",
+   "não será possível realizar a exação do ITBI, haja vista a inocorrência do fato gerador.",
+   "somente decisão judicial poderá desconsiderar o negócio jurídico e determinar a exação tributária.",
+   "a decisão judicial não poderá desconsiderar o referido negócio jurídico em respeito ao ato jurídico perfeito."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-47",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Acerca da natureza jurídica das exações, as cobranças de valores para sepultamento em cemitério municipal e para distribuição estadual de gás natural têm natureza jurídica",
+  "options": [
+   "facultativa e compulsória, respectivamente.",
+   "compulsória em ambos os casos, porque essas cobranças decorrem de serviços públicos essenciais.",
+   "decorrente de contrato administrativo e de regime jurídico de direito público, respectivamente.",
+   "compulsória e decorrente de serviço público não essencial, respectivamente.",
+   "tributária e de preço público de cobrança compulsória, respectivamente."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-48",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Um contribuinte pretende compensar parcialmente tributo municipal com valores reconhecidos como repetição de indébito tributário municipal em sentença declaratória transitada em julgado."
+   }
+  ],
+  "statement": "Nos termos do CTN e à luz da doutrina, essa compensação",
+  "options": [
+   "é regida pelas normas previstas no Código Civil.",
+   "poderá ocorrer mesmo que o valor devido ao particular for vincendo.",
+   "poderá ocorrer com créditos judiciais ainda não liquidados.",
+   "é hipótese de exclusão do crédito tributário.",
+   "amortizará primeiro os juros e depois o débito principal da obrigação tributária."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-49",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Determinado estado da Federação, ao inscrever crédito sem apresentar a forma de calcular os juros de mora."
+   }
+  ],
+  "statement": "Nos termos do CTN, essa certidão de dívida ativa",
+  "options": [
+   "será válida, por não ser requisito obrigatório.",
+   "terá presunção absoluta, e eventual erro deverá ser impugnado p",
+   "será válida, uma vez que a forma de cálculo tem previsão em le",
+   "será nula, mas poderá ser substituída até a decisão judicial de p",
+   "será ilíquida, caso os juros de mora decorrentes do crédito tribu"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-50",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O estado de Minas Gerais poderá expedir certidão positiva de débito",
+  "options": [
+   "haver moratória revogada e créditos não vencidos.",
+   "estar em curso execução fiscal em que tenha sido efetivada a pe",
+   "haver anistia e isenção.",
+   "haver créditos não vencidos e parcelamento.",
+   "haver créditos vencidos e estar em curso execução fiscal em qu em dívida ativa tributária, indicou o valor de tributo estadual por ação judicial. ei estadual. primeira instância. utário não estejam fluindo. o com efeitos de negativa no caso de enhora e haver remissão. ue tenha sido efetivada a penhora."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-51",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As vantagens de utilização do indicador de valor econômico agregado, que tem por objetivo mensurar a possibilidade de determinado investimento gerar ganhos reais para acionistas e credores, incluem o(a)",
+  "options": [
+   "emprego de um método avaliativo criado a partir de fundamentos teóricos nunca antes usados.",
+   "estímulo à realização de investimentos crescentes.",
+   "avaliação favorável de empresas com elevado percentual de capital intelectual.",
+   "viabilidade de avaliação correta de empresas recém-constituídas.",
+   "avaliação de desempenho de empresas na compra e venda de ações."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-52",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Se, em certo momento do exercício financeiro, os estoques de determinada empresa estiverem obsoletos e não representarem com fidelidade os saldos apresentados nas demonstrações contábeis, o indicador para demonstrar corretamente a tendência da empresa de cumprir, ou não, suas obrigações de curto prazo é o indicador de liquidez",
+  "options": [
+   "do endividamento.",
+   "imediata.",
+   "corrente.",
+   "seca.",
+   "geral."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-53",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A principal característica da análise horizontal das demonstrações financeiras de uma empresa é",
+  "options": [
+   "ser calculada como percentual de determinada conta em relação a um valor-base.",
+   "comparar as posições da empresa com outros padrões do seu ramo de atuação.",
+   "demonstrar a proporção das fontes e das aplicações de recursos da empresa.",
+   "avaliar a situação da empresa independentemente das alterações inflacionárias.",
+   "medir a evolução das contas, o que permite avaliar tendências futuras."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-62",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Comitê de Pronunciamentos Contábeis (CPC), para a apuração do valor realizável líquido do estoque de produtos semiacabados em uma sociedade empresária industrial, basta que sejam deduzidas da receita de venda estimada no curso normal dos negócios as despesas estimadas para a venda e o",
+  "options": [
+   "montante de custos gerais para acabamento.",
+   "custo total estimado para a conclusão do produto.",
+   "valor de mercado dos insumos envolvidos na produção.",
+   "valor dos custos diretos necessários à conclusão do estoque.",
+   "custo de oportunidade do negócio."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-63",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada sociedade adquiriu, por R$ 180.000, um equipamento, que ficou disponível para uso em condições operacionais em 2/1/2008. Sabe-se que:"
+   },
+   {
+    "text": "a vida útil do bem foi estimada em 10 anos;"
+   },
+   {
+    "text": "a empresa costuma constituir um valor residual de 10% para todos os seus equipamentos e utilizar o método linear para a aplicação da depreciação;"
+   },
+   {
+    "text": "ao final do oitavo ano de utilização do equipamento, a empresa constatou que a venda do bem geraria um caixa líquido de R$ 50.000;"
+   },
+   {
+    "text": "a empresa constatou também, ao final do oitavo ano de utilização do bem, que o equipamento, se continuar em operação, gerará retornos líquidos de caixa de R$ 38.000."
+   }
+  ],
+  "statement": "Nessa situação hipotética, de acordo com o Pronunciamento Técnico CPC 01 (R3) — redução ao valor recuperável de ativos —, ao final do oitavo ano de utilização do bem, a empresa deverá constituir uma provisão para perda de valor recuperável",
+  "options": [
+   "superior a R$ 10.000 e inferior a R$ 20.000.",
+   "superior a R$ 20.000.",
+   "inferior a R$ 1.000.",
+   "superior a R$ 1.000 e inferior a R$ 5.000.",
+   "superior a R$ 5.000 e inferior a R$ 10.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-64",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A tabela a seguir apresenta as contas e os respectivos saldos, em reais, do patrimônio líquido de uma empresa, ao final de certo exercício."
+   },
+   {
+    "text": "capital subscrito 1.000.000"
+   },
+   {
+    "text": "capital a integralizar 250.000"
+   },
+   {
+    "text": "reserva de ágio em ações 15.000"
+   },
+   {
+    "text": "reserva legal 100.000"
+   },
+   {
+    "text": "reserva para contingências 50.000"
+   },
+   {
+    "text": "ajuste de avaliação patrimonial 75.000"
+   },
+   {
+    "text": "prejuízos acumulados 5.000"
+   },
+   {
+    "text": "ações em tesouraria 25.000"
+   }
+  ],
+  "statement": "Considerando-se que os instrumentos financeiros com reconhecimento do valor justo no patrimônio líquido tenham apresentado desvalorização no período, é correto afirmar que o patrimônio líquido dessa empresa é igual a",
+  "options": [
+   "R$ 860.000.",
+   "R$ 960.000.",
+   "R$ 1.510.000.",
+   "R$ 710.000.",
+   "R$ 810.000."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-66",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, a respeito do tratamento de ativos intangíveis, conforme pronunciamento do CPC."
+   },
+   {
+    "text": "I O início da amortização dos ativos intangíveis, que se caracterizam como itens imateriais, não depende da colocação desse tipo de ativo em condições operacionais."
+   },
+   {
+    "text": "II Caso não seja possível definir o padrão de consumo do item intangível ou caso a definição dada não seja confiável, a amortização do ativo intangível deverá ser realizada pelo método linear."
+   },
+   {
+    "text": "III O reconhecimento de um ativo intangível gerado internamente é possível, desde que sejam identificados os custos incorridos para sua geração e preenchidos os requisitos normativos para seu reconhecimento."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-67",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação a procedimentos contábeis diversos, julgue os itens seguintes."
+   },
+   {
+    "text": "I Uma sociedade deve registrar uma provisão sempre que, em função de seu compromisso público e de sua reputação, for exigível um sacrifício de bens que possam gerar benefícios econômicos para ela, ainda que não haja legislação ou compromisso contratual que a obrigue a fazê-lo."
+   },
+   {
+    "text": "II Na demonstração de resultado do período, contas como custo da mercadoria ou dos produtos vendidos, despesas administrativas, despesas comerciais e despesas financeiras constituem despesas denominadas em conformidade com sua natureza."
+   },
+   {
+    "text": "III A demonstração de mutações do patrimônio líquido não é obrigatória, de acordo com a Lei n.º 6.404/1976, apesar da relevância dessa demonstração para o entendimento de fatos que possam modificar o patrimônio social de uma empresa em dado período."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ },
+ {
+  "id": "tcemgcontabeis-2018-68",
+  "exam": "tcemgcontabeis",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Controle Externo (Ciências Contábeis)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa pretende vender um de seus equipamentos industriais usados a outra empresa do mercado, pelo valor de R$ 399.300, a ser recebido em parcela única dois anos exatos após a venda. A taxa de juros implícita da operação é de 10% ao ano."
+   }
+  ],
+  "statement": "Nessa situação hipotética, no momento da venda em questão, a empresa deve contabilizar",
+  "options": [
+   "uma receita de juros inferior a R$ 70.000.",
+   "um valor superior a R$ 360.000 como contas a receber.",
+   "uma receita de R$ 400.000 pela venda do imobilizado.",
+   "um valor de juros a transcorrer superior a R$ 70.000.",
+   "um valor a receber inferior a R$ 350.000."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/418_TCEMG_C_ESPEC_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_18/arquivos/GAB_DEFINITIVO_418_TCEMG_C_ESPEC_003_01.PDF"
+ }
+]

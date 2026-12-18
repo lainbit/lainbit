@@ -1,0 +1,102 @@
+[
+ {
+  "id": "funprespatuaria-2025-57",
+  "exam": "funprespatuaria",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuária)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Acerca de matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se um cliente sacar o valor de R$ 15.972 ao final do terceiro ano de um investimento cuja taxa é de 10% ao ano, com capitalização composta, então o valor inicial investido foi superior a R$ 12.500.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_007_01.PDF"
+ },
+ {
+  "id": "funprespatuaria-2025-58",
+  "exam": "funprespatuaria",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuária)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Acerca de matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se o valor de R$ 250.000 for aplicado em um título que tem rentabilidade nominal de 6% ao semestre, e se, neste mesmo período, a inflação for de 2,5%, então o rendimento real que o aplicador obterá no período será de R$ 8.750.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_007_01.PDF"
+ },
+ {
+  "id": "funprespatuaria-2025-59",
+  "exam": "funprespatuaria",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuária)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Acerca de matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Uma taxa de juros nominal de 60% ao ano, capitalizada quadrimestralmente, constitui uma taxa de juros efetiva de 72%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_007_01.PDF"
+ },
+ {
+  "id": "funprespatuaria-2025-60",
+  "exam": "funprespatuaria",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuária)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Acerca de matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Caso um empréstimo no valor de R$ 144.000, feito pelo sistema de amortização constante, seja pago em 12 parcelas mensais sem carência, então, considerando que a taxa de juros dessa operação é de 2% ao mês, o valor da terceira parcela será de R$ 16.800.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_007_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/Gab_Definitivo_040_FUNPRESPEXE_007_01.PDF"
+ }
+]
