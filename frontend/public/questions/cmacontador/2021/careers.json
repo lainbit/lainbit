@@ -1,0 +1,255 @@
+[
+ {
+  "id": "cmacontador-2021-35",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A correta identificação dos elementos patrimoniais é necessária para mensurar a situação patrimonial de uma entidade em um determinado período. Dos itens elencados a seguir, o que representa um componente do patrimônio líquido é:",
+  "options": [
+   "resultado diferido;",
+   "depósitos judiciais;",
+   "instrumentos financeiros;",
+   "títulos e valores mobiliários;",
+   "ajustes de avaliação patrimonial."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-36",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os fatos contábeis podem ser permutativos, modificativos ou mistos, a depender do seu efeito patrimonial. Um exemplo de fato contábil modificativo é o registro do(a):",
+  "options": [
+   "aquisição de móveis e utensílios;",
+   "compra de materiais para estoque;",
+   "depreciação de um veículo;",
+   "pagamento do principal de uma dívida;",
+   "recebimento por vendas a prazo."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-37",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os lançamentos contábeis são realizados a partir de contas patrimoniais e de resultado, que possuem objetivos e naturezas diferentes na composição das demonstrações contábeis. Em se tratando de uma despesa paga à vista, o lançamento a crédito deve ser feito em uma conta de:",
+  "options": [
+   "ativo;",
+   "passivo;",
+   "resultado;",
+   "fornecedores;",
+   "patrimônio líquido."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-38",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 10/11/2019, uma entidade detinha itens no estoque no total de R$ 95.000,00. No dia 20/11/2019, a entidade vendeu todo o estoque pelo valor de R$ 180.000,00, sendo R$ 60.000,00 recebidos à vista e o restante em duas parcelas, vencíveis em 20/12/2019 e 20/01/2020. De acordo com o regime de competência, a receita a ser reconhecida no resultado de 2019 decorrente dessa transação é de:",
+  "options": [
+   "R$ 0;",
+   "R$ 60.000,00;",
+   "R$ 95.000,00;",
+   "R$ 120.000,00;",
+   "R$ 180.000,00."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-39",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A base para o registro contábil de cada operação segue a lógica das partidas dobradas. Essa lógica é baseada na premissa de que:",
+  "options": [
+   "ativo deve ser igual a passivo;",
+   "ativo equivale ao patrimônio líquido;",
+   "débitos e créditos têm o mesmo efeito patrimonial;",
+   "toda aplicação de recurso tem uma origem;",
+   "todo fato contábil modifica o patrimônio líquido."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-40",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considere que em um dado mês em que o estoque inicial era zero, uma entidade fez três pedidos de compras de um mesmo item a seus fornecedores, conforme quadro a seguir. Data Quantidade Preço Unitário 01/11/2019 20 R$ 95,00 12/11/2019 15 R$ 120,00 23/11/2019 10 R$ 130,00 Se a entidade mensura seus estoques pelo método PEPS, uma venda de 25 itens, realizada em 25/11/2019, deverá registrar baixa no estoque no seguinte valor:",
+  "options": [
+   "R$ 2.500,00;",
+   "R$ 2.875,00;",
+   "R$ 3.000,00;",
+   "R$ 3.100,00;",
+   "R$ 8.625,00."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-41",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conceitualmente, propriedade para investimento se refere à uma propriedade (terreno ou edificação – ou parte da edificação – ou ambos) mantida pela entidade para auferir receitas de aluguel ou para valorização do capital, ou para ambas. No Balanço Patrimonial, esse item deve ser apresentado no subgrupo:",
+  "options": [
+   "ativo imobilizado;",
+   "ativo realizável a longo prazo;",
+   "ajustes de avaliação patrimonial;",
+   "investimentos;",
+   "outros resultados abrangentes."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-42",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quando a Demonstração do Resultado do Exercício é apresentada iniciando-se com a Receita Bruta do Período, para apurar a receita líquida são subtraídas as deduções. Na apuração da receita líquida, todos os itens a seguir constituem deduções, EXCETO:",
+  "options": [
+   "abatimentos;",
+   "descontos incondicionais;",
+   "despesas financeiras;",
+   "devolução de vendas;",
+   "impostos sobre as vendas."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-43",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade adquiriu um equipamento para uso em suas operações, cujo detalhamento consta no quadro a seguir. Valor do equipamento à vista R$ 440.000,00 Impostos não recuperáveis sobre a compra R$ 52.800,00 Frete e manuseio R$ 20.000,00 Instalação e montagem R$ 10.000,00 Apesar de a entidade ter planejado comprar o equipamento à vista, no fechamento do negócio acertou que o valor seria pago em 5 parcelas de R$ 100.000,00, o que gerou despesas financeiras adicionais de R$ 60.000,00. Após receber e instalar o bem, o valor a ser reconhecido no ativo é de:",
+  "options": [
+   "R$ 512.800,00;",
+   "R$ 520.000,00;",
+   "R$ 522.800,00;",
+   "R$ 572.800,00;",
+   "R$ 582.800,00."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-44",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na atividade de análise das demonstrações contábeis, é bastante comum o uso de índices e quocientes, entre os quais se destacam os índices de liquidez. Caso se deseje apurar o índice de liquidez seca de uma entidade em um dado período, deve-se deduzir do saldo do ativo circulante o valor dos(as):",
+  "options": [
+   "contas a receber de clientes;",
+   "depósitos judiciais;",
+   "estoques;",
+   "impostos a recuperar;",
+   "títulos e valores mobiliários."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "cmacontador-2021-70",
+  "exam": "cmacontador",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Recentemente o Brasil tem visto avanços quanto às garantias de acesso à informação pública, decorrentes da aprovação de normativos que tratam do assunto. Segundo esses normativos, o acesso à informação solicitada deve ser imediato. Caso não seja possível o acesso imediato, uma resposta deverá ser dada no prazo:",
+  "options": [
+   "de 10 dias, sem possibilidade de prorrogação;",
+   "de 20 dias, prorrogável por igual período;",
+   "de 20 dias, prorrogável por mais 10 dias;",
+   "de 30 dias, prorrogável por igual período;",
+   "necessário ao processamento da informação, desde que comunicado ao solicitante."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/cma20/CMA_CONTADOR_(NS-CONT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/cma20/cma2021_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "mpuatuarial-2025-48",
+  "exam": "mpuatuarial",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuarial)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Após a vigência da última reforma da previdência, o §20 do Art. 40 da Constituição Federal estabelece que: “É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar de que trata o §22”. Com base nesse dispositivo e em outros relacionados, é correto concluir sobre a possibilidade de:",
+  "options": [
+   "adesão de novos segurados ao sistema de proteção social específico para os militares da União, estados ou Distrito Federal, assim como ao plano de seguridade social dos congressistas;",
+   "criação de novos regimes próprios municipais, estaduais, federais ou do Distrito Federal, observada a garantia de filiação de servidores públicos de cargo efetivo, desde que observadas as condições impostas na lei complementar;",
+   "existência de consórcios públicos que contemplem municípios sem regime próprio de previdência social;",
+   "extinção dos regimes próprios estaduais e municipais por iniciativa do poder legislativo federal e consequente migração compulsória desses segurados para o regime geral de previdência social, nos termos da lei complementar;",
+   "manutenção de uma unidade gestora do regime próprio da União exclusiva para o Ministério Público, haja vista não estar subordinado a nenhum dos três poderes do Estado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a02-analista-do-mpu-atuariala02-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "mpuatuarial-2025-50",
+  "exam": "mpuatuarial",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuarial)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Suponha que uma pessoa sem vínculo anterior com o serviço público seja aprovada em um concurso público para um cargo efetivo em um dos 26 estados da federação e que tenha sido admitida no ano de 2022 pelo regime estatutário, com vencimento básico inicial igual ao dobro do teto do regime geral de previdência social. Considerando decorridos mais de dois anos da vigência da última Reforma da Previdência estabelecida pela Emenda Constitucional nº 103/2019, é correto afirmar, quanto a esse servidor, que será segurado obrigatório:",
+  "options": [
+   "do regime fechado de previdência complementar, no que se refere às contribuições até a base do teto do regime geral;",
+   "do regime fechado de previdência complementar, no que se refere às contribuições superiores à base do teto do regime geral;",
+   "do regime geral de previdência social, no que se refere às contribuições até a base do teto do regime geral;",
+   "do regime próprio de previdência social, no que se refere às contribuições até a base do teto do regime geral;",
+   "do regime próprio de previdência social, no que se refere às contribuições inferiores e superiores à base do teto do regime geral."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a02-analista-do-mpu-atuariala02-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "mpuatuarial-2025-61",
+  "exam": "mpuatuarial",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Atuarial)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No final do ano de 2024, o Supremo Tribunal Federal (STF) concluiu pela inconstitucionalidade da cobrança do ITCMD (Imposto sobre Transmissão Causa Mortis e Doação) sobre valores de planos de previdência complementar, fixando no Tema 1214 do STF a seguinte tese: “É inconstitucional a incidência do ITCMD sobre o repasse aos beneficiários de valores e direitos relativos ao Plano Vida Gerador de Benefício Livre (VGBL) ou ao Plano Gerador de Benefício Livre (PGBL) na hipótese de morte do titular do plano”. A afirmativa que pode servir como argumento favorável ao Tema 1214 do STF é a seguinte:",
+  "options": [
+   "o capital segurado devido em razão de morte não é considerado herança somente para o caso do VGBL, visto que é um seguro de vida, enquanto o PGBL é um plano de previdência, não equiparável para efeitos de garantia de risco de morte;",
+   "o fato de os beneficiários serem previamente designados no contrato do plano de previdência não impede que os valores sejam tributados como herança, pois a designação prévia não descaracteriza a sucessão patrimonial;",
+   "o ITCMD deve incidir sobre os valores do PGBL e do VGBL, pois a sucessão patrimonial pressupõe a transferência de bens aos herdeiros, independentemente da natureza do ativo;",
+   "o STF decidiu que a incidência do ITCMD sobre os planos de previdência complementar deve ser analisada conforme dispõe a respectiva legislação fiscal, podendo ser cobrada quando os valores não forem caracterizados como seguro de vida de acordo com a literalidade da lei;",
+   "os planos PGBL e VGBL possuem igualmente uma natureza análoga ao seguro de vida, cujo pagamento se dá diretamente aos beneficiários previamente designados, sem integração ao patrimônio do falecido."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a02-analista-do-mpu-atuariala02-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ }
+]

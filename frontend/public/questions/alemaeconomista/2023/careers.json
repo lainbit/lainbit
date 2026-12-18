@@ -1,0 +1,289 @@
+[
+ {
+  "id": "alemaeconomista-2023-48",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere eventos A, B e C. Avalie se as afirmativas a seguir, relativas à teoria das probabilidades, são falsas (F) ou verdadeiras (V)."
+   },
+   {
+    "text": "( ) Se vale a igualdade Pr(𝐴⋂𝐵⋂𝐶) = Pr(𝐴) ⋅ Pr(𝐵) ⋅ Pr(𝐶), então A, B e C são mutuamente independentes."
+   },
+   {
+    "text": "( ) Se A e B são dois eventos mutuamente exclusivos, então Pr(𝐴̅⋂𝐵̅) = 1 − Pr(𝐴) − Pr(𝐵)."
+   },
+   {
+    "text": "( ) Os eventos A e B são independentes se, e somente se, Pr(𝐴|𝐵) = Pr (𝐵)."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V.",
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – F.",
+   "F – F – F."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-49",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere que uma família de cinco membros tenha os seguintes rendimentos (em R$):"
+   },
+   {
+    "text": "0, 1.320, 1.500, 1.320 e 2.000."
+   }
+  ],
+  "statement": "A mediana e a moda do rendimento dessa família são respectivamente, iguais a",
+  "options": [
+   "1.320 e 1.320.",
+   "1.500 e 1.320.",
+   "1.228 e N/D (sem definição).",
+   "1.320 e 1.500.",
+   "0 e 2.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-50",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As afirmativas a seguir acerca de uma distribuição normal padronizada estão corretas, à exceção de uma. Assinale-a.",
+  "options": [
+   "68,27% das observações estão entre -1 e 1.",
+   "95,45% das observações estão entre -2 e 2.",
+   "99,73% das observações estão entre -3 e 3.",
+   "a média é igual à mediana e igual à moda.",
+   "a curtose é igual a 1."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-54",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Suponha que um investidor planeje fazer depósitos mensais, iguais e sucessivos em uma aplicação financeira capazes de gerar R$ 100,00 ao final do 3º mês, imediatamente após a realização do 3º depósito."
+   }
+  ],
+  "statement": "Sabendo que essa aplicação financeira remunera a uma taxa de 10% ao mês, capitalizados mensalmente, e utilizando a aproximação (1,1) 3 ≈ 1,33, o valor de cada depósito mensal, arredondado para o inteiro mais próximo, será igual (em R$) a",
+  "options": [
+   "30.",
+   "31.",
+   "32.",
+   "33.",
+   "34."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-55",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere um título com valor igual a R$ 2.000,00, com 2 meses para seu vencimento. Esse título é descontado, no regime de juros compostos, com taxa “por fora” igual a 10% ao mês. Logo, o valor presente do título e o valor do desconto composto (em R$) são iguais, respectivamente, a (se necessário, arredonde para o inteiro mais próximo)",
+  "options": [
+   "1.653 e 347.",
+   "1.667 e 333.",
+   "1.620 e 380.",
+   "1.800 e 200.",
+   "1.960 e 40."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-56",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considere uma taxa de juros de 33,1% ao trimestre."
+   }
+  ],
+  "statement": "A taxa equivalente composta mensal é igual a",
+  "options": [
+   "10%.",
+   "11%.",
+   "11,03%.",
+   "12%.",
+   "15%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-57",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considere um financiamento com os seguintes parâmetros:"
+   },
+   {
+    "text": "Principal = R$ 100,00"
+   },
+   {
+    "text": "Prazo = 2 anos"
+   },
+   {
+    "text": "Taxa de juros = 10% a.a."
+   },
+   {
+    "text": "O pagamento deste financiamento é feito por meio de parcelas iguais no valor de R$ 57,62, ao final de cada ano."
+   }
+  ],
+  "statement": "O valor da amortização no final do primeiro ano e o valor dos juros no final do segundo ano, serão iguais, respectivamente, a (em R$)",
+  "options": [
+   "52,38 e 10,00.",
+   "50,00 e 5,00.",
+   "50,00 e 10,00.",
+   "47,62 e 10,00.",
+   "47,62 e 5,24."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-59",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considere um financiamento com os seguintes parâmetros:"
+   },
+   {
+    "text": "Principal = R$ 3.000,00"
+   },
+   {
+    "text": "Prazo = 3 anos"
+   },
+   {
+    "text": "Taxa de juros = 1% a.a."
+   },
+   {
+    "text": "O pagamento deste financiamento é feito, por meio do método SAC, ao final de cada ano."
+   }
+  ],
+  "statement": "O valor da prestação no final do segundo ano e o valor dos juros no final do terceiro ano, serão, em R$, iguais, respectivamente, a",
+  "options": [
+   "1.020,07 e 10,10.",
+   "1020,00 e 10,00.",
+   "1030,00 e 20,00.",
+   "1010,00 e 30,00.",
+   "1.000,00 e 20,10."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemaeconomista-2023-60",
+  "exam": "alemaeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Economista)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Em relação à análise de alternativas a projetos de investimento, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F)."
+   },
+   {
+    "text": "( ) O método do VPL se baseia na mensuração da taxa de juros que iguala o valor presente dos recebimentos resultante do projeto ao valor presente dos desembolsos."
+   },
+   {
+    "text": "( ) O método da TIR de um fluxo de caixa se baseia no valor presente das parcelas futuras levadas para a data inicial do investimento a uma taxa de atratividade e somada algebricamente com o seu investimento inicial."
+   },
+   {
+    "text": "( ) A TIR de um projeto de investimento com custo de desembolso inicial de R$ 100 mil e recebimento após um ano de R$ 110 mil, é igual a 10%, e este projeto será escolhido se o custo de oportunidade for menor que 10%."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – F – V.",
+   "V – V – F.",
+   "F – V – V.",
+   "F – F – V.",
+   "F – F – F."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ }
+]

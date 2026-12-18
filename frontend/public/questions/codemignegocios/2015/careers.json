@@ -1,0 +1,232 @@
+[
+ {
+  "id": "codemignegocios-2015-43",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Gestores costumam utilizar mais de uma técnica para realizar a avaliação econômico-financeira de projetos de investimento. As técnicas conhecidas como Taxa Interna de Retorno - TIR e Valor Presente Líquido – VPL são duas das principais utilizadas atualmente. Nesse tipo de avaliação, é correto afirmar que a técnica do(a):",
+  "options": [
+   "TIR apresentará uma única resposta;",
+   "TIR poderá conflitar com a técnica do VPL;",
+   "TIR calcula a taxa de desconto que torna o VPL não nulo;",
+   "VPL é suficiente na análise de projetos com prazos diferentes;",
+   "VPL sempre considerará a depreciação contábil."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-44",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Para se encontrar o Valor Presente Líquido – VPL de um projeto de investimento, algumas suposições são feitas pelo analista. Uma delas é supor o que será feito com os fluxos de caixa líquidos positivos projetados e que deverão ocorrer ao longo da vida útil do projeto. Nessa técnica, considera-se que tais fluxos de caixa serão reinvestidos a uma taxa igual à taxa:",
+  "options": [
+   "da caderneta de poupança atualizada;",
+   "da carteira de mercado encontrada;",
+   "de desconto utilizada;",
+   "interna de retorno calculada;",
+   "livre de risco do país disponibilizada."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-45",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um analista de negócios calculou a vida útil de um projeto de investimento em 10 (dez) anos. Esse mesmo projeto apresenta um fluxo de caixa convencional, ou seja, todas as projeções futuras de fluxos de caixa são positivas. Ao calcular o tempo de recuperação do capital a ser investido, técnica conhecida em inglês como payback, o analista fez uso de uma taxa de desconto igual a 18% a.a., encontrando um payback descontado para o projeto igual a 7 (sete) anos. Portanto, o analista deverá encontrar para o mesmo projeto:",
+  "options": [
+   "payback simples ou nominal > 7 anos; VPL > 0; TIR > 18% a.a.;",
+   "payback simples ou nominal > 7 anos; VPL = 0; TIR = 18% a.a.;",
+   "payback simples ou nominal > 7 anos; VPL < 0; TIR < 18% a.a.;",
+   "payback simples ou nominal < 7 anos; VPL > 0; TIR > 18% a.a.;",
+   "payback simples ou nominal < 7 anos; VPL < 0; TIR < 18% a.a.."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-49",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um gestor empresarial estava trabalhando no orçamento de capital do próximo ano da empresa onde atua e percebeu que a soma dos investimentos demandados pelos 10 (dez) projetos de investimento apresentados superava o valor orçado. No intuito de determinar quais projetos apresentam maior geração de valor por unidade de capital investido, o gestor deverá calcular, para cada projeto, seu/sua:",
+  "options": [
+   "Payback Descontado;",
+   "Payback Simples ou Nominal;",
+   "Índice de Lucratividade Líquida – ILL;",
+   "Taxa Interna de Retorno – TIR;",
+   "Valor Presente Líquido – VPL."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-53",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um supermercado contratou uma consultoria empresarial para avaliar seu ciclo financeiro e propor medidas gerenciais que alterassem o ciclo atual. Após seis meses de trabalho, o cálculo desse ciclo deixou de resultar em um número positivo para resultar em um número negativo, mesmo a empresa não tendo apresentado mudanças nos níveis de atividade operacional, como por exemplo na receita de vendas. Dessa maneira, é correto afirmar que a consultoria:",
+  "options": [
+   "fracassou, pois o ciclo financeiro piorou;",
+   "fracassou, pois aumentou a necessidade de capital de giro;",
+   "fracassou, pois reduziu o capital de giro do supermercado;",
+   "teve sucesso, pois reduziu a necessidade de capital de giro;",
+   "teve sucesso, mesmo tendo piorado o ciclo financeiro."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-54",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Existem projetos de investimento que preveem a recuperação do ambiente natural explorado ao final de sua vida econômica. Nesses casos, é comum que haja dois fluxos de caixa líquidos negativos na projeção dos fluxos de caixa do projeto, um no início e outro no final da sua vida econômica. O fato de haver esses dois fluxos de caixa negativos:",
+  "options": [
+   "exige o uso da técnica de payback descontado;",
+   "exige o usa da técnica da Taxa Interna de Retorno Modificada;",
+   "dificulta o uso da técnica da Taxa Interna de Retorno;",
+   "inviabiliza o uso da técnica do Valor Presente Líquido;",
+   "inviabiliza o uso da técnica do Índice de Lucratividade Líquida."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-56",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um analista avaliou um projeto de investimento que apresentava fluxos de caixa projetados confiáveis, compreendendo um vultoso investimento inicial, fluxos de caixa líquidos futuros positivos, vida econômica de 6 (seis) anos, e custo médio ponderado de capital para o projeto calculado em 22% a.a.. A Taxa Interna de Retorno – TIR calculada do projeto foi de 45% a.a., resolvendo-se, assim, calcular também a Taxa Interna de Retorno Modificada do projeto – TIR(M). Nesse intuito, ao considerar no cálculo da TIR(M) uma taxa de:",
+  "options": [
+   "financiamento igual ao custo médio ponderado de capital do projeto, encontrou TIR (M) < TIR;",
+   "financiamento igual ao custo médio ponderado de capital do projeto, encontrou TIR (M) = TIR;",
+   "financiamento igual ao custo médio ponderado de capital do projeto, encontrou TIR (M) > TIR;",
+   "reinvestimento igual ao custo médio ponderado de capital do projeto, encontrou TIR (M) > TIR;",
+   "reinvestimento igual ao custo médio ponderado de capital do projeto, encontrou TIR (M) = TIR."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-57",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um projeto de investimento que deve gerar benefícios futuros por 10 (dez) anos consecutivos e que apresenta um único fluxo de caixa negativo, referente ao seu investimento inicial, passou por uma avaliação criteriosa de um grupo de três analistas. Cada um ficou responsável por uma das seguintes técnicas de análise: Valor Presente Líquido – VPL; Taxa Interna de Retorno – TIR; Índice de Lucratividade Líquida - ILL. Um dos analistas encontrou VPL positivo, outro encontrou ILL maior que 1 (um), e o terceiro encontrou TIR menor que a taxa de desconto utilizada no cálculo do VPL. Considerando que, de fato, a TIR do projeto é menor do que a referida taxa de desconto, os cálculos do VPL e do ILL:",
+  "options": [
+   "estão certos e coerentes com o resultado da TIR;",
+   "estão certos, mas não coerentes com o resultado da TIR;",
+   "podem estar certos, não estando coerentes com o resultado da TIR;",
+   "estão errados, mas coerentes com o resultado da TIR;",
+   "estão errados e não coerentes com o resultado da TIR."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-58",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A técnica da Taxa Interna de Retorno Modificada – TIR(M) não costuma ser muito utilizada em projetos que apresentam fluxos de caixa convencionais, ou seja, com um único fluxo de caixa negativo no início do projeto e todos os demais fluxos de caixa apresentando-se como positivos. No entanto, mesmo nesses projetos, o uso da TIR(M) é recomendado ao realizar-se uma análise mais conservadora, principalmente nos casos em que a Taxa Interna de Retorno - TIR encontrada é:",
+  "options": [
+   "menor que a Taxa Mínima de Atratividade do Projeto, sendo essa TIR uma taxa facilmente encontrada para reinvestimento dos fluxos de caixa futuros;",
+   "menor que a Taxa Mínima de Atratividade do Projeto, sendo essa TIR uma taxa dificilmente encontrada para reinvestimento dos fluxos de caixa futuros;",
+   "Igual à Taxa Mínima de Atratividade do Projeto, sendo essa TIR uma taxa facilmente encontrada para reinvestimento dos fluxos de caixa futuros;",
+   "maior que a Taxa Mínima de Atratividade do Projeto, sendo essa TIR uma taxa facilmente encontrada para reinvestimento dos fluxos de caixa futuros;",
+   "maior que a Taxa Mínima de Atratividade do Projeto, sendo essa TIR uma taxa dificilmente encontrada para reinvestimento dos fluxos de caixa futuros."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemignegocios-2015-70",
+  "exam": "codemignegocios",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista de Negócios",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As Parcerias Público-Privadas em seu sentido estrito, segundo a Lei Federal nº 11.079, de 2004, podem ser consideradas concessões administrativas e concessões patrocinadas. No caso da concessão patrocinada:",
+  "options": [
+   "a Administração Pública é a usuária direta ou indireta do contrato de prestação de serviço, ainda que envolva execução de obra ou fornecimento e instalação de bens;",
+   "o parceiro público compromete-se a complementar a receita advinda das tarifas cobradas dos usuários, o que torna possível a exploração de atividades potencialmente deficitárias;",
+   "o parceiro público é beneficiário de parte do lucro auferido na exploração do serviço objeto da concessão, percentual este a ser negociado diretamente com o concessionário;",
+   "o parceiro público é beneficiário de parte do lucro auferido na exploração do serviço objeto da concessão, percentual este que é determinado discricionariamente pelo concessionário;",
+   "a Administração Pública é a usuária direta ou indireta do contrato de prestação de serviço, e pagará ao concessionário o valor mínimo estabelecido no contrato de concessão."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_de_Negocios_(ANANEG)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "id": "dperscontador-2023-42",
+  "exam": "dperscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa comercial apresentou as seguintes informações, que foram extraídas da demonstração do resultado e do balanço patrimonial ao fim do período de reporte X1: Lucro Líquido R$ 400,00 Despesa de depreciação R$ 200,00 Despesa de equivalência patrimonial R$ 100,00 Despesas de juros R$ 150,00 Juros a pagar, em 01/01/X1 R$ 100,00 Juros a pagar, em 31/12/X1 R$ 50,00 Imposto de renda e contribuição social pagos R$ 100,00 Contas a receber de clientes, em 01/01/X1 R$ 500,00 Contas a receber de clientes, em 31/12/X1 R$ 850,00 Estoques, em 01/01/X1 R$ 500,00 Estoques, em 31/12/X1 R$ 400,00 Contas a pagar, em 01/01/X1 R$ 200,00 Contas a pagar, em 31/12/X1 R$ 500,00 Considerando as informações apresentadas e assumindo os juros pagos como atividades operacionais, o caixa líquido gerado pelas atividades operacionais é de:",
+  "options": [
+   "R$ 400,00;",
+   "R$ 500,00;",
+   "R$ 600,00;",
+   "R$ 850,00;",
+   "R$ 900,00."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-area-de-apoio-especializado-contabilidadeanaapoespcontabilidade-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/dpe-rs-gabaritos-definitivos-analistas.pdf"
+ },
+ {
+  "id": "dperscontador-2023-43",
+  "exam": "dperscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A preparação da minuta das demonstrações contábeis da empresa XYZ, sociedade anônima de capital aberto, para o período contábil encerrado em 31 de dezembro de 20X3, foi concluída pela administração em 15 de março de 20X4. Em 20 de março de 20X4, a administração da empresa autorizou sua apresentação ao conselho de administração e ao conselho fiscal. Os acionistas aprovaram as demonstrações contábeis na assembleia geral, realizada em 10 de abril de 20X4. As demonstrações contábeis aprovadas foram arquivadas pela empresa no órgão regulador em 20 de abril de 20X4. Considerando as informações apresentadas, a data em que as demonstrações contábeis foram autorizadas para emissão é:",
+  "options": [
+   "31 de dezembro de 20X3;",
+   "15 de março de 20X4;",
+   "20 de março de 20X4;",
+   "10 de abril de 20X4;",
+   "20 de abril de 20X4."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-area-de-apoio-especializado-contabilidadeanaapoespcontabilidade-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/dpe-rs-gabaritos-definitivos-analistas.pdf"
+ },
+ {
+  "id": "dperscontador-2023-44",
+  "exam": "dperscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa que negocia carros também possui uma oficina para manutenção dos carros na garantia. Ao preparar suas demonstrações contábeis, a empresa precisa verificar a cobertura do custo da reparação de qualquer defeito de fabricação. A experiência passada da entidade e as expectativas futuras indicam que, para o próximo ano: • 70% dos carros vendidos em um ano não terão defeito; • 25% dos carros vendidos em um ano terão defeitos menores; • 5% dos carros vendidos em um ano terão defeitos maiores. Se forem detectados defeitos menores em todos os carros vendidos, o custo será de R$ 100.000, e com defeitos maiores o custo será de R$ 300.000. Nesse caso, considerando as informações apresentadas, o valor esperado do custo de todas as reparações será de:",
+  "options": [
+   "R$ 30.000;",
+   "R$ 40.000;",
+   "R$ 100.000;",
+   "R$ 300.000;",
+   "R$ 400.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-area-de-apoio-especializado-contabilidadeanaapoespcontabilidade-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/dpe-rs-gabaritos-definitivos-analistas.pdf"
+ }
+]

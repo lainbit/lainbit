@@ -1,0 +1,502 @@
+[
+ {
+  "id": "pfestatistico-2025-66",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Amostra é um subconjunto da população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-72",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um campeonato de basquete, aproximadamente 63% dos arremessos de 3 pontos são convertidos pelos atletas. Em uma temporada, mais de 1.000 partidas foram realizadas, tendo havido mais de 48.000 arremessos de 3 pontos. O técnico de um time, para estudar o desempenho dos jogos de sua equipe, resolveu tomar uma amostra aleatória em um único mês, analisando 600 arremessos de 3 pontos no período. Com base nessas informações, e supondo que o percentual de acertos descrito seja preciso em toda a temporada, julgue o item a seguir."
+   }
+  ],
+  "statement": "O formato da distribuição amostral é viesado para a esquerda, considerada a distribuição da população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-73",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um pesquisador planeja perguntar a uma amostra aleatória de 100 alunos de uma escola se eles gostam da comida servida no refeitório escolar. O pesquisador utilizará os resultados da amostra para elaborar um intervalo de confiança de 90% para a proporção real de todo o corpo discente daquela escola que gosta da comida. A partir dessas informações, julgue os próximos itens, em relação à interpretação do nível de confiança de 90%."
+   }
+  ],
+  "statement": "Se o pesquisador repetir esse processo e construir 20 intervalos a partir de amostras independentes, espera-se que 18 desses intervalos contenham a proporção real dos alunos que gostam da comida do refeitório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-74",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um pesquisador planeja perguntar a uma amostra aleatória de 100 alunos de uma escola se eles gostam da comida servida no refeitório escolar. O pesquisador utilizará os resultados da amostra para elaborar um intervalo de confiança de 90% para a proporção real de todo o corpo discente daquela escola que gosta da comida. A partir dessas informações, julgue os próximos itens, em relação à interpretação do nível de confiança de 90%."
+   }
+  ],
+  "statement": "Se o pesquisador repetir esse processo diversas vezes, cerca de 90% dos intervalos produzidos capturarão a proporção real dos alunos que gostam da comida do refeitório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-75",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à análise de regressão linear, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Os resíduos (a diferença entre o valor observado e o valor previsto pelo modelo) devem ser dependentes uns dos outros, com variância constante (ou homoscedasticidade), para que se estimem bons parâmetros do modelo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-76",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à análise de regressão linear, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em um teste de hipóteses, o erro do tipo II consiste em rejeitar a hipótese alternativa quando esta for falsa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-77",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à análise de regressão linear, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em um teste de hipóteses, o erro do tipo I consiste em rejeitar a hipótese nula quando esta for verdadeira.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-78",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à análise de regressão linear, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O coeficiente de determinação é a razão da variação explicada sobre a variação total, de modo que, quando a dispersão em torno da reta de regressão for pequena em relação à variação total dos valores em torno de sua média, a variação explicada responderá por uma grande porcentagem da variação total e o coeficiente estará mais próximo de 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-81",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito de amostragem aleatória simples, estratificada, sistemática e por conglomerados."
+   }
+  ],
+  "statement": "Para ser representativa, uma amostra aleatória estratificada proporcional de 8 pessoas selecionadas de uma população composta por 15 homens e 25 mulheres deve ser constituída por 3 homens e 5 mulheres.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-83",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito de amostragem aleatória simples, estratificada, sistemática e por conglomerados."
+   }
+  ],
+  "statement": "Se, para estudar o perfil dos consumidores de determinada área de uma cidade, uma equipe de consultoria dividir a área de estudo em conglomerados (casas), por meio de um esquema de amostragem por conglomerados, ela deve utilizar um esquema de amostragem acidental para entrevistar os participantes da pesquisa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-84",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito de amostragem aleatória simples, estratificada, sistemática e por conglomerados."
+   }
+  ],
+  "statement": "Erro puro é aquele que pode ocorrer quando se considera parte da população (amostra) para inferir o verdadeiro valor populacional (parâmetro).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-86",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O departamento de trânsito de determinada cidade deseja estimar o número médio de infrações registradas no período de um mês na via de maior fluxo da cidade. Registros anteriores apontam um desvio padrão de 8 casos mensais. Considerando essa situação hipotética, com confiança de 95% (Zα/2 = 1,96), e supondo que a média amostral não difira da média populacional em mais de 2 casos, julgue os próximos itens, em relação a tamanho amostral."
+   }
+  ],
+  "statement": "Na situação apresentada, o tamanho mínimo da amostra é inferior a 50.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-87",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O departamento de trânsito de determinada cidade deseja estimar o número médio de infrações registradas no período de um mês na via de maior fluxo da cidade. Registros anteriores apontam um desvio padrão de 8 casos mensais. Considerando essa situação hipotética, com confiança de 95% (Zα/2 = 1,96), e supondo que a média amostral não difira da média populacional em mais de 2 casos, julgue os próximos itens, em relação a tamanho amostral."
+   }
+  ],
+  "statement": "Se o nível de confiança fosse reduzido e as demais quantidades, mantidas constantes, o número mínimo de infrações registradas por mês diminuiria.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-88",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O departamento de trânsito de determinada cidade deseja estimar o número médio de infrações registradas no período de um mês na via de maior fluxo da cidade. Registros anteriores apontam um desvio padrão de 8 casos mensais. Considerando essa situação hipotética, com confiança de 95% (Zα/2 = 1,96), e supondo que a média amostral não difira da média populacional em mais de 2 casos, julgue os próximos itens, em relação a tamanho amostral."
+   }
+  ],
+  "statement": "Caso a margem de erro fosse reduzida pela metade, mantendo-se constante os demais parâmetros, o número mínimo de infrações duplicaria.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-89",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à análise multivariada."
+   }
+  ],
+  "statement": "A função densidade de probabilidade de um vetor aleatório com dois elementos e que segue uma distribuição normal bivariada terá formato de esfera.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-90",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à análise multivariada."
+   }
+  ],
+  "statement": "Na distribuição normal multivariada, os contornos da função densidade de probabilidade são elipsoides.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-91",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à análise multivariada."
+   }
+  ],
+  "statement": "A função densidade de probabilidade relativa à distribuição normal multivariada é bimodal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-92",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos à análise multivariada."
+   }
+  ],
+  "statement": "A função densidade de probabilidade relativa à distribuição normal multivariada é simétrica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-98",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo está sendo realizado para a classificação de registros administrativos quanto à procedência de inconsistências. A base de dados foi coletada com informações quantitativas padronizadas de 120 registros, já rotulados como pertencentes a três grupos: A (correções técnicas), B (fraude documental) e C (erro de digitação). Inicialmente, foi aplicada uma análise discriminante linear (ADL) para que se pudesse verificar a separação entre os grupos. Em seguida, foi realizada uma análise de agrupamento (cluster) do tipo hierárquica, com distância euclidiana ao quadrado e método de Ward, sem se considerarem os rótulos originais. Julgue os seguintes itens, relacionados à situação hipotética precedente."
+   }
+  ],
+  "statement": "Na análise de agrupamento hierárquico pelo método de Ward, os grupos são formados com base na maximização da variância intragrupo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ },
+ {
+  "id": "pfestatistico-2025-99",
+  "exam": "pfestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo está sendo realizado para a classificação de registros administrativos quanto à procedência de inconsistências. A base de dados foi coletada com informações quantitativas padronizadas de 120 registros, já rotulados como pertencentes a três grupos: A (correções técnicas), B (fraude documental) e C (erro de digitação). Inicialmente, foi aplicada uma análise discriminante linear (ADL) para que se pudesse verificar a separação entre os grupos. Em seguida, foi realizada uma análise de agrupamento (cluster) do tipo hierárquica, com distância euclidiana ao quadrado e método de Ward, sem se considerarem os rótulos originais. Julgue os seguintes itens, relacionados à situação hipotética precedente."
+   }
+  ],
+  "statement": "A ADL permite que se obtenham, no máximo, dois eixos discriminantes para o problema descrito.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/Gab_Definitivo_094_PF_005_01.pdf"
+ }
+]

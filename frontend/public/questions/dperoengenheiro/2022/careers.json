@@ -1,0 +1,88 @@
+[
+ {
+  "id": "dperoengenheiro-2022-55",
+  "exam": "dperoengenheiro",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Engenharia Civil)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que apresenta a modalidade de licitação, prevista na Lei n.º 14.133/2021, que é obrigatória para aquisição de bens e serviços comuns, podendo seu critério de julgamento ser o menor preço ou o maior desconto.",
+  "options": [
+   "diálogo competitivo",
+   "concorrência",
+   "concurso",
+   "pregão",
+   "leilão"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_004_01.PDF"
+ },
+ {
+  "id": "dperoengenheiro-2022-59",
+  "exam": "dperoengenheiro",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Engenharia Civil)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei Federal n.º 14.133/2021, na hipótese de haver flutuação constante do valor da prestação e das condições de contratação que inviabilize a seleção de agente por meio de processo de licitação, pode ser utilizado o procedimento auxiliar denominado",
+  "options": [
+   "registro cadastral.",
+   "credenciamento.",
+   "pré-qualificação.",
+   "procedimento de manifestação de interesse.",
+   "sistema de registro de preços."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_004_01.PDF"
+ },
+ {
+  "id": "dperoengenheiro-2022-60",
+  "exam": "dperoengenheiro",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Engenharia Civil)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, com base no disposto na Lei Federal n.º 14.133/2021 acerca da utilização do regime de contratação integrada."
+   },
+   {
+    "text": "I No processo licitatório para contratação de obras e serviços de engenharia sob o regime de contratação integrada, o valor estimado da contratação obrigatoriamente será acrescido de parcela referente à remuneração dos riscos."
+   },
+   {
+    "text": "II Na contratação integrada, os riscos decorrentes de fatos supervenientes à contratação associados à escolha da solução de projeto básico pelo contratado deverão ser alocados como de sua responsabilidade na matriz de riscos."
+   },
+   {
+    "text": "III Quando a contratação se referir a obras e serviços de grande vulto ou for adotado o regime de contratação integrada, o edital obrigatoriamente deverá contemplar matriz de alocação de riscos entre o contratante e o contratado."
+   },
+   {
+    "text": "IV Regime de contratação integrada consiste no regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver apenas o projeto executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II e III.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_004_01.PDF"
+ }
+]

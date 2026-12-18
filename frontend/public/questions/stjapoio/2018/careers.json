@@ -1,0 +1,52 @@
+[
+ {
+  "id": "stjapoio-2018-21",
+  "exam": "stjapoio",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Apoio Especializado",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com relação à organização da administração pública e a licitações e contratos administrativos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A descentralização administrativa, um dos princípios que regem a administração pública, pressupõe a criação de entidades com personalidade jurídica própria para o exercício de funções tipicamente estatais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB3__PAG_3.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/GAB_DEFINITIVO_385_STJCB3.PDF"
+ },
+ {
+  "id": "stjapoio-2018-22",
+  "exam": "stjapoio",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Apoio Especializado",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com relação à organização da administração pública e a licitações e contratos administrativos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Na estrutura da administração pública, a União, os estados, o Distrito Federal, os municípios e as autarquias possuem natureza jurídica de pessoa jurídica de direito público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB3__PAG_3.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/GAB_DEFINITIVO_385_STJCB3.PDF"
+ }
+]

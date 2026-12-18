@@ -1,0 +1,1914 @@
+[
+ {
+  "id": "tjpejuiz-2026-1",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Em execução de título extrajudicial em desfavor da sociedade Alfa Certeira, XXYY logrou a penhora ao direito aquisitivo sobre as ações da sociedade WWZZ, de propriedade de Alfa Certeira, que estavam alienadas fiduciariamente a debenturistas representados pelo agente fiduciário VVBBB."
+   },
+   {
+    "text": "Ocorre que, em assembleia realizada em dezembro de 2024, a sociedade Alfa Certeira deu, em pagamento, parte dessas ações aos debenturistas, visando a estender o prazo para pagamento, sem abater da dívida."
+   },
+   {
+    "text": "Ao tomar notícia disso, o credor XXYY pediu o reconhecimento de fraude contra credores quanto ao ato deliberado em assembleia, o que foi acolhido pelo juízo, que, então, determinou a penhora das ações dadas em pagamento. Em consequência, o agente fiduciário VVBBB ajuíza embargos de terceiro impugnando a amplitude da constrição."
+   }
+  ],
+  "statement": "À luz da disciplina civil da alienação fiduciária e da fraude contra credores, é correto afirmar que o agente fiduciário VVBBB:",
+  "options": [
+   "não tem legitimidade ativa para, em juízo, defender, em nome próprio, interesses patrimoniais e disponíveis dos debenturistas;",
+   "não tem legitimidade ativa para, em juízo, defender, em nome próprio, interesses patrimoniais e disponíveis dos debenturistas, mas pode fazê-lo por representação; por isso, o juízo deve julgar procedentes os embargos para limitar a penhora ao direito aquisitivo sobre as ações, considerada a consequência jurídica própria da fraude contra credores (ineficácia);",
+   "tem legitimidade ativa para, em juízo, defender, em nome próprio, interesses patrimoniais e disponíveis dos debenturistas; por isso, o juízo deve julgar procedentes os embargos para limitar a penhora ao direito aquisitivo sobre as ações, considerada a consequência jurídica própria da fraude contra credores (nulidade);",
+   "tem legitimidade ativa para, em juízo, defender, em nome próprio, interesses patrimoniais e disponíveis dos debenturistas; mas o juízo deve julgar improcedentes os embargos, para manter a penhora sobre as próprias ações, considerada a consequência jurídica própria da fraude contra credores (ineficácia), que não poderia restabelecer o gravame (alienação fiduciária);",
+   "tem legitimidade ativa para, em juízo, defender, em nome próprio, interesses patrimoniais e disponíveis dos debenturistas; por isso, o juízo deve julgar procedentes os embargos para limitar a penhora ao direito aquisitivo sobre as ações, considerada a consequência jurídica própria da fraude contra credores (ineficácia)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-2",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Em demanda trabalhista movida por Sérgio, as sociedades TWPZ Terceirizadora de Mão de Obra e GDDS-SV Tomadora de Serviço S/A foram condenadas solidariamente ao pagamento de verbas rescisórias ao autor. Na fase de cumprimento de sentença, o juízo laboral logrou a penhora parcial da dívida em 2013 nas contas da GDDS-SV Tomadora de Serviço S/A. A codevedora prejudicada, então, em 2024, ajuíza demanda regressiva em desfavor da TWPZ Terceirizadora de Mão de Obra para reaver a quota-parte daquele pagamento parcial. Em contestação, a ré aduz o esgotamento do prazo prescricional para a ação regressiva. Por eventualidade, noticia que, em 2022, pagara a diferença faltante na execução movida por Sérgio (correspondente a 10% do total), valor que deve ser compensado em eventual condenação."
+   }
+  ],
+  "statement": "Nesse caso, o prazo prescricional é:",
+  "options": [
+   "decenal, com base na responsabilidade contratual, e já se esgotou;",
+   "decenal, com base na responsabilidade contratual, e ainda não se esgotou;",
+   "trienal, com base na vedação ao enriquecimento sem causa, e já se esgotou;",
+   "trienal, com base na vedação ao enriquecimento sem causa, e ainda não se esgotou;",
+   "bienal, por sub-rogação àquele vigente nas relações de trabalho, e ainda não se esgotou."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-3",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A sociedade 1 contratou a sociedade 2 para que esta providenciasse a prospecção e venda de produtos da contratante (sociedade 1) em zona determinada mediante retribuição, vedada a distribuição de produtos de concorrentes, sem prévia aquisição dos produtos pela contratada (sociedade 2). Inseriram no contrato, ainda, cláusula del credere."
+   }
+  ],
+  "statement": "Nesse caso, trata-se de contrato típico de:",
+  "options": [
+   "agência, em que a cláusula del credere é vedada;",
+   "comissão, em que a cláusula del credere é admitida;",
+   "distribuição, em que a cláusula del credere é vedada;",
+   "corretagem, em que a cláusula del credere é admitida;",
+   "distribuição, em que a cláusula del credere é admitida."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-4",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Jorge ocupava uma cobertura de 300 m² na área mais valorizada do Recife. Justificava sua posse com mero recibo de pagamento manuscrito pela pessoa que lhe cedeu o imóvel. Ao longo dos anos, construiu no imóvel, que estava em precário estado de conservação, diversas benfeitorias necessárias, úteis e até voluptuárias. Ocorre que, depois de acumular uma importante dívida de condomínio, o bem foi a leilão, no que foi arrematado por Patrícia. Em 08/08/2024, Jorge foi notificado para desocupar o imóvel em 30 dias para que a arrematante pudesse se imitir na posse. Mas ele não só permaneceu ali como continuou a construir benfeitorias."
+   },
+   {
+    "text": "Judicializada a questão, Jorge requereu a produção de prova pericial para avaliar as benfeitorias por ele introduzidas, para fins de calcular a indenização que lhe era devida, a ser paga sob pena de exercer o direito de retenção."
+   }
+  ],
+  "statement": "Nesse caso, consideradas a dinâmica de avaliação do caráter da posse disposta no Código Civil e o estrito escopo de necessidade da prova técnica, é correto afirmar que:",
+  "options": [
+   "só as benfeitorias necessárias devem ser avaliadas, sendo certo que Jorge não tem direito algum de retenção;",
+   "todas as benfeitorias úteis e necessárias devem ser avaliadas, sendo certo que Jorge poderá levantar as voluptuárias desde que sem prejuízo da coisa;",
+   "todas as benfeitorias necessárias devem ser avaliadas e, quanto às úteis, só aquelas implementadas antes da notificação para desocupar o bem, sendo certo que Jorge poderá levantar todas as voluptuárias desde que sem prejuízo da coisa;",
+   "todas as benfeitorias úteis e necessárias devem ser avaliadas, mas o direito à retenção só abrange aquelas construídas antes da notificação para desocupação do imóvel, sendo certo que, quanto às voluptuárias, o levantamento deve ser exercido sem prejuízo da coisa;",
+   "todas as benfeitorias necessárias devem ser avaliadas e, quanto às úteis, só aquelas implementadas antes da notificação para desocupar o bem, sendo certo que Jorge também só poderá levantar as voluptuárias feitas antes da notificação, desde que sem prejuízo da coisa."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-5",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Certa sociedade empresária celebrou contrato de locação de um imóvel de propriedade de Gilson. O contrato previu cláusula de renúncia à indenização por benfeitorias que viessem a ser feitas no imóvel. Para o exercício de sua atividade empresária, a sociedade construiu um edifício em parte do terreno, tendo prévia autorização de Gilson. Findo o contrato, a sociedade pediu a Gilson indenização pela construção feita no imóvel locado."
+   }
+  ],
+  "statement": "De acordo com o Código Civil e a jurisprudência, é correto afirmar que a construção do edifício é qualificada como:",
+  "options": [
+   "benfeitoria e, diante da cláusula de renúncia, não deve ser indenizada por Gilson;",
+   "acessão, não estando sujeita à cláusula de renúncia, de modo que Gilson deve indenizá-la;",
+   "benfeitoria, mas, sendo necessária à atividade empresarial, deve ser indenizada por Gilson;",
+   "acessão, mas, considerando que a cláusula de renúncia deve ser interpretada extensivamente, Gilson não tem o dever de indenizá-la;",
+   "benfeitoria, mas, tendo em vista a nulidade da renúncia prévia à indenização por benfeitorias em contratos de locação, deve ser indenizada por Gilson."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-6",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Dinah era casada com Onofre. Da união sobreveio o nascimento de um filho, Levi, que atualmente tem 3 anos de idade. Os dois primeiros anos do casamento correram bem, mas depois Onofre começou a apresentar ataques de raiva, fazer ameaças e ter ciúme doentio, e acabou agredindo fisicamente Dinah, levando ao pedido de divórcio por parte dela, que pretende mudar-se para outra cidade. Dinah obteve medida protetiva, que foi e é descumprida inúmeras vezes por Onofre, que tenta, de toda forma e agressivamente, tomar Levi para si, deixando o filho e Dinah apavorados. Onofre não abre mão de disputar a guarda de Levi, o que causou um desentendimento insuperável entre eles quanto à guarda do filho. O processo de divórcio litigioso está em trâmite, e Onofre vem perseguindo e ameaçando Dinah de forma violenta."
+   }
+  ],
+  "statement": "Diante da situação hipotética apresentada, no que concerne à guarda, o juiz deve decidir que:",
+  "options": [
+   "Dinah terá a guarda unilateral de Levi;",
+   "Dinah e Onofre terão a guarda alternada de Levi;",
+   "Dinah e Onofre terão a guarda compartilhada de Levi;",
+   "um familiar de Dinah deve assumir a guarda unilateral de Levi;",
+   "a cidade base para a moradia de Levi será a que melhor atender aos interesses de Dinah."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-7",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Ademilson pegou emprestado com Diocleciano um pulverizador para utilizar em sua fazenda, comprometendo-se a devolvê-lo em um mês. Satisfeito com o equipamento, propôs a Diocleciano, no dia do vencimento de sua obrigação, em vez de devolvê-lo, dar-lhe uma moto que trazia consigo como forma de pagar o empréstimo. A proposta foi aceita por Diocleciano, que já pretendia mesmo comprar um modelo mais novo de pulverizador, e a moto seria útil para suas atividades. Entretanto, dias depois, andando com a moto, Diocleciano foi parado em uma blitz e a moto foi apreendida porque, na realidade, era roubada."
+   }
+  ],
+  "statement": "Diante disso, sem prejuízo das demais verbas cabíveis, Diocleciano pode exigir de Ademilson:",
+  "options": [
+   "um pulverizador novo;",
+   "o valor de mercado da moto;",
+   "outra moto do mesmo gênero;",
+   "o pulverizador original de volta;",
+   "o valor de mercado do pulverizador original."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-8",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Ruth é arquiteta e vem conversando há meses com uma potencial cliente: a Induslix S/A, uma grande corporação que pretende construir um edifício para servir como sua sede. As conversas iniciais foram ainda informais, mas progrediram para a troca de minutas iniciais de plantas, esculturas e paisagismo, aquisição de amostras de materiais e protótipos, com crescente investimento de tempo, trabalho e dinheiro de Ruth para atender às minuciosas ideias e questões da Induslix S/A. Nos últimos dias, depois de todo esse investimento, Ruth já dava como certa a contratação quando foi surpreendida por uma mensagem objetiva informando apenas que a Induslix não iria mais contratá-la porque “optou por outro caminho”, sem qualquer justificativa. Movida pela indignação com o desleixo com que foi tratada, Ruth decide ajuizar demanda em desfavor da Induslix S/A, pleiteando a celebração forçada do contrato ou a indenização dos prejuízos sofridos."
+   }
+  ],
+  "statement": "Nesse contexto, essa demanda deve ser:",
+  "options": [
+   "rejeitada, pois antes da celebração do contrato cada parte tem liberdade de contratar ou não, vedado falar-se de dever de contratar;",
+   "rejeitada, pois não houve violação de direitos absolutos de Ruth a ensejar responsabilidade extracontratual no período pré-contratual;",
+   "acolhida para garantir-lhe direito à indenização dos prejuízos sofridos, mediante comprovação de quebra de confiança decorrente de comportamento contraditório;",
+   "acolhida para garantir-lhe direito à indenização dos prejuízos sofridos, mediante comprovação de má-fé ou dolo dos representantes da Induslix S/A;",
+   "acolhida para garantir-lhe direito à contratação forçada, pois a conduta dos clientes cria o dever de contratar, com fundamento no princípio da consensualidade."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-9",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Em frente a um galpão da Femenfix Ltda., Adalgisa encontrou uma máquina de costura profissional antiga. Acreditando que ela fora descartada, apossou-se do bem, levando-a consigo. No dia seguinte, representantes da empresa entraram em contato informando que não haviam descartado a máquina, que ela estava ali apenas enquanto os funcionários lavavam o piso do galpão e exigindo que ela fosse devolvida. Entretanto, como Adalgisa havia assumido um trabalho de costura grande naquele período, que lhe tomaria mais uma semana, deixou de devolver a máquina imediatamente. Durante o serviço, o motor da máquina entrou em curto, e Adalgisa teve que substituir a fiação interna para evitar o risco de incêndio do bem. Aproveitou para colocar um motor mais eficiente, que faria o serviço de costura terminar mais rápido. Quando concluiu o serviço, Adalgisa foi devolver a máquina aos representantes da empresa, mas exigiu o ressarcimento do que gastou com a fiação e com o motor."
+   }
+  ],
+  "statement": "Nesse caso, Adalgisa somente deve:",
+  "options": [
+   "devolver a máquina, sem direito a qualquer ressarcimento;",
+   "ser ressarcida pela substituição da fiação, mas não pode reter a máquina até que o ressarcimento ocorra;",
+   "ser ressarcida pela substituição da fiação, podendo reter a máquina até que o ressarcimento ocorra;",
+   "ser ressarcida pela substituição da fiação e pela troca do motor, mas não pode reter a máquina até que o ressarcimento ocorra;",
+   "ser ressarcida pela substituição da fiação e pela troca do motor, podendo reter a máquina até que o ressarcimento ocorra."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-10",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Mariana celebrou contrato de compra e venda de imóvel por escritura pública, devidamente registrado no Registro de Imóveis. No momento da celebração do negócio, sua manifestação de vontade foi obtida mediante grave ameaça dirigida a pessoa de sua família, circunstância que a constrangeu a firmar o instrumento. A situação de ameaça persistiu durante todo o período de execução do contrato – que se deu com o pagamento integral do preço e a transferência definitiva da propriedade ao adquirente – cessando somente em momento posterior à completa execução do negócio. Apenas 4 anos e 3 meses após a cessação da ameaça, Mariana ajuizou ação visando à anulação do negócio jurídico."
+   }
+  ],
+  "statement": "Diante dessa situação e de acordo com o Código Civil, é correto afirmar que:",
+  "options": [
+   "o prazo decadencial para anulação do contrato de compra e venda tem início a partir da celebração do negócio jurídico, por ser o momento da formação da vontade contratual;",
+   "o prazo decadencial para anulação inicia-se com o registro do título aquisitivo, momento em que o negócio se consolida no plano real e perante terceiros;",
+   "o prazo decadencial conta-se do dia em que cessou a coação, independentemente da execução posterior do contrato ou da produção de seus efeitos patrimoniais;",
+   "o prazo decadencial inicia-se com o pagamento integral do preço, por ser o momento de exaurimento da relação obrigacional entre as partes;",
+   "a execução do contrato após a cessação da coação pode ser considerada elemento relevante na análise de eventual confirmação do negócio jurídico, sem interferir, por si só, no termo inicial do prazo decadencial."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-11",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Durante grave acidente ocorrido em local de difícil acesso, João, em risco iminente de morte e impossibilitado de obter a presença de autoridade competente, declarou perante seis testemunhas idôneas sua vontade de contrair matrimônio com Marina. As testemunhas compareceram no prazo legal perante autoridade competente para confirmar o ocorrido e prestar as declarações exigidas em lei. Antes da prolação da decisão judicial, no procedimento de verificação previsto no Código Civil, João veio a falecer."
+   }
+  ],
+  "statement": "Nesse contexto, é correto afirmar que:",
+  "options": [
+   "a declaração dos nubentes perante testemunhas é suficiente para o reconhecimento automático do casamento, independentemente de posterior verificação judicial dos requisitos legais;",
+   "o casamento de João e Marina exige posterior controle judicial de legalidade, podendo ser reconhecido mesmo após a morte de um dos nubentes, desde que comprovados os requisitos legais;",
+   "o procedimento judicial subsequente não pode resultar na negativa de reconhecimento do casamento, limitando-se à homologação das declarações das testemunhas sem juízo de validade;",
+   "a morte subsequente de um dos nubentes impede a conclusão do procedimento de verificação e afasta definitivamente a possibilidade de reconhecimento do casamento;",
+   "a dispensa excepcional da habilitação prévia não substitui o controle jurisdicional posterior, que se restringe à confirmação formal das declarações prestadas pelas testemunhas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-12",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Joana e Marcelo eram casados sob o regime da comunhão parcial de bens. Após 15 anos de união, ambos, de comum acordo, manifestaram vontade de dissolver o vínculo conjugal. No curso das tratativas, Joana requereu a imediata realização da partilha dos bens comuns, enquanto Marcelo declarou não ter interesse na divisão patrimonial naquele momento, afirmando que ajustariam a partilha posteriormente. Diante da divergência restrita ao aspecto patrimonial, foi lavrada escritura pública de divórcio consensual, permanecendo a partilha de bens para definição futura em procedimento próprio. Meses depois, Joana sustentou a nulidade do divórcio, sob o argumento de que a ausência de partilha simultânea impediria a plena eficácia da dissolução do vínculo conjugal."
+   }
+  ],
+  "statement": "Diante do exposto, é correto afirmar que:",
+  "options": [
+   "a dissolução do casamento somente produz efeitos jurídicos válidos quando acompanhada da partilha integral dos bens comuns, sendo esta condição de eficácia do divórcio;",
+   "a divergência quanto à partilha impede a eficácia plena da dissolução do vínculo conjugal, mas não gera a nulidade do divórcio;",
+   "a ausência de partilha no mesmo ato não compromete a validade nem a eficácia do divórcio, podendo a divisão patrimonial ser realizada posteriormente, de forma autônoma;",
+   "a lavratura do divórcio sem partilha torna o regime de bens automaticamente extinto com efeitos limitados até a liquidação patrimonial definitiva;",
+   "a inexistência de partilha simultânea impede a produção de efeitos patrimoniais do divórcio até a efetiva divisão dos bens comuns, permanecendo o regime de bens vigente até a sua liquidação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-13",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Humberto, viúvo e pai de dois filhos, Marcelo e Renato, lavrou testamento público pelo qual atribuiu a parte disponível de seu patrimônio a Marcelo e declarou deserdar Renato, narrando que este, alguns anos antes, havia praticado agressões físicas contra o pai, ocasionando lesões corporais e provocando a ruptura da convivência familiar."
+   },
+   {
+    "text": "Após a abertura da sucessão, o testamento foi regularmente apresentado no inventário. Marcelo requereu ao juízo que, desde logo, excluísse Renato da sucessão, sustentando que a causa de deserdação estava expressamente indicada pelo testador e que os fatos narrados também configurariam hipótese legal de indignidade. Renato, por sua vez, alegou inexistir condenação criminal transitada em julgado pelos fatos mencionados e requereu sua imediata inclusão no inventário como herdeiro necessário."
+   }
+  ],
+  "statement": "Diante da situação apresentada e de acordo com o Código Civil, é correto afirmar que:",
+  "options": [
+   "a circunstância de os fatos transcritos no testamento também configurarem hipótese de indignidade autoriza o magistrado a reconhecer, de ofício, a exclusão sucessória no próprio inventário;",
+   "a ausência de condenação criminal transitada em julgado impede o reconhecimento judicial tanto da deserdação quanto da indignidade;",
+   "a cláusula testamentária de deserdação produz efeitos imediatos, incumbindo ao herdeiro excluído demonstrar a inexistência da causa invocada pelo testador;",
+   "a eficácia da deserdação depende de ação promovida por quem dela se beneficia, a quem incumbe provar a veracidade da causa alegada pelo testador;",
+   "a indicação, em testamento, de fato que constitua causa legal de deserdação basta para afastar a vocação hereditária do herdeiro, independentemente de apuração judicial."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-14",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Eduardo e Luciana, casados e residentes com os dois filhos menores em imóvel urbano de sua propriedade, celebraram contrato de mútuo com instituição financeira destinado à obtenção de recursos financeiros, sem constituição de garantia real específica. No instrumento contratual, foi inserida cláusula pela qual os mutuários declararam expressamente renunciar à proteção legalmente conferida ao único imóvel residencial da família, comprometendo-se a não alegar impenhorabilidade futuramente."
+   },
+   {
+    "text": "Sobrevindo o inadimplemento da obrigação, foi ajuizada a execução. Em sede de impugnação, os executados invocaram a proteção do bem de família, ao passo que a instituição financeira alegou a validade da renúncia anteriormente pactuada."
+   }
+  ],
+  "statement": "Diante desse contexto e da proteção legal destinada ao imóvel de Eduardo e Luciana, é correto afirmar que:",
+  "options": [
+   "a cláusula de renúncia é válida, por decorrer da autonomia privada e da livre disposição patrimonial dos contratantes;",
+   "a renúncia à proteção legal previamente pactuada é válida e produz efeitos independentemente da averbação na matrícula do imóvel;",
+   "a renúncia à impenhorabilidade do bem de família somente produziria efeitos se formalizada por escritura pública e averbada na matrícula do imóvel;",
+   "a natureza da dívida constitui, por si só, hipótese legal de afastamento da impenhorabilidade do bem de família, de modo que procede a alegação da instituição financeira;",
+   "a proteção ao bem de família legal possui natureza de ordem pública, razão pela qual a renúncia prévia e genérica à impenhorabilidade não impede a sua posterior invocação pelo devedor."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-15",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A sociedade empresária hipotética XYZ Ltda. deixou de cumprir obrigação contratual assumida perante determinado credor. No curso da execução, verificou-se que:"
+   },
+   {
+    "text": "i. a sociedade permanece em regular funcionamento;"
+   },
+   {
+    "text": "ii. não há insolvência nem encerramento irregular de suas atividades;"
+   },
+   {
+    "text": "iii. um dos sócios promovia reiteradas retiradas de numerário da sociedade para pagamento de despesas exclusivamente particulares, sem qualquer lançamento contábil, restituição ou contraprestação."
+   }
+  ],
+  "statement": "Diante desse contexto, é correto afirmar, à luz do Código Civil, que:",
+  "options": [
+   "a mera inadimplência da obrigação contratual é suficiente para autorizar a desconsideração da personalidade jurídica da XYZ Ltda.;",
+   "a ausência de insolvência da sociedade impede a desconsideração da personalidade jurídica da XYZ Ltda., mesmo diante da confusão patrimonial;",
+   "a desconsideração da personalidade jurídica da XYZ Ltda. pode ser admitida se caracterizada a confusão patrimonial, mesmo sendo ela solvente e permanecendo em regular funcionamento;",
+   "a desconsideração da personalidade jurídica da XYZ Ltda. somente pode ser decretada diante da comprovação conjunta do desvio de finalidade e da confusão patrimonial;",
+   "a desconsideração da personalidade jurídica da XYZ Ltda. exige a comprovação do propósito de lesar credores ou da prática de atos ilícitos, o que não ocorreu."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-16",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "No curso de ação de dissolução de sociedade cumulada com apuração de haveres, o magistrado profere decisão de saneamento e organização do processo, indeferindo o pedido de produção de prova pericial contábil formulado pelo réu."
+   },
+   {
+    "text": "O demandado não interpõe recurso de imediato, pretendendo alegar a matéria em preliminar de eventual recurso de apelação. Na sentença, os pedidos do autor são julgados procedentes, com o fundamento de que o réu não produziu provas idôneas a desconstituir aquelas colacionadas pelo autor."
+   },
+   {
+    "text": "O réu apela, arguindo cerceamento de defesa em razão do indeferimento do pedido de prova pericial contábil. O Tribunal de Justiça rejeita a preliminar, sob o argumento de que se operou a preclusão."
+   }
+  ],
+  "statement": "À luz da jurisprudência do Superior Tribunal de Justiça na matéria, é correto afirmar que:",
+  "options": [
+   "o Tribunal de Justiça agiu corretamente, pois a taxatividade mitigada transforma em obrigatória a interposição imediata de agravo de instrumento contra toda decisão interlocutória que, embora não prevista expressamente no rol do Código de Processo Civil, possa causar prejuízo à parte;",
+   "a taxatividade mitigada possui caráter excepcional e não impõe, fora das hipóteses expressamente previstas no rol do CPC, preclusão automática à parte que deixa de interpor agravo de instrumento, preservada a possibilidade de impugnação em preliminar de apelação ou nas contrarrazões;",
+   "a impetração pelo réu de mandado de segurança contra a decisão de saneamento é cabível, haja vista a omissão do legislador no rol do Código de Processo Civil quanto à recorribilidade da mencionada decisão, restando preclusa a matéria fática pela via comum;",
+   "o entendimento do Superior Tribunal de Justiça extinguiu a figura da preliminar de apelação para discussões de decisões interlocutórias, unificando a recorribilidade imediata de todas as decisões proferidas na fase de conhecimento;",
+   "a ausência de interposição de agravo de instrumento gera preclusão apenas para as hipóteses expressamente previstas nos incisos do Art. 1.015 do Código de Processo Civil, sendo as demais irrecorríveis em separado de forma absoluta."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-17",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Em sede de cumprimento de sentença de obrigação de fazer voltada à remoção de conteúdo ofensivo na internet, o juiz da causa fixa multa diária de R$ 1.000,00, limitada ao teto de R$ 50.000,00."
+   },
+   {
+    "text": "A executada descumpre a ordem por 100 dias, gerando crédito acumulado de astreintes que ultrapassa o teto fixado pela incidência de juros e correção."
+   }
+  ],
+  "statement": "Ato contínuo, a executada peticiona demonstrando que o cumprimento da obrigação principal se tornou impossível por fato alheio à sua vontade e requer a exclusão integral da multa. Considerando as normas do Código de Processo Civil e o entendimento do Superior Tribunal de Justiça sobre a modificação do valor das astreintes, é correto afirmar que:",
+  "options": [
+   "as astreintes vencidas incorporam-se ao patrimônio do credor como direito adquirido, operando-se a preclusão pro judicato, o que impede o magistrado de reduzir o valor acumulado de forma retroativa;",
+   "a decisão que fixa as astreintes faz coisa julgada, de modo que sua modificação somente é possível por meio de ação rescisória autônoma fundamentada em erro de fato perceptível dos autos;",
+   "o magistrado pode modificar o valor ou a periodicidade apenas da multa vincenda, sendo vedado alterar o montante das parcelas já vencidas, sob pena de esvaziamento da força coercitiva do provimento judicial;",
+   "a exclusão integral de multa é cabível quando demonstrada justa causa para o descumprimento ou impossibilidade não imputável ao obrigado;",
+   "a decisão judicial de exclusão total ou parcial da multa vencida depende obrigatoriamente de concordância expressa do exequente, em razão do direito deste de executar o montante que reputa devido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-18",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Helena ajuizou pedido de tutela antecipada em caráter antecedente contra uma operadora de plano de saúde, pleiteando o fornecimento imediato de medicamento indispensável ao tratamento de doença grave. O juiz deferiu a tutela e determinou a intimação da ré."
+   },
+   {
+    "text": "Regularmente intimada, a operadora permaneceu inerte, não interpôs recurso, não apresentou contestação nem praticou qualquer ato destinado a impugnar a decisão ou discutir o mérito da pretensão."
+   }
+  ],
+  "statement": "Nesse cenário, considerando o regime da tutela antecipada antecedente no Código de Processo Civil e na jurisprudência do Superior Tribunal de Justiça, é correto afirmar que:",
+  "options": [
+   "a tutela provisória antecipada antecedente jamais se estabiliza em demandas envolvendo direito à saúde, por se tratar de direitos indisponíveis;",
+   "a estabilização depende necessariamente de sentença de procedência com resolução definitiva do mérito;",
+   "a tutela antecipada antecedente estabilizada faz coisa julgada material que produz efeitos desde o momento do seu deferimento;",
+   "a inércia da ré diante da decisão concessiva da tutela provisória antecipada antecedente pode conduzir à sua estabilização;",
+   "a estabilização impede que qualquer das partes proponha ação posterior para sua revisão, reforma ou invalidação."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-19",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A sociedade empresária hipotética Alfa Ltda., com sede no Recife/PE, celebrou contrato escrito de fornecimento de equipamentos médicos com a sociedade empresária também hipotética Beta Ltda., sediada em Salvador/BA."
+   },
+   {
+    "text": "O contrato previa que eventual demanda deveria ser ajuizada no foro da Comarca de Manaus/AM, local sem relação com o domicílio das partes ou com o cumprimento da obrigação, que deveria ser satisfeita em São Paulo/SP."
+   },
+   {
+    "text": "Sobrevindo inadimplemento, Alfa ajuizou ação de cobrança perante o foro de Manaus/AM, invocando a cláusula contratual de eleição de foro. Ao examinar a petição inicial, antes da citação da ré, o juiz verificou que o foro eleito era aleatório e sem pertinência com a relação jurídica discutida."
+   }
+  ],
+  "statement": "Nesse cenário, à luz do Código de Processo Civil, é correto afirmar que:",
+  "options": [
+   "a cláusula de eleição de foro deve ser respeitada, pois decorre da autonomia privada e vincula integralmente o juízo e as partes;",
+   "a eleição de foro somente é admitida em contratos de consumo ou de trabalho, sendo vedada nos contratos empresariais, de modo que a nulidade poderá ser declarada de ofício pelo juiz;",
+   "o juiz poderá reconhecer de ofício a ineficácia da cláusula de eleição de foro antes da citação, por ser aleatória e sem vinculação com a relação jurídica discutida, determinando a remessa dos autos ao juízo competente;",
+   "a cláusula é válida, pois foi pactuada por escrito, ainda que não tenha relação com o domicílio das partes ou com o local da obrigação;",
+   "o juiz somente poderá reconhecer a ineficácia da cláusula, embora ela seja ineficaz, se a ré alegar a incompetência em preliminar de contestação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-20",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Clara pretende ajuizar futura ação indenizatória contra uma construtora, alegando vícios estruturais em imóvel recém-entregue em área abrangida pela Comarca de Petrolina/PE."
+   },
+   {
+    "text": "Todavia, antes de propor a demanda, verifica que há risco de agravamento dos danos e de alteração do estado do bem, o que pode dificultar a realização de perícia técnica posterior. Por isso, ajuíza ação de produção antecipada de prova no foro do local onde o imóvel está situado, requerendo a realização de perícia técnica de engenharia."
+   },
+   {
+    "text": "Ao analisar o pedido, o juiz observa que a prova deve ser produzida naquele local e que a ação futura poderá vir a ser proposta em outro foro, qual seja, o foro de domicílio da construtora, situado no Recife/PE."
+   }
+  ],
+  "statement": "Nesse cenário, é correto afirmar que:",
+  "options": [
+   "a produção antecipada de prova deve ser requerida no juízo competente para a futura ação principal, razão pela qual é cabível o declínio de competência em favor da Comarca do Recife/PE;",
+   "o ajuizamento da produção antecipada de prova previne a competência do juízo para a futura ação indenizatória, a qual deverá ser proposta na Comarca de Petrolina/PE;",
+   "o foro da Comarca de Petrolina/PE é competente para a causa, pois a ação de produção antecipada de prova pode ser ajuizada no foro onde a prova deve ser produzida, sem prevenção da competência para a futura ação principal;",
+   "o juiz, ao deferir a produção antecipada de prova, deve decidir em sentença se a construtora será responsável pelos vícios alegados, a serem liquidados em ação própria;",
+   "a produção antecipada de prova possui natureza necessariamente cautelar e exige o ajuizamento da ação principal no prazo de 30 dias, o que deverá ser feito por Clara, sob pena de perda da prova."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-21",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "O Art. 85, §2º, do CPC, dispõe que: “A sentença condenará o vencido a pagar honorários ao advogado do vencedor. [...] §2º Os honorários serão fixados entre o mínimo de dez e o máximo de vinte por cento sobre o valor da condenação, do proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa [...]”."
+   },
+   {
+    "text": "Com base nessa disposição legal, e considerando os casos em que os honorários advocatícios poderão ser reduzidos abaixo do percentual mínimo disposto no Art. 85, do CPC, §2º, analise os itens a seguir."
+   },
+   {
+    "text": "I. Pagamento voluntário e tempestivo pelo devedor na ação monitória."
+   },
+   {
+    "text": "II. Transação, sem disposição acerca dos honorários sucumbenciais, que ocorra antes da prolação da sentença."
+   },
+   {
+    "text": "III. Pagamento em até 3 dias pelo devedor na execução de quantia certa."
+   }
+  ],
+  "statement": "Os casos em que os honorários advocatícios podem ser reduzidos abaixo do percentual mínimo são aqueles descritos em:",
+  "options": [
+   "I, apenas;",
+   "II, apenas;",
+   "I e III, apenas;",
+   "II e III, apenas;",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-22",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Isabele tem 5 anos de idade. Representada por sua mãe, Maria, ela propôs ação de fixação de alimentos em face de Jorge, pai da criança, após 2 anos do fim do casamento. A inicial indica que Maria é renomada cirurgiã plástica e que a criança não necessitaria de alimentos provisórios; contudo, pretendeu a realização da quebra do sigilo bancário de Jorge, como forma de avaliar a real capacidade econômica do genitor, por afirmar que Jorge, embora não possua relação de trabalho, ostenta vida de luxos nas redes sociais e deixou de depositar os alimentos estabelecidos extrajudicialmente sob o argumento de estar em crise financeira. Em contestação, Jorge apresentou carteira de trabalho sem anotações, reiterando a alegação de crise financeira e, ainda, solicitou a rejeição do pedido de quebra do sigilo bancário, aduzindo que esta somente seria possível se houvesse demonstração da prática de crimes, sem demonstrar outro meio de comprovação de renda."
+   }
+  ],
+  "statement": "Com base no cenário apresentado, bem como nas disposições legais e jurisprudenciais sobre o tema, é correto afirmar que, ao analisar os pedidos durante o curso processual, o juiz deverá:",
+  "options": [
+   "fixar alimentos provisórios, independentemente da declaração da mãe, observando o caráter irrenunciável do exercício da cobrança de alimentos, e indeferir a quebra do sigilo bancário, por implicar violação ao direito fundamental da privacidade;",
+   "fixar alimentos provisórios, independentemente da declaração da mãe, observando o caráter irrenunciável do exercício da cobrança de alimentos, e deferir a quebra do sigilo bancário, como forma de aferir a real capacidade econômica do pai;",
+   "deixar de fixar alimentos provisórios, ante a afirmação de desnecessidade na inicial, e indeferir a quebra do sigilo bancário, por implicar violação ao direito fundamental da privacidade;",
+   "fixar alimentos provisórios, independentemente da declaração da mãe, observando o caráter irrenunciável do exercício da cobrança de alimentos, e exigir a apresentação dos documentos bancários do réu, sob pena da prática de desobediência;",
+   "deixar de fixar alimentos provisórios, ante a afirmação de desnecessidade na inicial, e deferir a quebra do sigilo bancário, como forma de aferir a real capacidade econômica do pai."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-23",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Ricardo, filho de Juscelino, reside há 17 anos no imóvel deixado pelo falecido pai, sem oposição do outro irmão que não tem interesse no imóvel. Ricardo buscou o Cartório de Registro de Imóveis para realizar o pedido de reconhecimento extrajudicial da usucapião extraordinária do imóvel deixado por Juscelino."
+   },
+   {
+    "text": "O pedido foi rejeitado pelo oficial de registro de imóveis por entender que os documentos apresentados não eram suficientes para tanto. Assim, Ricardo promoveu ação judicial pretendendo o reconhecimento da usucapião do imóvel objeto da herança."
+   }
+  ],
+  "statement": "Nesse cenário, levando em consideração as disposições legais e jurisprudenciais sobre o tema, o juiz deverá:",
+  "options": [
+   "rejeitar a ação, por reconhecer a ausência de interesse de Ricardo, que já é proprietário do imóvel em condomínio com o irmão;",
+   "rejeitar a ação por ilegitimidade ativa do autor, pois apenas o espólio deveria representar os bens do falecido;",
+   "determinar a emenda da inicial para que o irmão de Ricardo seja integrado no polo ativo da ação;",
+   "reconhecer a legitimidade e o interesse do autor e dar prosseguimento à ação;",
+   "rejeitar a ação, pois ela já foi objeto de análise pelo oficial de registros públicos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-24",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Em ação pelo procedimento comum movida por Antônio contra Maria Isabel, o Juízo da 1ª Vara Cível do Recife proferiu, com fundamento nos Arts. 357 e 465 do Código de Processo Civil, decisão de saneamento na qual (i) fixou que o ponto controvertido da demanda era a existência de prejuízos à parte autora; (ii) determinou a produção de prova pericial contábil com a finalidade de solucionar a controvérsia; e (iii) nomeou o perito que seria responsável pela produção da prova. Em cumprimento ao §1º do Art. 465 do CPC, Antônio e Maria Isabel indicaram seus respectivos assistentes técnicos e apresentaram quesitos. A perícia, por sua vez, transcorreu com normalidade, tendo o perito judicial assegurado a participação dos assistentes técnicos nas diligências realizadas, na forma do §2º do Art. 466 do CPC. Por fim, o perito apresentou, de forma tempestiva, laudo técnico apontando que Antônio sofreu um prejuízo de R$ 2.000.000,00 em virtude de atos praticados por Maria Isabel. Em seguida, o Juízo da 1ª Vara Cível do Recife proferiu decisão concedendo prazo para as partes apresentarem manifestação sobre o laudo pericial. Antônio apresentou manifestação requerendo esclarecimentos, visto que o laudo de seu assistente técnico indicava que o valor dos prejuízos suportados seria de R$ 4.000.000,00. Da mesma forma, Maria Isabel também apresentou manifestação requerendo esclarecimentos, visto que o laudo de seu assistente técnico indicava que o valor de eventuais prejuízos suportados seria de, no máximo, R$ 1.000.000,00. Após ser devidamente intimado para prestar esclarecimentos, o perito judicial apresentou novo laudo pericial, no qual (i) respondeu os esclarecimentos formulados e (ii) retificou o valor dos prejuízos apurados de R$ 2.000.000,00 para R$ 1.500.000,00. Novamente, ambas as partes foram intimadas para apresentar manifestação, sendo que (i) Antônio apresentou novos questionamentos ao perito diante da alteração do resultado do laudo pericial e (ii) Maria Isabel concordou com os ajustes apresentados. O Juízo da 1ª Vara Cível do Recife indeferiu o pedido formulado por Antônio sob o fundamento de que a controvérsia já estava suficientemente esclarecida."
+   }
+  ],
+  "statement": "Nesse contexto, é correto afirmar que o Juízo da 1ª Vara Cível do Recife:",
+  "options": [
+   "errou ao indeferir o segundo pedido de esclarecimentos formulado por Antônio, visto que, por força do §1º do Art. 477 do CPC, a parte possui direito a requerer esclarecimentos por escrito sempre que o perito judicial alterar as conclusões do laudo pericial;",
+   "acertou ao indeferir o segundo pedido de esclarecimentos formulado por Antônio, visto que, por força do §3º do Art. 477 do CPC, caberia à parte interessada requerer novos esclarecimentos ao perito por meio de audiência de instrução e julgamento;",
+   "errou ao indeferir o segundo pedido de esclarecimentos formulado por Antônio, visto que, por força do §1º do Art. 477 do CPC, a parte possui direito a requerer esclarecimentos por escrito sempre que tiver dúvidas sobre o laudo pericial apresentado pelo perito judicial;",
+   "acertou ao indeferir o segundo pedido de esclarecimentos formulado por Antônio, mas errou ao não determinar uma segunda perícia, visto que, por força do Art. 480 do CPC, a existência de divergência entre os laudos apresentados pelo perito impõe a adoção dessa medida mesmo quando a matéria controvertida está suficientemente esclarecida para o juiz;",
+   "acertou ao indeferir o segundo pedido de esclarecimentos formulado por Antônio, visto que, por força dos §§1º e 3º do Art. 477 do CPC, a parte somente pode pedir esclarecimentos ao perito sobre o laudo uma única vez por escrito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-25",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Antonella pretende ajuizar execução de título extrajudicial contra Thomás para satisfazer um crédito de R$ 500.000,00 que seria devido em virtude do inadimplemento de confissão de dívida assinada pelas partes e por duas testemunhas. Antes do ajuizamento dessa demanda, Antonella tomou ciência de que Thomás estava transferindo seu patrimônio para a Super Black Lock Ltda., empresa cujo capital social é dividido igualmente entre Thomás e seu pai, Miguel. Por ter ciência de que o pai de Thomás estava em situação de saúde crítica, Antonella ajuizou ação de produção antecipada de provas com pedido de tutela provisória contra Thomás, Super Black Lock Ltda. e Miguel. Com essa medida, Antonella pretendia colher o depoimento de Miguel para instruir eventual pedido de desconsideração de personalidade jurídica. Após o Juízo da 1ª Vara Cível do Recife deferir o pedido, Antonella ajuizou sua demanda executiva com pedido de desconsideração de personalidade jurídica visando a responsabilizar a Super Black Lock Ltda. Antonella ajuizou essa demanda por dependência à ação de produção antecipada de provas na forma do Art. 286 do Código de Processo Civil. Ao apreciar a petição inicial, o Juízo da 1ª Vara Cível do Recife deferiu o pedido de distribuição por dependência, reconhecendo-se competente para processar e julgar a demanda executiva. Consequentemente, determinou a citação de Thomás. No entanto, nessa mesma decisão, indeferiu, de plano, o pedido de desconsideração de personalidade jurídica formulado por Antonella contra a Super Black Lock Ltda., por entender que existiria uma incompatibilidade procedimental entre o processo executivo contra Thomás e o processo de conhecimento existente contra a Super Black Lock Ltda."
+   }
+  ],
+  "statement": "Nesse cenário, é correto afirmar que o Juízo da 1ª Vara Cível do Recife:",
+  "options": [
+   "acertou ao deferir o pedido de distribuição por dependência, visto que a ação de produção antecipada de provas ajuizada previne a competência do juízo para eventual ação de execução de título extrajudicial movida contra Thomás com pedido de desconsideração da Super Black Lock Ltda., especialmente no presente caso, em que há manifesta conexão entre a prova produzida na ação de produção antecipada de provas e o pedido de desconsideração de personalidade jurídica. No entanto, o juízo errou ao rejeitar, de plano, o pedido de desconsideração de personalidade jurídica, visto que o Código de Processo Civil permite a veiculação dessa pretensão na petição inicial de execução fundada em título executivo extrajudicial;",
+   "acertou ao deferir o pedido de distribuição por dependência, visto que a ação de produção antecipada de provas ajuizada previne a competência do juízo para eventual ação de execução de título extrajudicial movida contra Thomás com pedido de desconsideração da Super Black Lock Ltda., especialmente no presente caso, em que há manifesta conexão entre a prova produzida na ação de produção antecipada de provas e o pedido de desconsideração de personalidade jurídica. No entanto, o juízo errou ao rejeitar, de plano, o pedido de desconsideração de personalidade jurídica, visto que deveria ter intimado Antonella para emendar a inicial, de forma que a pretensão de responsabilização da Super Black Lock Ltda. fosse apresentada por meio de incidente ao processo de execução de título executivo extrajudicial;",
+   "acertou ao deferir o pedido de distribuição por dependência, visto que a ação de produção antecipada de provas ajuizada previne a competência do juízo para eventual ação de execução de título extrajudicial movida contra Thomás com pedido de desconsideração da Super Black Lock Ltda., especialmente no presente caso, em que há manifesta conexão entre a prova produzida na ação de produção antecipada de provas e o pedido de desconsideração de personalidade jurídica. O juízo também acertou ao rejeitar, de plano, o pedido de desconsideração de personalidade jurídica, visto que o Código de Processo Civil veda a veiculação desse pedido na petição inicial de execução fundada em título executivo extrajudicial por manifesta incompatibilidade procedimental;",
+   "errou ao deferir o pedido de distribuição por dependência, visto que a ação de produção antecipada de provas ajuizada não previne a competência do juízo para eventual ação de execução de título extrajudicial movida contra Thomás com pedido de desconsideração da Super Black Lock Ltda. No entanto, o juízo acertou ao rejeitar o pedido de desconsideração de personalidade jurídica, visto que o Código de Processo Civil veda a veiculação desse pedido na petição inicial de execução fundada em título executivo extrajudicial por manifesta incompatibilidade procedimental;",
+   "errou ao deferir o pedido de distribuição por dependência, visto que a ação de produção antecipada de provas ajuizada não previne a competência do juízo para eventual ação de execução de título extrajudicial movida contra Thomás com pedido de desconsideração da Super Black Lock Ltda. O juízo também errou ao rejeitar o pedido de desconsideração de personalidade jurídica, visto que o Código de Processo Civil permite sua veiculação na petição inicial de execução fundada em título executivo extrajudicial."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-26",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Após pedido da instituição financeira BXZ Ltda., o Tribunal de Justiça do Estado de Pernambuco instaurou incidente de resolução de demandas repetitivas para solucionar uma controvérsia jurídica que poderia impactar contratos bancários firmados por milhares de consumidores pernambucanos. Para justificar o pedido de instauração do incidente, a instituição bancária requerente afirmou, na petição dirigida ao presidente do Tribunal, que diversos processos movidos contra ela no Estado de Pernambuco continham a mesma controvérsia de direito, de modo que sua solução seria necessária para evitar risco de ofensa à segurança jurídica e à isonomia."
+   }
+  ],
+  "statement": "Nesse cenário, considerando o que prevê o Código de Processo Civil a respeito da atuação do Ministério Público no incidente de resolução de demandas repetitivas instaurado, é correto afirmar que o Parquet:",
+  "options": [
+   "somente poderá intervir no incidente de resolução de demandas repetitivas na condição de amicus curiae, uma vez que a instituição bancária BXZ Ltda. é a parte requerente;",
+   "não poderá intervir no incidente de resolução de demandas repetitivas, uma vez que somente há previsão de sua atuação em tais feitos na condição de parte requerente;",
+   "deverá intervir obrigatoriamente no incidente de resolução de demandas repetitivas na condição de fiscal da ordem jurídica, podendo assumir sua titularidade em caso de desistência ou de abandono por parte da instituição financeira requerente;",
+   "poderá intervir facultativamente no incidente de resolução de demandas repetitivas como fiscal da ordem jurídica, a depender do interesse institucional envolvido na controvérsia;",
+   "deverá intervir no incidente de resolução de demandas repetitivas, assumindo a sua titularidade, uma vez que o pedido de instauração do incidente não pode ser formulado por uma das partes."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-27",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "João foi diagnosticado com câncer e o médico que o acompanha prescreveu o medicamento “Melhore Rápido” na quantidade de 60 comprimidos por mês, por prazo indeterminado."
+   },
+   {
+    "text": "João requereu o medicamento à Secretaria de Saúde do Estado de Pernambuco e teve o pedido negado sob o fundamento de que o fármaco não se encontra padronizado nos programas de assistência farmacêutica da Secretaria Estadual de Saúde. Diante da recusa, João ajuizou ação de obrigação de fazer contra o Estado de Pernambuco requerendo a condenação do estado no fornecimento do medicamento. Atribuiu à causa o valor de R$ 148.500,00 (custo de um ano de tratamento)."
+   },
+   {
+    "text": "A juíza julgou procedente o pedido e determinou que o estado fornecesse o medicamento, além de condenar o estado ao pagamento de honorários advocatícios fixados em R$ 800,00, sob o fundamento de que não se pode auferir o proveito econômico obtido com a ação."
+   },
+   {
+    "text": "João apelou da sentença impugnando especificamente o capítulo relativo aos honorários advocatícios, o que foi mantido pelo Tribunal de Justiça do Estado de Pernambuco."
+   }
+  ],
+  "statement": "A respeito dos honorários advocatícios, é correto afirmar que:",
+  "options": [
+   "nas causas de valor inestimável, os honorários serão fixados pelos critérios do juiz;",
+   "nas demandas em que se pleiteia ao poder público a satisfação do direito à saúde, os honorários advocatícios são fixados por apreciação equitativa, sem aplicação do Art. 85, §8º-A, do Código de Processo Civil;",
+   "nas demandas contra o poder público buscando prestações em saúde, a hipótese legal preferencial – arbitramento sobre o valor da condenação – deve ser sempre considerada como parâmetro de fixação dos honorários advocatícios;",
+   "quando o valor da condenação ou do proveito econômico obtido ou o valor atualizado da causa for líquido ou liquidável, para fins de fixação dos honorários advocatícios, nos termos dos §§2º e 3º do Art. 85 do CPC, é válida a apreciação equitativa, com exceção das hipóteses expressamente previstas no §8º desse artigo;",
+   "as prestações em saúde têm conteúdo econômico. Os profissionais liberais e empresários que fornecem esses produtos e serviços cobram por isso; portanto, o conteúdo econômico da prestação se transfere ao patrimônio do autor, de modo que o objeto da prestação deve ser considerado o valor da condenação ou o proveito econômico obtido."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-41",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Marcos foi condenado pelo crime previsto no Art. 34 da Lei nº 11.343/2006 (fabricação de maquinário destinado ao tráfico ilícito de entorpecentes), tendo iniciado o cumprimento da pena em regime fechado."
+   },
+   {
+    "text": "Ao pleitear a progressão de regime prisional, o tribunal de origem promoveu o cálculo da pena aplicando os critérios previstos para crimes hediondos e equiparados, sob o fundamento de que a conduta descrita no Art. 34 integra o conceito de tráfico de drogas e, portanto, ostenta natureza hedionda. Inconformada, a defesa impetrou habeas corpus sustentando a ilegalidade da decisão."
+   }
+  ],
+  "statement": "Com base na Constituição Federal, na Lei nº 11.343/2006, na Lei nº 8.072/1990 e na Lei nº 7.210/1984, bem como na jurisprudência do Superior Tribunal de Justiça sobre o tema, é correto afirmar que:",
+  "options": [
+   "a decisão do tribunal de origem é ilegal, pois o crime previsto no Art. 34 da Lei nº 11.343/2006 não consta do rol do Art. 2º da Lei nº 8.072/1990, sendo inviável a sua equiparação a crime hediondo, razão pela qual à progressão de regime de Marcos devem ser aplicadas as regras pertinentes aos crimes comuns;",
+   "a decisão do tribunal de origem é correta, pois o crime do Art. 34 da Lei nº 11.343/2006 integra o conceito de tráfico ilícito de entorpecentes, crime equiparado a hediondo pelo Art. 5º, XLIII, da Constituição Federal, sendo legítima a aplicação, para a progressão do regime, dos critérios previstos para crimes hediondos;",
+   "a decisão do tribunal de origem é ilegal, pois, apesar de o crime previsto no Art. 34 da Lei nº 11.343/2006 ser equiparado a crime hediondo, os critérios para a progressão de regime somente seriam aplicáveis se Marcos fosse reincidente em crime hediondo, o que não ocorre no caso narrado;",
+   "a natureza hedionda do crime pode ser reconhecida por interpretação analógica ao crime de tráfico de drogas, embora o Art. 34 da Lei nº 11.343/2006 não conste expressamente do rol do Art. 2º da Lei nº 8.072/1990, desde que demonstrado, no caso concreto, que o maquinário fabricado tinha por finalidade exclusiva a produção de entorpecentes;",
+   "o Superior Tribunal de Justiça consolidou entendimento no sentido de que todos os crimes previstos na Lei nº 11.343/2006 são equiparados a hediondos, independentemente de constarem do rol do Art. 2º da Lei nº 8.072/1990, por força do mandamento constitucional do Art. 5º, XLIII, da Constituição Federal."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-42",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Apurou-se que, em maio de 2026, foi apreendida, na residência de Valdecir, uma arma de fogo de uso permitido com registro vencido. A arma estava registrada em nome de seu genitor, falecido em 2025, e o registro junto aos órgãos competentes encontrava-se vencido desde 2024, ou seja, antes do óbito do titular. Não houve a transferência da propriedade da arma de fogo aos herdeiros pelos procedimentos específicos previstos na legislação de regência."
+   }
+  ],
+  "statement": "À luz da jurisprudência recente do Superior Tribunal de Justiça (STJ) sobre o tema, a conduta praticada por Valdecir é:",
+  "options": [
+   "atípica, constituindo mera irregularidade administrativa, sendo cabíveis a apreensão do artefato e a aplicação de multa, em observância à mesma solução conferida pela jurisprudência do STJ ao proprietário que deixa de renovar o registro de arma por ele regularmente adquirida;",
+   "atípica e sequer enseja repercussão na esfera administrativa, porquanto, ao contrário do titular, o terceiro, na condição de herdeiro, não assumiu o dever de recadastramento da arma de fogo, sendo vedada a sua responsabilização de forma objetiva;",
+   "típica e subsume-se ao crime autônomo de registro vencido de arma de fogo de uso permitido, tipo penal específico previsto no Estatuto do Desarmamento, cujo preceito secundário comina pena mais branda do que aquela prevista para a posse irregular no Art. 12 da Lei nº 10.826/2003;",
+   "típica e subsume-se ao Art. 12 da Lei nº 10.826/2003, não lhe sendo estendido o entendimento que reconhece como mera irregularidade administrativa a conduta do proprietário legítimo que deixa de renovar o registro de arma de fogo regularmente adquirida;",
+   "atípica, pois a condição de herdeiro confere legítima expectativa de direito que autoriza a manutenção da posse na pendência do inventário, somente se configurando o delito se, após a partilha no inventário, a arma de fogo for destinada ao herdeiro a quem se pretende imputar a prática criminosa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-43",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Caio, integrante de milícia privada que domina um conjunto de comunidades no Município de Alfa, foi preso em flagrante em junho de 2026. No momento da abordagem, mantinha sob sua guarda, em ponto de venda de entorpecentes, cocaína destinada à mercancia e portava ilegalmente arma de fogo de uso restrito. Apurou-se, pelo contexto fático do flagrante, que o emprego da arma estava diretamente ligado ao comércio ilícito de entorpecentes e era utilizado para assegurar o sucesso da mercancia."
+   }
+  ],
+  "statement": "À luz do regime jurídico instituído pela Lei nº 15.358/2026, o tratamento típico a ser conferido ao tráfico de drogas e ao porte ilegal de arma de fogo praticados por Caio consiste em:",
+  "options": [
+   "aplicar a majorante do Art. 40, IV, da Lei nº 11.343/2006, porquanto presente o nexo finalístico entre o emprego da arma e o tráfico, restando o crime de porte ilegal de arma de fogo absorvido pelo delito de tráfico;",
+   "reconhecer o concurso material entre as condutas de tráfico de drogas e porte ilegal de arma de fogo, aplicando-se o disposto no Art. 69 do Código Penal, não incidindo causa de aumento de pena sobre qualquer dos delitos;",
+   "reconhecer o concurso material entre as condutas de tráfico de drogas e porte ilegal de arma de fogo, aplicando-se o disposto no Art. 69 do Código Penal, incidindo causa de aumento de pena sobre o crime de porte ilegal de arma de fogo;",
+   "reconhecer o concurso formal, pois Caio, mediante uma única conduta, praticou os crimes de tráfico de drogas e porte ilegal de arma de fogo, aplicando-se o disposto no Art. 70 do Código Penal, não incidindo causa de aumento de pena sobre qualquer dos delitos;",
+   "reconhecer o concurso formal, pois Caio, mediante uma única conduta, praticou os crimes de tráfico de drogas e porte ilegal de arma de fogo, aplicando-se o disposto no Art. 70 do Código Penal, incidindo causa de aumento de pena sobre o crime de porte ilegal de arma de fogo."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-44",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "João, ex-companheiro de Maria, inconformado com o fim do relacionamento e com o propósito declarado de fazê-la sofrer pelo resto da vida, decidiu puni-la pela separação. Dirigiu-se à residência de Maria, onde ela vivia com o filho do casal, de 6 anos, e desferiu golpes que provocaram a morte da criança, evadindo-se em seguida. Na ocasião, Maria se encontrava grávida de 5 meses."
+   }
+  ],
+  "statement": "À luz das alterações no Código Penal introduzidas pela Lei nº 15.384/2026, João praticou o tipo penal:",
+  "options": [
+   "autônomo de vicaricídio, dotado de causas de aumento de pena próprias, não incidindo causa de aumento de pena em razão do estado de gravidez de Maria, pois a gravidez da mulher não constitui majorante do vicaricídio;",
+   "de feminicídio com a causa de aumento de pena decorrente do vicaricídio, que, em razão de sua natureza objetiva, pode ser cumulada com outras majorantes previstas para o feminicídio, desde que de natureza subjetiva;",
+   "autônomo de vicaricídio, ao qual se aplicam, por remissão legislativa, as mesmas causas de aumento de pena do feminicídio, razão pela qual o crime cometido por João fica majorado em virtude do estado de gravidez de Maria;",
+   "autônomo de vicaricídio, o qual estaria igualmente configurado se, em substituição à morte do descendente, João tivesse matado o irmão de Maria, ainda que este não fosse seu dependente ou estivesse sob sua guarda ou responsabilidade, desde que com o fim de causar sofrimento a ela em contexto de violência doméstica, porquanto o tipo penal abrange o parentesco colateral até o 2º grau;",
+   "autônomo de vicaricídio, o qual estaria igualmente configurado se, em substituição à morte do descendente, João tivesse matado o sobrinho de Maria, ainda que este não fosse seu dependente ou estivesse sob sua guarda ou responsabilidade, desde que com o fim de causar sofrimento a ela em contexto de violência doméstica, porquanto o tipo penal abrange o parentesco colateral até o 3º grau."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-45",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Em 10 de junho de 2026, Mévio, proprietário de um pet shop, foi procurado por um conhecido que lhe ofereceu, por preço notoriamente vil, um cão doméstico da raça Spitz Alemão, em circunstâncias em que devia saber que o animal era produto de crime, pois o vendedor não apresentou nenhuma documentação, exigiu pagamento exclusivamente em espécie e demonstrou pressa na conclusão do negócio."
+   },
+   {
+    "text": "Ciente das circunstâncias suspeitas, mas interessado na revenda lucrativa do animal a clientes de sua loja, Mévio adquiriu o cão e o manteve em depósito no estabelecimento à espera de um comprador. Posteriormente, apurou-se que o animal havia sido subtraído mediante furto da residência de seu legítimo dono 3 dias antes."
+   }
+  ],
+  "statement": "Considerando a disciplina introduzida na legislação penal pela Lei nº 15.397/2026, acerca do enquadramento típico da conduta praticada por Mévio, é correto afirmar que:",
+  "options": [
+   "como cão doméstico não constitui “semovente domesticável de produção”, a conduta não se enquadra no tipo penal autônomo de receptação de animal, devendo ser tipificada como receptação qualificada (Art. 180, §1º, do CP), por ter sido praticada por comerciante no exercício de atividade comercial;",
+   "a conduta configura o tipo penal autônomo de receptação de animal, pois o objeto material, animal doméstico, encontra-se abrangido pelo tipo, presentes, ainda, a finalidade de comercialização e o elemento subjetivo, pois Mévio deveria saber que o animal era produto de crime;",
+   "a conduta configura causa de aumento de pena da receptação qualificada prevista no Art. 180, §1º, do CP, pois, além da finalidade mercantil da conduta de Mévio, a comercialização envolveu animal doméstico, justificando a incidência da majorante na terceira fase da dosimetria da pena;",
+   "diante da inexistência de certeza quanto à origem ilícita do animal, Mévio deve responder por receptação culposa (Art. 180, §3º, do CP), pois a receptação dolosa somente é configurada quando o agente sabe da origem ilícita do bem e, mesmo assim, pratica um dos verbos nucleares do tipo;",
+   "a Lei nº 15.397/2026 alterou a Lei de Crimes Ambientais (Lei nº 9.605/1998) para criar a figura da receptação de animal dentro da disciplina legal do crime de maus-tratos aos animais, que recebeu reprimenda mais severa pela Lei Sansão (Lei nº 14.064/2020) quando se tratar de cão ou gato."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-46",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Analise as duas situações hipotéticas a seguir."
+   },
+   {
+    "text": "Situação 1. Em março de 2023, João agrediu fisicamente sua companheira Maria, no interior da residência que ambos compartilhavam, movido pela recusa dela em continuar o relacionamento, causando-lhe lesões corporais constatadas por exame de corpo de delito. A denúncia ofertada pelo Ministério Público imputou a João a prática do crime do Art. 129, §9º, sendo requerida, em alegações finais ministeriais, a incidência da agravante do Art. 61, II, “f”, ambos do Código Penal."
+   },
+   {
+    "text": "Situação 2. Em maio de 2025, sob a vigência da Lei nº 14.994/2024, Pedro agrediu fisicamente sua esposa Joana, no âmbito da unidade doméstica, por razões da condição do sexo feminino, causando-lhe lesões corporais constatadas por exame de corpo de delito. A denúncia ofertada pelo Ministério Público imputou a Pedro a prática do crime do Art. 129, §13, sendo requerida, em alegações finais ministeriais, a incidência da agravante do Art. 61, II, “f”, ambos do Código Penal."
+   }
+  ],
+  "statement": "À luz da atual orientação firmada pela jurisprudência do Superior Tribunal de Justiça (STJ) sobre o tema, quanto à incidência da agravante do Art. 61, II, “f”, do Código Penal em cada uma das situações, é correto afirmar que a agravante:",
+  "options": [
+   "deve ser afastada em ambas as situações, pois o Art. 61, II, “f”, do Código Penal pressupõe a violência doméstica e de gênero, circunstância já considerada tanto no §9º quanto no §13 do Art. 129, configurando bis in idem nas duas hipóteses;",
+   "incide validamente em ambas as situações, porquanto a jurisprudência do STJ afasta o bis in idem em todo caso de lesão corporal praticada em contexto de violência doméstica contra a mulher por razões de gênero, independentemente da figura típica qualificada aplicada;",
+   "deve ser afastada na Situação 1, porque o §9º do Art. 129 já valora a relação doméstica, mas incide validamente na Situação 2, pois o §13 do Art. 129 não contempla a violência contra a mulher por razões de gênero, inexistindo bis in idem na espécie;",
+   "não pode ser reconhecida em nenhuma das duas situações, pois, por se tratar de circunstância agravante não alegada na denúncia, o réu não exerceu o contraditório sobre a alegação, de modo que a sua incidência ofenderia o princípio da correlação;",
+   "incide validamente na Situação 1, pois a condição de gênero não constitui elementar do §9º do Art. 129, mas deve ser afastada na Situação 2, uma vez que o contexto de violência contra a mulher por razões de gênero já integra o tipo qualificado do §13 do Art. 129, configurando bis in idem."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-47",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Maria, 7 anos de idade, reside com sua genitora, Joana, e com o padrasto, Carlos. Após denúncia anônima, o Conselho Tutelar constatou que Carlos vinha submetendo a criança a reiteradas agressões físicas no ambiente doméstico, inclusive na presença de Joana, que, embora não praticasse as agressões, mantinha-se omissa por temer o companheiro. Diante do quadro, foi formulado pedido de medidas protetivas de urgência em favor de Maria, encaminhando-se o respectivo expediente ao juízo competente. No curso da apuração, verificou-se que Carlos mantinha arma de fogo em sua posse."
+   }
+  ],
+  "statement": "Considerando a disciplina das medidas protetivas de urgência prevista na Lei Henry Borel (Lei nº 14.344/2022), é correto afirmar que:",
+  "options": [
+   "recebido o expediente com o pedido formulado em favor de Maria, o juiz disporá do prazo de 48 horas para conhecer do pedido e decidir sobre as medidas protetivas de urgência, bem como para determinar a apreensão imediata da arma de fogo sob a posse de Carlos;",
+   "as medidas protetivas de urgência em favor de Maria somente poderão ser concedidas após a prévia manifestação do Ministério Público, sendo dispensada a prévia manifestação do agressor em caso de urgência qualificada, diante da situação de risco atual e iminente sofrido pela criança;",
+   "no curso do feito, o juiz poderá conceder novas medidas protetivas de urgência ou rever as já concedidas a requerimento do Ministério Público, do Conselho Tutelar, da autoridade policial ou a pedido de quem esteja atuando em favor da vítima, ouvido o Ministério Público;",
+   "verificada a necessidade de proteção urgente de Maria, o juiz poderá decretar de ofício a prisão preventiva de Carlos em qualquer fase do inquérito policial ou da instrução criminal, bem como revogá-la se, no curso do processo, verificar a falta de motivo para que subsista;",
+   "o responsável legal pela criança vítima, desde que não seja o autor das agressões, deverá ser notificado dos atos processuais relativos ao agressor, especialmente daqueles pertinentes ao seu ingresso e à sua saída da prisão."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-48",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "João, na qualidade de particular contratado pelo município, foi denunciado e condenado, nas instâncias ordinárias, como incurso no crime de contratação direta ilegal previsto no Art. 89 da Lei nº 8.666/1993, em decorrência de contrato de prestação de serviços de assessoria e consultoria técnica celebrado mediante dispensa de licitação."
+   },
+   {
+    "text": "No julgamento da apelação, o tribunal de origem assentou que: (i) o valor contratado foi inferior a R$ 8.000,00, circunstância que autorizava a dispensa de licitação nos termos do Art. 24, II, da Lei nº 8.666/1993; e (ii) a tipificação recaiu sobre a conduta consistente em “deixar de observar as formalidades pertinentes à dispensa da licitação”, em razão da alegada inobservância dos procedimentos legais exigidos para a dispensa."
+   }
+  ],
+  "statement": "Após o julgamento, sobreveio a Lei nº 14.133/2021, que revogou o Art. 89 da Lei nº 8.666/1993 e passou a tipificar o crime de contratação direta ilegal no Art. 337-E no Código Penal, tendo João interposto recurso especial contra o acórdão condenatório. Diante desse quadro fático e da jurisprudência do Superior Tribunal de Justiça sobre o revogado Art. 89 da Lei nº 8.666/1993 e o novo tipo penal do Art. 337-E do Código Penal, incluído pela Lei nº 14.133/2021, conclui-se que o recurso especial deve ser:",
+  "options": [
+   "desprovido, pois há plena continuidade normativo-típica entre o Art. 89 da Lei nº 8.666/1993 e o Art. 337-E do Código Penal, de modo que ambas as condutas originalmente previstas no dispositivo revogado — contratar fora das hipóteses legais e deixar de observar as formalidades — permanecem típicas;",
+   "provido, pois operou-se abolitio criminis quanto à conduta de deixar de observar as formalidades pertinentes à dispensa ou à inexigibilidade, pois essa parte final do Art. 89 da Lei nº 8.666/1993 não foi reproduzida pelo Art. 337-E do Código Penal;",
+   "parcialmente provido, pois a revogação do Art. 89 da Lei nº 8.666/1993 configura novatio legis in mellius, e não abolitio criminis, razão pela qual a conduta permanece criminosa, devendo apenas ser aplicada retroativamente a pena do Art. 337-E do Código Penal, por ser mais favorável ao réu;",
+   "provido, pois a abolitio criminis alcança a totalidade do Art. 89 da Lei nº 8.666/1993, inclusive a conduta de dispensar ou inexigir licitação fora das hipóteses legais, pois nenhuma das figuras do dispositivo revogado encontra correspondência no Art. 337-E do Código Penal;",
+   "provido, pois a conduta de deixar de observar as formalidades pertinentes à dispensa ou à inexigibilidade foi mantida no Art. 337-E do Código Penal apenas em desfavor do ente público responsável pela contratação, não alcançando o particular contratado, que não pode ser penalizado por ato formal de competência exclusiva da administração."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-49",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Carlos foi denunciado pela prática do crime de roubo majorado pelo concurso de pessoas e pelo emprego de arma branca (Art. 157, §2º, II e VII, do Código Penal). Durante o inquérito policial, em interrogatório perante a autoridade policial, Carlos confessou espontaneamente a subtração do bem da vítima, porém alegou que agiu sozinho e sem o emprego de arma — versão que contrariava os demais elementos de prova, que indicavam concurso de agentes e uso de arma branca."
+   },
+   {
+    "text": "Em juízo, Carlos exerceu o direito ao silêncio, não ratificando a confissão prestada na fase inquisitorial. Ao proferir a sentença condenatória, o magistrado fundamentou sua convicção exclusivamente nos depoimentos de testemunhas presenciais, no reconhecimento pessoal realizado pela vítima e nas imagens de câmeras de segurança, sem fazer qualquer referência à confissão extrajudicial de Carlos, por considerar que o acervo probatório era suficiente e robusto."
+   },
+   {
+    "text": "Na segunda fase da dosimetria, a defesa requereu a incidência da atenuante genérica da confissão espontânea (Art. 65, III, “d”, do CP), o que foi indeferido pelo juiz sentenciante."
+   }
+  ],
+  "statement": "De acordo com a jurisprudência atual do Superior Tribunal de Justiça, é correto afirmar que a confissão de Carlos:",
+  "options": [
+   "é apta a atenuar a pena, pois a atenuante genérica da confissão espontânea incide independentemente de ter havido retratação pelo acusado em juízo e de a confissão ter sido útil à apuração dos fatos;",
+   "não é apta a atenuar a pena, pois, tendo sido prestada exclusivamente em sede extrajudicial e não ratificada em juízo, carece de eficácia para fins de aplicação da atenuante genérica prevista no Art. 65, III, “d”, do Código Penal;",
+   "não é apta a atenuar a pena, pois foi prestada de forma parcial e qualificada, o que descaracteriza a espontaneidade exigida pelo Art. 65, III, “d”, do Código Penal, já que o agente não admitiu integralmente os fatos narrados na denúncia;",
+   "não é apta a atenuar a pena, pois não foi utilizada pelo julgador na formação de seu convencimento, sendo necessário que a confissão tenha efetivamente influenciado a decisão condenatória para que incida a atenuante;",
+   "é apta a atenuar a pena, pois a atenuante genérica da confissão espontânea incide independentemente de ter sido utilizada na formação do convencimento do julgador e ainda que a sentença condenatória se baseie exclusivamente em outros elementos de prova."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-50",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "João foi condenado em dois processos criminais distintos. No Processo A, referente a crime de roubo praticado em 2018, foi condenado à pena de 6 anos de reclusão, encontrando-se em fase de execução penal. No Processo B, referente a crime de estelionato praticado em 2019, ele ficou preso preventivamente pelo período de 1 ano e 5 meses, entre junho de 2019 e novembro de 2020, tendo sido, ao final, condenado. Posteriormente, sobreveio indulto presidencial em relação ao Processo B, sendo declarada extinta a punibilidade de João naquele feito."
+   },
+   {
+    "text": "Diante disso, João requereu ao juízo da execução que o período de prisão preventiva cumprido no Processo B fosse detraído da pena que cumpre no Processo A, sob os argumentos de que não mais precisaria cumprir pena naquele processo e de que o tempo de encarceramento deveria ser aproveitado."
+   }
+  ],
+  "statement": "Com base na legislação penal e na jurisprudência do Superior Tribunal de Justiça (STJ), o pedido de João deve ser:",
+  "options": [
+   "integralmente deferido, pois a detração penal entre processos distintos é admitida pelo STJ sempre que o condenado demonstre que não irá se beneficiar duplamente do período de prisão cautelar;",
+   "deferido, pois o crime objeto do Processo A (roubo, praticado em 2018) é anterior ao período da prisão preventiva cumprida no Processo B (2019-2020), requisito suficiente para autorizar a detração entre processos distintos;",
+   "indeferido, pois a detração penal entre processos distintos não é admitida pelo STJ, sendo o instituto restrito ao próprio processo de cumprimento da prisão cautelar;",
+   "deferido apenas parcialmente, cabendo ao juízo da execução aplicar a detração de forma proporcional ao tempo de pena remanescente no Processo A;",
+   "indeferido, pois o processo em que a prisão cautelar foi cumprida não foi extinto por absolvição ou por extinção da punibilidade em razão de prescrição, mas por indulto, o que inviabiliza a detração penal entre processos distintos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-51",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Alberto, inabilitado ao volante, conduzia automóvel, em via pública, de forma desatenta, lendo e enviando mensagens por aplicativo de celular, razão pela qual não percebeu que o semáforo fechara e o avançou no momento em que o pedestre Bernardo iniciava a travessia da via. Atingido pelo automóvel de Alberto, Bernardo sofreu ferimentos leves. No curso do procedimento investigatório instaurado em decorrência dos fatos, Bernardo, para não prejudicar Alberto, a quem já conhecia da igreja frequentada por ambos, em nenhum momento manifestou desejo de que ele respondesse penalmente pelos fatos. Acrescente-se que se passaram mais de 6 meses desde o acontecido e que a autoria delitiva já era conhecida por Bernardo desde o momento do acidente."
+   }
+  ],
+  "statement": "Diante do caso narrado, Alberto:",
+  "options": [
+   "não deve responder por crime;",
+   "deve responder por crime de direção perigosa sem habilitação;",
+   "deve responder por crime de lesão corporal culposa na direção de veículo automotor;",
+   "deve responder por crime de lesão corporal culposa na direção de veículo automotor, na forma qualificada;",
+   "deve responder por crimes de lesão corporal culposa na direção de veículo automotor, na forma qualificada, e de direção perigosa sem habilitação."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-52",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Caio, professor de história de Junior, de 15 anos de idade, ao encontrá-lo no corredor da escola, diz que precisa conversar reservadamente com ele sobre sua prova. Diante disso, ambos se dirigem a um recinto fechado. No local, Caio diz ao jovem que ele foi muito mal na prova, mas, como ele é muito bonito, poderá ajudá-lo, caso permita que lhe faça sexo oral, o que é prontamente recusado pelo aluno. Muito constrangido com a proposta do mestre, a quem muito admirava, Junior deixa o local imediatamente."
+   }
+  ],
+  "statement": "No caso narrado, Caio cometeu crime de:",
+  "options": [
+   "assédio sexual;",
+   "importunação sexual;",
+   "corrupção de menores;",
+   "assédio sexual, na forma tentada;",
+   "importunação sexual, na forma tentada."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-53",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Marcos, policial militar que atua nas imediações de um colégio municipal, é investigado pela prática de crime de lesão corporal grave contra Pedro, adolescente de 15 anos. Diante dos indícios de autoria e da prova da materialidade, Pedro requereu em juízo a concessão de medidas protetivas de urgência, dentre elas a proibição a Marcos de exercer atividades que envolvam contato direto com ele (Pedro) e a restrição do porte de arma."
+   }
+  ],
+  "statement": "Sobre a situação descrita à luz do Art. 350-A e seus parágrafos do Código de Processo Penal, incluídos pela Lei nº 15.280/2025, é correto afirmar que:",
+  "options": [
+   "Pedro não possui legitimidade autônoma para requerer diretamente em juízo a proibição a Marcos de exercer atividades em contato direto com ele, devendo registrar a ocorrência na delegacia para que a autoridade policial ofereça representação ou o Ministério Público formule o pedido;",
+   "o juiz não poderá conceder as medidas protetivas de urgência com fundamento no Art. 350-A do CPP, pois o dispositivo exige que o crime investigado seja contra a dignidade sexual, mas poderá fazê-lo com base no poder geral de cautela, aplicável ao processo penal por força do disposto no Art. 3º do CPP;",
+   "da decisão que aplica as medidas protetivas de urgência não cabe agravo de instrumento, pois a reforma na legislação processual penal introduzida pela Lei nº 15.280/2025, suprindo omissão anterior, previu o cabimento do recurso em sentido estrito contra a decisão que defere ou indefere as medidas protetivas previstas no Art. 350-A do CPP;",
+   "na hipótese de serem concedidas as medidas protetivas de urgência com fundamento no Art. 350-A do CPP, estas serão cumuladas com a sujeição de Marcos à monitoração eletrônica, devendo ser disponibilizado à vítima dispositivo de segurança que alerte sobre sua eventual aproximação;",
+   "o superior imediato de Marcos será responsável pelo cumprimento da restrição do porte de arma, podendo responder pelos crimes de condescendência criminosa ou desobediência se, após ser intimado pelo juízo acerca dos termos da medida protetiva concedida, permitir o porte de arma por parte de Marcos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-54",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Tício, promotor de justiça do Estado de Pernambuco, encontrava-se em situação de disponibilidade quando, envolvido em desentendimento de trânsito ocorrido fora do exercício de suas atribuições, desferiu disparos de arma de fogo que vitimaram fatalmente outro condutor. Foi denunciado pela prática de homicídio doloso, crime que não guarda qualquer relação com a função pública por ele exercida."
+   }
+  ],
+  "statement": "A respeito da competência para processar e julgar a ação penal ofertada contra o promotor de justiça Tício, à luz da atual orientação do Supremo Tribunal Federal sobre a matéria, é correto afirmar que:",
+  "options": [
+   "a prerrogativa de foro não subsiste, porquanto a situação de disponibilidade em que se encontrava o promotor de justiça no momento do crime equivale, para fins de competência penal, à perda do cargo, uma vez que a prerrogativa de foro visa à proteção do cargo público, e não da pessoa que o ocupa, sob pena de configurar privilégio indevido;",
+   "o Tribunal de Justiça é que tem competência para processar e julgar o promotor de justiça Tício, nos termos do Art. 96, III, da Constituição Federal, porquanto a restrição firmada na Questão de Ordem na Ação Penal 937/RJ não abrangeu os membros do Ministério Público, sendo que a situação de disponibilidade não interfere no foro por prerrogativa de função;",
+   "a competência é do juízo de primeiro grau, uma vez que, à luz da Questão de Ordem na Ação Penal 937/RJ, o foro por prerrogativa de função tem por pressuposto a prática de crime funcional, ou seja, crime cometido durante o exercício do cargo e a ele relacionado, não sendo o caso do crime cometido pelo promotor de justiça Tício;",
+   "a competência é do Tribunal do Júri, pois a regra constitucional que lhe atribui o julgamento dos crimes dolosos contra a vida (Art. 5º, XXXVIII, “d”, da CF) prevalece sobre o foro por prerrogativa de função previsto no Art. 96, III, da Constituição Federal, em homenagem ao princípio da soberania dos veredictos;",
+   "a matéria foi pacificada pelo STF no RE 1.331.044/DF (Tema 1.147), com repercussão geral, oportunidade em que se fixou a competência do STJ para o julgamento de ação penal contra desembargador a quem se imputa crime comum sem relação com o cargo, tese que se estende, por identidade de premissas, aos demais ocupantes de cargos vitalícios, como é o caso do promotor de justiça."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-55",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Maria conviveu em união estável com João por 5 anos. No dia 20 de junho de 2026, ao fim de uma discussão, João desferiu-lhe socos, causando-lhe lesões corporais atestadas por exame de corpo de delito e praticadas no âmbito de violência doméstica e familiar, tendo Maria se dirigido à Delegacia de Polícia para registrar a ocorrência."
+   },
+   {
+    "text": "Instaurado o inquérito policial, no qual João, investigado em liberdade, foi desde logo identificado como autor, os autos foram regularmente recebidos pelo órgão do Ministério Público. O promotor de justiça, todavia, quedou-se inerte, deixando escoar in albis o prazo legal, sem oferecer denúncia, sem requerer diligências e sem promover o arquivamento. Inconformada, Maria procura advogado para, por iniciativa própria, responsabilizar criminalmente João."
+   }
+  ],
+  "statement": "Considerando a disciplina da legislação penal e processual penal, bem como da Lei nº 11.340/2006, com as alterações introduzidas pela Lei nº 15.438/2026, quanto ao cabimento, ao prazo e ao respectivo termo inicial para que Maria promova a persecução penal em desfavor de João, é correto afirmar que:",
+  "options": [
+   "é cabível a ação penal privada subsidiária da pública, devendo Maria oferecer a queixa-crime subsidiária no prazo decadencial de 12 meses, contado do dia em que se esgotou o prazo para o oferecimento da denúncia pelo Ministério Público;",
+   "é cabível a ação penal privada subsidiária da pública, devendo Maria oferecer a queixa-crime subsidiária no prazo decadencial de 6 meses, contado do dia em que se esgotou o prazo para o oferecimento da denúncia pelo Ministério Público;",
+   "é cabível a ação penal privada subsidiária da pública, passando Maria a dispor do mesmo prazo prescricional de que disporia o Ministério Público para oferecer a denúncia, em razão da equiparação promovida pela Lei nº 15.438/2026, contado do dia em que se esgotou o prazo para o oferecimento da denúncia pelo Ministério Público;",
+   "é cabível a ação penal privada subsidiária da pública, passando Maria a dispor do mesmo prazo prescricional de que disporia o Ministério Público para oferecer a denúncia, em razão da equiparação promovida pela Lei nº 15.438/2026, contado do dia em que Maria veio a saber quem é o autor do crime;",
+   "não é cabível a ação penal privada subsidiária da pública, pois, por se tratar de crime de ação penal pública incondicionada (Súmula 542 do STJ), a inércia do Ministério Público não transfere à ofendida a legitimidade para a persecução penal, restando a Maria apenas provocar os órgãos de controle interno do Parquet, ficando prejudicadas as matérias afetas ao prazo e ao termo inicial."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-57",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Carlos, servidor público do Tribunal de Justiça do Estado de Pernambuco (TJPE), foi denunciado pela prática dos crimes de corrupção passiva e lavagem de dinheiro no âmbito de organização criminosa, voltada ao desvio de verbas públicas. Em razão da gravidade dos fatos e do risco concreto de reiteração delitiva e de obstrução das investigações, o juízo competente decretou, em substituição à prisão preventiva, as seguintes medidas cautelares diversas: (i) a proibição de acessar as dependências do TJPE; (ii) a proibição de comunicar-se, por qualquer meio, ainda que por interposta pessoa, com outros investigados da organização criminosa, ou com servidores ou terceirizados do TJPE; (iii) a proibição de ausentar-se da comarca de sua residência; e (iv) a adoção da monitoração eletrônica por tornozeleira."
+   },
+   {
+    "text": "Transcorridos mais de 12 meses sem que o magistrado procedesse à reavaliação de ofício das medidas cautelares impostas, a defesa de Carlos impetrou habeas corpus alegando a ilegalidade da manutenção das referidas medidas, sustentando, em síntese: (a) que o Art. 316, parágrafo único, do Código de Processo Penal (CPP) impõe a revisão obrigatória a cada 90 dias, sendo aplicável às medidas cautelares alternativas à prisão; (b) que a ausência de reavaliação no prazo de 90 dias tornaria ilegais as medidas impostas; e (c) que a superveniência de sua aposentadoria eliminaria o risco de interferência na instrução processual, tornando desproporcional a manutenção das cautelares."
+   }
+  ],
+  "statement": "À luz da legislação processual penal e da jurisprudência do Superior Tribunal de Justiça, é correto afirmar que:",
+  "options": [
+   "a revisão periódica prevista no parágrafo único do Art. 316 do CPP aplica-se tanto às medidas cautelares diversas quanto às prisões preventivas, já que ambas possuem natureza cautelar e estão sujeitas à cláusula geral rebus sic stantibus, o que impõe a reavaliação das medidas cautelares a cada 90 dias, não obstante a inobservância do prazo não acarrete a automática ilegalidade das medidas;",
+   "a revisão periódica obrigatória prevista no parágrafo único do Art. 316 do CPP não se aplica às medidas cautelares diversas da prisão, pois o referido dispositivo é expresso ao se restringir às prisões preventivas; além disso, o mero transcurso do prazo de 90 dias sem reavaliação não acarreta a automática ilegalidade das medidas;",
+   "embora a revisão periódica do Art. 316, parágrafo único, do CPP se aplique exclusivamente à prisão preventiva, o transcurso de mais de 90 dias sem a reavaliação das medidas cautelares alternativas à prisão configura causa de ilegalidade por excesso de prazo, já que a natureza cautelar das medidas exige a demonstração constante e periódica do requisito da contemporaneidade;",
+   "a manutenção das medidas cautelares diversas da prisão por período superior a 90 dias sem revisão judicial é ilegal por todos os fundamentos invocados pela defesa, devendo ser concedida a ordem no habeas corpus para fins de revogação das medidas cautelares, sem prejuízo de serem decretadas novas medidas mediante a análise contemporânea dos requisitos autorizadores do Art. 282 do CPP;",
+   "a superveniência da aposentadoria do acusado, por si só, é circunstância que afasta o risco de interferência na instrução criminal e torna desproporcional a manutenção de medidas cautelares diversas da prisão, impondo-se a sua revogação, independentemente do prazo em que se encontram vigentes as medidas sem reavaliação."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-58",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Ricardo, funcionário público aposentado, foi vítima do crime de injúria (Art. 140, caput, do CP) praticado por seu vizinho Marcos, que, em discussão condominial, o chamou de “velho inútil e parasita do dinheiro público”."
+   },
+   {
+    "text": "O feito tramita perante o Juizado Especial Criminal da Comarca de Recife/PE, sob o rito sumaríssimo da Lei nº 9.099/1995. Durante a audiência de instrução e julgamento, ao formular perguntas ao ofendido Ricardo, o advogado do acusado passou a questioná-lo sobre processos administrativos disciplinares que teriam sido instaurados contra ele durante sua carreira no serviço público, pedindo que ele esclarecesse a razão de ter fama de “servidor notoriamente inepto e que sempre viveu às custas do Estado”, além de exibir cópias de publicações em redes sociais nas quais Ricardo aparecia em restaurantes acompanhado de seu marido, afirmando que “quem ostenta esse padrão de vida com salário de servidor aposentado, além de se relacionar com outro homem, não merece qualquer credibilidade”."
+   }
+  ],
+  "statement": "Diante desse cenário, à luz da Lei nº 9.099/1995 e da jurisprudência dos Tribunais Superiores, é correto afirmar que:",
+  "options": [
+   "a conduta do advogado de Marcos, embora reprovável, não encontra vedação expressa na Lei nº 9.099/1995, uma vez que a Lei Mariana Ferrer (Lei nº 14.245/2021) introduziu vedações ao comportamento das partes e de seus advogados no Código de Processo Penal, não tendo sido estendida semelhante previsão legal ao rito sumaríssimo dos Juizados Especiais; porém, a lacuna legislativa não impede a responsabilização do causídico com base no CPP e no Estatuto da OAB;",
+   "a conduta do advogado de Marcos não configura qualquer ilicitude processual, pois os questionamentos formulados inserem-se no legítimo exercício do direito à ampla defesa e ao contraditório, garantias de estatura constitucional (Art. 5º, LV, da CF/1988), de sorte que qualquer restrição à atuação defensiva durante a oitiva do ofendido representaria inadmissível cerceamento de defesa, passível de nulidade;",
+   "a conduta do advogado de Marcos foi vedada pela reforma introduzida pela Lei Mariana Ferrer (Lei nº 14.245/2021), porém tal proteção legal restringe-se à pessoa da vítima, de modo que, se idêntico comportamento fosse direcionado a uma testemunha arrolada pela acusação, não haveria previsão legal de vedação, sem prejuízo de eventual aplicação legal analógica;",
+   "há previsão expressa na Lei nº 9.099/1995, introduzida pela Lei Mariana Ferrer (Lei nº 14.245/2021), de vedação à conduta adotada pelo advogado de Marcos, pois também no âmbito do microssistema dos Juizados Especiais Criminais as partes e demais sujeitos processuais deverão respeitar a dignidade da vítima, cabendo ao juiz garantir o cumprimento de tal disposição;",
+   "a previsão de linguagem apropriada e de respeito à dignidade da vítima e de testemunhas durante a inquirição em audiência, introduzida pela Lei Mariana Ferrer (Lei nº 14.245/2021) no Código Penal e no Código de Processo Penal, não tem aplicação ao caso, pois tais normas foram concebidas para a proteção de vítimas do gênero feminino em contexto de violência doméstica e familiar, sendo inaplicáveis quando se tratar de ofendido do gênero masculino sujeito ao rito sumaríssimo da Lei nº 9.099/1995."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-59",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Carlos era investigado por integrar organização criminosa dedicada ao tráfico de drogas. Durante as investigações, a autoridade policial apurou que Carlos e os demais integrantes da organização utilizavam endereços específicos para armazenar armas de fogo e materiais vinculados à atividade criminosa. Com base nesses elementos, a autoridade policial requereu ao juízo competente a expedição de mandados de busca e apreensão nos imóveis relacionados ao investigado."
+   },
+   {
+    "text": "O juiz deferiu a medida e expediu os mandados, consignando o prazo de 10 dias para seu cumprimento. Por razões operacionais, a polícia somente logrou cumprir os mandados alguns dias após o prazo fixado pelo magistrado. No imóvel de Carlos, foram apreendidos armamentos de uso restrito e materiais destinados à preparação de entorpecentes."
+   },
+   {
+    "text": "Carlos foi denunciado pelos crimes apurados. No curso da ação penal, a defesa impetrou habeas corpus perante o Tribunal de Justiça, sustentando que o mandado de busca e apreensão fora cumprido fora do prazo judicial, o que tornaria a diligência ilegal e as provas obtidas ilícitas, devendo estas ser desentranhadas dos autos, nos termos do Art. 157 do Código de Processo Penal (CPP)."
+   }
+  ],
+  "statement": "Considerando o disposto na legislação processual penal e na recente jurisprudência do Superior Tribunal de Justiça sobre o tema, é correto afirmar que:",
+  "options": [
+   "o mandado de busca e apreensão cumprido após o prazo fixado pelo juiz é inválido, pois o Art. 243 do CPP exige a indicação do prazo de cumprimento como requisito formal do mandado, de modo que o descumprimento desse requisito legal acarreta a ilicitude das provas obtidas, as quais devem ser desentranhadas dos autos;",
+   "embora o Art. 243 do CPP exija expressamente a indicação do prazo de cumprimento no mandado de busca e apreensão como requisito formal, tal prazo pode ser flexibilizado em situações excepcionais devidamente justificadas, como nas hipóteses em que razões operacionais impeçam a execução tempestiva da medida, desde que a diligência seja cumprida em prazo razoável;",
+   "o cumprimento do mandado de busca e apreensão após o prazo fixado pelo magistrado não invalida a diligência nem torna ilícitas as provas obtidas, pois o Art. 243 do CPP não exige a fixação de prazo como requisito do mandado de busca, razão pela qual eventual prazo indicado pelo juiz tem natureza de prazo impróprio, sendo válida a diligência, desde que permaneçam contemporâneos os fatos que motivaram o deferimento da medida;",
+   "a validade do mandado de busca e apreensão está condicionada ao seu cumprimento dentro do prazo fixado pelo juiz, pois, por analogia ao mandado de interceptação telefônica, cujo prazo é de 15 dias, nos termos do Art. 5º da Lei nº 9.296/1996, deve-se interpretar que a execução de medida investigativa fora do prazo importa violação ao princípio da proporcionalidade e torna a prova obtida ilícita;",
+   "o mandado de busca e apreensão cumprido fora do prazo judicial é formalmente inválido, mas as provas dele decorrentes podem ser utilizadas com base na teoria da descoberta inevitável, segundo a qual as provas seriam obtidas de qualquer modo por meios lícitos, razão pela qual não devem ser desentranhadas dos autos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-60",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Adriano e Juan foram denunciados pelo Ministério Público em razão da prática do crime de roubo com o emprego de arma de fogo. O juiz recebeu a denúncia, decretou a prisão dos acusados, deferindo requerimento do Ministério Público, e determinou a citação de ambos. Adriano não foi encontrado para ser citado pessoalmente, tendo sido realizada a sua citação por edital. Adriano, embora não tenha comparecido a juízo, constituiu advogado, que ofertou a resposta à acusação. Já Juan encontrava-se em lugar sabido, na Argentina, tendo sido expedida carta rogatória para realizar a sua citação."
+   }
+  ],
+  "statement": "Considerando o panorama exposto, é correto afirmar que:",
+  "options": [
+   "o curso do processo e o do prazo prescricional serão suspensos em relação a Adriano, e o curso da prescrição será suspenso em relação a Juan até o cumprimento da carta rogatória;",
+   "o curso do processo e o do prazo prescricional serão suspensos em relação a Adriano, e o curso da prescrição será interrompido em relação a Juan até o cumprimento da carta rogatória;",
+   "o curso do processo e o do prazo prescricional não serão suspensos em relação a Adriano, e o curso da prescrição será suspenso em relação a Juan até o cumprimento da carta rogatória;",
+   "o curso do processo será suspenso em relação a Adriano, mas não o curso da prescrição; e o curso da prescrição será suspenso em relação a Juan até o cumprimento da carta rogatória;",
+   "o curso do processo será suspenso em relação a Adriano, mas não o curso da prescrição, que será interrompido; e o curso da prescrição não será interrompido em relação a Juan."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-61",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Edson, Diego, Manoel, Lionel e Cristiano foram indiciados em inquérito policial em razão do crime de constituir organização criminosa para a prática de delitos de roubo, tráfico de drogas e crimes de extorsão. A autoridade policial representou pela interceptação telefônica dos aparelhos de Cristiano e Lionel, o que foi deferido pelo juiz por 15 dias. Após essa quinzena, não houve pedido ao juízo de prorrogação das interceptações; contudo, estas continuaram por mais 30 dias, durante os quais se descobriu, nos diálogos, que na residência de Diego eram armazenadas drogas e na de Cristiano se guardavam os produtos e proveitos dos crimes de roubo e extorsão. Com fulcro nesses últimos diálogos e por causa deles, a autoridade policial realizou, com autorização judicial, busca e apreensão nas residências de Diego e Cristiano, apreendendo drogas e armas, bem como os produtos e proveitos dos referidos crimes. Edson, que era o líder da organização criminosa, resolveu entabular colaboração premiada com o Ministério Público, tendo restado pactuado, como prêmio, o não oferecimento da denúncia em relação a ele. Os autos do inquérito, com os anexos da colaboração premiada, foram conclusos ao juiz para homologação."
+   }
+  ],
+  "statement": "Diante desse cenário, é correto afirmar que:",
+  "options": [
+   "a diligência de busca e apreensão deve ser invalidada porque configura prova ilícita por derivação, sendo inválida a cláusula de não oferecimento de denúncia em relação a Edson;",
+   "a cláusula de não oferecimento de denúncia em relação a Edson é válida, podendo o juiz homologá-la, se Edson for o primeiro a prestar efetiva colaboração;",
+   "a diligência de busca e apreensão é válida, pois não configura prova ilícita por derivação, sendo válida a cláusula de não oferecimento de denúncia em relação a Edson;",
+   "a cláusula de não oferecimento de denúncia em relação a Edson será válida se ele revelar crime de cuja existência o Ministério Público não tenha conhecimento;",
+   "a diligência de busca e apreensão é válida, pois não configura prova ilícita por derivação, sendo inválida a cláusula de não oferecimento de denúncia em relação a Edson."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-62",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "André foi condenado por sentença à pena de 10 anos de reclusão pela prática do crime de roubo. O Ministério Público, devidamente intimado, interpôs tempestivamente recurso total em face da condenação, visando inclusive a agravar a pena imposta. Romeu, vítima do crime e devidamente habilitado como assistente, interpôs recurso de apelação 15 dias após o término do prazo do Ministério Público, tendo sido intimado da sentença exatamente no dia em que se esgotou o prazo do órgão ministerial. A defesa técnica do condenado perdeu o prazo para recorrer, mas Pedro, desafeto de André, impetrou habeas corpus em seu favor. André, contudo, se opôs à impetração, desautorizando-a expressamente."
+   }
+  ],
+  "statement": "Diante desse cenário, é correto afirmar que:",
+  "options": [
+   "o recurso do assistente poderá ser conhecido, assim como o habeas corpus;",
+   "o habeas corpus poderá ser conhecido, pois pode ser impetrado por qualquer pessoa;",
+   "o recurso do assistente poderá ser conhecido, mas não o habeas corpus;",
+   "o habeas corpus poderá ser conhecido, mas não o recurso do assistente;",
+   "o recurso do assistente e o habeas corpus não poderão ser conhecidos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-63",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João ajuizou ação em desfavor do Município de Sigma, tendo por objeto a alegada inobservância de um direito fundamental de primeira dimensão consagrado em norma de eficácia limitada e princípio programático. De acordo com a petição inicial, o Art. X da Constituição da República, que consagra esse direito, deve ser interpretado em conformidade com os padrões axiológicos colhidos no ambiente sociopolítico, sendo plenamente factível a produção de efeitos jurídicos em momento anterior à edição da legislação regulamentar. Em contestação, argumentou o Município de Sigma que o processo de atribuição de significado ao referido Art. X deve considerar outros fatores relevantes por ocasião da resolução das conflitualidades intrínsecas da norma constitucional, a exemplo dos linguísticos, que estabelecem os balizamentos textuais para o desenvolvimento da atividade do intérprete, e dos teleológicos, não podendo se limitar aos padrões axiológicos invocados por João, o que pode resultar em significado diverso daquele sustentado na petição inicial."
+   }
+  ],
+  "statement": "Após o regular desenvolvimento da relação processual, o magistrado competente, ao analisar o caso, observou de maneira correta que:",
+  "options": [
+   "as linhas argumentativas de João e do Município de Sigma se harmonizam com a tópica pura e a jurisprudência dos valores;",
+   "a tese de que o Art. X produz efeitos da forma defendida por João é incompatível com a sistemática constitucional;",
+   "as linhas argumentativas de João e do Município de Sigma se harmonizam com a concepção normativa defendida pela Escola do Direito Livre;",
+   "a linha argumentativa defendida por João é compatível com a lógica do razoável e a do Município de Sigma é incompatível com o confinamento da atividade do intérprete ao plano puramente cognoscitivo;",
+   "a utilização de referenciais semióticos, nas linhas argumentativas de João e do Município de Sigma, não obsta que esses referenciais sejam desconsiderados em prol de significados que se ajustem ao pragmatismo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-65",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Joana, servidora ocupante apenas de cargo de provimento efetivo no âmbito do Poder Legislativo do Município de Alfa; Pedro, cônjuge de Maria, servidora ocupante apenas de cargo de provimento efetivo no âmbito da Administração Pública direta do Poder Executivo do Município de Alfa; e Antônio, servidor ocupante de cargo em comissão no âmbito da Administração Pública direta do Município de Alfa, participaram de licitação organizada por uma pessoa jurídica de direito público da Administração Pública indireta do Poder Executivo do mesmo município. Os três foram considerados inabilitados em razão de vedação expressa, constante da Lei Municipal nº X, de que participassem da licitação, considerando os cargos ocupados por Joana e Antônio e o parentesco de Pedro com Maria."
+   }
+  ],
+  "statement": "À luz desse quadro, Joana, Pedro e Antônio ingressaram com ações em que requereram a declaração incidental de inconstitucionalidade da Lei Municipal nº X, tendo o magistrado competente observado corretamente que o referido diploma normativo é:",
+  "options": [
+   "inconstitucional apenas em relação à vedação imposta a Pedro;",
+   "inconstitucional apenas em relação à vedação imposta a Joana;",
+   "inconstitucional apenas em relação às vedações impostas a Joana e Pedro;",
+   "inconstitucional em relação às vedações impostas a Joana, Pedro e Antônio;",
+   "constitucional em relação às vedações impostas a Joana, Pedro e Antônio."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-66",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A Assembleia Legislativa do Estado de Pernambuco, com o propósito expresso de fortalecer a proteção dos consumidores locais, aprovou o Projeto de Lei Ordinária nº XXX/2026, posteriormente convertido na Lei Estadual nº XXX/2026. A referida lei estabeleceu a obrigação de que montadoras de veículos, por intermédio de suas concessionárias ou importadoras, fornecessem veículo reserva similar ao do cliente nas hipóteses em que o automóvel permanecesse inabilitado por mais de 15 dias em decorrência de falta de peças originais ou de qualquer outra impossibilidade de realização do serviço, durante o período de garantia contratual. A norma também previu a aplicação aos infratores das penalidades dispostas no Art. 56 do Código de Defesa do Consumidor (Lei Federal nº 8.078/1990), estabelecendo a responsabilidade solidária entre montadoras, concessionárias e importadoras de veículos pelo descumprimento da obrigação. O projeto de lei foi aprovado por expressiva maioria na Assembleia Legislativa, que, em procedimento incomum, promulgou a lei no 12º dia após o seu envio ao Poder Executivo, ou seja, uma vez transcorrido o prazo regimental interno, mas 3 dias antes do término do prazo constitucional de 15 dias úteis previsto no Art. 66, §1º, da Constituição Federal de 1988 para sanção ou veto."
+   },
+   {
+    "text": "O governador do Estado de Pernambuco, durante a tramitação do projeto de lei, havia externado publicamente dúvidas quanto à constitucionalidade da proposição legislativa, mas, após a promulgação antecipada pelo Poder Legislativo, quedou-se silente e não impugnou a norma nem judicial nem politicamente. A Associação Nacional dos Fabricantes de Veículos Automotores (ANFAVEA), inconformada com a imposição legal, ajuizou ação direta de inconstitucionalidade perante o Supremo Tribunal Federal, alegando, em síntese: (a) vício formal decorrente da promulgação antecipada da lei pelo Poder Legislativo antes de escoado o prazo constitucional para manifestação do chefe do Poder Executivo, o que configuraria violação ao devido processo legislativo constitucional previsto no Art. 66, §1º, da Constituição Federal; (b) vício material por invasão da competência privativa da União para legislar sobre direito civil e política de seguros (Art. 22, I e VII, da CF), uma vez que a lei estadual teria interferido diretamente nas relações contratuais entre fornecedores e consumidores, matéria reservada à legislação federal; (c) violação aos princípios constitucionais da isonomia, da livre iniciativa e da livre concorrência (Arts. 1º, IV, 5º e 170, IV, da CF), por criar ônus excessivo e desproporcional aos fornecedores de veículos automotores no âmbito estadual, sem correspondência na legislação federal de regência."
+   },
+   {
+    "text": "A Assembleia Legislativa do Estado de Pernambuco, nas informações prestadas ao STF, defendeu a constitucionalidade integral da lei, sustentando que o estado atuou dentro dos limites da competência concorrente para legislar sobre produção e consumo e sobre responsabilidade por dano ao consumidor (Art. 24, V e VIII, da CF), bem como que a promulgação da lei pelo Poder Legislativo constituiu mero exercício de prerrogativa institucional, sem qualquer irregularidade substancial capaz de viciar o processo legislativo."
+   },
+   {
+    "text": "A Advocacia-Geral da União manifestou-se pela improcedência do pedido, sustentando a inexistência de inconstitucionalidade material ou formal. O procurador-geral da República, por sua vez, opinou pela procedência parcial do pedido, para conferir interpretação conforme a Constituição ao Art. 1º da Lei Estadual, excluindo de sua aplicação os consertos ou reparos decorrentes de desgaste natural de peças ou componentes e preservando a norma apenas para os casos de vício de fabricação."
+   },
+   {
+    "text": "Considerando o que foi decidido pelo Supremo Tribunal Federal em ação direta de inconstitucionalidade e o sistema constitucional brasileiro de repartição de competências legislativas, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. A promulgação antecipada de projeto de lei pelo Poder Legislativo, antes do término do prazo constitucional de 15 dias úteis para sanção ou veto do chefe do Poder Executivo, configura, por si só, vício formal insanável que acarreta a inconstitucionalidade da norma, pois o Art. 66, §1º, da Constituição Federal confere ao Executivo a prerrogativa exclusiva de manifestar-se sobre o projeto nesse interregno, sendo vedada a supressão unilateral desse prazo pelo Legislativo."
+   },
+   {
+    "text": "II. A lei estadual que impõe a fornecedores obrigação não prevista no Código de Defesa do Consumidor (Lei Federal nº 8.078/1990) extrapola a competência legislativa concorrente dos estados, pois a competência suplementar prevista no Art. 24, §2º, da Constituição Federal autoriza os estados apenas a especificar ou adaptar as normas gerais federais às realidades regionais, sendo-lhes vedado inovar no ordenamento jurídico com a criação de obrigações inteiramente novas e não contempladas na disciplina geral editada pela União."
+   },
+   {
+    "text": "III. A imposição, por lei estadual, de obrigação de fornecer veículo reserva durante o período de garantia contratual viola os princípios constitucionais da isonomia, da livre iniciativa e da livre concorrência, por representar intervenção normativa estadual desproporcional nas relações contratuais de consumo, com potencial de gerar desequilíbrios concorrenciais entre os entes federativos e onerar exclusivamente os fornecedores submetidos à legislação do estado que editou a norma."
+   }
+  ],
+  "statement": "Está correto o que se afirma em:",
+  "options": [
+   "I, apenas;",
+   "II, apenas;",
+   "I e II, apenas;",
+   "II e III, apenas;",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-67",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A Emenda Constitucional nº ZZ/2024 assegurou expressamente o direito ao “adicional de penosidade em grau máximo” aos agentes de saúde pública federais, estabelecendo que os critérios de fruição seriam regulamentados por lei específica. Em 15 de março de 2026, diante da inércia do Congresso Nacional, o Sindicato Nacional dos Agentes de Saúde (Sinas) impetrou mandado de injunção coletivo (MI nº WYZ) perante o Supremo Tribunal Federal (STF). Concomitantemente, em 10 de abril de 2026, o Partido Político Alfa, que possui apenas um deputado federal eleito em sua bancada, ajuizou ação direta de inconstitucionalidade por omissão (ADO nº XX) sobre a exata mesma lacuna normativa."
+   },
+   {
+    "text": "Sobre o cenário narrado, analise as afirmativas a seguir, à luz da Constituição Federal e da jurisprudência do Supremo Tribunal Federal."
+   },
+   {
+    "text": "I. O Partido Político Alfa necessita comprovar pertinência temática para ajuizar a ADO nº XX perante a Suprema Corte, haja vista possuir representação reduzida no Congresso Nacional."
+   },
+   {
+    "text": "II. O MI nº WYZ ostenta natureza jurídica de tutela subjetiva/coletiva e, nos termos da legislação de regência, permite que o STF atue sob viés concretista, estabelecendo as condições para o exercício do direito reclamado até a superveniência da norma."
+   },
+   {
+    "text": "III. A procedência da ADO nº XX implicaria a transferência do exercício da função legislativa primária ao STF, impondo à Suprema Corte o dever constitucional imediato de editar a respectiva lei garantidora do adicional para sanar a mora."
+   },
+   {
+    "text": "IV. Ambas as ações ostentam natureza estritamente objetiva, razão pela qual o provimento jurisdicional, tanto na ADO quanto no MI, volta-se primordialmente à defesa da higidez do ordenamento constitucional em abstrato, sendo vedada a satisfação de direitos individuais."
+   },
+   {
+    "text": "V. Caso a omissão inconstitucional fosse atribuível, não ao Congresso Nacional, mas a um órgão de natureza estritamente administrativa, a Suprema Corte, ao julgar a procedência da demanda de controle abstrato, daria ciência ao Poder competente, estipulando-lhe o prazo de 30 dias para a adoção das providências necessárias."
+   }
+  ],
+  "statement": "Está correto o que se afirma em:",
+  "options": [
+   "II, apenas;",
+   "II e V, apenas;",
+   "I, IV e V, apenas;",
+   "I, II, III e IV, apenas;",
+   "I, II, III, IV e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-68",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "José, idoso e hipossuficiente, ajuíza ação em desfavor do Estado de Pernambuco e do Município de Afrânio, pleiteando o fornecimento imediato de dois fármacos indispensáveis ao seu tratamento de saúde: 1) o medicamento Fármaco-A, medicamento de uso contínuo já incorporado ao SUS, classificado na Rename no Grupo 1B do Componente Especializado da Assistência Farmacêutica (CEAF) — caracterizado por possuir negociação nacional e aquisição descentralizada pelos estados-membros, com financiamento da União, e que apresenta um custo de tratamento anual de 215 salários mínimos, calculado com base no Preço Máximo de Venda ao Governo (PMVG) constante da lista da Câmara de Regulação do Mercado de Medicamentos (CMED); 2) o medicamento Não-Inc-B, que possui registro na Anvisa, mas não consta em qualquer lista de dispensação do SUS, apresentando um custo de tratamento anual de 150 salários mínimos, calculado com base no Preço Máximo de Venda ao Governo (PMVG) constante da lista da CMED. O juízo estadual, ao receber a inicial, depara-se com pedido de declínio de competência formulado pelos réus, que sustentam a necessidade de inclusão da União no polo passivo e consequente remessa dos autos à Justiça Federal."
+   }
+  ],
+  "statement": "Com base no regime de competência fixado pelo STF no Tema 1.234 de Repercussão Geral e na Súmula Vinculante 60, é correto afirmar que:",
+  "options": [
+   "o magistrado deve declinar da competência para a Justiça Federal em relação a ambos os pedidos, uma vez que a cumulação de pedidos envolvendo medicamentos incorporados e não incorporados atrai a competência federal para a totalidade da lide, independentemente do valor individual de cada fármaco;",
+   "a competência deve ser cindida: o pedido relativo ao medicamento Fármaco-A permanece na Justiça Estadual, por ser fármaco de aquisição descentralizada (Grupo 1B), enquanto o pedido relativo ao medicamento Não-Inc-B deve ser remetido à Justiça Federal, dado que a responsabilidade por fármacos não incorporados é exclusiva da União;",
+   "a Justiça Estadual é integralmente competente para processar e julgar a demanda, pois o medicamento Fármaco-A pertence ao Grupo 1B do CEAF, cuja dispensação material e competência jurisdicional são estaduais, e o medicamento não incorporado Não-Inc-B possui valor anual inferior ao patamar de 210 salários mínimos estabelecido para o deslocamento para a competência federal;",
+   "o magistrado deverá remeter integralmente os autos à Justiça Federal, pois, tratando-se de cumulação de pedidos, deve-se somar o valor estimado de ambos os fármacos para fins de fixação de competência, o que supera o teto de 210 salários mínimos fixado pelo STF;",
+   "o magistrado deve determinar a emenda da inicial para a inclusão obrigatória da União no polo passivo em razão da solidariedade passiva integral em matéria de saúde (Tema 793 do STF), o que atrairá a competência da Justiça Federal para a análise de ambos os fármacos, independentemente do valor do tratamento."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-75",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O imóvel de João foi objeto de desapropriação pelo poder público. Em razão do procedimento expropriatório, João recebeu indenização fixada judicialmente."
+   }
+  ],
+  "statement": "À luz da legislação tributária e da jurisprudência consolidada do Superior Tribunal de Justiça quanto à incidência do imposto de renda, a interpretação juridicamente adequada é a seguinte:",
+  "options": [
+   "incide imposto de renda sobre a indenização de desapropriação sempre que o pagamento ocorrer mediante decisão judicial definitiva;",
+   "incide imposto de renda apenas quando o valor da indenização fixado judicialmente superar o valor histórico de aquisição do imóvel desapropriado;",
+   "não incide imposto de renda apenas quando a desapropriação ocorrer por interesse social, sendo tributável nas hipóteses de necessidade ou utilidade pública;",
+   "não incide imposto de renda sobre a indenização decorrente de desapropriação, pois tal verba possui natureza indenizatória e não representa acréscimo patrimonial;",
+   "incide imposto de renda sobre a indenização recebida em desapropriação, pois toda transferência patrimonial decorrente de alienação de bem imóvel constitui fato gerador do imposto."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-77",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A Fazenda Pública ajuizou execução fiscal, visando à cobrança de IPTU, contra a sociedade empresária hipotética XYZ Ltda. e contra seu administrador Caio, cujo nome constava da certidão de dívida ativa como corresponsável tributário. Citado, Caio apresentou exceção de pré-executividade, alegando ausência de certeza e liquidez, bem como prescrição do crédito tributário, conforme documentação anexada na exceção de pré-executividade."
+   }
+  ],
+  "statement": "Nessa situação, à luz da jurisprudência do Superior Tribunal de Justiça, a exceção de pré-executividade deve ser:",
+  "options": [
+   "acolhida, pois a presença do nome do administrador na certidão de dívida ativa afasta a presunção de liquidez e certeza do título;",
+   "acolhida, caso a prescrição do crédito tributário possa ser verificada de plano, sem necessidade de dilação probatória, pois é matéria que pode ser conhecida de ofício;",
+   "rejeitada, pois o administrador indicado na certidão de dívida ativa somente pode discutir sua responsabilidade em embargos à execução;",
+   "rejeitada, pois a prescrição tributária não pode ser reconhecida de ofício, mas apenas depois do ajuizamento da execução fiscal;",
+   "rejeitada, pois a prescrição é matéria que demanda necessariamente dilação probatória, sendo incompatível com o oferecimento de exceção de pré-executividade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-78",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A sociedade empresária hipotética Metal XYZ Ltda. foi contratada por uma indústria siderúrgica para realizar, em materiais fornecidos pela própria contratante, corte, acabamento e requalificação de chapas de aço. Após a execução da atividade, os bens retornavam à siderúrgica para continuidade do processo produtivo e posterior comercialização. O município lavrou auto de infração exigindo ISS sobre a operação da sociedade Metal XYZ Ltda. e aplicou multa moratória de 30% sobre o débito. Nessa hipótese, à luz da jurisprudência do Supremo Tribunal Federal, é correto afirmar que:",
+  "options": [
+   "não incide ISS, pois a atividade integra etapa intermediária do ciclo produtivo, e a multa moratória deve observar o teto de 20% do débito;",
+   "não incide ISS, pois a contratada não comercializa o produto final, mas a multa moratória pode superar 20% se prevista em lei;",
+   "incide ISS, pois a atividade realizada por encomenda consta da lista de serviços da Lei Complementar nº 116/2003, mas a multa moratória deve ser limitada a 20% do débito;",
+   "incide ISS, pois os materiais foram fornecidos pela contratante, mas a multa moratória deve ser reduzida se demonstrado confisco;",
+   "incidem ISS e ICMS; contudo, a multa moratória não pode ultrapassar o limite de 20% do débito."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-79",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Joana celebrou promessa de compra e venda de imóvel urbano com Bruno, que passou a exercer a posse direta do bem e assumiu, no contrato, a obrigação de pagar os tributos incidentes sobre o imóvel. A promessa de compra e venda foi registrada na matrícula imobiliária, mas Joana permaneceu como proprietária no Registro de Imóveis. Anos depois, o município ajuizou execução fiscal de IPTU apenas contra Bruno, com fundamento na legislação municipal aplicável que admite a cobrança do imposto do proprietário, do titular do domínio útil ou do possuidor."
+   }
+  ],
+  "statement": "Nessa situação, à luz da jurisprudência do Superior Tribunal de Justiça, é correto afirmar que:",
+  "options": [
+   "Bruno não é parte legítima, pois a sujeição passiva do IPTU recai exclusivamente sobre quem figura como proprietário no registro imobiliário;",
+   "Bruno é parte legítima, pois o promitente comprador possuidor pode responder pelo IPTU, conforme previsão legal municipal, sem necessidade de inclusão da proprietária;",
+   "Bruno somente responderá pelo IPTU se o município demonstrar que Joana não possui patrimônio suficiente para satisfazer o crédito;",
+   "Joana deve integrar obrigatoriamente o polo passivo, pois a cobrança do IPTU exige litisconsórcio entre proprietário e possuidor;",
+   "Joana somente poderia ser cobrada se a promessa de compra e venda celebrada entre as partes não tivesse sido registrada na matrícula do imóvel."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-86",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Estado de Ômega foi condenado a indenizar um particular por danos materiais decorrentes de um acidente de trânsito causado por João, servidor público estadual, que dirigia o veículo oficial de forma negligente, sem qualquer intenção de lesar. Após o trânsito em julgado e o integral pagamento do precatório, transcorreram 7 anos até que a Procuradoria do Estado ajuizasse a competente ação de regresso contra o referido agente público. Em sua defesa, João alegou a consumação da prescrição. O Estado de Ômega, por sua vez, defendeu que o ressarcimento ao erário é imprescritível, conforme o mandamento constitucional, e que a responsabilidade do servidor no direito de regresso possui natureza objetiva, bastando a demonstração do pagamento prévio."
+   }
+  ],
+  "statement": "Considerando a jurisprudência vinculante do Supremo Tribunal Federal e as regras constitucionais sobre a responsabilidade civil do estado, a análise da pretensão estatal na ação de regresso impõe:",
+  "options": [
+   "a procedência integral do pedido formulado pelo estado, visto que o mandamento constitucional assegura a imprescritibilidade para toda ação de ressarcimento ao erário, sendo a responsabilidade do agente em sede regressiva de natureza eminentemente objetiva;",
+   "o prosseguimento regular do feito processual, para afastar a preliminar de prescrição suscitada, pois as ações de ressarcimento baseadas em ilícitos civis são constitucionalmente imprescritíveis, embora exijam a cabal comprovação da culpa do servidor público, dada a natureza subjetiva do direito regressivo;",
+   "o acolhimento da prescrição alegada, acarretando a extinção do processo, ainda que o estado estivesse correto ao sustentar que a ação de regresso prescinde da demonstração de dolo ou culpa, visto que a responsabilidade interna do agente público frente à administração também consubstancia obrigação de natureza estritamente objetiva;",
+   "a extinção do processo materializada pela consumação da prescrição, porquanto o Supremo firmou o entendimento de que a imprescritibilidade do ressarcimento afeta apenas condutas dolosas de improbidade administrativa, restando pacificado que a responsabilidade do servidor na ação regressiva ostenta natureza necessariamente subjetiva, esvaziando integralmente a equivocada tese objetiva defendida formalmente pela referida Fazenda Pública;",
+   "o acolhimento parcial da demanda indenizatória, uma vez que a responsabilidade do agente exigida no regresso é, de fato, subjetiva, requerendo prova da negligência; contudo, a jurisprudência das Cortes Superiores consagra a exceção da imprescritibilidade para todo e qualquer dano patrimonial decorrente de ilícitos praticados em detrimento do erário público, independentemente da demonstração de dolo específico na conduta do ofensor estatal."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-88",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Município de Sigma instaurou regular certame licitatório para a aquisição de equipamentos de informática padronizados. Encerrada a fase de lances, verificou-se que não surgiram licitantes interessados. Quatro meses após esse desfecho, verificada a demonstração de vantajosidade e mantendo integralmente todas as condições estipuladas no edital original, a autoridade competente decidiu contratar de forma direta a sociedade empresária Ômega para o fornecimento dos aparelhos. Em momento concomitante, o mesmo ente federativo precisou contratar um escritório de advocacia para atuar em um complexo litígio internacional. Para essa missão, a administração contratou diretamente o jurista Aristóteles. O respectivo processo administrativo demonstrou tratar-se de serviço técnico especializado de natureza predominantemente intelectual, atestando, ainda, a notória especialização do profissional por meio de seu desempenho anterior e publicações na área."
+   }
+  ],
+  "statement": "Sobre a fundamentação jurídica dos referidos ajustes, considerando a disciplina legal acerca das contratações diretas instituída pela Lei nº 14.133/2021, é correto afirmar que:",
+  "options": [
+   "a compra inicial consubstancia o fenômeno técnico da licitação fracassada;",
+   "os dois cenários fáticos evidenciam hipóteses de inexigibilidade de competição;",
+   "a representação no litígio legitima a dispensa do certame por extrema urgência;",
+   "a aquisição atrai a dispensa por licitação deserta, e a demanda jurídica, a inexigibilidade;",
+   "o contrato com o jurista exige prévio credenciamento com o intuito de resguardar a isonomia."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-89",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Estado de Beta expediu decreto declarando de utilidade pública um terreno urbano pertencente a Caio, com o objetivo expresso de construir um centro de ensino técnico. Concluída a fase judicial de desapropriação e efetivado o pagamento da indenização, o ente estatal arquivou o projeto educacional para aquele local. Em vez de destiná-lo a outra finalidade pública, o Estado de Beta cedeu o imóvel a uma sociedade empresária com fins puramente lucrativos, visando à exploração de um estacionamento rotativo privado."
+   },
+   {
+    "text": "Simultaneamente, sob a justificativa de não paralisar o cronograma educacional, o Estado de Beta apossou-se de forma abrupta do terreno vizinho, também pertencente a Caio. Sem promover prévio decreto declaratório, acordo ou ação judicial expropriatória, a administração construiu e inaugurou o centro de ensino técnico nessa nova área, o qual já se encontra em pleno funcionamento e atendendo regularmente à comunidade acadêmica."
+   }
+  ],
+  "statement": "Considerando os institutos da intervenção do estado na propriedade e a jurisprudência dos Tribunais Superiores, acerca da tutela dos direitos de Caio, é correto afirmar que:",
+  "options": [
+   "a transferência do lote para exploração estritamente privada configura tredestinação lícita, o que afasta o direito material à recuperação do imóvel;",
+   "o apossamento da área vizinha, sem o respectivo decreto expropriatório prévio, caracteriza esbulho possessório reversível, viabilizando a imediata devolução do bem;",
+   "a pretensão indenizatória decorrente da ocupação irregular da área em que a escola foi edificada sujeita-se à regra do prazo prescricional quinquenal das dívidas públicas;",
+   "o terreno irregularmente apossado e já afetado à finalidade pública é insuscetível de reintegração, restando a via indenizatória, ao passo que a área submetida à tredestinação ilícita viabiliza a retrocessão;",
+   "a consumação da edificação pública no terreno invadido atrai a aplicação da teoria do fato consumado para ambas as áreas, consolidando a propriedade estatal e restringindo a tutela jurisdicional à via das perdas e danos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-91",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Município de Alfa decidiu, em 2024, realizar processo seletivo visando a contratar, temporariamente, profissionais técnicos de enfermagem. Realizado o processo seletivo, foram contratados trinta profissionais. Caio, um dos contratados, poucos meses depois, constatou que técnicos de enfermagem efetivos do município percebem gratificação por risco à saúde, verba não recebida pelos contratados temporariamente. Caio postulou administrativamente a percepção da gratificação, tendo sido seu pleito negado, sendo ressaltada a inexistência de previsão legal específica para tal pagamento a contratados. Inconformado, ajuizou demanda em juízo competente, pugnando ao Poder Judiciário que determine ao município o pagamento da referida gratificação a todos os contratados temporariamente."
+   }
+  ],
+  "statement": "Considerando a legislação em vigor e o entendimento do Supremo Tribunal Federal, é correto afirmar que:",
+  "options": [
+   "constatando-se que o tratamento conferido a servidores efetivos e contratados temporariamente não é isonômico, deve o Poder Judiciário determinar o pagamento da gratificação;",
+   "a ausência de previsão legal específica para o recebimento da gratificação, pelos contratados temporários, não pode servir de impedimento ao seu pagamento, a fim de garantir a proteção ao trabalhador;",
+   "no caso apresentado, não é possível a aplicação da Súmula 37 do Supremo Tribunal Federal, uma vez que a referida Súmula veda, apenas, a extensão de regras afetas a reajuste de vencimentos;",
+   "a remuneração dos servidores está adstrita ao princípio da reserva legal, que exige lei específica para a sua fixação e alteração, garantindo-se, aos entes federados, autonomia para legislar sobre a matéria;",
+   "o regime administrativo remuneratório da contratação temporária não é diverso do regime jurídico dos servidores efetivos, podendo o Poder Judiciário, a depender do caso concreto, estender determinadas parcelas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-92",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Caio e Mévio, servidores vinculados ao Município de Beta, especificamente junto à Secretaria Municipal de Obras, se valeram de seus cargos para a obtenção de vantagens ilícitas, enriquecendo ilegalmente. Caio ainda é servidor efetivo, ao passo que Mévio, exonerado em março de 2015, era servidor comissionado. Juntos, organizaram um esquema voltado a direcionar licitações e favorecer pessoas jurídicas de direito privado, mediante a percepção de propinas. O Ministério Público, constatando a ilegalidade, ajuizou, em abril de 2020, ação de improbidade administrativa em desfavor de Caio e Mévio, bem como das pessoas jurídicas de direito privado envolvidas. Citado, Caio aduziu em sua peça de bloqueio, além das questões de mérito, preliminar de prescrição, afirmando que, quando da propositura da demanda, já havia decorrido o prazo prescricional de 5 anos previsto na Lei nº 8.429/1992."
+   }
+  ],
+  "statement": "Considerando a legislação em vigor e a jurisprudência do Superior Tribunal de Justiça e do Supremo Tribunal Federal, é correto afirmar que:",
+  "options": [
+   "assiste razão a Caio, devendo a ação ser fulminada pela prescrição, na forma do Art. 23, I, da Lei nº 8.429/1992, que, na época da propositura da demanda, previa o limite de 5 anos para o ajuizamento de ação de improbidade;",
+   "não assiste razão a Caio, uma vez que a Lei nº 8.429/1992 foi alterada pela Lei nº 14.230/2021, que passou a prever o prazo de 8 anos para a incidência de prescrição da pretensão, tendo sido a ação proposta após 5 anos e 1 mês;",
+   "o prazo prescricional de 5 anos somente pode ser aplicado a Mévio que, na qualidade de servidor comissionado, se amoldava ao texto original do Art. 23, I, da Lei nº 8.429/1992, devendo prosseguir a demanda com relação, apenas, a Caio;",
+   "o regime prescricional previsto na Lei de Improbidade Administrativa para os agentes públicos não se aplica às pessoas jurídicas de direito privado que se beneficiaram das ilicitudes, incidindo a regra do Art. 205 do Código Civil;",
+   "o regime prescricional aplicável, havendo concurso entre particulares e agentes públicos ocupantes de cargos de naturezas jurídicas distintas, é o relativo ao cargo efetivo, motivo pelo qual deve ser rechaçada a preliminar aduzida."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ },
+ {
+  "id": "tjpejuiz-2026-100",
+  "exam": "tjpejuiz",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Juiz Substituto",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "support": [
+   {
+    "text": "O direito de acesso à justiça, como leciona André de Carvalho Ramos, consiste “na faculdade de requerer a manifestação do Poder Judiciário sobre pretensa ameaça de lesão ou lesão a direito”. A concretização desse direito depende de uma prestação jurisdicional tempestiva, o que se materializa na duração razoável do processo."
+   }
+  ],
+  "statement": "Nesse sentido, a Corte Interamericana de Direitos Humanos definiu que os quatro parâmetros para aferir a duração razoável do processo são:",
+  "options": [
+   "a complexidade da causa, o número de instâncias recursais, a conduta das autoridades do sistema de justiça e a situação socioeconômica dos envolvidos;",
+   "a essencialidade dos direitos em questão, a complexidade da causa, a conduta das autoridades do sistema de justiça e a situação socioeconômica dos envolvidos;",
+   "a complexidade da causa, a atividade processual dos interessados, a conduta das autoridades do sistema de justiça e o impacto na situação jurídica dos envolvidos no processo;",
+   "a estrutura do sistema de justiça, a atividade processual dos interessados, a boa-fé das autoridades do sistema de justiça e o impacto na situação jurídica dos envolvidos no processo;",
+   "a essencialidade dos direitos em questão, a estrutura e a funcionalidade do sistema de justiça, a atividade processual dos interessados e o risco da demora na prestação jurisdicional."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpe-jsub-t1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo.pdf"
+ }
+]

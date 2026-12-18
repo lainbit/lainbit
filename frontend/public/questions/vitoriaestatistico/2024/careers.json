@@ -1,0 +1,117 @@
+[
+ {
+  "id": "vitoriaestatistico-2024-37",
+  "exam": "vitoriaestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Gestão Pública (Estatístico)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A seguinte amostra foi obtida: 12, 8, 10, 9, 15, 6, 7, 9, 10, 6 A diferença entre os valores da média e da mediana dessa amostra é igual a",
+  "options": [
+   "0,2",
+   "0,4",
+   "0,6",
+   "0,8",
+   "1,0"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analistavitoria2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "vitoriaestatistico-2024-42",
+  "exam": "vitoriaestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Gestão Pública (Estatístico)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa população, 10% das pessoas sofrem de uma certa doença W. Se uma amostra aleatória simples de tamanho 4 dessa população for observada, a probabilidade de que duas ou mais sofram da doença W é aproximadamente igual a",
+  "options": [
+   "0,01.",
+   "0,05.",
+   "0,15.",
+   "0,30.",
+   "0,40."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analistavitoria2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "vitoriaestatistico-2024-46",
+  "exam": "vitoriaestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Gestão Pública (Estatístico)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma amostra aleatória simples de tamanho 100 foi obtida para estimar uma proporção p populacional de indivíduos que apresentam uma característica A. Como resultado, 36 indivíduos amostrais apresentaram a característica A. Lembre-se que de, se Z tem distribuição normal padrão, então P [ Z < 1.96 ] = 0,975. Usando a estimativa de p no lugar do valor desconhecido, um intervalo de 95% de confiança para p será dado aproximadamente por",
+  "options": [
+   "(0,304; 0,416)",
+   "(0,266; 0,454)",
+   "(0,210; 0,510)",
+   "(0,202; 0,518)",
+   "(0,199; 0,601)"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analistavitoria2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "vitoriaestatistico-2024-48",
+  "exam": "vitoriaestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Gestão Pública (Estatístico)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O tamanho da amostra aleatória simples necessário para que possamos garantir, com 99% de confiança, que o valor da média amostral não se afaste do valor da média populacional por mais de 5% do valor do desvio padrão populacional será, no mínimo, aproximadamente igual a [Lembre-se de que, se Z tem distribuição normal padrão, então P [ Z < 2,58 ] = 0,995]",
+  "options": [
+   "1.534",
+   "1.952",
+   "2.086",
+   "2.622",
+   "3.620"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analistavitoria2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "vitoriaestatistico-2024-49",
+  "exam": "vitoriaestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Gestão Pública (Estatístico)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a hipótese nula de que uma proporção populacional p de sucessos é menor ou igual a 0,5 contra a hipótese alternativa de que p é maior do que 0,5, uma amostra aleatória simples de tamanho 100 será observada e o critério que rejeita a hipótese nula se a proporção de sucessos amostral for maior do que 0,64 será usado. A probabilidade de erro tipo I máxima com esse critério é aproximadamente igual a",
+  "options": [
+   "P [ Z > 3,1 ] (= 0,001)",
+   "P [ Z > 2,8 ] (= 0,0026)",
+   "P [ Z > 2,5 ] (= 0,0062)",
+   "P [ Z > 2,0 ] (= 0,0228)",
+   "P [ Z > 1,8 ] (= 0,0359)"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analistavitoria2024_gabarito_definitivo.pdf"
+ }
+]

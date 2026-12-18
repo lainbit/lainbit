@@ -1,0 +1,77 @@
+[
+ {
+  "id": "dataprevengeletrica-2023-71",
+  "exam": "dataprevengeletrica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Elétrica)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação às licitações e contratos administrativos, julgue os itens a seguir, de acordo com o disposto na Lei n.º 14.133/2021."
+   }
+  ],
+  "statement": "O diálogo competitivo consiste em modalidade de licitação prevista para a contratação de objeto que envolva inovação tecnológica, considerando-se a impossibilidade de o órgão ou entidade ter sua necessidade satisfeita sem a adaptação de soluções disponíveis no mercado; a impossibilidade de as especificações técnicas definidas com precisão pela administração; ou, ainda, outras hipóteses julgadas necessárias pelo agente público, desde que devidamente fundamentadas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_009_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_009_01.PDF"
+ },
+ {
+  "id": "dataprevengeletrica-2023-72",
+  "exam": "dataprevengeletrica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Elétrica)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação às licitações e contratos administrativos, julgue os itens a seguir, de acordo com o disposto na Lei n.º 14.133/2021."
+   }
+  ],
+  "statement": "Nas licitações de obras e serviços de engenharia e arquitetura, será preferencialmente adotada, sempre que adequada ao objeto da licitação, a modelagem da informação da construção (building information modelling — BIM) ou tecnologias e processos integrados similares ou mais avançados que venham a substituí-la.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_009_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_009_01.PDF"
+ },
+ {
+  "id": "dataprevengeletrica-2023-73",
+  "exam": "dataprevengeletrica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Elétrica)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação às licitações e contratos administrativos, julgue os itens a seguir, de acordo com o disposto na Lei n.º 14.133/2021."
+   }
+  ],
+  "statement": "Aplica-se a modalidade pregão à contratação de serviço comum de engenharia, que é considerado todo serviço de engenharia que tenha por objeto ações, objetivamente padronizáveis em termos de desempenho de qualidade, de manutenção, de adequação e de adaptação de bens móveis e imóveis, com preservação das características originais dos bens.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_009_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_009_01.PDF"
+ }
+]

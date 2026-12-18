@@ -1,0 +1,462 @@
+[
+ {
+  "id": "aletotecnico-2024-17",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Ana trabalha em sistema de home-office, mas precisa comparecer ao escritório de sua empresa em intervalos regulares. Se Ana comparece ao escritório em determinado dia, ela precisa comparecer de novo três dias úteis depois, isto é, descontando-se os sábados e os domingos. Assim, se ela compareceu em uma quinta-feira, deverá voltar ao escritório na terça-feira da semana seguinte. Hoje é sexta-feira e Ana está no escritório; assim, a penúltima vez em que ela esteve lá, foi uma",
+  "options": [
+   "segunda-feira.",
+   "terça-feira.",
+   "quarta-feira.",
+   "quinta-feira.",
+   "sexta-feira."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-25",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os ataques de negação de serviço distribuídos, conhecidos como DDoS, representam uma ameaça significativa para a segurança da internet. Com base nesse contexto, assinale a afirmativa incorreta.",
+  "options": [
+   "Em um ataque DDoS, os atacantes usam uma rede de computadores comprometidos, conhecidos como botnets.",
+   "Os ataques DDoS geralmente visam comprometer os dados, tornando-os inacessíveis, mesmo para usuários autorizados.",
+   "Os ataques DDoS podem causar interrupções significativas nos serviços online.",
+   "Embora não seja usual, ataques DDoS já foram feitos a partir de dispositivos IoT comprometidos, como câmeras de segurança.",
+   "Os ataques de DDoS podem ter como alvo vários recursos de rede, incluindo servidores web, jogos online e infraestrutura de nuvem."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-26",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto da computação em nuvem e seus serviços, assinale a opção que corresponde ao conceito de elasticidade.",
+  "options": [
+   "A capacidade de expandir ou reduzir dinamicamente seus recursos de acordo com a demanda.",
+   "A flexibilidade de implementação de serviços.",
+   "A capacidade de uma nuvem de suportar múltiplos usuários, simultaneamente.",
+   "A velocidade da conexão entre a nuvem e os dispositivos do usuário.",
+   "A confiabilidade dos serviços oferecidos pelo provedor de computação em nuvem."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-31",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O processo administrativo é a abordagem sistemática para gerenciar organizações e atingir objetivos específicos, abrangendo quatro etapas principais: planejamento, organização, influência (ou direção) e controle. Assinale a opção que indica, corretamente, a base de atuação da função de influência.",
+  "options": [
+   "Ideias.",
+   "Objetivos.",
+   "Pessoas.",
+   "Coisas.",
+   "Resultados."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-32",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Para garantir o sucesso do planejamento, é essencial identificar os fatores críticos que influenciam diretamente o alcance dos objetivos estabelecidos. Esses elementos determinantes são fundamentais para o progresso da organização, pois estão diretamente ligados ao seu êxito. Assinale a opção que apresenta, corretamente, o fator crítico que visa a descobrir o que distingue as organizações bem-sucedidas das organizações malsucedidas e analisar as diferenças entre elas.",
+  "options": [
+   "Benchmarking.",
+   "Brainstorming.",
+   "Matriz Swot.",
+   "Gráfico de Ishikawa.",
+   "Balanced Scorecard."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-33",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A estrutura organizacional é a maneira pela qual as atividades da organização são divididas, organizadas e coordenadas. Constitui a arquitetura ou o formato organizacional que assegura a divisão e a coordenação das atividades dos membros da organização. Dá-se o nome de unidade para cada subdivisão dentro de uma organização. Assinale a opção que apresenta um exemplo de unidade.",
+  "options": [
+   "Cliente interno.",
+   "Fornecedor.",
+   "Stakeholder.",
+   "Cliente externo.",
+   "Equipe."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-34",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A comunicação é essencial em todas as interações humanas, abrangendo desde o âmbito pessoal até o profissional. Aspectos fundamentais da comunicação incluem clareza para garantir compreensão mútua, empatia para considerar perspectivas alheias, assertividade na expressão de ideias e necessidades, e escuta ativa para absorver mensagens e demonstrar interesse genuíno. Esses elementos promovem trocas claras e construtivas, facilitando a colaboração, a resolução de problemas e a construção de relacionamentos sólidos. Assinale a opção que apresenta, corretamente, a definição de comunicação segundo a metáfora do conduíte.",
+  "options": [
+   "Uma performance teatral.",
+   "Um fluxo linear de mão única.",
+   "Uma interação social.",
+   "Uma interpretação de formas literárias.",
+   "Uma construção de contratos relacionais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-35",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A motivação é um conceito essencial no estudo do comportamento humano, envolvendo processos psicológicos e biológicos que impulsionam as pessoas em direção a metas específicas. Influenciada por diversos fatores, como necessidades biológicas, desejos pessoais e experiências passadas, a compreensão da motivação é crucial em contextos educacionais, profissionais, de saúde e de desenvolvimento pessoal, permitindo a identificação e a aplicação de estratégias eficazes para alcançar objetivos individuais e organizacionais. Com relação à motivação, analise as afirmativas a seguir. I. A teoria motivacional de Maslow baseia-se na hierarquia de necessidades. II. A teoria ERC condensa as necessidades de existir, relacionar-se e crescer. III. Os dois fatores de Herzberg postulam que as necessidades humanas são aprendidas e podem ser influenciadas pelo ambiente e experiências individuais. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-36",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A teoria dos traços, uma concepção antiga de liderança, visava identificar características distintivas de personalidade em indivíduos notáveis, como Napoleão, Lincoln e Getúlio Vargas, que se destacaram como líderes. No entanto, essa abordagem foi desacreditada devido a problemas na teorização, na mensuração e no reconhecimento da adequação do comportamento em diferentes situações. Atualmente, entende-se que certos traços de personalidade, combinados com outros aspectos da liderança, influenciam a percepção e a aprovação do comportamento dos líderes em muitas organizações. Assinale a opção que indica, corretamente, um traço de liderança contemporâneo.",
+  "options": [
+   "Herói.",
+   "Isolado.",
+   "Solitário.",
+   "Autoritário.",
+   "Coreógrafo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-37",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O propósito do controle é garantir que os resultados do planejamento, organização e direção estejam alinhados o mais próximo possível dos objetivos definidos anteriormente. O cerne do controle reside na avaliação de se a atividade supervisionada está atingindo ou não os resultados desejados. Portanto, o controle é primordialmente um processo que direciona a atividade em direção a um objetivo predefinido. Assinale a opção que apresenta um controle estratégico.",
+  "options": [
+   "Balanço e relatórios financeiros.",
+   "Programação just-in-time.",
+   "Contabilidade de custos.",
+   "Controle orçamentário.",
+   "Controle de estoques."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-38",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Os princípios da Administração Pública são delineados no Art. 37 da Constituição Federal de 1988. Assinale a opção que apresenta, corretamente, o princípio que estabelece que a Administração Pública está limitada a agir somente dentro dos parâmetros estabelecidos pela lei.",
+  "options": [
+   "Impessoalidade.",
+   "Publicidade.",
+   "Moralidade.",
+   "Legalidade.",
+   "Eficiência."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-39",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Constituição Federal de 1988, a Administração Pública pode ser organizada de forma direta e indireta. A Administração Pública direta compreende os órgãos e entidades que integram a estrutura do Estado, como ministérios, secretarias e autarquias, que atuam de forma centralizada, sob a supervisão direta do governo. Já a Administração Pública indireta é constituída por entidades com personalidade jurídica própria, como empresas estatais, fundações públicas e empresas de economia mista, que operam de forma descentralizada, embora ainda estejam sujeitas ao controle do Estado. Assinale a opção que apresenta, corretamente, a entidade da administração indireta que se caracteriza pelo serviço autônomo, criado por lei, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.",
+  "options": [
+   "Autarquia.",
+   "Empresa pública.",
+   "Fundação pública.",
+   "Sociedade de economia mista.",
+   "Organização da Sociedade Civil."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-40",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A estrutura organizacional é o alicerce que orienta a condução das atividades em direção aos objetivos da organização. Composta por distintos níveis hierárquicos, sua configuração pode variar consideravelmente de acordo com fatores como dimensão, segmento e estratégia da organização. Assinale a opção que apresenta uma vantagem da descentralização.",
+  "options": [
+   "Sinergia.",
+   "Controle.",
+   "Agilidade.",
+   "Codependência.",
+   "Economia de escala."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-41",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A gestão da qualidade é uma abordagem organizacional que visa garantir a conformidade e a excelência dos produtos ou serviços, superando as expectativas dos clientes. Isso envolve a implementação de práticas e sistemas que assegurem a consistência, confiabilidade e melhoria contínua, incluindo padrões de qualidade, controle de processos e envolvimento de toda a organização. Apoiada por normas como a ISO 9000, busca aprimorar a eficiência operacional, a satisfação do cliente e a competitividade. Assinale a opção que apresenta, corretamente, a ferramenta que monitora as melhorias implementadas em um sistema de qualidade, utilizando dados numéricos.",
+  "options": [
+   "Brainstorming.",
+   "Diagrama de afinidade.",
+   "Diagrama de causa e efeito – Ishikawa.",
+   "Benchmarking.",
+   "Diagrama de Pareto."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-42",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um modelo de gestão de resultados compreende três elementos essenciais: direcionadores de resultado, direcionadores de esforço para implementação das ações e mecanismos de controle. Nesse contexto, a avaliação de desempenho é uma ferramenta necessária, mas não suficiente para a promoção de uma gestão de resultados. Assinale a opção que apresenta a dimensão de desempenho que possui estreita relação com produtividade.",
+  "options": [
+   "Eficácia.",
+   "Eficiência.",
+   "Efetividade.",
+   "Economicidade.",
+   "Custo-benefício."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-43",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Administração Pública possui princípios que norteiam sua atividade, e, com base neles, impõe aos servidores públicos um padrão de comportamento ético e responsável para o exercício de funções públicas. Com relação ao papel do servidor público, analise as afirmativas a seguir. I. A conduta do servidor público deve ser pautada pela legalidade, pela moralidade, pela celeridade, responsabilidade e eficácia de seus atos, pela cortesia e urbanidade, pelo trabalho em harmonia com os demais servidores e com a estrutura organizacional do Estado. II. São princípios da conduta profissional dos servidores públicos a honestidade, o decoro, a eficiência e o exercício dos valores éticos e morais, que conferem dignidade ao cargo. III. A investidura no cargo público impõe ao servidor conduta pessoal iníqua e postura ética mas o libera de qualquer responsabilidade funcional. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-44",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O exercício da cidadania, essencialmente ligado ao conceito de Estado-nação, implica não apenas em direitos, mas também em deveres e responsabilidades para com a coletividade em uma sociedade democrática contemporânea. O conceito de cidadania na atualidade vai muito além disso, principalmente devido às novas configurações sociais que surgiram nas últimas décadas. Assinale a opção que indica o conceito de cidadania que mostra uma preocupação com a reconciliação do universalismo de direitos, com o desafio da diversidade étnica e as demais aspirações de identidade.",
+  "options": [
+   "Civil.",
+   "Social.",
+   "Política.",
+   "Multicultural.",
+   "Cosmopolita."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-51",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Administração Direta é composta por órgãos e entidades que fazem parte da estrutura do Estado e operam diretamente sob a autoridade do poder público. Em contrapartida, a Administração Indireta inclui entidades com personalidade jurídica própria, mas vinculadas ao Estado. Enquanto a Administração Direta executa diretamente políticas públicas, a Indireta opera de forma mais especializada, muitas vezes em atividades empresariais. Assinale a opção que indica a entidade dotada de personalidade jurídica de direito privado, com patrimônio próprio e capital exclusivo da União, criado por lei para a exploração de atividade econômica.",
+  "options": [
+   "Autarquia.",
+   "Empresa pública.",
+   "Fundação pública.",
+   "Organização social.",
+   "Sociedade de economia mista."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-52",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição, são direitos sociais. Assinale a opção que indica, corretamente, o direito devido ao brasileiro em situação de vulnerabilidade social.",
+  "options": [
+   "Benefício de prestação continuada.",
+   "Fundo de garantia do tempo de serviço.",
+   "Seguro-desemprego.",
+   "Renda básica familiar.",
+   "Repouso semanal remunerado."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletotecnico-2024-55",
+  "exam": "aletotecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, conhecida como Nova Lei de Licitações e Contratos Administrativos, o processo licitatório visa prevenir contratações com sobrepreço, preços manifestamente inexequíveis e superfaturamento na execução dos contratos. Com relação aos casos de superfaturamento em que há dano provocado ao patrimônio da Administração, analise as afirmativas a seguir. I. Medição de quantidades superiores às efetivamente executadas ou fornecidas. II. Alterações no orçamento de obras e de serviços de engenharia que causem desequilíbrio econômico-financeiro do contrato em favor do contratante. III. Deficiência na execução de obras e de serviços de engenharia que resultem em diminuição da sua qualidade, vida útil ou insegurança. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-assistencia-administrativacnm201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "codemigestrategico-2015-51",
+  "exam": "codemigestrategico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Participações",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ao calcular três índices de liquidez de curto prazo muito utilizados por profissionais do mercado, um analista estratégico encontrou resultados diferentes para a sua empresa em análise. O índice de menor resultado era nove vezes menor que o índice de maior resultado, que por sua vez era o dobro do índice com resultado intermediário. Sabe-se que a empresa possuía caixa e estoques positivos diferentes de zero no relatório contábil apresentado. Dessa maneira, é correto afirmar que o analista utilizou em seus cálculos, respectivamente, para os índices de resultado menor, intermediário e maior, os indicadores de liquidez:",
+  "options": [
+   "corrente, seca, imediata;",
+   "corrente, imediata, seca;",
+   "imediata, seca, corrente;",
+   "imediata, corrente, seca;",
+   "seca, corrente, imediata."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Participacoes_(ANAESTPART)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategico-2015-52",
+  "exam": "codemigestrategico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Participações",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O relatório contábil Demonstração do Fluxo de Caixa – DFC agrupa os tipos de fluxos de caixa lançados em: 1. operacional, 2. de investimento, e 3. de financiamento. Quando uma empresa projeta uma DFC e identifica que, em determinado ano, seu fluxo de caixa de investimento desejado não conseguirá ser financiado integralmente pelos seus fluxos de caixa operacional e de financiamento, ela poderá buscar aumentar o fluxo de caixa operacional a partir da redução de:",
+  "options": [
+   "amortizações financeiras;",
+   "juros de capital de giro;",
+   "recompra de ações no mercado;",
+   "vendas de ativos;",
+   "vendas de mercadorias a prazo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Participacoes_(ANAESTPART)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategico-2015-64",
+  "exam": "codemigestrategico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Participações",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Uma estratégia para uma empresa de capital fechado obter recursos sem recorrer a endividamento é a abertura de capital (IPO na sigla em inglês). O IPO depende do ciclo de vida da empresa como também do apetite do mercado. No ano de 2014, com o mercado retraído, houve somente um processo de IPO na BM&FBovespa. Se, por um lado, ao abrir o capital a empresa pode levantar recursos do mercado sem se endividar, por outro lado o IPO traz alguns pontos contrários. Entre esses pontos contrários do IPO em relação a outras modalidades de financiamento, é possível listar:",
+  "options": [
+   "aumento no caixa no caso de uma emissão primária; criação de uma moeda de troca na aquisição ou incorporação de outra empresa; e aumento da visibilidade, possibilitando eventuais fusões, aquisições ou incorporações;",
+   "aumento no caixa no caso de uma emissão primária; maiores custos para levantar recursos no mercado; dificuldade de voltar atrás e fechar o capital novamente, que pode ser muito custoso;",
+   "menos flexibilidade no processo decisório e pressão por desempenho; criação de uma moeda de troca na aquisição ou incorporação de outra empresa; e possibilidade de retenção de executivos através da concessão de opções de ações;",
+   "aumento nas despesas recorrentes e custos de compliance; necessidade de estabelecimento de uma estrutura de Relações com Investidores; e menos flexibilidade no processo decisório e pressão por desempenho;",
+   "necessidade de atendimento a normas específicas relacionadas à divulgação de informações; aumento no caixa no caso de uma emissão primária; e criação de uma moeda de troca na aquisição ou incorporação de outra empresa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Participacoes_(ANAESTPART)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategico-2015-70",
+  "exam": "codemigestrategico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Participações",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "No mercado acionário, quando um investidor realiza uma ordem a mercado, isso significa que ele especificou:",
+  "options": [
+   "somente o tipo e a quantidade de ações que quer comprar ou vender, sem o estabelecimento de preço, devendo ser executada assim que possível, na melhor condição de preço;",
+   "o tipo, a quantidade de ações e o preço limite para a execução, sendo realizada apenas caso o valor da ação fique igual ou melhor que o estabelecido;",
+   "uma ação a ser comprada e uma a ser vendida, estabelecendo os seus preços, devendo ser executada apenas se todas as condições forem satisfeitas;",
+   "um remanejamento de sua carteira de ações para títulos de menor risco, desde que a taxa Selic tenha previsão de alta;",
+   "uma liquidação de ações em função de uma volatilidade alta da bolsa, garantindo o preço médio dos últimos sete dias corridos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Participacoes_(ANAESTPART)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ }
+]

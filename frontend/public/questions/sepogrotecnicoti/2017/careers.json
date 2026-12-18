@@ -1,0 +1,25 @@
+[
+ {
+  "id": "sepogrotecnicoti-2017-36",
+  "exam": "sepogrotecnicoti",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em um computador pessoal, a expressão DDR4 está associada à",
+  "options": [
+   "interface de entrada.",
+   "interface de saída.",
+   "memória RAM.",
+   "memória ROM.",
+   "UCP (CPU)."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2018/http://netstorage.fgv.br/sepogro/201702_Tecnico_em_Tecnologia_da_Informacao_e_Comunicacao_(NM002)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2019/http://netstorage.fgv.br/sepogro/sepogro_gabarito_definitivo.PDF"
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "id": "senadoanalistacontabil-2022-41",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/X0, uma sociedade empresária readquiriu as suas próprias ações por R$5.000, contabilizando-as como “Ações em Tesouraria”."
+   },
+   {
+    "text": "No ano de X1, a sociedade empresária vendeu estas ações a terceiros por R$7.000 à vista."
+   }
+  ],
+  "statement": "Assinale a opção que indica os lançamentos contábeis referentes à venda das ações em X1.",
+  "options": [
+   "D - Disponibilidades R$7.000 C - Ações em tesouraria R$7.000",
+   "D - Disponibilidades R$7.000 C - Ações em tesouraria R$5.000 C - Reserva de lucros R$2.000",
+   "D - Disponibilidades R$7.000 C - Ações em tesouraria R$5.000 C - Reserva de capital R$2.000",
+   "D - Disponibilidades R$7.000 D - Ações em tesouraria R$5.000 C - Reserva de capital R$7.000 C - Reserva de lucros R$5.000",
+   "D - Disponibilidades R$7.000 D - Ações em tesouraria R$5.000 C - Reserva de lucros R$7.000 C - Reserva de capital R$5.000"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-42",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma instituição de ensino adquiriu dois terrenos, para serem utilizados para aluguel a terceiros, por R$80.000 e por R$100.000 respectivamente. Os terrenos são mensurados a valor justo, com efeito nas Demonstrações Contábeis."
+   },
+   {
+    "text": "No ano seguinte, avaliou-se que cada terreno tinha valor justo de R$90.000."
+   }
+  ],
+  "statement": "O ganho e a perda proveniente da alteração no valor justo dos terrenos devem ser apresentados, respectivamente, na(s) seguinte(s) demonstração(ões) contábil(eis):",
+  "options": [
+   "Demonstração do Resultado do Exercício e Demonstração do Resultado do Exercício.",
+   "Demonstrações das Mutações do Patrimônio Líquido e Demonstrações das Mutações do Patrimônio Líquido.",
+   "Demonstração dos Resultados Abrangentes e Demonstração dos Resultados Abrangentes.",
+   "Demonstração do Resultado do Exercício e Demonstração dos Resultados Abrangentes.",
+   "Demonstrações das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-43",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Companhia A tem participação de 12% na Companhia B, com influência significativa. A participação societária está contabilizada no Balanço Patrimonial por R$30.000."
+   },
+   {
+    "text": "Em 01/12/X0, a administração da Cia. A decidiu vender a participação na Cia. B. O nível hierárquico de gestão está comprometido com o plano de venda e com a localização de um comprador. Ainda, é esperado que a venda seja concluída em seis meses, pelo valor de R$32.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização da participação na Cia. B no Balanço Patrimonial da Cia. A em 31/12/X0 e o montante contabilizado.",
+  "options": [
+   "Investimentos / R$30.000.",
+   "Ativo não Circulante mantido para venda / R$30.000.",
+   "Investimentos / R$32.000.",
+   "Ativo Realizável a Longo Prazo / R$32.000.",
+   "Ativo não Circulante mantido para venda / R$32.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-44",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na mensuração do valor justo de um imóvel, segundo o Pronunciamento Técnico CPC 46- Mensuração do Valor Justo, uma entidade deve levar em consideração, principalmente,",
+  "options": [
+   "a localização do ativo.",
+   "os custos de transação.",
+   "as alíquotas dos impostos indiretos.",
+   "o preço de imóvel semelhante em outra cidade.",
+   "a cotação da moeda em que a empresa gera recursos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-46",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária comercializa computadores. Cada computador é vendido por R$4.000 e não possui garantia em caso de problemas técnicos."
+   },
+   {
+    "text": "A sociedade empresária oferece aos compradores a possibilidade de comprar o direito de garantia de dois anos por R$600, sendo que o valor não é restituível."
+   },
+   {
+    "text": "É estimado que 20% dos computadores deverão apresentar problemas e irão requerer serviços, sendo que o conserto terá custo de R$200 à sociedade empresária. Além disso, se ela não conseguir realizar o conserto de forma adequada, terá de pagar ao cliente uma indenização. É estimado que a indenização deverá ser paga a 10% dos computadores vendidos."
+   }
+  ],
+  "statement": "Em 02/01/X0, foram vendidos 10 computadores, sendo que quatro deles foram adquiridos junto com o direito de garantia. Assinale a opção que indica a receita bruta de vendas da sociedade empresária no mês de janeiro de X0.",
+  "options": [
+   "R$36.100.",
+   "R$38.400.",
+   "R$40.000.",
+   "R$40.100.",
+   "R$42.400."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-47",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária presta serviços de manutenção de forma contínua a seus clientes. No ano de X0, ela vendeu 1.200 pacotes de manutenção, por R$100 cada, à vista. A sociedade empresária estima que 10% destes clientes não deverão utilizar os seus serviços."
+   },
+   {
+    "text": "A prestação dos serviços para os clientes é terceirizada, sendo que o custo corresponde a 60% do valor da receita."
+   },
+   {
+    "text": "No final do ano, a sociedade empresária constatou que a previsão em relação à utilização dos serviços de manutenção estava correta."
+   }
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 47 - Receita de Contrato com o Cliente, assinale a opção que indica a receita líquida mensal referente aos serviços prestados de manutenção.",
+  "options": [
+   "R$4.800.",
+   "R$5.400.",
+   "R$7.200.",
+   "R$9.000.",
+   "R$10.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-48",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação ao reconhecimento e à mensuração do goodwill, assinale a afirmativa correta.",
+  "options": [
+   "No balanço patrimonial consolidado, é contabilizado como investimentos.",
+   "No balanço patrimonial individual da empresa controladora, é contabilizado como ativo intangível.",
+   "Nas demonstrações contábeis consolidadas, deve ser feito o teste por recuperabilidade de maneira isolada.",
+   "Nas demonstrações contábeis individuais da empresa controladora, deve ser feito o teste por recuperabilidade de maneira isolada.",
+   "Nas demonstrações contábeis individuais das empresas controladora e consolidadas, deve haver amortização pelo período esperado de retorno."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-50",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/X0, uma sociedade empresária apresentava os seguintes saldos em suas demonstrações contábeis:"
+   },
+   {
+    "text": "Juros incorridos de financiamentos: R$12.000;"
+   },
+   {
+    "text": "Juros recebidos por atraso de pagamento de seus clientes: R$16.000;"
+   },
+   {
+    "text": "Descontos concedidos incondicionalmente sobre o preço de venda: R$5.000;"
+   },
+   {
+    "text": "Descontos concedidos a clientes por pagamentos antecipados de duplicatas: R$8.000;"
+   },
+   {
+    "text": "Descontos obtidos por pagamento antecipado de duplicatas: R$7.000;"
+   },
+   {
+    "text": "Despesas financeiras nominais de valores prefixados: R$14.000;"
+   },
+   {
+    "text": "Prêmio de resgate de títulos e debêntures emitidos: R$24.000;"
+   }
+  ],
+  "statement": "Receitas de títulos vinculados ao mercado aberto: R$15.000. Assinale a opção que indica o resultado financeiro contabilizado na Demonstração do Resultado do Exercício da sociedade empresária em 31/12/X0.",
+  "options": [
+   "R$11.000.",
+   "R$21.000.",
+   "R$27.000.",
+   "R$28.000.",
+   "R$29.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-51",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária apresentou os seguintes saldos em seu balanço patrimonial em 31/12/X0: Disponibilidades: R$80.000; Capital Social: R$80.000."
+   },
+   {
+    "text": "Durante o ano de X1, a sociedade empresária construiu uma máquina para utilizar em seus negócios. A máquina começou a ser utilizada em 01/01/X2."
+   },
+   {
+    "text": "Para financiar os gastos relacionados à construção, a sociedade empresária recorreu a um empréstimo de R$50.000 em 01/01/X1. Os juros anuais são de R$6.000 ao ano, e o empréstimo deverá ser pago em quatro anos."
+   },
+   {
+    "text": "Na construção da máquina, foram incorridos os seguintes gastos: salários dos empregados: R$50.000, honorários de mão de obra terceirizada especializada: R$20.000; materiais: R$30.000."
+   }
+  ],
+  "statement": "Ainda, fora alugado um galpão que foi utilizado exclusivamente para a construção da máquina. O aluguel anual foi de R$24.000. Assinale a opção que indica o Valor Adicionado a Distribuir da sociedade empresária em 31/12/X1.",
+  "options": [
+   "R$30.000.",
+   "R$50.000.",
+   "R$60.000.",
+   "R$80.000.",
+   "R$100.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-54",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No ano de X0, os sócios de uma sociedade empresária aumentaram o seu capital social, integralizando R$100.000, sendo R$40.000 em estoques e R$60.000 em terreno destinado à valorização."
+   },
+   {
+    "text": "No ano de X1, metade do estoque foi vendida por R$50.000 à vista, enquanto o terreno foi vendido por R$80.000 à vista."
+   }
+  ],
+  "statement": "Assinale a opção que indica, respectivamente, o fluxo de caixa gerado pelas atividades operacional, de investimento e de financiamento, contabilizados na Demonstração dos Fluxos de Caixa da sociedade empresária, em 31/12/X1.",
+  "options": [
+   "R$50.000 / R$80.000 / zero.",
+   "R$50.000 / zero / R$80.000.",
+   "Zero / R$80.000 / R$50.000.",
+   "Zero / zero / R$100.000.",
+   "Zero / zero / R$130.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-57",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma fábrica faz uma estimativa de seus custos indiretos de produção e trabalha com uma taxa de aplicação, ajustando-a ao final do mês. A aplicação é baseada nas unidades produzidas."
+   },
+   {
+    "text": "Em janeiro de X0, a fábrica estimou que incorreria em R$500.000 de custos indiretos de produção e que o volume produzido seria de 200.000 unidades. No entanto, os custos indiretos de produção foram de R$516.600 e foram produzidas 180.000 unidades."
+   }
+  ],
+  "statement": "Assinale a opção que indica a variação total de custos indiretos de produção no mês.",
+  "options": [
+   "R$16.600.",
+   "R$50.000.",
+   "R$57.400.",
+   "R$66.600.",
+   "R$74.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ },
+ {
+  "id": "senadoanalistacontabil-2022-58",
+  "exam": "senadoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Legislativo - Contabilidade",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação aos métodos de custeio, assinale uma desvantagem do Custeio Variável.",
+  "options": [
+   "O lucro líquido é afetado por conta de aumentos ou diminuições nos inventários.",
+   "Os estoques são subavaliados por conta da exclusão dos custos fixos para sua mensuração.",
+   "Os custos dos produtos são mensurados de modo subjetivo por conta da taxa de rateio utilizada para apropriação de determinados custos.",
+   "As projeções orçamentárias são de difícil realização por conta de minimizar os dispêndios necessários para a fabricação de produtos.",
+   "A alocação dos gastos indiretos é feita de modo racional por conta da distribuição proporcional dos custos de acordo com as atividades mais participativas do processo produtivo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/e1cns04_-_analista_legislativo_-_contabilidadee1cns04_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/senado2022_gabarito_definitivo_edital01.pdf"
+ }
+]

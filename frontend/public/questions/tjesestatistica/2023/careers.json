@@ -1,0 +1,152 @@
+[
+ {
+  "id": "tjesestatistica-2023-71",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para o estudo em questão, recomenda-se a técnica de amostragem aleatória simples, uma vez que não existem grupos específicos na população a ser analisada e o custo é irrelevante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ },
+ {
+  "id": "tjesestatistica-2023-72",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Seria necessário analisar menos de 500 processos para se ter um erro amostral em relação à média de 5%, com 95% de confiança e coeficiente de variação CV = 0,7.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ },
+ {
+  "id": "tjesestatistica-2023-74",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Caso se deseje saber a proporção de processos que levam mais de 365 dias para serem concluídos, então, uma amostra com menos de 500 processos seria suficiente, com 95% de confiança e 5% de erro amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ },
+ {
+  "id": "tjesestatistica-2023-75",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Uma vez coletada a amostra de processos, então, o tempo médio que os processos levam para serem concluídos pode ser calculado pela média do tempo dos processos, ponderado pelo peso amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ },
+ {
+  "id": "tjesestatistica-2023-76",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Nessa situação, o peso amostral é diferente para cada unidade amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ },
+ {
+  "id": "tjesestatistica-2023-77",
+  "exam": "tjesestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se fazer um estudo para verificar o tempo médio que determinados processos levam para serem finalizados. Apesar de os dados estarem em um sistema, para saber a data de início e fim do processo (caso esteja finalizado), é necessário acessar uma parte específica do sistema, para cada processo. Dessa forma, o trabalho pode ser otimizado a partir da consulta a uma amostra de processos. Com relação à situação hipotética apresentada, sabendo que existem 50 mil processos no sistema, e que P(z > 1,96) = 0,025, P(z > 1,645) = 0,05 e P(z > 1,28) = 0,1, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Considere-se que a proporção de processos que levam mais de 365 dias para serem concluídos, estimada a partir da amostra, seja igual a 0,3. Caso se deseje testar que a verdadeira proporção na população seja 0,5, considerando uma amostra de tamanho 400, então, o valor da estatística do teste Z será maior, em módulo, do que 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/803_TJ_ES_014_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_ES_23/arquivos/GAB_DEFINITIVO_803_TJ_ES_014_01.PDF"
+ }
+]

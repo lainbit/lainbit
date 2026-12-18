@@ -1,0 +1,102 @@
+[
+ {
+  "id": "prfformacaoum-2025-1",
+  "exam": "prfformacaoum",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Policial Rodoviário Federal",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos aspectos legais dos procedimentos policiais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Nos crimes de abuso de autoridade, o sujeito passivo imediato é o Estado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/085_PRFCF_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/Gab_Definitivo_085_PRFCF_001_01.pdf"
+ },
+ {
+  "id": "prfformacaoum-2025-4",
+  "exam": "prfformacaoum",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Policial Rodoviário Federal",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos aspectos legais dos procedimentos policiais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A não responsabilização do Presidente da República por atos estranhos ao mandato faz com que ele não possa ser preso em flagrante delito.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/085_PRFCF_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/Gab_Definitivo_085_PRFCF_001_01.pdf"
+ },
+ {
+  "id": "prfformacaoum-2025-5",
+  "exam": "prfformacaoum",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Policial Rodoviário Federal",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito dos direitos humanos."
+   }
+  ],
+  "statement": "O capacitismo é uma forma de capacitar a sociedade para combater a discriminação e o preconceito contra pessoas com deficiência.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/085_PRFCF_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/Gab_Definitivo_085_PRFCF_001_01.pdf"
+ },
+ {
+  "id": "prfformacaoum-2025-10",
+  "exam": "prfformacaoum",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Policial Rodoviário Federal",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito dos direitos humanos."
+   }
+  ],
+  "statement": "O letramento racial tem como um dos seus principais objetivos desmistificar as narrativas que perpetuam estereótipos e preconceitos raciais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/085_PRFCF_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/Gab_Definitivo_085_PRFCF_001_01.pdf"
+ }
+]

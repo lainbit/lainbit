@@ -1,0 +1,48 @@
+[
+ {
+  "id": "cmspeconomia-2024-63",
+  "exam": "cmspeconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Consultor Técnico Legislativo (Economia)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que um pesquisador estime o coeficiente de correlação entre renda e educação e obtenha o valor de 0,8. Se ele estimar um modelo de regressão linear simples entre essas variáveis, o coeficiente de determinação do modelo estimado será igual a",
+  "options": [
+   "0,8.",
+   "0,64.",
+   "0,4.",
+   "0,16.",
+   "0,32."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns207-consultor-tecnico-legislativo-economiacns207-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf"
+ },
+ {
+  "id": "cmspeconomia-2024-64",
+  "exam": "cmspeconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Consultor Técnico Legislativo (Economia)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O método de variáveis instrumentais visa a corrigir os seguintes problemas inerentes ao modelo econométrico que se deseja estimar, à exceção de um. Assinale-o.",
+  "options": [
+   "Viés de omissão de variáveis relevantes.",
+   "Erro de medida.",
+   "Viés de simultaneidade em sistemas de equações simultâneas.",
+   "Causalidade reversa.",
+   "Correlação espúria."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns207-consultor-tecnico-legislativo-economiacns207-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf"
+ }
+]

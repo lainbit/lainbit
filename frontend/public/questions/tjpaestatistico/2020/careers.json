@@ -1,0 +1,438 @@
+[
+ {
+  "id": "tjpaestatistico-2020-25",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um servidor deve digitalizar 72.000 documentos de uma página cada. Os documentos a serem digitalizados devem ser distribuídos em 3 máquinas digitalizadoras com velocidades de digitalização diferentes. Para digitalizar a mesma quantidade de documentos, uma das máquinas menos rápidas gasta o triplo do tempo da mais rápida, enquanto a outra gasta seis vezes o tempo da máquina mais rápida."
+   }
+  ],
+  "statement": "Nessa situação, para que as três máquinas, funcionando simultaneamente, demorem o mesmo tempo para digitalizar os 72.000 documentos, devem ser colocados na máquina mais rápida",
+  "options": [
+   "8.000 documentos.",
+   "16.000 documentos.",
+   "24.000 documentos.",
+   "32.000 documentos.",
+   "48.000 documentos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPACG3_PAG_5.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-27",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa tem 70 atendentes, divididos em 3 equipes de atendimento ao público que trabalham em 3 turnos: de 7 h às 13 h, de 11 h às 17 h e de 14 h às 20 h, de modo que, nos horários de maior movimento, existam duas equipes em atendimento."
+   }
+  ],
+  "statement": "Se a quantidade de atendentes trabalhando às 12 h for igual a 42 e se a quantidade de atendentes trabalhando às 15 h for igual a 40, então a quantidade de atendentes que começam a trabalhar às 7 h será igual a",
+  "options": [
+   "12.",
+   "24.",
+   "28.",
+   "30.",
+   "42."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPACG3_PAG_5.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-28",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No dia 1.º de janeiro de 2019, uma nova secretaria foi criada em certo tribunal, a fim de receber todos os processos a serem protocolados nessa instituição. Durante o mês de janeiro de 2019, 10 processos foram protocolados nessa secretaria; a partir de então, a quantidade mensal de processos protocolados na secretaria durante esse ano formou uma progressão geométrica de razão igual a 2."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a quantidade de processos protocolados nessa secretaria durante os meses de junho e julho de 2019 foi igual a",
+  "options": [
+   "320.",
+   "480.",
+   "640.",
+   "960.",
+   "1.270."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPACG3_PAG_5.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-42",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma amostra aleatória dos registros de furto no município de Abaetetuba, no ano de 2017, apresenta os valores 245, 247, 238, 282 e 261. Uma estimativa não tendenciosa e eficiente para a média de furtos ocorridos em Abaetetuba no ano de 2017, considerando os dados apresentados na amostra, é",
+  "options": [
+   "238,0.",
+   "254,6.",
+   "260,0.",
+   "282,7.",
+   "308,5."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-43",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos intervalos de confiança, julgue os próximos itens."
+   },
+   {
+    "text": "I Um intervalo de confiança tem mais valor do que uma estimativa pontual única, pois uma estimativa pontual não fornece nenhuma informação sobre o grau de precisão da estimativa."
+   },
+   {
+    "text": "II Um intervalo de confiança poderá ser reduzido se o nível de confiança for menor e o valor da variância populacional for maior."
+   },
+   {
+    "text": "III No cálculo de um intervalo de confiança para a média, deve-se utilizar a distribuição t em lugar da distribuição normal quando a variância populacional é desconhecida e o número de observações é inferior a 30."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-47",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O teste de hipóteses se assemelha ao julgamento de um crime. Em um julgamento, há um réu, que inicialmente se presume inocente. As provas contra o réu são, então, apresentadas, e, se os jurados acham que são convincentes, sem dúvida alguma, o réu é considerado culpado. A presunção de inocência é vencida."
+   },
+   {
+    "text": "Michael Barrow. Estatística para economia, contabilidade e administração. São Paulo: Ática, 2007, p. 199 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "João foi julgado culpado pelo crime de assassinato e condenado a cumprir pena de 20 anos de reclusão. Após 10 anos de prisão, André, o verdadeiro culpado pelo delito pelo qual João fora condenado, confessou o ilícito e apresentou provas irrefutáveis de que é o verdadeiro culpado, exclusivamente."
+   },
+   {
+    "text": "Considerando a situação hipotética apresentada e o fragmento de texto anterior, julgue os itens que se seguem."
+   },
+   {
+    "text": "I Pode-se considerar que a culpa de João seja uma hipótese alternativa."
+   },
+   {
+    "text": "II No julgamento, ocorreu um erro conhecido nos testes de hipótese como erro do tipo I."
+   },
+   {
+    "text": "III Se a hipótese nula fosse admitida pelos jurados como verdadeira e fosse efetivamente João o culpado pelo crime, o erro cometido teria sido o chamado erro do tipo II."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-49",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma equipe de engenheiros da qualidade, com vistas a estimar vida útil de determinado equipamento, utilizou uma amostra contendo 225 unidades e obteve uma média de 1.200 horas de duração, com desvio padrão de 150 horas."
+   }
+  ],
+  "statement": "Considerando-se, para um nível de confiança de 95%, z = 1,96, é correto afirmar que a verdadeira duração média do equipamento, em horas, estará em um intervalo entre",
+  "options": [
+   "1.190,00 e 1.210,00.",
+   "1.185,20 e 1.214,80.",
+   "1.177,50 e 1.222,50.",
+   "1.180,40 e 1.219,60.",
+   "1.174,20 e 1.225,80."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-51",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um gráfico de dispersão, por meio de transformações convenientes, a origem foi colocada no centro da nuvem de dispersão e as variáveis foram reduzidas a uma mesma escala. Se, nesse gráfico, for observado que a grande maioria dos pontos está situada no segundo e no quarto quadrantes, e que aqueles que não estão nessa posição situam-se próximos da origem, então a correlação linear entre as variáveis",
+  "options": [
+   "será necessariamente fortemente positiva.",
+   "poderá ser fracamente positiva.",
+   "será necessariamente nula.",
+   "poderá ser fracamente negativa.",
+   "será necessariamente fortemente negativa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-62",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Muitos sorteios virtuais são realizados em uma plataforma que gera números de maneira aleatória, sendo cada número sorteado apenas uma vez com a mesma probabilidade. Essa técnica é denominada amostragem",
+  "options": [
+   "estratificada.",
+   "aleatória simples com repetição.",
+   "sistemática.",
+   "aleatória simples sem repetição.",
+   "por conglomerados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-63",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O dono de um restaurante pretende selecionar 50 de seus clientes fidelizados para a degustação de uma nova receita que deseja incluir no cardápio. Ele possui um cadastro em que cada cliente fidelizado está numerado sequencialmente de 1 a 1.980. Para realizar a seleção, ele decidiu utilizar a técnica de amostragem sistemática."
+   }
+  ],
+  "statement": "Nessa situação, caso o intervalo de seleção da amostra seja igual a 39 e a primeira unidade populacional selecionada seja a 12.ª, então a terceira unidade populacional selecionada será a",
+  "options": [
+   "117.ª.",
+   "36.ª.",
+   "90.ª.",
+   "51.ª.",
+   "3.ª."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-64",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um professor de educação física realizou uma pesquisa a respeito das alturas dos estudantes da instituição de ensino onde trabalha. A instituição possui 1.285 estudantes, dos quais 535 são homens e 750 são mulheres. Para realizar essa pesquisa, foi selecionada uma amostra de 257 estudantes pelo método de amostragem estratificada com alocação proporcional, considerando-se os estratos homem e mulher."
+   }
+  ],
+  "statement": "Nessa situação, foram selecionados",
+  "options": [
+   "107 homens e 150 mulheres.",
+   "128 homens e 129 mulheres.",
+   "110 homens e 147 mulheres.",
+   "150 homens e 107 mulheres.",
+   "129 homens e 128 mulheres."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-65",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma população de 1.200 elementos possui um sistema de referências ordenado de 1 a 1.200. Com o propósito de se obter uma amostra de 300 elementos dessa população, dividiram-na em 300 grupos de 4 unidades populacionais, tendo sido a unidade 2 selecionada aleatoriamente entre as 4 primeiras unidades. Em seguida, foram selecionadas as segundas unidades dos 299 grupos restantes, completando-se, assim, a amostra de 300 unidades populacionais."
+   }
+  ],
+  "statement": "Nesse caso, foi utilizada a amostragem",
+  "options": [
+   "por conglomerados em um estágio.",
+   "estratificada.",
+   "sistemática.",
+   "aleatória simples.",
+   "por intervalos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-66",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para realizar uma pesquisa a respeito da qualidade do ensino de matemática nas escolas públicas de um estado, selecionaram aleatoriamente uma escola de cada um dos municípios desse estado e aplicaram uma mesma prova de matemática a todos os estudantes do nono ano do ensino fundamental de cada uma dessas escolas."
+   }
+  ],
+  "statement": "Nesse caso, foi utilizada a amostragem",
+  "options": [
+   "sistemática.",
+   "aleatória simples.",
+   "por conglomerados em um estágio.",
+   "por conglomerados em dois estágios.",
+   "estratificada."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-67",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Ao analisar uma amostra aleatória simples composta de 324 elementos, um pesquisador obteve, para os parâmetros média amostral e variância amostral, os valores 175 e 81, respectivamente."
+   }
+  ],
+  "statement": "Nesse caso, um intervalo de 95% de confiança de μ é dado por",
+  "options": [
+   "(166,18; 183,82).",
+   "(174,02; 175,98).",
+   "(174,51; 175,49).",
+   "(163,35; 186,65).",
+   "(174,1775; 175,8225)."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ },
+ {
+  "id": "tjpaestatistico-2020-68",
+  "exam": "tjpaestatistico",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma pesquisa foi realizada em uma população dividida em dois estratos, A e B. Uma amostra da população foi selecionada utilizando-se a técnica de amostragem estratificada proporcional, em que cada estrato possui um sistema de referências ordenadas. A seguir, são apresentadas as formas como as unidades populacionais de A e de B foram selecionadas, respectivamente."
+   },
+   {
+    "text": "• A primeira unidade populacional selecionada do estrato A foi a terceira. Em seguida, cada unidade populacional foi selecionada a partir da primeira, adicionando-se 5 unidades. Dessa forma, a segunda unidade selecionada foi a oitava, e assim por diante, até a obtenção de 10 unidades populacionais. • A primeira unidade populacional selecionada do estrato B foi a quarta. Após, cada unidade populacional foi selecionada a partir da primeira, adicionando-se 6 unidades. Dessa forma, a segunda unidade selecionada foi a décima, e assim por diante, até a obtenção de 7 unidades populacionais."
+   }
+  ],
+  "statement": "A partir dessas informações, é correto afirmar que",
+  "options": [
+   "a população possui, no mínimo, 88 elementos.",
+   "a técnica de amostragem aleatória simples foi utilizada para selecionar a amostra de cada estrato.",
+   "a amostra possui, no mínimo, 92 unidades populacionais.",
+   "o estrato B possui mais unidades populacionais que o estrato A.",
+   "o intervalo de amostragem no estrato A possui amplitude maior que o intervalo de amostragem no estrato B."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA007_PAG_8.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA007_PAG_8.PDF"
+ }
+]

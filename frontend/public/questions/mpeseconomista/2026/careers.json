@@ -1,0 +1,215 @@
+[
+ {
+  "id": "mpeseconomista-2026-44",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um economista está avaliando dois projetos de investimento mutuamente excludentes, A e B, por meio dos critérios do Valor Presente Líquido (VPL) e da Taxa Interna de Retorno (TIR)."
+   },
+   {
+    "text": "Ambos apresentam fluxos de caixa convencionais, isto é, um desembolso inicial seguido de entradas líquidas de caixa."
+   }
+  ],
+  "statement": "Ao comparar esses critérios, assinale a afirmativa correta.",
+  "options": [
+   "O método do VPL não pode ser aplicado a projetos com fluxos de caixa negativos em períodos intermediários.",
+   "O método do VPL supõe que os fluxos de caixa intermediários são reinvestidos à própria TIR do projeto.",
+   "O VPL de um projeto sendo positivo, então sua TIR será superior à taxa de desconto utilizada no cálculo.",
+   "O projeto com maior TIR será sempre aquele com maior VPL, independentemente da escala e do prazo do investimento.",
+   "A TIR é o critério preferencial quando os projetos têm diferentes escalas e durações, por ser uma medida absoluta de criação de valor."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpeseconomista-2026-46",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao tópico de Derivativos, leia o fragmento a seguir: “Diferentemente do contrato a termo, que é negociado no mercado de balcão e não é padronizado, o contrato futuro é negociado em bolsa e conta com o mecanismo de ___________, que se materializa por meio do ajuste diário das posições financeiras. Além disso, os contratos futuros apresentam menor ___________, devido à atuação da câmara de compensação (clearing house), que se interpõe entre as partes e administra as garantias da operação.”"
+   }
+  ],
+  "statement": "Assinale a opção que apresenta os termos que preenchem corretamente as lacunas do fragmento.",
+  "options": [
+   "liquidação financeira – risco de mercado",
+   "marcação a mercado – liquidez",
+   "marcação a mercado – risco de contraparte",
+   "prêmio de opção – volatilidade",
+   "swap cambial – risco operacional"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpeseconomista-2026-53",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No modelo de regressão linear clássica, especialmente em regressões múltiplas, podem surgir problemas econométricos que afetam a precisão dos estimadores ou a validade dos testes usuais. Relacione os problemas estatísticos listados a seguir à sua respectiva característica ou consequência."
+   },
+   {
+    "text": "(1) Heterocedasticidade (2) Autocorrelação (3) Multicolinearidade"
+   },
+   {
+    "text": "( ) Ocorre quando as variáveis explicativas são fortemente correlacionadas entre si, dificultando a identificação do efeito individual de cada uma sobre a variável dependente."
+   },
+   {
+    "text": "( ) A variância do termo de erro não é constante entre as observações, o que compromete a validade dos testes usuais na forma padrão, embora os estimadores de MQO permaneçam não viesados sob exogeneidade."
+   },
+   {
+    "text": "( ) Os termos de erro de diferentes observações são correlacionados entre si, fenômeno frequente em séries temporais."
+   }
+  ],
+  "statement": "Assinale a opção que indica a sequência correta, segundo a ordem apresentada.",
+  "options": [
+   "1, 2 e 3.",
+   "1, 3 e 2.",
+   "2, 1 e 3.",
+   "3, 2 e 1.",
+   "3, 1 e 2."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpeseconomista-2026-54",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O teste de hipóteses é uma ferramenta fundamental da inferência estatística. Ao realizar um teste, o pesquisador está sujeito à possibilidade de cometer dois tipos de erro."
+   },
+   {
+    "text": "Sobre o tema, leia o fragmento a seguir."
+   },
+   {
+    "text": "“O Erro do Tipo I ocorre quando o pesquisador ___________ uma hipótese nula que é, na realidade, ___________. Já o Erro do Tipo II ocorre quando o pesquisador deixa de rejeitar uma hipótese nula que é falsa. A probabilidade de cometer o Erro do Tipo I é dada pelo nível de ___________ do teste.”"
+   }
+  ],
+  "statement": "Assinale a opção que apresenta os termos que preenchem corretamente as lacunas do fragmento acima.",
+  "options": [
+   "aceita — falsa — confiança",
+   "rejeita — falsa — poder",
+   "aceita — verdadeira — significância",
+   "rejeita — verdadeira — significância",
+   "rejeita — verdadeira — poder"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpeseconomista-2026-55",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O Teorema de Gauss-Markov estabelece as condições sob as quais o estimador de Mínimos Quadrados Ordinários (MQO) é o melhor estimador linear não viesado (BLUE)."
+   },
+   {
+    "text": "Sobre as propriedades dos estimadores, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) Um estimador é dito não viesado quando seu valor esperado é igual ao verdadeiro parâmetro populacional."
+   },
+   {
+    "text": "( ) Um estimador é consistente quando, à medida que o tamanho da amostra cresce, ele converge em probabilidade para o verdadeiro valor do parâmetro."
+   },
+   {
+    "text": "( ) Segundo o Teorema de Gauss-Markov, o estimador de MQO permanece BLUE mesmo quando há endogeneidade, isto é, correlação entre regressor e termo de erro."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V.",
+   "V – F – V.",
+   "F – V – F.",
+   "V – V – F.",
+   "F – F – V."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpeseconomista-2026-56",
+  "exam": "mpeseconomista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Economista)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Modelos de séries temporais são fundamentais para a análise macroeconômica e financeira. Entre os conceitos centrais estão a estacionariedade e a cointegração."
+   },
+   {
+    "text": "Sobre séries temporais, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Uma série temporal é fracamente estacionária quando sua média e sua variância são constantes ao longo do tempo, e sua autocovariância depende apenas da defasagem temporal."
+   },
+   {
+    "text": "II. O teste de Dickey-Fuller aumentado (ADF) é utilizado para testar a hipótese nula de presença de raiz unitária, associada à não estacionariedade da série."
+   },
+   {
+    "text": "III. Se duas séries não estacionárias, integradas da mesma ordem, possuem uma combinação linear estacionária, diz-se que elas são cointegradas, o que sugere uma relação de longo prazo entre elas."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ }
+]

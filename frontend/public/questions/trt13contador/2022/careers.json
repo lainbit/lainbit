@@ -1,0 +1,715 @@
+[
+ {
+  "id": "trt13contador-2022-31",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No ano de X1, uma sociedade empresária vendeu R$200.000 de seu estoque por R$500.000, sendo que houve um abatimento de 10% do valor por conta de problemas ocorridos na entrega dos produtos."
+   },
+   {
+    "text": "Da receita, metade do valor foi recebida em X1, enquanto o restante deverá ser recebido em X2. A sociedade empresária estima inadimplência de 2%."
+   },
+   {
+    "text": "Ainda, a sociedade empresária paga a seus vendedores, no momento da venda, comissão de 5% sobre o preço."
+   },
+   {
+    "text": "No ano, também foram reconhecidas despesas administrativas de R$80.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o Lucro Bruto da sociedade empresária contabilizado em 31/12/X1.",
+  "options": [
+   "R$223.000.",
+   "R$250.000.",
+   "R$423.000.",
+   "R$427.500.",
+   "R$450.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-32",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a NBC TG Estrutura Conceitual- Estrutura Conceitual para Relatório Financeiro, em uma entidade, um ativo deve",
+  "options": [
+   "ter liquidez.",
+   "ser mensurado pelo custo.",
+   "relacionar-se com os proprietários da entidade.",
+   "apresentar o potencial de produzir benefícios econômicos.",
+   "representar um recurso financeiro para a entidade que o apresenta."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-33",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/X0, uma sociedade empresária não apresentava obrigações com terceiros e nem ativos intangíveis. Já o seu patrimônio líquido era de R$800.000."
+   },
+   {
+    "text": "Na data, o ativo circulante era de R$200.000 e o ativo imobilizado era o dobro do ativo realizável a longo prazo."
+   }
+  ],
+  "statement": "Assinale a opção que indica o saldo do grupo Investimentos, no ativo da sociedade empresária, considerando que este é igual ao saldo do ativo realizável a longo prazo.",
+  "options": [
+   "R$120.000.",
+   "R$150.000.",
+   "R$200.000.",
+   "R$300.000.",
+   "R$450.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-34",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/X0, uma entidade adquiriu um instrumento financeiro para venda futura por R$50.000. A entidade costuma reconhecer o valor justo das variações de seus ativos financeiros no patrimônio líquido."
+   },
+   {
+    "text": "Em 31/12/X1, o instrumento financeiro rendeu juros de R$5.000 e apresentava valor de mercado de R$58.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização da contrapartida do aumento em Instrumento financeiro em 31/12/X1.",
+  "options": [
+   "Reserva de Lucros de R$58.000 na Demonstração das Mutações do Patrimônio Líquido.",
+   "Ajustes de Avaliação Patrimonial de R$8.000 na Demonstração das Mutações do Patrimônio Líquido.",
+   "Receita de R$3.000 na Demonstração do Resultado do Exercício e Reserva de Lucros de R$5.000 na Demonstração das Mutações do Patrimônio Líquido.",
+   "Receita de R$5.000 na Demonstração do Resultado do Exercício e Reserva de Lucros de R$3.000 na Demonstração das Mutações do Patrimônio Líquido.",
+   "Receita de R$5.000 na Demonstração do Resultado do Exercício e Ajustes de Avaliação Patrimonial de R$3.000 na Demonstração das Mutações do Patrimônio Líquido."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-35",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica uma transação que não impacta o saldo do ativo total.",
+  "options": [
+   "Compra a prazo de estoques.",
+   "Aumento de capital social por meio de um terreno.",
+   "Reconhecimento de provisão para contingências.",
+   "Reconhecimento e pagamento de despesa de salários.",
+   "Reconhecimento da despesa de depreciação de ativo imobilizado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-36",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade produz e vende roupas para festas. Em outubro de X0, ela recebeu R$10.000 de um cliente pela compra de uma roupa que deverá ser entregue em dezembro do mesmo ano. Os custos para a produção da roupa, que será iniciada em novembro, estão estimados em R$7.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o impacto no balanço patrimonial da entidade em outubro de X0.",
+  "options": [
+   "Aumento no ativo: R$3.000; Aumento no passivo: R$3.000.",
+   "Aumento no ativo: R$10.000; Aumento no passivo: R$10.000.",
+   "Aumento no ativo: R$3.000; Aumento no patrimônio líquido: R$3.000.",
+   "Aumento no ativo: R$10.000; Aumento no patrimônio líquido: R$10.000.",
+   "Aumento no ativo: R$10.000; Aumento no passivo: R$7.000; Aumento no patrimônio líquido: R$3.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-37",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a NBC TG 16 (R2)– Estoques, o custo dos estoques pode não ser recuperável se esses ativos estiverem danificados ou se total ou parcialmente obsoletos."
+   }
+  ],
+  "statement": "A quantia de qualquer redução dos estoques para o valor realizável líquido e todas as perdas de estoques devem ser reconhecidas como",
+  "options": [
+   "despesa no período em que a redução ocorrer.",
+   "despesa antecipada no período em que a redução ou a perda ocorrerem.",
+   "despesa no período em que o valor pela venda do estoque for recebido.",
+   "provisão para perda de estoques no período em que a redução ocorrer.",
+   "provisão para perda de estoques no período em que a venda do estoque ocorrer."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-38",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária tinha como atividade fim a prestação de serviços de educação. Ela possuía um prédio de 10 andares, que funcionava do seguinte modo: • Andares 1 a 5: prestação de serviços • Andares 6 e 7: aluguel para que terceiros prestem serviços • Andares 8: aluguel para que seus funcionários originados de outras cidades residam • Andares 9 a 10: aluguel para que terceiros residam"
+   },
+   {
+    "text": "Cada andar do prédio era avaliado por R$2 milhões."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização relacionada ao prédio no balanço patrimonial da sociedade empresária:",
+  "options": [
+   "Ativo Realizável a Longo Prazo- R$2 milhões; Investimentos-R$4 milhões e Ativo Imobilizado- R$14 milhões.",
+   "Ativo Realizável a Longo Prazo- R$4 milhões; Investimentos-R$6 milhões e Ativo Imobilizado- R$10 milhões.",
+   "Investimentos- R$6 milhões e Ativo Imobilizado- R$14 milhões.",
+   "Investimentos- R$8 milhões e Ativo Imobilizado- R$12 milhões.",
+   "Investimentos- R$10 milhões e Ativo Imobilizado- R$10 milhões."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-39",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária tinha uma van que era utilizada para o deslocamento de seus funcionários. A van foi comprada em 01/01/X1 por R$200.000 e tinha vida útil avaliada em 10 anos. A sociedade empresária não estimava valor residual e depreciava os seus ativos imobilizados de acordo com o método da linha reta."
+   },
+   {
+    "text": "Em 31/12/X4, a sociedade empresária estimou que o valor justo líquido de despesas de venda da van era de R$135.000. Já o valor em uso era de R$100.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica se há necessidade de reconhecimento de uma despesa relacionada à perda por recuperabilidade da van e, caso, positivo, por qual valor.",
+  "options": [
+   "Sim. R$10.000.",
+   "Sim. R$15.000.",
+   "Sim. R$20.000.",
+   "Sim. R$35.000.",
+   "Não há."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-40",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária tem uma dívida operacional com vencimento em 14 meses. Essa dívida é apresentada no balanço patrimonial como passivo circulante."
+   }
+  ],
+  "statement": "Assinale a opção que indica a circunstância que permite essa contabilização.",
+  "options": [
+   "O passivo é com o acionista controlador.",
+   "O passivo decorre de uma dívida tributária.",
+   "O passivo é com uma empresa em recuperação judicial.",
+   "O passivo é com uma instituição financeira que tem o histórico de permitir a renegociação da dívida.",
+   "O passivo é com fornecedores e a empresa que adquiriu o estoque tem ciclo operacional de 15 meses."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-41",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/07/X0, uma entidade obteve um empréstimo bancário no valor de R$48.000. O montante foi recebido nesta data. A entidade elabora demonstrações contábeis mensais."
+   },
+   {
+    "text": "O empréstimo deverá ser pago em 48 parcelas mensais no valor de R$1.000, a partir de 01/08/X0. Junto com a parcela, a entidade deve pagar mensalmente R$200, a título de juros."
+   }
+  ],
+  "statement": "Assinale a opção que indica o montante apresentado, respectivamente, como passivo circulante e como passivo não circulante em 01/07/X0.",
+  "options": [
+   "R$6.000 e R$42.000.",
+   "R$7.200 e R$50.400.",
+   "R$12.000 e R$36.000.",
+   "R$18.000 e R$30.000.",
+   "R$21.600 e R$36.000."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-42",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade apresentava, em seu Balanço Patrimonial, os seguintes saldos em seu ativo em 31/12/X0: • Disponibilidades: R$40.000 • Contas a receber de clientes(420 dias): R$200.000 • Perdas estimadas com crédito de liquidação duvidosa: R$10.000 • Ajuste a valor presente a apropriar sobre Clientes: R$15.000 • Veículo utilizado para entregas: R$80.000 • Depreciação acumulada do veículo: R$20.000 • Seguro do carro pago antecipadamente com apropriação mensal e linear por 24 meses: R$12.000"
+   }
+  ],
+  "statement": "Assinale a opção que indica o total do ativo circulante da entidade em 31/12/X0.",
+  "options": [
+   "R$21.000.",
+   "R$30.000.",
+   "R$40.000.",
+   "R$46.000.",
+   "R$55.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-43",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação ao Balanço Patrimonial, assinale a opção correta, de acordo com a NBC TG 26 (R5)– Apresentação das Demonstrações Contábeis.",
+  "options": [
+   "A nomenclatura de contas utilizada e sua ordem de apresentação ou agregação de itens semelhantes não podem ser modificadas.",
+   "A entidade deve julgar a adequação da apresentação de contas adicionais separadamente com base na avaliação nos montantes dos ativos e na liquidez dos passivos.",
+   "Uma entidade deve apresentar contas adicionais, cabeçalhos e subtotais nos balanços patrimoniais sempre que sejam relevantes para o entendimento da posição financeira e patrimonial da entidade.",
+   "A utilização de distintos critérios de mensuração de classes semelhantes de ativos sugere que suas naturezas ou funções são parecidas, apesar de serem apresentadas em contas separadas.",
+   "Na situação em que a entidade apresente separadamente seus ativos e passivos circulantes e não circulantes, os impostos diferidos ativos devem ser classificados como ativos circulantes e os passivos como passivos circulantes."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-44",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade apresenta uma análise das despesas em sua Demonstração do Resultado do Exercício utilizando uma classificação baseada na sua natureza, uma vez que acredita que este critério oferece informação confiável e mais relevante."
+   }
+  ],
+  "statement": "Assinale a opção que indica um item apresentado na demonstração do resultado de acordo com o método da natureza do gasto.",
+  "options": [
+   "Despesas de vendas.",
+   "Despesas administrativas.",
+   "Despesas operacionais.",
+   "Custo dos produtos e serviços vendidos.",
+   "Despesa com benefícios a empregados."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-45",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a NBC TG 26 (R5)– Apresentação das Demonstrações Contábeis, quando os itens de receita e despesa são materiais, sua natureza e montantes devem ser divulgados separadamente."
+   }
+  ],
+  "statement": "Entre as circunstâncias que dão origem à divulgação separada de itens de receitas e despesas estão as seguintes, à exceção de uma. Assinale-a.",
+  "options": [
+   "Solução de litígios.",
+   "Unidades operacionais descontinuadas.",
+   "Depreciação de ativos imobilizados e amortização de ativos intangíveis.",
+   "Reduções nos estoques ao seu valor realizável líquido, assim como as suas reversões.",
+   "Reestruturações das atividades da entidade e reversões de quaisquer provisões para gastos de reestruturação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-46",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No exercício de X0, uma sociedade empresária constituiu reserva para contingências, no valor de R$20.000, pois previa uma perda extraordinária futura."
+   }
+  ],
+  "statement": "Assinale o efeito que pode ocorrer em decorrência da constituição desta reserva.",
+  "options": [
+   "Antecipação de possíveis prejuízos.",
+   "Obediência ao regime de competência.",
+   "Economia de imposto de renda a pagar.",
+   "Reconhecimento de perdas possíveis realizadas.",
+   "Uniformização dos dividendos anuais distribuídos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-47",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade apresentava os seguintes saldos em 31/12/X0: • Disponibilidades: R$10.000 • Contas a receber de Clientes em janeiro de X1: R$5.000 • Ações preferenciais resgatáveis em janeiro de X1: R$18.000 • Título do governo federal com prazo de vencimento em fevereiro de X1: R$8.000 • Investimento com prazo de vencimento em março de X1, sujeito à flutuação de valor: R$15.000 • Estoques com estimativa de venda no primeiro semestre de X1: R$12.000"
+   }
+  ],
+  "statement": "Assinale a opção que indica o saldo do Caixa e equivalentes de caixa, evidenciado na Demonstração dos Fluxos de Caixa em 31/12/X0.",
+  "options": [
+   "R$18.000.",
+   "R$36.000.",
+   "R$41.000.",
+   "R$51.000.",
+   "R$56.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-48",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica, respectivamente, exemplos de fluxos de caixa relacionados às atividades de investimento e de financiamento em uma sociedade que presta serviços de consultoria.",
+  "options": [
+   "caixa recebido pela emissão de debêntures e amortização de empréstimos e financiamentos.",
+   "pagamentos em caixa para aquisição de ativo imobilizado e adiantamentos em caixa e empréstimos feitos a terceiros.",
+   "recebimentos e pagamentos de caixa de contratos disponíveis para venda futura e caixa recebido pela emissão de ações.",
+   "recebimentos de caixa provenientes da venda de instrumentos patrimoniais e pagamentos em caixa a investidores para resgatar ações da entidade.",
+   "pagamentos em caixa para aquisição de instrumentos de dívida de outras entidades e recebimentos de caixa pela amortização de empréstimos concedidos a terceiros."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-49",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária reconheceu os seguintes eventos no ano de X0: • Venda por R$200.000 à vista de estoque que tinha valor contábil de R$100.000. • Venda à vista de ativo imobilizado cujo valor contábil era de R$50.000 por R$60.000. • Reconhecimento e pagamento das despesas de salários a seus empregados (R$30.000) e de aluguel (R$24.000) • Reconhecimento da despesa de depreciação do ativo imobilizado: R$5.000 • Reconhecimento de imposto de renda e contribuição social no valor de R$17.000"
+   }
+  ],
+  "statement": "Assinale a opção que indica o Valor Adicionado Total a Distribuir da sociedade empresária, de acordo com a NBC TG 09– Demonstração do Valor Adicionado.",
+  "options": [
+   "R$75.000.",
+   "R$81.000.",
+   "R$86.000.",
+   "R$105.000.",
+   "R$110.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-50",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a NBC TG 26 (R5)– Apresentação das Demonstrações Contábeis, as entidades devem divulgar nas notas explicativas informação acerca dos principais pressupostos relativos ao futuro, e outras fontes principais da incerteza das estimativas à data do balanço, que tenham risco significativo de provocar modificação material nos valores contábeis de ativos e passivos durante o próximo."
+   },
+   {
+    "text": "Em relação a esses ativos e passivos, analise os aspectos a seguir:"
+   },
+   {
+    "text": "I. sua natureza; II. seu valor contábil à data do balanço; III. seu valor de liquidação."
+   }
+  ],
+  "statement": "As notas explicativas devem incluir detalhes informativos acerca do que se afirma em:",
+  "options": [
+   "I, somente.",
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-65",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 12.527/2011, a autenticidade representa a qualidade da informação",
+  "options": [
+   "que não foi modificada, inclusive quanto à origem, trânsito e destino.",
+   "coletada na fonte, com o máximo de detalhamento possível, sem modificações.",
+   "conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados.",
+   "produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.",
+   "submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-66",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com Lei 12.527/2011, cabe aos órgãos e entidades do poder público, observadas as normas e procedimentos específicos aplicáveis, assegurar, entre outros pontos, a gestão transparente da informação, o que é feito do seguinte modo:",
+  "options": [
+   "propiciando amplo acesso e divulgação da informação.",
+   "permitindo a publicação nas revistas especializadas.",
+   "garantindo a sua disponibilidade, autenticidade e integridade.",
+   "garantindo a adequação da informação às características qualitativas fundamentais.",
+   "implementando e acompanhando resultados dos programas, projetos e ações relacioncionados à informação."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-67",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, o processo licitatório tem os seguintes objetivos, à exceção de um. Assinale-o.",
+  "options": [
+   "incentivar a inovação e o desenvolvimento nacional sustentável.",
+   "assegurar tratamento isonômico entre os licitantes, bem como a justa competição.",
+   "evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos.",
+   "celebrar parcerias da administração pública com entidades privadas com a observância das formalidades legais ou regulamentares aplicáveis.",
+   "assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-68",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que indica a fase do processo de licitação que é caracterizada pelo planejamento.",
+  "options": [
+   "Preparatória.",
+   "De habilitação.",
+   "De julgamento.",
+   "De divulgação do edital de licitação.",
+   "De apresentação de propostas e lances."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-69",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O leilão representa uma modalidade de licitação, de acordo com a Lei nº 14.133/2021."
+   }
+  ],
+  "statement": "Em relação a essa modalidade, é correto afirmar que",
+  "options": [
+   "exige registro cadastral prévio e tem fase de habilitação.",
+   "tem divulgação restrita à publicação no diário oficial, de modo a controlar a publicidade e a competitividade.",
+   "deve ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor, na forma definida no edital.",
+   "é restrito a contratações em que o objeto envolva inovação tecnológica ou técnica e em que haja impossibilidade de as especificações técnicas serem definidas com precisão suficiente.",
+   "pode ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, sendo que em caso de leiloeiro oficial, a Administração deverá selecioná-lo mediante concurso."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13contador-2022-70",
+  "exam": "trt13contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contador)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que indica um ato de improbidade administrativa que causa lesão ao erário, de acordo com a Lei nº 8.429/1992.",
+  "options": [
+   "Conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie.",
+   "Deixar de prestar contas no prazo devido quando esteja obrigado a fazê-lo.",
+   "Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros.",
+   "Revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado.",
+   "Revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ }
+]

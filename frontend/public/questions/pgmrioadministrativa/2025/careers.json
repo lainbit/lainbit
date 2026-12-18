@@ -1,0 +1,669 @@
+[
+ {
+  "id": "pgmrioadministrativa-2025-31",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere o seguinte cenário hipotético. Em uma secretaria municipal responsável por serviços de saneamento: a entidade elabora um planejamento estratégico baseado em análise SWOT, identificando forças internas, como expertise técnica, e ameaças externas, como mudanças climáticas, mas adota um modelo de gestão inspirado na governança colaborativa sem integrar metas táticas ao ciclo orçamentário, resultando em desconexão entre visão institucional e execução operacional, com baixa adesão de stakeholders externos. Nesse contexto, analise as afirmativas a seguir sobre planejamento estratégico no setor público e governança/modelos de gestão pública. I. O planejamento estratégico deve priorizar a análise externa de cenários (oportunidades e ameaças), relegando a integração à governança colaborativa, uma vez que modelos burocráticos tradicionais garantem eficiência operacional sem depender da participação de stakeholders para prever tendências. II. A matriz SWOT no diagnóstico estratégico equilibra análise interna (forças e fraquezas) com externa (oportunidades e ameaças), permitindo previsão de tendências e alinhamento entre missão, visão e valores institucionais, mas exige integração ao ciclo orçamentário na gestão pública. III. A governança colaborativa como modelo de gestão pública promove participação de stakeholders e adaptação dinâmica, complementando o planejamento estratégico com níveis tático e operacional, para mitigar desconexões e fomentar equidade, diferentemente de modelos burocráticos que enfatizam hierarquia rígida. Está correto o que se afirma em:",
+  "options": [
+   "I, II e III.",
+   "I, apenas.",
+   "III, apenas.",
+   "II e III, apenas.",
+   "II, apenas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-32",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei de Acesso à Informação (Lei nº 12.527/2011), assinale a opção que descreve corretamente a transparência ativa na Administração Pública.",
+  "options": [
+   "Consiste na divulgação proativa de informações de interesse coletivo em sites oficiais, incluindo dados financeiros e contratações, sem necessidade de pedido formal, para promover accountability e controle social.",
+   "Oferece resposta apenas a pedidos de cidadãos, limitando-se a documentos solicitados, sem obrigação de publicar dados de forma preventiva para evitar sobrecarga administrativa.",
+   "Promove a restrição de acesso a informações sobre transferências de recursos financeiros, priorizando sigilo sobre publicidade para proteger operações financeiras sem análise de interesse público.",
+   "Gera a publicação exclusiva de atos normativos em diários oficiais, dispensando divulgação de relatórios orçamentários ou contratações para focar em eficiência interna.",
+   "Representa a exigência de pagamento de taxas para acesso a qualquer informação, independentemente de reprodução, para financiar a manutenção de arquivos públicos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-33",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Relacione os conceitos de atos administrativos a seguir com suas respectivas definições ou características principais. ( ) Anulação ( ) Revogação ( ) Convalidação ( ) Presunção de legitimidade 1. Atributo do ato administrativo que assume sua validade até prova em contrário, permitindo execução imediata sem contestação inicial. 2. Extinção do ato por motivo de vício de legalidade, com efeitos retroativos (ex tunc) à data de sua edição. 3. Extinção do ato válido por motivo de conveniência ou oportunidade da administração, com efeitos não retroativos (ex nunc). 4. Sanação de vício sanável no ato, tornando-o válido retroativamente desde sua origem, quando não lesar interesse público ou terceiros. A relação correta, na ordem apresentada, é:",
+  "options": [
+   "2 – 3 – 4 – 1.",
+   "2 – 4 – 1 – 3.",
+   "1 – 2 – 3 – 4.",
+   "4 – 1 – 2 – 3.",
+   "3 – 4 – 2 – 1."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-34",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Com relação às ferramentas de gestão de processos (BPM), workflow e gerenciamento eletrônico de documentos (GED), considere o seguinte cenário. Uma secretaria municipal implanta um sistema BPM para otimizar o fluxo de aprovações de projetos urbanos, integrando workflow automatizado para o roteamento de tarefas e GED para o armazenamento de documentos digitais. Contudo, enfrenta problemas de duplicidade de arquivos e lentidão no monitoramento de gargalos, em razão da ausência de métricas de desempenho definidas no mapeamento inicial. A respeito desse contexto, avalie as afirmativas a seguir e assinale (V) para afirmativa verdadeira e (F) para falsa. ( ) O BPM, como abordagem integrada, permite modelar e otimizar processos por meio de mapeamento inicial de atividades, identificação de gargalos e automação via workflow, garantindo eficiência ao incorporar métricas de desempenho para monitoramento contínuo. ( ) O workflow, ao definir sequências de tarefas e regras de roteamento, pode operar de forma isolada sem integração ao GED, dispensando o armazenamento digital de documentos para agilizar aprovações, mesmo que isso gere duplicidades ou perda de rastreabilidade. ( ) O GED, ao gerenciar documentos eletrônicos com controle de versões e recuperação rápida, complementa o BPM e workflow ao reduzir duplicidades e melhorar a rastreabilidade, permitindo análise de gargalos quando integrado a métricas de processo para otimização global. As afirmativas são, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "V – V – F.",
+   "F – V – V.",
+   "F – F – V.",
+   "V – F – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-35",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Leia a hipótese a seguir. Um hospital municipal implementa a norma para otimizar o atendimento a pacientes, focando em ciclos de melhoria para reduzir tempo de espera, mas enfrenta resistências devido à falta de envolvimento da liderança na definição de indicadores de desempenho, resultando em auditorias internas que revelam inconformidades recorrentes na análise de riscos processuais. Considerando esse cenário, relacione os conceitos de sistemas de gestão da qualidade e certificação ISO 9001 com suas respectivas definições ou características principais. 1. PDCA 2. Abordagem por processos 3. Certificação ISO 9001 4. Melhoria contínua ( ) Processo sistemático que envolve planejamento, execução, verificação e ação corretiva para otimizar ciclos operacionais, permitindo ajustes baseados em dados para reduzir ineficiências, como tempo de espera em serviços públicos. ( ) Método que identifica, gerencia e controla interações entre atividades interdependentes, enfatizando análise de riscos e oportunidades para garantir conformidade e satisfação do usuário final. ( ) Validação externa por organismo acreditado que atesta conformidade com a norma, exigindo auditorias periódicas para manutenção, promovendo credibilidade institucional em contextos públicos. ( ) Princípio que promove ações proativas e reativas para aprimorar o sistema, baseado em análise de não conformidades e feedback, evitando repetição de erros em processos contínuos. A relação correta, na ordem apresentada, é:",
+  "options": [
+   "4 – 1 – 3 – 2.",
+   "1 – 3 – 2 – 4.",
+   "2 – 1 – 4 – 3.",
+   "1 – 2 – 3 – 4.",
+   "3 – 4 – 2 – 1."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-36",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere o seguinte cenário hipotético. Uma Secretaria Municipal de Saúde implanta gestão de processos para otimizar o fluxo de atendimento em postos de vacinação. A equipe mapeia o processo com fluxogramas para identificar etapas de registro e aplicação de vacinas, analisa gargalos como fila excessiva no cadastro devido a sistemas legados, e aplica melhoria com automação digital, mas enfrenta resistência por falta de treinamento, resultando em redução parcial do tempo de espera sem eliminar erros recorrentes em dados de pacientes. Nesse contexto, analise as afirmativas a seguir sobre noções de gestão de processos, incluindo técnicas de mapeamento, análise e melhoria. I. O mapeamento de processos deve se limitar a fluxogramas básicos para representação visual, dispensando integração com análise de valor agregado, pois a melhoria pode ser aplicada diretamente após identificação superficial de etapas, evitando complexidade em ambientes públicos dinâmicos. II. A análise de processos identifica gargalos por meio de métricas como tempo de ciclo e taxa de erros, permitindo priorizar etapas não agregadoras de valor, e deve ser integrada ao mapeamento para fundamentar melhorias, promovendo eficiência sem comprometer qualidade em serviços essenciais. III. A melhoria de processos, utilizando ciclos como PDCA, exige envolvimento da equipe com treinamento para busca de eficiência e qualidade, permitindo correção contínua de erros e redução de tempos. Está correto o que se afirma em:",
+  "options": [
+   "I, II e III.",
+   "II, apenas.",
+   "I, apenas.",
+   "II e III, apenas.",
+   "III, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-37",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Relacione os conceitos de Administração Pública listados a seguir, com suas respectivas características principais. 1. Princípio de eficiência 2. Controle externo 3. Administração indireta ( ) Instrumento exercido pelo Legislativo com o auxílio do Tribunal de Contas. ( ) Entidades descentralizadas como autarquias e empresas públicas, com personalidade jurídica própria. ( ) Exigência de resultados ótimos com recursos mínimos, introduzido pela EC 19/1998, aplicável à administração direta e indireta. Assinale a opção que indica a relação correta, na ordem apresentada.",
+  "options": [
+   "2 – 3 – 1.",
+   "3 – 1 – 2.",
+   "1 – 2 – 3.",
+   "2 – 1 – 3.",
+   "3 – 2 – 1."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-39",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere o seguinte cenário hipotético em uma secretaria estadual de obras. Um gestor contrata uma empresa para reparo de vias públicas sem licitação, alegando urgência devido a chuvas intensas, mas sem divulgação dos motivos, resultando em questionamentos no Tribunal de Contas por possível favoritismo e falta de transparência. Com base nesse cenário, analise as afirmativas a seguir sobre a Administração Pública. I. O princípio de legalidade exige que a administração atue estritamente conforme a lei, permitindo dispensa de licitação em casos de urgência, desde que o ato de dispensa seja, entre outros requisitos, motivado e publicizado, diferentemente do particular que pode fazer o que a lei não proíbe. II. O controle interno deve ser preventivo e concomitante, apoiando o controle externo em sua missão de fiscalizar apenas posteriormente. III. O princípio da publicidade é absoluto, proibindo qualquer sigilo em atos como dispensas de licitação, pois a transparência plena é essencial para o exercício do controle social. Está correto o que se afirma em:",
+  "options": [
+   "I, II e III.",
+   "II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-40",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com relação à administração direta e indireta, avalie as afirmativas a seguir e assinale (V) para afirmativa verdadeira e (F) para falsa. ( ) A administração pública indireta é composta por entidades com personalidade jurídica própria como autarquias, fundações públicas, tribunais de contas, câmaras municipais e assembleias legislativas. ( ) A administração pública indireta é formada por entidades com personalidade jurídica própria e autonomia administrativa, financeira e patrimonial, como autarquias e fundações públicas de direito público que são criadas ou autorizadas por lei específica. ( ) Sociedades de economia mista na administração indireta podem explorar atividade econômica sem submissão a controle da administração direta, priorizando regime de direito privado completo para flexibilidade operacional, dispensando fiscalização de finalidade pública. As afirmativas são, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "V – V – F.",
+   "F – V – V.",
+   "F – F – V.",
+   "V – F – V."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-41",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O contrato psicológico nas organizações refere-se às expectativas não formalizadas entre empregador e empregado. Sua quebra pode comprometer o desempenho e gerar comportamentos disfuncionais. Considerando as relações entre indivíduo e organização, é correto afirmar que o contrato psicológico",
+  "options": [
+   "pode ser afetado por fatores como segurança no emprego e reconhecimento.",
+   "concentra-se nas obrigações legais previstas na legislação trabalhista vigente.",
+   "é composto por cláusulas legais previstas no contrato de trabalho formal.",
+   "permanece inalterado, mesmo diante de reestruturações organizacionais como o downsizing.",
+   "representa os pactos formais estabelecidos em convenções coletivas entre entidades sindicais e empregadores."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-42",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A respeito dos conflitos, assinale a afirmativa correta sobre comportamento organizacional.",
+  "options": [
+   "A ausência de conflitos faculta um ambiente de alta performance e engajamento contínuo.",
+   "Tanto a escassez quanto o excesso de conflitos podem comprometer o desempenho organizacional.",
+   "Gestores de organizações com fins lucrativos percebem o conflito como essencial para a qualidade das decisões.",
+   "O excesso de conflitos favorece o crescimento organizacional, ainda que afete negativamente o seu desempenho.",
+   "O conflito é sempre prejudicial às organizações e deve ser eliminado por meio de controle rígido das interações sociais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-43",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No estudo do comportamento organizacional, clima e cultura são dois conceitos distintos, embora relacionados. Enquanto o clima organizacional reflete percepções atuais dos colaboradores sobre o ambiente de trabalho, a cultura organizacional remete a valores e práticas consolidados ao longo do tempo. Esses dois elementos influenciam diretamente o comportamento dos indivíduos nas organizações. Com base nessas definições, é correto afirmar que:",
+  "options": [
+   "a cultura organizacional pode ser rapidamente modificada por ações gerenciais de curto prazo.",
+   "o clima organizacional refere-se ao conjunto de pressupostos psicossociais como crenças, normas recompensas, sendo atributo essencial à organização.",
+   "o clima organizacional representa os valores históricos e as tradições que moldam as decisões estratégicas da organização.",
+   "a cultura organizacional é mais estável e difícil de ser alterada no curto prazo, pois está enraizada na trajetória da organização.",
+   "tanto o clima quanto a cultura organizacional são formados majoritariamente pelas percepções individuais dos empregados em relação à liderança."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-44",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A gestão por competências é uma abordagem amplamente utilizada para alinhar o desenvolvimento de pessoas às necessidades organizacionais. Competências como o uso eficaz do tempo, a capacidade de lidar com conflitos e o desenvolvimento contínuo são valorizadas em ambientes que exigem proatividade, adaptabilidade e cooperação. Considerando os princípios da gestão por competências, é correto afirmar que:",
+  "options": [
+   "a competência de administrar o tempo está associada à busca ativa de feedback e à iniciativa de se atualizar continuamente.",
+   "a competência de administrar conflitos refere-se à habilidade de priorizar tarefas, organizar agendas e gerenciar recursos disponíveis.",
+   "administrar conflitos exige neutralidade e escuta passiva frente às divergências, evitando o envolvimento direto na resolução.",
+   "administrar o tempo implica em evitar atrasos e cumprir prazos, prescindindo do planejamento estratégico das atividades.",
+   "o autodesenvolvimento está relacionado à capacidade de agir com autonomia, de buscar aprendizado contínuo e de refletir sobre o próprio desempenho."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-45",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No planejamento estratégico, missão, visão e valores compõem a identidade organizacional. Os valores, quando incorporados de forma genuína, orientam decisões, fortalecem a cultura institucional e influenciam as políticas da organização - inclusive no setor público, em que a credibilidade e o alinhamento ético são essenciais para a legitimidade institucional. Considerando os fundamentos do planejamento estratégico e o papel dos valores institucionais, é correto afirmar que:",
+  "options": [
+   "a visão institucional deve prevalecer sobre os valores organizacionais, especialmente em contextos de crise ética ou moral.",
+   "no setor público, a adoção de valores organizacionais é prescindível, dado que a administração é regida por normas legais e regulamentos.",
+   "valores verdadeiramente incorporados à cultura institucional influenciam diretamente as decisões estratégicas e as macropolíticas da organização.",
+   "a principal função dos valores é compor slogans institucionais e campanhas publicitárias, sem interferência nas políticas organizacionais de maior impacto.",
+   "os valores organizacionais são conceitos abstratos com aplicação prática restrita aos processos decisórios das organizações públicas ou privadas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-46",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O diagnóstico estratégico é uma ferramenta essencial no planejamento organizacional, pois permite identificar fatores internos e externos que afetam o desempenho institucional. Com base na análise interna e externa do ambiente organizacional, é correto afirmar que:",
+  "options": [
+   "ameaças são fatores internos que, se não corrigidos, comprometem o alcance dos objetivos organizacionais.",
+   "oportunidades representam fatores internos que aumentam a eficiência operacional e melhoram o clima organizacional.",
+   "forças e fraquezas são aspectos internos e controláveis, enquanto oportunidades e ameaças são fatores externos e não controláveis.",
+   "a análise interna deve prevalecer sobre a externa, pois os fatores internos definem integralmente o sucesso da organização.",
+   "pontos fortes e fracos são variáveis externas que a organização não pode controlar, mas que afetam sua capacidade de competir no mercado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-47",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A cadeia de valor institucional é uma ferramenta de análise estratégica que permite compreender como as diferentes atividades da organização contribuem para a geração de valor. Considerando a cadeia de valor e sua relevância para a formulação da estratégia organizacional, é correto afirmar que:",
+  "options": [
+   "a análise da cadeia de valor é voltada para organizações privadas e não se aplica ao contexto da Administração Pública.",
+   "atividades primárias, como infraestrutura tecnológica e planejamento financeiro, compõem o núcleo da geração de valor na cadeia institucional.",
+   "a cadeia de valor ocupa-se de atividades operacionais, não abrangendo áreas como infraestrutura de tecnologia de informação e de comunicação.",
+   "atividades secundárias contribuem indiretamente para a criação de valor e, por isso, são consideradas periféricas no alinhamento estratégico institucional.",
+   "o alinhamento estratégico ocorre quando as atividades primárias e secundárias se articulam para gerar valor de forma coordenada e orientada aos objetivos institucionais."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-48",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A implementação da estratégia requer o desdobramento de metas em ações concretas, o que é feito por meio de programas, projetos e planos de ação. Com base nos conceitos relacionados à implementação da estratégia, é correto afirmar que:",
+  "options": [
+   "um projeto é um esforço contínuo e rotineiro, que não possui prazo definido nem resultado final previamente estabelecido.",
+   "a administração de projetos visa à alocação eficaz de recursos para alcançar resultados estratégicos delimitados no tempo e no escopo.",
+   "as atividades são estruturas maiores que os projetos e correspondem ao agrupamento de programas voltados a objetivos distintos.",
+   "um programa reúne projetos diversos sob uma mesma gestão, ainda que sem objetivos estratégicos necessariamente convergentes.",
+   "o plano de ação é formado por atividades específicas, isoladas e desvinculadas de qualquer projeto, servindo apenas como instrumento de controle operacional."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-49",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em uma organização pública de grande porte, foi implementado um sistema de gestão baseado em tecnologia da informação, permitindo que diferentes unidades tomem decisões de forma ágil e integrada, mesmo estando fisicamente distantes. Essa transformação reduziu a dependência da hierarquia tradicional e ampliou o acesso à informação em tempo real. Considerando as tendências organizacionais contemporâneas, a mudança descrita no enunciado exemplifica:",
+  "options": [
+   "a infoestrutura.",
+   "o core business.",
+   "a economia do conhecimento.",
+   "o staff como consultor e não como executor.",
+   "o abrandamento dos controles externos às pessoas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-50",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A teoria das organizações abrange diferentes escolas e abordagens que refletem as transformações nas formas de compreender e gerir instituições. Após as críticas à rigidez da Administração Científica e da Teoria Clássica, a Teoria Neoclássica surgiu como uma proposta de renovação. Considerando a Teoria Neoclássica e sua posição no campo das teorias organizacionais, assinale a afirmativa que descreve corretamente um de seus fundamentos.",
+  "options": [
+   "Apesar de valorizar os fins organizacionais, os neoclássicos reduziram a importância dos meios, considerados obstáculos à eficácia.",
+   "A principal contribuição teórica dos neoclássicos foi substituir os princípios clássicos e a adotar modelos comportamentais centrados na motivação dos indivíduos.",
+   "A ênfase nos objetivos levou os neoclássicos a desenvolver estruturas organizacionais altamente formalizadas, sem abertura a outras abordagens.",
+   "Ao enfatizar a eficácia e os objetivos organizacionais, a perspectiva neoclássica passou a privilegiar resultados concretos, sem descartar a operacionalização de conceitos teóricos.",
+   "A Teoria Neoclássica caracteriza-se por um ecletismo epistemológico, que resultou na recusa dos pressupostos da Administração Científica, buscando romper com as premissas da abordagem clássicas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-51",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em uma organização pública, foi conduzido um ciclo completo de planejamento estratégico, com a definição de metas, indicadores e projetos. Após um ano de execução, observou-se que várias metas não foram atingidas, ainda que os projetos tenham sido implementados conforme o previsto. Diante desse cenário, a equipe responsável optou por revisar indicadores, reavaliar a alocação de recursos e reformular os objetivos de médio prazo, considerando as lições aprendidas durante o processo. À luz dos princípios da avaliação e do controle estratégico, essa iniciativa reflete:",
+  "options": [
+   "uma limitação estrutural da fase diagnóstica, que compromete a credibilidade do plano estratégico e inviabiliza o alcance de metas futuras.",
+   "o uso tático da avaliação de desempenho, que deve ocorrer ao final do ciclo estratégico, sem interferir na estabilidade dos objetivos organizacionais.",
+   "a inadequação dos indicadores inicialmente definidos, o que impede a adoção de ações corretivas até que um novo planejamento seja inteiramente formulado.",
+   "uma fragilidade da governança estratégica, pois mudanças em objetivos e metas, após a execução dos projetos, demonstram falta de alinhamento organizacional.",
+   "o uso do controle como ferramenta de retroalimentação do planejamento, permitindo ajustes estratégicos fundamentados em evidências e no desempenho institucional."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-65",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considerando os processos básicos da Gestão de Pessoas, avalie as situações a seguir. 1. Saulo atua como headhunter em uma empresa de tecnologia, sendo responsável por identificar e recrutar talentos no mercado. 2. Amanda é responsável por promover ações voltadas à melhoria do clima organizacional, buscando criar condições psicológicas favoráveis ao bem-estar dos colaboradores. 3. Tatiana atua no abastecimento do sistema de informações gerenciais de sua organização, fornecendo dados que servem de suporte às decisões estratégicas dos gestores. Com base nas informações apresentadas, associe corretamente cada situação ao respectivo processo de gestão de pessoas. a. Agregar pessoas b. Recompensar pessoas c. Desenvolver pessoas d. Aplicar pessoas e. Manter pessoas f. Monitorar pessoas As situações 1, 2 e 3 associam-se, respectivamente, aos processos:",
+  "options": [
+   "a – c – e.",
+   "a – e – f.",
+   "c – b – a.",
+   "d – a – c.",
+   "f – b – d."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-66",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Diógenes atua há vários anos no setor de marketing de uma empresa, onde se destacou na formulação de campanhas publicitárias e recebeu reconhecimento tanto da equipe quanto de seus superiores. Em razão dos resultados alcançados e do comprometimento demonstrado, foi recentemente promovido ao cargo de diretor de marketing, assumindo uma função de maior responsabilidade dentro da estrutura organizacional. Considerando os conceitos relacionados aos tipos de recrutamento e movimentação, é correto afirmar que o caso descrito caracteriza um processo de recrutamento:",
+  "options": [
+   "interno, com movimentação vertical.",
+   "interno, com movimentação horizontal.",
+   "externo, com movimentação funcional.",
+   "externo, com movimentação matricial.",
+   "misto, com movimentação diagonal."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-67",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Após promover uma bateria de treinamentos voltados à qualificação de seus servidores, um órgão federal passou a observar mudanças significativas no ambiente de trabalho. Entre os efeitos percebidos, destacaram-se a redução da rotatividade de pessoal, a diminuição do absenteísmo e uma melhora geral na Qualidade de Vida no Trabalho (QVT). Diante desse cenário, é correto afirmar que os resultados observados estão vinculados a um nível de",
+  "options": [
+   "organização.",
+   "recursos humanos.",
+   "cargos.",
+   "investimento.",
+   "operações."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-68",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere que, durante uma análise de desempenho, foi avaliado um funcionário com formação acadêmica extensa, incluindo Doutorado na área de atuação. Observou-se que ele possui amplo domínio teórico e demonstra grande interesse e dedicação ao trabalho, esforçando-se para dar o seu melhor. No entanto, foram identificadas dificuldades na aplicação prática dos conceitos, indicando uma limitação no desempenho técnico das atividades. Com base nessa avaliação e à luz do modelo de gestão de competências, é correto afirmar que o servidor apresenta, respectivamente, conforme a análise,",
+  "options": [
+   "competências de conhecimento e habilidade, mas é carente em atitude.",
+   "competências de conhecimento e atitude, mas é carente em habilidade.",
+   "competências de habilidade e conhecimento, mas é carente em atitude.",
+   "competências de habilidade e atitude, mas é carente de conhecimento.",
+   "competências de atitude e conhecimento, mas é carente de habilidade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-69",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere que, ao iniciar uma nova empresa, o fundador, preocupado com a manutenção de um ambiente equilibrado na organização, decida estruturar adequadamente a área de Recursos Humanos e convide um especialista para auxiliá-lo. Entre os primeiros temas abordados, o especialista destaca a importância de escolher um método adequado de avaliação de cargos, com o objetivo de garantir uma estrutura salarial justa e coerente com os ideais da empresa. Durante a reunião, ele apresenta diferentes métodos e suas principais características. Considerando os diferentes métodos de avaliação de cargos apresentados pelo especialista durante a reunião, é correto afirmar que",
+  "options": [
+   "o método de escalonamento simples consiste em ordenar os cargos em um rol, de forma crescente ou decrescente, com base em um critério específico.",
+   "o método de categorias predeterminadas estabelece critérios com pesos relativos e atribui notas a cada cargo com base nesses critérios escolhidos.",
+   "o método de comparação por fatores realiza cotejo proporcional entre retorno financeiro de um cargo e a média ponderada dos cargos conexos.",
+   "o método de avaliação por pontos consiste em agrupar os cargos em classes com descrições previamente definidas, comparando as responsabilidades reais com as pretendidas.",
+   "o método de avaliação binária baseia-se na coleta de informações sobre cargos em empresas concorrentes de diferentes portes, incorporando esses dados à estrutura interna por meio de espelhamento de cargos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-70",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere que, durante uma reunião da equipe de Recursos Humanos de um órgão público, para discutir a adoção de uma nova metodologia de avaliação de desempenho, dois servidores discordem quanto ao modelo a ser implementado. Um deles defende a técnica da escolha forçada, enquanto o outro prefere o uso de escalas gráficas. Ambos utilizam argumentos técnicos em defesa de suas preferências. Com base nisso, é correto afirmar que:",
+  "options": [
+   "o servidor que defende a escolha forçada argumenta que essa técnica evita o efeito da generalização nas avaliações, ao passo que o defensor das escalas gráficas destaca a facilidade de comparação entre diversos funcionários.",
+   "o servidor favorável à escolha forçada justifica que o método permite a participação ativa do avaliado, enquanto o entusiasta das escalas gráficas argumenta que o método proporciona fácil retroação de dados ao avaliado.",
+   "o servidor apoiador da escolha forçada explica que o método garante simplicidade na montagem e facilidade de compreensão, enquanto o que apoia as escalas gráficas afirma que o método enfatiza os aspectos excepcionais de desempenho.",
+   "o servidor que aprova a escolha forçada explica que o método assegura uma análise de múltiplas perspectivas, enquanto o que apoia as escalas gráficas entende que o método enfatiza a percepção dos clientes internos e externos na avaliação.",
+   "o servidor defensor da escolha forçada alega que o método funciona como um complemento ideal às iniciativas de qualidade total, enquanto aquele que apoia as escalas gráficas afirma que o método garante profundidade e detalhamento na avaliação."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-77",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que contém os princípios consagrados na Lei nº 14.133/2021, no que concerne às licitações e contratações públicas.",
+  "options": [
+   "Economicidade, ponderação de interesses e pessoalidade.",
+   "Razoabilidade, improbidade administrativa e vinculação ao edital.",
+   "Proporcionalidade, moralidade e julgamento subjetivo das propostas.",
+   "Competitividade, planejamento e desenvolvimento nacional sustentável.",
+   "Segurança jurídica, supremacia do interesse público e direcionamento razoável."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-78",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, os órgãos e as entidades da Administração Pública deverão utilizar o sistema de registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP), para efeito de cadastro unificado de licitantes, na forma disposta em regulamento. Sobre o tema, à luz da mencionada Lei nº 14.133/2021, assinale a afirmativa correta.",
+  "options": [
+   "É permitido que o órgão ou a entidade licitante de cada ente federativo edite atos normativos para fins de exigir registro cadastral complementar a fim dos acessos a edital e anexos.",
+   "O sistema de registro cadastral unificado será público e deverá ser amplamente divulgado e estar permanentemente aberto aos interessados, dispensando, no entanto, o chamamento público pela internet, no mínimo, anual, para ingresso de novos interessados.",
+   "A Administração poderá realizar licitação restrita a fornecedores cadastrados, atendidos os critérios, as condições e os limites estabelecidos em regulamento, bem como a ampla publicidade dos procedimentos para o cadastramento, hipótese em que será admitido fornecedor que realize seu cadastro dentro do prazo previsto no edital para apresentação de propostas.",
+   "Ao requerer, a qualquer tempo, inscrição no cadastro ou a sua atualização, o interessado fornecerá os elementos necessários exigidos para habilitação previstos na Lei em questão, sendo vedada a divisão dos inscritos por categorias, segundo a qualificação técnica e econômico-financeira avaliada, ainda que por meio de regras objetivas divulgadas em sítio eletrônico oficial.",
+   "O interessado que requerer a inscrição no registro cadastral, mediante o fornecimento dos elementos necessários exigidos para habilitação previstos na lei de regência, poderá participar de processo licitatório até a decisão da Administração, situação em que para a celebração do contrato não se exigirá emissão do respectivo certificado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "pgmrioadministrativa-2025-80",
+  "exam": "pgmrioadministrativa",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Procuradoria (Administrativa)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Município do Rio de Janeiro pretende realizar as seguintes contratações: I. alienação de bens imóveis legalmente apreendidos a quem oferecer o maior lance; II. credenciamento para a prestação de serviço de reboque de automóveis, de todos os interessados que preencham os requisitos objetivos para tanto; III. aquisição de grande quantidade de bens comuns, considerados materiais de consumo, tais como produtos de limpeza, papel higiênico, bem como materiais de papelaria e escritório, destinados ao adequado funcionamento de suas repartições, mediante sistema de registro de preços. Considerando as modalidades de licitação e as hipóteses de contratações direta, previstas na Lei nº 14.133/2021, assinale a opção que apresenta a adequada correspondência a cada uma das situações descritas, segundo a ordem apresentada.",
+  "options": [
+   "I. Concorrência – II. Licitação dispensável – III. Leilão.",
+   "I. Leilão – II. Inexigibilidade de licitação – III. Pregão.",
+   "I. Licitação dispensável – II. Pregão – III. Concurso.",
+   "I. Pregão – II. Concorrência – III. Inexigibilidade de licitação.",
+   "I. Inexigibilidade de licitação – II. Concurso – III. Licitação dispensável."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-especialidade-administrativa-pgmcns203-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-procuradoria-gabarito-definitivo.pdf"
+ }
+]

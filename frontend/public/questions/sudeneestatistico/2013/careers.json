@@ -1,0 +1,324 @@
+[
+ {
+  "id": "sudeneestatistico-2013-41",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As idades de um grupo de indivíduos estão dadas a seguir: 20, 24, 32, 17, 45, 28, 31, 36, 40. A mediana dessas idades é",
+  "options": [
+   "30.",
+   "31.",
+   "32.",
+   "33.",
+   "34."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-42",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dada a amostra: 2,0; 3,0; 1,0; 2,0; 2,0, o valor observado da variância amostral que é um estimador não tendencioso da variância populacional é igual a",
+  "options": [
+   "0,4.",
+   "0,45.",
+   "0,5.",
+   "1,0.",
+   "1,25."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-43",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A urna I contém 30 bolas vermelhas e 20 bolas brancas. A urna II contém 6 bolas vermelhas e 5 brancas. Uma bola é selecionada ao acaso da urna I e colocada na urna II. Em seguida, uma bola é aleatoriamente retirada da urna II. A probabilidade de que a cor da bola retirada da urna II seja branca é igual a",
+  "options": [
+   "0,25.",
+   "0,4.",
+   "0,45.",
+   "0,5.",
+   "0,65."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-45",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para estudar a relação entre uma variável resposta Y e uma variável dependente X, foi obtida a reta de regressão a seguir: y = 2,4 + 0,36x Sabendo que as variâncias amostrais correspondentes a X e a Y foram iguais a 4,0 e 1,0, respectivamente, então o coeficiente de correlação amostral entre X e Y é igual a",
+  "options": [
+   "0,18.",
+   "0,36.",
+   "0,52.",
+   "0,64.",
+   "0,72."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-46",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Duas moedas honestas são lançadas. A probabilidade condicional de se obter duas “caras” sabendo que ao menos uma “cara” foi obtida é igual a",
+  "options": [
+   "1/4.",
+   "1/3.",
+   "1/2.",
+   "2/3.",
+   "3/4."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-49",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória X tem distribuição normal com média 10 e variância 5 e uma variável aleatória Y, independente de X, tem distribuição normal com média 10 e variância 4. A probabilidade de que o valor absoluto da diferença X – Y seja menor do que 1 é aproximadamente igual a",
+  "options": [
+   "0,13.",
+   "0,26.",
+   "0,39.",
+   "0,52.",
+   "0,65."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-50",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X e Y são independentes e identicamente distribuídas normal padrão, então a variável aleatória W = X/Y tem distribuição",
+  "options": [
+   "Cauchy com parâmetros 0 e 1.",
+   "N(0, 1).",
+   "t-Student com 1 grau de liberdade.",
+   "Beta com parâmetros 1 e 2.",
+   "Lognormal com parâmetros 0 e 1."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-52",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para estimar a proporção p de moradores de uma cidade favoráveis à realização de um certo evento de grande porte, uma amostra aleatória de 900 pessoas foi observada e mostrou, na amostra, 64% de pessoas favoráveis ao evento. Um intervalo de 95% de confiança para p será dado aproximadamente por",
+  "options": [
+   "(0,61; 0,67).",
+   "(0,58; 0,70).",
+   "(0,56; 0,72).",
+   "(0,53; 0,75).",
+   "(0,49; 0,79)."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-55",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X₁, X₂, ... Xₙ são variáveis aleatórias independentes e identicamente distribuídas Bernoulli(p), então a variável X₁ + X₂ + ... + Xₙ tem distribuição",
+  "options": [
+   "geométrica(p).",
+   "geométrica (np).",
+   "Poisson (np).",
+   "Bernoulli(np).",
+   "binomial (n, p)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-59",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a hipótese nula de independência entre duas variáveis qualitativas, uma tabela de contingência com 3 linhas e 4 colunas foi observada. Se Q é o valor da estatística qui-quadrado usual para esse problema, então, ao nível de significância de 5%, a hipótese de independência será rejeitada se Q > k. O valor de k é igual a",
+  "options": [
+   "21,026.",
+   "14,449.",
+   "14,067.",
+   "13,678.",
+   "12,592."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-64",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X e Y são duas variáveis aleatórias normais padrão independentes e se W = X² + Y², então W tem distribuição",
+  "options": [
+   "normal com média 0 e variância 4.",
+   "t-Student com 2 graus de liberdade.",
+   "normal com média 0 e variância 0,5.",
+   "qui-quadrado com 1 grau de liberdade.",
+   "qui-quadrado com 2 graus de liberdade."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-67",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se os modelos a seguir são casos particulares de Modelos Lineares Generalizados. I. Modelo de regressão linear clássico. II. Modelos de análise de variância e covariância. III. Modelo de regressão logística. Assinale:",
+  "options": [
+   "se apenas o modelo I estiver correto.",
+   "se apenas os modelos I e II estiverem corretos.",
+   "se apenas os modelos I e III estiverem corretos.",
+   "se apenas os modelos II e III estiverem corretos.",
+   "se todos modelos estiverem corretos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-69",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na amostragem por conglomerados, a eficiência de um conglomerado depende do grau de similaridade de seus elementos. Assim, torna-se importante criar medidas que indiquem o grau de similaridade dos elementos dentro dos conglomerados. Uma medida muito usada é",
+  "options": [
+   "o coeficiente de correlação intraclasse.",
+   "a variância combinada dos conglomerados.",
+   "o coeficiente de correlação linear usual para cada conglomerado.",
+   "a média ponderada das variâncias dos conglomerados.",
+   "a covariância combinada dos conglomerados."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudeneestatistico-2013-70",
+  "exam": "sudeneestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação à amostragem estratificada, assinale a afirmativa incorreta.",
+  "options": [
+   "Consiste em dividir a população sob estudo em grupos (os estratos) de acordo com algumas características conhecidas.",
+   "Em cada estrato é selecionada uma amostra, usualmente aleatória simples em proporções convenientes.",
+   "A amostragem estratificada tem por objetivo produzir estimativas mais precisas do que nos demais métodos bem como gerar estimativas para a população geral e para sub-populações.",
+   "Em geral, quanto mais parecidos (homogêneos) forem os elementos de cada estrato, menor a precisão dos estimadores.",
+   "A estratificação não produz, necessariamente, estimativas mais eficientes do que a amostragem aleatória simples."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ }
+]

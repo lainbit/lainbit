@@ -1,0 +1,360 @@
+[
+ {
+  "id": "tjpacontador-2020-35",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa contratou seguros no valor de R$ 210,00, em 1.º/9/2019, e apresentou as seguintes informações em 30/9/2019."
+   },
+   {
+    "text": "conta saldo em 1.º/9/2019 saldo em 30/9/2019 despesa de seguros R$ 0,00 R$ 320,00 seguros antecipados R$ 300,00 R$ 190,00 seguros a pagar R$ 80,00 R$ 130,00"
+   }
+  ],
+  "statement": "Consoante essas informações, assinale a opção que indica o montante que deve ter sido evidenciado na demonstração do fluxo do disponível a título de pagamento de seguros no mês de setembro de 2019.",
+  "options": [
+   "R$ 80,00",
+   "R$ 160,00",
+   "R$ 190,00",
+   "R$ 210,00",
+   "R$ 270,00"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-37",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A reclassificação de itens patrimoniais pode alterar os indicadores econômico-financeiros utilizados pelos usuários das demonstrações contábeis. Acerca da estrutura das demonstrações contábeis e dos indicadores, assinale a opção correta.",
+  "options": [
+   "Caso uma empresa reclassifique R$ 2.000,00 do subgrupo investimentos para o subgrupo imobilizado, cujos saldos antes da reclassificação correspondiam, respectivamente, a R$ 5.000,00 e R$ 8.000,00, o índice de liquidez corrente será majorado em 0,32.",
+   "A adoção de critérios de avaliação de estoques que reduzam o valor do estoque de mercadorias proporcionará uma redução no índice de liquidez seca.",
+   "A reclassificação de componentes de passivo circulante para passivo não circulante afetará o índice de liquidez corrente, mas não o índice de liquidez geral.",
+   "A margem bruta apurada sofrerá alterações caso a empresa esteja na condição de vendedora e obtenha um desconto para antecipação do pagamento de boletos emitidos por fornecedores.",
+   "O indicador fluxo operacional sobre lucro líquido sofrerá modificações caso a empresa possua variação negativa no saldo do ativo imobilizado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-38",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa adquiriu um instrumento financeiro no valor de R$ 300.000,00, com remuneração estabelecida de R$ 32.500,00 para o vencimento. No vencimento, esse título possuía valor justo de R$ 340.000,00."
+   }
+  ],
+  "statement": "Considerando essa situação e as normas acerca do reconhecimento, da mensuração e do registro das operações contábeis dessa natureza, assinale a opção correta.",
+  "options": [
+   "Se a empresa avaliar o título pelo custo amortizado na data do vencimento, ela deverá registrar os valores de R$ 7.500,00 e R$ 32.500,00 como receita de juros.",
+   "Se a empresa avaliar o instrumento financeiro pelo valor justo por meio de outros resultados abrangentes, ela deverá registrar um crédito de R$ 7.500,00 em conta de ajuste de avaliação patrimonial em seu patrimônio líquido e um crédito de R$ 32.500,00 na conta receita de juros.",
+   "Se a empresa avaliar o instrumento financeiro pelo valor justo por meio de resultado, ela deverá registrar apenas o crédito de R$ 40.000,00 em conta de ajuste de avaliação patrimonial em seu patrimônio líquido.",
+   "Se a empresa avaliar o instrumento financeiro pelo valor justo por meio de outros resultados abrangentes, ela deverá registrar um crédito de R$ 40.000,00 em conta de ajuste de avaliação patrimonial.",
+   "Se a empresa avaliar o instrumento financeiro pelo custo amortizado, o registro proporcionará um crédito de R$ 7.500,00 na conta de ajuste de avaliação patrimonial no patrimônio líquido da empresa e R$ 32.500,00 correspondentes a receita de juros na demonstração do resultado do exercício."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-39",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando as normas aplicáveis ao registro mensuração e evidenciação de investimento em coligada, em controlada e em empreendimento controlado em conjunto, assinale a opção correta.",
+  "options": [
+   "Caso o investimento em coligada seja mantido indiretamente por uma organização de capital de risco, essa entidade não poderá adotar a mensuração ao valor justo por meio do resultado para esses investimentos.",
+   "Uma empresa não é obrigada a aplicar o método da equivalência patrimonial aos investimentos dos quais detenha o controle individual, se a controladora estiver dispensada de elaborar demonstrações consolidadas por enquadramento em norma específica.",
+   "Ao investimento em controlada previamente classificado como mantido para venda, mas que tenha deixado de atender as condições estabelecidas para ser classificado como tal, deve ser aplicado o método da equivalência patrimonial de modo prospectivo, ou seja, a partir da data de sua reclassificação.",
+   "Caso um investimento em coligada torne-se investimento em controlada, a entidade deve substituir o método da equivalência patrimonial pelo método de custo e proceder à remensuração do interesse retido.",
+   "Os resultados decorrentes de transações ascendentes (upstream) entre a controlada e a controladora devem ser reconhecidos nas demonstrações contábeis da vendedora e nas demonstrações contábeis individuais da controladora, mesmo que os ativos transacionados estejam no balanço de adquirente pertencente ao grupo econômico."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-40",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "À luz da NBC TG 16 (R2), que estabelece o tratamento contábil para os estoques, assinale a opção correta, acerca do reconhecimento, da mensuração e do registro dos estoques.",
+  "options": [
+   "Os custos indiretos de produção que porventura não tenham sido alocados aos produtos devem ser reconhecidos como despesa do período em que ocorrem, de maneira identificada e sem transitar pelos estoques.",
+   "O custo do transporte do centro de distribuição à loja de venda não pode ser considerado como parte integrante do custo do estoque.",
+   "O valor pago destacadamente para rastreamento de mercadoria adquirida não pode ser incorporado ao custo dos estoques transportados.",
+   "Se adotado o método de varejo para mensuração de estoques, será considerada a margem líquida, para que o valor de custo seja reconfigurado para situações em que outro método não possa ser utilizado.",
+   "Os custos de transformação de estoques restringem-se aos custos diretamente relacionados com as unidades produzidas ou com as linhas de produção, como pode ser o caso da mão de obra direta."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-41",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A perda por desvalorização de um imóvel que não tenha sido reavaliado provoca efeitos presentes e futuros no patrimônio da entidade que detém o controle desse imóvel. Nesse sentido, de acordo com o Pronunciamento Técnico CPC 01 (R1) — Redução ao Valor Recuperável de Ativos —, um dos efeitos que tal desvalorização pode provocar é",
+  "options": [
+   "o reconhecimento imediato da perda em outros resultados abrangentes, no patrimônio líquido.",
+   "o reconhecimento da perda na demonstração de resultado do exercício em que se der a venda definitiva do imóvel.",
+   "o ajuste da despesa de depreciação em períodos futuros, com vistas a alocar o valor contábil revisado do imóvel, deduzido de seu valor residual, em base sistemática ao longo de sua vida útil remanescente.",
+   "o reconhecimento imediato de um passivo no valor total da perda.",
+   "o não reconhecimento de quaisquer ativos ou passivos fiscais diferidos relacionados à perda."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-42",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 25 — Provisões, Passivos Contingentes e Ativos Contingentes —, o procedimento contábil a ser adotado em relação ao reconhecimento contábil de ativos contingentes é",
+  "options": [
+   "reconhecer o ativo contingente no balanço patrimonial somente quando for provável a entrada de benefícios econômicos futuros para a empresa que detém o seu controle.",
+   "reconhecer o ativo contingente no balanço patrimonial somente quando a entrada de benefícios econômicos futuros se tornar praticamente certa, ocasião em que o referido ativo deixa de ser considerado contingente.",
+   "não reconhecer o ativo contingente no balanço patrimonial, mas divulgá-lo em notas explicativas quando for possível que esse ativo venha a gerar benefícios econômicos futuros para a empresa que detém o seu controle.",
+   "reconhecer o ativo contingente no balanço patrimonial sempre que houver alguma possibilidade de esse ativo gerar benefícios econômicos futuros para a empresa que detém o seu controle.",
+   "não reconhecer o ativo contingente no balanço patrimonial e somente divulgá-lo em notas explicativas quando a entrada de benefícios econômicos se tornar praticamente certa."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-43",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O adiantamento recebido de um cliente por um serviço que será prestado após o término do exercício social seguinte gera, para a empresa que irá prestar o serviço, uma disponibilidade de recursos cuja contrapartida é uma conta do balanço patrimonial que deve ser",
+  "options": [
+   "classificada no passivo não circulante e ajustada ao seu valor presente.",
+   "classificada no passivo circulante e ajustada ao seu valor presente somente se tal ajuste tiver efeito relevante.",
+   "classificada no passivo não circulante e ajustada ao seu valor presente somente se tal ajuste tiver efeito relevante.",
+   "classificada no passivo circulante e ajustada ao seu valor presente.",
+   "classificada no patrimônio líquido e ajustada ao seu valor presente."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-44",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 06 (R2) — Operações de Arrendamento Mercantil —, uma operação de arrendamento mercantil de longo prazo que não tenha como ativo subjacente um bem de baixo valor deve ser reconhecida no ativo da arrendatária mediante o registro do",
+  "options": [
+   "direito de uso do bem arrendado pelo seu valor de custo.",
+   "bem arrendado pelo seu valor de custo.",
+   "direito de uso do bem arrendado pelo seu valor justo.",
+   "direito de uso do bem arrendado pelo valor presente das contraprestações a pagar.",
+   "bem arrendado pelo valor presente das contraprestações a pagar."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-45",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta a conta do patrimônio líquido que, em decorrência da função que lhe foi atribuída pela legislação societária, pode apresentar tanto saldo credor quanto saldo devedor no balanço patrimonial.",
+  "options": [
+   "ações em tesouraria",
+   "prejuízos acumulados",
+   "capital a integralizar",
+   "ajustes de avaliação patrimonial",
+   "reservas de capital"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-46",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A existência de poder é um dos requisitos para um investidor ser considerado o controlador de uma investida e tornar-se sujeito à elaboração e à apresentação de demonstrações contábeis consolidadas. Segundo o Pronunciamento Técnico CPC 36 (R3) — Demonstrações Consolidadas —, tal poder estará presente sempre que o investidor",
+  "options": [
+   "detiver 50% ou mais do capital da investida.",
+   "exercer influência significativa sobre a investida.",
+   "detiver a maioria dos direitos de voto, sejam eles substantivos ou não.",
+   "for capaz de afetar os retornos dos seus investimentos na investida por meio do seu envolvimento no processo de gestão.",
+   "tiver a capacidade atual de dirigir as atividades relevantes da investida."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-47",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um dos pressupostos básicos do estudo que envolve a relação custo versus volume versus lucro (CVL) é que",
+  "options": [
+   "a quantidade vendida difere da quantidade produzida.",
+   "todos os custos de produção podem ser classificados como fixos ou variáveis, ou decompostos em seus componentes fixos e variáveis.",
+   "o preço do produto pode variar em função do nível de produção.",
+   "o custo variável unitário pode variar em função do nível de produção.",
+   "os custos fixos não permanecem os mesmos em todos os níveis de produção contemplados."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-48",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A compra à vista de mercadorias para revenda no curto prazo tem como efeito na capacidade de pagamento da empresa adquirente",
+  "options": [
+   "aumento do índice de liquidez corrente.",
+   "redução do capital circulante líquido.",
+   "redução do índice de liquidez geral.",
+   "redução do índice de liquidez seca.",
+   "aumento do índice de liquidez imediata."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-49",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 15 (R1) — Combinação de Negócios —, assinale a opção que indica o critério contábil a ser utilizado em uma combinação de negócios para mensurar uma obrigação decorrente de um financiamento industrial assumido pelo adquirente.",
+  "options": [
+   "valor presente",
+   "custo amortizado",
+   "valor de liquidação",
+   "valor realizável líquido",
+   "valor justo"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ },
+ {
+  "id": "tjpacontador-2020-50",
+  "exam": "tjpacontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Judiciário (Ciências Contábeis)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta um indicador cujo cálculo relaciona itens da demonstração do resultado do exercício com itens do balanço patrimonial.",
+  "options": [
+   "índice de endividamento geral",
+   "margem bruta",
+   "retorno sobre o investimento",
+   "imobilização dos capitais permanentes",
+   "liquidez corrente"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA005_PAG_7.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA005_PAG_7.PDF"
+ }
+]

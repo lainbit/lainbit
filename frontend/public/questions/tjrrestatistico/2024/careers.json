@@ -1,0 +1,288 @@
+[
+ {
+  "id": "tjrrestatistico-2024-37",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A amostra abaixo apresenta o número de filhos por casal numa determinada comunidade: 0 2 3 1 0 1 1 2 1 0 4 0 1 1 2 3 2 1 0 1"
+   }
+  ],
+  "statement": "O número mediano de filhos dessa amostra é igual a",
+  "options": [
+   "1",
+   "1,2",
+   "1,5",
+   "2,0",
+   "2,1"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-38",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A amostra abaixo apresenta o número de filhos por casal numa determinada comunidade: 0 2 3 1 0 1 1 2 1 0 4 0 1 1 2 3 2 1 0 1"
+   }
+  ],
+  "statement": "A variância dos dados de uma amostra pode ser definida como a média dos quadrados dos desvios em torno da média. Assim, a variância do número de filhos por casal é igual a",
+  "options": [
+   "1,21",
+   "2,04",
+   "2,18",
+   "2,32",
+   "2,58"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-39",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma urna contém oito bolas idênticas numeradas de 1 a 8. Se sortearmos duas bolas ao acaso dessa urna, com reposição, a probabilidade de que a soma dos dois números sorteados seja maior do que 13 é aproximadamente igual a",
+  "options": [
+   "0,03",
+   "0,06",
+   "0,09",
+   "0,12",
+   "0,15"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-45",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que o número de ocorrências de determinado evento ocorra no tempo de acordo com um processo Poisson com uma taxa média de 5 ocorrências por dia. Suponha ainda que uma ocorrência tenha acabado de ocorrer. Se X é o tempo decorrido até que a próxima ocorrência aconteça, então X tem distribuição",
+  "options": [
+   "exponencial com parâmetro 5.",
+   "exponencial com parâmetro 0,5.",
+   "Cauchy com parâmetros 5 e 24.",
+   "binomial com parâmetros n = 24 e p = 0,222.",
+   "binomial com parâmetros n = 5 e p = 0,1."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-46",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o experimento de sortear aleatoriamente, com reposição, dois números de uma urna que contém quatro bolas numeradas 1, 2, 3 e 4. Se X é número da primeira bola sorteada e Y é o maior dos dois números (se houver; se os dois números sorteados forem iguais, esse número é o valor observado de Y), a função de probabilidade acumulada conjunta no ponto (2; 3) é igual a",
+  "options": [
+   "2/16.",
+   "3/16.",
+   "4/16.",
+   "5/16.",
+   "6/16."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-47",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que, em dada população, 10% dos indivíduos apresentem determinada síndrome. Se uma amostra aleatória simples de tamanho 4, dessa população, for observada, então a probabilidade de que apenas um indivíduo sofra da referida síndrome é aproximadamente igual a",
+  "options": [
+   "0,05.",
+   "0,10.",
+   "0,20.",
+   "0,30.",
+   "0,40."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-48",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que, em dada população muito grande, 36% dos indivíduos sejam favoráveis a determinada proposta governamental. Se 100 indivíduos dessa população forem aleatoriamente sorteados, então a probabilidade de que, desses 100, ao menos 50 sejam favoráveis à referida proposta é aproximadamente igual a",
+  "options": [
+   "0,002.",
+   "0,09.",
+   "0,15.",
+   "0,20.",
+   "0,50."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-57",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a hipótese nula de que as probabilidades de classificação em cinco classes são todas igualmente prováveis, uma amostra de 200 indivíduos mostrou os seguintes resultados: Classe 1 2 3 4 5 Frequência 50 40 30 30 50 O valor da estatística qui-quadrado usual sob a hipótese nula é igual a",
+  "options": [
+   "8.",
+   "9.",
+   "10.",
+   "11.",
+   "12."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-60",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para se avaliar se duas amostras independentes, obtidas de diferentes fontes, podem ser supostas como oriundas de uma mesma variável aleatória populacional, os seguintes dados foram observados: • Amostra 1: 35 40 45 46 56 60 100 • Amostra 2: 22 44 61 66 70 75 82 90 92 98 Se o pesquisador usar o teste U de Wilcoxon – Mann – Whitney, então o valor da estatística U para esse problema é igual a",
+  "options": [
+   "3.",
+   "15.",
+   "20.",
+   "22.",
+   "48."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-61",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Há casos em que devemos pensar numa população dividida em subpopulações ou estratos, sendo conveniente supor que a variável de interesse se comporta de modo bem diferente de estrato em estrato, mas com comportamento razoavelmente homogêneo dentro de cada estrato. Em tais casos, o sorteio dos elementos da amostra deve levar em conta a existência dos estratos. Para evitar problemas com seleções mal feitas pode-se adotar a amostragem estratificada. Avalie se as seguintes afirmativas acerca da amostragem estratificada são verdadeiras (V) ou falsas (F). ( ) A amostragem estratificada especifica quantos elementos da amostra serão retirados em cada estrato. Frequentemente consideram-se três tipos de amostragem estratificada: uniforme, proporcional e ótima. ( ) Na amostragem estratificada uniforme, um mesmo número de elementos é sorteado em cada estrato. ( ) Na amostragem proporcional, o número de elementos sorteados em cada estrato é proporcional ao número de elementos existentes no estrato. ( ) A amostragem estratificada ótima seleciona, em cada estrato, um número de elementos proporcional ao número de elementos do estrato e também à variação da variável de interesse no estrato, medida pelo seu desvio padrão. As afirmativas são, respectivamente,",
+  "options": [
+   "V – F – F – V.",
+   "V – V – F – V.",
+   "F – F – V – F.",
+   "F – V – V – F.",
+   "V – V – V – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-65",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No estudo de um modelo de regressão linear simples, avalie se os principais problemas que podem ser detectados por intermédio da análise dos resíduos incluem, entre outros: I. Não-linearidade da relação entre as variáveis. II. Não normalidade dos erros. III. Variância não-constante dos erros (heterocedasticidade). IV. Correlação entre os erros. V. Presença de outliers ou observações atípicas. Estão corretos os problemas",
+  "options": [
+   "I, II, III e IV, apenas.",
+   "II, III, IV e V, apenas.",
+   "I, II e III, apenas.",
+   "III, IV e V, apenas.",
+   "I, II, III, IV e V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ },
+ {
+  "id": "tjrrestatistico-2024-69",
+  "exam": "tjrrestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma vila tem 50 moradores, dos quais 20 são do sexo masculino. Se 5 desses moradores serão aleatoriamente sorteados, sem reposição, a probabilidade de que 3 sejam do sexo masculino é aproximadamente igual a",
+  "options": [
+   "0,10.",
+   "0,17.",
+   "0,23.",
+   "0,31.",
+   "0,41."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111t01-analista-judiciario-estatistica.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrr_gabarito_definitivo_v3.pdf"
+ }
+]

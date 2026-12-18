@@ -1,0 +1,52 @@
+[
+ {
+  "id": "mpgoinformatica-2024-40",
+  "exam": "mpgoinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Informática",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "No que se refere às atribuições do presidente da República, à fiscalização contábil, financeira e orçamentária e ao processo legislativo no âmbito do Poder Legislativo, bem como às funções essenciais à justiça, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Ministério Público da União (MPU), ao qual compete fiscalizar a aplicação de quaisquer recursos repassados pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, aos demais entes federativos e às concessionárias de serviço público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MP_GO_24_SERVIDOR/arquivos/964_MPGO_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MP_GO_24_SERVIDOR/arquivos/GAB_DEFINITIVO_964_MPGO_CG2_01.PDF"
+ },
+ {
+  "id": "mpgoinformatica-2024-50",
+  "exam": "mpgoinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base na Lei de Acesso à Informação (Lei n.º 12.527/2011) e na Lei Geral de Proteção de Dados Pessoais — LGPD (Lei n.º 13.709/2018), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Consoante a Lei de Acesso à Informação, apenas pessoas físicas podem formular pedidos de acesso à informação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MP_GO_24_SERVIDOR/arquivos/964_MPGO_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MP_GO_24_SERVIDOR/arquivos/GAB_DEFINITIVO_964_MPGO_CG2_01.PDF"
+ }
+]

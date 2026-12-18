@@ -1,0 +1,477 @@
+[
+ {
+  "id": "trebacontador-2017-22",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Previstas na estrutura conceitual, as características qualitativas de melhoria da informação contábil incluem, além de comparabilidade,",
+  "options": [
+   "materialidade, representação fidedigna e verificabilidade.",
+   "compreensibilidade, relevância, representação fidedigna.",
+   "compreensibilidade, verificabilidade e tempestividade.",
+   "compreensibilidade, representação fidedigna e representatividade.",
+   "confiabilidade, tempestividade e verificabilidade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-26",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Um bem foi vendido à vista e o pagamento foi realizado em dinheiro. No balanço patrimonial da entidade que o vendeu, o referido bem foi classificado como ativo não circulante imobilizado."
+   }
+  ],
+  "statement": "Nesse caso, o impacto da venda do bem na demonstração de fluxo de caixa da entidade que o vendeu será",
+  "options": [
+   "o consumo de recursos decorrente de atividade de investimento.",
+   "a geração de recursos decorrente de atividade operacional.",
+   "o consumo de recursos decorrente de atividade operacional.",
+   "a geração de recursos decorrente de atividade de financiamento.",
+   "a geração de recursos decorrente de atividade de investimento."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-27",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O valor do custo de aquisição de estoques compreende o preço de compra",
+  "options": [
+   "acrescidos dos tributos, exceto os recuperáveis, e os custos de transporte diretamente atribuíveis à aquisição, deduzidos os descontos comerciais.",
+   "acrescidos dos tributos, exceto os recuperáveis, deduzidos os custos de transporte e de seguro atribuíveis à aquisição.",
+   "deduzidos todos os impostos, os custos de transporte diretamente atribuíveis à aquisição e os descontos comerciais.",
+   "sem deduções ou acréscimos decorrentes do valor descrito na nota fiscal de aquisição.",
+   "deduzidos todos os tributos incidentes sobre a mercadoria e acrescidos os custos de armazenagem."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-28",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme o Pronunciamento CPC 46, na mensuração do valor justo de um ativo, deve-se garantir que",
+  "options": [
+   "a negociação do ativo seja realizada em uma transação não forçada entre os participantes do mercado — principal ou o mais vantajoso — de venda do ativo.",
+   "a entidade seja capaz de vender o ativo na data de mensuração realizada no mercado principal, sob pena de invalidação do fato contábil.",
+   "o valor justo, ou seja, o valor que seria recebido pela venda de um ativo seja contabilizado após a transação e corresponda ao preço que seria pago pela entidade para reposição.",
+   "a entidade tenha observado as restrições para a venda ou o uso do ativo, desconsiderando, nessa situação, características relacionadas à condição e à localização do ativo.",
+   "o ativo a ser mensurado ao valor justo seja um ativo individual, e não um grupo de ativos, como, por exemplo, uma unidade geradora de caixa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-29",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um item patrimonial que atenda aos requisitos para ser reconhecido como ativo imobilizado no balanço patrimonial de uma companhia aberta deve ser mensurado por seu custo. Na ocasião do reconhecimento contábil, deve-se incluir no cálculo do custo do ativo imobilizado o valor",
+  "options": [
+   "do custo incorrido por ocasião da manutenção periódica do ativo imobilizado.",
+   "do custo de realocação ou reinstalação do ativo imobilizado adquirido.",
+   "da estimativa inicial dos custos com que o adquirente do ativo imobilizado terá de arcar no futuro para desmontar e remover o item adquirido e para restaurar o local em que o bem está localizado.",
+   "do imposto recuperável e incidente no momento da compra do ativo imobilizado.",
+   "do custo incorrido no período em que o ativo imobilizado ainda não estava sendo utilizado pela empresa, embora já estivesse apto a operar da forma pretendida pela administração."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-30",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O pronunciamento técnico do Comitê de Pronunciamentos Contábeis (CPC) que trata da redução ao valor recuperável de ativo estabelece que as empresas avaliem, ao fim de cada período de reporte contábil, se existe indicação de que um ativo possa ter sofrido alguma espécie de desvalorização. Considerando-se essas informações, é correto afirmar que a redução do valor contábil de um ativo ocorrerá quando",
+  "options": [
+   "o valor contábil do patrimônio líquido da empresa for inferior ao valor de suas ações no mercado de bolsa.",
+   "o valor de mercado do ativo cair, como resultado do seu uso, em condições normais, pela empresa.",
+   "um ativo cuja vida útil tenha sido inicialmente considerada indefinida passar por nova avaliação que constate que a sua vida útil é de fato finita.",
+   "o relatório interno da empresa indicar que o desempenho econômico do ativo permanecerá dentro do esperado.",
+   "as taxas de juros de mercado, que servem de base para o cálculo da taxa de desconto utilizada pela empresa para fins de cálculo do valor em uso de um ativo, sofrerem redução significativa de valor durante o período."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-31",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Por meio de um contrato de cessão de direitos autorais, uma editora que está sujeita às regras contábeis estabelecidas pelo CPC adquire o direito de publicar, com exclusividade, determinada obra pelo prazo de cinco anos, esperando um retorno de 10% ao ano sobre o capital investido."
+   }
+  ],
+  "statement": "Considerando os preceitos do pronunciamento contábil do CPC que disciplinam o reconhecimento, a mensuração e a evidenciação de ativos intangíveis, assinale a opção correta a respeito da situação apresentada.",
+  "options": [
+   "O reconhecimento inicial dos direitos autorais adquiridos pela editora deve ser feito com base no valor de mercado, independentemente do valor negociado entre as partes no momento da transação.",
+   "Dada a expectativa de retorno de 10% ao ano, permite-se que não se aplique o teste de valor recuperável de ativo aos direitos autorais adquiridos pela editora.",
+   "Os direitos autorais adquiridos não estão sujeitos à amortização periódica de seu valor.",
+   "As características dos direitos autorais adquiridos revelam que eles não podem ser considerados ativos identificáveis para fins de reconhecimento contábil desses ativos.",
+   "As condições da contratação indicam que a editora passou a ter o controle sobre os direitos autorais por ela adquiridos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-32",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Provavelmente em decorrência da ingestão de alimentos contaminados servidos em uma festa de casamento em 2015 pela empresa contratada para realizar o evento, cinco pessoas faleceram. Procedimentos legais foram instaurados pelos familiares dos falecidos para exigir indenização da entidade promotora da festa, que decidiu encarar a disputa judicialmente. Por ocasião da elaboração das demonstrações contábeis do exercício encerrado em 31 de dezembro de 2015, os advogados da empresa avaliaram ser provável que a decisão da justiça fosse desfavorável à empresa. Com base na jurisprudência, os advogados puderam estimar o valor a ser desembolsado pela empresa em caso de sentença desfavorável."
+   }
+  ],
+  "statement": "Nessa situação hipotética, conforme o previsto pelo CPC, recomenda-se para a empresa, como procedimento contábil,",
+  "options": [
+   "o reconhecimento de provisão ativa com base na melhor estimativa do valor que será exigido para liquidar a obrigação.",
+   "o reconhecimento de provisão passiva com base na melhor estimativa do valor que será exigido para liquidar a obrigação.",
+   "a divulgação de passivo contingente em notas explicativas.",
+   "a não divulgação do fato em notas explicativas e o não reconhecimento do registro do evento em contas patrimoniais.",
+   "o reconhecimento de passivo contingente com base na melhor estimativa do valor que será exigido para liquidar a obrigação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-33",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em maio de 2017, determinada companhia aberta recebeu, sem ônus, R$ 7.500.000 relativos à subvenção para investimentos no âmbito da Superintendência de Desenvolvimento do Nordeste (SUDENE) e da Superintendência de Desenvolvimento da Amazônia (SUDAM)."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a companhia deve registrar a referida subvenção, na data da transação, em conta de",
+  "options": [
+   "passivo.",
+   "receita.",
+   "reservas de incentivos fiscais.",
+   "reservas de capital.",
+   "outros resultados abrangentes."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-34",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta o critério a ser considerado pelas companhias abertas para a mensuração de suas receitas de prestação de serviços.",
+  "options": [
+   "valor justo da contraprestação recebida ou a receber, considerando-se a dedução de quaisquer descontos comerciais e bonificações concedidos pela entidade ao comprador",
+   "custo corrente da contraprestação recebida ou a receber, considerando-se todos os gastos envolvidos na transação",
+   "valor realizável líquido do serviço, considerando-se a dedução de todos os custos necessários à prestação do serviço ao cliente",
+   "valor justo do serviço prestado, considerando-se o preço médio praticado no mercado na data da transação",
+   "custo do serviço, considerando-se todos os gastos necessários ao atendimento do que foi contratado com o cliente"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-45",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "É responsabilidade da administração pública regular a prática de ato ou a abstenção de fato por meio da limitação ou regulação de direito, interesse ou liberdade. Para essa finalidade, utiliza-se",
+  "options": [
+   "a taxa de polícia.",
+   "o preço público.",
+   "a contribuição de melhoria.",
+   "a contribuição social.",
+   "a taxa de serviço."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-46",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Determinado ato jurídico realizado dentro do território nacional resultou em transferência financeira de uma parte a outra, tendo sido classificado como fato gerador do imposto de competência da União sobre renda e proventos de qualquer natureza."
+   }
+  ],
+  "statement": "Nesse caso, a classificação do ato como fato gerador do imposto foi afetada pela",
+  "options": [
+   "natureza da operação.",
+   "forma de percepção dos recursos oriundos do ato.",
+   "denominação da receita auferida.",
+   "localização em que o ato se considera realizado.",
+   "nacionalidade das partes."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-47",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Considerando que determinada pessoa jurídica tenha sido tributada no imposto sobre a renda de pessoas jurídicas com base no lucro real, julgue os seguintes itens."
+   },
+   {
+    "text": "I O critério para a determinação da base de cálculo da contribuição social sobre o lucro líquido (CSLL) será o lucro real."
+   },
+   {
+    "text": "II A base de cálculo da CSLL será determinada em períodos de apuração semestrais."
+   },
+   {
+    "text": "III A periodicidade de pagamento adotada pela referida pessoa jurídica para o imposto sobre a renda determina a periodicidade de pagamento da CSLL."
+   },
+   {
+    "text": "IV Nos casos de incorporação, fusão ou cisão, a apuração da base de cálculo da CSLL será efetuada na data do levantamento das demonstrações financeiras."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "I e IV.",
+   "II e III.",
+   "III e IV."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-48",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considere que determinada pessoa jurídica esteja sujeita ao regime de não cumulatividade da COFINS. Nessa situação, a base de cálculo dessa contribuição incluirá receitas",
+  "options": [
+   "de serviços nas operações em conta própria.",
+   "auferidas na revenda de mercadorias em relação às quais a COFINS seja exigida da empresa vendedora.",
+   "referentes a vendas canceladas.",
+   "correspondentes a recuperações de créditos baixados que não representem novas receitas.",
+   "não operacionais decorrentes da venda de ativos permanentes."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-49",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Na caracterização da hipótese de incidência do imposto sobre serviços (ISS), o conceito de serviço",
+  "options": [
+   "envolve uma obrigação de transmissão de posse.",
+   "pressupõe obrigatoriamente a existência de pagamento.",
+   "trata de identificador de bens intangíveis.",
+   "se manifesta em apenas uma etapa da circulação do bem.",
+   "independe da quantidade de agentes envolvidos na prestação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-50",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Determinada pessoa física prestou serviços de natureza urbana ou rural, em caráter eventual e sem a intermediação de sindicatos, a uma ou mais empresas, sem relação de emprego."
+   }
+  ],
+  "statement": "Nessa situação, a referida pessoa física deverá contribuir para a previdência na qualidade de",
+  "options": [
+   "segurado facultativo.",
+   "trabalhador avulso.",
+   "empregado doméstico.",
+   "contribuinte individual.",
+   "segurado empregado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-51",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A respeito da retenção de tributos nos pagamentos efetuados pelos órgãos públicos, julgue os itens seguintes."
+   },
+   {
+    "text": "I Pessoas jurídicas de direito privado são equiparadas aos órgãos da administração pública federal para efeito de retenção na fonte de impostos e contribuições, se a União detiver a maioria do capital social sujeito a voto da entidade, se a entidade receber recursos do Tesouro Nacional e se estiver obrigada a utilizar o sistema integrado de administração financeira do governo federal."
+   },
+   {
+    "text": "II No caso de fornecimento de bens ou de prestação de serviços amparados por isenção do imposto de renda, fica dispensada a retenção na fonte dos demais impostos e contribuições."
+   },
+   {
+    "text": "III A retenção na fonte realizada em decorrência do enquadramento do contribuinte como entidade da administração pública dispensa, em relação aos pagamentos efetuados, as demais retenções previstas na legislação do imposto de renda."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ },
+ {
+  "id": "trebacontador-2017-52",
+  "exam": "trebacontador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considere que determinada pessoa jurídica seja intermediária de serviço proveniente do exterior tributado pelo ISS. Nessa situação,",
+  "options": [
+   "o imposto deve ser recolhido apenas em relação aos custos incorridos no país.",
+   "o valor dos materiais fornecidos deve ser excluído da base de cálculo do imposto.",
+   "ao município cabe definir a responsabilidade pelo crédito tributário.",
+   "a referida pessoa jurídica está isenta da responsabilidade pelo crédito tributário, por não ser o fornecedor do serviço.",
+   "a atribuição de responsabilidade supletiva é irrelevante para a responsabilidade do contribuinte principal."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_003_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_003_01.pdf"
+ }
+]

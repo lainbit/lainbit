@@ -1,0 +1,48 @@
+[
+ {
+  "id": "pmerjmedico-2025-41",
+  "exam": "pmerjmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Médico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Lucas, médico, interessado em ingressar nos quadros da Polícia Militar, passou a analisar as disposições constitucionais aplicáveis à instituição com o objetivo de melhor entender seu funcionamento e sua organização.\nDe acordo com a narrativa e considerando as disposições da Constituição Federal, avalie as afirmativas a seguir.\nI. Às polícias militares incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais.\nII. Às polícias civis cabem a polícia ostensiva e a preservação da ordem pública.\nIII. Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/s01-06-oficial-medico-clinica-medicas01-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmerjepao2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "pmerjmedico-2025-48",
+  "exam": "pmerjmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Médico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal, os Estados organizarão sua Justiça observados os princípios estabelecidos no texto constitucional.\nNesse cenário, considerando as disposições da Constituição Federal, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) Aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios aplica-se o que for fixado em lei específica do respectivo ente estatal. ( ) Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças. ( ) Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares, cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e julgar os demais crimes militares.\nAs afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "V – V – F.",
+   "F – V – F.",
+   "V – F – V.",
+   "V – V – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/s01-06-oficial-medico-clinica-medicas01-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmerjepao2024_gabarito_definitivo.pdf"
+ }
+]

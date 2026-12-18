@@ -1,0 +1,439 @@
+[
+ {
+  "id": "amazulestatistico-2026-33",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere um experimento aleatório qualquer e dois resultados possíveis, denominados Evento A e Evento B, onde P(A) é a probabilidade de o evento A ocorrer e P(B) é a probabilidade de o evento B ocorrer. É correto afirmar que",
+  "options": [
+   "P(A|B)=P(A∪B)/P(B)=P(A).P(B|A)/P(B)",
+   "P(A|B)=P(A∩B)/P(A)=P(A).P(B|A)/P(A)",
+   "P(A|B)=P(A∩B)/P(B)=P(B).P(B|A)/P(B)",
+   "P(A|B)=P(A∪B)/P(B)=P(B).P(B|A)/P(B)",
+   "P(A|B)=P(A∩B)/P(B)=P(A).P(B|A)/P(B)"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-34",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um analista, ao avaliar os custos diários de produção de uma empresa de autopeças, constatou que a distribuição dos dados apresentava assimetria moderada. A amostra foi composta por 50 dias de produção. Os analistas de qualidade calcularam que o custo médio diário é de R$ 4.250,00 e que o custo mediano é de R$ 4.000,00. Segundo a relação empírica de Pearson para assimetria, o valor aproximado do custo modal (Mo) e o tipo de assimetria da distribuição são:",
+  "options": [
+   "R$3.200,00; assimetria positiva.",
+   "R$3.500,00; assimetria positiva.",
+   "R$3.800,00; assimetria negativa.",
+   "R$4.000,00; assimetria negativa.",
+   "R$4.300,00; assimetria positiva."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-35",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa de navegação marítima está avaliando o desempenho de sua frota comercial. Para isso, foram coletadas informações de 120 viagens realizadas no último trimestre. Para cada viagem, os analistas registraram: 1. Tipo de embarcação utilizada: cargueiro leve, cargueiro médio, cargueiro pesado 2. Tempo total de viagem (em horas) 3. Classificação do estado do mar no momento da partida: calmo, moderado, agitado 4. Consumo total de combustível (em litros) 5. Código do porto de destino (ex.: 01 = Santos, 02 = Rio de Janeiro, 03 = Itajaí etc.) Com base nas definições de tipos de variáveis e níveis de mensuração, assinale a opção que apresenta corretamente a classificação de cada variável, respectivamente.",
+  "options": [
+   "qualitativa ordinal, quantitativa intervalo, qualitativa nominal, quantitativa razão, quantitativa nominal.",
+   "qualitativa nominal, quantitativa ordinal, qualitativa ordinal, quantitativa razão, qualitativa nominal.",
+   "qualitativa nominal, quantitativa razão, qualitativa ordinal, quantitativa razão, qualitativa nominal.",
+   "quantitativa nominal, quantitativa razão, qualitativa intervalo, quantitativa ordinal, qualitativa ordinal.",
+   "qualitativa nominal, quantitativa intervalo, quantitativa ordinal, quantitativa intervalo, qualitativa razão"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-37",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma estação de monitoramento, certos eventos aleatórios são registrados ao longo do dia. Sabe-se que esses registros seguem um processo de Poisson, ocorrendo em média 6 vezes por dia. Considere que um desses eventos acabou de ser observado. Seja X o intervalo de tempo que levará até que o próximo registro aconteça. Assinale a opção que apresenta corretamente a distribuição de probabilidade associada à variável X.",
+  "options": [
+   "exponencial, com parâmetro 0.6",
+   "exponencial, com parâmetro 6",
+   "binomial com parâmetros n = 20 e p = 0,12.",
+   "binomial com parâmetros n = 5 e p = 0,01.",
+   "Cauchy com parâmetros 6 e 20."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-38",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam X e Y variáveis aleatórias independentes, com distribuições X~N(8, 4) e Y~N(6, 4). Então, a diferença (X – Y) segue uma distribuição normal cuja média e variância são, respectivamente,",
+  "options": [
+   "2 e 8",
+   "2 e 16",
+   "14 e 8",
+   "14 e 16",
+   "-2 e 16"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-39",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere as seguintes proposições a respeito das vantagens e da adequação do uso da amostragem por conglomerados: I. Essa técnica tende a reduzir o custo por unidade entrevistada, sobretudo em pesquisas realizadas em áreas extensas, nas quais a dispersão geográfica dos indivíduos elevaria consideravelmente o gasto com deslocamento e logística. II. O delineamento amostral torna-se mais simples, já que, na etapa inicial de seleção, não é necessário possuir um cadastro completo de todos os elementos da população; é suficiente dispor de uma listagem atualizada apenas dos conglomerados. III. A eficiência estatística pode ser maior (com variâncias menores) quando os membros de um mesmo conglomerado apresentam elevada semelhança em relação à variável de interesse, aumentando a homogeneidade interna do grupo. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-40",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A respeito da técnica de amostragem estratificada, analise os itens a seguir: I. A utilização da amostragem estratificada tem como objetivo elevar a precisão das estimativas e possibilita obter resultados tanto para o conjunto total da população quanto para cada estrato individualmente. II. A precisão tende a aumentar quando os elementos de um mesmo estrato apresentam alta similaridade entre si, ou seja, quando os estratos são internamente homogêneos. III. A amostragem estratificada não garante, em todos os casos, estimativas mais precisas do que as obtidas por amostragem aleatória simples. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-42",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os pressupostos do modelo de regressão linear simples influenciam diretamente as propriedades dos estimadores obtidos por Mínimos Quadrados Ordinários (MQO), Melhor Estimador Linear Não Tendencioso (BLUE) e Máxima Verossimilhança (MV). Nesse cenário, é correto afirmar que",
+  "options": [
+   "a construção dos estimadores BLUE e MV depende diretamente dos pressupostos do modelo, enquanto os estimadores MQO não.",
+   "a normalidade dos erros pode ser dispensada para garantir as propriedades assintóticas dos estimadores MQO.",
+   "a eficiência dos estimadores MQO independe da sua equivalência com os estimadores BLUE correspondentes.",
+   "os pressupostos de heterocedasticidade e ausência de autocorrelação são essenciais para a consistência dos estimadores MV.",
+   "o pressuposto de que a variável explicativa é não estocástica afeta a consistência dos estimadores MQO e MV, sem impactar os estimadores BLUE."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-43",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estudo clínico visa determinar a eficácia de uma intervenção dietética. Para cada sujeito da pesquisa, o peso corporal foi registrado antes do início da dieta e após um período determinado de sua aplicação. Considerando que as duas amostras de peso (inicial e final) são coletadas dos mesmos indivíduos, assinale a opção que apresenta o teste de hipótese mais adequado para avaliar se houve uma diferença estatisticamente significativa na média de peso.",
+  "options": [
+   "Teste para a diferença entre duas médias, assumindo que as amostras são independentes.",
+   "Teste para avaliar se a dispersão (variância) de uma amostra difere da dispersão de outra amostra.",
+   "Teste para a comparação de duas médias, utilizando o pressuposto de amostras dependentes (pareadas).",
+   "Teste para comparar a proporção (frequência) de uma única amostra com um valor populacional predefinido.",
+   "Teste para comparar a média de uma única amostra com um valor populacional conhecido"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-44",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa de energia deseja prever a demanda mensal de eletricidade para os próximos 12 meses, a fim de planejar sua capacidade de produção. Os analistas observam que: A série histórica de consumo dos últimos 10 anos apresenta tendência crescente, associada ao aumento populacional e industrial da região. Há um comportamento sazonal bem-marcado, com picos nos meses de verão devido ao uso de ar-condicionado. A série também sofre impactos abruptos em anos específicos, como crises hídricas ou campanhas governamentais de redução de consumo. O gestor está em dúvida sobre qual modelo utilizar para obter um ajuste adequado e garantir uma análise cuidadosa dos erros de previsão. Considerando as características da série e os métodos apropriados para lidar com tendência, sazonalidade e intervenções, assinale a opção que apresenta corretamente o modelo mais adequado para analisar a série e produzir previsões confiáveis.",
+  "options": [
+   "Utilizar um modelo de suavização exponencial simples, adequado para séries localmente constantes, ignorando tendência e sazonalidade.",
+   "Aplicar um modelo de regressão linear simples, considerando apenas a tendência de longo prazo, sem tratar a sazonalidade.",
+   "Utilizar um modelo ARIMA sem termos sazonais, pois a diferenciação já elimina automaticamente qualquer padrão sazonal.",
+   "Empregar um modelo SARIMA ou um modelo de função de transferência com análise de intervenção, pois contemplam tendência, sazonalidade e alterações estruturais na série.",
+   "Utilizar apenas Mínimos Quadrados Generalizados, pois são suficientes para modelar qualquer tipo de irregularidade na série temporal, incluindo sazonalidade e intervenções."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-46",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O recém-nascido Henrique foi avaliado ao nascer, e seu peso era de 3.475 gramas. Em uma maternidade de referência, o peso de recém-nascidos segue uma Distribuição Normal com média (μ) de 3.600 gramas e desvio-padrão (σ) de 300 gramas. Assinale a opção que apresenta corretamente a probabilidade de um recém-nascido ter um peso entre a média e o peso de Henrique, P(3.475 < X < 3.600). Considere as seguintes informações da distribuição normal padrão: P(Z < 0) = 0,500 e P(Z < −0,42) = 0,338.",
+  "options": [
+   "0,162",
+   "0,194",
+   "0,230",
+   "0,274",
+   "0,321"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-47",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação aos problemas listados que podem ser identificados por meio da análise dos resíduos em um modelo de regressão linear simples, analise os itens a seguir: I. Normalidade dos erros (resíduos). II. Heterocedasticidade (variância não-constante dos erros). III. Correlação entre os erros, especialmente em séries temporais. IV. Presença de outliers. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III eIV, apenas",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-50",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na modelagem de séries temporais financeiras e econômicas, o uso da metodologia ARIMA é fundamental. Analise as afirmações a seguir sobre a aplicação, capacidade e pressupostos desse modelo e assinale (V) para verdadeira e (F) para falsa. ( ) Ciclo de Construção: A metodologia Box-Jenkins para o desenvolvimento de um modelo ARIMA emprega um processo cíclico e adaptativo. A ordem correta das etapas desse processo é: especificação da estrutura, estimação dos parâmetros, identificação da necessidade de ajustes e, por fim, verificação do modelo final. ( ) Estacionariedade e Aplicação: A família de modelos ARIMA é estatisticamente robusta para modelar séries temporais que exibem estacionariedade (ARIMA(p, 0, q)) e aquelas que exibem não-estacionariedade (quando a diferenciação d ≥ 1), contanto que o comportamento da série não seja exponencialmente crescente ou divergente. ( ) Pressupostos de Resíduos: O problema de heterocedasticidade (variância não constante) nos resíduos de um modelo ARIMA não compromete a qualidade das estimativas dos parâmetros (que permanecem não-viesados), portanto, não representa uma preocupação significativa na avaliação da acurácia das previsões. A sequência correta, de cima para baixo, é",
+  "options": [
+   "F – V – F.",
+   "F – F – F.",
+   "V – V – F.",
+   "V – F – F.",
+   "F – F – V."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-51",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa marítima treinou seus marinheiros com um novo protocolo de segurança para evacuação em caso de emergência. Antes do treinamento, cada marinheiro foi avaliado quanto à sua capacidade de seguir corretamente o procedimento (classificado como \"Adequado\" ou \"Inadequado\"). Após o treinamento, os mesmos marinheiros foram avaliados novamente, usando as mesmas categorias. A empresa deseja saber se o novo protocolo aumentou significativamente a proporção de marinheiros que executam o procedimento de forma adequada. Considerando que os dados vêm dos mesmos indivíduos e são dicotômicos, assinale a opção que apresenta corretamente o teste estatístico que deve ser utilizado.",
+  "options": [
+   "Teste McNemar",
+   "Teste do Sinal",
+   "Teste Mann-Whitney",
+   "Teste Qui-quadrado de Independência",
+   "Teste t de Student"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-52",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere três caixas, C1, C2 e C3, contendo diferentes tipos de doces. Um doce é escolhido ao acaso de uma caixa que também foi escolhida ao acaso. Verificou-se que o doce escolhido é de chocolate. Dados: Caixa C1: 5 doces de caramelo, 3 doces de frutas e 2 doces de chocolate. Caixa C2: 2 doces de caramelo, 1 doce de fruta e 7 doces de chocolate. Caixa C3: 4 doces de caramelo, 4 doces de fruta e 1 doce de chocolate. A probabilidade de o doce de chocolate ter vindo da C1 é",
+  "options": [
+   "0,198",
+   "0,218",
+   "0,256",
+   "0,309",
+   "0,334"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-54",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um determinado tipo de bateria é produzido por duas linhas de montagem, L₁ e L2. A linha L₁, possui uma capacidade de produzir quatro vezes mais baterias do que a linha L2. Sabe-se, através do controle de qualidade que 2% das baterias produzidas por L₁ são defeituosas e 5% das baterias produzidas por L2 são defeituosas. Todas as baterias das duas linhas são enviadas a um depósito central. Se uma bateria for retirada aleatoriamente desse depósito, a probabilidade de essa bateria ser defeituosa é",
+  "options": [
+   "0,016",
+   "0,018",
+   "0,020",
+   "0,024",
+   "0,026"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-56",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma urna contém dez bolas idênticas, numeradas de 1 a 10. Três bolas são sorteadas ao acaso, com reposição, ou seja, cada bola pode ser escolhida novamente nos sorteios seguintes. Qual é a probabilidade de que a soma dos três números sorteados seja maior que 10?",
+  "options": [
+   "0,880",
+   "0,900",
+   "0,930",
+   "0,950",
+   "0,980"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-58",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Extraiu-se uma amostra Z de uma população Normal, onde Z = {10, 12, 15, 9, 11, 13, 10, 12, 9, 14}. Determine o intervalo de confiança para a média, ao nível de confiança de 90%. Dados: z̅ = 11,5, s² = 4,17. Considere o valor crítico t0,05; 9 ~1,833.",
+  "options": [
+   "[9,392 ; 11,745]",
+   "[10,316; 12,684]",
+   "[10,452 ; 12,957]",
+   "[11,439; 13,231]",
+   "[12,456; 14,541]"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazulestatistico-2026-60",
+  "exam": "amazulestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Deseja-se testar as hipóteses: H0: µ = 50, H1: µ > 50, O tamanho da amostra é n = 25, a variância é σ² = 100 e o nível de significância é 5%. Dado que o valor de µ = 53, quanto valerá o erro tipo II (β)? Obs.: O valor de Z crítico correspondente é: Z0,05 ≈ 1,645.",
+  "options": [
+   "0,290",
+   "0,442",
+   "0,854",
+   "0,558",
+   "0,950"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-estatistico-cnsa110-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ }
+]

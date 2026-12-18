@@ -1,0 +1,282 @@
+[
+ {
+  "id": "seedfsecretario-2017-101",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um levantamento estatístico, feito em determinada região do país, mostrou que jovens com idades entre 4 e 17 anos assistem à televisão, em média, durante 6 horas por dia. A tabela a seguir apresenta outras estatísticas produzidas por esse levantamento."
+   },
+   {
+    "text": "Distribuição dos tempos gastos assistindo televisão (T, em horas): 1.º quartil, 2; 2.º quartil, 4; 3.º quartil, 8; 1.º decil, 1; 9.º decil, 10."
+   },
+   {
+    "text": "Tendo como referência essas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A amplitude total dos tempos T é igual ou superior a 9 horas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-102",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um levantamento estatístico, feito em determinada região do país, mostrou que jovens com idades entre 4 e 17 anos assistem à televisão, em média, durante 6 horas por dia. A tabela a seguir apresenta outras estatísticas produzidas por esse levantamento."
+   },
+   {
+    "text": "Distribuição dos tempos gastos assistindo televisão (T, em horas): 1.º quartil, 2; 2.º quartil, 4; 3.º quartil, 8; 1.º decil, 1; 9.º decil, 10."
+   },
+   {
+    "text": "Tendo como referência essas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A distribuição dos tempos T possui assimetria positiva.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-103",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um levantamento estatístico, feito em determinada região do país, mostrou que jovens com idades entre 4 e 17 anos assistem à televisão, em média, durante 6 horas por dia. A tabela a seguir apresenta outras estatísticas produzidas por esse levantamento."
+   },
+   {
+    "text": "Distribuição dos tempos gastos assistindo televisão (T, em horas): 1.º quartil, 2; 2.º quartil, 4; 3.º quartil, 8; 1.º decil, 1; 9.º decil, 10."
+   },
+   {
+    "text": "Tendo como referência essas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O índice percentílico de curtose foi superior a 0,4, o que sugere que a distribuição dos tempos T seja leptocúrtica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-104",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um levantamento estatístico, feito em determinada região do país, mostrou que jovens com idades entre 4 e 17 anos assistem à televisão, em média, durante 6 horas por dia. A tabela a seguir apresenta outras estatísticas produzidas por esse levantamento."
+   },
+   {
+    "text": "Distribuição dos tempos gastos assistindo televisão (T, em horas): 1.º quartil, 2; 2.º quartil, 4; 3.º quartil, 8; 1.º decil, 1; 9.º decil, 10."
+   },
+   {
+    "text": "Tendo como referência essas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O desvio quartílico dos tempos T foi igual a 3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-105",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um levantamento estatístico, feito em determinada região do país, mostrou que jovens com idades entre 4 e 17 anos assistem à televisão, em média, durante 6 horas por dia. A tabela a seguir apresenta outras estatísticas produzidas por esse levantamento."
+   },
+   {
+    "text": "Distribuição dos tempos gastos assistindo televisão (T, em horas): 1.º quartil, 2; 2.º quartil, 4; 3.º quartil, 8; 1.º decil, 1; 9.º decil, 10."
+   },
+   {
+    "text": "Tendo como referência essas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Segundo esse levantamento, metade dos jovens com idades entre 4 e 17 anos assistem à televisão durante 8 horas por dia.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-106",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Cinco mulheres e quatro homens trabalham em um escritório. De forma aleatória, uma dessas pessoas será escolhida para trabalhar no plantão de atendimento ao público no sábado. Em seguida, outra pessoa será escolhida, também aleatoriamente, para o plantão no domingo. Considerando que as duas pessoas para os plantões serão selecionadas sucessivamente, de forma aleatória e sem reposição, julgue os próximos itens."
+   }
+  ],
+  "statement": "Se uma mulher tiver sido escolhida para ser a plantonista de sábado, então a probabilidade de se escolher um homem para o plantão de domingo é igual a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-107",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Cinco mulheres e quatro homens trabalham em um escritório. De forma aleatória, uma dessas pessoas será escolhida para trabalhar no plantão de atendimento ao público no sábado. Em seguida, outra pessoa será escolhida, também aleatoriamente, para o plantão no domingo. Considerando que as duas pessoas para os plantões serão selecionadas sucessivamente, de forma aleatória e sem reposição, julgue os próximos itens."
+   }
+  ],
+  "statement": "A probabilidade de os plantões serem feitos por um homem e uma mulher é igual a 5/9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-108",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Cinco mulheres e quatro homens trabalham em um escritório. De forma aleatória, uma dessas pessoas será escolhida para trabalhar no plantão de atendimento ao público no sábado. Em seguida, outra pessoa será escolhida, também aleatoriamente, para o plantão no domingo. Considerando que as duas pessoas para os plantões serão selecionadas sucessivamente, de forma aleatória e sem reposição, julgue os próximos itens."
+   }
+  ],
+  "statement": "A probabilidade de os dois plantonistas serem homens é igual ou superior a 4/9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-109",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico será realizado para avaliar a condição socioambiental de estudantes do 5.º ano do ensino fundamental das escolas da rede pública do DF. A partir de uma lista que contempla todas as turmas do 5.º ano do ensino fundamental das escolas da rede pública do DF, serão selecionadas aleatoriamente 50 turmas. Em seguida, os entrevistadores aplicarão questionários para todos os estudantes matriculados nessas 50 turmas. Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A escola é considerada a unidade amostral desse estudo estatístico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ },
+ {
+  "id": "seedfsecretario-2017-110",
+  "exam": "seedfsecretario",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico de Gestão Educacional (Secretário Escolar)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico será realizado para avaliar a condição socioambiental de estudantes do 5.º ano do ensino fundamental das escolas da rede pública do DF. A partir de uma lista que contempla todas as turmas do 5.º ano do ensino fundamental das escolas da rede pública do DF, serão selecionadas aleatoriamente 50 turmas. Em seguida, os entrevistadores aplicarão questionários para todos os estudantes matriculados nessas 50 turmas. Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A técnica de amostragem a ser empregada nesse estudo deverá ser a da amostragem aleatória estratificada, em que cada turma constitui um estrato de estudantes do 5.º ano do ensino fundamental da rede pública do DF.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/291_SEEDF_011_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEE_16_DF/arquivos/Gab_Definitivo_291_SEEDF_011_01.pdf"
+ }
+]

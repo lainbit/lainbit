@@ -1,0 +1,77 @@
+[
+ {
+  "id": "anatelformacao-2025-78",
+  "exam": "anatelformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Considerando o arcabouço legal da proteção de dados e privacidade no Brasil, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Ao ocorrer um incidente de segurança relacionado a dados financeiros, a comunicação à autoridade nacional será obrigatória caso o incidente envolva dados pessoais e possa acarretar risco ou dano relevante ao titular dos dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/074_ANATEL_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/Gab_Definitivo_074_ANATEL_001_01.PDF"
+ },
+ {
+  "id": "anatelformacao-2025-79",
+  "exam": "anatelformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Considerando o arcabouço legal da proteção de dados e privacidade no Brasil, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A Lei Geral de Proteção de Dados Pessoais aplica-se a qualquer operação de tratamento realizada por pessoa natural ou por pessoa jurídica de direito público ou privado para fins de segurança pública, defesa nacional, investigação de infrações penais, ou, ainda, para fins exclusivamente pessoais e não econômicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/074_ANATEL_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/Gab_Definitivo_074_ANATEL_001_01.PDF"
+ },
+ {
+  "id": "anatelformacao-2025-80",
+  "exam": "anatelformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Considerando o arcabouço legal da proteção de dados e privacidade no Brasil, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O princípio da necessidade, previsto na Lei Geral de Proteção de Dados Pessoais, garante ao titular dos dados a consulta facilitada e gratuita sobre a integralidade dos dados pessoais e sobre a forma e a duração do tratamento dado aos dados pelos agentes de tratamento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/074_ANATEL_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/Gab_Definitivo_074_ANATEL_001_01.PDF"
+ }
+]

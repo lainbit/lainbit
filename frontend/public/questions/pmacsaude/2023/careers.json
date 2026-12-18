@@ -1,0 +1,94 @@
+[
+ {
+  "id": "pmacsaude-2023-23",
+  "exam": "pmacsaude",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Oficial de Saúde",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Elaine tem exatamente 6 moedas no bolso. Ela retira, ao acaso, 3 dessas moedas e verifica que duas delas são de 50 centavos e que a terceira é de 20 centavos. Elaine então recoloca essas moedas no bolso e, em seguida, retira ao acaso 3 das 6 moedas. Dessa vez, ela verifica que duas são de 20 centavos e que a terceira é de 10 centavos. Mais uma vez, ela recoloca as moedas no bolso para, em seguida, fazer uma terceira retirada de 3 moedas, verificando que as moedas sorteadas somam 65 centavos. Se o sistema monetário utilizado por Elaine tem apenas moedas nos valores de 50, 20, 10 e 5 centavos, as 6 moedas que ela tem somam",
+  "options": [
+   "R$ 2,00.",
+   "R$ 1,70",
+   "R$ 1,65",
+   "R$ 1,55.",
+   "R$ 1,40."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-tes-cirurgiao-dentistacns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmac2023-gabaritos-definitivo-final-para-publicacao-1.pdf"
+ },
+ {
+  "id": "pmacsaude-2023-24",
+  "exam": "pmacsaude",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Oficial de Saúde",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um saquinho contém exatamente dez moedas: cinco de R$ 0,50, três de R$ 0,25 e duas de R$ 0,10. Duas dessas moedas serão sorteadas ao acaso, sucessivamente e sem reposição. A probabilidade de que a soma dos valores das duas moedas sorteadas seja maior do que R$ 0,40 e menor do que R$ 0,70 é igual a",
+  "options": [
+   "8/45.",
+   "11/45.",
+   "13/45.",
+   "15/45.",
+   "18/45."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-tes-cirurgiao-dentistacns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmac2023-gabaritos-definitivo-final-para-publicacao-1.pdf"
+ },
+ {
+  "id": "pmacsaude-2023-25",
+  "exam": "pmacsaude",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Oficial de Saúde",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Cinco livros diferentes serão colocados lado a lado, de pé, sobre uma prateleira. Dois desses livros são de Matemática e os demais, de Gramática. O número de formas distintas de se fazer a arrumação de modo que os livros de Matemática nunca fiquem adjacentes é igual a",
+  "options": [
+   "12.",
+   "24.",
+   "36.",
+   "48.",
+   "72."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-tes-cirurgiao-dentistacns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmac2023-gabaritos-definitivo-final-para-publicacao-1.pdf"
+ },
+ {
+  "id": "pmacsaude-2023-26",
+  "exam": "pmacsaude",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Oficial de Saúde",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marta comprou duas bicicletas, uma azul e outra vermelha, pagando o mesmo preço P por cada uma delas. Algum tempo depois, ela vendeu a bicicleta azul com lucro de 40% sobre o preço de compra P e também vendeu a bicicleta vermelha, mas com prejuízo de 12,5% sobre o valor de P. A razão entre os valores de venda das bicicletas azul e vermelha, nessa ordem, é igual a",
+  "options": [
+   "3,20.",
+   "1.60.",
+   "1,55.",
+   "1,25.",
+   "1,20."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-tes-cirurgiao-dentistacns201-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pmac2023-gabaritos-definitivo-final-para-publicacao-1.pdf"
+ }
+]

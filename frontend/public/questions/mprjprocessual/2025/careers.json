@@ -1,0 +1,830 @@
+[
+ {
+  "id": "mprjprocessual-2025-36",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Muitos documentos possuem conteúdos sensíveis e só devem ser acessados por pessoas autorizadas, sendo possível implementar uma senha para acesso de leitura e ou manipulação.\nCom relação aos caminhos de criação de senhas para proteção dos documentos no Word, analise os itens a seguir\nI. selecionar o comando “restringir edição com senha” do menu arquivos > informações > proteger documento.\nII. selecionar o botão “adicionar assinatura digital com senha” do menu proteger > informações > proteger documento.\nIII. selecionar a opção “criptografar com senha” do menu arquivo > informações > proteger documento.\nEstá correto o que se afirmar em:",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "II, apenas.",
+   "III, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-37",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para uma navegação segura na internet o usuário deve tomar alguns cuidados específicos contra ameaças virtuais.\nO método mais seguro para evitar um ataque do tipo phishing através de um e-mail é",
+  "options": [
+   "abrir todos os anexos de desconhecidos do e-mail para validar as informações.",
+   "responder prontamente os e-mails dos solicitantes.",
+   "acessar o site indicado no e-mail digitando o endereço diretamente no navegador.",
+   "não denunciar mensagens e anúncios suspeitos para os times de segurança da informação.",
+   "ler todos os códigos QR no corpo do e-mail e apagar os anexos do e-mail."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-38",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para utilizar a internet é necessário utilizar conexões entre computadores ligados em rede, com isso se estabelece o tráfego de pacotes. Com relação às conexões e tráfego, analise os itens a seguir\nI. A velocidade de download se refere à rapidez com que um arquivo pode ser baixado de um serviço na Internet para um computador, sendo, em geral, maior a que a velocidade de upload.\nII. As velocidades máximas de upload e de download sempre são iguais, ambas são medidas em bits por segundo e podem variar ao longo do dia.\nIII. A velocidade de upload se refere à rapidez com que um arquivo pode ser recebido por um serviço na Internet, sendo, em geral, igual a velocidade de download.\nEstá correto o que se afirmar em:",
+  "options": [
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "III, apenas.",
+   "II, apenas.",
+   "I, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-39",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Jonas está utilizando um programa que apresentou um mal funcionamento no sistema operacional Windows 11. Ele foi informado pela equipe técnica da procuradoria que deveria utilizar o gestor de tarefas e finalizar a tarefa.\nA tecla de atalho de teclado que Jonas deve utilizar para ter acesso ao gestor de trabalho é.",
+  "options": [
+   "Ctrl+Shift+ESC",
+   "Ctrl+Shift+DEL",
+   "Ctrl+Alt+ENTER",
+   "Ctrl+Shift+F8",
+   "Ctrl+Alt+A"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-40",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O programa Excel suporta diversos formatos específicos de leitura de planilhas.\nAs extensões suportadas pelo programa para leituras de pastas de trabalho binário e links simbólicos, são respectivamente",
+  "options": [
+   ".xltx e .csv",
+   ".xlst e .lkb",
+   ".xla e .bin",
+   ".xlsb e .slk",
+   ".xlb e .ods"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-47",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre a prescrição em tema de improbidade administrativa, observe as assertivas a seguir:\nI. A atual redação da Lei de Improbidade Administrativa dispõe que a ação para a aplicação das sanções prescreve em 5 (cinco) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.\nII. A jurisprudência do Supremo Tribunal Federal é no sentido de que são imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa.\nIII. De acordo com o texto legal, a suspensão e a interrupção da prescrição produzem efeitos relativamente ao demandado beneficiado e não a todos os que concorreram para a prática do ato de improbidade.\nEstá correto o que se afirma em:",
+  "options": [
+   "III, apenas;",
+   "II, apenas;",
+   "I e III, apenas;",
+   "II e III, apenas;",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-51",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "João e Caio, agentes públicos vinculados à Secretaria de Estado de Segurança Pública do Estado do Rio de Janeiro, em situação de iminente perigo público, utilizaram do imóvel particular de Matheus, gerando dano concreto à propriedade.\nNesse cenário, considerando as disposições da Constituição Federal, se está diante da seguinte modalidade de restrição do Estado sobre a propriedade privada:",
+  "options": [
+   "ocupação temporária, sendo certo que Matheus não terá direito à indenização em razão da situação posta de iminente perigo público.",
+   "requisição administrativa, sendo certo que Matheus não terá direito à indenização em razão da situação posta de iminente perigo público.",
+   "requisição administrativa, assegurando-se ao proprietário Matheus indenização em razão do dano concreto à propriedade.",
+   "ocupação temporária, assegurando-se ao proprietário Matheus indenização em razão do dano concreto à propriedade.",
+   "limitação administrativa, assegurando-se ao proprietário Matheus indenização em razão do dano concreto à propriedade."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-52",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Ministério Público do Estado do Rio de Janeiro tomou conhecimento de que Caio, Secretário do Município Alfa, praticou, no âmbito da administração pública, ato de publicidade contrário às disposições constitucionais, de forma a promover inequívoco enaltecimento próprio e personalização de atos, de programas, de obras e de serviços da municipalidade, tudo com recursos do erário, ensejando lesividade relevante ao bem jurídico tutelado. Registre-se que a conduta foi perpetrada em fevereiro de 2025 e que Caio, agindo com dolo, teve o objetivo de obter proveito indevido para si. Em assim sendo, o Parquet ingressou com ação de improbidade administrativa em face de Caio, requerendo a decretação da indisponibilidade dos seus bens.\nNesse cenário, considerando as disposições da Lei n o 8.429/1992, é correto afirmar que",
+  "options": [
+   "em caso de condenação, Caio estará sujeito, além do ressarcimento integral do erário, ao pagamento de multa civil de até doze vezes o valor da remuneração percebida e proibição de contratar com o poder público pelo prazo não superior a cinco anos.",
+   "em caso de condenação, Caio estará sujeito, além do ressarcimento integral do erário, à perda dos direitos políticos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público pelo prazo não superior a doze anos.",
+   "a indisponibilidade recairá sobre bens que assegurem o integral ressarcimento do dano ao erário e os valores a serem eventualmente aplicados a título de multa civil.",
+   "Caio praticou ato doloso de improbidade administrativa que atenta contra os princípios da Administração Pública.",
+   "Caio perpetrou ato doloso de improbidade administrativa que importa enriquecimento ilícito."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-53",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Caio, servidor do Ministério Público do Estado do Rio de Janeiro, participou de um seminário sobre a Lei Anticorrupção, que dispõe sobre a responsabilização objetiva administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira. O referido agente público tomou conhecimento, ainda, que a legislação aplica-se às sociedades empresárias e às sociedades simples, personificadas ou não, independentemente da forma de organização ou modelo societário adotado, bem como a quaisquer fundações, associações de entidades ou pessoas, ou sociedades estrangeiras, que tenham sede, filial ou representação no território brasileiro, constituídas de fato ou de direito, ainda que temporariamente.\nDe acordo com a narrativa e considerando as disposições da Lei n º 12.846/2013, analise os itens a seguir.\nI. Proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de dois e máximo de cinco anos.\nII. Perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração, ressalvado o direito do lesado ou de terceiro de boafé.\nIII. Dissolução compulsória da pessoa jurídica.\nEm razão da prática de atos lesivos à administração pública nacional ou estrangeira, a pessoa jurídica infratora estará sujeita, em tese, à aplicação da(s) sanção(ões) elencada(s) em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-54",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com o objetivo de garantir a modicidade das tarifas dos transportes públicos no Município do Rio de Janeiro, representantes do Poder Executivo, do Poder Judiciário e do Ministério Público, em conjunto com as concessionárias que prestam os serviços públicos na cidade, encontram-se para debater o assunto, buscando soluções viáveis e de implementação imediata.\nNesse cenário, considerando as disposições da Lei n º 8.987/1995, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) A concessionária deverá divulgar em seu sítio eletrônico, de forma clara e de fácil compreensão pelos usuários, tabela com o valor das tarifas praticadas e a evolução das revisões ou reajustes realizados nos últimos cinco anos. ( ) Desde que haja autorização legislativa específica para cada caso, poderá o poder concedente prever, em favor da concessionária, no edital de licitação, a possibilidade de outras fontes provenientes de receitas alternativas, complementares, acessórias ou de projetos associados, com ou sem exclusividade, com vistas a favorecer a modicidade das tarifas. ( ) As tarifas poderão ser diferenciadas em função das características técnicas e dos custos específicos provenientes do atendimento aos distintos segmentos de usuários.\nAs afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – F.",
+   "V – V – V."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-55",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com o objetivo de ser qualificada como organização da sociedade civil e, posteriormente, firmar parcerias com o Estado do Rio de Janeiro, os dirigentes da associação privada Alfa consultaram a legislação de regência, buscando mais informações sobre a temática. Apurou-se, assim, que o diploma legal instituiu normas gerais para as parcerias entre a administração pública e organizações da sociedade civil, em regime de mútua cooperação, para a consecução de finalidades de interesse público e recíproco, mediante a execução de atividades ou de projetos previamente estabelecidos em planos de trabalho inseridos em termos de colaboração, em termos de fomento ou em acordos de cooperação.\nDe acordo com a narrativa e considerando as disposições da Lei n º 13.019/2014, avalie se as diretrizes fundamentais do regime jurídico de parceria incluem:\nI. A promoção, o fortalecimento institucional, a capacitação e o incentivo à organização da sociedade civil para a cooperação com o poder público.\nII. A valorização dos direitos dos povos indígenas e das comunidades tradicionais.\nIII. A preservação e a valorização do patrimônio cultural brasileiro, em suas dimensões material e imaterial.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-56",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Determinado interessado requereu a instauração de procedimento de controle administrativo perante o Conselho Nacional do Ministério Público (CNMP), com o objetivo de reformar decisão administrativa proferida por uma estrutura de gestão de pessoal do Ministério Público Federal, que negara requerimento administrativo que lhe fora formulado, afeto ao regime jurídico dos seus servidores. O CNMP, no entanto, não vislumbrou qualquer irregularidade na referida negativa, negandose a reformá-la. Irresignado com o não deferimento do requerimento formulado, o interessado almeja submeter a questão ao Poder Judiciário.\nNa situação descrita, é correto afirmar, que o órgão jurisdicional competente para processar e julgar a demanda, é",
+  "options": [
+   "um juiz federal.",
+   "um Tribunal Regional Federal.",
+   "o Supremo Tribunal Federal, qualquer que seja a ação a ser ajuizada.",
+   "o Supremo Tribunal Federal, caso seja impetrado mandado de segurança.",
+   "o Superior Tribunal de Justiça, qualquer que seja a ação a ser ajuizada, salvo o mandado de segurança."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-57",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Um grupo de Deputados Estaduais, por entender que o quantitativo de servidores existentes no âmbito da Assembleia Legislativa do Estado Alfa era insuficiente para o desempenho de suas funções institucionais, apresentou proposição legislativa visando à criação de novos cargos. Ao fim do processo legislativo, foi editada a Resolução nº X, que criou a quantidade Y de cargos de simbologia W. A medida, no entanto, foi criticada pelo Governador do Estado Beta, que a reputava manifestamente inconstitucional.\nÀ luz da sistemática vigente, é correto afirmar que a Resolução nº X é",
+  "options": [
+   "constitucional, desde que a Constituição Estadual tenha considerado a matéria como de natureza interna corporis.",
+   "inconstitucional, por afrontar a separação dos poderes, já que o Chefe do Poder Executivo foi alijado do processo legislativo.",
+   "constitucional, pois foram observadas as normas afetas ao processo legislativo federal, o que decorre da exigência de simetria.",
+   "inconstitucional, caso as normas afetas ao processo legislativo federal tenham sido reproduzidas na Constituição Estadual.",
+   "inconstitucional, ainda que as normas afetas ao processo legislativo federal não tenham sido reproduzidas na Constituição Estadual, o que decorre da exigência de simetria."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-58",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Em razão de divergências verificadas entre os Poderes Executivo e Legislativo do Estado Beta, certas medidas adotadas por órgãos da administração pública direta daquela estrutura de poder vinham dificultando a realização de reuniões e, de modo correlato, o livre exercício das funções próprias desta última. Por tal razão, os líderes dos partidos políticos com representatividade na Assembleia Legislativa do Estado Beta se reuniram com a Presidência da Casa Legislativa, e discutiram o cabimento da decretação da intervenção federal em Beta.\nAo fim da reunião, concluiu-se corretamente que",
+  "options": [
+   "somente é cabível a decretação da intervenção caso o Tribunal de Justiça de Beta reconheça previamente a coação ao Poder Legislativo.",
+   "é cabível a decretação da intervenção, na modalidade espontânea, sendo necessária a apreciação do Congresso Nacional após a edição do respectivo decreto.",
+   "não é cabível a decretação da intervenção alvitrada, considerando a possível reversibilidade das medidas adotadas, a partir de intervenção do Poder Judiciário do Estado Beta.",
+   "é cabível a intervenção, caso seja julgada procedente a ação direta interventiva, de iniciativa privativa do Ministério Público, com a apreciação posterior, pelo Congresso Nacional, do decreto interventivo.",
+   "é cabível a decretação da intervenção, na modalidade provocada, sendo necessária a apreciação do Congresso Nacional, ainda que a suspensão da execução das medidas baste ao restabelecimento da normalidade."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-59",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com o objetivo de reforçar a autonomia do Tribunal de Contas do Estado Alfa e redimensionar o sistema remuneratório de conselheiros, auditores e demais servidores, foram iniciados debates no âmbito da referida estrutura de poder com o objetivo de se apresentar projeto de lei, ao Poder Legislativo, dispondo sobre três medidas:\nI. extinção de três gratificações pagas aos servidores, incorporando o valor ao respectivo vencimento-base, que seria objeto de aumento, de modo a evitar a redução estipendial;\nII. equiparação remuneratória entre auditores e juízes de direito;\nIII. recebimento, pelos auditores, do subsídio de conselheiro, quando em substituição. Ao fim dos debates, concluiu-se corretamente, em relação à conformidade constitucional das três medidas alvitradas, que",
+  "options": [
+   "todas são constitucionais.",
+   "apenas a medida I é constitucional.",
+   "apenas a medida II é constitucional.",
+   "apenas as medidas I e III são constitucionais.",
+   "apenas as medidas II e III são constitucionais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-60",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Em ação civil pública ajuizada pelo Ministério Público, afeta a processo estrutural, foi sustentada a inobservância de certa norma constitucional que disciplina política pública desenvolvida pelo Município Alfa. Argumentava-se que a interpretação constitucional é incompatível com a lógica das proposições matemáticas, devendo se mostrar sensível à evolutividade do contexto, mas sem desconsiderar limitações de ordem semiótica.\nÉ correto afirmar que esse tipo de argumentação é",
+  "options": [
+   "compatível com o realismo jurídico.",
+   "incompatível com a metódica estruturante.",
+   "incompatível com construções originalistas.",
+   "compatível com os alicerces estruturais da tópica pura e do pragmatismo.",
+   "compatível com os alicerces da mutação constitucional, mas refratário à interpretação conforme à Constituição."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-61",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Carlos e Mariana mantinham um relacionamento há mais de cinco anos e planejavam se casar formalmente. Contudo, antes de poderem dar início ao processo de habilitação, Carlos sofreu um grave acidente e foi internado em estado crítico. Diante da iminência de morte de Carlos, Mariana, desejando assegurar o vínculo matrimonial, convocou seis testemunhas sem parentesco próximo com os noivos, e celebrou o casamento no leito de hospital, sem a presença da autoridade competente para presidir o ato.\nApós a celebração, as testemunhas compareceram à autoridade judicial mais próxima e declararam que foram convocadas por Mariana em razão da situação grave de Carlos; que Carlos, apesar do iminente perigo de morte, estava consciente e lúcido no momento do casamento; que o casal declarou, de forma livre e espontânea, que desejava se casar.\nPara surpresa e alegria, três semanas após o casamento, Carlos se recuperou totalmente, saindo do estado de risco de morte.\nDiante dessa situação, assinale a opção correta com base nos dispositivos do Código Civil.",
+  "options": [
+   "O casamento é nulo, pois não seguiu os trâmites ordinários de habilitação matrimonial, sendo indispensável a presença da autoridade competente no momento da celebração.",
+   "O casamento será válido se Carlos e Mariana ratificarem expressamente sua intenção matrimonial perante a autoridade competente, agora que ele se recuperou.",
+   "O casamento já produziu efeitos plenos e irrevogáveis desde a sua celebração, independentemente da recuperação de Carlos, pois a presença das seis testemunhas foi suficiente para validar o ato.",
+   "Caso a autoridade judicial verifique a idoneidade de Carlos e Mariana para o casamento, o ato será registrado e produzirá efeitos a partir do trânsito em julgado da sentença.",
+   "Caso Carlos se recuse a ratificar o casamento, Mariana poderá solicitar a conversão da união em casamento, garantindo-lhe os mesmos direitos conjugais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-62",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Lucas Ferreira da Costa, após atingir a maioridade civil, alterou seu prenome para \"Leo\" por meio de procedimento extrajudicial. Durante alguns anos, residiu no exterior e, ao retornar ao Brasil, decidiu retomar seu nome original, alegando dificuldades na revalidação de documentos acadêmicos estrangeiros. Além disso, ele deseja incluir o sobrenome de sua atual companheira, com quem mantém uma união estável registrada em cartório.\nDiante desse cenário e com base na Lei de Registros Públicos, assinale a afirmativa correta.",
+  "options": [
+   "Lucas poderá desconstituir a alteração do prenome diretamente no cartório, desde que comprove prejuízos documentais causados pela mudança anterior, bem como incluir o nome de sua companheira.",
+   "Para desconstituir a alteração do prenome, Lucas precisará ingressar com ação judicial, e a inclusão do sobrenome da companheira poderá ser feita extrajudicialmente.",
+   "Tanto a desconstituição da alteração do prenome quanto a inclusão do sobrenome da companheira exigem ação judicial motivada e não estão sujeitos ao prazo decadencial.",
+   "A inclusão do sobrenome da companheira só será possível com o consentimento expresso dela e o retorno ao nome original depende de motivação idônea.",
+   "Lucas poderá tanto retomar seu prenome original quanto incluir o sobrenome da companheira na via extrajudicial, independentemente do consentimento da companheira ou de motivação."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-63",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "João possuía uma dívida de R$ 100.000,00 com Pedro, oriunda de um contrato de empréstimo. Após negociações, as partes firmaram um acordo, no qual João pagaria R$ 50.000,00 em dinheiro e entregaria um veículo como forma de quitação do restante da dívida. O acordo foi formalizado por instrumento particular, e Pedro recebeu o veículo em quitação parcial da obrigação. No entanto, dois meses após a transação, Pedro foi surpreendido com uma ação de reivindicação movida por um terceiro, que conseguiu provar ser o legítimo proprietário do veículo. Diante disso, Pedro perdeu o bem e busca judicialmente reaver seu crédito integralmente.\nCom base no Código Civil, assinale a afirmativa correta sobre os efeitos jurídicos dessa situação.",
+  "options": [
+   "João deve indenizar Pedro pelos prejuízos causados pela evicção, mas a transação continua válida e a obrigação extinta não pode ser restabelecida.",
+   "Pedro não pode exigir a restituição da dívida integralmente e nem a indenização, pois as concessões recíprocas e o risco do negócio integram a transação.",
+   "A evicção é causa de anulação da transação, com o restabelecimento integral da dívida, sendo possível a compensação em relação ao que foi pago em espécie.",
+   "A transação poderá ser invalidada em razão da evicção, restabelecendo a obrigação, e João será obrigado a indenizar Pedro, se comprovar o dolo do devedor.",
+   "Pedro pode exigir do terceiro a devolução do veículo, pois a transação é oponível a terceiros e não sujeita à evicção."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-64",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Rodrigo, de 68 anos, viúvo, aposentado, pai de Caio e Tereza, ambos médicos, nos últimos meses vem apresentando dificuldade na gestão de seus bens, esquecendo-se de compromissos financeiros e acumulando dívidas. Diante do quadro, Caio, preocupado com a situação, ingressou com um pedido de curatela, juntando relatório médico recente que atestava considerável diminuição do discernimento de Rodrigo. No curso do processo, Rodrigo manifestou-se contrariamente à interdição, afirmando que ainda possuía plena capacidade e que não desejava ser interditado, tendo o apoio de sua filha Tereza.\nO juízo determinou a realização de entrevista pessoal com Rodrigo e, posteriormente, a produção de prova pericial para avaliar sua condição mental. O laudo pericial confirmou a redução considerável do discernimento de Rodrigo e o juízo, reconhecendo a incapacidade relativa de Rodrigo, proferiu sentença declarando a sua curatela parcial, limitando Rodrigo apenas para a prática de atos patrimoniais de grande vulto e nomeou Caio como curador, fixando os limites da curatela conforme a necessidade do curatelando.\nCom base no caso descrito e na legislação aplicável, assinale a afirmativa correta.",
+  "options": [
+   "O juízo errou ao declarar a curatela parcial de Rodrigo, pois, uma vez reconhecida a incapacidade, a curatela deve ser total, abrangendo todos os atos da vida civil.",
+   "Caso Caio não possa exercer a curatela de Rodrigo, o juízo deverá nomear Tereza como curadora, sendo vedada a indicação de um substituto pelo próprio Caio ou por Rodrigo.",
+   "O juízo agiu corretamente ao determinar a realização da entrevista com Rodrigo, pois o curatelando deve sempre ser ouvido pessoalmente antes da decisão, podendo ser ouvido onde estiver, caso não possa se deslocar.",
+   "Como Rodrigo se manifestou contrariamente à interdição, o juízo deveria indeferir o pedido e, no máximo, determinar o processo de tomada de decisão apoiada, independentemente da constatação da incapacidade.",
+   "Mesmo após a sentença de curatela parcial, Rodrigo poderá continuar gerindo seus bens livremente, pois a curatela não pode restringir sua autonomia para realização de atos patrimoniais."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-65",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Júlio, 73 anos, e Ana, 68 anos, vivem em união estável desde agosto de 2005, conforme escritura pública devidamente registrada. Na época, optaram pelo regime da comunhão parcial de bens. Mais recentemente, tiveram notícias de que o regime sucessório irá mudar e, com receio do impacto de uma possível alteração legal, procuram orientação de advogado especializado, pois gostariam de mudar o regime de bens de forma a que ambos ficassem igualmente protegidos na eventualidade do óbito de um deles.\nDiante da situação hipotética e com base na legislação vigente, assinale a opção correta.",
+  "options": [
+   "Júlio e Ana poderão alterar o regime de bens pela via extrajudicial, mas em razão da idade, só poderão adotar o regime da separação obrigatória de bens.",
+   "Júlio e Ana poderão alterar o regime de bens pela via extrajudicial, podendo livremente escolher o regime de bens que desejarem.",
+   "Júlio e Ana poderão requerer, motivadamente, a alteração do regime de bens pela via judicial apenas, podendo livremente escolher o regime de bens que desejam.",
+   "Júlio e Ana, em razão da idade, poderão alterar o regime de bens pela via judicial apenas e a indicação do novo regime dependerá da avaliação do juízo, ouvido o representante do Ministério Público.",
+   "Júlio e Ana poderão requerer, motivadamente, a alteração do regime de bens pela via judicial apenas, mas em razão da idade, só poderão adotar o regime da separação obrigatória de bens."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-66",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Cláudio, réu em processo de fixação de alimentos, tomou conhecimento de que Roberto, Promotor de Justiça com atribuição para atuar no feito, seria o membro do Ministério Público que funcionaria como fiscal da ordem jurídica na demanda. Assim, após a audiência de conciliação entre as partes, na qual Roberto interveio de maneira conciliatória o que viabilizou o consenso entre as partes. Contudo, entre o acordo e a homologação, Cláudio, após ouvir a opinião de outro advogado, se arrependeu do acordo e se manifestou nos autos pretendendo a nulidade do ato. Alegou, para tanto, que Roberto não poderia ter atuado pois, alguns anos atrás, ambos teriam se envolvido em calorosa discussão em partida de futebol, o que foi devidamente documentado e demonstrado. Nesse contexto, é correto afirmar que a pretensão de Cláudio",
+  "options": [
+   "será legítima, por se tratar de evidente hipótese de impedimento.",
+   "será ilegítima, se à época dos fatos Roberto não era membro do Ministério Público.",
+   "será ilegítima, por se tratar de hipótese de suspeição e ter havido a manifesta aceitação da atuação do promotor.",
+   "será ilegítima, por não haver similitude entre as regras de impedimento e suspeição dos juízes e membros do Ministério Público.",
+   "será legítima, se tiver tomado conhecimento da atuação de Roberto somente em audiência e aduzir seu impedimento."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-67",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Jorge, que conta com 79 anos de idade e com deficiência visual, procurou a Promotoria de Justiça para expressar sua insatisfação com o atendimento recebido em órgão público em que tramita a ação de alimentos em que é autor, afirmando que não havia respeito a sua condição e os direitos a ela inerentes. Para tanto, aduziu que:\nI. havia processos judiciais a que se dava maior prioridade que os seus pelo fato de os autores serem apenas 1 ano mais velhos do que ele;\nII. era impedido de ter acesso a todos os atos processuais, sob o argumento de que apenas aqueles de conteúdo decisório possuem tecnologia assistiva;\nIII. em conversa com o magistrado competente, esse se negou a reconhecer a nulidade de ofício pela ausência de intervenção do Ministério Público.\nÀ luz das normas processuais que regem o tema, é correto afirmar que Jorge possui razão nas reclamações",
+  "options": [
+   "I, II e III.",
+   "I e III, apenas.",
+   "II, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-68",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Entre as variadas formas de intervenção do Ministério Público nas ações cabíveis, assinale a opção que representa hipótese de atuação como substituto processual.",
+  "options": [
+   "Atuação em ação coletiva ajuizada por terceiro pela posse de terra rural ou urbana.",
+   "Atuação na ação civil pública proposta por autarquia.",
+   "Atuação na ação de interdição proposta por familiar.",
+   "Atuação como interveniente na ação de interesse de incapaz.",
+   "Atuação como órgão agente na defesa do interesse dos indígenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-69",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Paulo, parte devidamente patrocinada em ação judicial e inconformado com determinado ato judicial, pretendeu reformálo por meio do recurso adequado.\nNesse sentido, é correto afirmar que, dentre as espécies de recursos cabíveis, ele poderá",
+  "options": [
+   "interpor agravo de instrumento contra indeferimento de gratuidade de justiça determinado junto ao fim da fase cognitiva do procedimento comum.",
+   "interpor agravo interno contra ato que determina a remessa ao Ministério Público.",
+   "interpor apelação contra ato que julgar parcialmente o mérito, em relação a pedido do qual não haja necessidade de outras provas.",
+   "interpor apelação contra ato que extingue a execução.",
+   "interpor agravo de instrumento contra ato que determina o cancelamento da distribuição."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-70",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Considerando os avanços tecnológicos adotados pelo Poder Judiciário e as disposições legais acerca do processo eletrônico, assinale (V) para a verdadeira e (F) para a falsa.\n( ) A intimação do Ministério Público pelo meio eletrônico não supre a garantia de intimação pessoal. ( ) A impossibilidade de acesso ao sistema de processo eletrônico permite a prorrogação do prazo recursal, em qualquer hipótese. ( ) Os documentos produzidos eletronicamente e juntados aos processos eletrônicos com garantia da origem e de seu signatário serão considerados originais para todos os efeitos legais, tendo a mesma força probante dos originais, cuja alegação motivada de adulteração se limitará a fase anterior ou concomitante a sua digitalização.\nAs afirmativas são, respectivamente,",
+  "options": [
+   "F – V – V.",
+   "F – F – V.",
+   "F – F – F.",
+   "V – F – V.",
+   "F – V – F."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-71",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Caio, maior e capaz, recebeu e guardou, legitimamente, determinado cordão de ouro pertencente ao adolescente Mário, atuando na qualidade de tutor deste. Contudo, alguns meses depois, instado a entregar o bem ao seu proprietário, Caio, passou a atuar como se proprietário fosse, negando, dolosamente, o pleito.\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de",
+  "options": [
+   "apropriação indébita, na modalidade simples, com a incidência de uma causa de aumento de pena.",
+   "estelionato, na modalidade simples, com a incidência de uma causa de aumento de pena.",
+   "apropriação indébita, na modalidade qualificada, sem causas de aumento de pena.",
+   "estelionato, na modalidade qualificada, sem causas de aumento de pena.",
+   "furto, na modalidade qualificada, sem causas de aumento de pena."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-72",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Em março de 2025, Lucas, membro do Ministério Público do Estado do Rio de Janeiro na Comarca de Campos dos Goytacazes, analisou o cabimento do acordo de não persecução penal no âmbito de diversas investigações que estão em tramitação junto à sua Promotoria.\nDe acordo com a narrativa e considerando as disposições do Código de Processo Penal, analise as hipóteses a seguir.\nI. Investigado reincidente em crime doloso.\nII. Agente beneficiado, três anos antes, em transação penal.\nIII. Indivíduo que praticou os crimes de ameaça e lesão corporal no âmbito de violência doméstica e familiar contra a mulher.\nO acordo de não persecução penal não se aplica na(s) hipótese(s) elencada(s) em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-73",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Caio responde, em juízo, pela prática dos crimes de roubo e resistência. Após requerimento formulado pela defesa técnica, o juízo proferiu decisão decretando a prescrição da pretensão punitiva estatal em relação ao crime de resistência, dando continuidade à persecução penal no que atina ao delito de roubo. Irresignado com o provimento jurisdicional prolatado, por entender que o prazo prescricional foi erroneamente calculado, Guilherme, membro do MPRJ, pretende recorrer da decisão.\nNesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que Guilherme deverá impugnar a decisão prolatada por meio de um (uma)",
+  "options": [
+   "recurso em sentido estrito.",
+   "carta testemunhável.",
+   "recurso inominado.",
+   "correição parcial.",
+   "apelação."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-74",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Matheus, servidor público no âmbito do Município Alfa, agindo de forma negligente, se esqueceu de trancar a porta do almoxarifado da repartição pública, embora devesse fazê-lo. Aproveitando-se da situação apresentada, Lucas, titular de um cargo em comissão, adentrou no local e subtraiu, para si, em proveito próprio, três notebooks de titularidade da municipalidade, valendo-se, para tanto, da facilidade que lhe proporcionou a qualidade de agente público.\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Matheus",
+  "options": [
+   "responderá por peculato culposo, sendo certo que a reparação do dano, se precede ao recebimento da denúncia, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+   "responderá por peculato culposo, sendo certo que a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+   "responderá por prevaricação culposa, sendo certo que a reparação do dano, se precede ao recebimento da denúncia, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+   "não responderá criminalmente, porquanto a ordem jurídica pátria não prevê a figura da prevaricação culposa.",
+   "não responderá criminalmente, porquanto a ordem jurídica pátria não prevê a figura do peculato culposo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-75",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Em maio de 2024, João, primário, foi capturado em flagrante pela prática do crime de roubo circunstanciado pela restrição da liberdade da vítima. No curso da execução penal, após o trânsito em julgado da sentença penal condenatória, Matheus, Promotor de Justiça, se manifestou sobre a viabilidade da progressão de regime por parte do apenado.\nNesse cenário, considerando as disposições da Lei nº 7.210/1984, é correto afirmar que",
+  "options": [
+   "será cabível a progressão de regime por parte de João, desde que tenha cumprido, ao menos, quarenta por cento da pena, além de ostentar boa conduta carcerária, comprovada pelo diretor do estabelecimento e pelos resultados do exame criminológico.",
+   "será cabível a progressão de regime por parte de João, desde que tenha cumprido, ao menos, cinquenta por cento da pena, além de ostentar boa conduta carcerária, comprovada pelo diretor do estabelecimento, vedada a realização de exame criminológico.",
+   "será cabível a progressão de regime por parte de João, desde que tenha cumprido, ao menos, sessenta por cento da pena, além de ostentar boa conduta carcerária, comprovada pelo diretor do estabelecimento e pelos resultados do exame criminológico.",
+   "não é juridicamente cabível a progressão de regime, já que João foi condenado pela prática de crime que envolve violência ou grave ameaça à pessoa.",
+   "não é juridicamente cabível a progressão de regime, já que João foi condenado pela prática de crime hediondo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-76",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Catarina, Promotora de Justiça com atuação na Vara de Execuções Penais do Estado do Rio de Janeiro, foi instada a se manifestar sobre a progressão de regime de João, condenado de altíssima periculosidade, atualmente em cumprimento de pena pela prática de determinado crime hediondo. Em razão da inobservância dos requisitos previstos em lei, a representante do Parquet foi contrária ao pedido formulado pela defesa técnica.\nNesse cenário, considerando as disposições da Lei nº 8.072/1990, é correto afirmar que João está cumprindo pena pela prática do crime de",
+  "options": [
+   "corrupção passiva circunstanciada por se tratar de ocupante de cargo em comissão em empresa pública.",
+   "lesão corporal dolosa de natureza leve, praticada contra policial penal no exercício da função.",
+   "roubo circunstanciado de veículo automotor que foi transportado para o exterior.",
+   "incêndio circunstanciado por envolver edifício público.",
+   "furto qualificado pelo emprego de explosivo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-77",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Após ser aprovado no concurso para integrar o quadro de servidores do Ministério Público do Estado do Rio de Janeiro, Lucas participou de uma palestra sobre a instrução processual no âmbito do plenário do Tribunal do Júri.\nDe acordo com a narrativa e considerando as disposições do Código de Processo Penal, analise as afirmativas a seguir.\nI. Para a inquirição das testemunhas arroladas pela defesa, o defensor do acusado formulará as perguntas após o Ministério Público e o assistente.\nII. Os jurados poderão, diretamente, formular perguntas ao ofendido e às testemunhas.\nIII. As partes e os jurados poderão requerer acareações, reconhecimento de pessoas e coisas e esclarecimento dos peritos, bem como a leitura de peças que se refiram, exclusivamente, às provas colhidas por carta precatória e às provas cautelares, antecipadas ou não repetíveis.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-78",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Caio e João, maiores e capazes, agindo com dolo, transportavam cinquenta quilos de cocaína, quando, próximos à divisa com o Estado de Minas Gerais, foram parados em uma blitz da Polícia Militar. Observadas as formalidades constitucionais e legais, realizou-se revista no veículo automotor, constatando-se a presença do material entorpecente escondido. Em sede policial, informados sobre o direito constitucional de permanecer em silêncio, os presos confessaram a prática delitiva, afirmando que deixaram o Município do Rio de Janeiro com o objetivo de entregar as drogas na cidade de Belo Horizonte, em Minas Gerais. No curso da investigação, a Polícia Civil logrou comprovar, efetivamente e sem qualquer dúvida, que Caio e João atuavam em conjunto há meses, de forma estável e permanente, tendo realizado o referido trajeto por mais de dez vezes, levando drogas entre Estados da federação.\nNesse cenário, considerando as disposições da Lei nº 11.343/2006 e o entendimento consolidado do Superior Tribunal de Justiça, é correto afirmar que Caio e João responderão por tráfico de drogas",
+  "options": [
+   "sem a incidência de qualquer causa de aumento de pena, já que não houve efetiva transposição de divisas com o Estado de Minas Gerais. Contudo, não haverá responsabilização pelo crime de associação para o tráfico, que pressupõe a associação de três ou mais pessoas para que a conduta seja formalmente típica.",
+   "sem a incidência de qualquer causa de aumento de pena, já que o material entorpecente não se destinava ao exterior. Contudo, não haverá responsabilização pelo crime de associação para o tráfico, que pressupõe a associação de três ou mais pessoas para que a conduta seja formalmente típica.",
+   "com a incidência de uma causa de aumento de pena, já que as drogas se destinavam ao Estado de Minas Gerais. Contudo, não haverá responsabilização pelo crime de associação para o tráfico, que pressupõe a associação de três ou mais pessoas para que a conduta seja formalmente típica.",
+   "sem a incidência de qualquer causa de aumento de pena, já que não houve efetiva transposição de divisas com o Estado de Minas Gerais. Além disso, haverá responsabilização pelo crime de associação para o tráfico.",
+   "com a incidência de uma causa de aumento de pena, já que as drogas se destinavam ao Estado de Minas Gerais. Além disso, haverá responsabilização pelo crime de associação para o tráfico."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-79",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "De acordo com o Código de Processo Penal, apresentado o preso à autoridade competente, esta ouvirá o condutor e colherá, desde logo, sua assinatura, entregando-lhe cópia do termo e recibo de entrega do preso. Em seguida, procederá à oitiva das testemunhas que o acompanharem e ao interrogatório do acusado sobre a imputação que lhe é feita, colhendo, após cada oitiva suas respectivas assinaturas, lavrando, a autoridade, afinal, o auto.\nNesse cenário, considerando as disposições do Código de Processo Penal, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) A falta de testemunhas da infração não impedirá o auto de prisão em flagrante; mas, nesse caso, com o condutor, deverão assiná-lo pelo menos duas pessoas que hajam testemunhado a apresentação do preso à autoridade. ( ) Quando o acusado se recusar a assinar, não souber ou não puder fazê-lo, o auto de prisão em flagrante será assinado por duas testemunhas, que tenham ouvido sua leitura na presença deste. ( ) Da lavratura do auto de prisão em flagrante deverá constar a informação sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa. As afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "V – F – V.",
+   "F – V – F.",
+   "V – V – F.",
+   "V – V – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ },
+ {
+  "id": "mprjprocessual-2025-80",
+  "exam": "mprjprocessual",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Processual)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "O Ministério Público do Estado do Rio de Janeiro ofereceu denúncia pela prática de crime ambiental em face de Matheus e da sociedade empresária Alfa, em litisconsórcio passivo. Nesse contexto, o advogado da entidade privada informou aos dirigentes desta que, em caso de condenação, a pessoa jurídica pode estar sujeita à aplicação, cumulativa ou alternativa, das penas de multa, prestação de serviços à comunidade e restritivas de direitos.\nDe acordo com a narrativa e considerando as disposições da Lei nº 9.605/1998, avalie se são penas restritivas de direito que podem ser aplicadas às pessoas jurídicas:\nI. Proibição de contratar com o Poder Público, bem como dele obter subsídios, subvenções ou doações.\nII. Interdição temporária de estabelecimento, obra ou atividade.\nIII. Suspensão parcial ou total de atividades.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-do-ministerio-publico-area-processualcns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivo09.09_mprjanalista.pdf"
+ }
+]

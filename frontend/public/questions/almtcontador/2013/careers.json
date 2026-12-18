@@ -1,0 +1,209 @@
+[
+ {
+  "id": "almtcontador-2013-18",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a sequência infinita 2013, 2014, 1, –2013, ... na qual cada termo, a partir do terceiro, é a diferença entre os dois anteriores, isto é, o termo de ordem n é igual ao termo de ordem n – 1 menos o termo de ordem n – 2, para todo n ≥ 3. O 2013º termo dessa sequência é",
+  "options": [
+   "–2013.",
+   "–1.",
+   "1.",
+   "2013.",
+   "2014."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-41",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Segundo o pronunciamento conceitual básico que trata da estrutura conceitual para elaboração e divulgação de relatório contábil-financeiro, as características qualitativas de melhoria são",
+  "options": [
+   "a comparabilidade e a compreensibilidade.",
+   "a verificabilidade e a utilidade.",
+   "a tempestividade e a entidade.",
+   "a continuidade e a oportunidade.",
+   "a competência e a prudência."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-42",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base no pronunciamento conceitual básico, analise as afirmativas a seguir. I. Os benefícios econômicos futuros incorporados a um ativo podem fluir para a entidade de diversas maneiras. Por exemplo se, entre outras possibilidades, o ativo for usado isoladamente ou em conjunto com outros ativos na produção de bens, ou na prestação de serviços a serem vendidos pela entidade; (b) trocado por outros ativos; (c) usado para liquidar um passivo; ou (d) distribuído aos proprietários da entidade. II. Muitos ativos, como os itens do imobilizado, têm forma física, que não é essencial para a existência de ativo. As patentes e os direitos autorais são considerados ativos, caso deles sejam esperados que benefícios econômicos futuros que fluam para a entidade e caso eles sejam por ela controlados. III. Deve-se fazer uma distinção entre obrigação presente e compromisso futuro. A decisão da administração de uma entidade para adquirir ativos no futuro dá origem a uma obrigação presente. A obrigação normalmente surge somente quando um ativo é entregue ou a entidade ingressa em acordo irrevogável para adquirir o ativo.",
+  "options": [
+   "se somente a afirmativa I estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se somente as afirmativas I e III estiverem corretas.",
+   "se somente as afirmativas II e III estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-43",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A constituição das reservas de lucro, bem como o valor dos dividendos declarados, independente de serem ou não pagos no ato da declaração, são evidenciados",
+  "options": [
+   "na demonstração de Fluxo de Caixa.",
+   "na demonstração de Resultado do Exercício.",
+   "na demonstração das Mutações do Patrimônio Líquido.",
+   "na demonstração do Valor Adicionado.",
+   "na demonstração do Resultado Abrangente."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-44",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa que apresenta exemplos de valor adicionado recebido em transferência.",
+  "options": [
+   "Ganho pela equivalência patrimonial e juros ativos.",
+   "Recuperação de valores ativos e impostos recuperáveis.",
+   "Venda de serviços e receitas relativas a construção de ativos próprios.",
+   "Ganho por alienação de bens e reversão de provisão para créditos de liquidação duvidosa.",
+   "Receitas secundárias e receitas eventuais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-45",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa que indica as contas que representam componentes patrimoniais das origens dos recursos, por sua natureza de saldo.",
+  "options": [
+   "Caixa, aplicações financeiras e estoques para revenda.",
+   "Capital social, debêntures emitidas e juros ativos.",
+   "Instrumentos financeiros ativos, salários a pagar e impostos a recuperar.",
+   "Receita de venda, imóveis para renda e perda na alienação de bens.",
+   "Custo de mercadoria vendida, fornecedores e impostos a recolher."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-46",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa que indica a composição patrimonial do capital total à disposição de uma empresa.",
+  "options": [
+   "Ativo – Passivo",
+   "Ativo + Patrimônio Líquido",
+   "Passivo – Patrimônio Líquido",
+   "Receita – Despesa",
+   "Passivo + Patrimônio Líquido + Receita – Despesa"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-47",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quanto à elaboração das demonstrações contábeis, analise as afirmativas a seguir. I. O lucro líquido do exercício apurado na demonstração do resultado do exercício terá sempre o mesmo valor que o saldo final de caixa e equivalentes apurado na demonstração do fluxo de caixa. II. Para encerrar o balanço patrimonial de uma empresa de sociedade por ações, é necessário transferir o valor da provisão do imposto de renda e da contribuição social sobre o lucro liquido, bem como do lucro líquido do exercício apurados na demonstração do resultado do exercício, para o passivo circulante e para o patrimônio líquido, respectivamente. III. O saldo final do patrimônio líquido constante do balanço patrimonial de uma empresa de sociedade por ações será sempre igual à linha do total de cada conta evidenciada na demonstração das mutações do patrimônio líquido, do mesmo exercício findo.",
+  "options": [
+   "se somente a afirmativa I estiver correta.",
+   "se somente a afirmativa II estiver correta.",
+   "se somente a afirmativa III estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ },
+ {
+  "id": "almtcontador-2013-48",
+  "exam": "almtcontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A constituição do passivo circulante trabalhista referente ao 13º salário dos funcionários de uma empresa a partir do mês de janeiro, com base na folha de pagamento total de cada mês, atende diretamente aos princípios de contabilidade",
+  "options": [
+   "da continuidade e da entidade.",
+   "da prudência e da competência.",
+   "da oportunidade e da tempestividade.",
+   "do registro pelo valor original e da continuidade.",
+   "da entidade e da oportunidade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/al-mt_2013_contador_a_prova_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/almt13_superior_medio_gabarito_definitivo_2014_02_27.pdf"
+ }
+]

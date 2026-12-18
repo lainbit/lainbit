@@ -1,0 +1,52 @@
+[
+ {
+  "id": "cnmpti-2023-41",
+  "exam": "cnmpti",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação às disposições constitucionais inerentes ao CNMP, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O corregedor nacional do Ministério Público poderá designar e delegar atribuições a membros do Ministério Público da União, sendo vedada a requisição de servidores efetivos do Ministério Público dos Estados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/814_CNMP_CB2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/GAB_DEFINITIVO_814_CNMP_CB2_01.PDF"
+ },
+ {
+  "id": "cnmpti-2023-42",
+  "exam": "cnmpti",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação às disposições constitucionais inerentes ao CNMP, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A competência do CNMP de receber e conhecer das reclamações e de aplicar sanções administrativas se refere apenas aos membros ou órgãos do Ministério Público da União ou dos estados, não incluindo os servidores que executarem os serviços auxiliares dessas instituições.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/814_CNMP_CB2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/GAB_DEFINITIVO_814_CNMP_CB2_01.PDF"
+ }
+]

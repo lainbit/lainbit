@@ -1,0 +1,71 @@
+[
+ {
+  "id": "codebaeconomista-2016-57",
+  "exam": "codebaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista Portuário (Economista)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma das características principais da mediana é",
+  "options": [
+   "a invariância à unidade de medida utilizada.",
+   "a robustez à presença de outliers.",
+   "a identificação da observação mais frequente.",
+   "o fato de, em seu cálculo, dar mais peso às observações mais frequentes.",
+   "a normalização pelos desvios em relação à média."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/201601_Analista_Portuario_(Economista)_(NS005)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/codeba2_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "codebaeconomista-2016-58",
+  "exam": "codebaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista Portuário (Economista)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam X e Y, duas variáveis aleatórias, definidas como: Y = 2X. Considere Var (X) = 1. Logo, a Cov (X + Y, 2Y) é igual a:",
+  "options": [
+   "1.",
+   "6.",
+   "10.",
+   "12.",
+   "144."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/201601_Analista_Portuario_(Economista)_(NS005)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/codeba2_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "codebaeconomista-2016-59",
+  "exam": "codebaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista Portuário (Economista)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere uma pesquisa feita junto a uma amostra de pessoas representativas da população brasileira. Foi questionado e cada pessoa informou o seu salário. Após a coleta dos dados, a média amostral foi igual a R$ 1000. De posse desse indicador e de sua variância amostral, o instituto de pesquisa realiza um teste de hipóteses para averiguar se a média da população brasileira é igual a R$ 1100. O par de valores que levaria o instituto a rejeitar a hipótese colocada é:",
+  "options": [
+   "P-valor=1% e nível de significância de 0,1%.",
+   "P-valor=10% e nível de significância de 1%.",
+   "P-valor=2% e nível de significância de 1%.",
+   "P-valor=100% e nível de significância de 200%.",
+   "P-valor=5% e nível de significância de 10%"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/201601_Analista_Portuario_(Economista)_(NS005)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codeba/codeba2_gabarito_definitivo_retificado.pdf"
+ }
+]

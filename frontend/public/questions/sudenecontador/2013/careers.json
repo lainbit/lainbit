@@ -1,0 +1,209 @@
+[
+ {
+  "id": "sudenecontador-2013-16",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Observe a tabela a seguir: S U U D D D E E E E N N N N N E E E E E E Começando pela letra S na primeira linha e caminhando consecutivamente sempre para a linha de baixo em diagonal para a coluna imediatamente à esquerda ou para a coluna imediatamente à direita até chegar na última linha, forma-se sempre a sigla SUDENE. A quantidade de caminhos possíveis é",
+  "options": [
+   "20.",
+   "21.",
+   "32.",
+   "64.",
+   "720."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-41",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quanto aos fatos contábeis e respectivas variações patrimoniais, assinale a afirmativa correta.",
+  "options": [
+   "A amortização de empréstimos com juros apropriados e não pagos representa um fato permutativo devido à com a redução do ativo circulante e a manutenção do valor no passivo circulante, causado pelo pagamento do principal, e reconhecimento de novo passivo com juros.",
+   "A aquisição de material de expediente para consumo imediato gera um fato modificativo diminutivo sem afetar o resultado apurado no período correspondente.",
+   "O fato de dividendos declarados e não pagos dentro do exercício provoca um fato que reduz o patrimônio líquido sem alterar o passivo da empresa tendo em vista que seu valor corresponde a uma parcela do lucro apurado no exercício findo.",
+   "Um fato misto aumentativo é causado por uma receita que altera o resultado do período e ao mesmo tempo por um fato permutativo que envolvem contas patrimoniais de ativo e/ou passivo.",
+   "As variações patrimoniais são explicadas causadas apenas pelos fatos modificativos aumentativos ou diminutivos, sendo causados por receitas e despesas no período de competência, respectivamente."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-42",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O termo a ser utilizado para o julgamento de contingências ativas referente a decisões judiciais favoráveis para a entidade, sobre as quais não cabem mais recursos é",
+  "options": [
+   "remota.",
+   "provável.",
+   "possível.",
+   "praticamente certo.",
+   "certo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-43",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Observe as contas: Fornecedores; Impostos a Recuperar; Reserva de Lucro; Adiantamento de Salários; Estoque; Custo de Vendas e Receita do período. Assinale a alternativa que indica a equação contábil que representa o método das partidas dobradas em relação as contas listadas acima.",
+  "options": [
+   "Impostos a Recuperar + Estoque + Custo de Vendas = Adiantamento de Salários + Fornecedores + Reserva de Lucro + Receita do período.",
+   "Impostos a Recuperar + Adiantamento de Salários + Estoque + Custo de Vendas = Fornecedores + Reserva de Lucro + Receita do período.",
+   "Fornecedores (–) Impostos a Recuperar (–) Reserva de Lucro + Adiantamento de Salários + Estoque (–) Custo de Vendas + Receita do período = zero.",
+   "Adiantamento de Salários (–) Impostos a Recuperar (–) Reserva de Lucro + Fornecedores (–) Estoque + Custo de Vendas + Receita do período = zero.",
+   "Receita do período (–) Custo de Vendas + Adiantamento de Salários (–) Impostos a Recuperar (–) Reserva de Lucro + Fornecedores (–) Estoque = zero."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-44",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A escrituração do fato de pagamento em dinheiro de duplicatas no valor de $50 antes do vencimento com desconto financeiro de $2 é realizada da seguinte forma:",
+  "options": [
+   "D = Duplicatas a Pagar $50; C = Caixa $48; C = Desconto Obtido $2.",
+   "D = Duplicatas a Vencer $50; C = Caixa $48; C = Desconto Obtido $2.",
+   "D = Duplicatas a Pagar $50; D = Desconto Obtido $2; C = Caixa $48.",
+   "D = Desconto Obtido $ 2; D = Duplicatas a Vencer $48; C = Caixa $50.",
+   "D = Duplicatas a Vencer $50; C = Banco Conta Movimento $48; C = Desconto Obtido $2."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-45",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quanto ao reconhecimento de um ativo intangível, é correto afirmar que ocorrerá quando",
+  "options": [
+   "for provável que os benefícios econômicos atribuíveis ao ativo forem gerados em favor da entidade ou daquela a quem se pretende vender.",
+   "o custo for mensurado com confiabilidade.",
+   "o método de custo aplicado for o de recuperabilidade.",
+   "for pelo valor justo a data de reavaliação com a contrapartida na reserva de reavaliação do patrimônio líquido.",
+   "a entidade adquirir o bem intangível pelo custo histórico deduzido da depreciação acumulada."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-51",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quanto ao controle de estoque e custo da venda, assinale a afirmativa correta.",
+  "options": [
+   "O inventário permanente é indicado para todos os tipos de estoques e seu custo de venda somente será encontrado pela aplicação da fórmula CMV = EI + C – EF.",
+   "O critério de controle de estoque denominado PEPS mantém o valor do estoque final mais próximo do valor de compra de reposição e o resultado da conta mercadoria subavaliado em período de alta inflação.",
+   "O custo médio ponderado calcula um novo custo unitário de estoque que será utilizado para as saídas seguintes até que nova entrada ocorra, quando será realizado um novo cálculo desse custo médio unitário para as próximas saídas de mercadorias e assim sucessivamente.",
+   "O critério UEPS, desconsiderando a restrição fiscal da Receita Federal, não é indicado para a empresa que pretende apurar um resultado menor com a finalidade de pagar menos imposto de renda sobre o lucro real, apesar de mais indicado para administração de materiais perecíveis.",
+   "o custo médio ponderado, para efeito de resultado tributário, somente pode ser utilizado pelas empresas brasileiras por representar o real valor do custo de estoque em razão da ponderação das diversas entradas ao longo de uma mesma competência contábil, independente da cronologia das baixas ou saída de estoque em razão das vendas ocorridas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-52",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa que indica as contas que são classificadas como patrimoniais, integrais e em agentes consignatários concomitantemente.",
+  "options": [
+   "Clientes, fornecedores e capital social.",
+   "Salários a pagar, reserva de lucros e caixa.",
+   "Receita, despesa com pessoal e custo de mercadorias vendidas.",
+   "Estoque, banco conta movimento e veículo.",
+   "Empréstimos a receber, empréstimos a pagar e dividendos a pagar."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ },
+ {
+  "id": "sudenecontador-2013-54",
+  "exam": "sudenecontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quanto à análise das demonstrações contábeis, analise as afirmativas a seguir. I. O grau do passivo oneroso sobre o ativo poderá ser maior ou menor que o grau de endividamento geral dependendo do comportamento das contas operacionais em relação às financeiras. II. A liquidez corrente será maior que a liquidez imediata e a liquidez seca considerando a existência de valores nas contas de disponibilidades e de estoque para revenda. III. A rentabilidade do capital próprio será igual à rentabilidade do ativo total na hipótese de situação líquida de propriedade total dos ativos.",
+  "options": [
+   "se somente a afirmativa I estiver correta.",
+   "se somente as afirmativas I e II estiverem corretas.",
+   "se somente as afirmativas I e III estiverem corretas.",
+   "se somente as afirmativas II e III estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_contador.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene13_gabarito_definitivo_todos.pdf"
+ }
+]

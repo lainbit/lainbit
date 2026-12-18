@@ -1,0 +1,255 @@
+[
+ {
+  "id": "ineaestatistico-2013-41",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um grupo de dez pessoas é composto por cinco homens e cinco mulheres. Se quatro pessoas diferentes são selecionadas ao acaso, a probabilidade de que sejam selecionados dois homens e duas mulheres é aproximadamente igual a",
+  "options": [
+   "0,32.",
+   "0,40.",
+   "0,44.",
+   "0,48.",
+   "0,50."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-42",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Duas lâmpadas defeituosas foram inadvertidamente misturadas num cesto com seis lâmpadas boas. Para identificar as duas defeituosas, lâmpadas são retiradas aleatoriamente do cesto, sem reposição, até que a segunda defeituosa seja encontrada. A probabilidade de que seja necessário retirar quatro lâmpadas é aproximadamente igual a",
+  "options": [
+   "0,05.",
+   "0,11.",
+   "0,18.",
+   "0,25.",
+   "0,30."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-43",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dois eventos independentes A e B são tais P[A] = 0,4 e P[B] = 0,2. A probabilidade de que ao menos um dos dois eventos ocorra é igual a",
+  "options": [
+   "0,46.",
+   "0,48.",
+   "0,50.",
+   "0,52.",
+   "0,54."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-44",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dois dados balanceados serão jogados. Se A, B e C são os eventos A = a soma dos dois resultados é impar, B = o resultado do primeiro dado é 1 e C = a soma dos resultados é 7, avalie as afirmativas a seguir: I. A e B são independentes II. A e C são independentes III. B e C são independentes Assinale:",
+  "options": [
+   "se apenas a afirmativa I estiver correta.",
+   "se apenas a afirmativa II estiver correta.",
+   "se apenas as afirmativas I e III estiverem corretas.",
+   "se apenas as afirmativas II e III estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-46",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa é constituída por três fábricas: a fábrica I produz 50% da produção total da empresa, a fábrica II produz 30%, e a fábrica III, 20%. 2% das peças produzidas na fábrica I são defeituosas, 2% das peças produzidas na fábrica II são defeituosas e 1% das peças produzidas na fábrica III é defeituosa. Se uma peça produzida pela empresa é aleatoriamente escolhida e verifica-se que ela é defeituosa, a probabilidade condicional de que ela tenha sido produzida na fábrica III é igual a",
+  "options": [
+   "1/12.",
+   "1/9.",
+   "2/9.",
+   "1/6.",
+   "1/5."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-49",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estudo mostrou que, de 100 produtos pesquisados num determinado mês, 50 tiveram aumento de preço ao consumidor em relação ao mês anterior, 30 mantiveram seus preços e 20 apresentaram redução de preço. Se quatro desses produtos forem aleatoriamente escolhidos, com reposição, a probabilidade de que ao menos três tenham apresentado aumento de preço no período é igual a",
+  "options": [
+   "0,0625.",
+   "0,125.",
+   "0,1875.",
+   "0,25.",
+   "0,3125."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-51",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X tem distribuição normal com média – 4 e variância 16, então P[X > 1] é aproximadamente igual a",
+  "options": [
+   "0,105.",
+   "0,186.",
+   "0,328.",
+   "0,394.",
+   "0,625."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-52",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X tem distribuição Binomial com parâmetros n = 4 e p = 0,3, então a mediana de X é igual a",
+  "options": [
+   "0,5.",
+   "1,0.",
+   "1,2.",
+   "1,5.",
+   "2,0."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-55",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se for observada uma amostra aleatória simples de tamanho 400 de uma variável populacional com desvio padrão igual a 5, a probabilidade de que o valor da média amostral difira do valor da média populacional por menos de 0,4 é aproximadamente igual a",
+  "options": [
+   "0,74.",
+   "0,78.",
+   "0,82.",
+   "0,89.",
+   "0,95."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-69",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para se obter uma amostra de 100 cadastros de um banco de dados que possui 20.000 cadastros numerados de 1 a 20.000, planeja-se proceder da seguinte forma: inicialmente um número k pertencente ao intervalo [1, 200] será aleatoriamente selecionado. Em seguida, serão observados os cadastros k, k + 200, k + 400, k + 600, e assim sucessivamente. Esse procedimento é um exemplo de amostragem",
+  "options": [
+   "estratificada.",
+   "sistemática.",
+   "aleatória simples.",
+   "por conglomerados.",
+   "multi-etapas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineaestatistico-2013-70",
+  "exam": "ineaestatistico",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se as características a seguir, típicas de séries temporais, estão corretas: I. Tendência: é o efeito de longo prazo na média. Sua especificação de longo prazo é difícil. II. Sazonalidade: refere-se a efeitos associados a variações periódicas (semanal, mensal, anual, etc.). III. Ciclos: são variações que, apesar de periódicas, não são associadas automaticamente a nenhuma medida temporal. Assinale:",
+  "options": [
+   "se apenas a afirmativa I estiver correta.",
+   "se apenas as afirmativas I e II estiverem corretas.",
+   "se apenas as afirmativas I e III estiverem corretas.",
+   "se apensa as afirmativas II e III estiverem corretas.",
+   "se todas as afirmativas estiverem corretas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ }
+]

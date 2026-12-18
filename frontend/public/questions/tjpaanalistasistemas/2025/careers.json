@@ -1,0 +1,215 @@
+[
+ {
+  "id": "tjpaanalistasistemas-2025-45",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O número de processos baixados no TJPA durante as primeiras 40 semanas de determinado ano pode ser descrito pela a função N(x) = 18(460 + 36x − x²), em que x varia no intervalo [1, 40] e N(x) é igual ao número de processos baixados na semana de número x."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O número de processos baixados na 15.ª semana foi superior a 13 mil.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ },
+ {
+  "id": "tjpaanalistasistemas-2025-46",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O número de processos baixados no TJPA durante as primeiras 40 semanas de determinado ano pode ser descrito pela a função N(x) = 18(460 + 36x − x²), em que x varia no intervalo [1, 40] e N(x) é igual ao número de processos baixados na semana de número x."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O número máximo de processos baixados em qualquer uma dessas semanas foi inferior a 15 mil.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ },
+ {
+  "id": "tjpaanalistasistemas-2025-47",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O número de processos baixados no TJPA durante as primeiras 40 semanas de determinado ano pode ser descrito pela a função N(x) = 18(460 + 36x − x²), em que x varia no intervalo [1, 40] e N(x) é igual ao número de processos baixados na semana de número x."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Entre as 40 semanas consideradas, existem pelo menos três em que o número de processos baixados foi o mesmo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ },
+ {
+  "id": "tjpaanalistasistemas-2025-48",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante determinada Semana Estadual de Conciliação, iniciativa promovida pelo TJPA, foram realizados 320 casamentos, distribuídos em quatro localidades, conforme tabela a seguir. Uma cópia de cada uma das 320 certidões de casamento foi armazenada em um arquivo, inicialmente vazio."
+   },
+   {
+    "text": "localidade: número"
+   },
+   {
+    "text": "Parauapebas: 82"
+   },
+   {
+    "text": "Ananindeua: 34"
+   },
+   {
+    "text": "Redenção: 110"
+   },
+   {
+    "text": "Belém: 94"
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A probabilidade de se tirar do arquivo citado, de maneira aleatória, uma cópia de uma certidão de um casamento que aconteceu em Ananindeua é inferior a 0,09.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ },
+ {
+  "id": "tjpaanalistasistemas-2025-49",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante determinada Semana Estadual de Conciliação, iniciativa promovida pelo TJPA, foram realizados 320 casamentos, distribuídos em quatro localidades, conforme tabela a seguir. Uma cópia de cada uma das 320 certidões de casamento foi armazenada em um arquivo, inicialmente vazio."
+   },
+   {
+    "text": "localidade: número"
+   },
+   {
+    "text": "Parauapebas: 82"
+   },
+   {
+    "text": "Ananindeua: 34"
+   },
+   {
+    "text": "Redenção: 110"
+   },
+   {
+    "text": "Belém: 94"
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As chances de se tirar do referido arquivo, de maneira aleatória, uma cópia de uma certidão de um casamento que não aconteceu em Redenção é inferior a 70%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ },
+ {
+  "id": "tjpaanalistasistemas-2025-50",
+  "exam": "tjpaanalistasistemas",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Sistemas e Análise de Suporte)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante determinada Semana Estadual de Conciliação, iniciativa promovida pelo TJPA, foram realizados 320 casamentos, distribuídos em quatro localidades, conforme tabela a seguir. Uma cópia de cada uma das 320 certidões de casamento foi armazenada em um arquivo, inicialmente vazio."
+   },
+   {
+    "text": "localidade: número"
+   },
+   {
+    "text": "Parauapebas: 82"
+   },
+   {
+    "text": "Ananindeua: 34"
+   },
+   {
+    "text": "Redenção: 110"
+   },
+   {
+    "text": "Belém: 94"
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A probabilidade de se tirar do arquivo em questão, de maneira aleatória, uma cópia de uma certidão de um casamento que aconteceu em Parauapebas corresponde a mais de 83% da probabilidade de se tirar uma cópia de uma certidão de casamento que aconteceu em Belém.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/02D7D3F415481FBDD3691235CA3FCCE9FD64CF975305872DCA5D156C0DC1E436.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/626CD174A62325A94A5AEEC41B9019721F0B6816665C682BC5511B045BAB967A.pdf"
+ }
+]

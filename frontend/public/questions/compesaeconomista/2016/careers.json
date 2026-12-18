@@ -1,0 +1,94 @@
+[
+ {
+  "id": "compesaeconomista-2016-57",
+  "exam": "compesaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista de Gestão (Economista)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o modelo de regressão linear simples: Y = a + bX + u, em que Y é a variável dependente, X é o regressor, u é o termo aleatório e a e b são parâmetros. Se Cov(X,u)≠0, então o estimador de b por mínimos quadrados ordinários será",
+  "options": [
+   "eficiente e consistente.",
+   "o melhor estimador linear não viesado.",
+   "viesado e inconsistente.",
+   "eficiente e viesado.",
+   "viesado e consistente."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/compesa_gabarito_definitivo_RETIFICADO.pdf"
+ },
+ {
+  "id": "compesaeconomista-2016-58",
+  "exam": "compesaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista de Gestão (Economista)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Assinale a opção que indica o número de meses necessários para que um investimento dobre de valor a uma taxa de juros de 1% ao mês, no regime de juros simples.",
+  "options": [
+   "50.",
+   "100.",
+   "150.",
+   "200.",
+   "400."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/compesa_gabarito_definitivo_RETIFICADO.pdf"
+ },
+ {
+  "id": "compesaeconomista-2016-59",
+  "exam": "compesaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista de Gestão (Economista)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere o seguinte fluxo de caixa: Período 1 = - 1000 Período 2 = 1100 Período 3 = 1210 Período 4 = 1331 A taxa interna de retorno deste fluxo de caixa é igual a",
+  "options": [
+   "10%.",
+   "5%.",
+   "1%.",
+   "0%.",
+   "-1%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/compesa_gabarito_definitivo_RETIFICADO.pdf"
+ },
+ {
+  "id": "compesaeconomista-2016-60",
+  "exam": "compesaeconomista",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista de Gestão (Economista)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma forma de realizar uma avaliação de um projeto é através do conceito de payback descontado. Assim, uma empresa desembolsa R$ 1.000,00 para executar um projeto no ano t e recebe como retorno R$ 900,00, R$ 100,00 e R$ 500,00 nos anos t+1, t+2 e t+3, respectivamente. Nesse caso, o payback descontado será",
+  "options": [
+   "de um ano.",
+   "de dois anos.",
+   "de três anos.",
+   "entre um e dois anos.",
+   "entre dois e três anos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa2016/compesa_gabarito_definitivo_RETIFICADO.pdf"
+ }
+]

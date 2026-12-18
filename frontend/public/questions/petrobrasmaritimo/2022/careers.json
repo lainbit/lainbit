@@ -1,0 +1,27 @@
+[
+ {
+  "id": "petrobrasmaritimo-2022-106",
+  "exam": "petrobrasmaritimo",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Análise (Transporte Marítimo)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue o item seguinte acerca de funções e trigonometria."
+   }
+  ],
+  "statement": "Se P(t) = 80 + 3.sen(t) + cos(t – π/2), em que 0 ≤ t ≤ 30, expressar (em dólares) o preço diário do barril de petróleo durante 30 dias de um determinado mês, então o valor máximo que o barril atingiu, nesse mês, foi igual a 83 dólares.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/GAB_DEFINITIVO_658_PETROBRAS_003_01.PDF"
+ }
+]

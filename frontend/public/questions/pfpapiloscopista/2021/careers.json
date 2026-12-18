@@ -1,0 +1,27 @@
+[
+ {
+  "id": "pfpapiloscopista-2021-34",
+  "exam": "pfpapiloscopista",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Papiloscopista Policial Federal",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à legislação especial, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Suponha que determinado policial federal tenha dado início à persecução penal contra uma pessoa, sem justa causa fundamentada, e outro policial, da mesma delegacia, tenha impedido, sem justa causa, a entrevista pessoal e reservada do preso com seu advogado. Nessas situações, os dois policiais estarão sujeitos à mesma sanção penal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PF_21/arquivos/CARGO_4_PAPILOSCOPISTA_POLICIAL_FEDERAL.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PF_21/arquivos/GAB_DEFINITIVO_MATRIZ_577_PF_004_00.PDF"
+ }
+]

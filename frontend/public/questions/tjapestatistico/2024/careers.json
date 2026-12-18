@@ -1,0 +1,784 @@
+[
+ {
+  "id": "tjapestatistico-2024-41",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Segundo o ditado, “se alguém está com a cabeça no gelo e os pés no forno, não se pode dizer que está bem”. Para que a conclusão seja que a pessoa está bem, deve-se aferir a temperatura da pessoa na cabeça (gelo), nos pés (forno) e também nas axilas (fora do gelo e do forno), pelo seguinte estimador:",
+  "options": [
+   "média aritmética;",
+   "média geométrica;",
+   "média harmônica;",
+   "mediana;",
+   "moda."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-42",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador está realizando um estudo sobre o tempo médio de espera dos clientes em uma fila de supermercado. Ele coletou dados de 100 clientes e calculou, a partir da amostra, o tempo total de espera, que foi de 75 minutos. O pesquisador está interessado em estimar o tempo médio de espera dos clientes que frequentam o supermercado. O conceito relacionado à média amostral encontrada de 45 segundos é:",
+  "options": [
+   "censo;",
+   "estimador;",
+   "estimativa;",
+   "parâmetro;",
+   "população."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-43",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O “PIB per capita” é uma medida que representa o “Produto Interno Bruto (PIB)” de um país dividido pelo número de habitantes. Essas duas medidas são usadas para avaliar o padrão de vida e a prosperidade do país e de seus habitantes. Trata-se de uma conclusão válida para a presença de um indicador “PIB per capita” relativamente alto em comparação aos indicadores de outros países:",
+  "options": [
+   "é um país rico com poucos habitantes pobres;",
+   "é um país rico com muitos habitantes ricos;",
+   "existe a possibilidade de ser um país rico com muitos habitantes pobres;",
+   "o padrão de vida da maioria dos habitantes é elevado;",
+   "o padrão de vida de todos os habitantes é elevado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-44",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico deseja modelar a variável aleatória que representa o valor de indenizações pagas em reais por uma seguradora em um determinado período de tempo para um seguro sem limite máximo de cobertura e com presença de valores extremos altos. A partir da análise dos dados, o profissional pode concluir que a distribuição de probabilidades será:",
+  "options": [
+   "simétrica discreta;",
+   "assimétrica positiva;",
+   "assimétrica negativa;",
+   "simétrica e com distribuição Normal;",
+   "simétrica contínua com caudas pesadas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-45",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa de pesquisa divulga que determinado candidato tem 30% de intenção de votos, com margem de erro de 2%, para mais ou para menos, e nível de confiança de 95%. No entanto, o resultado nas urnas revelou apenas 25% de votos para o candidato. Diante do exposto, é correto afirmar que:",
+  "options": [
+   "o nível de confiança é menor que o divulgado pela empresa;",
+   "a margem de erro teórica é maior que a divulgada pela empresa;",
+   "a distribuição de probabilidades pode ser modelada como uma Normal para qualquer número de entrevistados;",
+   "a distribuição de probabilidades pode ser modelada como uma Binomial para qualquer número de entrevistados;",
+   "para que a margem de erro seja aumentada de 2% para 5%, o número de entrevistados deve ser diminuído em 60%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-46",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O \"Seven Eleven\" é um jogo de dados popular nos cassinos, jogado com dois dados de seis faces honestos e não viciados. O objetivo inicial é rolar um valor de sete ou onze obtido pela soma das faces dos dois dados. Para começar, um jogador lança simultaneamente os dois dados. Se a soma dos números for sete ou onze, o jogador ganha. O resultado modal para esse lançamento é:",
+  "options": [
+   "7;",
+   "8;",
+   "9;",
+   "10;",
+   "11."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-47",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sabe-se que a chance de acertar na Mega-Sena (acertar os 6 números sorteados) com uma aposta simples, marcando 6 números somente, é de 1 em 50.063.860. Se um apostador realizar um jogo marcando 8 números, a chance de acerto será de 1 em:",
+  "options": [
+   "40.320;",
+   "297.999;",
+   "1.787.995;",
+   "6.257.983;",
+   "7.151.980."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-48",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um grupo de funcionários possui desvio padrão salarial igual a R$ 1 mil. Após receber um aumento linear de R$ 2,5 mil, o novo coeficiente de variação salarial passou a ser igual a 0,08. O percentual médio de aumento salarial foi de:",
+  "options": [
+   "5;",
+   "10;",
+   "15;",
+   "20;",
+   "25."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-50",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam P(A)=0,2 e P(AUB)=0,9 dois eventos. O valor numérico da diferença entre P(B) para o caso em que A e B são independentes e P(B) para o caso em que A e B são mutuamente excludentes é:",
+  "options": [
+   "-0,180;",
+   "-0,175;",
+   "0,000;",
+   "0,175;",
+   "0,180."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-51",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um jogador de basquete possui histórico de 90% de acerto nos lances livres. O valor esperado do número mínimo de tentativas consecutivas que torna a probabilidade do jogador não acertar todos os lances consecutivos ser maior que 50% é:",
+  "options": [
+   "3;",
+   "4;",
+   "5;",
+   "6;",
+   "7."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-53",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O número de ensaios de uma distribuição Binomial é 1.000.000. Se a probabilidade de ocorrência é de 0,5 então se pode convergir para uma distribuição Normal com média e variância iguais a, respectivamente:",
+  "options": [
+   "0,5 e 1;",
+   "0,5 e 0,5;",
+   "0,5 e 0,25;",
+   "500.000 e 500.000;",
+   "500.000 e 250.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-54",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A distribuição de probabilidade que possui coeficiente de variação sempre igual a 1 é:",
+  "options": [
+   "Normal;",
+   "Poisson;",
+   "Binomial;",
+   "Uniforme;",
+   "Exponencial."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-55",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No mercado financeiro é comum se chamar de “volatilidade” de um ativo o valor de seu desvio padrão. Suponha que o mercado de renda fixa possa ser representado por uma variável aleatória Normal com retorno esperado de 10% ao ano e volatilidade nula. Suponha também que um determinado ativo de risco possa ser representado por uma variável aleatória Normal com retorno esperado de 15% ao ano e volatilidade igual a 3% ao ano. Considere que F é a função de distribuição acumulada da Normal x Padrão e que: F =0,50; F =0,84; F =0,95; F =0,98; 0,00 1,00 1,67 2 F =0,99. 2,33 A probabilidade aproximada de, ao final do ano, a rentabilidade do ativo de risco ser superior à rentabilidade do mercado de renda fixa é de:",
+  "options": [
+   "50%;",
+   "84%;",
+   "95%;",
+   "98%;",
+   "99%."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-56",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Seja f(x) = k/x, 1 ≤ x ≤ e, onde “e” é o número neperiano, uma função densidade de probabilidade de variável aleatória contínua, onde f(x)=0 para x>e ou x<1. O valor de k deve ser igual a:",
+  "options": [
+   "1;",
+   "2;",
+   "3;",
+   "4;",
+   "5."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-57",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "São testes que auxiliam a conclusão sobre a aderência, EXCETO:",
+  "options": [
+   "teste ANOVA (análise de variância);",
+   "teste de normalidade de Shapiro-Wilk;",
+   "teste de qualidade de ajuste de Lilliefors;",
+   "teste de normalidade de Anderson-Darling;",
+   "teste de qualidade de ajuste de Kolmogorov-Smirnov."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-58",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "São testes que auxiliam a conclusão sobre a independência, EXCETO:",
+  "options": [
+   "teste Qui-Quadrado;",
+   "teste do coeficiente de Spearman;",
+   "teste de correlação serial de Ljung-Box;",
+   "teste de Mann-Whitney de pareamento;",
+   "teste de correlação serial de Durbin-Watson."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-60",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "É um teste paramétrico:",
+  "options": [
+   "teste de esfericidade de Bartlett;",
+   "teste de Kruskal-Wallis por postos;",
+   "teste de estacionariedade de Wald-Wolfowitz;",
+   "teste de homogeneidade de variância de Levene;",
+   "teste da soma dos postos de Mann-Whitney-Wilcoxon."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-61",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Partindo-se dos conceitos do Teorema Central do Limite (TCL) e da Lei dos Grandes Números (LGN), é correto afirmar que:",
+  "options": [
+   "o TCL afirma que a soma de variáveis aleatórias independentes com qualquer distribuição e variâncias semelhantes é uma variável com distribuição que se aproxima da distribuição Normal à medida que o tamanho da amostra diminui;",
+   "o TCL afirma que a média amostral se aproxima da média populacional à medida que o tamanho da amostra se reduz;",
+   "o TCL permite a inferência estatística sobre uma variável aleatória mesmo sem qualquer conhecimento da distribuição de probabilidades da população;",
+   "pela LGN, o desvio padrão dos resultados da realização da mesma experiência repetidas vezes tende a se aproximar do valor esperado à medida que mais tentativas se sucederem;",
+   "a LGN não pode ser relacionada com o TCL."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-63",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um departamento de recursos humanos está conduzindo um estudo sobre a probabilidade de os funcionários serem promovidos. Foram coletados dados sobre o desempenho, nível educacional e anos de experiência de uma amostra de funcionários. Ao realizar uma análise estatística, eles identificaram que a técnica mais apropriada para prever a probabilidade de promoção é a Regressão Logística. Nesse contexto, essa técnica é utilizada para:",
+  "options": [
+   "calcular a média de promoções nos últimos anos dentro da empresa;",
+   "prever o salário dos funcionários com base em suas características pessoais;",
+   "calcular a correlação entre variáveis como desempenho, educação e experiência;",
+   "identificar funcionários mais antigos na empresa com chances elevadas de promoção;",
+   "prever a probabilidade de promoção dos funcionários, considerando variáveis independentes."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-64",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "São pressupostos do método dos mínimos quadrados ordinários no modelo de regressão linear simples, EXCETO:",
+  "options": [
+   "homocedasticidade;",
+   "erros não enviesados;",
+   "regressor não estocástico;",
+   "linearidade no parâmetro;",
+   "erros autocorrelacionados."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-66",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico está realizando um estudo para determinar a altura média dos pinheiros retirados para o Natal. Ele coletou dados de alturas de amostras aleatórias das árvores. Após uma análise inicial, ele concluiu que as alturas seguem uma distribuição de probabilidade com variância conhecida. Considerando os conceitos do Teorema Central do Limite (TCL) e da Lei dos Grandes Números (LGN), é correto afirmar que:",
+  "options": [
+   "a variância das alturas das árvores diminui, à medida que o tamanho da amostra aumenta, conforme previsto pelo TCL;",
+   "o TCL afirma que a média das alturas das árvores seguirá uma distribuição normal, independentemente do tamanho da amostra;",
+   "a média das alturas das árvores se afasta cada vez mais da média populacional à medida que o tamanho da amostra aumenta, como previsto pelo TCL;",
+   "a LGN estabelece que, para uma amostra de alturas de árvores, a média amostral se igualará à média populacional, independentemente do tamanho da amostra;",
+   "a LGN estabelece que, para uma grande amostra de alturas de árvores, a média das alturas amostrais converge para o valor esperado da altura média populacional conforme o tamanho da amostra aumenta."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-67",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a significância de um determinado coeficiente do modelo de regressão linear múltipla, deve-se utilizar o seguinte teste estatístico:",
+  "options": [
+   "Friedman;",
+   "Z da Normal;",
+   "t de Student;",
+   "F de Fisher-Snedecor;",
+   "Qui-Quadrado de Pearson."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-68",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a significância de um conjunto de parâmetros do modelo de regressão linear múltipla, deve-se utilizar o seguinte teste estatístico:",
+  "options": [
+   "Friedman;",
+   "Z da Normal;",
+   "t de Student;",
+   "F de Fisher-Snedecor;",
+   "Qui-Quadrado de Pearson."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-69",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma distribuição Exponencial possui valor esperado igual a 0,5. O valor da esperança do quadrado dessa variável aleatória é:",
+  "options": [
+   "0,00;",
+   "0,25;",
+   "0,50;",
+   "0,75;",
+   "1,00."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-70",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma distribuição de Poisson possui valor esperado igual a 1. O valor da variância dessa variável aleatória é:",
+  "options": [
+   "0,00;",
+   "0,25;",
+   "0,50;",
+   "0,75;",
+   "1,00."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-71",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma distribuição Binomial Negativa com 100 ensaios possui parâmetro p=0,50 de sucesso. O valor da variância dessa variável aleatória é:",
+  "options": [
+   "100;",
+   "200;",
+   "400;",
+   "40.000;",
+   "160.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-72",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma distribuição Binomial realiza 100 ensaios. O valor máximo que a variância dessa variável pode assumir é:",
+  "options": [
+   "5;",
+   "25;",
+   "50;",
+   "100;",
+   "200."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-73",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Duas pessoas marcam um encontro entre 21h e 22h em um bar. Cada uma delas chega em instantes aleatórios distribuídos uniformemente e os tempos de chegada podem ser considerados independentes. A probabilidade de que o tempo de espera seja de mais de meia hora é de:",
+  "options": [
+   "10,0%;",
+   "12,5%;",
+   "15,0%;",
+   "25,0%;",
+   "33,3%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-74",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quanto aos casos gerais e particulares entre diferentes distribuições de probabilidade, é correto afirmar que:",
+  "options": [
+   "a distribuição Weibull pode ser vista como um caso particular da distribuição Exponencial;",
+   "a distribuição Exponencial pode ser vista como um caso particular da distribuição Gama;",
+   "a distribuição Triangular pode ser vista como um caso particular da distribuição Uniforme;",
+   "a distribuição Binomial pode ser vista como um caso particular da distribuição de Bernoulli;",
+   "a distribuição Normal pode ser vista como um caso particular da distribuição Normal Padrão."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-75",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A distribuição de probabilidades que possui dados necessariamente simétricos é:",
+  "options": [
+   "Beta;",
+   "Gama;",
+   "Pareto;",
+   "Gaussiana;",
+   "Log-Normal."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-77",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre as propriedades dos estimadores, é correto afirmar que:",
+  "options": [
+   "eficiência é característica da maior variância possível entre os estimadores não viesados;",
+   "robustez ocorre quando o estimador é mais sensível a desvios ou violações dos pressupostos do modelo;",
+   "viés surge quando, em média, não tende a sobrestimar ou subestimar sistematicamente o parâmetro;",
+   "suficiência é caracterizada quando há toda a informação relevante contida na amostra para se estimar o parâmetro;",
+   "consistência é observada à medida que o tamanho amostral se reduz e a estimativa converge para o valor do parâmetro."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-78",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para pesquisas eleitorais, as populações geralmente têm subgrupos distintos que precisam ser representados na amostra, como diferentes faixas etárias, regiões geográficas, níveis de renda ou afiliações políticas. Ao segmentar a população com base nesses fatores, os pesquisadores pretendem garantir que todos os grupos relevantes sejam incluídos na amostra, o que ajuda a garantir uma representação mais precisa e equitativa das opiniões e tendências dentro da população em estudo. O conceito se refere à técnica de amostragem do tipo:",
+  "options": [
+   "sistemática;",
+   "estratificada;",
+   "por julgamento;",
+   "aleatória simples;",
+   "por conglomerados."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-79",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um profissional estatístico de um cassino deseja testar se uma moeda (cara ou coroa) é honesta. Para isso, lançou 100 vezes e verificou que ocorreram 60 caras e 40 coroas. O profissional concluiu, a partir do teste e dos números (vide Nota a seguir) obtidos da distribuição teórica Qui-Quadrado com 1 grau de liberdade, que: Nota: P(X>1) = 0,3173; P(X>2) = 0,1573; P(X>3) = 0,0833; P(X>4) = 0,0455; P(X>5) = 0,0253; P(X>6) = 0,0143; P(X>7) = 0,0082.",
+  "options": [
+   "o p-valor do teste calculado foi igual a 4,55%;",
+   "o p-valor do teste calculado foi igual a 15,73%;",
+   "a moeda não é honesta para um grau de confiança de 99%;",
+   "há evidência estatística de que a moeda não é honesta para um nível de significância de 1%;",
+   "para apenas 100 lançamentos nada se pode afirmar, de acordo com a Lei dos Grandes Números."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjapestatistico-2024-80",
+  "exam": "tjapestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que foram calculados a soma quadrática total (SQT), a soma quadrática explicada (SQE) e a soma quadrática dos resíduos (SQR) de uma regressão. A partir disso, o cálculo da medida que representa o coeficiente de determinação R² é dado por:",
+  "options": [
+   "1 - SQE / SQT;",
+   "SQE / SQT;",
+   "SQR / SQT;",
+   "SQE / SQR;",
+   "SQT / SQE."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,808 @@
+[
+ {
+  "id": "tjamestatistica-2019-44",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se Carlos estiver presente na aula ministrada pela professora Paula, a probabilidade de ele aprender o conteúdo abordado é de 80%; se ele estiver ausente, essa probabilidade cai para 0%. Em 25% das aulas da professora Paula, Carlos está ausente. Com relação a essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A probabilidade de Carlos não aprender o conteúdo ministrado pela professora Paula, mesmo estando presente na aula, é igual a 0,2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-45",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se Carlos estiver presente na aula ministrada pela professora Paula, a probabilidade de ele aprender o conteúdo abordado é de 80%; se ele estiver ausente, essa probabilidade cai para 0%. Em 25% das aulas da professora Paula, Carlos está ausente. Com relação a essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O evento “Carlos não aprendeu o conteúdo ministrado pela professora Paula, dado que estava ausente na aula.” é evento certo, isto é, a probabilidade de esse evento ocorrer é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-46",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se Carlos estiver presente na aula ministrada pela professora Paula, a probabilidade de ele aprender o conteúdo abordado é de 80%; se ele estiver ausente, essa probabilidade cai para 0%. Em 25% das aulas da professora Paula, Carlos está ausente. Com relação a essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A probabilidade de Carlos não aprender o conteúdo ministrado pela professora Paula é inferior a 25%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-47",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Se Carlos estiver presente na aula ministrada pela professora Paula, a probabilidade de ele aprender o conteúdo abordado é de 80%; se ele estiver ausente, essa probabilidade cai para 0%. Em 25% das aulas da professora Paula, Carlos está ausente. Com relação a essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Se Carlos não aprendeu o conteúdo ministrado na aula da professora Paula, então a probabilidade de ele ter estado presente na aula é inferior a 50%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-61",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos diferentes métodos de estimação de parâmetros, julgue os itens a seguir."
+   }
+  ],
+  "statement": "É possível estimar o coeficiente angular de uma regressão linear simples pelo método dos mínimos quadrados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-62",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos diferentes métodos de estimação de parâmetros, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os parâmetros estimados por métodos bayesianos são invariavelmente coincidentes com as estimativas obtidas por meio de métodos frequentistas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-63",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos diferentes métodos de estimação de parâmetros, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A estimação de parâmetros pelo método bayesiano independe da distribuição a priori utilizada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-64",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos diferentes métodos de estimação de parâmetros, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Mediante técnicas matemáticas diferenciadas, os métodos de estimação, para estimadores da classe BLUE, visam obter uma estimação não viesada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-65",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos parâmetros estatísticos e suas estimativas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A estimativa de um parâmetro é intrinsecamente enviesada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-66",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos parâmetros estatísticos e suas estimativas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Situação hipotética: A e B são dois estimadores não viciados e diferentes utilizados para estimar um mesmo parâmetro. A variância de A é menor que a variância de B. Assertiva: Em relação à consistência desses estimadores, é correto afirmar que o estimador A é mais consistente que o B.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-67",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos parâmetros estatísticos e suas estimativas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Entre dois estimadores, A e B, com consistência, viés e demais características iguais, o estimador mais útil é aquele que possui menor variância.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-68",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos parâmetros estatísticos e suas estimativas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Sendo θ um parâmetro de interesse de uma população e x uma amostra retirada dessa população, T(x) é considerada uma estatística suficiente para a estimação de θ se nenhuma outra estatística calculada a partir da mesma amostra fornecer informação adicional sobre θ.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-69",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de métodos usuais de estimação intervalar, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "É possível calcular intervalos de confiança para a estimativa da média de uma distribuição normal, representativa de uma amostra aleatória.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-70",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de métodos usuais de estimação intervalar, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O cálculo de intervalo de confiança para proporções é inviável quando se utiliza um processo de amostragem baseado nos ensaios de Bernoulli.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-71",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de métodos usuais de estimação intervalar, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Um intervalo de confiança de 95% descreve a probabilidade de um parâmetro estar entre dois valores numéricos na próxima amostra não aleatória a ser coletada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-72",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de métodos usuais de estimação intervalar, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Intervalos de credibilidade independem da distribuição a priori utilizada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-73",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos testes de hipóteses, julgue os próximos itens."
+   }
+  ],
+  "statement": "A hipótese nula (H0) e a hipótese alternativa (Ha) são mutuamente excludentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-74",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos testes de hipóteses, julgue os próximos itens."
+   }
+  ],
+  "statement": "A hipótese alternativa (Ha) é direcional em um teste unicaudal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-76",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos testes de hipóteses, julgue os próximos itens."
+   }
+  ],
+  "statement": "Sendo α o nível de significância de um teste estatístico, seu valor será sempre constante em 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-77",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos testes de hipóteses, julgue os próximos itens."
+   }
+  ],
+  "statement": "O poder de um teste estatístico varia conforme o tamanho amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-79",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um pesquisador deseja comparar a diferença entre as médias de duas amostras independentes oriundas de uma ou duas populações gaussianas."
+   },
+   {
+    "text": "Considerando essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "Caso o pesquisador realize um teste t de Student e encontre um valor de p = 0,95, considerando-se α = 0,05, será correto concluir que ambas as amostras provêm da mesma população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-80",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um pesquisador deseja comparar a diferença entre as médias de duas amostras independentes oriundas de uma ou duas populações gaussianas."
+   },
+   {
+    "text": "Considerando essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "Para que qualquer teste possa ser realizado, as amostras devem ter distribuição normal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-101",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar a proporção de menores infratores reincidentes em determinado município, foi realizado um levantamento estatístico. Da população-alvo desse estudo, constituída por 10.050 menores infratores, foi retirada uma amostra aleatória simples sem reposição, composta por 201 indivíduos. Nessa amostra foram encontrados 67 reincidentes. Com relação a essa situação hipotética, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O fator de expansão para a estimativa do total de menores reincidentes existentes nessa população foi igual ou inferior a 40.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-102",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar a proporção de menores infratores reincidentes em determinado município, foi realizado um levantamento estatístico. Da população-alvo desse estudo, constituída por 10.050 menores infratores, foi retirada uma amostra aleatória simples sem reposição, composta por 201 indivíduos. Nessa amostra foram encontrados 67 reincidentes. Com relação a essa situação hipotética, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O fator amostral relativo a esse levantamento foi inferior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-103",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar a proporção de menores infratores reincidentes em determinado município, foi realizado um levantamento estatístico. Da população-alvo desse estudo, constituída por 10.050 menores infratores, foi retirada uma amostra aleatória simples sem reposição, composta por 201 indivíduos. Nessa amostra foram encontrados 67 reincidentes. Com relação a essa situação hipotética, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Esse levantamento mostrou que 30% dos menores infratores eram reincidentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-104",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar a proporção de menores infratores reincidentes em determinado município, foi realizado um levantamento estatístico. Da população-alvo desse estudo, constituída por 10.050 menores infratores, foi retirada uma amostra aleatória simples sem reposição, composta por 201 indivíduos. Nessa amostra foram encontrados 67 reincidentes. Com relação a essa situação hipotética, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A estimativa do erro padrão da proporção amostral foi inferior a 0,04.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-105",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar a proporção de menores infratores reincidentes em determinado município, foi realizado um levantamento estatístico. Da população-alvo desse estudo, constituída por 10.050 menores infratores, foi retirada uma amostra aleatória simples sem reposição, composta por 201 indivíduos. Nessa amostra foram encontrados 67 reincidentes. Com relação a essa situação hipotética, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se a amostragem fosse com reposição, a estimativa da variância da proporção amostral teria sido superior a 0,001.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-106",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fila para atendimento, encontram-se 1.000 pessoas. Em ordem cronológica, cada pessoa recebe uma senha para atendimento numerada de 1 a 1.000. Para a estimação do tempo médio de espera na fila, registram-se os tempos de espera das pessoas cujas senhas são números múltiplos de 10, ou seja, 10, 20, 30, 40, ..., 1.000. Considerando que o coeficiente de correlação dos tempos de espera entre uma pessoa e outra nessa fila seja igual a 0,1, e que o desvio padrão populacional dos tempos de espera seja igual a 10 minutos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O erro padrão da média amostral é inferior a 4 minutos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-107",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fila para atendimento, encontram-se 1.000 pessoas. Em ordem cronológica, cada pessoa recebe uma senha para atendimento numerada de 1 a 1.000. Para a estimação do tempo médio de espera na fila, registram-se os tempos de espera das pessoas cujas senhas são números múltiplos de 10, ou seja, 10, 20, 30, 40, ..., 1.000. Considerando que o coeficiente de correlação dos tempos de espera entre uma pessoa e outra nessa fila seja igual a 0,1, e que o desvio padrão populacional dos tempos de espera seja igual a 10 minutos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A situação em tela descreve uma amostragem sistemática.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-108",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fila para atendimento, encontram-se 1.000 pessoas. Em ordem cronológica, cada pessoa recebe uma senha para atendimento numerada de 1 a 1.000. Para a estimação do tempo médio de espera na fila, registram-se os tempos de espera das pessoas cujas senhas são números múltiplos de 10, ou seja, 10, 20, 30, 40, ..., 1.000. Considerando que o coeficiente de correlação dos tempos de espera entre uma pessoa e outra nessa fila seja igual a 0,1, e que o desvio padrão populacional dos tempos de espera seja igual a 10 minutos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Se a correlação linear for nula, a variância da média amostral será superior a 2 min².",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-109",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fila para atendimento, encontram-se 1.000 pessoas. Em ordem cronológica, cada pessoa recebe uma senha para atendimento numerada de 1 a 1.000. Para a estimação do tempo médio de espera na fila, registram-se os tempos de espera das pessoas cujas senhas são números múltiplos de 10, ou seja, 10, 20, 30, 40, ..., 1.000. Considerando que o coeficiente de correlação dos tempos de espera entre uma pessoa e outra nessa fila seja igual a 0,1, e que o desvio padrão populacional dos tempos de espera seja igual a 10 minutos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Para a estimação do tempo médio de espera, a fração amostral adotada na referida situação será superior a 0,12.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ },
+ {
+  "id": "tjamestatistica-2019-110",
+  "exam": "tjamestatistica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fila para atendimento, encontram-se 1.000 pessoas. Em ordem cronológica, cada pessoa recebe uma senha para atendimento numerada de 1 a 1.000. Para a estimação do tempo médio de espera na fila, registram-se os tempos de espera das pessoas cujas senhas são números múltiplos de 10, ou seja, 10, 20, 30, 40, ..., 1.000. Considerando que o coeficiente de correlação dos tempos de espera entre uma pessoa e outra nessa fila seja igual a 0,1, e que o desvio padrão populacional dos tempos de espera seja igual a 10 minutos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Se a variância amostral dos tempos de espera for igual a 200 min², então a estimativa da variância do tempo médio amostral será inferior a 2 min².",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM007__PAG_3.PDF"
+ }
+]

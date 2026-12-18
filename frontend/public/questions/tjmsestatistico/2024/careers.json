@@ -1,0 +1,623 @@
+[
+ {
+  "id": "tjmsestatistico-2024-21",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico realizou uma análise exploratória de dados sobre o desempenho acadêmico dos alunos de uma instituição de ensino. Ele coletou informações sobre as notas de uma avaliação e construiu um histograma para visualizar a distribuição das notas. Após a construção, o profissional observou que a distribuição era simétrica e concentrada em torno da moda. A medida descritiva utilizada para aferir o grau de achatamento da distribuição das notas é:",
+  "options": [
+   "assimetria;",
+   "curtose;",
+   "mediana;",
+   "média;",
+   "moda."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-22",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A amostra dos pesos, em quilos, dos indivíduos de uma população foi obtida: {50, 60, 70, 80, 90}. Considerando as cinco medições, é correto afirmar que nessa amostra:",
+  "options": [
+   "a média aritmética coincide com a média geométrica;",
+   "a média aritmética coincide com a média harmônica;",
+   "a média aritmética coincide com a mediana;",
+   "a média aritmética coincide com a moda;",
+   "o coeficiente de variação amostral é menor que o coeficiente de variação populacional."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-23",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A afirmação que descreve corretamente os conceitos e as relações entre variáveis quantitativas e qualitativas é:",
+  "options": [
+   "variáveis quantitativas podem ser obtidas a partir de variáveis qualitativas em situações particulares;",
+   "variáveis quantitativas são características observadas em populações, enquanto variáveis qualitativas são características observadas em amostras;",
+   "variáveis quantitativas são características subjetivas, enquanto variáveis qualitativas são características objetivas;",
+   "variáveis quantitativas são contínuas, enquanto variáveis qualitativas são discretas;",
+   "variáveis quantitativas são representadas por números inteiros."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-24",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A opção que apresenta uma variável qualitativa é:",
+  "options": [
+   "altura;",
+   "escolaridade;",
+   "idade;",
+   "peso;",
+   "salário."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-25",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador coletou dados sobre a idade de 1.000 pessoas em uma determinada região e organizou esses dados em uma série estatística. Ao analisar a série do tipo univariada, ele percebeu que a distribuição das idades era positivamente assimétrica. Considerando essa informação, a afirmação correta é:",
+  "options": [
+   "a média das idades será maior que a mediana;",
+   "a moda das idades poderá ser um valor com frequência igual a cinco;",
+   "o intervalo interquartílico das idades será simétrico em torno da média;",
+   "o terceiro quartil representa o terceiro dado ordenado crescentemente;",
+   "o percentil 50 é equivalente à moda."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-26",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador está estudando o comportamento de um determinado fenômeno aleatório e deseja verificar se atende aos axiomas da teoria da probabilidade. Após analisar os dados coletados, ele conclui que a probabilidade de ocorrência de um evento é sempre um número entre 0 e 1, inclusive. Além disso, ele observa que a probabilidade de ocorrência de pelo menos um evento no espaço amostral é igual a 1. O axioma que ele ainda precisa verificar para confirmar que o fenômeno em estudo atende aos requisitos da teoria da probabilidade é:",
+  "options": [
+   "aditividade finita;",
+   "complementaridade;",
+   "distribuição uniforme;",
+   "independência;",
+   "probabilidade condicional."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-27",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que uma mulher fez um teste de gravidez e o resultado foi positivo. A sensibilidade do teste, conforme divulgado na embalagem do produto, é de 99%, o que representa a capacidade de o teste detectar corretamente a gravidez em mulheres realmente grávidas. Já a especificidade do teste é de 95%, o que representa a probabilidade de um resultado negativo, dado que a mulher realmente não está grávida. Sabe-se também que nessa população a probabilidade, a priori, de uma mulher estar grávida, antes de qualquer teste, depende da taxa de gravidez na população, que é de 1%. A probabilidade de a mulher estar grávida, dado que o teste de gravidez deu positivo, é:",
+  "options": [
+   "1/6;",
+   "1/3;",
+   "1/2;",
+   "19/20;",
+   "99/100."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-28",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador está estudando a altura dos estudantes de uma universidade. Ele coletou dados e deseja classificar essa variável como discreta ou contínua. A afirmação verdadeira em relação à natureza dessa variável é:",
+  "options": [
+   "a variável é contínua, pois são números inteiros;",
+   "a variável é contínua, pois são números reais;",
+   "a variável é discreta, pois são números decimais;",
+   "a variável é discreta, pois são números inteiros;",
+   "a variável é discreta, pois são números reais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-29",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "É um exemplo de função de distribuição de probabilidades contínua a função:",
+  "options": [
+   "binomial;",
+   "binomial negativa;",
+   "geométrica;",
+   "hipergeométrica;",
+   "weibull."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-30",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "É um exemplo de função de distribuição de probabilidades discreta a função:",
+  "options": [
+   "bernoulli;",
+   "beta;",
+   "exponencial;",
+   "gama;",
+   "log-normal."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-31",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Seja f(x) = k, -1 ≤ x ≤ 1 uma função densidade de probabilidade de variável aleatória contínua, onde f(x)=0 para x>1 ou x<-1. O valor de k deve ser igual a:",
+  "options": [
+   "1;",
+   "1/2;",
+   "1/3;",
+   "1/e;",
+   "1/5."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-32",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Momentos representam medidas resumo de uma função de densidade de probabilidade. A afirmativa correta em relação à associação entre os momentos e as medidas de posição, dispersão, obliquidade e grau de achatamento da distribuição é:",
+  "options": [
+   "o primeiro momento se relaciona com a variância;",
+   "o segundo momento se relaciona com a assimetria;",
+   "o terceiro momento se relaciona com a moda;",
+   "o quarto momento se relaciona com a curtose;",
+   "o quinto momento se relaciona com a mediana."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-34",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A teoria das filas é um ramo que lida com o estudo estatístico de sistemas de chegada, espera ou formação de filas. Ela é amplamente aplicada em diversas áreas. A distribuição de probabilidades do tempo decorrido entre duas chegadas consecutivas pode ser modelada por uma Exponencial, ao passo que a distribuição de probabilidades do número de chegadas por unidade de tempo pode ser modelada por uma Poisson. Se, em um estabelecimento comercial, as chegadas de clientes seguem um processo de Poisson com uma média de 10 clientes por hora, então os parâmetros das distribuições Exponencial (β) e Poisson (λ) são, respectivamente:",
+  "options": [
+   "1/10 e 1/10;",
+   "1/10 e 1;",
+   "1/10 e 10;",
+   "1 e 1/10;",
+   "1 e 10."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-35",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um conceito apropriado de distribuição de probabilidade, por meio da análise da relação entre as variáveis, é:",
+  "options": [
+   "as distribuições condicionais são aquelas em que a ocorrência de um evento não afeta a probabilidade de ocorrência de outro;",
+   "as distribuições conjuntas descrevem o comportamento de uma única variável aleatória em um conjunto de variáveis, fornecendo a distribuição de probabilidade dela sem levar em consideração as outras;",
+   "as distribuições independentes são utilizadas para estudar a relação entre duas variáveis aleatórias, levando em consideração o efeito de uma variável sobre a outra;",
+   "as distribuições marginais são usadas para modelar o comportamento de duas ou mais variáveis aleatórias em conjunto;",
+   "as distribuições transformadas referem-se ao processo no qual uma nova variável é criada a partir de uma ou mais variáveis existentes, aplicando uma função matemática a essas variáveis."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-37",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Selecione a alternativa que apresenta uma transformação de variáveis que NUNCA é válida:",
+  "options": [
+   "binomial é obtida a partir da soma de variáveis bernoulli;",
+   "gama é obtida a partir da soma de variáveis exponenciais;",
+   "log-normal é obtida a partir da transformação inversa logarítmica com base 10, de uma variável normal;",
+   "normal padrão é obtida a partir da variável normal subtraída pela média e então dividida pelo desvio padrão;",
+   "qui-quadrada com um grau de liberdade é obtida a partir da elevação ao quadrado de uma variável normal padrão."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-38",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere X uma variável aleatória com média 10 e variância 4. Seja Y a sua transformada Y = 5X-100. O valor da esperança E[Y²] é:",
+  "options": [
+   "50;",
+   "100;",
+   "150;",
+   "2500;",
+   "2600."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-39",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com o lançamento de 100 moedas não viciadas, e possíveis resultados equiprováveis de cara ou coroa, é correto afirmar que:",
+  "options": [
+   "a distribuição da média amostral terá desvio padrão igual ao desvio padrão da população dividido por 100;",
+   "não há chances de ocorrer 100 caras ou 100 coroas;",
+   "se, e somente se, a distribuição original dos dados fosse normal, então a distribuição da média amostral também seria normal;",
+   "serão observadas em torno de 50 caras e 50 coroas;",
+   "serão observadas 50 caras e 50 coroas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-40",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O \"Teorema do Macaco Infinito\" afirma que um macaco digitando aleatoriamente em um teclado por um intervalo de tempo infinito irá quase certamente criar um texto qualquer escolhido, como a obra completa Romeu e Julieta de William Shakespeare. Essa ideia está baseada no seguinte conceito estatístico:",
+  "options": [
+   "desigualdade de Chebyshev;",
+   "desigualdade de Jensen;",
+   "desigualdade de Markov;",
+   "lei dos Grandes Números;",
+   "lei da Probabilidade Total."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-41",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico precisa estimar a quantidade média de processos administrativos com 99% de confiança. Assuma que o desvio padrão é conhecido e igual a 10 processos, e que a margem de erro aceita é de 1 processo. O menor tamanho amostral que ele deve usar é de, aproximadamente: Observação: Considere a estatística teste utilizada como sendo exatamente igual a 2,58 para o grau de confiança desejado.",
+  "options": [
+   "15;",
+   "26;",
+   "100;",
+   "258;",
+   "666."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-43",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um fabricante de carros elétricos concede garantia da bateria por 10 anos. Decorrido esse prazo, dos 10 mil carros vendidos, nenhum carro apresentou defeito na bateria. A conclusão a que se pode chegar com base na ciência estatística é:",
+  "options": [
+   "a probabilidade de a bateria apresentar defeito durante a garantia era igual a zero para os carros vendidos;",
+   "a probabilidade de a bateria apresentar defeito durante a garantia era pequena, porque poucos carros foram vendidos;",
+   "a probabilidade de a bateria apresentar defeito poderia ter sido estimada por inferência estatística;",
+   "se for fabricado, e vendido, outro lote com mais 10 mil carros, não haverá carros defeituosos;",
+   "se for fabricado, e vendido, outro lote com mais 10 mil carros, haverá carros defeituosos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-44",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O estimador de máxima verossimilhança não viesado, por correção de Bessel, da variância de uma amostra de tamanho n=4 é igual a 3 unidades. O valor do estimador de máxima verossimilhança da variância dessa população (na mesma unidade de medida) é:",
+  "options": [
+   "1;",
+   "2;",
+   "9/4;",
+   "3;",
+   "4."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-46",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No teste t de Student para médias de duas amostras, é suposição indispensável que as amostras possuam:",
+  "options": [
+   "distribuição normal;",
+   "independência;",
+   "médias iguais;",
+   "tamanhos iguais;",
+   "variâncias iguais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-47",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A suposição ou característica desejável no teste qui-quadrado de independência é:",
+  "options": [
+   "observações interdependentes;",
+   "presença de missing values (valores ausentes);",
+   "seleção aleatória dos elementos;",
+   "tamanho amostral reduzido;",
+   "variáveis contínuas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-48",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os testes de independência, homogeneidade, aderência, bem como aqueles utilizados nos modelos de regressão linear, é correto afirmar que:",
+  "options": [
+   "o teste de análise de variância avalia a variabilidade dentro de cada grupo em comparação com a variabilidade entre os grupos;",
+   "o teste qui-quadrado é usado para determinar se existe uma associação significativa entre duas variáveis categóricas em uma população que apresenta frequências esperadas muito baixas;",
+   "o teste de Levene é um teste paramétrico de homogeneidade de variância;",
+   "para testar a significância de um determinado coeficiente do modelo de regressão linear múltipla, deve-se utilizar o teste F de Fisher-Snedecor;",
+   "para testar a significância de um conjunto de parâmetros do modelo de regressão linear múltipla, deve-se utilizar o teste t de Student."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-49",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dentre as alternativas, a única que NÃO representa um teste não paramétrico é:",
+  "options": [
+   "Bartlett;",
+   "Kruskal-Wallis;",
+   "McNemar;",
+   "Wald-Wolfowitz;",
+   "Wilcoxon."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-50",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um modelo de regressão linear simples, o estimador de máxima verossimilhança para o coeficiente angular (inclinação) é igual a:",
+  "options": [
+   "correlação (x,y) / desvio padrão (x);",
+   "correlação (x,y) / variância (x);",
+   "covariância (x,y) / correlação (x,y);",
+   "covariância (x,y) / desvio padrão (x);",
+   "covariância (x,y) / variância (x)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmsestatistico-2024-53",
+  "exam": "tjmsestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador investiga a eficácia de três diferentes tratamentos para reduzir o colesterol no sangue. Ele divide aleatoriamente os pacientes em três grupos. Após um mês, realiza exames em cada paciente e deseja determinar se há diferença entre os tratamentos. A estatística de teste que deve ser usada para avaliar se há diferença significativa entre os tratamentos é:",
+  "options": [
+   "teste ANOVA (análise de variância);",
+   "teste de Kruskal-Wallis;",
+   "teste de Qui-Quadrado;",
+   "teste t de Student;",
+   "teste de Wilcoxon-Mann-Whitney."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-estatistico-estatisticacr-18-est-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ }
+]

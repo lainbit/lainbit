@@ -1,0 +1,922 @@
+[
+ {
+  "id": "mpscanalista-2022-1",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“Já contei esta história tantas vezes e ninguém quis me acreditar. Vou agora contar tudo especialmente para a senhora que, se não pode ajudar, pelo menos não fica me atormentando como fazem os outros.” Esse é o início de um conto de Lygia Fagundes Telles; sobre esse texto, é correto afirmar que:",
+  "options": [
+   "a estrutura narrativa ainda não foi iniciada, estando seu começo preparado;",
+   "o narrador da história se coloca como de terceira pessoa, narrando uma história aparentemente inacreditável;",
+   "o narrador da história, como em outros momentos, conta com algum interlocutor;",
+   "o relato a ser feito a seguir faz parte certamente das narrativas de terror ou fantásticas;",
+   "o narrador se apresenta como simples observador dos fatos narrados."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-2",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Em muitas narrativas, ocorre a interferência do narrador. No texto “Vamos começar pelo nascimento do nosso herói!”, a interferência é corretamente identificada como:",
+  "options": [
+   "uma interpelação direta ao leitor;",
+   "atualização da história pelo emprego do presente;",
+   "referência a algo já conhecido do leitor;",
+   "alusão a um fato já ocorrido anteriormente;",
+   "comentário sobre processos de narração."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-3",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte trecho informativo, publicado na primeira página de um jornal carioca: “O crime aconteceu na noite de domingo. Depois da tentativa de sedução, o sitiante brigou com a mulher. Sônia e Neusa apareceram no quarto e viram que ele tentava estrangulá-la. Pediram que largasse o pescoço da mãe e, como ele insistiu, pegaram barras de ferro e o mataram. As duas estão no presídio de Ribeirão Bonito”. Esses pequenos textos de primeira página são apresentados de forma mais extensa e detalhada em alguma página interior do jornal. A afirmativa correta sobre ele é:",
+  "options": [
+   "os fatos narrados são dados aos leitores de forma resumida, omitindo-se informações importantes;",
+   "os personagens envolvidos no texto da notícia são claramente identificados no texto;",
+   "o último período do texto mostra a preocupação moral do jornal, indicando o castigo por crimes cometidos;",
+   "o crime relatado mostra detalhes sangrentos, num tipo de notícia considerada de profundo mau gosto;",
+   "o autor do texto mostra a vítima do assassinato como indefeso, denunciando a covardia do crime."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-4",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Certos textos provocam riso, tristeza, exaltação, emoções... Tais textos mostram um tom, isto é, características que provocam um estado afetivo particular. Entre os pensamentos abaixo, aquele que mostra um tom irônico é:",
+  "options": [
+   "Quando eu era pobre, chamavam-me louco; agora que sou rico, sou excêntrico;",
+   "Cuidado com os inimigos, pois são os primeiros a descobrir seus enganos;",
+   "Eu não sou rico. Eu sou um pobre homem com dinheiro, o que não é a mesma coisa;",
+   "Estranhos são apenas amigos que a gente ainda não conhece;",
+   "Um irmão é um amigo dado pela natureza."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-5",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte texto: “Entre as cordas do ringue, o pugilista é como o prisioneiro entre as paredes da cela: durante esse encarceramento ele sofre um castigo que lhe deixará marcas irreversíveis”. Sobre esse fragmento de texto, a afirmação INADEQUADA à estruturação do texto é:",
+  "options": [
+   "os dois termos que se comparam no texto são o pugilista e o prisioneiro;",
+   "o pugilista representa o mundo real, enquanto o mundo figurado é representado pelo prisioneiro;",
+   "a função da comparação, nesse caso, é a de tornar concreta uma ideia abstrata;",
+   "o fator de comparação entre os elementos comparados é o pequeno espaço que ocupam;",
+   "o termo que estabelece formalmente a comparação entre elementos é a conjunção como."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-6",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Todas as frases abaixo foram reescritas, com o deslocamento do vocábulo só; a opção em que as duas frases mostram o mesmo significado é:",
+  "options": [
+   "Só as árvores balançam quando tem vento / As árvores só balançam quando tem vento;",
+   "A loteria só contemplou um cidadão de Tiradentes-MG / A loteria contemplou só um cidadão de Tiradentes-MG;",
+   "Um homem que só trabalha e não se diverte, leva uma vida infeliz / Um homem que trabalha só e não se diverte, leva uma vida infeliz;",
+   "Só um cliente deixou o guardanapo sobre a mesa / Um cliente deixou só o guardanapo sobre a mesa;",
+   "Só ele viu o carro ao longe / Ele só viu o carro ao longe."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-7",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte segmento textual: “Ele abriu e fechou várias vezes o grosso livro, cada uma dessas vezes acompanhada de um palavrão. Finalmente ele se recompôs, releu o parágrafo a consertar, gemeu. Bom, tudo bem, vamos lá! – Vamos lá, falou em voz alta. Levantou-se e saiu da sala”. Nesse segmento de texto, o trecho que exemplifica o discurso indireto livre, é:",
+  "options": [
+   "Ele abriu e fechou várias vezes o grosso livro;",
+   "...cada uma dessas vezes acompanhada de um palavrão;",
+   "Bom, tudo bem, vamos lá!",
+   "Vamos lá, falou em voz alta;",
+   "Levantou-se e saiu da sala."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-8",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Entre as opções abaixo, aquela que exemplifica o tipo de texto instrucional, é:",
+  "options": [
+   "Separe os parafusos e coloque-os nos buracos das dobradiças;",
+   "Criar é matar a morte;",
+   "A imprensa mente, deturpa os fatos e agride o vernáculo;",
+   "Os pequenos anúncios contêm toda a verdade que se pode encontrar num jornal;",
+   "Para saber falar é preciso saber escutar."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-9",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Todas as frases abaixo jogam com a ambiguidade intencional de algum vocábulo, tornando-as curiosas e interessantes. A frase em que está ausente essa estratégia é:",
+  "options": [
+   "Tantos anos o país se descuidou do meio ambiente que, agora, se quiser salvar alguma coisa, vai ter que tratar do ambiente inteiro;",
+   "De uma caverna nada se tira, a não ser fotos; nada se deixa, a não ser pegadas; e nada se mata, a não ser o tempo;",
+   "Todo bom percussionista não bate bem;",
+   "Um avião é lugar perfeito para fazer dieta;",
+   "Eu cozinho com vinho, às vezes até mesmo acrescento comida a ele."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-10",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte segmento textual: “As folhas caindo lembram sempre lágrimas derramadas pelas grandes árvores tristes que choram em função do fim do ano, do fim das auroras de temperatura agradável e dos doces crepúsculos”. Sobre esse fragmento de texto, a afirmação INADEQUADA à estruturação do texto é:",
+  "options": [
+   "os dois termos que se comparam no texto são as folhas e as lágrimas;",
+   "as folhas fazem parte do mundo figurado, enquanto o mundo real é representado pelas lágrimas;",
+   "o fator de comparação entre os elementos comparados é o movimento de queda;",
+   "a função da comparação, nesse caso, é a poética, ou seja, a criação de mundo paralelo esteticamente atraente;",
+   "o termo que estabelece formalmente a comparação entre elementos é o verbo lembrar."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-11",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“A força bruta, quando não governada pela razão, desmorona sob o próprio peso.” (Horácio) A forma de reescrever esse pensamento que se mostra INADEQUADA, é:",
+  "options": [
+   "Quando não governada pela razão, a força bruta desmorona sob o próprio peso;",
+   "Desmorona sob o próprio peso a força bruta, quando não governada pela razão;",
+   "Quando a força bruta não é governada pela razão, desmorona sob o próprio peso;",
+   "Sob o próprio peso desmorona, quando não governada pela razão, a força bruta;",
+   "A força bruta, quando desmorona sob o próprio peso, não é governada pela razão."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-12",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte pensamento de Heródoto, o pai da História: “Onde é necessária a astúcia, não há lugar para a força”. Um outro pensamento que expressa o mesmo significado, é:",
+  "options": [
+   "Onde a pele do leão não cobre é preciso costurar a da raposa;",
+   "Um príncipe deve tomar como exemplo a raposa e o leão, pois o leão não é capaz de se defender das armadilhas, assim como a raposa não sabe se defender dos lobos;",
+   "O uso da força tem apenas um efeito temporário. Pode subjugar por certo tempo, mas não remove a necessidade de subjugar novamente;",
+   "A violência não é força, mas fraqueza, nem poderá ser nunca criadora de coisa alguma, apenas destruidora;",
+   "A força bruta, quando não governada pela razão, desmorona sob o próprio peso."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-13",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A frase abaixo que NÃO contém termos desnecessários, por já estarem contidos em outros vocábulos, é:",
+  "options": [
+   "Cada deputado, individualmente, tem direito a apresentar dois projetos por semestre;",
+   "Na reunião, os vereadores poderão ir acompanhados de suas esposas e filhos;",
+   "Há muitas notícias falsas sobre o acidente; os fatos reais, porém, são outros;",
+   "O planejamento antecipado para o ano próximo vai ser votado na semana que vem;",
+   "Um hemisfério corresponde a uma das duas metades iguais do planeta."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-14",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Ulpiano, um jurista latino do século II d. C., é autor do seguinte pensamento: “Tais são os preceitos do direito: viver honestamente, não ofender ninguém, dar a cada um o que lhe pertence”. Outro modo de reescrever esse pensamento, com o deslocamento de seus termos, que altera o seu sentido original, é:",
+  "options": [
+   "Viver honestamente é um dos preceitos do direito, assim como não ofender ninguém e dar a cada um o que lhe pertence;",
+   "Os preceitos do direito são tais: dar a cada um o que lhe pertence, não ofender ninguém e viver honestamente;",
+   "Os preceitos do direito são: a doação a cada um do que lhe pertence sem uma ofensa a ninguém, e uma vida honesta;",
+   "Viver honestamente, não ofender ninguém, dar a cada um o que lhe pertence, tais são os preceitos do direito;",
+   "Os preceitos do direito são tais como uma vida honesta, a não ofensa a ninguém e a doação a cada um do que lhe pertence."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-15",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Um escritor russo disse o seguinte: “Dizem que não há justiça sobre a terra. Mas por acaso existe no céu?” Nesse pequeno texto argumentativo, o argumento utilizado para rebater a primeira afirmação é falacioso, caracterizando-se como um(a):",
+  "options": [
+   "falsa analogia;",
+   "fuga do assunto;",
+   "confusão causa/efeito;",
+   "argumento autoritário;",
+   "generalização excessiva."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-16",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "O filósofo inglês Francis Bacon escreveu: “São todos descobridores ruins, que pensam que não há terra quando nada veem além do mar”. O erro desses descobridores era, portanto:",
+  "options": [
+   "desconsiderarem opiniões alheias, diferentes das suas;",
+   "considerarem uma dúvida como certeza;",
+   "partirem de premissas insuficientes;",
+   "utilizarem o método dedutivo;",
+   "realizarem uma generalização exagerada."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-18",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe o seguinte parágrafo: “Tem-se discutido muito sobre as funções da linguagem humana e a hierarquia natural que há entre elas. É fácil observar, por exemplo, que é pela posse e uso da linguagem, falando mentalmente ao próximo ou a nós mesmos, que conseguiremos organizar nosso pensamento e torná-lo articulado, concatenado e nítido”. Considerando o primeiro período como tópico frasal, o seu tipo de desenvolvimento é identificado como:",
+  "options": [
+   "contraste;",
+   "explicitação;",
+   "enumeração;",
+   "localização temporal / espacial;",
+   "relação causa / efeito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-19",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A forma da oração reduzida abaixo que foi adequadamente substituída por uma oração desenvolvida, de mesmo sentido, é:",
+  "options": [
+   "Foi necessário vacinarem-se as pessoas no momento adequado / Foi necessário que as pessoas se vacinassem no momento adequado;",
+   "Chegando ao trabalho, mandarei as cartas / Na chegada ao trabalho, mandarei as cartas;",
+   "O chefe pediu para chegarmos sem atraso / O chefe pediu que cheguemos sem atraso;",
+   "Era natural os alunos preferirem sair antes da hora / Era natural a preferência dos alunos por saíram antes da hora;",
+   "Saíram todos da sala para poderem fotografá-la / Saíram todos da sala para uma possível fotografia."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-20",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Se reescrevermos as frases abaixo, eliminando a palavra porque, a forma INADEQUADA dessa reescritura, será:",
+  "options": [
+   "O jogador foi expulso porque assim decidiram os juízes / por decisão dos juízes;",
+   "Entreguei-lhe a encomenda porque confiava nele / em confiança;",
+   "Causou um acidente porque a estrada molhada fez derraparem os pneus / por derrapagem dos pneus na estrada molhada;",
+   "Não fez a redação porque o tema era muito complexo / pela complexão do tema;",
+   "O juiz sentou-se longe dos demais passageiros, porque temia a reação do público / por medo da reação do público."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-21",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Seja A uma matriz 4 x 4 cujo determinante é igual a 2. O determinante da matriz 3A é igual a:",
+  "options": [
+   "6;",
+   "12;",
+   "24;",
+   "64;",
+   "162."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-22",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma das raízes do polinômio P(x) = x³ + 2x² − 5x + m é 2. O produto das outras duas raízes desse polinômio é:",
+  "options": [
+   "3;",
+   "−3;",
+   "6;",
+   "−6;",
+   "−4."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-24",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O número de anagramas da palavra ASSADO que não têm as 2 letras S juntas é: OBS.: Anagramas de uma palavra são as permutações das letras dessa palavra.",
+  "options": [
+   "720;",
+   "360;",
+   "120;",
+   "84;",
+   "72."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-26",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um retângulo, a base é o triplo da altura e x é o menor ângulo formado por suas diagonais. O valor de sen(x) + cos(x) é: Obs: É dada a fórmula sen(2θ) = 2 ∙ sen(θ) ∙ cos(θ)",
+  "options": [
+   "1,2;",
+   "1,4;",
+   "1,5;",
+   "1,6;",
+   "1,8."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-29",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Márcio, prefeito do Município Gama, praticou ato administrativo consistente na remoção do servidor público estável João, do Departamento X para o Departamento Y, e apresentou expressamente como motivação do ato o fato de que no Departamento Y só havia dois servidores na área de apoio administrativo. Inconformado, João ajuizou ação judicial, pleiteando o retorno à sua lotação no Departamento X, haja vista que comprovou inequivocamente que no Departamento Y estavam lotados oito servidores da área de apoio administrativo. De acordo com a doutrina de Direito Administrativo, a pretensão de João:",
+  "options": [
+   "não merece prosperar, pois ato de remoção de pessoal é classificado como ato discricionário, portanto cabe ao gestor verificar a oportunidade e a conveniência em sua prática;",
+   "não merece prosperar, pois ato de remoção de pessoal é classificado como ato vinculado, de maneira que não cabe ao Judiciário se imiscuir no mérito administrativo;",
+   "merece prosperar, diante da teoria dos motivos determinantes, já que os motivos expostos por Márcio não correspondem à realidade fática;",
+   "merece prosperar, diante da teoria da intranscendência subjetiva das sanções, uma vez que o servidor não pode ser penalizado por erro do gestor;",
+   "não merece prosperar, pois não restaram violados princípios da administração pública, e se presume legítima a decisão do prefeito Márcio."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-30",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "João, novo procurador-geral de Justiça do Ministério Público de determinado Estado que acabou de tomar posse, com o objetivo de reduzir gastos públicos e atender ao princípio da eficiência, anunciou que irá reunir dois órgãos distintos, o órgão Alfa e o órgão Beta, no âmbito daquele Ministério Público, que serão agrupados em um só novo órgão público chamado órgão Alfa Beta, ocasionando economia de pessoal, de material e de gastos com energia elétrica. De acordo com a doutrina de Direito Administrativo, trata-se do fenômeno administrativo da:",
+  "options": [
+   "descentralização;",
+   "outorga;",
+   "centralização;",
+   "avocação;",
+   "concentração."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-31",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Nova Lei de Licitações estabelece que o ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial. Nesse contexto, consoante dispõe a Lei nº 14.133/2021, é hipótese de dispensa de licitação quando o Estado Alfa realiza:",
+  "options": [
+   "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;",
+   "aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;",
+   "aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, observados os requisitos legais;",
+   "celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação;",
+   "contratação dos serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, de estudos técnicos, planejamentos, projetos básicos ou projetos executivos, na forma da lei."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-32",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "João, analista de Dados e Pesquisa do Ministério Público do Estado Alfa, em maio de 2022, dolosamente, no exercício da função, revelou fato de que tinha ciência em razão de suas atribuições, pois está lotado em órgão de inteligência do parquet, e que devia permanecer em segredo, propiciando beneficiamento por informação privilegiada e até colocando em risco a segurança da sociedade e do Estado. De acordo com a tipologia da Lei de Improbidade Administrativa em sua atual redação, no caso em tela, João, em tese:",
+  "options": [
+   "praticou ato de improbidade administrativa que causou prejuízo ao erário;",
+   "praticou ato de improbidade administrativa que atentou contra os princípios da administração pública;",
+   "praticou ato de improbidade administrativa que importou em enriquecimento ilícito;",
+   "não praticou ato de improbidade administrativa, diante da ausência de previsão legal, desde a redação originária da lei de improbidade;",
+   "não praticou ato de improbidade administrativa, diante da revogação do dispositivo que previa o ato narrado como ato de improbidade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-33",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Maria, cidadã moradora do Município Alfa, constatou que uma área de preservação ambiental estava sendo diariamente desmatada, de modo que ela pudesse ceder lugar a pastagens para a criação de bovinos. Irresignada com essa situação, procurou um advogado e solicitou esclarecimentos a respeito da medida que poderia adotar, sendo respondido, corretamente, que ela:",
+  "options": [
+   "pode ajuizar uma ação popular visando à interrupção do desmatamento e à recuperação da área de preservação ambiental;",
+   "pode ajuizar ação popular ou ação civil pública visando à interrupção do desmatamento e à recuperação da área de preservação ambiental;",
+   "apenas pode exercer o direito de petição, peticionando aos poderes públicos para que identifiquem e multem os responsáveis pelo desmatamento;",
+   "apenas pode exercer o direito de petição, para a adoção de medidas administrativas ou representar ao Ministério Público ou a outro legitimado para o ajuizamento de ação civil pública;",
+   "pode impetrar mandado de segurança para que os responsáveis pelo desmatamento observem o seu direito líquido e certo ao meio ambiente ecologicamente equilibrado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-34",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Após ampla mobilização das lideranças partidárias, o Congresso Nacional aprovou projeto de lei ordinária disciplinando, no âmbito nacional, a data da posse do prefeito e do vice-prefeito, o limite máximo de vereadores nas Câmaras Municipais e os critérios para a fixação dos subsídios dos vereadores. O projeto veio a ser sancionado pelo chefe do Poder Executivo, dando origem à Lei federal nº XX. Apesar do apoio partidário, a Lei federal nº XX gerou grande insatisfação junto aos Municípios. Por tal razão, foram solicitadas manifestações de diversos especialistas da área, os quais concluíram, corretamente, que esse diploma normativo é:",
+  "options": [
+   "constitucional, pois a União tem competência concorrente para legislar sobre a matéria e a Lei federal nº XX apenas dispôs sobre normas gerais;",
+   "inconstitucional, pois, apesar de a União ter competência para legislar sobre a matéria, isso deveria ser feito por meio de lei complementar;",
+   "inconstitucional, pois a matéria deve ser disciplinada na Constituição de cada Estado, observados os balizamentos constitucionais;",
+   "inconstitucional, pois a matéria deve ser disciplinada na lei orgânica de cada Município, observados os balizamentos constitucionais;",
+   "constitucional, pois a União tem competência privativa para legislar sobre a matéria, podendo discipliná-la por meio de lei complementar."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-35",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O presidente da Assembleia Legislativa do Estado Alfa solicitou que sua assessoria realizasse estudos a respeito da possibilidade de ser fixado, no âmbito do respectivo Estado, um limite remuneratório único para os agentes públicos. Esse limite somente não se aplicaria àqueles agentes que, na sistemática constitucional, tenham como limite remuneratório o subsídio de ministro do Supremo Tribunal Federal. A assessoria respondeu, corretamente, que a ordem constitucional:",
+  "options": [
+   "já estabelece limite remuneratório único no âmbito de cada Estado-membro;",
+   "veda expressamente a fixação de limite remuneratório único no âmbito de cada Estado-membro;",
+   "autoriza a fixação do subsídio do governador como limite remuneratório único, o que deve ser veiculado em lei complementar;",
+   "autoriza a fixação do subsídio de desembargador como limite remuneratório único, mediante emenda à respectiva Constituição Estadual, excepcionados os parlamentares;",
+   "autoriza a fixação do subsídio do governador como limite remuneratório único, para todas as estruturas estatais de poder, mediante emenda à respectiva Constituição Estadual."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-41",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O Sistema de Informação de Vigilância Epidemiológica da Gripe (Sivep-Gripe) foi implantado no ano de 2000 para monitoramento do vírus influenza no país. Em 20 de março de 2020 foi declarada a transmissão comunitária da Doença pelo Coronavírus 2019 (Covid-19) em todo o território nacional. Com isso, a Secretaria de Vigilância em Saúde do Ministério da Saúde (SVS/MS) realizou a adaptação do Sistema de Vigilância de Síndromes Respiratórias Agudas, visando orientar o Sistema Nacional de Vigilância em Saúde para a circulação simultânea do novo coronavírus (Sars-CoV-2), influenza e outros vírus respiratórios no âmbito da Emergência em Saúde Pública de Importância Nacional (Espin) (Portaria GM nº 188/2020). A ficha de registro individual levanta diversas informações, dentre elas: 1. Sexo (Feminino ou Masculino); 2. Idade (em anos); 3. Raça/Cor (Branca, Preta, Amarela, Parda, Indígena, Ignorada); 4. Fumante (sim ou não); 5. Possui fatores de risco/comorbidades? (Sim, Não, Ignorado); 6. Escolaridade (Sem escolaridade/analfabeto, Fundamental 1º ciclo [1º ao 5º ano], Fundamental 2º ciclo [6º ao 9º ano], Médio [1º ao 3º ano], Superior, Não se aplica, Ignorado). 7. Unidade da Federação. As variáveis 2, 3, 6 e 7 acima são, nesta ordem:",
+  "options": [
+   "quantitativa contínua; qualitativa ordinal; qualitativa nominal; qualitativa ordinal;",
+   "quantitativa discreta; qualitativa ordinal; qualitativa nominal; qualitativa nominal;",
+   "quantitativa discreta; qualitativa ordinal; qualitativa ordinal; qualitativa ordinal;",
+   "quantitativa contínua; qualitativa nominal; qualitativa nominal; qualitativa nominal;",
+   "quantitativa discreta; qualitativa nominal; qualitativa ordinal; qualitativa nominal."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-42",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em 30 de março de 2022 foi noticiado que: “O Alto Comissariado das Nações Unidas para os Refugiados (Acnur) informa que 4.019.287 pessoas fugiram da Ucrânia desde o início da guerra, que começou dia 24 de fevereiro de 2022. Desse montante, mais de 2,3 milhões foram para a Polônia, mais de 600 mil refugiados se dirigiram para a Romênia, em torno de 365 mil foram para a Hungria, e 280 mil, para a Eslováquia. A Rússia teria recebido 350 mil ucranianos, e Belarus, pouco mais de 10 mil.” A estatística indica que aproximadamente:",
+  "options": [
+   "seis em cada dez ucranianos deixaram o país rumo à Polônia;",
+   "seis em cada dez ucranianos deixaram o país rumo à Rússia;",
+   "um em cada dez ucranianos deixaram o país rumo à Polônia;",
+   "quatro em cada dez ucranianos deixaram o país rumo à Romênia;",
+   "cinco em cada dez ucranianos deixaram o país rumo a Belarus."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-44",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma sociedade empresária lançou um novo produto e enviou, para uma lista de possíveis clientes, um e-mail apresentando os detalhes. Entretanto, a campanha de lançamento adotou o seguinte procedimento: para a metade dos endereços eletrônicos, na linha de assunto, foi adicionada uma imagem, e, para a outra metade, apenas palavras descrevendo o produto. Com o objetivo de saber se abrir ou não o e-mail depende de haver ou não imagem na linha de assunto, realizou-se o teste do qui-quadrado. O p-valor obtido foi igual a 0,0365. Utilizando os níveis de significância de 2,5% e de 5%, conclui-se que:",
+  "options": [
+   "a hipótese nula não deve ser rejeitada, pois o p-valor está entre os níveis de significância 2,5% e 5%;",
+   "a hipótese nula deve ser rejeitada para ambos os níveis de significância;",
+   "a hipótese nula não deve ser rejeitada para ambos os níveis de significância;",
+   "a hipótese deve ser rejeitada para 2,5% de significância, entretanto não deve ser rejeitada para 5% de significância;",
+   "a hipótese não deve ser rejeitada para 2,5% de significância, entretanto deve ser rejeitada para 5% de significância."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-48",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um produtor de azeites comercializa seu produto em garrafas cujo conteúdo, em litros, é uma variável aleatória com distribuição normal com média μ = 1 litro e variância σ² = 0,02 litro. A percentagem de garrafas de azeite que contêm mais de 1 litro é:",
+  "options": [
+   "10%;",
+   "20%;",
+   "30%;",
+   "50%;",
+   "100%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-49",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Há evidências de que uma alta pressão sanguínea esteja associada a um aumento de óbitos por problemas cardiovasculares. Em um estudo foram examinados 3.000 homens com alta pressão sanguínea e 2.400 homens com baixa pressão. Durante o período do estudo, 12 homens do grupo de baixa pressão e 30 do grupo de alta pressão faleceram por problemas cardiovasculares. A chance de morrer de problemas cardiovasculares no grupo de alta pressão é dada, aproximadamente, por:",
+  "options": [
+   "0,005;",
+   "0,01;",
+   "0,1;",
+   "0,05;",
+   "0,5."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-50",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As variáveis aleatórias X e Y são tais que Var(X) = 1, Var(Y) = 4 e Cov(X, Y) = −1. O valor de Var(Y − 2X) é:",
+  "options": [
+   "0;",
+   "4;",
+   "6;",
+   "8;",
+   "12."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-51",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma organização trabalhista deseja estudar as opiniões dos professores universitários em relação às negociações coletivas da categoria. Essa opiniões parecem ser diferentes de acordo com o tipo de instituição em que esses profissionais trabalham. Considere que as faculdades e universidades são classificadas da seguinte forma: • Grupo 1: Oferecem doutorado e formam um mínimo de 15 doutores por ano. • Grupo 2: Oferecem graus acima do bacharelado mas não oferecem doutorado. • Grupo 3: Não oferecem nenhum grau acima do bacharelado. Considere que há uma lista de todos os professores das universidades, mas, para facilitar o estudo, foi pensado em coletar uma amostra probabilística representativa dessa população. O tipo de amostra mais indicada nesse caso seria:",
+  "options": [
+   "amostra aleatória simples;",
+   "amostra estratificada;",
+   "amostra conglomerada;",
+   "amostra por conveniência;",
+   "amostra voluntária."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-53",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O tempo, em horas diárias, que homens com idades entre os 40 e 50 anos acessam redes sociais segue uma distribuição Normal com média 2,5 e desvio padrão 1,5. Para o mesmo grupo etário de mulheres, esse tempo segue também uma distribuição Normal com média 3 e desvio padrão 1. Serão retiradas duas amostras casuais e independentes, uma de homens e outra de mulheres. O tamanho mínimo da amostra da população das mulheres que se pretende com probabilidade pelo menos 0,95 e cuja diferença em valor absoluto entre a média amostral e a média populacional não exceda 0,1 é, aproximadamente:",
+  "options": [
+   "20;",
+   "100;",
+   "250;",
+   "385;",
+   "500."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-54",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere um processo onde é observada uma variável aleatória X que tem distribuição Normal com média 4 e desvio padrão 2. Após uma modificação no processo, os valores se alteraram e a nova variável é Y = 2X + 4. É correto afirmar que Y tem distribuição Normal com:",
+  "options": [
+   "média 8 e variância 8;",
+   "média 12 e variância 4;",
+   "média 12 e variância 8;",
+   "média 12 e variância 16;",
+   "média 12 e variância 20."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ },
+ {
+  "id": "mpscanalista-2022-61",
+  "exam": "mpscanalista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa recebeu um lote muito grande, milhões de peças de refugo, e deseja saber quantas peças deverá examinar para estimar a proporção de itens defeituosos, de modo que o erro de estimação seja no máximo 2%. Será empregada uma seleção aleatória de itens onde cada um será classificado como defeituoso ou não defeituoso. Deseja-se extrair uma amostra aleatória de tamanho n. Tendo como padrão um grau de confiança de 95%, o tamanho da amostra necessário para garantir o processo é:",
+  "options": [
+   "189;",
+   "384;",
+   "600;",
+   "1681;",
+   "2401."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf"
+ }
+]

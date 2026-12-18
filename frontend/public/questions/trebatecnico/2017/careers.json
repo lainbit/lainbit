@@ -1,0 +1,809 @@
+[
+ {
+  "id": "trebatecnico-2017-1",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CG2A1AAA"
+   },
+   {
+    "text": "Pode-se dizer que a cidadania é essencialmente consciência de direitos e deveres e exercício da democracia: direitos civis, como segurança e locomoção; direitos sociais, como trabalho, salário justo, saúde, educação, habitação etc.; direitos políticos, como liberdade de expressão, de voto, de participação em partidos políticos e sindicatos etc."
+   },
+   {
+    "text": "Não há cidadania sem democracia. O conceito de cidadania, contudo, é um conceito ambíguo. Em 1789, a Declaração dos Direitos do Homem e do Cidadão estabelecia as primeiras normas para assegurar a liberdade individual e a propriedade. Nascia a cidadania como uma conquista liberal. Hoje, o conceito de cidadania é mais complexo."
+   },
+   {
+    "text": "Com a ampliação dos direitos, nasceu também uma concepção mais ampla de cidadania. De um lado, existe uma concepção consumerista de cidadania (direito de defesa do consumidor) e, de outro, uma concepção plena, que se manifesta na mobilização da sociedade para a conquista de novos direitos e na participação direta da população na gestão da vida pública, por meio, por exemplo, da discussão democrática do orçamento. Esta tem sido uma prática, sobretudo no nível do poder local, que tem ajudado na construção de uma democracia participativa, superando os limites da democracia puramente representativa."
+   },
+   {
+    "text": "Moacir Gadotti. Escola cidadã – educação para e pela cidadania. Internet: <http://acervo.paulofreire.org> (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com as ideias do texto CG2A1AAA,",
+  "options": [
+   "a participação direta da população na gestão da vida pública constitui prática recente na sociedade brasileira.",
+   "a democracia é uma condição para a existência da cidadania.",
+   "os direitos civis e os direitos políticos merecem destaque entre os direitos dos cidadãos.",
+   "o alargamento da concepção de cidadania nos dias de hoje constitui uma conquista da sociedade atual.",
+   "a conquista do direito à liberdade individual e à propriedade é o objetivo maior de uma sociedade democrática."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG2_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_CG2_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-8",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O procedimento utilizado para atribuir integridade e confidencialidade à informação, de modo que mensagens e arquivos trocados entre dois ou mais destinatários sejam descaracterizados, sendo impedidos leitura ou acesso ao seu conteúdo por outras pessoas, é denominado",
+  "options": [
+   "criptografia.",
+   "engenharia social.",
+   "antivírus.",
+   "firewall.",
+   "becape."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG2_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_CG2_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-9",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Pedro, servidor de órgão público federal, a mando de Lucas, seu chefe imediato, mensalmente entregava dez resmas de papel a uma empregada terceirizada, a título de colaboração para a escola em que um filho dessa empregada estudava."
+   }
+  ],
+  "statement": "Nessa situação hipotética,",
+  "options": [
+   "Lucas deu ordem manifestamente ilegal, razão por que Pedro deveria ter-se recusado a cumpri-la.",
+   "Pedro cometeu infração que não representou grave dano ao patrimônio público e, por isso, deverá ser-lhe aplicada a penalidade mais branda.",
+   "o desconhecimento da ilegalidade da conduta afastará a aplicação de penalidade a Pedro.",
+   "Pedro cometeu infração, mas Lucas, não, já que não praticou a conduta proibida.",
+   "a nobreza da conduta de Pedro poderá justificar a não instauração de processo administrativo contra si."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG2_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_CG2_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-16",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Rafael, técnico judiciário de determinado tribunal regional eleitoral e ocupante de função comissionada, discriminou, no uso de suas atribuições, pessoa com deficiência auditiva, porque esta compareceu ao tribunal sem acompanhante que interpretasse a linguagem dos sinais, ainda que ciente da existência de norma que obriga o órgão a possuir servidor capacitado para uso e interpretação de LIBRAS."
+   }
+  ],
+  "statement": "Nessa situação hipotética, Rafael estará sujeito à penalidade administrativa de",
+  "options": [
+   "destituição da função.",
+   "advertência.",
+   "suspensão.",
+   "demissão.",
+   "repreensão."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG2_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_CG2_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-18",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com a literatura pertinente, uma das dimensões da liderança transacional é a",
+  "options": [
+   "recompensa contingente.",
+   "motivação inspiracional.",
+   "estimulação intelectual.",
+   "consideração individualizada.",
+   "influência idealizada."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG2_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_CG2_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-21",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a doutrina, os atos administrativos que possuem todas as suas condições e requisitos estipulados por lei, prevendo uma única e obrigatória atuação administrativa, são classificados como",
+  "options": [
+   "complexos.",
+   "vinculados.",
+   "constitutivos.",
+   "declaratórios.",
+   "discricionários."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-22",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei n.º 9.784/1999, que regula o processo administrativo no âmbito federal e trata, entre outros assuntos, dos direitos e deveres dos administrados e da administração pública, assinale a opção correta.",
+  "options": [
+   "Do processo administrativo em que seja interessado, o administrado tem direito a: ciência da tramitação; vista dos autos e obtenção de cópias de documentos, ainda que se trate de processo classificado como sigiloso.",
+   "A administração pública tem o dever de motivar suas decisões de forma explícita, clara e congruente, não podendo fazê-lo mediante simples declaração de concordância com fundamentos de pareceres anteriores.",
+   "Em qualquer caso, o administrado tem o dever de fazer-se assistir por advogado para que sejam observados os princípios constitucionais do contraditório e da ampla defesa.",
+   "O administrado tem o direito de formular alegações e apresentar documentos antes e depois da decisão administrativa, os quais devem ser considerados pelo órgão competente.",
+   "A administração pública tem o dever de emitir decisão nos processos administrativos, mas não está obrigada a se manifestar sobre as reclamações dos administrados."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-23",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta no que tange às entidades públicas em espécie e à administração direta e indireta.",
+  "options": [
+   "As fundações públicas são entidades integrantes da administração indireta, sendo dotadas exclusivamente de personalidade jurídica de direito público.",
+   "Criada por força de autorização legal como instrumento de ação do Estado, uma empresa pública federal é uma pessoa jurídica dotada de personalidade jurídica de direito público.",
+   "As agências reguladoras são, em regra, autarquias sob regime especial criadas com a finalidade de disciplinar e controlar certas atividades econômicas.",
+   "As sociedades de economia mista são submetidas a regras especiais, sendo constituídas sob a forma de sociedades anônimas ou limitadas, cujas ações ou cotas com direito a voto devem pertencer, em sua maioria, ao ente federativo.",
+   "As empresas públicas e as sociedades de economia mista, integrantes da administração direta federal, são instrumentos de ação do Estado, logo, são entidades voltadas à busca de interesse público."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-24",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em razão da grande demanda constitucional por sua atuação, o Estado, além de realizar suas atividades administrativas de maneira direta, pode desenvolvê-las de modo indireto por meio de órgãos, agentes e pessoas jurídicas. Nesse cenário da organização administrativa, podem ocorrer os processos de desconcentração e descentralização do poder."
+   }
+  ],
+  "statement": "Acerca desses processos, assinale a opção correta.",
+  "options": [
+   "O processo de distribuição interna de competências decisórias, agrupadas em unidades do conjunto orgânico que compõe o Estado, é chamado de desconcentração.",
+   "A desconcentração administrativa pressupõe pessoas jurídicas diversas daquelas que originalmente teriam titulação sobre a atividade.",
+   "O Estado pode exercer diretamente as atividades administrativas ou desenvolvê-las por meio de outros agentes públicos, o que caracteriza a desconcentração.",
+   "A atividade administrativa exercida pelo próprio Estado ou pelo conjunto orgânico que o compõe é chamada descentralizada.",
+   "Na centralização, o Estado atua indiretamente por meio dos seus órgãos, isto é, do conjunto orgânico que o compõe, e dele não se distingue."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-25",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O particular que recebe a incumbência da execução de determinada atividade, obra ou serviço público e os realiza em nome próprio denomina-se agente",
+  "options": [
+   "administrativo.",
+   "político.",
+   "delegado.",
+   "credenciado.",
+   "honorífico."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-26",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O pregoeiro de um tribunal regional eleitoral (TRE), em um certame licitatório para aquisição de urnas eletrônicas, resolveu negar provimento ao recurso de um licitante com fundamento em parecer da área técnica do tribunal."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a área técnica do tribunal praticou um ato administrativo",
+  "options": [
+   "punitivo.",
+   "vinculado.",
+   "normativo.",
+   "ordinatório.",
+   "enunciativo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-28",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a doutrina, ocorrerá desvio de poder se",
+  "options": [
+   "o agente praticar ato buscando alcançar fim diverso daquele determinado pela lei.",
+   "o agente público agir fora dos limites de sua competência administrativa.",
+   "houver a remoção de um servidor por agente incompetente, como forma de punição daquele.",
+   "a autoridade praticar ato administrativo que vá além do que a lei permita.",
+   "houver violação ao requisito de motivo do ato administrativo, tornando-o arbitrário."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-29",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com respeito à organização administrativa da administração pública, assinale a opção correta.",
+  "options": [
+   "O Poder Executivo, além da sua função administrativa típica, pratica atos no exercício da função jurisdicional quando aplica penalidades administrativas aos servidores.",
+   "A legislação infraconstitucional pode autorizar que os poderes da União desempenhem funções atípicas, prestigiando o sistema de freios e contrapesos estabelecido pela Constituição Federal de 1988.",
+   "No regime federativo nacional, todos os componentes da federação materializam o Estado, cada um deles atuando dentro dos seus limites de competência traçados por lei complementar.",
+   "O Poder Legislativo, além da função normativa própria, exerce a função administrativa quando processa e julga o presidente da República nos crimes de responsabilidade.",
+   "O Poder Judiciário, além de sua função jurisdicional típica, pratica atos no exercício de função normativa, como na elaboração dos regimentos internos dos tribunais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-30",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação ao poder de polícia, assinale a opção correta.",
+  "options": [
+   "A polícia administrativa e a polícia judiciária se exaurem em si mesmas, ou seja, se iniciam e se completam no âmbito da função administrativa de caráter fiscalizador, tendo em vista que essas atividades se enquadram no âmbito da função administrativa, representando atividade de gestão de interesse público.",
+   "A linha que reflete a junção entre o poder restritivo da administração e a intangibilidade dos direitos assegurados aos indivíduos, tais como liberdade e propriedade, é insuscetível de ser ignorada pelo agente público, visto que atuar aquém dessa linha equivale a renunciar aos poderes públicos e agir além dela representa arbítrio e abuso de poder.",
+   "Os guardas municipais não têm legitimidade ou idoneidade para atuar na fiscalização, no controle e na orientação do trânsito, não podendo aplicar as sanções pertinentes às infrações cometidas, pois não se trata de um mero poder de polícia, mas de atividade afeta à segurança pública.",
+   "Em sentido amplo, o poder de polícia se configura como atividade administrativa que consubstancia verdadeira prerrogativa conferida aos agentes da administração, consistente no poder de restringir e condicionar a liberdade e a propriedade, ao passo que, em sentido estrito, poder de polícia significa toda e qualquer ação restritiva do Estado em relação aos direitos individuais.",
+   "Será válido o ato de polícia praticado por administrador de ente federativo que não tenha competência constitucional para regular a matéria, se, por exemplo, o ato consistir no exercício do poder disciplinar relativamente a agente público — fato que configura o exercício do poder de polícia —, desde que a lei em que se fundar a conduta do administrador seja supralegal."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-31",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Determinado município, após celebrar com particulares contratos de promessa de venda e compra de glebas de sua propriedade, passou, sob a gestão do novo prefeito, a promover anulações contratuais porque os parcelamentos pactuados não estariam regularizados por não atenderem a requisitos legais."
+   }
+  ],
+  "statement": "Nessa situação hipotética, para obstar a pretensão do município, será adequado que o particular prejudicado invoque, em seu favor, o princípio da",
+  "options": [
+   "igualdade.",
+   "continuidade dos serviços públicos.",
+   "proporcionalidade.",
+   "moralidade.",
+   "confiança legítima."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-32",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "João, servidor público federal, no exercício do cargo de motorista, colidiu com veículo de Pedro, particular, causando a este grave abalo pessoal e danos materiais. Após a investigação do ocorrido, foi verificada a culpa de João, que dirigia em alta velocidade no momento do evento."
+   }
+  ],
+  "statement": "Nessa situação hipotética,",
+  "options": [
+   "o Estado deverá indenizar o particular pelos danos materiais, e o servidor deverá arcar com os danos morais.",
+   "o servidor responderá objetivamente pela reparação dos danos materiais e morais.",
+   "o Estado, caso seja condenado judicialmente ao pagamento de indenização, poderá, mediante ação de regresso, reaver do servidor o quanto tiver de pagar ao particular.",
+   "o direito do particular à reparação dos prejuízos sofridos será imprescritível.",
+   "a reparação dos danos sofridos pelo particular só poderá ser realizada por via judicial."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-33",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Maria, professora de escola da rede pública, recebeu de um aluno ameaças de agressão e, mais de uma vez, avisou à direção da escola, que se manteve inerte. Com a consumação das agressões pelo aluno, a professora ajuizou ação indenizatória contra o Estado."
+   }
+  ],
+  "statement": "A respeito dessa situação hipotética e de aspectos legais a ela pertinentes, assinale a opção correta.",
+  "options": [
+   "A responsabilidade civil por conduta omissiva independe da demonstração do nexo de causalidade.",
+   "A ação deverá ser julgada improcedente, haja vista que o Estado só responde por atos comissivos.",
+   "A ação deverá ser julgada improcedente, tendo em vista que o causador do dano não é agente estatal.",
+   "A responsabilidade do Estado derivou do descumprimento do dever legal, a ele atribuído, de impedir a consumação do dano.",
+   "As condutas omissivas do Estado que causem danos a terceiros invariavelmente dão ensejo à responsabilidade civil."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-34",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta a respeito da responsabilidade objetiva do Estado.",
+  "options": [
+   "A responsabilidade objetiva, como qualquer outra modalidade de responsabilização, demanda investigação sobre a existência do elemento culpa na conduta administrativa.",
+   "A compensação de culpas não é admitida na responsabilização estatal, mesmo na hipótese de ficar demonstrada a culpa concorrente entre um terceiro e o poder público.",
+   "Ao prestarem serviços públicos, as pessoas jurídicas de direito privado não se sujeitam à responsabilidade objetiva por atos comissivos.",
+   "A responsabilidade objetiva do Estado se fundamenta na teoria do risco administrativo.",
+   "Caso o agente estatal pratique conduta lesiva a terceiros fora de suas funções, mas a pretexto de exercê-las, não se caracterizará a responsabilidade civil."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-35",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A evolução da responsabilidade civil do Estado é marcada pela busca crescente da proteção do indivíduo e da limitação da atuação estatal. Superada a fase da irresponsabilidade estatal, iniciou-se a etapa de responsabilização do Estado fundamentada na culpa dos agentes públicos, com a distinção entre atos de império e atos de gestão. Essa distinção ampara-se na teoria do(a)",
+  "options": [
+   "culpa do serviço.",
+   "responsabilidade objetiva.",
+   "risco integral.",
+   "risco administrativo.",
+   "culpa individual."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-36",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Se o diretor de um museu público tiver de contratar a restauração de um objeto histórico, de autenticidade certificada, com o objetivo de aprimorar o acervo da instituição, a licitação para a restauração desse objeto, nos termos da legislação pertinente, será considerada",
+  "options": [
+   "dispensável.",
+   "recusável.",
+   "inexigível.",
+   "dispensada.",
+   "inviável."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-37",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a legislação pertinente, a licitação na modalidade pregão",
+  "options": [
+   "deverá ser conduzida por equipe de apoio integrada exclusivamente por servidores públicos.",
+   "veda a negociação direta entre a administração e os participantes da licitação.",
+   "deverá proporcionar prazo de, no mínimo, oito dias úteis para a apresentação de propostas.",
+   "tem de basear-se no critério da melhor técnica para o julgamento e a classificação das propostas.",
+   "demanda, obrigatoriamente, a participação presencial dos concorrentes."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-38",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto ao sistema de registro de preços (SRP), julgue os próximos itens."
+   },
+   {
+    "text": "I O SRP poderá ser adotado quando, pelas características do bem ou serviço, houver a necessidade de contratações frequentes."
+   },
+   {
+    "text": "II O SRP terá de ser precedido de seleção pela modalidade de licitação denominada tomada de preços."
+   },
+   {
+    "text": "III Em regra, no SRP, o registro valerá por até um ano, mas excepcionalmente, desde que previamente pactuado, ele poderá valer por período superior a um ano."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-39",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta com relação ao controle administrativo.",
+  "options": [
+   "Os recursos hierárquicos próprios podem ser dirigidos a outros órgãos que não aqueles de onde se originar o ato impugnado.",
+   "É constitucional a exigência de depósito em dinheiro como requisito para a interposição de recurso administrativo.",
+   "A supervisão da administração direta sobre a indireta depende de expressa previsão legal.",
+   "O exercício do direito de petição, mecanismo tradicional de controle popular, depende do pagamento de taxas.",
+   "O pedido de reconsideração suspende o prazo para a interposição de recurso administrativo."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-40",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca do controle exercido pelos tribunais de contas sobre o Poder Executivo, assinale a opção correta.",
+  "options": [
+   "A fiscalização exercida pelos tribunais de contas dispensa a existência de controle interno nos órgãos públicos.",
+   "As decisões dos tribunais de contas que resultarem em imputação de débito ou multa terão eficácia de título executivo.",
+   "Os tribunais de contas têm competência para apreciar a legalidade dos atos de admissão de pessoal, incluindo nomeações para cargo de provimento em comissão.",
+   "O controle externo é exercido exclusivamente pelos tribunais de contas.",
+   "A fiscalização exercida pelos tribunais de contas restringe-se ao aspecto legal dos atos públicos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-41",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição Federal de 1988 estabelece que “todo o poder emana do povo”, que pode exercê-lo diretamente. Nesse sentido, o instrumento constitucional que materializa uma consequência advinda do princípio invocado é o(a)",
+  "options": [
+   "plebiscito.",
+   "filiação partidária.",
+   "greve.",
+   "alistamento militar.",
+   "livre expressão da atividade intelectual."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-42",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O remédio constitucional que representa, no plano institucional, a mais expressiva reação jurídica do Estado às instituições que lesem, efetiva ou potencialmente, os direitos de conhecimento de informações relativas à pessoa interessada constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, bem como de retificação de dados e complementação de registros existentes, é o(a)",
+  "options": [
+   "habeas data.",
+   "mandado de segurança.",
+   "habeas corpus.",
+   "ação popular.",
+   "mandado de injunção."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-43",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O governador de um estado da Federação, durante o cumprimento de seu mandato, foi aprovado em concurso público para o cargo de analista judiciário de um tribunal e convocado para a respectiva posse."
+   }
+  ],
+  "statement": "Nessa situação hipotética, conforme a Constituição Federal de 1988, o governador",
+  "options": [
+   "não poderá tomar posse no cargo por ser chefe do Poder Executivo estadual, o que feriria o princípio da indissolubilidade do pacto federativo.",
+   "poderá tomar posse no cargo e perderá, automaticamente, o mandato.",
+   "poderá tomar posse no cargo, mas, para continuar cumprindo seu mandato eletivo, terá de manter-se afastado do cargo de analista judiciário.",
+   "não poderá tomar posse no cargo em razão de vedação constitucional que visa evitar ofensa ao princípio da separação dos poderes.",
+   "poderá tomar posse no cargo e, ao entrar em exercício, cumular as duas atividades."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-44",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Vincent, cidadão holandês naturalizado brasileiro, conseguiu, por determinação judicial definitiva, o cancelamento de sua naturalização e, então, regressou à Holanda. Tempos depois, já com trinta e dois anos de idade, ele foi convidado por um partido político nacional a concorrer ao cargo de deputado estadual de um estado da Federação brasileira."
+   }
+  ],
+  "statement": "Nessa situação hipotética, de acordo com os preceitos constitucionais, Vincent será",
+  "options": [
+   "inelegível, porque ainda não tem a idade mínima para o exercício do cargo de deputado estadual no Brasil, que é de trinta e cinco anos.",
+   "elegível, caso se candidate no estado da Federação no qual residiu até conseguir seu direito à naturalização.",
+   "inelegível, porque o cancelamento judicial da naturalização afasta-lhe o pleno exercício dos direitos políticos.",
+   "elegível, desde que sua condição de brasileiro naturalizado tenha sido superior a cinco anos.",
+   "elegível, desde que ele comprove seu domicílio eleitoral em qualquer estado da Federação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-45",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal, os quais, por sua vez, são constituídos por representantes dos estados e do Distrito Federal (DF). Para o Senado Federal, tais representantes são eleitos segundo o",
+  "options": [
+   "sistema proporcional, e cada estado e o DF elegem dois candidatos, cada um deles com mandato de quatro anos.",
+   "princípio majoritário, e cada candidato é eleito com um suplente.",
+   "sistema proporcional, e cada estado e o DF elegem três candidatos, cada um deles com mandato de quatro anos.",
+   "sistema proporcional, e cada candidato é eleito com dois suplentes.",
+   "princípio majoritário, e cada estado e o DF elegem três candidatos, cada um deles com mandato de oito anos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-49",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal de 1988, o órgão a que compete o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, além do encargo do recebimento e conhecimento de reclamações contra os serviços auxiliares do Poder Judiciário, é o(a)",
+  "options": [
+   "Tribunal de Contas da União.",
+   "Conselho Nacional de Justiça.",
+   "Procuradoria-Geral da República.",
+   "Supremo Tribunal Federal.",
+   "Corregedoria do Superior Tribunal de Justiça."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ },
+ {
+  "id": "trebatecnico-2017-50",
+  "exam": "trebatecnico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Técnico Judiciário (Administrativa)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "No que tange às funções essenciais à justiça, nos termos da Constituição Federal de 1988, julgue os próximos itens."
+   },
+   {
+    "text": "I A Advocacia-Geral da União representa a União apenas judicialmente, mas pode prestar atividade de consultoria ao Poder Executivo."
+   },
+   {
+    "text": "II É assegurada autonomia funcional e administrativa às Defensorias Públicas estaduais e do Distrito Federal."
+   },
+   {
+    "text": "III A Procuradoria-Geral da Fazenda Nacional representa a União na execução da dívida ativa de natureza tributária."
+   },
+   {
+    "text": "IV A defesa dos interesses sociais e individuais indisponíveis é competência do Ministério Público."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "II e IV.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_010_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/Gab_Definitivo_329_TREBA_010_01.pdf"
+ }
+]

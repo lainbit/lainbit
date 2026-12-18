@@ -1,0 +1,955 @@
+[
+ {
+  "id": "semecportovelhoauditor-2026-1",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Carlos exerceu dois mandatos consecutivos como chefe do Poder Executivo do município X, o primeiro a partir de 2016 e o segundo a partir de 2020, tendo renunciado ao cargo em março de 2024, 6 meses e 15 dias antes das eleições daquele ano. Sua esposa, Mariana, com quem vivia maritalmente desde 2021, tendo celebrado matrimônio em 2022, era vereadora do mesmo município desde 2020 e se candidatou à reeleição nas eleições de 2024. Por sua vez, o irmão de Carlos, Pedro, candidatou-se ao cargo de prefeito do referido município no pleito de 2024."
+   }
+  ],
+  "statement": "Acerca da situação hipotética apresentada, assinale a opção correta.",
+  "options": [
+   "Pedro poderia ter-se candidatado ao cargo de prefeito, pois, sendo irmão de Carlos, e não seu cônjuge, não se enquadra em nenhuma hipótese de inelegibilidade constitucional, que, por tratar de restrição a direito fundamental, deve ser interpretada de forma estrita.",
+   "Mariana poderia ter-se candidatado à reeleição para vereadora no ano de 2024, pois a previsão constitucional que afasta a inelegibilidade reflexa alcança qualquer mandato eletivo já exercido por parentes de Carlos, independentemente do cargo ou circunscrição.",
+   "Mariana é inelegível para o cargo de vereadora, pois a união estável existia desde 2021 e o STF equipara a união estável ao casamento para fins de inelegibilidade reflexa.",
+   "Tanto Mariana quanto Pedro poderiam ter-se candidatado aos cargos pretendidos sem óbices, pois a renúncia tempestiva de Carlos afastou a inelegibilidade reflexa para todos os cargos, inclusive para a chefia do Poder Executivo municipal, sendo Mariana acobertada pela exceção constitucional da reeleição ao mesmo cargo.",
+   "Pedro é inelegível para a prefeitura, ainda que Carlos tenha renunciado tempestivamente, pois Carlos estava no 2.º mandato consecutivo e, segundo a jurisprudência do STF, a renúncia não afasta a inelegibilidade reflexa para o mesmo cargo executivo quando o próprio titular não pode disputar o pleito."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-4",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que se refere aos princípios constitucionais que norteiam a administração pública, assinale a opção correta à luz da jurisprudência do STF.",
+  "options": [
+   "A presença de símbolos religiosos em prédios públicos dos Poderes da União, dos estados, do Distrito Federal e dos municípios, ainda que tenha o objetivo de manifestar a tradição cultural da sociedade brasileira, viola os princípios da não discriminação, da laicidade estatal e da impessoalidade.",
+   "É inconstitucional toda modalidade de provimento que permita ao servidor a investidura em cargo, sem a prévia aprovação em concurso público destinado ao seu preenchimento, que não integre a carreira na qual o servidor estivesse anteriormente investido.",
+   "A administração pode revogar seus próprios atos quando eivados de vícios que os tornam ilegais, ou anulá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos e ressalvada a apreciação judicial em ambos os casos.",
+   "Viola a Constituição Federal de 1988 a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o quarto grau, da autoridade nomeante, para o exercício de cargo em comissão ou de confiança ou de função gratificada na administração pública direta e indireta da União, dos estados, do Distrito Federal e dos municípios.",
+   "É constitucional a exigência de avaliação psicológica ou teste psicotécnico como condição necessária ao acesso a determinados cargos públicos de carreira, independentemente de aprovação expressa em lei, desde que haja previsão no edital do respectivo certame, com grau mínimo de objetividade e de publicidade dos atos em que se procede."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-5",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca do processo administrativo, regulamentado pela Lei n.º 9.784/1999, assinale a opção correta.",
+  "options": [
+   "A intimação do interessado observará a antecedência mínima de 5 dias úteis quanto à data de comparecimento e pode ser efetuada por ciência no processo, por via postal com aviso de recebimento, por telegrama ou outro meio que assegure a certeza da ciência.",
+   "Os atos do processo administrativo realizam-se em dias úteis, no horário normal de funcionamento da repartição na qual tramita o processo, podendo, porém, ser concluídos depois do horário normal aqueles já iniciados e cujo adiamento prejudique o curso regular do procedimento ou cause dano ao interessado ou à administração.",
+   "Os prazos do processo administrativo começam a correr a partir da data da cientificação oficial do interessado, incluindo-se na contagem dos prazos o dia de seu começo e o de seu vencimento, considerando-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não haja expediente.",
+   "É impedido de atuar em processo administrativo servidor ou autoridade que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau.",
+   "No que concerne à atuação em processo administrativo, deve ser arguida a suspeição de autoridade que tenha interesse direto ou indireto na matéria ou que esteja litigando judicial ou administrativamente com o interessado."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-6",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que concerne ao poder disciplinar da administração pública e ao respectivo processo administrativo, assinale a opção correta, considerando a jurisprudência dos tribunais superiores.",
+  "options": [
+   "O excesso de prazo para a conclusão do processo administrativo disciplinar é causa de nulidade, independentemente de demonstração de prejuízo à defesa.",
+   "A ausência de advogado constituído ou de defensor dativo com habilitação importa, por si só, nulidade de processo administrativo disciplinar, por caracterizar cerceamento de defesa.",
+   "Compete à autoridade administrativa aplicar a pena de demissão ao servidor público em razão da prática de improbidade administrativa, independentemente de condenação anterior à perda da função pública determinada por autoridade judiciária.",
+   "A portaria de instauração do processo administrativo disciplinar deve conter a exposição detalhada dos fatos a serem apurados, a fim de possibilitar o exercício do contraditório e da ampla defesa.",
+   "É vedada a instauração de sindicância ou de processo administrativo disciplinar com base em denúncia anônima, por falta de elementos mínimos que possibilitem a identificação de autoria e materialidade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-7",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito dos atos administrativos, assinale a opção correta à luz da legislação e da jurisprudência dos tribunais superiores.",
+  "options": [
+   "A motivação, definida como o dever obrigatório e irrecusável de exposição, pela administração, dos motivos do ato, pode ser apresentada anteriormente, concomitantemente ou posteriormente à prática do respectivo ato administrativo.",
+   "O direito da administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em 10 anos, contados da data em que foram praticados os atos, salvo comprovada má-fé.",
+   "A discricionariedade administrativa, mesmo na prática de atos que restringem direitos dos administrados, torna o ato imune ao controle judicial, cabendo ao órgão julgador reapreciar apenas os aspectos vinculados do ato administrativo, a exemplo da competência, da forma e da finalidade, e a observância dos princípios da proporcionalidade e da razoabilidade.",
+   "A motivação do ato administrativo deve ser explícita, clara e congruente, não podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas constantes do processo.",
+   "Os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria administração, por meio de decisão na qual se evidencie que esses atos não acarretam lesão ao interesse público nem prejuízo a terceiros."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-9",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção em que são corretamente indicados os entes federativos competentes para a instituição e a cobrança do IBS, do imposto seletivo e do ITCMD.",
+  "options": [
+   "IBS: União, estados, Distrito Federal e municípios; imposto seletivo: estados e municípios; ITCMD: União",
+   "IBS: União; imposto seletivo: estados e Distrito Federal; ITCMD: municípios",
+   "IBS: municípios; imposto seletivo: União; ITCMD: União e estados",
+   "IBS: estados e Distrito Federal; imposto seletivo: municípios; ITCMD: estados, Distrito Federal e municípios",
+   "IBS: estados, Distrito Federal e municípios, em competência compartilhada; imposto seletivo: União; ITCMD: estados e Distrito Federal"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-10",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considerando as disposições constitucionais a respeito das limitações do poder de tributar, assinale a opção correta.",
+  "options": [
+   "Qualquer concessão de crédito presumido relativa a impostos, taxas ou contribuições só poderá ser concedida mediante lei específica.",
+   "Na hipótese de guerra externa, a União pode instituir tributos sem lei anterior que os estabeleça.",
+   "Os municípios não podem cobrar impostos sobre os serviços da União, ainda que relacionados à exploração de atividades econômicas regidas por normas aplicáveis a empreendimentos privados.",
+   "A Constituição Federal de 1988 permite que os entes federativos cobrem tributos sobre templos de qualquer culto nos casos de tributos em que não haja contraprestação estatal.",
+   "A União pode instituir tratamento tributário distinto entre contribuintes em situação equivalente, desde que o tributo tenha finalidade extrafiscal."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-11",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção correta acerca da responsabilidade tributária dos sucessores, conforme o disposto no Código Tributário Nacional.",
+  "options": [
+   "Na arrematação de bem imóvel em hasta pública, os créditos tributários relativos ao bem sub-rogam-se na pessoa do arrematante.",
+   "A pessoa jurídica resultante de fusão, transformação ou incorporação responde apenas pelos tributos lançados até a data do ato societário, excluídos os créditos ainda em curso de constituição.",
+   "O espólio responde pelos tributos devidos pelo de cujus, ainda que tais créditos tributários sejam relativos a obrigações surgidas após a partilha ou adjudicação.",
+   "O cônjuge meeiro responde pessoalmente pelos tributos devidos pelo de cujus após a data da abertura da sucessão, limitada a responsabilidade ao montante da meação.",
+   "O adquirente de bem imóvel responde pessoalmente pelos créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse do bem, ainda que conste do título a prova de quitação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-12",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com base no Código Tributário Nacional e na jurisprudência do STJ, assinale a opção correta a respeito dos efeitos da suspensão da exigibilidade do crédito tributário pela realização do depósito integral do crédito efetuado em ação declaratória de inexistência de relação jurídico-tributária.",
+  "options": [
+   "O julgamento de procedência da ação declaratória autoriza a conversão do depósito integral em renda da fazenda pública, desde que a sentença de mérito tenha transitado em julgado.",
+   "O depósito integral realizado no âmbito de ação declaratória ajuizada antes da execução fiscal apenas suspende os atos constritivos da execução, mas não impede a inscrição do crédito em dívida ativa nem o ajuizamento da execução fiscal.",
+   "O depósito integral realizado no âmbito de ação declaratória ajuizada antes da execução fiscal suspende a exigibilidade do crédito e impede a lavratura do auto de infração, a inscrição em dívida ativa e o ajuizamento da execução fiscal.",
+   "O depósito integral suspende a exigibilidade apenas quando realizado no âmbito de ação anulatória de lançamento fiscal, não produzindo os mesmos efeitos quando realizado no âmbito de ação declaratória de inexistência de relação jurídico-tributária.",
+   "A ação declaratória suspende a exigibilidade do crédito tributário independentemente de depósito integral, impedindo a lavratura do auto de infração, a inscrição em dívida ativa e o ajuizamento da execução fiscal."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-13",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção em que é corretamente apresentado o conceito de ação anulatória de débito fiscal.",
+  "options": [
+   "ação judicial proposta pelo contribuinte para impedir, em tese e antes de qualquer lançamento, a futura incidência de determinado tributo",
+   "ação judicial proposta pelo contribuinte com a finalidade de desconstituir lançamento tributário ou débito fiscal já constituído, em razão de ilegalidade ou nulidade do ato de constituição do crédito",
+   "ação judicial proposta pela fazenda pública para constituir definitivamente o crédito tributário antes da inscrição em dívida ativa",
+   "procedimento administrativo apresentado pelo contribuinte para suspender a exigibilidade do crédito tributário antes da lavratura do auto de infração",
+   "procedimento administrativo destinado à repetição de indébito tributário, sendo cabível apenas depois do pagamento integral do tributo"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-14",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No artigo 11 da Lei n.º 13.988/2020, que dispõe sobre a transação resolutiva de litígio relativo à cobrança de créditos da fazenda pública, são elencados os benefícios que a referida transação pode contemplar. Em conformidade com esse dispositivo legal, assinale a opção correta acerca das vedações à transação na cobrança de créditos da União, de suas autarquias e de suas fundações públicas.",
+  "options": [
+   "É vedada a transação que envolva concessão de descontos em multas, juros de mora ou encargos legais, ainda que o crédito seja classificado como irrecuperável ou de difícil recuperação.",
+   "É admitida a transação que conceda prazo de quitação superior a 120 meses, independentemente da natureza do devedor e da existência de regra legal específica.",
+   "É vedada a transação que envolva créditos inscritos em dívida ativa da União, pois a transação somente pode ocorrer antes da inscrição do crédito.",
+   "É admitida a transação que reduza o montante principal do crédito, desde que preservados integralmente os juros de mora, as multas e os encargos legais.",
+   "É vedada a transação que reduza o montante principal do crédito, assim compreendido o seu valor originário, excluídos os acréscimos legais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-15",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com a Constituição Federal de 1988, a jurisprudência do STF e a legislação aplicável, a representação fiscal para fins penais, nos casos de crimes contra a ordem tributária e crimes contra a Previdência Social,",
+  "options": [
+   "somente é cabível em relação aos crimes materiais contra a ordem tributária, não alcançando os crimes formais.",
+   "é condição de procedibilidade da ação penal por crime contra a ordem tributária.",
+   "deve ser encaminhada ao Ministério Público, após proferida a decisão final, na esfera administrativa, sobre a exigência fiscal do crédito tributário.",
+   "deve ser encaminhada ao Ministério Público, antes da constituição definitiva do crédito tributário.",
+   "substitui a denúncia criminal, devendo ser encaminhada ao juízo competente pela autoridade fiscal após proferida a decisão final sobre a exigência fiscal do crédito tributário."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-16",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Assinale a opção em que é apresentada, de acordo com o Código Civil, característica dos direitos da personalidade, excetuados os casos previstos em lei.",
+  "options": [
+   "livre disposição",
+   "irrenunciabilidade",
+   "limitação voluntária",
+   "transmissibilidade",
+   "irretratabilidade"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-17",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Com base nas disposições do Código Civil sobre a personalidade jurídica, assinale a opção correta.",
+  "options": [
+   "A mera alteração da finalidade original da atividade econômica específica da pessoa jurídica configura desvio de finalidade apto a ensejar a desconsideração da personalidade jurídica.",
+   "Dado o seu caráter social e sui generis, os empreendimentos de economia solidária são considerados pessoa jurídica de direito público.",
+   "É lícito o uso da autonomia patrimonial das pessoas jurídicas para alocação e segregação de riscos de atividades econômicas.",
+   "A confusão patrimonial consiste, por definição legal, no uso da personalidade jurídica com o propósito de lesar credores e praticar atos ilícitos.",
+   "Em se tratando de sociedade limitada unipessoal, não há distinção entre a personalidade jurídica e a personalidade do seu administrador."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-18",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "A respeito de defeitos do negócio jurídico, assinale a opção correta à luz do Código Civil.",
+  "options": [
+   "Sendo notória a insolvência, os contratos onerosos do devedor insolvente serão anuláveis.",
+   "Se ambas as partes procederem com dolo, qualquer delas poderá alegá-lo para anular o negócio jurídico ou reclamar indenização.",
+   "A parte beneficiada por coação no negócio jurídico exercida por terceiro responderá por perdas e danos, independentemente da demonstração de que dela tivesse conhecimento.",
+   "É viciada e pode gerar anulabilidade do negócio jurídico a declaração de vontade fundada em falso motivo, seja este com ou sem razão determinante.",
+   "O dolo de terceiro não ensejará anulabilidade do negócio jurídico, ainda que a parte beneficiada tenha conhecimento dele."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-22",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Aldo ajuizou ação de obrigação de fazer perante a vara cível estadual da comarca Y."
+   },
+   {
+    "text": "Antes de qualquer manifestação do réu, o juízo estadual deferiu tutela de urgência e determinou a imediata suspensão de descontos efetuados em benefício previdenciário do autor."
+   },
+   {
+    "text": "Posteriormente, verificou-se que a causa, por envolver empresa pública federal no polo passivo, era de competência absoluta da justiça federal."
+   },
+   {
+    "text": "Remetidos os autos à vara federal competente, o juízo federal, após ouvir as partes, entendeu igualmente presentes os requisitos da medida e nada deliberou em sentido contrário à tutela anteriormente concedida."
+   }
+  ],
+  "statement": "Nesse caso hipotético,",
+  "options": [
+   "a conservação dos efeitos da decisão proferida por juízo incompetente restringe-se às hipóteses de incompetência relativa, não alcançando a incompetência absoluta.",
+   "o juízo estadual estaria impedido de praticar qualquer ato decisório, pois a aptidão para apreciar a competência pertence ao órgão jurisdicional competente.",
+   "a conservação dos efeitos da tutela é suficiente para sanar o vício de incompetência absoluta do juízo, o que torna dispensável novo pronunciamento do juízo competente e afasta a possibilidade de rescisão do julgado de mérito.",
+   "os efeitos da decisão proferida pelo juízo estadual conservam-se até que o juízo competente profira nova decisão, ainda que a incompetência reconhecida seja absoluta.",
+   "por emanar de juízo absolutamente incompetente, a decisão concessiva da tutela de urgência reputa-se automaticamente nula, de modo que seus efeitos cessam de pleno direito com a remessa dos autos ao juízo competente."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-23",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A Distribuidora X de Energia S.A., concessionária de serviço público, e a Agência Nacional de Energia Elétrica (ANEEL), autarquia federal sob regime especial, divergiam sobre a execução de um contrato de concessão. A controvérsia tinha dois pontos distintos: o reequilíbrio econômico-financeiro do contrato e o valor a ser ressarcido pela concessionária em razão do descumprimento de obrigações contratuais de conteúdo patrimonial. Para tentar uma solução consensual, as partes submeteram toda a controvérsia a procedimento de mediação. O êxito da autocomposição foi apenas parcial: as partes celebraram acordo quanto ao reequilíbrio econômico-financeiro, mas não chegaram a consenso sobre o valor do ressarcimento. Diante do impasse remanescente, a agência e a empresa decidiram, em seguida, instaurar procedimento arbitral, limitado ao ponto não resolvido na mediação."
+   }
+  ],
+  "statement": "Considerando a situação hipotética apresentada e o regime jurídico dos métodos adequados de solução de conflitos, assinale a opção correta.",
+  "options": [
+   "No desempenho de sua função, o mediador não poderá reunir-se com uma das partes em separado, sob pena de violação ao dever de imparcialidade e transparência.",
+   "Como o ponto remanescente já havia sido objeto de mediação, regida pela confidencialidade, a arbitragem subsequente será, em regra, sigilosa.",
+   "As informações que as partes tenham revelado no curso da mediação são protegidas pela confidencialidade, não podendo ser transpostas para o juízo arbitral, como prova, sem que ambas as partes expressamente o autorizem.",
+   "A composição parcial da controvérsia contamina de nulidade o procedimento consensual, pois a mediação deve abranger a totalidade dos pontos controvertidos, sendo vedado o seu fracionamento.",
+   "O mediador que conduziu a etapa consensual poderá, em seguida, ser nomeado árbitro do ponto remanescente, desde que a agência e a empresa, cientes de sua atuação anterior, consintam expressamente com a nomeação."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-24",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Pedro, titular de 20% das quotas da sociedade empresária Delta Ltda., sociedade contratual por prazo indeterminado, notificou regularmente a sociedade e os demais sócios para manifestar o exercício do seu direito de retirada imotivada. Transcorridos quinze dias sem que os demais sócios providenciassem a alteração contratual consensual com a formalização do seu desligamento, Pedro ajuizou ação de dissolução parcial de sociedade, tendo cumulado o pedido de resolução da sociedade em relação a si com o de apuração de seus haveres. O contrato social é silente quanto ao critério de apuração de haveres e quanto ao prazo de pagamento. Regularmente citados, todos os sócios e a sociedade manifestaram, de forma expressa e unânime, concordância com a dissolução."
+   }
+  ],
+  "statement": "Considerando a situação hipotética apresentada e o regime jurídico da ação de dissolução parcial de sociedade, assinale a opção correta.",
+  "options": [
+   "Por se tratar de retirada imotivada, a data da resolução da sociedade corresponderá ao dia do recebimento, pela sociedade, da notificação encaminhada pelo sócio retirante.",
+   "No silêncio do contrato social, os haveres apurados devem ser pagos no prazo de 60 dias, contados da data da resolução da sociedade, podendo o pagamento dar-se em dinheiro ou em quotas, conforme deliberação dos sócios remanescentes.",
+   "O procedimento da dissolução parcial é necessariamente bifásico, de modo que tanto a decisão que resolve a etapa cognitiva quanto as decisões proferidas na fase de liquidação são impugnáveis, em ambos os casos, por agravo de instrumento.",
+   "A demanda foi ajuizada prematuramente, pois o sócio que exerceu o direito de retirada somente adquire legitimidade para a ação de dissolução parcial após 30 dias do exercício do direito sem que os demais sócios formalizem o desligamento.",
+   "Diante da concordância expressa e unânime, o juiz decretará a dissolução e passará imediatamente à fase de liquidação, sem condenação em honorários advocatícios de nenhuma das partes, rateando-se as custas processuais segundo a participação das partes no capital social."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-25",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Em ação de fiscalização, um auditor fiscal da receita de certo município constatou que um estabelecimento prestador de serviços deixara de recolher o imposto devido. Por amizade de longa data com o proprietário, o auditor, por iniciativa própria e sem solicitar ou receber qualquer vantagem, deixou de lavrar o auto de infração a que estava obrigado."
+   }
+  ],
+  "statement": "Com base no Código Penal, assinale a opção em que é corretamente indicado o crime praticado pelo auditor na situação hipotética em questão.",
+  "options": [
+   "condescendência criminosa",
+   "corrupção passiva",
+   "concussão",
+   "prevaricação",
+   "advocacia administrativa"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-26",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Servidor lotado na tesouraria de determinado órgão municipal, recebeu de contribuintes, em três oportunidades, no mesmo mês e nas mesmas condições de lugar e modo de execução, por erro dos próprios contribuintes, valores superiores aos devidos a título de taxa. Em cada uma das vezes, percebido o excesso ainda no balcão, o servidor nada esclareceu e, ao encerrar o expediente, levou o numerário consigo, tendo passado a dispor dele como próprio."
+   }
+  ],
+  "statement": "Com base no disposto no Código Penal, assinale a opção correta a respeito da conduta do servidor na situação hipotética precedente.",
+  "options": [
+   "A conduta permanece em fase de tentativa enquanto o servidor não transferir os valores a terceiro.",
+   "Por se pressupor a posse anterior dos valores em razão do cargo, trata-se de peculato-apropriação.",
+   "Há crime praticado em continuidade delitiva, consumando-se cada apropriação com a inversão do ânimo da posse.",
+   "A conduta do servidor caracteriza concussão, dada a vantagem indevida recebida no exercício da função.",
+   "Por se tratar de ações autônomas, há concurso material, que implica soma das penas em caso de condenação do servidor."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-27",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Considere que servidor responsável pela tramitação de processos administrativos em determinado órgão público, atendendo a pedido de pessoa interessada e sem auferir qualquer vantagem, deixe de dar o regular andamento a processo cuja condução lhe compete, retardando-o indevidamente, com infração de dever funcional. Nessa situação hipotética, a conduta do servidor, de acordo com o disposto no Código Penal (CP), caracteriza",
+  "options": [
+   "advocacia administrativa, pois o servidor atende a interesse privado de terceiro perante a administração.",
+   "prevaricação, pois a omissão de ato de ofício, por si só, basta à configuração do tipo penal, independentemente da motivação do agente.",
+   "corrupção passiva privilegiada, pois o servidor, cedendo a pedido de outrem e sem auferir vantagem, deixa de praticar ato de ofício, com infração de dever funcional.",
+   "corrupção passiva, conforme previsão do caput do art. 317 do CP, ainda que ausente a solicitação ou o recebimento de vantagem indevida.",
+   "condescendência criminosa em razão da tolerância do servidor diante de irregularidade alheia."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-28",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Em janeiro de 2018, durante ação de fiscalização, um auditor fiscal da receita de determinado município exigiu do contribuinte, em proveito próprio, o pagamento de quantia para deixar de lavrar auto de infração a que estava obrigado. O contribuinte, contudo, não efetuou o pagamento exigido. Posteriormente, já na vigência da Lei n.º 13.964/2019, o auditor foi denunciado."
+   }
+  ],
+  "statement": "A respeito da conduta do auditor na situação hipotética precedente, assinale a opção correta, à luz do disposto no Código Penal.",
+  "options": [
+   "Se o auditor for condenado pela conduta, será a ele aplicada a pena prevista na referida lei (reclusão de dois a doze anos), vigente ao tempo da denúncia.",
+   "A conduta do auditor caracteriza excesso de exação, e o não recebimento do valor exigido autoriza a aplicação do princípio da insignificância.",
+   "Eventual condenação do auditor acarretará, em razão da pena cominada, a perda automática do cargo público.",
+   "A conduta do auditor caracteriza concussão, consumada no momento da exigência da vantagem indevida, independentemente do seu efetivo recebimento.",
+   "A conduta do auditor caracteriza corrupção passiva, e a ausência de pagamento pelo contribuinte impede a consumação do delito, que depende do recebimento da vantagem."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-29",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção correta acerca do balanço patrimonial e da demonstração do resultado do exercício (DRE).",
+  "options": [
+   "A DRE evidencia apenas receitas operacionais, enquanto o balanço patrimonial evidencia apenas obrigações da entidade.",
+   "O balanço patrimonial evidencia a posição patrimonial e financeira da entidade em determinada data, enquanto a DRE evidencia o desempenho econômico apurado em determinado período.",
+   "O balanço patrimonial apresenta contas de resultado, enquanto a DRE apresenta contas patrimoniais.",
+   "O balanço patrimonial demonstra as entradas e saídas de caixa do período, enquanto a DRE apresenta a composição do patrimônio líquido.",
+   "O balanço patrimonial e a DRE possuem a mesma finalidade, diferenciando-se pela forma de apresentação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-30",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Os seguintes dados foram extraídos da demonstração do resultado do exercício (DRE) de uma entidade."
+   },
+   {
+    "text": "Receita líquida de vendas: R$ 800.000."
+   },
+   {
+    "text": "Custo das mercadorias vendidas: R$ 500.000."
+   },
+   {
+    "text": "Despesas operacionais: R$ 180.000."
+   },
+   {
+    "text": "Receitas financeiras: R$ 20.000."
+   }
+  ],
+  "statement": "A partir dessas informações, é correto concluir que o resultado dessa entidade, antes dos tributos sobre o lucro, corresponde a",
+  "options": [
+   "R$ 100.000.",
+   "R$ 120.000.",
+   "R$ 140.000.",
+   "R$ 300.000.",
+   "R$ 320.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-31",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Durante a elaboração do balanço patrimonial de uma entidade pública, o contador identificou os seguintes saldos."
+   },
+   {
+    "text": "Caixa e equivalentes de caixa: R$ 150.000."
+   },
+   {
+    "text": "Clientes: R$ 220.000."
+   },
+   {
+    "text": "Fornecedores: R$ 90.000."
+   },
+   {
+    "text": "Empréstimos bancários de longo prazo: R$ 180.000."
+   },
+   {
+    "text": "Capital social: R$ 300.000."
+   }
+  ],
+  "statement": "Considerando a situação hipotética apresentada e a estrutura do balanço patrimonial, assinale a opção correta.",
+  "options": [
+   "O saldo da conta caixa e equivalentes de caixa integra o patrimônio líquido.",
+   "O saldo da conta capital social integra o ativo não circulante.",
+   "O saldo da conta empréstimos bancários de longo prazo integra o passivo não circulante.",
+   "O saldo da conta clientes deve ser classificado no passivo circulante.",
+   "O saldo da conta fornecedores deve ser classificado no patrimônio líquido."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-32",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa comercial adquiriu, por R$ 200.000, mercadorias para revenda. Sobre a operação incidiu ICMS recuperável de R$ 36.000. Durante o exercício, todas as mercadorias foram vendidas."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o valor do ICMS recuperável",
+  "options": [
+   "deve ser reconhecido como despesa tributária na DRE.",
+   "integra o custo das mercadorias vendidas e reduz o patrimônio líquido da empresa.",
+   "compõe simultaneamente receita operacional e ativo circulante.",
+   "integra diretamente o patrimônio líquido da empresa no momento da aquisição das mercadorias.",
+   "deve ser registrado como crédito tributário no ativo da empresa e não integra o custo das mercadorias vendidas."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-33",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Um analista de custos de certa indústria de móveis está revisando a classificação dos gastos incorridos no processo produtivo. Durante a análise, o analista verifica que a madeira utilizada na fabricação das mesas pode ser identificada diretamente em cada unidade produzida."
+   }
+  ],
+  "statement": "Na situação hipotética precedente, a madeira utilizada na fabricação das mesas é classificada como",
+  "options": [
+   "perda operacional.",
+   "custo indireto de fabricação.",
+   "despesa direta.",
+   "despesa comercial.",
+   "custo direto."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-34",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada indústria produz um item que é vendido por R$ 120 a unidade, e os custos e despesas variáveis totalizam R$ 75 por unidade."
+   }
+  ],
+  "statement": "Nessa situação, considerada a análise gerencial de custos, a margem de contribuição unitária do produto corresponde a",
+  "options": [
+   "R$ 30.",
+   "R$ 45.",
+   "R$ 75.",
+   "R$ 120.",
+   "R$ 195."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-35",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma fábrica de estruturas metálicas está organizada em três departamentos: o de corte, o de montagem e o de manutenção. O departamento de manutenção presta serviços aos demais departamentos produtivos, mas não atua diretamente na fabricação dos produtos."
+   }
+  ],
+  "statement": "Nessa situação hipotética, na departamentalização dos custos, os custos de manutenção",
+  "options": [
+   "devem ser registrados como receita operacional.",
+   "devem ser apropriados aos departamentos produtivos por meio de critérios de rateio.",
+   "devem compor exclusivamente o patrimônio líquido.",
+   "não influenciam o custo dos produtos.",
+   "devem ser registrados diretamente como despesa do período."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-36",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa apresenta os seguintes dados mensais."
+   },
+   {
+    "text": "Receita de vendas: R$ 800.000."
+   },
+   {
+    "text": "Custos e despesas variáveis: R$ 480.000."
+   },
+   {
+    "text": "Custos e despesas fixos: R$ 240.000."
+   }
+  ],
+  "statement": "Nesse caso hipotético, de acordo com os conceitos de análise de custo × volume × lucro, o valor da margem de segurança corresponde a",
+  "options": [
+   "R$ 80.000.",
+   "R$ 160.000.",
+   "R$ 200.000.",
+   "R$ 240.000.",
+   "R$ 320.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-38",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "De acordo com as disposições legais, as instituições financeiras devem depositar um percentual de seus depósitos à vista no Banco Central do Brasil. Assinale a opção em que é corretamente apresentado o instrumento de política monetária praticado quando do cumprimento dessa obrigação.",
+  "options": [
+   "depósito de reservas de moeda estrangeira",
+   "compra e venda de títulos públicos federais",
+   "fiscalização de instituições financeiras",
+   "recolhimento compulsório",
+   "redesconto"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-39",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com as disposições legais relativas à contratação direta no âmbito da administração pública, são exigidas tanto justificativa de preço quanto autorização da autoridade competente nos casos de",
+  "options": [
+   "contratação integrada, apenas.",
+   "dispensa e inexigibilidade de licitação, em todas as hipóteses.",
+   "dispensa e inexigibilidade de licitação, salvo na hipótese de contratação integrada.",
+   "dispensa de licitação, apenas.",
+   "inexigibilidade de licitação, apenas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-45",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando o regime jurídico aplicável às competências do controle externo na gestão pública municipal, assinale a opção correta.",
+  "options": [
+   "As empresas concessionárias de serviços públicos locais, por possuírem natureza jurídica estritamente privada, estão subtraídas da esfera de fiscalização patrimonial executada pelo controle externo.",
+   "O controle externo qualifica-se metodologicamente como um controle administrativo interno de segundo grau, atuando por subordinação hierárquica direta à mesa diretora da câmara de vereadores do município.",
+   "A determinação de medidas acautelatórias pelos tribunais de contas restringe-se a atos já consolidados e obsta a sustação preventiva de processos licitatórios municipais em andamento.",
+   "O controle externo municipal dispõe de função administrativa de auditoria que necessita de chancela prévia do Poder Executivo local para que suas multas alcancem a executoriedade imediata.",
+   "As decisões dos tribunais de contas de que resulte imputação de débito ou multa possuem eficácia de título executivo, o que legitima a cobrança judicial sem dependência de homologação."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-56",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em uma comunicação eletrônica, Alice envia a Bruno um documento assinado digitalmente. Ao receber o arquivo, Bruno utiliza a chave pública correspondente para verificar a assinatura. A chave pública de Alice está vinculada à sua identidade por um certificado digital emitido por autoridade certificadora confiável. A partir dessa situação hipotética, assinale a opção correta.",
+  "options": [
+   "Bruno conseguirá verificar a integridade e a autoria do documento, e o certificado digital permitirá associar a chave pública utilizada na verificação à identidade de Alice.",
+   "A assinatura digital e o certificado digital têm a mesma finalidade: ocultar o conteúdo da comunicação contra terceiros.",
+   "A verificação da assinatura digital exige que Bruno utilize sua própria chave privada, juntamente com o certificado digital de Alice, para validar o documento.",
+   "Bruno conseguirá verificar a confidencialidade e a integridade do documento, pois a assinatura digital cifra o conteúdo com a chave privada da remetente.",
+   "O certificado digital substitui a necessidade de uso de criptografia assimétrica, pois comprova, por si só, a integridade do documento recebido."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-58",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Após interrupção de seus serviços, uma organização decidiu revisar sua gestão de segurança da informação e sua capacidade de continuidade de negócio, sendo determinado que o tratamento dos riscos fosse estruturado, que os controles fossem selecionados conforme as necessidades identificadas e que a organização mantivesse processo contínuo de aperfeiçoamento da resposta a eventos disruptivos."
+   }
+  ],
+  "statement": "A partir dessa situação hipotética, assinale a opção correta no que se refere à gestão de riscos e à gestão de continuidade de negócios nessa organização.",
+  "options": [
+   "A estruturação da continuidade de negócio produz resultados mais consistentes quando ocorre após maior estabilização do tratamento dos riscos de segurança da informação.",
+   "A suficiência dos controles e da continuidade de negócio depende da permanência de sua aderência às condições que influenciam a exposição da organização a eventos disruptivos.",
+   "A consolidação de controles sobre ativos críticos permite concentrar a revisão nos processos de recuperação, sem necessidade de reavaliar amplamente a exposição organizacional.",
+   "A consistência da governança recomenda que a seleção de controles preserve critérios estáveis entre áreas, ainda que os níveis de exposição não sejam equivalentes.",
+   "A maturidade da continuidade de negócio tende a deslocar o foco da revisão periódica dos riscos para a eficácia dos planos de resposta já estabelecidos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ },
+ {
+  "id": "semecportovelhoauditor-2026-59",
+  "exam": "semecportovelhoauditor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma equipe de monitoramento identificou, após o recebimento de emails maliciosos por diversos usuários, tráfego de saída anômalo em estações internas e indisponibilidade de arquivos locais em parte da rede."
+   }
+  ],
+  "statement": "A partir da situação hipotética apresentada, assinale a opção correta.",
+  "options": [
+   "O recebimento de emails maliciosos caracteriza o impacto do risco, enquanto a indisponibilidade de arquivos caracteriza a vulnerabilidade explorada.",
+   "O tráfego de saída anômalo em estações internas indica possível comprometimento de hosts, com hipótese de comunicação externa não autorizada ou exfiltração de dados.",
+   "O recebimento de emails maliciosos por diversos usuários caracteriza, por si só, ataque de ransomware, em execução na rede interna.",
+   "O tráfego de saída anômalo corresponde à vulnerabilidade, enquanto os emails maliciosos correspondem ao impacto do incidente.",
+   "A indisponibilidade de arquivos locais em parte da rede indica ocorrência de phishing com efeito destrutivo sobre arquivos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8B0EB4A6EC63E3B6AC3838E2BF5B8BFAA59DC427F886154ECFA4BAF5F5BAA964.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEMEC_PORTO_VELHO_RO_26/arquivos/8E9D2FE283AD3C06A1A3A2FE0B4DDAAF195CC7EEC820B33E683A56FDEAF133EE.pdf"
+ }
+]

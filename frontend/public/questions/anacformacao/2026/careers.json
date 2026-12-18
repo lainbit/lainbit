@@ -1,0 +1,77 @@
+[
+ {
+  "id": "anacformacao-2026-2",
+  "exam": "anacformacao",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Curso de Formação (2ª turma)",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação às proibições impostas aos servidores da ANAC, julgue o item a seguir."
+   }
+  ],
+  "statement": "É vedado ao servidor da ANAC receber presentes, brindes e hospitalidades oferecidos por quem tenha interesse em decisão sua ou de colegiado do qual participe.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/05C7599C566A224EF0954C4FCBF7D0B82B7AB2D356329512A90E58DC64A388FB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/1B43FDBC2A50A5080879D0AD2C7839B240AABF701C44C9772C70DF72C51D6288.pdf"
+ },
+ {
+  "id": "anacformacao-2026-18",
+  "exam": "anacformacao",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Curso de Formação (2ª turma)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito do papel das agências reguladoras no Estado brasileiro, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Os dirigentes das agências reguladoras são contratados por meio de seleção simplificada junto às empresas prestadoras dos serviços públicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/05C7599C566A224EF0954C4FCBF7D0B82B7AB2D356329512A90E58DC64A388FB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/1B43FDBC2A50A5080879D0AD2C7839B240AABF701C44C9772C70DF72C51D6288.pdf"
+ },
+ {
+  "id": "anacformacao-2026-28",
+  "exam": "anacformacao",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Curso de Formação (2ª turma)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito da Lei Geral das Agências (Lei n.º 13.848/2019) e do processo normativo da ANAC, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Lei Geral das Agências materializa os mecanismos de governança regulatória, atribuindo às agências reguladoras diversas obrigações e procedimentos voltados a ampliar a transparência e participação, fortalecer a avaliação prévia das regulamentações e aprimorar o processo decisório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/05C7599C566A224EF0954C4FCBF7D0B82B7AB2D356329512A90E58DC64A388FB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/1B43FDBC2A50A5080879D0AD2C7839B240AABF701C44C9772C70DF72C51D6288.pdf"
+ }
+]

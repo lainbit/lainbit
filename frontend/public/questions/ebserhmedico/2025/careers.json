@@ -1,0 +1,268 @@
+[
+ {
+  "id": "ebserhmedico-2025-1",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 1"
+   },
+   {
+    "text": "Problemas da Medicina"
+   },
+   {
+    "text": "Um dos principais desafios da Medicina é a digitalização da saúde. Com o avanço da tecnologia, os prontuários eletrônicos se tornaram comuns, permitindo uma gestão mais eficiente das informações dos pacientes."
+   },
+   {
+    "text": "No entanto, a implementação e a integração de sistemas digitais em larga escala podem ser complexas e demandam recursos significativos. Sem contar a necessidade de especialização e qualificação por parte de profissionais que, outrora, não lidavam com questões tecnológicas."
+   },
+   {
+    "text": "Além disso, a segurança dos dados de saúde é uma preocupação constante, pois é necessário garantir a proteção das informações sensíveis dos pacientes contra violações e ataques variados, além de possíveis perdas de materiais essenciais para a vida dessas pessoas."
+   }
+  ],
+  "statement": "O problema da digitalização na área da saúde traz consigo uma série de dificuldades, entre as quais podem ser citadas as seguintes, à exceção de uma. Assinale-a.",
+  "options": [
+   "O alto volume de recursos a serem empregados.",
+   "A falta de especialização tecnológica dos profissionais da saúde.",
+   "A carência de profissionais em questões tecnológicas.",
+   "O risco de vazamento das informações sobre os pacientes.",
+   "A perda de materiais essenciais, o que geraria duplicidade de gastos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-2",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 1"
+   },
+   {
+    "text": "Problemas da Medicina"
+   },
+   {
+    "text": "Um dos principais desafios da Medicina é a digitalização da saúde. Com o avanço da tecnologia, os prontuários eletrônicos se tornaram comuns, permitindo uma gestão mais eficiente das informações dos pacientes."
+   },
+   {
+    "text": "No entanto, a implementação e a integração de sistemas digitais em larga escala podem ser complexas e demandam recursos significativos. Sem contar a necessidade de especialização e qualificação por parte de profissionais que, outrora, não lidavam com questões tecnológicas."
+   },
+   {
+    "text": "Além disso, a segurança dos dados de saúde é uma preocupação constante, pois é necessário garantir a proteção das informações sensíveis dos pacientes contra violações e ataques variados, além de possíveis perdas de materiais essenciais para a vida dessas pessoas."
+   }
+  ],
+  "statement": "Sobre a estruturação do Texto 1, assinale a afirmação correta.",
+  "options": [
+   "Os três parágrafos do texto não mostram relações lógicas entre eles, materializadas em conectores.",
+   "O primeiro parágrafo apresenta o tema, enquanto o segundo indica dificuldades do processo, ao passo que o terceiro mostra preocupações com os profissionais da área.",
+   "Sendo um texto de caráter descritivo, cada um dos parágrafos explora características distintas do tema.",
+   "Alguns adjetivos do texto, como “complexas” e “variados” carecem de explicitação, o que torna o texto pouco objetivo.",
+   "Sendo um texto de caráter argumentativo, a tese do texto é a necessidade urgente de digitalização da saúde."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-4",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2"
+   },
+   {
+    "text": "A distribuição de médicos"
+   },
+   {
+    "text": "O Brasil enfrenta desafios na distribuição de médicos, especialmente em áreas rurais e remotas. A falta de profissionais de saúde nessas regiões resulta em dificuldades de acesso aos cuidados médicos básicos."
+   },
+   {
+    "text": "Medidas estão sendo adotadas para incentivar a ida de médicos para áreas carentes, como o Programa Mais Médicos. No entanto, o desafio persiste em garantir uma distribuição equitativa e justa dos serviços de saúde em todo o país."
+   },
+   {
+    "text": "Em grandes centros, como é o caso da cidade de São Paulo, há uma grande oferta de profissionais nas mais diversas especialidades. Em cidades menores, como as regiões ribeirinhas, é difícil encontrar até mesmo médicos generalistas, ou especializados em áreas como Clínica Geral e Pediatria. Assim, estabelecer um equilíbrio nesse assunto é uma demanda urgente para os órgãos governamentais."
+   }
+  ],
+  "statement": "Sobre a distribuição de profissionais médicos pelo território nacional, é correto afirmar, segundo as informações presentes no texto, que",
+  "options": [
+   "a falta de médicos em áreas rurais e remotas é devida ao difícil acesso, além de outras causas.",
+   "o Programa Mais Médicos leva profissionais de área urbana para as regiões mais afastadas.",
+   "um dos problemas da distribuição de médicos é a falta de especialização em doenças específicas das regiões.",
+   "a distribuição de médicos pelas regiões brasileiras ainda é um desafio para o governo.",
+   "os programas até agora adotados pelas autoridades da área médica são ineficientes."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-5",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2"
+   },
+   {
+    "text": "A distribuição de médicos"
+   },
+   {
+    "text": "O Brasil enfrenta desafios na distribuição de médicos, especialmente em áreas rurais e remotas. A falta de profissionais de saúde nessas regiões resulta em dificuldades de acesso aos cuidados médicos básicos."
+   },
+   {
+    "text": "Medidas estão sendo adotadas para incentivar a ida de médicos para áreas carentes, como o Programa Mais Médicos. No entanto, o desafio persiste em garantir uma distribuição equitativa e justa dos serviços de saúde em todo o país."
+   },
+   {
+    "text": "Em grandes centros, como é o caso da cidade de São Paulo, há uma grande oferta de profissionais nas mais diversas especialidades. Em cidades menores, como as regiões ribeirinhas, é difícil encontrar até mesmo médicos generalistas, ou especializados em áreas como Clínica Geral e Pediatria. Assim, estabelecer um equilíbrio nesse assunto é uma demanda urgente para os órgãos governamentais."
+   }
+  ],
+  "statement": "A seguir, aparecem segmentos dos Textos 1 e 2, compostos por elementos ligados pela conjunção aditiva “e”. O exemplo em que os termos ligados podem ser considerados sinônimos, é:",
+  "options": [
+   "a implementação e a integração de sistemas digitais em larga escala... (Texto 1).",
+   "Sem contar a necessidade de especialização e qualificação por parte de profissionais... (Texto 1).",
+   "a proteção das informações sensíveis dos pacientes contra violações e ataques variados... (Texto 1).",
+   "O Brasil enfrenta desafios na distribuição de médicos, especialmente em áreas rurais e remotas. (Texto 2).",
+   "especializados em áreas como Clínica Geral e Pediatria."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-6",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "As frases a seguir se iniciam por uma metáfora, ou seja, uma comparação figurada entre dois termos. Assinale a frase em que essa comparação não aparece explicada.",
+  "options": [
+   "As palavras são os médicos de uma mente doente.",
+   "Chega de jogador mandioca, que fica plantado no meio de campo.",
+   "Futebol é como viaduto. Num dia estamos por cima. No outro, por baixo.",
+   "O cérebro é como um paraquedas: só funciona quando está aberto.",
+   "Uma cama de hospital, pelo preço, é como um táxi parado com o taxímetro acionado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-7",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe a seguinte frase: “Um corpo débil debilita o espírito”. A mesma correspondência entre débil / debilita aparece, respectivamente, em",
+  "options": [
+   "livro / livraria.",
+   "doença / adoece.",
+   "fraco / fraqueja.",
+   "bandido / bandidagem.",
+   "saúde / saudável."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-8",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a frase que se mostra inteiramente coerente.",
+  "options": [
+   "Peguei um resfriado no parque; o portão estava aberto.",
+   "Leve seu cachorro para passear todos os dias, independente de ter ou não um.",
+   "Comida saudável é tudo o que se come antes do término da validade.",
+   "O jogo foi interrompido porque o chapéu de um dos telespectadores voou para a quadra.",
+   "Se eu morresse num hospital, eu o processaria."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "ebserhmedico-2025-9",
+  "exam": "ebserhmedico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Médico",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 3"
+   },
+   {
+    "text": "A personalização dos cuidados médicos é um desafio, mas também uma perspectiva promissora. Cada indivíduo é único, com características genéticas, histórico médico e estilo de vida distintos, e a Medicina está se movendo em direção a uma abordagem mais personalizada."
+   },
+   {
+    "text": "Isso caminha lado a lado com a Medicina humanizada e a compreensão de que os pacientes não são doenças a serem tratadas, mas sim indivíduos com particularidades e estilos de vida que os levam a ter necessidades também variadas."
+   },
+   {
+    "text": "No entanto, a implementação prática dessa abordagem requer o acesso a tecnologias avançadas de diagnóstico, uma melhor compreensão dos fatores genéticos e ambientais e a capacidade de adaptar os tratamentos de acordo com as necessidades individuais."
+   }
+  ],
+  "statement": "Sobre a estruturação do Texto 3, assinale a afirmativa correta.",
+  "options": [
+   "O tema discutido no texto é a personalização dos cuidados médicos, explicada no texto.",
+   "O segundo parágrafo não mostra uma ligação de sentido com o anterior, pois o pronome “isso” não tem antecedente.",
+   "O terceiro parágrafo tem a finalidade de explicar as dificuldades do processo de personalização dos cuidados médicos.",
+   "Apesar de a primeira frase do texto falar de “desafios” e de “uma perspectiva promissora”, o restante do texto não aborda esses temas.",
+   "A personalização dos cuidados médicos se concentra na maior dedicação dos médicos ao seu trabalho e na sua maior eficiência."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/acupunturae2cnsgp01-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhmedico2024_gabarito_definitivo.pdf"
+ }
+]

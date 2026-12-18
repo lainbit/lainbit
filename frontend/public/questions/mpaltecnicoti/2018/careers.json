@@ -1,0 +1,761 @@
+[
+ {
+  "id": "mpaltecnicoti-2018-16",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Paula tem 32 figurinhas a mais do que Renato.\nPara que eles fiquem com a mesma quantidade de figurinhas, Paula tem que dar a Renato",
+  "options": [
+   "64 figurinhas.",
+   "32 figurinhas.",
+   "24 figurinhas.",
+   "16 figurinhas.",
+   "12 figurinhas."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-17",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Gabriel, Lucas e Mateus trabalham na mesma empresa em Maceió, mas cada um nasceu em uma cidade diferente. Um nasceu em Atalaia, outro em Coruripe e outro em Penedo.\nSabe-se que Gabriel não nasceu em Penedo e Mateus nasceu em Coruripe.\nÉ correto afirmar que",
+  "options": [
+   "Gabriel nasceu em Coruripe.",
+   "Gabriel nasceu em Atalaia.",
+   "Lucas não nasceu em Penedo.",
+   "Lucas nasceu em Atalaia.",
+   "Mateus nasceu em Penedo."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-18",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "João é 12 anos mais velho do que Jonas que, por sua vez, é 7 anos mais velho do que Miguel.\nSe Pedro é 5 anos mais velho do que Miguel, quantos anos João é mais velho do que Pedro?",
+  "options": [
+   "24.",
+   "19.",
+   "17.",
+   "14.",
+   "12."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-19",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma palestra estiveram presentes 60 pessoas. Dentre elas, 37 eram homens, 42 eram advogados(as) e, entre as mulheres, 8 não eram advogadas.\nQuantos homens presentes não eram advogados?",
+  "options": [
+   "6.",
+   "7.",
+   "8.",
+   "9.",
+   "10."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-20",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Miriam mora 10km ao norte e 6km a oeste de Afonso e Afonso mora 2km ao sul e 3km a leste de Paulo.\nEm relação a Miriam, Paulo mora",
+  "options": [
+   "8km ao sul e 3km a leste.",
+   "12km ao sul e 3km a oeste.",
+   "12km ao sul e 9km a oeste.",
+   "8km ao norte e 6km a leste.",
+   "10km ao norte e 3km a oeste."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-22",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma reunião há 9 pessoas, das quais 6 se conhecem mutuamente e as outras 3 não conhecem nenhuma das outras pessoas presentes à reunião. As pessoas que se conhecem, se cumprimentam com um abraço e, as pessoas que não se conhecem, se cumprimentam com um aperto de mão.\nTodas as pessoas presentes à reunião se cumprimentaram mutuamente.\nAssinale a opção que indica o número de apertos de mãos que foram dados.",
+  "options": [
+   "21.",
+   "20.",
+   "18.",
+   "15.",
+   "12."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-23",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a afirmação:\n“Existem insetos que não são pretos”\nSe essa afirmação é falsa, então é verdade que",
+  "options": [
+   "nenhum inseto é preto.",
+   "todo inseto é preto.",
+   "todos os animais pretos são insetos.",
+   "nenhum animal preto é inseto.",
+   "nem todos os insetos são pretos."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-24",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Marta tem 20 bolas numeradas de 1 a 20. Ela pinta de vermelho todas as bolas cujo número é múltiplo de 4, isto é, 4, 8, 12 etc.\nA seguir, ela pinta de azul as bolas cujos números são antecessores de números das bolas que foram pintadas de vermelho.\nPor último, ela pinta de verde as bolas cujos números são sucessores de números das bolas que foram pintadas de vermelho.\nNenhuma outra bola foi pintada.\nO número de bolas não pintadas é",
+  "options": [
+   "4.",
+   "5.",
+   "6.",
+   "7.",
+   "8."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-25",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em certo dia útil da semana (de segunda a sexta-feira) Mário e Jorge fizeram duas declarações cada um.\nUm deles disse a verdade nas duas declarações e o outro mentiu nas duas:\n- Mário: anteontem foi sábado.\n- Jorge: depois de amanhã não será sábado.\n- Mário: amanhã será quarta-feira.\n- Jorge: ontem não foi quinta-feira.\nO dia da semana em que eles fizeram essas declarações foi",
+  "options": [
+   "segunda-feira.",
+   "terça-feira.",
+   "quarta-feira.",
+   "quinta-feira.",
+   "sexta-feira."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-28",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O processo de comunicação pode fluir em diferentes direções, sendo a sua dimensão definida de acordo com o seu contexto.\nEm uma situação na qual os relatórios de desempenho dos funcionários são enviados para análise dos altos executivos da organização, está ocorrendo uma comunicação",
+  "options": [
+   "horizontal.",
+   "descendente.",
+   "ascendente.",
+   "diagonal.",
+   "cíclica."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-29",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A conceito de administração indireta está relacionado à criação de entidades administrativas que desempenham atividades de forma descentralizada.\nEssas entidades devem estar vinculadas",
+  "options": [
+   "a um partido político.",
+   "a uma associação de classe.",
+   "ao Poder Executivo.",
+   "a uma organização internacional.",
+   "a um instituto privado."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-32",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Os contratos administrativos se diferenciam dos contratos de direito privado por propiciarem alguns tipos de prerrogativas para o poder público.\nEssas prerrogativas são chamadas de",
+  "options": [
+   "tratados desiguais.",
+   "acordos Impróprios.",
+   "fato do príncipe.",
+   "onerosidade exclusiva.",
+   "cláusulas exorbitantes."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-41",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um dos sites de busca mais utilizados é o Google.com, que permite ao usuário refinar sua busca por determinado tipo de arquivo, usando",
+  "options": [
+   "endingby.",
+   "extension.",
+   "file.",
+   "filetype.",
+   "including."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-42",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Depois de, a pedido de sua chefe, escrever o código de uma macro no MS Excel 2016, o usuário salvou o seu trabalho com o nome “final.xlsx” (sem as aspas). Embora tenha aparecido uma mensagem de alerta, que ele simplesmente ignorou sem ler, ele enviou o arquivo para a apreciação de sua chefe. Esta, ao receber o e-mail, percebeu que não havia nenhuma macro no arquivo. Isto ocorreu porque",
+  "options": [
+   "arquivos Excel com macros devem ser salvos com a extensão xlsm.",
+   "não é possível enviar arquivos com macros por e-mail.",
+   "o MS Excel não é compatível com macros.",
+   "o usuário enviou somente o arquivo com as planilhas e não enviou o arquivo com as macros “final.mcrs”.",
+   "pela descrição dos fatos, o usuário se esqueceu que as macros precisam ser salvas em separado das planilhas."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-44",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção que indica o local em que são salvos os arquivos baixados pelo usuário, usando o Google Chrome.",
+  "options": [
+   "É configurado quando o aplicativo é instalado.",
+   "É sempre na pasta corrente.",
+   "É sempre na pasta Downloads.",
+   "Pode ser configurado pelo usuário.",
+   "Somente pode ser configurado pelo administrador do sistema."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-47",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para utilizarmos um arquivo do MS Excel como fonte de dados para os destinatários de uma mala direta no MS Word, os dados do mesmo tipo para destinatários diferentes devem estar organizados em",
+  "options": [
+   "colunas.",
+   "linhas.",
+   "na mesma coluna, separados por ponto-e-vírgula.",
+   "na mesma linha, separados por ponto-e-vírgula.",
+   "uma informação em cada planilha do mesmo arquivo."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-48",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a opção que apresenta a linguagem de programação que é suportada nativamente em arquivos PDF.",
+  "options": [
+   "ASP.net",
+   "C",
+   "Java",
+   "Javascript",
+   "Python"
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-49",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Utilizando o FTP através de linha de comando (CLI), indique o comando que você deve utilizar para se conectar a um servidor de FTP depois de iniciar o cliente.",
+  "options": [
+   "connect, seguido pelo endereço do servidor.",
+   "login, seguido pelo endereço do servidor.",
+   "logon, seguido pelo endereço do servidor.",
+   "open, seguido pelo endereço do servidor.",
+   "server, seguido pelo endereço do servidor."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-50",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um arquivo do tipo CSV, para ser importado pelo MS Excel,",
+  "options": [
+   "não necessita de nenhum aplicativo para conversão de dados, uma vez que esse é o formato usado pela Microsoft para representar planilhas, apresentações e documentos Word.",
+   "tem de ser criado pelo MS Excel no modo de compatibilidade.",
+   "necessita de aplicativos licenciados por se tratar de um padrão fechado.",
+   "pode ser gerado pelo bloco de notas.",
+   "precisa que o MS Excel esteja configurado para usar pontos como separadores decimais em números reais."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-53",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Mesmo em uma planilha protegida através do comando “Proteger Planilha...”, o usuário sempre poderá",
+  "options": [
+   "executar macros.",
+   "formatar células.",
+   "inserir linhas ou colunas.",
+   "selecionar células.",
+   "usar tabelas ou gráficos dinâmicos."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-54",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com relação ao domínio “.br”, avalie as afirmações a seguir.\nI. É destinado a sites que estejam hospedados fisicamente no Brasil.\nII. É regido por uma entidade brasileira.\nIII. Somente brasileiros, incluindo os naturalizados, podem possuir um domínio “.br”.\nÉ correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-55",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com relação a Bluetooth, assinale a afirmativa correta.",
+  "options": [
+   "As frequências utilizadas por transmissões Bluetooth são diferentes das utilizadas por Wi-Fi.",
+   "Bluetooth é uma alternativa de baixo custo para redes TCP/IP.",
+   "Bluetooth classe 1 pode ir até 100 metros.",
+   "Dispositivos Bluetooth podem operar simultaneamente no modo master e slave em redes ad hoc Bluetooth.",
+   "Uma única rede Bluetooth pode suportar mais de 32 dispositivos conectados simultaneamente."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-57",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para padronizar a aparência dos documentos do MP de Alagoas, a técnica em informática criou um modelo de documento no Word 2007 ou superior para servir de base a todos os demais.\nEsse documento tem a extensão",
+  "options": [
+   "docm",
+   "docx",
+   "dom",
+   "dot",
+   "dotx"
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-58",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No MS Windows 7 em sua configuração padrão, quando o usuário arrasta um arquivo da pasta “Downloads” para a pasta “Área de Trabalho” (“Desktop”), utilizando o botão direito do mouse,",
+  "options": [
+   "é criado um atalho na “Área de Trabalho” e o arquivo original permanece na pasta “Downloads”.",
+   "é exibida uma mensagem de erro informando que a operação não pode ser realizada.",
+   "é exibido um menu de opções para que o usuário informe o que ele deseja.",
+   "o arquivo é copiado.",
+   "o arquivo é movido."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-61",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Windows 7 em Língua Portuguesa, para que um computador conectado a uma rede torne-se visível a outros computadores e dispositivos conectados à mesma rede, deve ser usada a seguinte configuração ou ferramenta:",
+  "options": [
+   "\"Assistente de configuração de rede\" no painel de controle.",
+   "\"Ativar descoberta de rede\" nas configurações de compartilhamento avançadas.",
+   "\"Grupo Doméstico\" nas configurações de rede e Internet.",
+   "\"Opções da Internet\" nas configurações do navegador.",
+   "\"Solucionar problemas\" nas configurações de rede."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-72",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Windows 10, em Língua Portuguesa, é possível abrir uma pasta no Windows Explorer com um único clique do mouse, ao invés do duplo clique usual.\nPara isso é preciso alterar as configurações padrão em",
+  "options": [
+   "Painel de Controle -> Aparência e Personalização -> Fontes.",
+   "Painel de Controle -> Aparência e Personalização -> Opções de Pasta.",
+   "Painel de Controle -> Facilidade de Acesso -> Central de Facilidade de Acesso.",
+   "Painel de Controle -> Sistema e Segurança -> Sistema.",
+   "Propriedades do Windows Explorer."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-73",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para desinstalar um programa no Windows 7, em Língua Portuguesa, a Microsoft recomenda que o usuário",
+  "options": [
+   "apague a pasta do programa no disco rígido.",
+   "apague o arquivo executável do programa e use o Editor de Registro para apagar as informações de configuração do software removido.",
+   "apague o arquivo executável do programa. O Windows se encarregará de apagar os demais arquivos e pastas do programa.",
+   "apenas apague o ícone do programa na Área de Trabalho. O Windows se encarregará do restante da desinstalação.",
+   "use a facilidade para desinstalação de programas existente no Painel de Controle."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-74",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário executou várias vezes o mesmo procedimento (aumentar o espaçamento do parágrafo corrente para o parágrafo seguinte para 12 pt) no MS Word 2010, em Língua Portuguesa. Para automatizar a tarefa, teve a ideia de usar uma ferramenta do Word.\nA ferramenta utilizada foi",
+  "options": [
+   "alternar janelas.",
+   "controlar alterações.",
+   "gravar macro.",
+   "inserir indicador.",
+   "inserir índice."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-75",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um funcionário da empresa Alfa, usando o Windows 7 e o MS Word, ambos em Língua Portuguesa, fez a seguinte consulta ao Suporte Técnico em Informática:\n“Usando o Windows Explorer, consigo procurar no disco rígido do computador arquivos Word (extensão.doc) pelo nome, mas não consigo procurar pelo conteúdo. Seria bom poder fazer essa busca, uma vez que criei muitos documentos recentemente e não me lembro dos nomes que dei a eles.”\nAssinale a opção que apresenta a resposta do Suporte Técnico.",
+  "options": [
+   "A busca de arquivos Word pelo conteúdo no Windows Explorer só é possível com a instalação de software de terceiros.",
+   "A busca de arquivos Word pelo conteúdo só pode ser feita pelo próprio MS Word.",
+   "Basta adicionar à busca o filtro de pesquisa tipo:*.doc",
+   "Basta alterar as configurações de pesquisa nas Opções de Pasta.",
+   "Para buscar por conteúdo no Windows Explorer, é preciso indexar as pastas contendo os documentos."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-76",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quando a alimentação do computador é desligada, esse tipo de memória perde seu conteúdo.\nEsta característica é suficiente para classificar esta memória como",
+  "options": [
+   "dinâmica.",
+   "estática.",
+   "não volátil.",
+   "regravável.",
+   "volátil."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-77",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em muitas transações financeiras realizadas pela Internet é necessário que o usuário, além de fornecer o seu e-mail e senha, digite um código gerado ou recebido em seu celular.\nEssa tecnologia é conhecida como",
+  "options": [
+   "biometria.",
+   "cartão inteligente.",
+   "certificado digital.",
+   "criptografia.",
+   "token de segurança."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-78",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale abaixo o instrumento tecnológico que permite a identificação segura do autor de uma mensagem ou documento em uma rede de computadores.",
+  "options": [
+   "Biometria.",
+   "Cartão inteligente.",
+   "Certificado digital.",
+   "PIN.",
+   "Token de segurança."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpaltecnicoti-2018-80",
+  "exam": "mpaltecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico do Ministério Público (TI)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para baixar arquivos para o sistema operacional Ubuntu, uma das fontes oficiais é mostrada a seguir.\nMemorial University of Newfoundland ftp 10 Mbps\nO acrônimo ftp refere-se",
+  "options": [
+   "ao método de autenticação usado para estabelecer a conexão.",
+   "ao status da conexão.",
+   "a um indicativo da segurança dos dados na conexão.",
+   "a um indicativo da velocidade de transferência de arquivos.",
+   "a um protocolo para a transferência de arquivo."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/MPAL2018_Tecnico_do_Ministerio_Publico_-_Tecnologia_da_Informacao_(NM02)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "tcerrdados-2025-87",
+  "exam": "tcerrdados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Análise de Dados",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quatro amigos estavam discutindo seus salários e constataram que a média salarial dos quatro, naquele mês, era de R$ 10.500,00. Em um momento da conversa, um dos amigos foi embora, deixando os outros três discutindo. Eles percebem que, considerando apenas os três que permaneceram, a nova média salarial passou a ser de R$ 5.000,00. Além disso, verificaram que essa nova média também corresponde à mediana dos salários dos três amigos que ficaram. Sabe-se ainda que o menor salário entre os quatro amigos é de R$1.000,00. Com base nessas informações, assinale a afirmativa correta.",
+  "options": [
+   "O maior salário entre os quatro amigos é de R$ 28.000,00.",
+   "A soma dos salários dos três amigos que mais ganham é de R$ 41.000,00.",
+   "A soma dos salários dos quatro amigos é de R$ 40.000,00.",
+   "A soma dos salários dos três amigos que permaneceram é R$ 18.000,00.",
+   "O maior salário entre os quatro amigos é de R$ 36.000,00"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tecnologia-com-especialidade-em-analise-de-dadoscns306-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_tcerr_10.03.2025.pdf"
+ },
+ {
+  "id": "tcerrdados-2025-88",
+  "exam": "tcerrdados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Análise de Dados",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com relação às afirmativas a seguir sobre inferência estatística, avalie as afirmativas a seguir e assinale (V) para a afirmativa e (F) para a falsa. ( ) O p-valor indica a probabilidade de que a hipótese nula seja verdadeira, com base nos dados observados. ( ) O teste de hipótese presume que a negação da hipótese nula é verdadeira, cria um modelo para isso e testa se o efeito observado é plausível dentro de um intervalo de confiança. ( ) Em um teste de hipótese, se a hipótese alternativa contém o símbolo maior que (“>”), então tem-se um teste unilateral à esquerda. As afirmativas são, respectivamente,",
+  "options": [
+   "F – V – F.",
+   "F – F – V.",
+   "V – V – V.",
+   "V – F – F.",
+   "F – F – F."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tecnologia-com-especialidade-em-analise-de-dadoscns306-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito_definitivo_tcerr_10.03.2025.pdf"
+ }
+]

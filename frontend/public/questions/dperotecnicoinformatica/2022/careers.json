@@ -1,0 +1,99 @@
+[
+ {
+  "id": "dperotecnicoinformatica-2022-44",
+  "exam": "dperotecnicoinformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Caso a administração pública vise a contratar objeto em que há impossibilidade, com precisão suficiente, de definir as especificações técnicas, pode-se utilizar licitação na modalidade",
+  "options": [
+   "leilão.",
+   "concurso.",
+   "concorrência.",
+   "diálogo competitivo.",
+   "pregão."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_013_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_013_01.PDF"
+ },
+ {
+  "id": "dperotecnicoinformatica-2022-45",
+  "exam": "dperotecnicoinformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em uma licitação regida pela Lei n. o 14.133/2021, consta no edital, na forma disposta em regulamento, exigência que percentual mínimo da mão de obra responsável pela execução do objeto da contratação seja constituído por"
+   },
+   {
+    "text": "I pessoas oriundas do sistema prisional."
+   },
+   {
+    "text": "II mulheres vítimas de violência doméstica."
+   }
+  ],
+  "statement": "Nesse cenário, o edital",
+  "options": [
+   "está correto, desde que a contratação seja de empresa brasileira e seja celebrado com a administração pública Federal.",
+   "está correto nas duas exigências.",
+   "deve ser revisto, somente a exigência I é prevista na lei.",
+   "deve ser revisto, somente a exigência II é prevista na lei.",
+   "deve ser revisto, as exigências I e II não estão previstas na lei."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_013_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_013_01.PDF"
+ },
+ {
+  "id": "dperotecnicoinformatica-2022-49",
+  "exam": "dperotecnicoinformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No termo de referência de uma contratação segundo a Lei n. o 14.133/2021, a equipe de planejamento inseriu, para o caso de descumprimento contratual, as infrações administrativas de"
+   },
+   {
+    "text": "I impedimento de licitar e contratar."
+   },
+   {
+    "text": "II advertência."
+   },
+   {
+    "text": "III declaração de inidoneidade para licitar."
+   },
+   {
+    "text": "IV multa."
+   }
+  ],
+  "statement": "Nesse caso, o termo de referência",
+  "options": [
+   "está correto, pois quaisquer uma das quatro infrações pode ser aplicada ao responsável pelas infrações.",
+   "está errado, pois IV elimina II ainda que sejam infrações que possam ser aplicadas, apenas uma delas deve ser inserida no termo de referência.",
+   "está correto, desde haja uma mudança na redação de III, tal que, no termo de referência, fique “declaração de inidoneidade para contratar”, pois não pode haver impedimento de participação em licitação.",
+   "está errado, pois a competência de I é da área de auditoria e controle interno do órgão, não sendo cabível inserir tal infração no termo de referência.",
+   "está errado, pois a competência de III é do judiciário ou do órgão de controle externo, não sendo cabível inserir tal infração no termo de referência."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_013_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_013_01.PDF"
+ }
+]

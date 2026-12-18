@@ -1,0 +1,407 @@
+[
+ {
+  "id": "anateldados-2024-51",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma distribuição condicional expressa na forma de função de densidade de probabilidade f(x|y) = ye⁻ˣʸ, em que e denota a constante de Euler, e x e y, valores reais positivos que representam, respectivamente, os pontos de suporte das variáveis aleatórias contínuas X e Y, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se Y seguir uma distribuição exponencial com média igual a 1, então, para x > 0, a função de densidade da variável aleatória X será f(x) = (x + 1)⁻².",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-52",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma distribuição condicional expressa na forma de função de densidade de probabilidade f(x|y) = ye⁻ˣʸ, em que e denota a constante de Euler, e x e y, valores reais positivos que representam, respectivamente, os pontos de suporte das variáveis aleatórias contínuas X e Y, julgue os itens a seguir."
+   }
+  ],
+  "statement": "P(X > 1 | Y = 2) = e⁻².",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-53",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma distribuição condicional expressa na forma de função de densidade de probabilidade f(x|y) = ye⁻ˣʸ, em que e denota a constante de Euler, e x e y, valores reais positivos que representam, respectivamente, os pontos de suporte das variáveis aleatórias contínuas X e Y, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A média da variável aleatória X, condicionada ao evento Y = 5, é igual a 5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-54",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma distribuição condicional expressa na forma de função de densidade de probabilidade f(x|y) = ye⁻ˣʸ, em que e denota a constante de Euler, e x e y, valores reais positivos que representam, respectivamente, os pontos de suporte das variáveis aleatórias contínuas X e Y, julgue os itens a seguir."
+   }
+  ],
+  "statement": "P(X = 1) = P(Y = 10).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-55",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando uma distribuição condicional expressa na forma de função de densidade de probabilidade f(x|y) = ye⁻ˣʸ, em que e denota a constante de Euler, e x e y, valores reais positivos que representam, respectivamente, os pontos de suporte das variáveis aleatórias contínuas X e Y, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As variáveis aleatórias X e Y são independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-56",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os valores 2, 3, 1, 0, 2 constituem uma amostra aleatória simples de tamanho 5 retirada de uma distribuição discreta W, na qual P(W = w) = p(1 − p)ʷ, com w ∈ {0, 1, 2, …}, sendo p um parâmetro que denota uma probabilidade."
+   },
+   {
+    "text": "Com base nas informações precedentes e no método de estimação por máxima verossimilhança, julgue os próximos itens."
+   }
+  ],
+  "statement": "O estimador de máxima verossimilhança para a variância de W é a variância amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-57",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os valores 2, 3, 1, 0, 2 constituem uma amostra aleatória simples de tamanho 5 retirada de uma distribuição discreta W, na qual P(W = w) = p(1 − p)ʷ, com w ∈ {0, 1, 2, …}, sendo p um parâmetro que denota uma probabilidade."
+   },
+   {
+    "text": "Com base nas informações precedentes e no método de estimação por máxima verossimilhança, julgue os próximos itens."
+   }
+  ],
+  "statement": "Não há estimador de máxima verossimilhança para a moda de W, já que o valor da moda não depende da probabilidade p.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-58",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os valores 2, 3, 1, 0, 2 constituem uma amostra aleatória simples de tamanho 5 retirada de uma distribuição discreta W, na qual P(W = w) = p(1 − p)ʷ, com w ∈ {0, 1, 2, …}, sendo p um parâmetro que denota uma probabilidade."
+   },
+   {
+    "text": "Com base nas informações precedentes e no método de estimação por máxima verossimilhança, julgue os próximos itens."
+   }
+  ],
+  "statement": "Se P̂(W = 2) denota a estimativa de máxima verossimilhança da probabilidade P(W = 2), então P̂(W = 2) = 0,4.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-59",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os valores 2, 3, 1, 0, 2 constituem uma amostra aleatória simples de tamanho 5 retirada de uma distribuição discreta W, na qual P(W = w) = p(1 − p)ʷ, com w ∈ {0, 1, 2, …}, sendo p um parâmetro que denota uma probabilidade."
+   },
+   {
+    "text": "Com base nas informações precedentes e no método de estimação por máxima verossimilhança, julgue os próximos itens."
+   }
+  ],
+  "statement": "A estimativa de máxima verossimilhança da probabilidade p é igual a 0,625.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-60",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os valores 2, 3, 1, 0, 2 constituem uma amostra aleatória simples de tamanho 5 retirada de uma distribuição discreta W, na qual P(W = w) = p(1 − p)ʷ, com w ∈ {0, 1, 2, …}, sendo p um parâmetro que denota uma probabilidade."
+   },
+   {
+    "text": "Com base nas informações precedentes e no método de estimação por máxima verossimilhança, julgue os próximos itens."
+   }
+  ],
+  "statement": "Pelo método da máxima verossimilhança, a estimativa da média de W é igual a 8/5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-61",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho n será retirada, com reposição, de certa população para a estimação de um parâmetro populacional λ. O estimador, representado por Tₙ, possui as propriedades E[Tₙ] = (n + 2)λ/n e Var[Tₙ] = λ²/n."
+   },
+   {
+    "text": "No que diz respeito ao estimador hipotético Tₙ do parâmetro λ, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se Tₙ seguir uma distribuição normal, então a razão (nTₙ − (n + 2)λ)/(√n λ) será normal padrão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-62",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho n será retirada, com reposição, de certa população para a estimação de um parâmetro populacional λ. O estimador, representado por Tₙ, possui as propriedades E[Tₙ] = (n + 2)λ/n e Var[Tₙ] = λ²/n."
+   },
+   {
+    "text": "No que diz respeito ao estimador hipotético Tₙ do parâmetro λ, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Tₙ é estimador de λ assintoticamente não viciado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-63",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho n será retirada, com reposição, de certa população para a estimação de um parâmetro populacional λ. O estimador, representado por Tₙ, possui as propriedades E[Tₙ] = (n + 2)λ/n e Var[Tₙ] = λ²/n."
+   },
+   {
+    "text": "No que diz respeito ao estimador hipotético Tₙ do parâmetro λ, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O erro-padrão de Tₙ é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-64",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho n será retirada, com reposição, de certa população para a estimação de um parâmetro populacional λ. O estimador, representado por Tₙ, possui as propriedades E[Tₙ] = (n + 2)λ/n e Var[Tₙ] = λ²/n."
+   },
+   {
+    "text": "No que diz respeito ao estimador hipotético Tₙ do parâmetro λ, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Tₙ é estimador consistente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ },
+ {
+  "id": "anateldados-2024-65",
+  "exam": "anateldados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Ciência de Dados)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma amostra aleatória simples de tamanho n será retirada, com reposição, de certa população para a estimação de um parâmetro populacional λ. O estimador, representado por Tₙ, possui as propriedades E[Tₙ] = (n + 2)λ/n e Var[Tₙ] = λ²/n."
+   },
+   {
+    "text": "No que diz respeito ao estimador hipotético Tₙ do parâmetro λ, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se n = 10, então o erro quadrático médio de Tₙ será igual a λ²/10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF"
+ }
+]

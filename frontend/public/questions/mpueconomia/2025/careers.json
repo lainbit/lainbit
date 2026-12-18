@@ -1,0 +1,94 @@
+[
+ {
+  "id": "mpueconomia-2025-73",
+  "exam": "mpueconomia",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Perito em Economia)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os candidatos a uma vaga de emprego passam por três etapas em um processo seletivo: análise curricular, prova e entrevista, nessa ordem. Cada uma dessas etapas é eliminatória, ou seja, o candidato só passa para a etapa seguinte caso tenha sido aprovado na etapa anterior. Suponha que as probabilidades de que o candidato seja aprovado em cada uma dessas etapas sejam 2/5 (análise curricular), 9/10 (prova) e 5/6 (entrevista). Sabendo-se que um determinado candidato NÃO foi selecionado para a vaga, a probabilidade de que ele tenha obtido aprovação na primeira etapa desse processo seletivo é:",
+  "options": [
+   "1/4;",
+   "1/5;",
+   "1/6;",
+   "1/7;",
+   "1/8."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a17-analista-do-mpu-perito-em-economiaa17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "mpueconomia-2025-75",
+  "exam": "mpueconomia",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Perito em Economia)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam X e Y variáveis aleatórias que apresentam distribuição conjunta uniforme (ou seja, um valor de densidade constante) sobre a região: {(x,y) | 0<x<1, y>0, x+y<1}. A variância de X é:",
+  "options": [
+   "1/18;",
+   "1/9;",
+   "1/6;",
+   "1/4;",
+   "1/3."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a17-analista-do-mpu-perito-em-economiaa17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "mpueconomia-2025-76",
+  "exam": "mpueconomia",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Perito em Economia)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para esta questão, poderá ser necessário utilizar alguma(s) das seguintes probabilidades aproximadas da Normal padrão: (Z ~ N(0,1)): P(|Z|>0,5) = 0,62, P(|Z|>1) = 0,32, P(|Z|>1,2) = 0,24, P(|Z|>1,5) = 0,14, P(|Z|>2) = 0,04, P(|Z|>2,5) = 0,01. Dentre outras atribuições, o Ministério Público (MP) atua na proteção do meio ambiente, fiscalizando projetos que possam vir a comprometer a preservação dos recursos naturais e a sustentabilidade. Um órgão ambiental conjectura que pelo menos metade dos projetos relacionados ao meio ambiente que são analisados pelo MP apresentam algum tipo de irregularidade. Um analista decide, então, investigar essa conjectura/hipótese a partir de uma amostra aleatória de 64 projetos analisados pelo MP, adotando a seguinte regra de decisão: rejeitar a hipótese postulada caso 28 ou menos desses projetos sejam irregulares. Considerando essa regra de decisão, o nível de significância associado ao teste é, aproximadamente (atenção: desconsidere a correção de continuidade e tome 28 como referência para calcular o limite da região crítica do teste):",
+  "options": [
+   "0,02;",
+   "0,04;",
+   "0,07;",
+   "0,12;",
+   "0,16."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a17-analista-do-mpu-perito-em-economiaa17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "mpueconomia-2025-80",
+  "exam": "mpueconomia",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Perito em Economia)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um modelo de regressão linear simples é estimado e verifica-se que uma (e apenas uma) das hipóteses básicas do modelo foi violada: a homoscedasticidade. Isso significa que a variância do termo de erro não pode ser considerada constante. Nessa condição, NÃO existe mais garantia de que os estimadores de mínimos quadrados para os coeficientes do modelo sejam:",
+  "options": [
+   "não viesados, pois os valores esperados desses estimadores poderão não corresponder aos valores reais dos coeficientes;",
+   "consistentes, pois esses estimadores não necessariamente convergem em probabilidade para os respectivos parâmetros;",
+   "os melhores possíveis dentre os estimadores lineares e não viesados, pois uma das hipóteses de Gauss-Markov é violada;",
+   "endógenos, pois a covariância entre as variáveis explicativas e o erro só é zero se a variância do erro do modelo é constante;",
+   "definidos, pois pode não ser possível calcular a fórmula de mínimos quadrados, já que o denominador pode valer zero."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/a17-analista-do-mpu-perito-em-economiaa17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpu-gabarito-definitivo.pdf"
+ }
+]

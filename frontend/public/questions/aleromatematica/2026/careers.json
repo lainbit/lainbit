@@ -1,0 +1,600 @@
+[
+ {
+  "id": "aleromatematica-2026-41",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma equipe é composta por 30 profissionais, sendo 14 deles engenheiros e os demais, arquitetos. A equipe está distribuída por três projetos distintos: P1, P2 e P3. Para garantir a qualidade, o chefe da equipe estabeleceu as seguintes regras de alocação de pessoal:\n• o número de arquitetos no projeto P1 é o mesmo que o número de engenheiros no projeto P3;\n• o número de arquitetos no projeto P3 é o dobro do número de arquitetos no projeto P2;\n• o projeto P1 tem 10 profissionais, dos quais a proporção de engenheiros para arquitetos é de 3 para 2. É correto afirmar que o total de profissionais dessa equipe alocados no projeto P2 é",
+  "options": [
+   "8.",
+   "9.",
+   "10.",
+   "11.",
+   "12."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-42",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um grupo de 80 pessoas foi submetido a uma pesquisa que constatou que exatamente 60% do grupo possuía plano de saúde, dos quais apenas um quarto possuía plano odontológico. A pesquisa também constatou que, ao todo, 45% das pessoas desse grupo possuíam plano odontológico. Escolhendo-se aleatoriamente uma pessoa desse grupo que não tem plano odontológico, a probabilidade de que ela não possua plano de saúde é",
+  "options": [
+   "1/10.",
+   "3/10.",
+   "2/11.",
+   "4/11.",
+   "9/20."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-43",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma sequência numérica é definida pela relação de recorrência tn = 2 · tn-1 – 3, para n ≥ 2 Se t5 (quinto termo da sequência) vale 35, então o valor de t2 é",
+  "options": [
+   "5.",
+   "7.",
+   "9.",
+   "10.",
+   "11."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-44",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma arquiteta de interiores tem uma área de serviço quadrada com 36 m². Para otimizar o espaço, ela decide dividir essa área em duas seções adjacentes com o mesmo comprimento: uma lavanderia com 4 metros de largura e um depósito retangular que ocupa o restante da largura. O orçamento só permite colocar rodapés na parede de fundo e nas duas laterais do depósito. A parede que divide o depósito da lavanderia não recebe rodapé. O depósito exigirá então a seguinte quantidade de metros lineares de rodapé:",
+  "options": [
+   "20 m.",
+   "16 m.",
+   "14 m.",
+   "12 m.",
+   "10 m."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-45",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa de software realiza uma pesquisa de satisfação dos clientes, que sempre atribuem ao serviço notas de 0 a 100. Para fins de relatório, o gerente deseja saber qual é o percentual de clientes que concedeu notas entre 80 e 90 pontos. Assumindo que os resultados seguiram uma distribuição normal com média das notas (μ) igual a 85 e desvio-padrão (σ) igual a 5 e considerando que a área sob a curva normal padrão para Z ≥ 1 é 0,16, a porcentagem aproximada de clientes nessa faixa de satisfação é de",
+  "options": [
+   "16%.",
+   "32%.",
+   "34%.",
+   "68%.",
+   "84%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-49",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um produto foi comprado por meio de dois pagamentos iguais de R$ 530,00, sendo o primeiro deles efetuado no ato da compra e o segundo, um mês depois. Trazidos à valor presente, esses pagamentos, somados, correspondem ao valor do produto a vista P. Se a taxa de juros cobrada na negociação foi de 6% ao mês, o valor de P era",
+  "options": [
+   "R$ 960,00.",
+   "R$ 1.000,00.",
+   "R$ 1.020,00.",
+   "R$ 1.030,00.",
+   "R$ 1.040,00."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-52",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma startup de tecnologia decidiu modelar o \"Índice de Engajamento\" de seus usuários em função da quantidade de notificações semanais enviadas pelo aplicativo. Os analistas de dados concluíram que esse comportamento segue rigorosamente uma função quadrática (uma parábola com a concavidade voltada para baixo). A lógica por trás do modelo é intuitiva:\n• Se a empresa envia poucas notificações, o usuário esquece do aplicativo (engajamento baixo).\n• Se a empresa envia notificações demais, o usuário se irrita e ignora (engajamento baixo).\n• Existe um ponto ideal de máximo engajamento entre esses extremos. Durante os testes, observou-se que o Índice de Engajamento foi o mesmo quando foram enviadas 12 notificações e quando foram enviadas 28 notificações. Baseado na propriedade de simetria da parábola, conclui-se corretamente que, se a empresa enviar 15 notificações, ela obterá o mesmo Índice de Engajamento que obteria se enviasse:",
+  "options": [
+   "20 notificações.",
+   "22 notificações.",
+   "23 notificações.",
+   "25 notificações.",
+   "31 notificações."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-53",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa de engenharia precisa calibrar os custos com gasto de energia das Máquinas A e B, que variam linearmente conforme o tempo de uso. Porém, o sistema de monitoramento registra apenas o custo total acumulado dos ciclos combinados, sem discriminar o consumo individual de cada máquina. O gerente de operações possui os dados de dois ciclos de teste já realizados:\n• Ciclo de Teste 1: as máquinas operaram de forma desigual, sendo 70 horas na Máquina Tipo A e 30 horas na Máquina Tipo B. O custo total de energia registrado foi de R$ 4.600,00.\n• Ciclo de Teste 2: a configuração foi invertida, operando 30 horas na Máquina Tipo A e 70 horas na Máquina Tipo B. O custo total de energia registrado foi de R$ 3.400,00. Para o próximo mês, a meta da diretoria é um \"Ciclo Equilibrado\", onde ambas as máquinas operarão exatamente a mesma quantidade de tempo: 50 horas cada uma (totalizando as mesmas 100 horas de operação global dos testes anteriores). Com base na lógica de linearidade do custo de energia das máquinas e mantido o valor da energia, o custo exato desse Ciclo Equilibrado será de",
+  "options": [
+   "R$ 3.800,00.",
+   "R$ 4.000,00.",
+   "R$ 4.200,00.",
+   "R$ 4.250,00.",
+   "R$ 8.000,00."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-54",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um forno industrial moderno possui um sistema inteligente de controle de temperatura. Seja T(t) a função que descreve a temperatura interna do forno em graus Celsius em função do tempo t, em minutos. O forno está à temperatura ambiente quando é ligado (instante t = 0). A partir desse momento, o sistema injeta potência máxima para que o forno aqueça rapidamente. Conforme a temperatura se aproxima do valor alvo (200 °C), o sistema reduz gradativamente a potência para evitar superaquecimento. Finalmente, a temperatura estabiliza exatamente em 200 °C e permanece constante. A derivada T ′(t) dessa função é a taxa de variação instantânea da temperatura com relação ao tempo (também conhecida como \"velocidade de aquecimento\"). Ao longo de todo o processo de aquecimento descrito, é correto afirmar que T ′(t)",
+  "options": [
+   "é constante e positiva durante todo o processo, pois a temperatura do forno está sempre aumentando até atingir o alvo.",
+   "começa com um valor positivo alto e diminui progressivamente, aproximando-se de zero conforme a temperatura estabiliza em 200 °C.",
+   "é inicialmente zero, aumenta conforme o forno esquenta e atinge seu valor máximo exatamente no momento em que a temperatura chega a 200 °C.",
+   "torna-se negativa assim que o sistema começa a reduzir a potência, indicando que o aquecimento está perdendo força.",
+   "é igual a 200 no momento da estabilização, representando o valor final da função temperatura."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-57",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere dois números inteiros positivos a e b tais que: a = 65.432 × 65.432 b = 65433 × 65.431 A diferença a − b vale",
+  "options": [
+   "0.",
+   "1.",
+   "2.",
+   "65.432.",
+   "65.433."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-58",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um sistema de segurança bancária utiliza um algoritmo de criptografia denotado pela função f(x) tal que f: ℤ ⟶ ℤ. Essa função pega uma senha numérica original n e a transforma na informação codificada representada por f(n). O sistema de segurança também possui a função g(x) tal que g: ℤ ⟶ ℤ, definida matematicamente como a função inversa de f(x). Ou seja, a função g tem a capacidade única de desfazer exatamente o que a função f faz. Assim, a sequência de operações denotada por f (g (g(f(n)))) tem como resultado",
+  "options": [
+   "0.",
+   "1.",
+   "n − 1.",
+   "n.",
+   "n + 1."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-59",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma pequena startup de tecnologia possui 5 colaboradores em sua folha de pagamento atual. Os salários mensais brutos são os seguintes: R$ 3.000,00 R$ 3.000,00 R$ 4.000,00 R$ 5.000,00 R$ 35.000,00 Ao elaborar um relatório para investidores sobre o perfil de custos da equipe, um analista calculou a Média, a Mediana e a Moda desses salários. Considerando os valores obtidos e as propriedades estatísticas dessas medidas, é correto afirmar que",
+  "options": [
+   "a Média Aritmética é a medida que melhor representa o salário típico de um funcionário desta empresa, pois seu valor é de R$ 8.000,00.",
+   "a distribuição dos salários é simétrica, uma vez que a diferença entre a Média e a Mediana é nula.",
+   "se o salário mais alto (R$ 35.000,00) fosse erroneamente digitado como R$ 350.000,00, o valor da Mediana seria alterado drasticamente, enquanto a Média permaneceria estável.",
+   "a Moda é de R$ 4.000,00, sendo esta a medida mais indicada para representar a tendência central, pois corresponde ao valor central da lista ordenada.",
+   "a Mediana é inferior à Média, pois a Mediana é uma medida robusta (resistente) a valores extremos (outliers), enquanto a Média é \"puxada\" para cima pelo salário de R$ 35.000,00."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-61",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa de cosméticos lançou um perfume em um frasco de vidro com o formato de uma pirâmide de base quadrada invertida (com o vértice apontado para baixo e a base quadrada aberta para cima). Para uma campanha de marketing, o gerente pede que sejam preparadas amostras onde o líquido atinja exatamente a metade da altura total desse frasco. Considerando que V represente a capacidade total do frasco, a fração de V ocupada pelo perfume nessas amostras é",
+  "options": [
+   "1/2.",
+   "1/4.",
+   "1/8.",
+   "1/12.",
+   "1/15."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-62",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um engenheiro está projetando dois tobogãs para um parque aquático. Ambas partem da mesma plataforma no topo de uma torre, ou seja, ambas têm exatamente a mesma altura vertical em relação ao chão. A rampa do tobogã A faz um ângulo de 60° com o piso horizontal. Já a rampa do tobogã B faz um ângulo de 30° com o mesmo piso horizontal. Com relação aos comprimentos das rampas desses tobogãs, é correto afirmar que",
+  "options": [
+   "são iguais.",
+   "em A, esse comprimento é menor do que em B e é igual à metade.",
+   "em A, esse comprimento é menor do que em B, mas não é igual à metade.",
+   "em A, esse comprimento é maior do que em B e é igual à metade.",
+   "em A, esse comprimento é maior do que em B, mas não é igual à metade."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-65",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Alice e Zélia têm, juntas, R$ 430,00. Se Alice desse R$ 15,00 para Zélia, elas passariam a ter a mesma quantidade. É correto afirmar que Zélia possui uma quantidade",
+  "options": [
+   "menor que R$ 175,00.",
+   "maior que R$ 175,00 e menor que R$ 195,00.",
+   "maior que R$ 195,00 e menor que R$ 205,00.",
+   "maior que R$ 205,00 e menor que R$ 225,00.",
+   "maior que R$ 225,00."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-66",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um sistema de som de alta fidelidade, o volume funciona em escala logarítmica de base 10. Portanto, quando o volume é aumentado de exatamente uma unidade no mostrador, a potência real de som emitida pelas caixas de som é multiplicada por 10. Durante uma festa, o volume estava regulado no nível 3. Como a música favorita do anfitrião começou a tocar, ele girou o botão e aumentou o volume até o nível 5, fazendo com que a potência do som fosse multiplicada por",
+  "options": [
+   "2.",
+   "10.",
+   "20.",
+   "100.",
+   "1.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-67",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa oferece aos seus colaboradores uma máquina automática que disponibiliza exatamente 4 tipos de bebidas quentes: Café Expresso, Capuccino, Chocolate Quente e Chá. Se, em dada ocasião, cada colaborador retirar uma única bebida, passa-se a ter certeza de que, ao menos, 5 pessoas escolheram exatamente o mesmo tipo de bebida imediatamente após a retirada de número",
+  "options": [
+   "5.",
+   "13.",
+   "16.",
+   "17.",
+   "20."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-71",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um laboratório de análises clínicas, um biólogo observa o comportamento de uma bactéria específica que possui uma alta capacidade reprodutiva. O estudo, iniciado às 12:50, determinou que, em condições ideais, a população dessa colônia dobra de tamanho a cada 30 minutos. Se, exatamente às 15:20, havia 800 bactérias na colônia, é correto afirmar que a quantidade de bactérias no início do estudo era um número entre",
+  "options": [
+   "20 e 30.",
+   "30 e 40.",
+   "40 e 50.",
+   "50 e 60.",
+   "60 e 70."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-72",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um joalheiro deseja lapidar uma pedra preciosa no formato de um poliedro convexo. O projeto define que a pedra deverá ter exatamente 14 faces, sendo 8 delas triangulares e 6 pentagonais. Para montar a estrutura de metal que prenderá essa pedra, o joalheiro precisa saber o número exato de vértices que o poliedro terá. Essa quantidade é igual a",
+  "options": [
+   "8.",
+   "14.",
+   "15.",
+   "40.",
+   "42."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-74",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um engenheiro civil está projetando a estrutura metálica de um telhado para um novo galpão industrial. A estrutura principal tem o formato de um triângulo retângulo, onde o ângulo reto (90 graus) encontra-se no vértice superior, a cumeeira. Para reforçar a estrutura, o projeto prevê a instalação de uma coluna de sustentação perpendicular, que conecta o vértice superior diretamente à base do triângulo, funcionando como a altura relativa à hipotenusa. Ao consultar a planta baixa, o engenheiro nota que essa coluna de sustentação divide a base do triângulo em dois segmentos de medidas distintas: um menor, medindo 9 metros e outro maior, medindo 16 metros. Para encomendar a coluna no tamanho correto, o engenheiro deve calcular sua medida exata. De acordo com as relações métricas do triângulo retângulo, a altura dessa coluna é",
+  "options": [
+   "10,0 metros.",
+   "12,0 metros.",
+   "12,5 metros.",
+   "15,0 metros.",
+   "25,0 metros."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-75",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um técnico judiciário precisa organizar uma fileira de pastas de processos em uma estante. As pastas diferenciam-se entre si apenas por suas cores, que indicam o nível de prioridade. O técnico tem em mãos um total de 7 pastas para enfileirar:\n• 3 pastas vermelhas\n• 2 pastas amarelas\n• 2 pastas verdes O chefe do setor impôs uma única regra de organização visual: as duas pastas verdes jamais podem ficar adjacentes, ou seja, não podem ficar encostadas uma na outra. Considerando que pastas da mesma cor são indistinguíveis entre si, o número total de maneiras distintas que essa fileira pode ser organizada respeitando a regra imposta é:",
+  "options": [
+   "60.",
+   "90.",
+   "150.",
+   "210.",
+   "420."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-76",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um administrador regional precisa delimitar um espaço retangular para criar uma horta comunitária em um terreno plano. Para economizar recursos, ele decidiu que aproveitará um longo muro de alvenaria já existente para servir como um dos lados do retângulo. Dessa forma, ele precisará comprar tela de arame apenas para cercar os outros três lados da horta (as duas laterais e a frente). A verba disponível permite a compra de exatamente 40 metros de tela. O administrador deseja saber quais devem ser as medidas dos lados para que a horta tenha a maior área de plantio possível. Utilizando o princípio da otimização, a área máxima que ele conseguirá cercar mede",
+  "options": [
+   "150 m².",
+   "200 m².",
+   "250 m².",
+   "300 m².",
+   "400 m²."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-77",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Odilon pediu emprestado a quantia de R$ 2.000,00 a seu amigo Vanderlei para consertar seu carro. Eles combinaram que Odilon devolveria o dinheiro após 3 meses, acrescido de juros compostos de 5% ao mês. Dois meses após o combinado, Odilon antecipou o pagamento de parte da dívida, entregando R$ 705,00 a Vanderlei. Ao final do prazo inicialmente estipulado, para quitar o que resta de sua dívida, o valor que Odilon deverá pagar ao amigo será de",
+  "options": [
+   "R$ 1.575,00.",
+   "R$ 1.580,00.",
+   "R$ 1.585,00.",
+   "R$ 1.600,00.",
+   "R$ 1.615,00."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-78",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um serviço de reparação doméstica cobra uma taxa fixa de visita de R$ 69,90 mais R$ 39,90 por cada meia hora de trabalho realizado. Se o valor total da nota fiscal de um serviço foi de R$ 349,20, o técnico trabalhou a seguinte quantidade de horas:",
+  "options": [
+   "3,0.",
+   "3,5.",
+   "4,0.",
+   "5,5.",
+   "7,0."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-79",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "André, Bruno e Carlos atuam em três profissões diferentes: um é engenheiro, o outro é médico e o terceiro, advogado (não necessariamente nessa ordem). Além disso, um deles mora em Curitiba, outro em Recife e o terceiro em Salvador. Sabe-se que:\n• Carlos é o advogado;\n• o engenheiro mora em Salvador;\n• Bruno mora em Recife;\n• André não é médico. Com base nessas informações, é correto afirmar que o médico é",
+  "options": [
+   "André e mora em Curitiba.",
+   "André e mora em Recife.",
+   "Bruno e mora em Salvador.",
+   "Bruno e mora em Recife.",
+   "Carlos e mora em Salvador."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleromatematica-2026-80",
+  "exam": "aleromatematica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma loja de departamentos decidiu fazer uma promoção para limpar o estoque de televisores antigos. A estratégia de vendas foi dividida em duas etapas. Primeiro, o gerente aplicou um desconto de 20% sobre o preço original de todos os televisores. Passada uma semana, para as unidades que ainda não haviam sido vendidas, o gerente autorizou um novo desconto de 10% sobre o preço já reduzido anteriormente. Ao final dessas duas reduções, cada televisor remanescente estará sendo vendido, com relação ao preço original, com desconto acumulado",
+  "options": [
+   "24%.",
+   "25%.",
+   "26%.",
+   "28%.",
+   "30%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ }
+]

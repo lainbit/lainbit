@@ -1,0 +1,852 @@
+[
+ {
+  "id": "trt10estatistico-2025-51",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a tipos de variáveis e seus níveis de mensuração, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para dados de uma variável expressa em escala de razão, podem ser aplicadas somente algumas estatísticas descritivas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-52",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a tipos de variáveis e seus níveis de mensuração, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A variável dicotômica é um tipo de variável qualitativa à qual podem ser atribuídos valores numéricos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-53",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a tipos de variáveis e seus níveis de mensuração, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Suponha que, em uma pesquisa realizada para verificar a aceitação de um produto, o respondente deva marcar a faixa salarial de usuários à qual ele pertence. Nessa situação, esse tipo de variável deve ser classificado como métrica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-54",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a tipos de variáveis e seus níveis de mensuração, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Uma variável qualitativa expressa por três categorias pode ser representada por uma variável dummy.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-55",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a tipos de variáveis e seus níveis de mensuração, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para o cálculo da média, a variável deve ser necessariamente do tipo métrica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-56",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A seleção amostral de elementos sem reposição, quer a ordem importe (arranjo), quer a ordem não importe (combinação), é exemplo de aplicação do princípio multiplicativo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-57",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A situação apresentada constitui um exemplo de arranjo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-58",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O número de diferentes combinações de 3 itens que podem ser retirados do lote é igual a 4.060.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-59",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A probabilidade de serem retirados exatamente 2 itens defeituosos do lote é superior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-60",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A probabilidade de exatamente 2 itens retirados do lote não serem defeituosos é inferior a 0,4.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-61",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um lote de 30 itens de um produto, 5 apresentam defeitos. Desse lote, 3 itens serão retirados ao acaso, sendo irrelevante a ordem deles. A partir dessa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A probabilidade de todos os três itens retirados do lote não serem defeituosos é superior a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-62",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fábrica de teclados, cada teclado produzido tem 2% de chance de estar com defeito. Será realizado um teste de qualidade no qual cada um dos teclados produzidos será analisado até que se encontre um teclado com defeito. A variável aleatória X representa o número de teclados testados até se encontrar o primeiro com defeito, ou seja, se o primeiro teclado analisado for defeituoso, então X = 1. Tendo como referência essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "O desvio padrão de X é superior a 50.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-63",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fábrica de teclados, cada teclado produzido tem 2% de chance de estar com defeito. Será realizado um teste de qualidade no qual cada um dos teclados produzidos será analisado até que se encontre um teclado com defeito. A variável aleatória X representa o número de teclados testados até se encontrar o primeiro com defeito, ou seja, se o primeiro teclado analisado for defeituoso, então X = 1. Tendo como referência essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "X tem distribuição hipergeométrica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-64",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fábrica de teclados, cada teclado produzido tem 2% de chance de estar com defeito. Será realizado um teste de qualidade no qual cada um dos teclados produzidos será analisado até que se encontre um teclado com defeito. A variável aleatória X representa o número de teclados testados até se encontrar o primeiro com defeito, ou seja, se o primeiro teclado analisado for defeituoso, então X = 1. Tendo como referência essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "O valor esperado de X é igual a 50.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-65",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em uma fábrica de teclados, cada teclado produzido tem 2% de chance de estar com defeito. Será realizado um teste de qualidade no qual cada um dos teclados produzidos será analisado até que se encontre um teclado com defeito. A variável aleatória X representa o número de teclados testados até se encontrar o primeiro com defeito, ou seja, se o primeiro teclado analisado for defeituoso, então X = 1. Tendo como referência essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "A probabilidade de o terceiro teclado testado ser o primeiro com defeito é inferior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-66",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Um dos objetivos da estratificação da amostra é a homogeneização da variância dentro de cada estrato em relação à principal variável de interesse.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-67",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Suponha que, de um total de 35 departamentos de uma empresa, sejam sorteados, aleatoriamente, 10 departamentos e que, em cada um deles, seja entrevistada uma pequena amostra da sua população. Nessa situação, é utilizada amostragem por conglomerados em dois estágios.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-68",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A partir dos dados correspondentes a uma população de 30 indivíduos, é possível extrair 900 amostras aleatórias simples com reposição composta por 2 pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-69",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Uma estatística é uma característica da amostra; um parâmetro é uma medida utilizada para descrever uma característica da população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-70",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Para uma amostra IID de variáveis com variância finita, à medida que o tamanho da amostra aumenta, a distribuição amostral da média aproxima-se cada vez mais de uma distribuição normal para dados de algumas distribuições específicas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-71",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Na amostragem sistemática, supõe-se haver uma listagem das unidades populacionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-72",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes a inferência estatística."
+   }
+  ],
+  "statement": "A região crítica de um teste bilateral é representada por duas caudas de tamanhos iguais, respectivamente nas extremidades esquerda e direita da curva de distribuição, correspondendo cada uma delas ao nível de significância α.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-73",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes a inferência estatística."
+   }
+  ],
+  "statement": "O teste de Shapiro-Francia pode ser aplicado para amostras de tamanho 5 ≤ n ≤ 5.000, sendo similar ao teste de Shapiro-Wilk para pequenas amostras.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-74",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes a inferência estatística."
+   }
+  ],
+  "statement": "Kolmogorov-Smirnov e Shapiro-Wilk são exemplos de testes para normalidade univariada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-75",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes a inferência estatística."
+   }
+  ],
+  "statement": "São exemplos de testes para a homogeneidade de variâncias o teste C de Cochran e o teste F máx. de Hartley.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-110",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "Em uma série temporal que tem tendência de crescimento exponencial e na qual os valores iniciais são próximos de zero, a métrica mais adequada para avaliar o ajuste do modelo é a MAPE (mean absolute percentage error).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-111",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "Uma função de autocorrelação que apresenta um decaimento exponencial indica a existência de um componente autoregressivo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-112",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "O modelo ARIMA com parâmetro d = 1 apresenta um componente de tendência linear.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-113",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "Um periodograma é um gráfico utilizado para identificar tendências em uma série temporal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-114",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "SARIMA é um modelo para aplicação em dados com tendência e sazonalidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-115",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito de séries temporais."
+   }
+  ],
+  "statement": "A suavização exponencial simples é equivalente a um modelo AR(p).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-117",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos testes não paramétricos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No teste qui-quadrado para independência, o número de graus de liberdade da estatística de teste é (a – 1)(b – 1), em que a é o número de categorias da 1.ª variável e b é o número de categorias da 2.ª variável.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-119",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos testes não paramétricos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O teste de McNemar é usado para testar a concordância entre dois fatores dicotômicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ },
+ {
+  "id": "trt10estatistico-2025-120",
+  "exam": "trt10estatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos testes não paramétricos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A estatística do teste de Cox-Stuart segue uma distribuição t de Student.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/050_TRT10_007_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT10_24/arquivos/Gab_Definitivo_050_TRT10_007_01.pdf"
+ }
+]

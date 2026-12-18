@@ -1,0 +1,163 @@
+[
+ {
+  "id": "tjbaestatistico-2015-41",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na teoria das probabilidades, os conceitos de eventos independentes e eventos mutuamente exclusivos, apesar de distintos, guardam entre si uma estreita relação. Quando dois eventos são independentes:",
+  "options": [
+   "são também mutuamente exclusivos;",
+   "não podem ser mutuamente exclusivos;",
+   "podem não ser mutuamente exclusivos, mas sua interseção deve ter probabilidade nula de ocorrência;",
+   "serão também mutuamente exclusivos se as probabilidades condicionais, de cada um dado o outro, forem idênticas;",
+   "os complementares devem ser mutuamente exclusivos."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-42",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A probabilidade da união de dois eventos, A e B, é conhecida, sendo igual a 80%, enquanto a probabilidade da união de seus complementares é igual a 70%. Assim, se a probabilidade de A é igual a 40%, então:",
+  "options": [
+   "P(B) = 0,70;",
+   "P(B) = 0,25.",
+   "P(B) = 0,30;",
+   "P(B) = 0,50;",
+   "P(B) = 0,60."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-46",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A escolha dos integrantes de um júri é feita individualmente, mediante a aprovação dos nomes pela defesa e a acusação. A probabilidade de que um indivíduo seja rejeitado pela acusação é de 50%, sendo um pouco menor no caso da defesa, igual a 40%. Com isso, o número médio de pessoas que deverão ter os nomes submetidos à análise das partes para que um júri de 12 pessoas seja montado é de:",
+  "options": [
+   "28",
+   "30",
+   "36",
+   "40",
+   "48"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-56",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A Lei dos Grandes Números está entre os resultados mais relevantes da teoria das probabilidades. Ela se apresenta em duas versões: Fraca e Forte. Sobre essas versões da lei:",
+  "options": [
+   "a versão Fraca se aplica a sequências de variáveis aleatórias que podem convergir para uma determinada distribuição;",
+   "a versão Forte é importante, pois é através dela que fica demonstrada a consistência entre os conceitos de probabilidade clássica e de probabilidade frequencial;",
+   "a versão Fraca é empregada, em especial, na verificação da propriedade da consistência no caso de estimadores para grandes amostras;",
+   "a versão Forte tem sua principal aplicação na validade do Teorema do Limite Central, que nada mais é do que um caso particular de convergência em distribuição;",
+   "a versão Fraca garante um tipo de convergência que ocorre em todos os pontos, podendo não se verificar apenas para os conjuntos que tem probabilidade nula de ocorrência."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-64",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando os erros que podem ser cometidos na tomada de decisão de um teste de hipóteses e os conceitos de p-valor e de potência de um teste, é correto afirmar que:",
+  "options": [
+   "os erros do Tipo I e do Tipo II têm como característica marcante probabilidades de ocorrência complementares;",
+   "a potência de um teste é medida pela probabilidade complementar à do erro do Tipo II;",
+   "em teste do bilaterais a probabilidade de que o erro do Tipo I seja cometido é coincidente com o p-valor;",
+   "a probabilidade de ocorrência do erro do Tipo I não varia com mudanças no tamanho da amostra, mas a do erro do Tipo II pode sim ser alterada;",
+   "se a estatística do teste for normal, a função potência do teste irá experimentar trechos crescentes e decrescentes."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-65",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A verificação dos pressupostos do modelo de regressão linear múltipla é fundamental para a garantia das propriedades dos estimadores dos parâmetros, na dependência do método de estimação a ser empregado. Nesse contexto:",
+  "options": [
+   "a perda da homocedasticidade incide diretamente sobre a consistência dos estimadores de BLUE;",
+   "na presença de multicolinearidade os estimadores de MQO passam a ser, estatisticamente, ineficientes;",
+   "se a hipótese de esperança nula do termo aleatório for violada, tanto o estimador do parâmetro que representam o efeito fixo quanto os demais de MQO serão tendenciosos;",
+   "as hipóteses de média nula e inexistência de autocorrelação serial entre os erros quando combinadas acabam implicando na independência entre eles;",
+   "o método da máxima verossimilhança aplicado à estimação dos parâmetros de uma regressão tem a vantagem de gerar um estimador também para a variância dos erros."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ },
+ {
+  "id": "tjbaestatistico-2015-69",
+  "exam": "tjbaestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Existem diversas técnicas e desenhos amostrais que podem ser aplicados às pesquisas de campo. A respeito das práticas mais difundidas evidencia-se o seguinte:",
+  "options": [
+   "em amostras por conglomerados a população é particionada segundo grupos homogêneos de indivíduos, que são definidos por uma variável que guarde relação direta com o objetivo do levantamento;",
+   "as pesquisas de cunho qualitativo são realizadas, em geral regra, através de métodos amostrais não causais, como são os casos da amostra sistemática e seleção em bola de neve;",
+   "em amostras por estratos procura-se identificar grupos de indivíduos que sejam heterogêneos e que possam, por si só, representar a população como um todo. O levantamento das informações concentra-se, então, nesses grupos;",
+   "os métodos probabilísticos se sobrepõem aos não métodos não probabilísticos, dentre outro motivos, por comportarem métodos de expansão, capazes de generalizar os resultados obtidos para a amostra;",
+   "no método de Amostragem Aleatória Simples a seleção é realizada através do sorteio inicial de um dos indivíduos da população, adotando-se, em seguida, uma regra, a partir deste, para a seleção dos demais elementos da amostra."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Estatistica_(ANJU-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjba/tjba_gabarito_oficial_definitivo.pdf"
+ }
+]

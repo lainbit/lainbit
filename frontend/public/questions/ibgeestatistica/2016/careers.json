@@ -1,0 +1,347 @@
+[
+ {
+  "id": "ibgeestatistica-2016-30",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As principais medidas de dispersão utilizadas na estatística são a amplitude (A), a variância (Var), o desvio padrão (DP), o coeficiente de variação (CV) e o desvio-interquartílico (DI). Sobre o tema, é correto afirmar que:",
+  "options": [
+   "as medidas acima listadas têm seus valores dependentes, na íntegra, dos valores da distribuição amostral;",
+   "a variância apresenta a vantagem de ser diretamente comparável com os valores da distribuição;",
+   "é possível afirmar que Var(X) ≥ DP(X);",
+   "o desvio-interquartílico é sempre superior ou no mínimo igual à amplitude;",
+   "o coeficiente de variação é uma medida invariante às mudanças de escala."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-32",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A partir de uma amostra de tamanho 2n+1, sendo n um número inteiro, elaborou-se a distribuição de frequência de tal forma que apenas os dados grupados ficaram disponíveis. Apesar disso, é possível determinar com certeza a classe à qual pertence o valor exato:",
+  "options": [
+   "da moda;",
+   "da mediana;",
+   "da média;",
+   "dos quartis;",
+   "do desvio padrão."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-33",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A elaboração do Plano Amostral de uma pesquisa de campo demanda três especificações: a unidade amostral, a forma de seleção da amostra e o tamanho da amostra. Para seleções de natureza aleatórias, existem algumas alternativas, sobre as quais é correto afirmar que:",
+  "options": [
+   "a amostragem estratificada divide a população em grupos que devem ser os mais heterogêneos possíveis para algum atributo da população;",
+   "a amostragem sistemática é realizada em dois estágios, sendo que apenas no segundo se chega a unidade amostral;",
+   "na amostragem estratificada proporcional, o número de elementos da amostra, em cada estrato, é proporcional ao tamanho do estrato;",
+   "na amostra aleatória simples, as probabilidades de seleção dos indivíduos da população podem ser diferentes, porém devem ser conhecidas;",
+   "na amostragem por cotas, a probabilidade de seleção deve ser proporcional ao tamanho da cota, essa determinada de forma aleatória."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-34",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Existem diversas situações que, se observadas na prática, são indicativas da oportunidade de emprego da amostragem por conglomerados. Entre os requisitos e/ou características para sua correta aplicação, está:",
+  "options": [
+   "a realização de dois estágios de seleção, com vantagem de que a segunda etapa dispensa a existência de um cadastro;",
+   "a divisão da amostra em grupos de indivíduos para fins de seleção, que devem ser os mais homogêneos possíveis internamente;",
+   "a vantagem de produzir resultados, via de regra, mais precisos do que os obtidos nos métodos estratificado e sistemático;",
+   "que os conglomerados sejam definidos geograficamente, mas sem dispensar a existência de um cadastro das unidades secundárias;",
+   "ser mais econômica do que por outros métodos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-35",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Existem dois métodos relativamente usuais para identificar, num conjunto de dados, valores não aderentes, denominados outliers. Um deles utiliza uma distribuição teórica, enquanto o outro emprega duas medidas descritivas, uma de posição e outra de dispersão. A propósito:",
+  "options": [
+   "o método Box Plot é baseado em estatísticas de ordem;",
+   "as distribuições das estatísticas do máximo e do mínimo são empregadas no método do z score;",
+   "o método Box Plot emprega intervalos de confiança ao redor da média amostral para identificar outliers;",
+   "o método do z score utiliza como régua para a identificação dos outliers o desvio interquartílico;",
+   "o método da distribuição Qui-quadrado é empregado para testar a aderência de valores espúrios."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-36",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Existem duas medidas de probabilidade, frequentemente empregadas, que apropriam dois conceitos bem distintos, o conceito clássico e o conceito frequencial. Entre as principais diferenças está o fato de que:",
+  "options": [
+   "o clássico se aplica no caso de experimentos com espaço amostral não enumerável e o conceito frequencial não;",
+   "o segundo pode ser empregado observando-se apenas as condições iniciais do experimento aleatório;",
+   "para espaços amostrais finitos, a medida pelo conceito frequencial é determinada de forma única, com valor fixo;",
+   "mesmo que o experimento seja não aleatório, o conceito frequencial é aplicável, sendo mais preciso quanto maior for a amostra;",
+   "o conceito clássico utiliza, em muitos casos, técnicas de contagem para o cálculo das probabilidades."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-40",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere os eventos A e B quaisquer de um mesmo espaço amostral S de um experimento aleatório ɛ. Caso P(A) = 0,40 então é possível supor que:",
+  "options": [
+   "P(B) = 0,7 e P(AUB) = 0.8, se A e B forem independentes;",
+   "P(B) = 0,8, se A e B forem mutuamente exclusivos;",
+   "P(B) = 0,6 e P(AUB) = 0.76, se A e B forem independentes;",
+   "P(AUB) = 0,3, se A e B forem mutuamente exclusivos;",
+   "P(B) = 0,7 e P(A∩B) = 0.30, se A e B forem independentes."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-41",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os eventos mutuamente exclusivos e/ou independentes de um mesmo espaço amostral S, a partir de um experimento aleatório ɛ é correto afirmar que:",
+  "options": [
+   "se dois eventos são mutuamente exclusivos, então também serão independentes;",
+   "se dois eventos são independentes, então também serão mutuamente exclusivos;",
+   "um evento qualquer não pode ser independente de si mesmo;",
+   "se dois eventos são mutuamente exclusivos, então certamente não poderão ser independentes;",
+   "se dois eventos são independentes, então é possível que sejam mutuamente exclusivos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-42",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A presente prova de estatística está sendo aplicada a uma população de candidatos composta por 70% de indivíduos bem preparados, 20% de medianos e 10% de insuficientes. Os mais aptos têm probabilidade de 80% de acertar qualquer questão, sendo essa probabilidade 25% menor no caso dos medianos e outros 50% menor no caso dos insuficientes, com relação aos medianos. Um candidato é escolhido ao acaso. A probabilidade de que ele acerte determinada questão é de:",
+  "options": [
+   "0,34",
+   "0,54;",
+   "0,66;",
+   "0,71;",
+   "0,83."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-44",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um experimento é realizado a partir de três urnas, contendo bolas brancas e pretas com a seguinte composição: Urna I = 3 Brancas e 4 Pretas Urna II = 5 Brancas e 3 Pretas Urna III = 2 Brancas e 3 Pretas A realização consiste em, a partir da Urna III, sortear uma bola e colocar na Urna I, caso seja branca, ou na Urna II caso seja preta. Em seguida é escolhida, aleatoriamente, uma bola da urna que foi abastecida. Se ao final do experimento a bola sorteada foi branca, a probabilidade de que a primeira bola sorteada tenha sido preta é igual a:",
+  "options": [
+   "3/5;",
+   "3/8;",
+   "5/8;",
+   "7/15;",
+   "8/15."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-45",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A microcefalia tem, em síntese, duas causas, a contaminação pelo zika vírus, transmitido pelo aedes aegypti, além de um conjunto de outras origens. Entre a população feminina de grávidas, sabe-se que 5% foi picada pelo mosquito, enquanto 10% está sujeita as outras origens, não havendo interseção entre esses dois grupos. O desenvolvimento da doença não é certo, acontecendo em 80% das picadas do mosquito e em 30% na eventualidade das outras origens. Se uma mulher, sorteada aleatoriamente entre as grávidas, carrega um feto que apresenta o problema, a probabilidade de que ela NÃO tenha sido picada pelo mosquito é de:",
+  "options": [
+   "3%;",
+   "7%;",
+   "3/4;",
+   "3/7;",
+   "4/7."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-51",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "De uma população arbitrariamente grande é extraída uma pequena amostra de tamanho n = 5, com o objetivo de avaliar o apoio a um dirigente político. Se forem verdadeiros os rumores de que tal indivíduo tem o apoio de apenas 10% da população, então a probabilidade de que dois se declarem favoráveis a ele é de:",
+  "options": [
+   "0,729%;",
+   "1,458%;",
+   "1,620%.",
+   "7,290%;",
+   "14,580%;"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-60",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os testes clássicos de inferência estão baseados na obtenção ou não de evidência estatística contrária à hipótese suposta, previamente, verdadeira. A construção está associada a uma série de conceitos e definições. Entre esses elementos estão:",
+  "options": [
+   "a não ocorrência de um evento, supostamente, de alta probabilidade produz evidência à rejeição da hipótese nula;",
+   "a não rejeição da hipótese nula produz evidência estatística associada a um evento de baixa probabilidade;",
+   "a potência do teste depende da escolha do valor da amostra e do nível de significância adotado;",
+   "os erros do Tipo I e Tipo II, que têm probabilidades complementares;",
+   "a estatística do teste deve ser conhecida, além de depender, na sua expressão, do valor do parâmetro a ser testado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-61",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os principais métodos para a estimação de parâmetros em modelos de regressão linear são os de Mínimos Quadrados Ordinários (MQO), o do Melhor Estimador Linear Não Tendencioso (BLUE) e o de Máxima Verossimilhança (MV). Sobre esses métodos, é correto afirmar que:",
+  "options": [
+   "o MV tem a vantagem de prover inclusive um estimador não tendencioso para a variância dos termos de erro do modelo;",
+   "os estimadores BLUE mantêm suas propriedades mesmo que a matriz de variância covariância não seja diagonal;",
+   "o MQO consiste, em síntese, em fazer com que os valores da amostra atendam a alguns dos pressupostos no modelo;",
+   "uma das principais vantagens do estimador BLUE é que, por construção, seus estimadores têm propriedades assintóticas;",
+   "o MV é o mais exigente dentre os mencionados, pois requer que se conheça a distribuição dos erros e o valor de seus parâmetros."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeestatistica-2016-66",
+  "exam": "ibgeestatistica",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Tecnologista (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em modelos de regressão linear a qualidade das estimativas depende, sobretudo, da verificação de pressupostos sobre o comportamento da componente de erro do modelo. Entre os principais pressupostos, estão o da homocedasticidade e o da ortogonalidade dos erros com relação às variáveis explicativas do modelo. No caso de violação dessas condições, os estimadores de MQO poderão perder, respectivamente, as propriedades da:",
+  "options": [
+   "não-tendenciosidade e consistência;",
+   "consistência e suficiência;",
+   "robustez e não-tendenciosidade;",
+   "suficiência e eficiência;",
+   "eficiência e consistência."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Tecnologista_-_Estatistica_(TEC-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ }
+]

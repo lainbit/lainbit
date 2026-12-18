@@ -1,0 +1,186 @@
+[
+ {
+  "id": "dperjestatistico-2019-45",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A abrangência do atendimento da Defensoria Pública depende da condição econômica do cidadão e também do tipo de causa envolvida. Sabe-se que 80% das demandas surgem em função da hipossuficiência econômica, e os outros 20% devem-se a causas no âmbito criminal. Entre aqueles que não dispõem de recursos, 90% têm suas necessidades atendidas, enquanto entre os envolvidos em ações criminais, só 40% são beneficiados com a gratuidade.\nSuponha que um indivíduo do cadastro dos que procuram a Defensoria seja sorteado ao acaso, verificando-se tratar-se de alguém atendido gratuitamente. Então, a probabilidade de que o sorteado seja um dos que procuraram a Defensoria por causa de questões criminais é igual a:",
+  "options": [
+   "1/10;",
+   "2/10;",
+   "6/10;",
+   "7/10;",
+   "9/10."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-69",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que um econometrista está avaliando o conjunto de variáveis explicativas que deve ser incluído em um modelo de regressão, podendo usar os métodos de Backward ou Forward ou Stepwise.\nSobre essas alternativas, é correto afirmar que:",
+  "options": [
+   "o método de Backward seleciona inclusões a partir do menor nível de significância de uma distribuição Qui-quadrado;",
+   "o método de Forward seleciona inclusões a partir do maior nível de significância num teste de razão de verossimilhança;",
+   "no método de Stepwise, aplicado a curva Logit, as inclusões se dão através do menor p-valor associado a uma F-Snedecor;",
+   "o método de Forward seleciona exclusões a partir do menor nível de significância de uma estatística F-Snedecor observada;",
+   "no método de Backward as exclusões seguem dois critérios, um relativo de comparação entre estatísticas F observadas e outro absoluto, através de um nível de significância fixado."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-70",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para a aplicação de técnica de estimação por intervalos, há uma série de requisitos e recomendações.\nSobre essas condições, é correto afirmar que:",
+  "options": [
+   "a amplitude do intervalo varia positivamente com o grau de confiança, o tamanho da amostra e o valor do parâmetro;",
+   "o nível de significância é dividido por igual pelos extremos da distribuição para que a estimativa intervalar seja a mais precisa (ótima) possível;",
+   "a ideia da técnica é a da construção de um intervalo ao qual seja possível associar uma probabilidade, justamente aquela de que o parâmetro de interesse esteja nele contido;",
+   "é necessário identificar uma estatística, denominada quantidade pivotal, que dependa da seleção da amostra, a priori, mas que não dependa do parâmetro de interesse;",
+   "é inquestionável que, antes da seleção da amostra, o grau de confiança é a probabilidade de o intervalo teórico conter de fato o verdadeiro valor do parâmetro de interesse."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-73",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A respeito da formulação, execução, decisão e critérios de avaliação de testes de hipóteses, é correto afirmar que:",
+  "options": [
+   "em testes bilaterais, envolvendo a distribuição normal, a função potência é estritamente monótona;",
+   "o p-valor de um teste é o maior valor para o nível de significância a partir do qual a hipótese nula não poderá ser rejeitada;",
+   "a região crítica de um teste é limitada superiormente ou inferiormente ou em ambos os sentidos;",
+   "tanto na rejeição quanto na aceitação, o teste de hipóteses é uma ferramenta da inferência que gera evidência estatística;",
+   "um teste é uniformemente mais poderoso para dado nível de significância se esse nível minimiza a probabilidade do erro do Tipo II para valores compatíveis com Ho."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-77",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os desenhos mais utilizados para a seleção da amostra e suas características, é correto afirmar que:",
+  "options": [
+   "a amostra por conglomerados tem como principal restrição o custo de extração, que costuma ser elevado;",
+   "a amostragem sistemática tem como fragilidade o fato de que apenas a seleção do primeiro indivíduo é probabilística;",
+   "a amostragem por cotas é uma forma de seleção estratificada, também apoiada em critérios probabilísticos;",
+   "a probabilidade “a priori” de seleção de um indivíduo numa AAS é diferente quando a amostra é sem ou com reposição;",
+   "na amostragem por saturação, uma estatística empregada no dimensionamento da amostra é o coeficiente de variação."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-78",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa amostragem estratificada, a alocação das unidades amostrais pode ser realizada a partir de diferentes critérios. Sobre o assunto, cabe destacar que:",
+  "options": [
+   "o número de estratos depende do tamanho da amostra, devendo ser proporcional a esse;",
+   "na Alocação Ótima de Neyman, a amostra para cada estrato é proporcional, não às respectivas áreas, mas sim às variâncias ponderadas pelas áreas;",
+   "na amostra estratificada proporcional, o tamanho da amostra em cada estrato é definido pelo coeficiente de variação da variável de interesse naquele estrato;",
+   "a população deverá ser considerada finita ou infinita conforme o número planejado de estratos, não dependendo, portanto, do tamanho de cada um deles;",
+   "na Alocação Proporcional, a intensidade da amostra é definida com base na área de cada estrato, empregando, assim como na AAS, a estimativa da variância da amostra como um todo."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-79",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Entre os Números Índices de formulação mais difundida na prática estão os de Paasche e de Laspeyres.\nSobre esses e/ou sobre sua relação com outros índices, é correto afirmar que:",
+  "options": [
+   "ambos têm a mesma base de ponderação, mas bases de comparação distintas;",
+   "tanto na produção quanto no consumo, Laspeyres de preços superestima e Paasche de preços subestima o Índice de Custo de Vida Verdadeiro;",
+   "no consumo Laspeyres superestima porque é uma média aritmética ponderada, enquanto Paasche subestima porque é uma média harmônica;",
+   "considerando o Índice de Preços de Fisher, no consumo, o Índice de Paasche é superestimado, enquanto o Índice de Laspeyres é subestimado;",
+   "quando o consumo de bens e serviços aumenta, o Índice de Preços de Marshall-Edgeworth tem sua variação dada pela variação média entre Paasche e Laspeyres de preços."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ },
+ {
+  "id": "dperjestatistico-2019-80",
+  "exam": "dperjestatistico",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico Superior (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os Números Índices, sua construção, suas propriedades e erros, é correto afirmar que:",
+  "options": [
+   "o período da base de comparação deve ser posterior ao período empregado para a base de ponderação;",
+   "por construção, ao trabalhar com os inversos dos relativos, o que se obtém é um valor para o índice que é o inverso do valor original, o de antes da inversão dos relativos;",
+   "a homogeneidade de um índice pode ser afetada pelo surgimento de novas tecnologias, que incidam sobre os hábitos e a cesta de consumo dos indivíduos;",
+   "dividindo-se o Índice de Valor por um dado Índice de Preços, o que se obtém é o correspondente Índice de Quantidades;",
+   "o erro amostral em um Número Índice deverá ser tão maior quanto maior for o número de bens e serviços considerados para o seu cálculo ou apuração."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGE_RJ_TECNICO_SUPERIOR_ESPECIALIZADO_-_ESTATISTICA_(TSE-ESTAT)_Tipo_1_6TAR95VSM8GH6DSP.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/dpgerj2018/DPGERJ_gabarito_definitivo_retificado.pdf"
+ }
+]

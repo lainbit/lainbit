@@ -1,0 +1,714 @@
+[
+ {
+  "id": "mpescontador-2026-21",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade iniciou suas atividades em 1º de dezembro de 2025. Nesse mesmo mês, a entidade adquiriu, de uma sociedade empresária especializada em design, uma nova identidade visual por R$ 18.000, para ser utilizada em seus negócios. A entidade estimava que a identidade visual traria benefícios a partir de 1º de janeiro de 2026, e pelos 18 meses seguintes."
+   }
+  ],
+  "statement": "Assinale a opção que indica o reconhecimento da identidade visual no Balanço Patrimonial da entidade, em 31 de dezembro de 2025.",
+  "options": [
+   "R$ 18.000 em Ativo Circulante",
+   "R$ 18.000 em Ativo Imobilizado.",
+   "R$ 18.000 em Ativo Intangível.",
+   "R$ 18.000 em Ativo Realizável a Longo Prazo.",
+   "R$ 12.000 em Ativo Circulante e R$ 6.000 em Ativo Realizável a Longo Prazo."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-22",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31 de dezembro de 2025, uma entidade tinha, em seu ativo, uma duplicata a receber de R$ 40.000,00, com prazo de vencimento em 21 meses, referente à venda de estoque para terceiros."
+   },
+   {
+    "text": "A entidade, para aumentar sua liquidez, descontou a duplicata em uma instituição financeira, tendo recebido R$ 36.000,00 em dinheiro."
+   }
+  ],
+  "statement": "A diferença de R$ 4.000 foi reconhecida na Demonstração do Resultado da entidade como",
+  "options": [
+   "perda.",
+   "despesa financeira.",
+   "despesa operacional.",
+   "dedução da receita de vendas.",
+   "reversão da receita de vendas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-23",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia X tem como principal atividade a consultoria tributária."
+   },
+   {
+    "text": "Em 31 de dezembro de 2023, a Cia X tinha participação de 90% na Cia Y."
+   },
+   {
+    "text": "Em 2024, a Cia X emprestou R$ 30.000 à Cia Y, e a Cia Y amortizou o passivo correspondente, em 2025."
+   }
+  ],
+  "statement": "A saída de caixa pela concessão do empréstimo, em 2024, e a entrada de caixa por sua amortização, em 2025, impactaram, respectivamente, as seguintes atividades na Demonstração dos Fluxos de Caixa da Cia X:",
+  "options": [
+   "de Financiamento e Operacional.",
+   "de Investimento e de Financiamento.",
+   "de Financiamento e de Investimento.",
+   "de Investimento e de Investimento.",
+   "de Financiamento e de Financiamento."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-24",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/2025, uma entidade apresentava os seguintes saldos em seu Balanço Patrimonial:"
+   },
+   {
+    "text": "• Disponibilidades: R$ 20.000;"
+   },
+   {
+    "text": "• Terrenos: R$ 80.000; e • Capital Social: R$ 100.000."
+   },
+   {
+    "text": "Em 05/01/2026, a entidade vendeu o terreno por R$ 90.000 à vista. Na data, foi acordado que a entidade iria desocupar o terreno somente em 05/02/2026, sendo que nessa mesma data o comprador assumiria o controle do ativo."
+   },
+   {
+    "text": "Em suas demonstrações contábeis, a entidade considerou a venda realizada em janeiro, contrariando o Regime de Competência."
+   }
+  ],
+  "statement": "Ao analisar o Balanço Patrimonial mensal, em 31/01/2026, constatou-se que está(ão) superavaliado(s)",
+  "options": [
+   "o ativo, apenas.",
+   "o patrimônio líquido, apenas.",
+   "o ativo e o passivo.",
+   "o ativo e o patrimônio líquido.",
+   "o passivo e o patrimônio líquido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-25",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/2025, uma entidade apresentava os seguintes saldos em seu Balanço Patrimonial:"
+   },
+   {
+    "text": "• Disponibilidades: R$ 35.000,00;"
+   },
+   {
+    "text": "• Capital Social: R$ 35.000,00."
+   },
+   {
+    "text": "Em janeiro de 2026, aconteceram os seguintes fatos:"
+   },
+   {
+    "text": "• 05/01: Compra de R$ 20.000,00 em estoque para pagamento em 60 dias."
+   },
+   {
+    "text": "• 20/01: Venda de todo o estoque por R$ 30.000,00 com recebimento previsto para 90 dias. A entidade estima inadimplência de 4%."
+   },
+   {
+    "text": "• 31/01: Reconhecimento e pagamento de R$ 15.000,00 em despesas."
+   }
+  ],
+  "statement": "Assinale a opção que indica o índice de liquidez corrente da entidade, em 31/01/2026.",
+  "options": [
+   "1,00.",
+   "1,42.",
+   "1,50.",
+   "2,44.",
+   "2,50."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-26",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/12/2025, uma entidade apresentava os seguintes saldos em seu Balanço Patrimonial:"
+   },
+   {
+    "text": "• Disponibilidades R$ 100.000;"
+   },
+   {
+    "text": "• Contas a pagar (90 dias): R$ 40.000;"
+   },
+   {
+    "text": "• Capital Social: R$ 50.000; e • Lucros Acumulados: R$ 10.000."
+   },
+   {
+    "text": "Em dezembro de 2025, a entidade evidenciou R$ 20.000,00 a título de passivos contingentes."
+   }
+  ],
+  "statement": "Assinale a opção que indica a porcentagem de capital próprio que financiava os ativos da entidade, em 31/12/2025.",
+  "options": [
+   "30,00%.",
+   "37,50%.",
+   "40,00%.",
+   "50,00%.",
+   "60,00%."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-27",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. Beta presta serviços de auditoria e de consultoria, que constituem dois segmentos de negócios."
+   },
+   {
+    "text": "Em 05/04/2026, o setor de auditoria solicitou um empréstimo de R$ 30.000,00 ao setor de consultoria. Foi acordado que, após 180 dias, o setor de auditoria deveria pagar R$ 32.000,00 ao setor de consultoria, por conta do empréstimo."
+   }
+  ],
+  "statement": "Em 05/04/2026, a Cia. Beta reconheceu, em seus elementos patrimoniais,",
+  "options": [
+   "aumento e diminuição no ativo de R$ 30.000.",
+   "aumento no ativo e no passivo, de R$ 30.000.",
+   "aumento e diminuição no ativo de R$ 32.000.",
+   "aumento no ativo e no passivo, de R$ 32.000.",
+   "não houve movimentação nos elementos patrimoniais."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-29",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 10/10/2025, uma entidade, que tinha como atividade fim a consultoria contábil, adquiriu um terreno por R$ 300.000."
+   },
+   {
+    "text": "Em 31/12/2025, a entidade realizou um teste de recuperabilidade do terreno e estimou que o seu valor em uso era de R$ 280.000, enquanto o valor justo líquido das despesas de venda era de R$ 320.000."
+   }
+  ],
+  "statement": "Em janeiro de 2026, a entidade vendeu o terreno por R$ 325.000. Em sua Demonstração do Resultado mensal, em 31/01/2026, a venda do terreno foi reconhecida como",
+  "options": [
+   "outras receitas de R$ 5.000.",
+   "outras receitas de R$ 25.000.",
+   "receita de vendas de R$ 5.000.",
+   "receita de vendas de R$ 25.000.",
+   "receita de vendas de R$ 45.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-30",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 15/04/2026, uma entidade adquiriu um veículo por R$ 80.000 para pagamento após 24 meses."
+   },
+   {
+    "text": "Caso o veículo tivesse sido adquirido à vista, a entidade teria pagado R$ 78.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a variação nos elementos patrimoniais, na equação básica da Contabilidade, no momento da compra.",
+  "options": [
+   "Aumento de R$ 78.000 no ativo e no passivo.",
+   "Aumento de R$ 80.000 no ativo e no passivo.",
+   "Aumento de R$ 80.000 no ativo e no patrimônio líquido.",
+   "Aumento de R$ 78.000 no ativo, de R$ 80.000 no passivo e diminuição de R$ 2.000 no patrimônio líquido.",
+   "Aumento de R$ 80.000 no ativo, de R$ 78.000 no passivo e de R$ 2.000 no patrimônio líquido."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-31",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/2025, uma entidade reconheceu despesas relacionadas às seguintes estimativas:"
+   },
+   {
+    "text": "I. desvalorização de estoque."
+   },
+   {
+    "text": "II. perda de recuperabilidade de ativo intangível."
+   },
+   {
+    "text": "III. garantias que serão necessárias para o custo de reparação da mercadoria vendida."
+   }
+  ],
+  "statement": "Das estimativas realizadas, tem natureza credora a contrapartida da despesa, que se afirma em",
+  "options": [
+   "I, somente.",
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-32",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No primeiro semestre de 2025, uma entidade construiu uma máquina internamente, em suas instalações, para ser utilizada em seus negócios."
+   },
+   {
+    "text": "Para isso, adquiriu, em janeiro, R$ 10.000 em produtos, que foram usados na construção da máquina. A máquina começou a ser utilizada em 01/07/2025, e a vida útil foi estimada em 5 anos."
+   }
+  ],
+  "statement": "O efeito da baixa desses produtos deve ser reconhecido de acordo com",
+  "options": [
+   "a sua compra, em janeiro.",
+   "o uso da máquina, durante cinco anos.",
+   "o seu uso, no primeiro semestre de 2025.",
+   "o primeiro ano desde a aquisição, em 2025.",
+   "a vida útil usual atribuída a máquinas, de dez anos."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-33",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade vende máquinas para clientes no exterior."
+   },
+   {
+    "text": "Em 01/12/2025, a entidade recebeu US$ 5,000 de um cliente pela compra de uma máquina, que deveria ser entregue em 180 dias. Na data, o dólar era cotado a R$ 5,34."
+   }
+  ],
+  "statement": "Considerando que a cotação do dólar, em 31/12/2025, era de R$ 5,50, no Balanço Patrimonial anual da entidade, em 31/12/2025, a conta Adiantamentos de Clientes foi reconhecida por",
+  "options": [
+   "R$ 26.700, em Passivo Circulante.",
+   "R$ 26.700, em Passivo não Circulante.",
+   "R$ 27.100, em Passivo Circulante.",
+   "R$ 27.500, em Passivo Circulante.",
+   "R$ 27.500, em Passivo não Circulante."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-34",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2025, uma entidade declarou dividendos de R$ 50.000. Assinale a opção que indica o efeito que a transação trouxe na apresentação da Demonstração das Mutações do Patrimônio Líquido da entidade, nessa data.",
+  "options": [
+   "Diminuição na reserva de lucros, apenas.",
+   "Diminuição na reserva de capital, apenas.",
+   "Diminuição na reserva de lucros e aumento em dividendos declarados.",
+   "Diminuição na reserva de capital e aumento em dividendos declarados.",
+   "Não houve movimentações nessa demonstração."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-35",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 31/12/2025, uma entidade apresentou os seguintes saldos em sua Demonstração do Resultado:"
+   },
+   {
+    "text": "• Receita de contrato com clientes: R$ 120.000;"
+   },
+   {
+    "text": "• Custos das mercadorias vendidas: R$ 50.000;"
+   },
+   {
+    "text": "• Despesas de salários: R$ 42.000;"
+   },
+   {
+    "text": "• Despesas de aluguel: R$ 36.000;"
+   },
+   {
+    "text": "• Receitas financeiras: R$ 25.000;"
+   },
+   {
+    "text": "• Despesas de depreciação: R$ 15.000; e • Despesas de juros: R$ 14.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o Valor Adicionado Total a Distribuir, na Demonstração do Valor Adicionada da entidade, na data.",
+  "options": [
+   "R$ 41.000.",
+   "R$ 44.000.",
+   "R$ 55.000.",
+   "R$ 66.000.",
+   "R$ 80.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-36",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade elaborava apenas a sua Demonstração dos Lucros ou Prejuízos Acumulados (DLPA)."
+   },
+   {
+    "text": "Após a emissão da NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, a entidade substituiu essa demonstração pela Demonstração das Mutações do Patrimônio Líquido (DMPL)."
+   },
+   {
+    "text": "Com relação às vantagens da DMPL quando comparada à DLPA, analise o que se afirma a seguir."
+   },
+   {
+    "text": "I. Evidenciação de todas as contas do patrimônio líquido."
+   },
+   {
+    "text": "II. Indicação da formação e utilização de todas as reservas."
+   },
+   {
+    "text": "III. Acompanhamento das entradas e saídas de caixa."
+   }
+  ],
+  "statement": "As informações incluídas pela DMPL, que não constam na DLPA, estão em",
+  "options": [
+   "I, somente.",
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-53",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A Administração, após um processo licitatório, convocou o licitante vencedor para assinar o termo de contrato dentro do prazo e nas condições estabelecidas no edital de licitação."
+   }
+  ],
+  "statement": "Com relação ao prazo de convocação, assinale a afirmativa correta.",
+  "options": [
+   "Poderá ser prorrogado uma vez, por igual período, mediante solicitação da parte, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.",
+   "Poderá ser prorrogado por tempo indeterminado, desde que a parte apresente justificativa considerada plausível pela Administração.",
+   "Poderá ser prorrogado por até dois anos, ou até a Administração determinar novas características para o processo.",
+   "Não poderá ser prorrogado, de modo que a Administração deverá convocar, imediatamente, os licitantes remanescentes, na ordem de classificação.",
+   "Não poderá ser prorrogado, de modo que a Administração deverá iniciar novo processo licitatório, mantendo as características originais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-54",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a Lei nº 14.133/2021, a Administração poderá celebrar contratos administrativos com prazo de até cinco anos nas hipóteses de serviços e fornecimentos contínuos, observadas determinadas diretrizes."
+   },
+   {
+    "text": "Com base nelas, analise o que se afirma a seguir:"
+   },
+   {
+    "text": "I. A autoridade competente do órgão ou entidade contratante deverá atestar a maior vantagem econômica vislumbrada em razão da contratação plurianual."
+   },
+   {
+    "text": "II. A Administração deverá atestar, no início da contratação e de cada exercício, a existência de créditos orçamentários vinculados à contratação e a vantagem em sua manutenção."
+   },
+   {
+    "text": "III. A Administração terá a opção de extinguir o contrato, sem ônus, quando não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato não mais lhe oferece vantagem."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, somente.",
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-55",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Um servidor ocupante de cargo em comissão foi nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que ocupava naquele momento."
+   }
+  ],
+  "statement": "Em relação à remuneração durante o período da interinidade, o servidor deverá",
+  "options": [
+   "acumular as duas remunerações.",
+   "receber a remuneração de menor valor.",
+   "optar pela remuneração de um dos cargos.",
+   "manter a remuneração de menor valor e um adicional de 50% desta.",
+   "manter a remuneração de maior valor e um adicional de 50% desta."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-56",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a Lei nº 8112/1990, o servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições. Com relação a essa responsabilidade, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) A responsabilidade penal decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em prejuízo ao erário ou a terceiros."
+   },
+   {
+    "text": "( ) A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria."
+   },
+   {
+    "text": "( ) O servidor será responsabilizado de modo civil por dar ciência à autoridade superior sobre improbidade de que tenha conhecimento em decorrência do exercício de cargo."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – V.",
+   "V – F – F.",
+   "F – V – F."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-57",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em um processo de licitação, na fase de habilitação, a Cia. X atendeu a todas as exigências da habilitação. Além disso, foi autorizada a substituir os Demonstrativos Contábeis pelo Balanço de Abertura."
+   }
+  ],
+  "statement": "Pode-se constatar que",
+  "options": [
+   "a Cia. X presta serviços regularmente à entidade.",
+   "a Cia. X foi criada no exercício financeiro da licitação.",
+   "a Cia. X apresenta risco de descontinuidade operacional.",
+   "houve substituição do auditor independente no exercício.",
+   "os demonstrativos contábeis de abertura apresentam resultados mais confiáveis."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpescontador-2026-58",
+  "exam": "mpescontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Contador)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A Administração Pública adquiriu bens imóveis por meio de procedimentos judiciais. Posteriormente, foi decidido alienar estes bens imóveis."
+   }
+  ],
+  "statement": "Além de haver avaliação prévia, a alienação desses bens",
+  "options": [
+   "exigirá autorização legislativa e será realizada mediante dispensa de licitação.",
+   "exigirá autorização legislativa e será realizada mediante licitação na modalidade leilão.",
+   "dispensará autorização legislativa e será realizada mediante licitação na modalidade leilão.",
+   "exigirá autorização legislativa e será realizada mediante licitação na modalidade diálogo competitivo.",
+   "dispensará autorização legislativa e será realizada mediante licitação na modalidade diálogo competitivo."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-contador-cns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ }
+]

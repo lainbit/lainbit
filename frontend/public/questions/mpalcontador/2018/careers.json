@@ -1,0 +1,835 @@
+[
+ {
+  "id": "mpalcontador-2018-31",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Conceitual Básico (R1) - Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, assinale a opção que indica o objetivo do relatório contábil-financeiro de propósito geral.",
+  "options": [
+   "Oferecer subsídio à alta administração e aos gestores da entidade, de modo que estes pautem as suas decisões relacionadas ao funcionamento regular da entidade.",
+   "Influenciar o relacionamento de investidores, credores, fornecedores e clientes com a entidade, garantindo a segurança necessária para suas transações.",
+   "Fazer a diferença nas decisões dos usuários, podendo ser utilizados como dados de entrada em processos empregados para predizer futuros resultados ou para confirmar as decisões tomadas.",
+   "Fornecer informações contábil-financeiras que sejam úteis para os investidores, para os credores por empréstimos e para os outros credores, quando da tomada de decisão ligada ao fornecimento de recursos para a entidade.",
+   "Garantir aos empregados e aos fornecedores da entidade que suas obrigações serão cumpridas."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-32",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O Pronunciamento Conceitual Básico (R1)- Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro apresenta as características qualitativas da informação contábilfinanceira útil.\nAssinale a opção que indica a característica qualitativa que permite que os usuários identifiquem e compreendam as similaridades dos itens e as diferenças entre eles.",
+  "options": [
+   "Representação fidedigna.",
+   "Comparabilidade.",
+   "Verificabilidade.",
+   "Tempestividade.",
+   "Compreensibilidade."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-34",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica a existência de um passivo contingente.",
+  "options": [
+   "Uma entidade é notificada na justiça por não ter pago férias a um de seus empregados, e considera provável a chance de perder.",
+   "Uma entidade estima que serão utilizadas 20% das garantias oferecidas sobre seus produtos.",
+   "Uma entidade contabiliza mensalmente, a partir de janeiro, o 13º salário a ser pago para seus empregados no mês de dezembro.",
+   "Uma entidade inicia uma reestruturação, tendo um plano formal para tal.",
+   "Uma entidade é processada por uma pessoa pública por uso indevido de imagem, e considera possível a chance de perder."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-35",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As ações de uma sociedade empresária devem ser apresentadas em seu balanço patrimonial, na conta Capital Social, por seu valor nominal.\nA diferença entre o preço de subscrição que os acionistas pagaram pelas ações e seu valor nominal, deve ser contabilizada na conta",
+  "options": [
+   "receita operacional.",
+   "receita financeira.",
+   "reserva de capital.",
+   "reserva legal.",
+   "reserva de lucros a realizar."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-37",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na elaboração da Demonstração do Resultado do Exercício de uma entidade, as comissões e despesas bancárias cobradas pelos bancos nas operações de desconto, de concessão de crédito e de comissões em repasses, devem ser contabilizadas como",
+  "options": [
+   "despesas operacionais.",
+   "outras despesas operacionais.",
+   "despesas financeiras.",
+   "retificadores da receita operacional.",
+   "retificadores da receita financeira."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-38",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária adquiriu ações próprias, com o objetivo de mantê-las em tesouraria. No ano seguinte, parte das ações foi vendida por um valor superior ao valor pago na compra efetuada no ano anterior.\nAssinale a opção que indica a conta em que deve ser creditada a diferença entre o preço de venda e o valor da compra.",
+  "options": [
+   "Reserva de capital.",
+   "Reserva de lucros.",
+   "Ajuste de avaliação patrimonial.",
+   "Receitas operacionais.",
+   "Outras receitas operacionais."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-39",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O contador de uma entidade incorreu em um erro e não reconheceu a reversão do teste de impairment dos ativos imobilizados dela.\nAssinale a opção que indica o efeito que esse erro causou ao patrimônio da entidade.",
+  "options": [
+   "Subavaliação do ativo e do passivo.",
+   "Subavaliação do ativo e do patrimônio líquido.",
+   "Superavaliação do ativo e do passivo.",
+   "Superavaliação do ativo e do patrimônio líquido.",
+   "Superavaliação do passivo e subavaliação do patrimônio líquido."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-40",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um empregado de determinada entidade entrou na justiça cobrando horas extras não remuneradas, no total de R$ 50.000. Os consultores jurídicos da entidade consideram que o risco de perda é remoto.\nEm relação ao fato, assinale a opção que indica o correto procedimento da entidade.",
+  "options": [
+   "Reconhecimento de passivo circulante.",
+   "Reconhecimento de passivo não circulante.",
+   "Reconhecimento de despesa.",
+   "Divulgação em nota explicativa.",
+   "Não deve haver reconhecimento nem divulgação."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-41",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/10/2017, uma entidade vendeu mercadorias para o exterior por um valor equivalente a US$ 100.000 a prazo. Na data, a cotação do dólar era de R$ 3,50. Foi estabelecido no contrato de venda que a entidade compradora era responsável por eventuais danos às mercadorias no transporte.\nA mercadoria foi embarcada em 10/10/2017, quando a cotação do dólar era de R$ 3,60 e recebida em 10/11/2017, quando a cotação do dólar era de R$ 3,70.\nO pagamento foi feito em 15/12/2017. Na data, a cotação do dólar era de R$ 3,80.\nEm 31/12/2017, a cotação do dólar era de R$ 3,65.\nAssinale a opção que indica o valor contabilizado como receita por essa venda na Demonstração do Resultado do Exercício da entidade, em 31/12/2017.",
+  "options": [
+   "R$ 350.000.",
+   "R$ 360.000.",
+   "R$ 365.000.",
+   "R$ 370.000.",
+   "R$ 380.000."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-42",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 02 (R2) - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis, a administração de uma entidade deve se valer de julgamento para determinar a moeda funcional que representa com maior fidedignidade os efeitos econômicos das transações, eventos e condições subjacentes.\nAs opções a seguir listam os fatores que podem servir como evidência para determinar a moeda funcional de uma entidade, à exceção de uma . Assinale-a.",
+  "options": [
+   "A moeda que mais influencia os preços de venda de bens e serviços.",
+   "A moeda do país cujas forças competitivas e regulações mais influenciam na determinação dos preços de venda para seus bens e serviços.",
+   "A moeda que mais influencia fatores, como mão de obra, matéria prima e outros custos, para o fornecimento de bens ou serviços.",
+   "A moeda por meio da qual são originados recursos das atividades de financiamento.",
+   "A moeda do país de residência dos sócios da entidade."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-43",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 21 (R1) - Demonstração Intermediária, uma entidade pode ser requerida a divulgar menos informações nos períodos intermediários do que em suas demonstrações contábeis anuais.\nSegundo o pronunciamento, assinale a opção que indica o conteúdo mínimo da demonstração contábil intermediária.",
+  "options": [
+   "As demonstrações contábeis condensadas.",
+   "As demonstrações contábeis condensadas e as notas explicativas selecionadas.",
+   "As demonstrações contábeis completas e as notas explicativas selecionadas.",
+   "As demonstrações contábeis condensadas, as notas explicativas selecionadas e o relatório do auditor independente.",
+   "As demonstrações contábeis completas, as notas explicativas selecionadas e o relatório do auditor independente."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-44",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Cia. X encerrou o exercício contábil de 2017 com lucro líquido de R$ 100.000. Em 10/01/2018, a sociedade empresária declarou dividendos adicionais aos dividendos mínimos obrigatórios, no valor de R$ 20.000.\nEm 01/03/2018, a sociedade empresária autorizou a emissão das demonstrações contábeis.\nAssinale a opção que indica o tratamento correto dos dividendos adicionais nas demonstrações contábeis da Cia. X, referentes a 2017.",
+  "options": [
+   "Reconhecimento como dividendos a pagar, no passivo circulante.",
+   "Reconhecimento como dividendos a pagar, no passivo não circulante.",
+   "Divulgação em notas explicativas.",
+   "Divulgação no relatório da administração.",
+   "Não deve haver menção nas demonstrações contábeis."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-45",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária, em 31/12/2016, apresentou receitas de serviços no valor de R$ 400.000 e despesas tributáveis no valor de R$ 600.000. Ela possuía perspectivas de lucros futuros e, em 31/12/2017, apresentou Receitas de R$ 700.000 e despesas de R$ 500.000. As receitas reconhecidas, em 2016 e em 2017, eram tributáveis e as despesas dedutíveis.\nDe acordo com o Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro e considerando imposto sobre a renda e contribuição social de 34%, o Lucro Líquido apresentado na Demonstração do Resultado do Exercício da sociedade empresária, em 31/12/2017, foi de",
+  "options": [
+   "R$ 132.000,00.",
+   "R$ 134.720,00.",
+   "R$ 152.400,00.",
+   "R$ 172.800,00.",
+   "R$ 179.600,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-46",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade captou um empréstimo bancário, em 02/01/2012, com o prazo de cinco anos para construir uma planta industrial para manufatura, já que não possuía caixa para tal. Os juros mensais eram fixos, no valor de R$200.\nA planta industrial ficou pronta e começou a ser utilizada em 02/01/2015.\nAssinale a opção que indica a contabilização dos juros durante os cinco anos de empréstimo, de acordo com o Pronunciamento Técnico CPC 20 (R1) Custos de Empréstimos.",
+  "options": [
+   "Ativo imobilizado: R$ 12.000,00.",
+   "Ativo realizável a longo prazo: R$12.000,00.",
+   "Despesas financeiras: R$12.000,00.",
+   "Ativo imobilizado: R$ 7.200 e despesas operacionais: R$ 4.800,00.",
+   "Ativo imobilizado: R$ 7.200,00 e despesas financeiras: R$ 4.800,00."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-47",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade comercial do setor de varejo efetua vendas a prazo dentro da sua estratégia operacional.\nDe acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, as reversões dos ajustes a valor presente dos ativos monetários qualificáveis desta entidade devem ser apropriadas como",
+  "options": [
+   "receitas operacionais.",
+   "outras receitas operacionais.",
+   "receitas financeiras.",
+   "despesas operacionais.",
+   "despesas financeiras."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-48",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade utilizava o método PEPS (primeiro que entra, primeiro que sai) para avaliar os seus estoques. No exercício de 2017, os contadores da entidade julgaram que o método do custo médio condizia mais com a realidade da entidade, modificando o método de avaliação de estoque.\nDe acordo com o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, assinale a opção que indica o procedimento contábil a ser efetuado pela entidade e o efeito decorrente da aplicação.",
+  "options": [
+   "Mudança de Estimativa / deve-se refazer os balanços patrimoniais dos anos anteriores.",
+   "Mudança de Estimativa / deve-se utilizar a nova avaliação, a partir de 2017.",
+   "Mudança de Política Contábil / deve-se refazer os balanços patrimoniais dos anos anteriores.",
+   "Mudança de Política Contábil / deve-se utilizar a nova avaliação, a partir de 2017.",
+   "Retificação de Erro / deve-se refazer os balanços patrimoniais dos anos anteriores."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-49",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na elaboração do Balanço Patrimonial de uma entidade, o imposto sobre a renda diferido, quando ativo, deve ser contabilizado",
+  "options": [
+   "sempre como ativo circulante.",
+   "sempre como ativo realizável a longo prazo.",
+   "sempre como investimento.",
+   "como ativo circulante ou ativo realizável a longo prazo.",
+   "sempre como ativo circulante ou investimento."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-50",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, um componente dos outros resultados abrangentes.",
+  "options": [
+   "Os ganhos e as perdas atuariais em planos de pensão, com benefício definido reconhecido.",
+   "Os ganhos e as perdas decorrentes da alteração no valor justo de um ativo classificado como propriedade para investimento.",
+   "Os ganhos e as perdas com equivalência patrimonial.",
+   "O reconhecimento do valor de mercado dos instrumentos financeiros mantidos para negociação.",
+   "O efeito cambial sobre dívidas no exterior."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-51",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade emitiu uma debênture, em 2014, no valor de R$ 500.000, com juros de 8% ao ano. O valor recebido foi utilizado para a compra de máquinas, que foram utilizadas no negócio da entidade.\nEm 2017, a entidade liquidou integralmente o passivo.\nAssinale a opção que indica a classificação do resgate da debênture na Demonstração dos Fluxos de Caixa (método direto) da entidade, em 31/12/2017.",
+  "options": [
+   "Fluxo de caixa consumido pela atividade operacional.",
+   "Fluxo de caixa consumido pela atividade de investimento.",
+   "Fluxo de caixa consumido pela atividade de financiamento.",
+   "Fluxo de caixa gerado pela atividade de investimento.",
+   "Fluxo de caixa gerado pela atividade de financiamento."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-53",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na elaboração da Demonstração do Valor Adicionado de uma entidade, de acordo com o Pronunciamento Técnico CPC 09 - Demonstração do Valor Adicionado, deve ser evidenciado como Valor Adicionado recebido em transferência,",
+  "options": [
+   "a receita com a prestação de serviços.",
+   "a receita ou a despesa com equivalência patrimonial.",
+   "a receita com a venda de mercadorias.",
+   "a receita com a venda de ativo imobilizado.",
+   "o lucro com a venda de ativo imobilizado."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-54",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação à contabilização dos juros sobre capital próprio a pagar na Demonstração do Valor Adicionado, de acordo com o Pronunciamento Técnico CPC 09 - Demonstração do Valor Adicionado, assinale a afirmativa correta.",
+  "options": [
+   "Valor Adicionado recebido em transferência , na composição do valor adicionado a distribuir.",
+   "Pessoal , na Distribuição do Valor Adicionado.",
+   "Remuneração de Capitais de Terceiros , na Distribuição do Valor Adicionado.",
+   "Remuneração de Capitais Próprios , na Distribuição do Valor Adicionado.",
+   "Os juros devem ser contabilizados, apenas quando pagos."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-57",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Cia. A tem participação de 40% na Cia. B e exerce influência significativa nela.\nEm 2017, os seguintes fatos ocorreram na Cia. B:\n• Receitas operacionais à vista: R$ 24.000;\n• Receitas operacionais a prazo: R$ 4.000;\n• Despesas operacionais à vista: R$ 8.000.\n• Reconhecimento e pagamento de imposto sobre a renda e\ncontribuição social: R$ 6.800;\n• Declaração de dividendos: R$ 5.000.\nCom base nas informações acima, assinale a opção que indica o lucro líquido da Cia. A, em 31/12/2017.",
+  "options": [
+   "R$ 3.280,00.",
+   "R$ 5.280,00.",
+   "R$ 8.200,00.",
+   "R$ 10.280,00.",
+   "R$ 13.200,00."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-58",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 03/01/2015, um restaurante adquiriu uma moto para entregas, por R$ 20.000, com a intenção de utilizá-la por quatro anos e doá-la.\nEm 31/12/2016, o contador do restaurante fez o teste de recuperabilidade na moto. Na avaliação, constatou que o valor presente dos fluxos de caixa futuros esperados pelo uso da moto era de R$ 9.000. Já o valor líquido de venda na data era de R$ 11.000, sendo que para vender a moto, era necessário pintá-la, o que custaria R$ 1.500.\nAssinale a opção que indica o valor contábil da moto, em 01/01/2017.",
+  "options": [
+   "R$ 9.000,00.",
+   "R$ 9.500,00.",
+   "R$ 10.000,00.",
+   "R$ 11.000,00.",
+   "R$ 15.000,00."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-59",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade adquiriu móveis planejados para sua sala de reuniões. Os móveis custaram R$ 6.000 e o frete de R$ 200 foi pago pelo fornecedor. Além disso, a instalação dos móveis teve um custo de R$ 600. Na ocasião, estimou- se que a remoção dos móveis no final do contrato de locação do imóvel será de R$ 900.\nEm relação aos móveis adquiridos, assinale a opção que indica o valor a ser contabilizado no Ativo Imobilizado da entidade.",
+  "options": [
+   "R$ 6.000,00",
+   "R$ 6.200,00.",
+   "R$ 6.600,00.",
+   "R$ 7.500,00.",
+   "R$ 7.700,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-60",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação ao ativo intangível gerado internamente, de acordo com o Pronunciamento Técnico CPC 04 (R1) - Ativo Intangível, assinale a afirmativa correta.",
+  "options": [
+   "Os gastos com a pesquisa são contabilizados como ativo ou como despesa, dependendo da expectativa de rentabilidade futura.",
+   "Os gastos com desenvolvimento são sempre reconhecidos como ativo.",
+   "O custo deste ativo inclui os gastos diretamente atribuíveis, necessários à criação, produção e preparação para ser capaz de funcionar da forma pretendida pela administração.",
+   "A amortização é iniciada a partir do momento em que a fase de desenvolvimento estiver concluída.",
+   "O valor residual deste ativo não pode ser modificado."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-61",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação ao controle do estoque pelos métodos PEPS, UEPS e custo médio ponderado móvel, admitindo que os custos do estoque aumentam de forma contínua, assinale a afirmativa correta.",
+  "options": [
+   "O estoque final será maior quando utilizado o método do custo médio ponderado móvel.",
+   "O lucro líquido será menor quando utilizado o UEPS.",
+   "A receita de vendas será maior quando utilizado o PEPS.",
+   "O custo das mercadorias vendidas será maior, se utilizado o PEPS.",
+   "O lucro antes do imposto sobre a renda (LAIR) será menor, se utilizado o custo médio ponderado móvel."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-63",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade efetuou um contrato de arrendamento mercantil de uma sala comercial pelo prazo de 50 anos, sendo que a propriedade da sala comercial será transferida ao arrendatário ao final do contrato.\nAssinale a opção que indica o tipo de arrendamento mercantil e a contabilização para o arrendatário, no momento da assinatura do contrato.",
+  "options": [
+   "Operacional / Ativo Realizável a Longo Prazo.",
+   "Operacional / Investimento.",
+   "Operacional / Ativo Imobilizado.",
+   "Financeiro / Ativo Realizável a Longo Prazo.",
+   "Financeiro / Ativo Imobilizado."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf",
+  "support": [
+   {
+    "text": "E) D – Clientes: 100; C – Receita: 100."
+   }
+  ]
+ },
+ {
+  "id": "mpalcontador-2018-64",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade recebeu uma subvenção governamental por meio de um terreno para uso em suas atividades.\nDe acordo com o Pronunciamento Técnico CPC 07 (R1) - Subvenção e Assistência Governamentais, o terreno deve ser reconhecido pelo",
+  "options": [
+   "custo.",
+   "custo histórico corrigido.",
+   "custo corrente de reposição.",
+   "valor justo.",
+   "valor realizável líquido."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-65",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na decisão sobre a divulgação de determinada política contábil em nota explicativa, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, a administração de uma entidade deve considerar",
+  "options": [
+   "se a divulgação irá proporcionar aos usuários melhor compreensão da forma em que as transações estão refletidas no desempenho e na posição financeira relatadas.",
+   "se o Comitê de Pronunciamentos Contábeis (CPC) exige a divulgação em seus pronunciamentos técnicos, orientações e interpretações.",
+   "se os órgãos reguladores relacionados à entidade exigem a divulgação.",
+   "se os montantes associados a períodos anteriores e ao atual estão atualizados monetariamente.",
+   "se os concorrentes costumam divulgar a política contábil em questão."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-66",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/06/2015, uma sociedade empresária comprou uma máquina para produção de canetas por R$ 220.000. Na data, ela estimativa utilizar a máquina por cinco anos e vende-la por R$ 20.000.\nA sociedade empresária estimava utilizar a máquina para produzir um milhão de canetas, do seguinte modo:\n• 2015: 70.000\n• 2016: 100.000\n• 2017: 250.000\n• 2018: 250.000\n• 2019: 300.000\n• 2020: 30.000.\nAssinale a opção que indica o valor da depreciação acumulada da sociedade empresária, em 31/12/2017, admitindo que esta usa o método do benefício gerado para depreciar os seus ativos imobilizados e que as previsões se confirmaram.",
+  "options": [
+   "R$ 50.000,00.",
+   "R$ 70.000,00.",
+   "R$ 84.000,00.",
+   "R$ 92.400,00.",
+   "R$ 100.000,00."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-67",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade adquiriu, em 02/01/2013, um veículo para utilizar em seus negócios por R$ 40.000. A entidade estimava que a vida útil econômica do veículo era de dez anos, no entanto, só pretendia utilizá-lo por seis anos e doá-lo. O veículo era utilizado para transporte dos funcionários na cidade do Rio de Janeiro.\nEm 02/01/2016, a entidade passou a oferecer serviços apenas em alguns bairros da cidade, de modo que a entidade reavaliou a vida útil econômica do veículo e estimou utilizá-lo por mais cinco anos.\nAssinale a opção que indica a depreciação acumulada do veículo, em 31/12/2017, admitindo que a entidade utiliza o método das quotas constantes e que não houve ajustes decorrentes do teste de recuperabilidade.",
+  "options": [
+   "R$ 20.000,00.",
+   "R$ 23.200,00.",
+   "R$ 25.000,00.",
+   "R$ 28.000,00.",
+   "R$ 33.333,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-68",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica, na elaboração do Balanço Patrimonial de uma sociedade empresária, o que deve ser contabilizado como Disponibilidades.",
+  "options": [
+   "O numerário em trânsito decorrente de remessas para filiais.",
+   "Os saldos de contas mantidas em bancos em liquidação.",
+   "Os saldos de contas mantidas em bancos sob intervenção.",
+   "Os depósitos vinculados à liquidação de empréstimos.",
+   "Os depósitos com restrição de movimentação por força de cláusula contratual de financiamento."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-69",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação à análise das demonstrações contábeis com base em indicadores, assinale a afirmativa correta.",
+  "options": [
+   "Os indicadores de liquidez avaliam o desempenho global da entidade, em termos de capacidade de gerar lucros.",
+   "Os indicadores de endividamento medem a posição financeira da entidade, em termos de capacidade de pagamento.",
+   "Os indicadores de lucratividade avaliam o desempenho global da entidade, em termos de capacidade de remunerar o capital aplicado nela.",
+   "Os indicadores de rentabilidade avaliam a segurança oferecida pela entidade aos capitais alheios.",
+   "Os indicadores de prazos médios medem o ciclo operacional da entidade."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-70",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 2017 os sócios de uma sociedade empresária aumentaram seu capital social, por meio da integralização de R$ 100.000 em terrenos, para serem utilizados nos negócios da sociedade empresária.\nAssinale a opção que indica o impacto gerado pelo aumento do capital social nos indicadores da sociedade empresária, no momento da integralização.",
+  "options": [
+   "Aumento no índice de liquidez corrente e diminuição no índice de endividamento geral.",
+   "Aumento no índice de liquidez geral e diminuição no índice de rentabilidade do ativo.",
+   "Aumento no índice de liquidez corrente e aumento no índice de liquidez geral.",
+   "Diminuição no índice de endividamento geral e diminuição no índice de rentabilidade do patrimônio líquido.",
+   "Diminuição no índice de composição do endividamento e diminuição no índice de liquidez seca."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-71",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária apresentou indicador de liquidez imediata de 0,5, em 2016, e de 0,9, em 2017.\nAssinale a opção que indica uma possível causa para o aumento.",
+  "options": [
+   "Contração de empréstimo bancário de longo prazo.",
+   "Venda a prazo de ativo imobilizado.",
+   "Compra à vista de estoque.",
+   "Reconhecimento do teste de recuperabilidade de ativo imobilizado.",
+   "Reconhecimento de salários a pagar."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalcontador-2018-72",
+  "exam": "mpalcontador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Contador do Ministério Público",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um consultor analisou as demonstrações contábeis de diferentes sociedades empresárias, de modo a redigir um parecer sobre a situação contábil. Na análise, o consultor não efetuou ajustes relacionados ao impacto da inflação.\nA falta do ajuste provocou erros, principalmente em relação à análise",
+  "options": [
+   "horizontal.",
+   "vertical.",
+   "de liquidez.",
+   "de endividamento.",
+   "de lucratividade."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/10_MPAL2018_Contador_do_Ministerio_Publico_(NS09)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ }
+]

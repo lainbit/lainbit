@@ -1,0 +1,633 @@
+[
+ {
+  "id": "tcetoauditordireito-2022-26",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João, prefeito do Município Beta, logo após ser reeleito para o segundo mandato consecutivo à frente do Poder Executivo desse ente federativo, se reuniu com sua equipe com o objetivo de traçar a estratégia a ser adotada para a eleição subsequente. Afinal, o seu crescente prestígio lhe dava esperança de continuar a exercer a representatividade popular."
+   }
+  ],
+  "statement": "Ao consultar os seus assessores a respeito da possibilidade de ser eleito para um novo mandato, foi-lhe corretamente respondido que a ordem constitucional somente permite:",
+  "options": [
+   "duas reeleições para a chefia do Poder Executivo, logo, João poderia concorrer ao cargo de prefeito do Município Beta na próxima eleição;",
+   "uma reeleição para a chefia do Poder Executivo, de modo que João não poderia concorrer a nenhum cargo eletivo dessa natureza, qualquer que fosse o ente e o nível federativo;",
+   "uma reeleição para cargo, da mesma natureza, de chefe do Poder Executivo, de modo que João apenas não poderia concorrer, na próxima eleição, ao cargo de prefeito municipal, ainda que em Município diverso;",
+   "uma reeleição, no mesmo Município, para a chefia do Poder Executivo, mas João pode concorrer ao cargo de prefeito municipal em Município diverso;",
+   "uma reeleição para a chefia do Poder Executivo, estando o respectivo agente inelegível para qualquer cargo eletivo na eleição subsequente."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-27",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O governador do Estado Alfa foi cientificado de que o Município Beta, situado em seu território, não pagava, há três anos, a dívida decorrente de contratos de financiamento com instituições financeiras governamentais, que tinham por objetivo viabilizar a realização de obras públicas. A ausência de pagamento não decorria de força maior, mas, sim, de opção política do prefeito municipal."
+   }
+  ],
+  "statement": "Considerando a narrativa, essa espécie de dívida é considerada:",
+  "options": [
+   "flutuante e pode ensejar a decretação da intervenção espontânea;",
+   "fundada e pode ensejar a decretação da intervenção espontânea;",
+   "fundada e somente pode ensejar a decretação da intervenção provocada;",
+   "flutuante e somente pode ensejar a decretação da intervenção provocada;",
+   "mobiliária e somente pode ensejar a decretação da intervenção provocada."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-28",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Maria, procuradora-chefe do Município Alfa, foi consultada no corrente mês, pelo prefeito municipal, a respeito dos requisitos de ordem formal a serem observados caso se decidisse pela instituição de um regime próprio de previdência social em âmbito municipal. Maria respondeu, corretamente, que:",
+  "options": [
+   "é vedada a instituição de regime dessa natureza;",
+   "regime dessa natureza pode ser instituído por lei ordinária municipal, observada a simetria com o regime geral de previdência social;",
+   "regime dessa natureza só pode ser instituído pela lei orgânica municipal, observados os balizamentos estabelecidos em lei complementar nacional;",
+   "regime dessa natureza pode ser instituído por lei ordinária municipal, observados os balizamentos estabelecidos em lei complementar nacional;",
+   "regime dessa natureza só pode ser instituído por lei complementar municipal, observados os balizamentos estabelecidos em lei ordinária nacional."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-29",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Após um acordo entre as lideranças partidárias, 27 senadores requereram a criação de uma comissão parlamentar de inquérito (CPI) com o objetivo de apurar notícias de que determinados ilícitos estavam sendo praticados no âmbito de uma autarquia federal. Alguns dos subscritores do requerimento almejavam que a CPI, uma vez instalada, determinasse (1) a interceptação telefônica dos suspeitos da prática de ilícitos e (2) a quebra do seu sigilo bancário. À luz da sistemática constitucional, é correto afirmar que o número de assinaturas:",
+  "options": [
+   "impõe a criação da CPI, cuja instalação não pode ser obstada pela maioria parlamentar ou por órgão diretivo do Senado, sendo que apenas a medida alvitrada em 1 poderia ser adotada;",
+   "impõe a criação da CPI, cuja instalação não pode ser obstada pela maioria parlamentar ou por órgão diretivo do Senado, sendo que apenas a medida alvitrada em 2 poderia ser adotada;",
+   "é insuficiente para a criação da CPI, sendo que, caso uma CPI fosse criada e instalada, as medidas alvitradas em 1 e 2 poderiam ser adotadas;",
+   "é insuficiente para a criação da CPI, sendo que, caso uma CPI fosse criada e instalada, apenas a medida alvitrada em 2 poderia ser adotada;",
+   "é suficiente para o conhecimento do requerimento, mas a criação e consequente instalação da CPI dependem de deliberação da maioria, sendo que apenas a medida alvitrada em 2 poderia ser adotada."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-30",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O juízo de direito de primeira instância, em decisão confirmada pelo Tribunal de Justiça do Estado Alfa, proferiu decisão em que foi negada a legitimidade do Tribunal de Contas Estadual para executar as decisões que proferira, aplicando a sanção de multa aos ordenadores de despesa municipais que causaram danos ao erário municipal."
+   }
+  ],
+  "statement": "À luz da sistemática vigente, esse entendimento se mostra:",
+  "options": [
+   "certo, pois a execução deveria ser promovida pelo Ministério Público de Contas;",
+   "certo, pois a execução deveria ser promovida pela Procuradoria do Estado;",
+   "errado, pois a multa consubstancia medida punitiva, que deve ser recolhida aos cofres do respectivo Tribunal de Contas;",
+   "errado, pois a multa consubstancia medida punitiva, que deve ser recolhida aos cofres do Estado, por iniciativa do Tribunal de Contas;",
+   "certo, pois a execução deveria ser promovida pela Procuradoria do Município a que está vinculado o respectivo ordenador."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-31",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O prefeito do Município Alfa consultou sua assessoria a respeito da possibilidade de ser majorado o valor venal dos imóveis, via decreto, sem a prévia aprovação de lei que autorizasse essa prática. A consulta do prefeito estava diretamente relacionada à conhecida defasagem do valor venal, o que vinha diminuindo a arrecadação do imposto sobre a propriedade predial e territorial urbana, e à forte mobilização da oposição no âmbito da Câmara Municipal, impedindo a aprovação de uma lei com esse objetivo. A assessoria respondeu, corretamente, que:",
+  "options": [
+   "a majoração do valor venal do imóvel, por estar dissociada do fato gerador do referido imposto, pode ser realizada via decreto;",
+   "qualquer majoração do valor venal do imóvel, ainda que adstrita à correção pelo índice inflacionário anual, exige lei em sentido formal;",
+   "a majoração do valor venal do imóvel, caso se mantenha adstrita à correção pelo índice inflacionário anual, independe de lei em sentido formal;",
+   "na ponderação entre os princípios envolvidos, deve preponderar o interesse público na arrecadação, o que autoriza a majoração do valor venal via decreto;",
+   "está ínsita na competência tributária a adoção dos meios necessários à sua efetivação, de modo que a majoração do valor do imposto, via decreto, decorre da sua criação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-32",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O Estado Alfa editou norma, por meio de emenda à sua Constituição estadual, estabelecendo que o teto remuneratório dos servidores públicos do Estado e dos Municípios é o subsídio mensal dos desembargadores do Tribunal de Justiça."
+   }
+  ],
+  "statement": "De acordo com a jurisprudência do Supremo Tribunal Federal, a citada norma:",
+  "options": [
+   "é inconstitucional, pois o teto aplicável aos servidores municipais é, em regra, o subsídio do prefeito;",
+   "é constitucional, pois se trata da aplicação do subteto facultativo único para todos os poderes do Estado e dos correlatos Municípios;",
+   "deve ser objeto de interpretação conforme a Constituição da República de 1988, de maneira que o mencionado teto remuneratório não se aplique aos subsídios dos membros dos poderes;",
+   "deve ser objeto de interpretação conforme a Constituição da República de 1988, de maneira que o mencionado teto remuneratório seja limitado a 95% do subsídio mensal dos ministros do Supremo Tribunal Federal;",
+   "é materialmente constitucional, por tratar do tema nos limites autorizados pela Constituição da República de 1988, mas formalmente inconstitucional, pois, em relação aos Municípios, seria necessária emenda às respectivas leis orgânicas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-33",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Município Gama deseja realizar a aquisição de imóvel, cujas características de instalações e de localização tornam necessária sua escolha. Assim sendo, o Município instaurou processo administrativo, no bojo do qual foi certificada a inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto e foram apresentadas as justificativas que demonstram a singularidade do imóvel a ser comprado pela Administração e que evidenciam vantagem para ela."
+   }
+  ],
+  "statement": "No caso em tela, de acordo com a nova Lei de Licitações e Contratos (Lei nº 14.133/2021), a aquisição ocorrerá mediante:",
+  "options": [
+   "dispensa de licitação, devendo haver prévias avaliação do bem, autorização legislativa e homologação da compra pelo Tribunal de Contas do Estado;",
+   "dispensa de licitação, devendo haver prévias avaliação do bem e autorização legislativa, assim como demonstração de que o valor a ser gasto está compatível com o valor de mercado;",
+   "dispensa de licitação, devendo haver prévias avaliação do bem e autorização do Tribunal de Contas do Estado, assim como demonstração de que o valor a ser gasto está compatível com o valor de mercado;",
+   "inexigibilidade de licitação, devendo haver prévias avaliação do bem e autorização legislativa, assim como demonstração de que o valor a ser gasto está compatível com o valor de mercado;",
+   "inexigibilidade de licitação, devendo haver avaliação prévia do bem, do seu estado de conservação, dos custos de adaptações, quando imprescindíveis às necessidades de utilização, e do prazo de amortização dos investimentos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-34",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O Tribunal de Contas do Estado Beta aplicou ao prefeito João, do Município Alfa, multa em razão de danos causados ao erário municipal. A decisão do Tribunal de Contas já transitou em julgado, mas João não pagou a multa."
+   }
+  ],
+  "statement": "Consoante atual jurisprudência do Supremo Tribunal Federal, no caso em tela, quem tem legitimidade para executar o crédito decorrente da multa aplicada a João é o:",
+  "options": [
+   "Estado Beta.",
+   "Município Alfa;",
+   "Tribunal de Contas do Estado Beta, por meio de sua Procuradoria-Geral;",
+   "Tribunal de Contas do Estado Beta, por meio do Ministério Público de Contas;",
+   "Tribunal de Contas do Estado Beta, por meio do conselheiro relator do processo de onde se originou a aplicação da multa."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-35",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "José, prefeito do Município Delta, de forma dolosa, praticou ação que ensejou, efetiva e comprovadamente, perda patrimonial do Município, na medida em que, consciente e voluntariamente, realizou operação financeira sem observância das normas legais, causando dano ao erário."
+   }
+  ],
+  "statement": "Consoante dispõe a Lei de Improbidade Administrativa, com redação atual dada pela Lei nº 14.230/2021, em tese, José:",
+  "options": [
+   "não praticou ato de improbidade administrativa, por falta de adequação típica, mas é passível de responsabilização pelo Tribunal de Contas estadual;",
+   "não praticou ato de improbidade administrativa, por revogação do tipo anterior que considerava a conduta praticada como ato ímprobo, mas pode lhe ser imputado crime de responsabilidade;",
+   "praticou ato de improbidade administrativa e é inviável qualquer tipo de transação, diante da indisponibilidade do direito sancionador, de maneira que José está sujeito, entre outras sanções, à perda da função pública e suspensão dos direitos políticos;",
+   "praticou ato de improbidade administrativa e, caso preenchidos os requisitos legais, é possível a celebração de termo de ajustamento de conduta com o Tribunal de Contas, ouvido o Ministério Público que se manifestará acerca do valor do dano ao erário, com indicação dos parâmetros utilizados, no prazo de trinta dias;",
+   "praticou ato de improbidade administrativa e, caso preenchidos os requisitos legais, é possível a celebração de acordo de não persecução cível com o Ministério Público, circunstância em que, para fins de apuração do valor do dano a ser ressarcido, deve ser realizada a oitiva do Tribunal de Contas, que se manifestará, com indicação dos parâmetros utilizados, no prazo de noventa dias."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-37",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas. Nesse sentido, a Lei de Introdução às Normas do Direito Brasileiro (Decreto-Lei nº 4.657/1942, com redação dada pela Lei nº 13.655/2018) dispõe que, em qualquer órgão ou Poder, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna:",
+  "options": [
+   "poderá ser precedida de consulta pública para manifestação de interessados, exclusivamente por meio eletrônico e pelo prazo mínimo de trinta dias, caso haja recomendação do órgão de controle interno;",
+   "deverá ser precedida de consulta pública para manifestação de interessados, caso haja recomendação do órgão de controle externo, sob pena de nulidade do ato normativo, por abuso de poder, na modalidade desvio de competência;",
+   "deverá ser precedida de consulta pública para manifestação de interessados, para o exercício regular e legítimo do poder administrativo disciplinar, que embasa diretamente a edição de atos normativos;",
+   "poderá ser precedida de consulta pública para manifestação de interessados, e a convocação conterá a minuta do ato normativo e fixará o prazo e demais condições da consulta pública, observadas as normas legais e regulamentares específicas, se houver;",
+   "deverá ser precedida de consulta pública para manifestação de interessados, caso haja recomendação do órgão de controle externo, sob pena de nulidade do ato normativo, por abuso de poder, na modalidade desvio de finalidade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-46",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A sociedade empresária XYZ Ltda. possuía débitos de taxas estaduais e resolveu aderir a um programa de parcelamento de débitos tributários inscritos em dívida ativa previsto em lei específica do Estado Alfa."
+   }
+  ],
+  "statement": "Diante desse cenário e à luz do Código Tributário Nacional, é correto afirmar que:",
+  "options": [
+   "o momento da concessão de tal parcelamento é causa de extinção do crédito tributário;",
+   "XYZ Ltda. fará jus a uma certidão positiva com efeitos de negativa durante a pendência de tal parcelamento;",
+   "a dívida ativa regularmente inscrita goza da presunção de certeza e liquidez, mas sem efeito de prova pré-constituída;",
+   "não podem ser aplicadas subsidiariamente ao parcelamento as disposições relativas à moratória previstas no Código Tributário Nacional;",
+   "durante tal parcelamento, fica suspenso o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito está sendo parcelado."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-47",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Quanto às imunidades constitucionais de tributos relacionados ao prédio-sede do Tribunal de Contas do Estado Beta, de propriedade do mesmo Estado, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Há imunidade quanto à contribuição municipal para o custeio dos serviços de iluminação pública incidente sobre o consumo de energia deste prédio-sede de Tribunal de Contas Estadual."
+   },
+   {
+    "text": "II. Não há imunidade quanto à taxa municipal de coleta de lixo domiciliar proveniente deste prédio-sede de Tribunal de Contas Estadual."
+   },
+   {
+    "text": "III. Há imunidade quanto à contribuição de melhoria municipal instituída para fazer face ao custo de obras públicas de que decorra valorização imobiliária deste prédio-sede de Tribunal de Contas Estadual."
+   }
+  ],
+  "statement": "Está correto o que se afirma em:",
+  "options": [
+   "somente I;",
+   "somente II;",
+   "somente III;",
+   "somente I e III;",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-48",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O presidente da República, por meio de decreto publicado no Diário Oficial da União em janeiro de 2022, visando a estimular o consumo, reduziu para zero a alíquota do Imposto sobre Produtos Industrializados (IPI) referente a certos produtos eletrodomésticos, a contar da data de sua publicação."
+   }
+  ],
+  "statement": "Diante desse cenário, o referido decreto:",
+  "options": [
+   "não poderia reduzir a zero tal alíquota;",
+   "violou o princípio da legalidade tributária;",
+   "poderia elevar a alíquota do IPI, mas não reduzi-la;",
+   "não violou o princípio da anterioridade tributária nonagesimal;",
+   "violou o princípio da anterioridade tributária do exercício financeiro seguinte."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-49",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Zelinda e Cláudio compareceram ao cartório para celebrar contrato de compra e venda de imóvel, tendo declarado, para fins de lavratura da escritura pública, que o preço pago por Zelinda seria de R$ 1.200.000,00 em troca da transferência da propriedade do apartamento de Cláudio. Entretanto, o que seria efetivamente pago, conforme avençado entre os dois, era o valor de R$ 2.000.000,00, que foi o montante efetivamente recebido por Cláudio de Zelinda: o acordo entre as partes para a declaração de valor menor tinha por objetivo pagar menos impostos. Nesse caso, ocorreu:",
+  "options": [
+   "fraude contra credores;",
+   "dolo;",
+   "lesão;",
+   "simulação;",
+   "estado de perigo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-51",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "A JPD está sendo cobrada por uma multa contratual de dez mil reais em virtude de não ter cumprido pontualmente sua obrigação de fornecer à LMT determinado maquinário. A cobrança é objeto de litígio judicial, pois a JPD alega que a multa é excessiva, enquanto a LMT, ao contrário, reputa o valor insuficiente para cobrir seus prejuízos e requer majoração. Sobre o caso, é correto afirmar que:",
+  "options": [
+   "a redução equitativa da multa pode ser realizada de ofício pelo juiz, se reputá-la manifestamente excessiva, tendo em vista a natureza e a finalidade da obrigação;",
+   "não será possível a redução judicial da multa se houver cláusula expressa afastando essa possibilidade, tendo em vista se tratar de contrato paritário;",
+   "caso comprovado que a multa não é suficiente para cobrir o prejuízo da LMT, será cabível indenização suplementar, salvo cláusula em sentido contrário;",
+   "o juiz poderá reduzir a multa a zero, afastando sua cominação, se o credor não for capaz de provar ter sofrido qualquer prejuízo em decorrência do inadimplemento;",
+   "o valor da multa somente poderá ser reduzido em caso de cumprimento parcial da obrigação que ela garante."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-52",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Quando a Gama S/A, firma de contabilidade, decidiu fechar seu escritório no centro de Palmas, optou por vender as três impressoras seminovas que lá se encontravam. A Grafet Ltda. comprou as três, mas constatou problemas após recebê-las. O rolamento interno da impressora X estava desgastado pelo uso, embora isso não chegasse a prejudicar a impressão ou o seu valor. A bandeja externa de papel da impressora Y estava quebrada e não encaixava mais na máquina, tanto que foi recebida em separado. A impressora Z, por sua vez, funcionou bem durante uma semana, mas depois parou: o técnico chamado informou que a causa do defeito foi um cabeçote interno, que deveria ter sido substituído há pelo menos seis meses."
+   }
+  ],
+  "statement": "Diante disso, a Grafet pode enjeitar, por vício redibitório:",
+  "options": [
+   "a impressora X;",
+   "as impressoras X e Y;",
+   "a impressora Y;",
+   "as impressoras Y e Z;",
+   "a impressora Z."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-53",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Marcelo adquiriu há mais de três anos uma casa de veraneio no campo. Entretanto, nunca ocupou ou exerceu quaisquer atos de posse sobre o bem. Até o momento, todavia, ninguém mais veio a apossar-se do bem, estando ainda desocupado."
+   }
+  ],
+  "statement": "Caso a conduta de Marcelo venha a ser considerada abandono do bem, ele poderá ser arrecadado pelo(a):",
+  "options": [
+   "União, caso se trate de imóvel urbano, onde quer que ele se localize;",
+   "Estado, caso se trate de imóvel urbano e se encontre na respectiva circunscrição;",
+   "Município ou Distrito Federal, caso se trate de imóvel urbano e se encontre na respectiva circunscrição;",
+   "Estado, caso se trate de imóvel rural e se encontre na respectiva circunscrição;",
+   "Município ou Distrito Federal, caso se trate de imóvel rural e se encontre na respectiva circunscrição."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-54",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Astolfo e Maria casaram-se sob o regime da comunhão parcial de bens. Na constância do casamento, Astolfo ganhou um barco em um sorteio no clube e recebeu um sítio de presente de seu pai; Maria recebeu um apartamento por herança de sua mãe e comprou uma casa."
+   }
+  ],
+  "statement": "Na hipótese de divórcio, serão considerados bens comuns somente:",
+  "options": [
+   "a casa;",
+   "o apartamento;",
+   "o barco e o sítio;",
+   "o barco e a casa;",
+   "o sítio, o apartamento e a casa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-55",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "No tocante à extinção da punibilidade penal, é correto afirmar que:",
+  "options": [
+   "no crime de peculato culposo, a reparação do dano, se realizada após a sentença irrecorrível, acarreta a extinção da punibilidade;",
+   "nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão;",
+   "no crime de apropriação indébita previdenciária, extingue-se a punibilidade com o pagamento das contribuições devidas à previdência social, se realizado após o início da ação fiscal;",
+   "nos crimes contra a administração pública, estende-se o perdão judicial aos demais participantes do crime, em razão de se tratar de circunstância pessoal;",
+   "nos crimes contra a ordem tributária, o pagamento integral do tributo, após a sentença condenatória irrecorrível, implica extinção da punibilidade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-56",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "A prefeita Rebeca, juntamente com a secretária municipal Raquel, em perfeita comunhão de ações e desígnios, com vistas a direcionarem determinado procedimento licitatório à empresa de Renato, empresário e parente em comum de ambas, ofereceram vantagem econômica consistente em R$ 50.000,00 à licitante e empresária Sofia para que esta desistisse da licitação. Sofia desistiu em razão de ter aceitado o referido valor, sendo o certame licitatório vencido pela empresa de Renato."
+   }
+  ],
+  "statement": "Sob o prisma penal, é correto afirmar, em relação às condutas de Rebeca, Raquel e Sofia, que:",
+  "options": [
+   "Rebeca e Raquel cometeram o crime de corrupção ativa, e Sofia, o de corrupção passiva;",
+   "Rebeca e Raquel cometeram o crime de afastamento de licitante, e Sofia, o de corrupção ativa;",
+   "Rebeca e Raquel cometeram o crime de afastamento de licitante, e a conduta de Sofia é penalmente atípica;",
+   "Rebeca e Raquel cometeram o crime de afastamento de licitante, e Sofia, o de corrupção passiva;",
+   "Rebeca e Raquel cometeram o crime de afastamento de licitante, e Sofia incorre nas mesmas penas do crime de afastamento de licitante."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-57",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação à prescrição como causa de extinção da punibilidade, é correto afirmar que:",
+  "options": [
+   "os prazos prescricionais previstos para as penas privativas de liberdade não se aplicam às penas restritivas de direito;",
+   "o prazo prescricional começa a correr, antes de a sentença transitar em julgado, nos crimes permanentes, do dia em que cessou a permanência;",
+   "os prazos prescricionais se reduzem de 1/3 se o criminoso era, ao tempo do crime, maior de 70 anos;",
+   "o curso do prazo prescricional se interrompe pelo oferecimento da denúncia;",
+   "a prescrição da pena de multa ocorrerá em três anos quando a multa for a única pena cominada ou aplicada."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-58",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "A respeito das normas e princípios que regem a aplicação da lei penal no tempo e no espaço, é correto afirmar que:",
+  "options": [
+   "admite-se sejam as normas penais incriminadoras criadas por lei, medida provisória ou decreto legislativo;",
+   "considera-se praticado o crime no momento de seu resultado, ainda que outro seja o momento da ação ou omissão;",
+   "aplica-se a lei penal incriminadora mais gravosa a fatos anteriores já decididos por sentença condenatória transitada em julgado;",
+   "aplicam-se as regras gerais do Código Penal aos crimes previstos em lei especial, se esta dispuser de maneira diversa;",
+   "aplica-se a lei penal temporária, embora decorrido o período de sua duração, aos fatos praticados durante a sua vigência."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ },
+ {
+  "id": "tcetoauditordireito-2022-60",
+  "exam": "tcetoauditordireito",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo - Direito",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Relativamente às condutas que caracterizam o crime de lavagem de dinheiro previsto na Lei nº 9.613/1998, é correto afirmar que:",
+  "options": [
+   "a infração penal antecedente deve ser crime punido com reclusão e gerar proveito econômico àquele que pratica o crime de lavagem;",
+   "não se punem as formas tentadas das condutas que consubstanciam o crime de lavagem de dinheiro;",
+   "a pena será aumentada de 1/3 a 2/3 se o crime for cometido por intermédio de organização criminosa;",
+   "não se pune a dissimulação de valores provenientes de infração penal quando são convertidos em ativos lícitos;",
+   "extinta a punibilidade da infração penal antecedente, deixa de ser punível o crime de lavagem de dinheiro."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_controle_externo_-_direitoauddireito_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tceto2022_gabarito_definitivo_164151578464.pdf"
+ }
+]

@@ -1,0 +1,559 @@
+[
+ {
+  "id": "aleroestatistica-2026-42",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sorteiam-se ao acaso dois números inteiros diferentes no intervalo [1; 8]. A probabilidade de que a soma desses dois números seja maior do que 13 é aproximadamente igual a",
+  "options": [
+   "0,027.",
+   "0,036.",
+   "0,071.",
+   "0,103.",
+   "0,140."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-43",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A e B são dois eventos tais que P[A] = 0,7 e P[B] = 0,2. Os valores mínimo e máximo de P[A∪B] são, respectivamente,",
+  "options": [
+   "0,2 e 0,7.",
+   "0,7 e 0,9.",
+   "0,5 e 0,9.",
+   "0,2 e 0,9.",
+   "0,5 e 0,7."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-44",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dois dados honestos I e II serão lançados e os números obtidos em suas faces superiores serão registrados."
+   },
+   {
+    "text": "Sejam:"
+   },
+   {
+    "text": "X: o número obtido no dado I."
+   },
+   {
+    "text": "Y: o valor absoluto da diferença entre os dois números obtidos."
+   }
+  ],
+  "statement": "A média e a variância de X são, respectivamente,",
+  "options": [
+   "3,5 e 27/6.",
+   "21/6 e 105/36.",
+   "3,5 e 35/6.",
+   "21/6 e 35/6.",
+   "3 e 27/6."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-45",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dois dados honestos I e II serão lançados e os números obtidos em suas faces superiores serão registrados."
+   },
+   {
+    "text": "Sejam:"
+   },
+   {
+    "text": "X: o número obtido no dado I."
+   },
+   {
+    "text": "Y: o valor absoluto da diferença entre os dois números obtidos."
+   }
+  ],
+  "statement": "A média de Y vale",
+  "options": [
+   "42/36.",
+   "54/36.",
+   "60/36.",
+   "70/36.",
+   "96/36."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-50",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória X tem função de densidade de probabilidade dada por f(x) = |1 – x|, 0 < x < 2, f(x) = 0, nos demais casos. O valor esperado de X é igual a",
+  "options": [
+   "1.",
+   "3/2.",
+   "4/3.",
+   "5/4.",
+   "2."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-51",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória X tem média desconhecida μ e variância igual a 25. Se uma amostra aleatória simples de tamanho n = 225 for obtida, a probabilidade de que o valor da média amostral não se afaste do de μ por mais do que 0,5 é aproximadamente igual a",
+  "options": [
+   "80%.",
+   "87%.",
+   "90%.",
+   "95%.",
+   "99%."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-55",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie as seguintes afirmativas, a respeito de estimadores de máxima verossimilhança (e.m.v.), e assinale (V) para a verdadeira e (F) para a falsa. ( ) O e.m.v. de um parâmetro θ é não tendencioso para θ. ( ) A variância de um e.m.v. de um parâmetro θ é mínima na classe dos estimadores não tendenciosos de θ. ( ) Todo estimador de máxima verossimilhança de uma parâmetro θ unidimensional é uma estatística suficiente. As afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "F – F – V.",
+   "V – F – F.",
+   "V – V – F.",
+   "V – F – V."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-56",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O critério de fatorização para uma estatística suficiente diz que se X1,..., Xn é uma amostra aleatória de tamanho n de uma densidade f de parâmetro θ, então uma estatística S = s(X1,..., Xn) é suficiente se, e apenas se, a densidade conjunta Πf(xi; θ) fatora como f(x1,...,xn; θ) = g(s; θ)h(x1,...,xn) em que",
+  "options": [
+   "a função h(x1,...,xn) é uma função que não depende de θ e a função g(s(x1, ..., xn; θ) depende de x1,...,xn por meio da função s e de θ.",
+   "a função h(x1,...,xn) é uma função que pode não depender de θ e a função g(s(x1, ..., xn; θ) depende de x1,...,xn apenas por meio da função s e de θ.",
+   "a função h(x1,...,xn) é uma função que pode não depender de θ e a função g(s(x1, ..., xn; θ) depende de x1,...,xn apenas por meio da função s.",
+   "a função h(x1,...,xn) é uma função que não depende de θ e a função g(s(x1, ..., xn; θ) depende de x1,...,xn apenas por meio da função s e de θ.",
+   "a função h(x1,...,xn) é uma função não negativa que não depende de θ e a função g(s(x1, ..., xn; θ) é não negativa e só depende de x1,...,xn por meio da função s."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-57",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha uma amostra aleatória simples X1, X2, X3, X4 seja obtida de uma variável aleatória populacional com média μ. Avalie se os seguintes estimadores são não tendenciosos para μ: T1 = (X1 + X2 + X3 + X4)/4 T2 = (2X1 - 3X2 + 3X3 - 2X4)/4 T3 = (X1 + 2X2 + 3X3 + 4X4)/10 T4 = X1 São de fato não tendenciosos para μ:",
+  "options": [
+   "X1 e X2, apenas.",
+   "X3 e X4, apenas.",
+   "X1, X2 e X3, apenas.",
+   "X1, X3 e X4, apenas.",
+   "X1, X2, X3 e X4."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-58",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória populacional tem média desconhecida μ e variância que pode ser suposta igual a 100. O tamanho n da amostra aleatória simples necessário pra que possamos garantir, com ao menos 90% de confiança, que o valor da média amostral não se afastará do valor de μ por mais de 0,4 unidade é, no mínimo, igual a",
+  "options": [
+   "936.",
+   "1.088.",
+   "1.246.",
+   "1.681.",
+   "4.560."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-60",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para se estimar a proporção p de eleitores favoráveis a uma certa proposta urbanística numa população muito grande, uma amostra aleatória simples de 400 eleitores foi obtida e verificou-se que, dos 400, 144 eram favoráveis à proposta. Um intervalo de 95% de confiança para p será então dado, aproximadamente, por",
+  "options": [
+   "(0,15; 0,57).",
+   "(0,18; 0,54).",
+   "(0,22; 0,50).",
+   "(0,28; 0,44).",
+   "(0,31; 0,41)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-61",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma urna contém 10 bolas idênticas em volume, 4 azuis e 6 brancas. Se uma pessoa sortear ao acaso 4 dessas bolas, com reposição, a probabilidade de que ela sorteie menos de duas bolas azuis é, aproximadamente, de",
+  "options": [
+   "42%.",
+   "45%.",
+   "48%.",
+   "50%.",
+   "54%."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-64",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar H0: p = 0,5 versus H1: p = 0,8, sendo p uma probabilidade de ‘sucesso’, uma amostra aleatória simples de tamanho 5 será observada e será usado o critério que rejeita H0 se o número de ‘sucessos’ na amostra for maior ou igual a 4. A probabilidade de erro tipo I desse critério é",
+  "options": [
+   "0,1225.",
+   "0,1875.",
+   "0,2225.",
+   "0,2525.",
+   "0,3275."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-67",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar H0: μ ≤ 120 versus H1: μ > 120, sendo μ a média de uma distribuição normal com variância igual a 64, uma amostra aleatória simples de tamanho 25 foi obtida e revelou uma média amostral igual a 124. O p-valor associado ao critério de teste adequado para o problema é, aproximadamente, igual a",
+  "options": [
+   "0,006.",
+   "0,06.",
+   "0,12.",
+   "0,18.",
+   "0,24."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-68",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a hipótese nula de independência entre dois atributos A e B, uma amostra aleatória simples de n indivíduos será obtida, sendo cada indivíduo classificado de acordo com ambos os atributos. O atributo A terá seis classes distintas, mutuamente exclusivas e exaustivas; o atributo B terá cinco classes, igualmente mutuamente exclusivas e exaustivas. Se n for suficientemente grande, a estatística de teste adequada para testar essa independência terá distribuição qui-quadrado com o seguinte número de graus de liberdade:",
+  "options": [
+   "1",
+   "2",
+   "20",
+   "30",
+   "n – 1"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-69",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para testar a hipótese nula de homogeneidade H0: p1 = p2 = p3 = p4 entre as diferentes classes em que uma vaiável populacional multinomial (p1, p2, p3, p4) é classificada, uma amostra aleatória de tamanho 400 foi obtida e revelou os seguintes dados: Classe 1 2 3 4 Frequência 80 140 120 60 O valor da estatística de teste qui-quadrado adequada para testar essa homogeneidade será então, sob H0, igual a",
+  "options": [
+   "10",
+   "20",
+   "30",
+   "40",
+   "50"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-71",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação ao modelo de regressão linear simples Y = α + βX + ε , avalie se os pressupostos a seguir estão corretos.\nI. Os erros εi são não correlacionados.\nII. Os erros εi têm média 0 e variância comum σ².\nIII. Os erros εi têm distribuição Normal. Está correto o que se pressupõe em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-72",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se as seguintes distribuições pertencem à família exponencial:\nI. Bernoulli(θ) II. Poisson(λ) III. Geométrica(θ) IV. Normal(μ, 1) Pertencem de fato à família exponencial",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-73",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na estimação de uma probabilidade p de ‘sucessos’ populacional, o tamanho da amostra aleatória simples necessário para que se possa garantir, com 99% de probabilidade, que o valor da proporção de ‘sucessos’ amostral não diferirá do de p por mais de 1% é, no mínimo, igual a",
+  "options": [
+   "2.001.",
+   "4.256.",
+   "8.358.",
+   "16.641.",
+   "22.340."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-74",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A respeito do ciclo iterativo da metodologia de Box e Jenkins, avalie as afirmativas a seguir.\nI. Na etapa de Identificação busca-se determinar qual versão dos modelos de Box-Jenkins, sazonais ou não, melhor descreve o comportamento da série. A identificação do modelo a ser estimado ocorre pelo comportamento das funções de autocorrelações (ACF) e das funções de autocorrelações parciais (PACF).\nII. A etapa de Estimação consiste em estimar os parâmetros do componente autorregressivo, os parâmetros do componente de médias móveis e a variância de εt.\nIII. A etapa de Verificação é dedicada a avaliar se o modelo estimado é adequado para descrever o comportamento dos dados. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-77",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para se testar a hipótese nula de que duas amostras aleatórias simples A e B provêm de uma mesma população, será usado o teste de Wilcoxon-Mann-Whitney para dados não pareados. Os resultados foram:\n• Amostra A: 2,0; 3,4; 5,0; 4,8; 6,0; 8,0; 4,3.\n• Amostra B: 3,9; 4,5; 4,9; 6,2; 10,0; 3,1; 4,0; 9,4. O valor da estatística de teste é, nesse caso, igual a",
+  "options": [
+   "38.",
+   "40.",
+   "46.",
+   "52.",
+   "58."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-78",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação à autocorrelação, avalie as afirmativas a seguir.\nI. A autocorrelação analisa dados de séries temporais para identificar correlações em valores em diferentes pontos da série, avaliando como um valor se relaciona consigo mesmo.\nII. Na elaboração de um modelo de séries temporais, encontramos erros que aparecem devido a um componente temporal, de modo que há termos de erro que se correlacionam ao longo do tempo (erros autocorrelacionados) e, nesses casos, a solução é regredir a variável dependente em função dela mesma, utilizando atrasos temporais identificados por meio de um teste de autocorrelação.\nIII. Assim como a correlação avalia o vínculo linear entre variáveis distintas, a autocorrelação avalia a relação entre valores atrasados de uma série temporal por meio de um modelo linear. Quando os dados apresentam uma tendência, as autocorrelações para curtos intervalos de tempo geralmente são altas e positivas, já que observações próximas temporalmente costumam ter valores semelhantes. Portanto, a função de autocorrelação de uma série temporal tendenciosa tende a ter valores positivos que decrescem gradualmente com o aumento dos atrasos.\nIV. Quando os dados apresentam flutuações ou padrões sazonais, as autocorrelações serão menores nos atrasos sazonais (múltiplos do período sazonal) do que nos outros atrasos. Estão corretas as afirmativas",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ },
+ {
+  "id": "aleroestatistica-2026-79",
+  "exam": "aleroestatistica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Legislativo",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação à amostragem estratificada, avalie as afirmativas a seguir.\nI. A seleção dos elementos em cada estrato pode ser feita por meio de amostragem aleatória simples ou sistemática.\nII. A amostragem estratificada pode ser proporcional, quando o número de elementos selecionados de cada estrato é proporcional ao seu tamanho na população ou uniforme, quando os mesmos números de elementos são selecionados em cada estrato.\nIII. A amostragem estratificada proporcional possibilita resultados melhores, mas requer um prévio conhecimento da população muito apurado, de modo a bem determinar quantos são os estratos e qual o tamanho de cada estrato.\nIV. A amostragem estratificada uniforme é mais usada em estudos comparativos. Estão corretas as afirmativas",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale_ro-gabarito-definitivo.pdf"
+ }
+]

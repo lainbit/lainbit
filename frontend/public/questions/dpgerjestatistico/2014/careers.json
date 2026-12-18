@@ -1,0 +1,48 @@
+[
+ {
+  "id": "dpgerjestatistico-2014-44",
+  "exam": "dpgerjestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Técnico Superior em Estatística",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere a variável aleatória do tipo discreta(X), relativa às fases de andamento de um processo podendo assumir apenas três valores numéricos 1, 2 ou 3, conforme o mesmo esteja em conhecimento, liquidação ou execução, respectivamente. Se F(.) é a função distribuição acumulada correspondente, com F(1,17) = 0,15 e F(2,76) = 0,45. Então é verdadeiro que",
+  "options": [
+   "P(X > 1,9) = 0,75 e P(X < 2,5) = 0,60.",
+   "P(X < 2,70) < 0,45 e P(X > 1,5) = 0,85.",
+   "P(X = 1) = 0,15 e P(X=2) = 0,30.",
+   "P(X = 3) = 0,55 e E(X) = 2,70.",
+   "P(1,44 < X < 3) = 0,85 e Mo(X) = 3."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nsce015_estatistico_-_tipo_1_-_formatada.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/dpgerj_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "dpgerjestatistico-2014-61",
+  "exam": "dpgerjestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Técnico Superior em Estatística",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que, para estimar o coeficiente de variação de uma população qualquer, resolve-se utilizar o tradicional Método dos Momentos, para estimar o numerador e o denominador. Então, o estimador empregado será",
+  "options": [
+   "não-tendencioso, mas inconsistente.",
+   "tendencioso, subestimando o verdadeiro valor do parâmetro.",
+   "tendencioso, superestimando o verdadeiro valor do parâmetro.",
+   "não-tendencioso, mas ineficiente.",
+   "não-tendencioso, eficiente e consistente."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nsce015_estatistico_-_tipo_1_-_formatada.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/dpgerj_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "abreuelimaassistente-2024-16",
+  "exam": "abreuelimaassistente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Daqui a 16 anos, João terá a idade que Fábio tem hoje. Daqui a 32 anos, Fábio terá o dobro da idade atual de João. Se dividirmos a idade atual de João pela idade atual de Fábio obtemos",
+  "options": [
+   "0,50.",
+   "0,66.",
+   "0,75.",
+   "0,80.",
+   "0,82."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-socialcns400-tipo-1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pref_abreuelima_gabarito_definitivo_da0a4fs131.pdf"
+ },
+ {
+  "id": "abreuelimaassistente-2024-17",
+  "exam": "abreuelimaassistente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Na sequência a seguir, cada termo a partir do terceiro é obtido a partir dos dois termos anteriores com base em uma mesma regra aritmética. 3, 4, 7, 11, 18, 29, ... Assim, o décimo quinto termo dessa sequência é igual a",
+  "options": [
+   "1364.",
+   "1876.",
+   "2207.",
+   "3571.",
+   "6778."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-socialcns400-tipo-1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pref_abreuelima_gabarito_definitivo_da0a4fs131.pdf"
+ },
+ {
+  "id": "abreuelimaassistente-2024-18",
+  "exam": "abreuelimaassistente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma ‘capicua’ é um número que lido de trás para a frente é igual ao número original. Por exemplo, 121 e 234432 são ‘capicuas’. O número de ‘capicuas’ de quatro algarismos que podem ser formados usando-se os algarismos 0, 1, 2, 3, 4 e 5 é igual a",
+  "options": [
+   "16.",
+   "30.",
+   "48.",
+   "60.",
+   "90."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-socialcns400-tipo-1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pref_abreuelima_gabarito_definitivo_da0a4fs131.pdf"
+ },
+ {
+  "id": "abreuelimaassistente-2024-19",
+  "exam": "abreuelimaassistente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação de “Se x > 0 então y > 3” é",
+  "options": [
+   "x ≤ 0 e y ≤ 3.",
+   "x > 0 e y ≤ 3.",
+   "x > 0 ou y > 3.",
+   "y ≤ 3.",
+   "x ≤ 0 ou y ≤ 3."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-socialcns400-tipo-1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/pref_abreuelima_gabarito_definitivo_da0a4fs131.pdf"
+ }
+]

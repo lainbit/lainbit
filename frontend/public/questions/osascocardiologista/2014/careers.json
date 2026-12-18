@@ -1,0 +1,25 @@
+[
+ {
+  "id": "osascocardiologista-2014-20",
+  "exam": "osascocardiologista",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Médico Diarista - Cardiologista",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um fabricante de curativos adesivos, com a finalidade de atrair o público infantil, comercializa caixas com curativos variados nos seguintes formatos: I. Círculo com raio de 2,5 cm; II. Quadrado com lado de 4,0 cm; III. Triângulo equilátero com lado de 4,0 cm. Deseja-se cobrir completamente um corte retilíneo com comprimento de 4,5 cm usando um dos curativos citados.",
+  "options": [
+   "se apenas I for adequado.",
+   "se apenas II for adequado.",
+   "se apenas III for adequado.",
+   "se apenas I e II forem adequados.",
+   "se todos forem adequados."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco_2014_-_saude_-_nivel_superior_-_cardiologista_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/osasco/OSASCO_gabarito_definitivo_saude.pdf"
+ }
+]

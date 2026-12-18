@@ -1,0 +1,628 @@
+[
+ {
+  "id": "mpgoanalistacontabil-2022-31",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, os investidores, credores por empréstimos e outros credores existentes e potenciais são os principais usuários aos que se destinam os relatórios financeiros para fins gerais, uma vez que muitos deles",
+  "options": [
+   "têm interesse pelos relatórios como um todo.",
+   "necessitam de informações precisas para basear a sua tomada de decisão.",
+   "podem ter outra localização geográfica, necessitando de parâmetros de informação diferenciada.",
+   "são os responsáveis por grande parte do financiamento das entidades que reportam.",
+   "não podem exigir que as entidades que reportam forneçam informações diretamente a eles."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-32",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica uma transação que diminui o valor do Patrimônio Líquido de uma entidade.",
+  "options": [
+   "Compensação de prejuízo com reservas.",
+   "Pagamento ou crédito de juros sobre o capital próprio.",
+   "Transferência do saldo de outros resultados abrangentes para a conta lucros acumulados.",
+   "Reversão de reservas de capital para apropriação ao capital social.",
+   "Apropriação do lucro líquido do exercício para a formação de reservas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-35",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/01/X0, uma sociedade empresária tomou um empréstimo bancário no valor de R$6 milhões, sendo que R$3 milhões foram recebidos em 01/01/X0 e o restante será recebido em 01/01/X1. O pagamento do empréstimo será feito em parcelas semestrais ao longo de cinco anos, a partir de 01/01/X2."
+   }
+  ],
+  "statement": "Assinale a opção que indica, respectivamente, o aumento no passivo circulante e no passivo não circulante da sociedade empresária na data da contração do empréstimo.",
+  "options": [
+   "Zero e zero.",
+   "Zero e R$3 milhões.",
+   "R$3 milhões e zero.",
+   "R$3 milhões e R$3 milhões.",
+   "Zero e R$6 milhões."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-36",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária possuía um imóvel que alugava a outra pessoa jurídica. Nesse imóvel funcionava uma escola. A sociedade empresária prestava serviços de apoio à escola, sendo responsável pela administração, definição do material didático, orientação pedagógica e alimentação."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização do imóvel no balanço patrimonial da sociedade empresária, considerando as características da negociação.",
+  "options": [
+   "Ativo circulante.",
+   "Ativo realizável a longo prazo.",
+   "Propriedade para investimento.",
+   "Ativo Imobilizado.",
+   "Patrimônio Líquido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-37",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 26 (R1)-Apresentação das Demonstrações Contábeis, as circunstâncias que dão origem à divulgação separada de itens de receitas e despesas incluem as seguintes, à exceção de uma. Assinale-a.",
+  "options": [
+   "Baixas de investimento.",
+   "Baixas de itens do ativo imobilizado.",
+   "Reestruturações das atividades da entidade e reversões de quaisquer provisões para gastos de reestruturação.",
+   "Reduções nos estoques ao seu valor realizável líquido e reversões de tais reduções.",
+   "Contraprestações pagas a prestadores de serviços."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-38",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma padaria apresentou os seguintes saldos em 31/12/X0: Receita de Vendas: R$100.000; Perdas estimadas com crédito de liquidação duvidosa: R$3.000; vendas canceladas: R$10.000; custo das mercadorias vendidas: R$50.000; Receita com a venda de veículo que era utilizado para entregas: R$40.000; custo do veículo vendido: R$30.000; impostos incidentes sobre as vendas de produtos: R$15.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o lucro bruto da padaria em 31/12/X0, evidenciado em sua Demonstração do Resultado do Exercício.",
+  "options": [
+   "R$22.000.",
+   "R$25.000.",
+   "R$35.000.",
+   "R$40.000.",
+   "R$50.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-39",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária apresentava o seguinte balanço patrimonial em 31/12/X0:"
+   },
+   {
+    "text": "Caixa 800.000 Capital Social 800.000"
+   },
+   {
+    "text": "No ano de X1 aconteceram os seguintes fatos:"
+   },
+   {
+    "text": "Pagamento de dois anos de aluguel antecipado, apropriado mensalmente de forma linear a partir de 01/03/X1 por R$48.000."
+   },
+   {
+    "text": "Compra à vista de estoque por R$400.000."
+   },
+   {
+    "text": "Compra à vista de terreno por R$80.000."
+   },
+   {
+    "text": "Venda de todo o estoque por R$600.000 para recebimento em X2. A inadimplência é estimada em 4%."
+   },
+   {
+    "text": "Contração de empréstimo bancário no valor de R$50.000 e pagamento de R$5.000 a título de encargos."
+   },
+   {
+    "text": "Reconhecimento e pagamento de despesa de salários no valor de R$40.000."
+   },
+   {
+    "text": "Constatação, no teste de recuperabilidade do terreno, que este poderia trazer benefícios de R$77.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o valor total das despesas operacionais contabilizadas na Demonstração do Resultado do Exercício da sociedade empresária em 31/12/X1.",
+  "options": [
+   "R$63.000.",
+   "R$84.000.",
+   "R$87.000.",
+   "R$91.000.",
+   "R$92.000."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-40",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em janeiro de X0, uma entidade comprou, à vista, móveis para o seu escritório, por R$20.000. Na data, pagou o frete e o seguro para o transporte dos móveis até a sede da empresa, no valor de R$500 e de R$800, respectivamente."
+   }
+  ],
+  "statement": "Assinale a opção que indica o fluxo de caixa consumido, respectivamente, pela atividade operacional e pela atividade de investimento, apresentado na Demonstração dos Fluxos de Caixa da entidade, elaborada pelo Método Direto.",
+  "options": [
+   "Zero e R$21.300.",
+   "R$500 e R$20.000.",
+   "R$800 e R$20.000.",
+   "R$1.300 e R$20.000.",
+   "R$21.300 e zero."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-41",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade empresária que presta serviços contábeis aceitou pela primeira vez como cliente uma entidade sem fins lucrativos. O contrato foi firmado em 02/01/X2. O valor anual era de R$60.000 com pagamentos trimestrais de R$15.000. Em decorrência da responsabilidade social do cliente, foi incluída no contrato uma cláusula segundo a qual o preço a ser pago seria ajustado para R$20.000 caso a entidade não tivesse aumento na arrecadação anual, fato que era considerado provável."
+   }
+  ],
+  "statement": "Considerando o Pronunciamento Técnico CPC 47- Receita de Contrato com Cliente, assinale a opção que indica o parâmetro aplicável para a sociedade empresária na mensuração da receita no ano de X2.",
+  "options": [
+   "Zero.",
+   "R$5.000, mensalmente.",
+   "R$15.000, trimestralmente.",
+   "R$20.000.",
+   "R$60.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-42",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A conta Ajustes de Avaliação Patrimonial foi introduzida na contabilidade brasileira pela Lei 11.638/07."
+   }
+  ],
+  "statement": "Em relação a essa conta, é correto afirmar que",
+  "options": [
+   "sua contrapartida é uma conta redutora do ativo.",
+   "corresponde a uma conta de reserva no patrimônio líquido.",
+   "sua constituição é evidenciada na Demonstração do Resultado do Exercício.",
+   "reconhece as variações de valor atribuído a elementos do ativo e do passivo em decorrência da avaliação a valor justo.",
+   "os valores registrados na conta devem ser transferidos para o resultado do exercício no final do exercício social."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-44",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/01/X0, uma instituição financeira adquiriu o direito de administrar a folha de pagamento de uma sociedade empresária durante quatro anos por R$400.000, a serem amortizados linearmente por esse período."
+   },
+   {
+    "text": "Em 01/01/X1, a instituição financeira fez um estudo e constatou que grande parte dos funcionários não estava usando seus serviços. Na data, o banco estimou que os benefícios gerados pelo direito nos anos remanescentes eram de R$240.000. Ainda, neste ano foi lançada uma campanha publicitária, direcionada a esses funcionários, pelo custo de R$30.000."
+   },
+   {
+    "text": "Em 01/01/X2, a instituição financeira julgava que os resultados da campanha publicitária foram positivos, de modo que os benefícios gerados esperados para os anos remanescentes eram de R$250.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o valor contabilizado no Ativo Intangível da instituição financeira a título de diretos sobre a folha de pagamento da sociedade empresária, em 31/12/X1 e em 31/12/X2, respectivamente.",
+  "options": [
+   "R$140.000 e R$70.000.",
+   "R$160.000 e R$100.000.",
+   "R$160.000 e R$125.000.",
+   "R$180.000 e R$100.000.",
+   "R$200.000 e R$100.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-45",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica exemplo de itens que não são incluídos no custo dos estoques, de acordo com o Pronunciamento Técnico CPC 16 (R1) - Estoques.",
+  "options": [
+   "Custos com seguro.",
+   "Custos de transporte.",
+   "Imposto de importação.",
+   "Valor anormal de desperdício de materiais.",
+   "Tributos não recuperáveis junto ao FISCO."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-46",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 05/01/X0, uma entidade adquiriu R$10.000 em estoque. O valor equivalia a 100 unidades do produto “k”. A entidade incorreu em custos de transporte e de seguro, no valor de, respectivamente, R$2.000 e R$4.000. Além disso, comprou um móvel para armazenar o estoque por R$2.000, com vida útil estimada em dois anos. A entidade paga a seus vendedores comissão de 10% sobre o preço de venda, por cada unidade vendida."
+   },
+   {
+    "text": "Em janeiro de X0, a entidade vendeu metade do estoque por R$200,00 cada."
+   },
+   {
+    "text": "Em fevereiro de X0, o preço unitário passou a ser R$150,00. No mês, dez unidades foram vendidas."
+   }
+  ],
+  "statement": "Assinale a opção que indica o valor total do estoque do produto em 28/02/X0.",
+  "options": [
+   "R$5.400.",
+   "R$5.760.",
+   "R$6.000.",
+   "R$6.400.",
+   "R$7.200."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-47",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Pronunciamento Técnico CPC 26 (R1)-Apresentação das Demonstrações Contábeis, a entidade deve divulgar, em notas explicativas, informação acerca dos pressupostos relativos ao futuro e outras fontes principais de incerteza nas estimativas ao término do período de reporte que possuam risco significativo de provocar ajuste material nos valores contábeis de ativos e passivos ao longo do próximo exercício social, incluindo detalhes sobre a sua natureza e o seu valor contábil ao término do período de reporte."
+   }
+  ],
+  "statement": "Essa divulgação não é requerida para os ativos que tenham risco significativo de que seus valores contábeis possam sofrer alteração significativa ao longo do próximo exercício social se, ao término do período das demonstrações contábeis, forem mensurados pelo",
+  "options": [
+   "custo corrente de reposição, com base na cotação do mercado.",
+   "custo histórico, com base no custo de aquisição.",
+   "valor presente, com base no desconto do ativo vendido a prazo.",
+   "custo corrente histórico, corrigido com base no reconhecimento da inflação",
+   "valor justo com base em preço cotado em mercado ativo para ativo idêntico."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-48",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O custo de uma entidade é um gasto que deve ser reconhecido como custo no momento de",
+  "options": [
+   "utilização dos fatores de produção.",
+   "pagamento do montante devido por ele.",
+   "transferência dos custos e dos benefícios.",
+   "venda do ativo produzido com ele.",
+   "recebimento pela venda do ativo produzido com ele."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-49",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma fábrica de cosméticos possui uma máquina que é utilizada na produção de cinco produtos diferentes."
+   },
+   {
+    "text": "A máquina tem vida útil estimada em dez anos e é depreciada com base no método das quotas decrescentes, de modo que a maior parte do montante é alocada nos primeiros anos de vida útil."
+   }
+  ],
+  "statement": "Assinale a opção que indica a classificação da depreciação da máquina.",
+  "options": [
+   "Despesa variável e direta.",
+   "Custo variável e direto.",
+   "Custo variável e indireto.",
+   "Custo fixo e direto.",
+   "Custo fixo e indireto."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-50",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária trabalha com produção contínua e apura seus custos por processo. Em 01/01/X0, ela inicia a produção de R$21.000 unidades de produto “K”. Destas, 15.000 unidades são acabadas até 31/12/X0."
+   },
+   {
+    "text": "Para a produção, no ano, os custos com matéria prima foram de R$300.000, enquanto os custos com mão de obra direta foram de R$150.000, sendo que as unidades ainda não acabadas receberam dois terços da matéria prima e metade da mão de obra direta necessárias no processo produtivo."
+   }
+  ],
+  "statement": "Assinale a opção que indica o custo médio unitário em X0.",
+  "options": [
+   "R$22,50.",
+   "R$24,12.",
+   "R$25,79.",
+   "R$28,33.",
+   "R$30,00."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-51",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os custos controláveis são aqueles que",
+  "options": [
+   "podem ser estimados com confiabilidade.",
+   "têm variação sob controle da entidade cujo desempenho se quer analisar.",
+   "estão diretamente sob responsabilidade de pessoa cujo desempenho se quer analisar e controlar.",
+   "são apropriados ao produto para efeitos internos, mas não são contabilizáveis.",
+   "têm variação de preço controlada pela entidade."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-52",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária produz e vende um tipo de carro. Em dezembro de X0 não havia estoque inicial."
+   },
+   {
+    "text": "Nesse ano, foram apuradas as seguintes informações:"
+   },
+   {
+    "text": "Custos variáveis: R$900.000"
+   },
+   {
+    "text": "Custos fixos: R$800.000"
+   },
+   {
+    "text": "Despesas variáveis: R$300.000"
+   },
+   {
+    "text": "Despesas fixas: R$600.000"
+   },
+   {
+    "text": "Quantidade de carros produzidos e vendidos: 200 unidades. O preço do carro no mês era de R$25.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a margem de segurança da sociedade empresária no mês de dezembro.",
+  "options": [
+   "63%.",
+   "65,5%.",
+   "76%.",
+   "78,5%.",
+   "80%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpgoanalistacontabil-2022-53",
+  "exam": "mpgoanalistacontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Contábil",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma papelaria utiliza a margem de contribuição para analisar situações e tomar decisões. Em dezembro de X0, ela precisava escolher quais produtos deveria dar mais destaque em seu encarte."
+   },
+   {
+    "text": "No mês, os preços dos produtos eram os seguintes:"
+   },
+   {
+    "text": "Caderno: R$30,00"
+   },
+   {
+    "text": "Estojo: R$50,00"
+   },
+   {
+    "text": "Mochila: R$100,00"
+   },
+   {
+    "text": "Caixa de lápis de cor: R$20,00"
+   },
+   {
+    "text": "Já os custos variáveis unitários eram os seguintes:"
+   },
+   {
+    "text": "Caderno: R$20,00"
+   },
+   {
+    "text": "Estojo: R$25,00"
+   },
+   {
+    "text": "Mochila: R$85,00"
+   },
+   {
+    "text": "Caixa de lápis de cor: R$8,00"
+   },
+   {
+    "text": "A papelaria pagava a seus funcionários uma comissão de 10% sobre o preço de venda quando um produto era vendido."
+   }
+  ],
+  "statement": "Assinale a opção que indica a ordem de produtos a serem escolhidos para o encarte, do maior para o menor destaque.",
+  "options": [
+   "Mochila, estojo, caderno, caixa de lápis de cor.",
+   "Estojo, mochila, caixa de lápis de cor, caderno.",
+   "Estojo, caixa de lápis de cor, caderno, mochila.",
+   "Caixa de lápis de cor, caderno, estojo, mochila.",
+   "Caderno, estojo, mochila, caixa de lápis de cor."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_contabil_mpgo-ns001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/mpgo2022serv_gabarito_definitivo.pdf"
+ }
+]

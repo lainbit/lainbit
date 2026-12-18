@@ -1,0 +1,255 @@
+[
+ {
+  "id": "tjmscontador-2024-22",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O entendimento efetivo de conceitos a partir das normas e dos pronunciamentos contábeis é imprescindível para que as informações sejam relevantes e representem fidedignamente o reconhecimento e a mensuração de ativos, passivos, patrimônio líquido, receitas e despesas da entidade. Em se tratando dos preceitos das normas e dos pronunciamentos contábeis, é correto afirmar que:",
+  "options": [
+   "a neutralidade é inconsistente com o exercício da prudência;",
+   "representação fidedigna significa representação precisa em todos os aspectos;",
+   "determinados pronunciamentos podem conter requisitos assimétricos, como, por exemplo, provisões e ativos contingentes;",
+   "prudência significa que ativos e receitas devem ser superavaliados e passivos e despesas devem ser subavaliados;",
+   "informações neutras significam informações sem nenhum propósito ou sem nenhuma influência sobre o comportamento."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-23",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa S.A. vendeu máquinas de lavar roupa no valor de R$ 900.000 durante o seu último mês de operações. Com base em sua experiência passada sobre a ocorrência de sinistros, prevê uma despesa de garantia estimada em 2% da receita. Durante o mês seguinte, a empresa incorre em R$ 10.000 de mão de obra e R$ 4.500 em gastos de materiais para reparar as garantias. Considerando-se as informações apresentadas, o contador realizou, corretamente, o seguinte lançamento contábil:",
+  "options": [
+   "Débito: Provisão para garantias (Passivo Circulante) R$ 18.000 Crédito: Provisão para garantias (DRE) R$ 18.000;",
+   "Débito: Despesas com mão de obra (DRE) R$10.000 Débito: Despesas com materiais (DRE) R$ 4.500 Crédito: Provisão para garantias (Passivo Circulante) R$ 14.500;",
+   "Débito: Despesas com garantias (DRE) R$ 14.500 Crédito: Provisão para garantias (Passivo Circulante) R$ 14.500;",
+   "Débito: Provisão para garantias (Passivo Circulante) R$ 14.500 Crédito: Mão de obra a pagar (Passivo Circulante) R$ 10.000 Crédito: Materiais a pagar (Passivo Circulante) R$ 4.500;",
+   "Débito: Despesas com mão de obra (DRE) R$ 10.000 Débito: Despesas com materiais (DRE) R$ 4.500 Crédito: Provisão para garantias (Passivo Circulante) R$ 14.500."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-24",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 1º de janeiro de 2024, uma máquina comprada por R$ 10.000 foi originalmente estimada como tendo uma vida útil de 10 anos e um valor residual de R$ 1.000. Em 1º de janeiro de 2029 (cinco anos depois), o ativo deverá durar mais 10 anos e agora tem um valor residual de R$ 800. Em ambas as situações, a empresa utiliza o método linear de depreciação. Considerando-se as informações apresentadas, o contador identificou que o:",
+  "options": [
+   "valor contábil do ativo após cinco anos será de R$ 4.500;",
+   "impairment ocorreu e deve ser tratado como uma mudança de estimativa contábil;",
+   "valor depreciável após cinco anos será de R$ 5.500;",
+   "efeito da mudança de estimativa nos resultados da empresa será uma diminuição de R$ 470;",
+   "valor de depreciação anual durante a vida restante é de R$ 470."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-26",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa S.A. denominada A possui uma participação de 85% na empresa B. Em 1º de janeiro de 2024, a empresa controladora decidiu vender 50% da participação na empresa B a um terceiro pelo valor de R$ 600.000 em dinheiro. À data da alienação, o justo valor total da empresa B era de R$ 1.000.000. Além disso, nas demonstrações financeiras consolidadas da empresa A, o valor contábil dos ativos líquidos da empresa B era de também R$ 1.000.000, e o valor contábil da participação dos não controlados nas demonstrações financeiras da empresa A era de R$ 100.000. Como resultado dessa transação, a empresa A perde o controle da empresa B, mas mantém a participação de 35%, avaliada naquela data em R$ 350.000. O ganho na alienação de 50% de participação será de:",
+  "options": [
+   "R$ 0,000;",
+   "R$ 50.000;",
+   "R$ 100.000;",
+   "R$ 150.000;",
+   "R$ 250.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-27",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade de serviços de consultoria venceu uma disputa para fornecer serviços de consultoria a um novo cliente. Os seguintes gastos foram incorridos pela entidade para obter o contrato: honorários advocatícios para due diligence R$ 15.000; custos de viagem para entregar a proposta R$ 25.000; comissões pagas aos vendedores R$ 10.000. Os honorários advocatícios e os custos de viagem teriam sido incorridos independentemente de a empresa ter vencido ou não, e a entidade esperava recuperar as comissões através de honorários futuros pelos serviços de consultoria. O preço contratual da consultoria foi estimado em R$ 100.000. Com base no histórico e no conhecimento acerca da qualidade da entrega do serviço, estimou-se que existia uma probabilidade de 30% de que o valor a receber fosse de R$ 80.000, uma probabilidade de 40% de que receberia R$ 90.000 e, finalmente, uma probabilidade de 30% de que a empresa receberia R$ 95.000. Considerando-se as informações apresentadas e os preceitos do CPC 47, o contador identificou que a:",
+  "options": [
+   "entidade reconheceu um ativo pelos custos incrementais de R$ 10.000 referente às comissões;",
+   "estimativa da contraprestação segundo o método do valor esperado era de R$ 90.000;",
+   "estimativa da contraprestação segundo o método do valor esperado era de R$ 36.000;",
+   "entidade incorreu em despesas no valor de R$ 50.000 pela obtenção do contrato;",
+   "estimativa da contraprestação segundo o método do valor esperado era de R$ 100.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-28",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa S.A. possui um recebível com valor nominal de R$ 240.000, a ser liquidado em 24 parcelas fixas de R$ 10.000, o qual foi registrado na data de 01/01/24 pelo valor de R$ 200.000. Nessa mesma data, a empresa classificou o recebível como estágio I e escolheu a abordagem geral ao invés da abordagem simplificada. Para tal categoria havia uma expectativa de perda de 3% nos próximos 12 meses e de 6% em toda a vida esperada dos ativos, já ponderado o efeito da recuperação de recebíveis inadimplidos reavidos com base nos esforços da equipe de cobrança. Considerando-se as informações apresentadas, o contador contabilizou uma perda estimada de crédito de liquidação duvidosa de:",
+  "options": [
+   "R$ 6.000;",
+   "R$ 7.200;",
+   "R$ 12.000;",
+   "R$ 14.400;",
+   "R$ 40.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-29",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa S.A. declarou um dividendo de R$ 0,75 por ação sobre suas 500.000 ações ordinárias. O estatuto social da empresa é omisso quanto à participação dos acionistas em relação aos dividendos, e estes em votação decidiram alterá-la para 10%. Considerando-se as informações apresentadas e os preceitos da Lei nº 6.404/1976, a empresa deve destinar como dividendos um valor de:",
+  "options": [
+   "R$ 37.500;",
+   "R$ 93.750;",
+   "R$ 187.500;",
+   "R$ 375.000;",
+   "R$ 500.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-55",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "João foi acusado, pelo Ministério Público, da prática de crime contra o patrimônio, sendo-lhe aplicada pena restritiva de direitos, além da imposição do dever de reparar o dano que causara. Pouco após o trânsito em julgado da sentença penal condenatória, João faleceu sem deixar patrimônio para os seus dois filhos. À luz da sistemática constitucional, é correto afirmar que os dois filhos de João:",
+  "options": [
+   "devem cumprir a pena restritiva de direitos, além de ressarcir o dano;",
+   "devem apenas ressarcir o dano, sem cumprir a pena restritiva de direitos;",
+   "devem cumprir apenas a pena restritiva de direitos, sem ressarcir o dano;",
+   "não devem nem cumprir a pena restritiva de direitos nem ressarcir o dano;",
+   "não devem cumprir a pena restritiva de direitos, e somente devem ressarcir o valor principal do dano, sem juros."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-57",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Determinada temática está sujeita à competência legislativa concorrente da União, dos estados e do Distrito Federal. Ao realizar essa constatação, Ana, deputada estadual que pretendia apresentar uma proposição legislativa sobre a referida temática, concluiu corretamente que:",
+  "options": [
+   "as normas específicas editadas pelo estado preponderam sobre as normas nacionais editadas pela União;",
+   "os municípios não podem incursionar na temática, mesmo para suplementar normas da União ou do estado;",
+   "os entes federativos podem legislar livremente sobre a temática, que irá viger no respectivo nível federativo;",
+   "a superveniência de norma geral da União, que colida com norma estadual, não revoga esta última, apenas suspende a sua eficácia;",
+   "as normas gerais editadas pelo estado devem ser observadas pelos municípios situados em seu território, mas são preteridas pelas normas gerais da União."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-58",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito do município Alfa, estavam sendo realizados estudos visando à reforma administrativa municipal, sendo aventadas três possibilidades: (I) criar órgãos públicos despersonalizados, com competência para atuar em certas áreas; (II) ampliar o número de entes da Administração Pública indireta; e (III) criar novas secretarias municipais. As possibilidades alvitradas nos itens I a III devem ser classificadas como exemplos, em ordem, de:",
+  "options": [
+   "unipessoalidade, desconcentração e descentralização;",
+   "desconcentração, descentralização e desconcentração;",
+   "desconcentração, multipessoalidade e despersonalização política;",
+   "descentralização, desconcentração e multipessoalidade personalizada;",
+   "multipessoalidade despersonalizada, descentralização e despersonalização política."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjmscontador-2024-60",
+  "exam": "tjmscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Técnico-Contábil",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Marta, servidora ocupante de cargo de provimento efetivo no estado Alfa, estava conduzindo o veículo da repartição quando, agindo com imperícia, ingressou em local proibido e atropelou Ana. Considerando os balizamentos oferecidos pela narrativa, é correto afirmar, caso Ana almeje ingressar com a ação cabível para a reparação dos danos, que:",
+  "options": [
+   "apenas o estado Alfa deve ser responsabilizado, devendo ser provada a culpa de Marta;",
+   "somente Marta pode ser responsabilizada, considerando o caráter culposo de sua conduta;",
+   "o estado Alfa e Marta devem ser solidariamente responsabilizados, sendo exigida a prova da culpa desta última;",
+   "pode-se optar pela responsabilização do estado Alfa ou de Marta, devendo ser demonstrada a culpa desta última no exercício funcional;",
+   "apenas o estado Alfa deve ser responsabilizado, independente da demonstração da culpa de Marta, cabendo ação regressiva contra esta última."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-de-nivel-superior-analista-tecnico-contabil-contabilidadecr-10-cont-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjms2024_gabarito_definitivo.pdf"
+ }
+]

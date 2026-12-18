@@ -1,0 +1,554 @@
+[
+ {
+  "id": "amazultecnicocontabil-2026-31",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um analista deseja determinar o saldo das origens de recursos de uma entidade, que são atribuídos ao capital próprio. O analista deve determinar o saldo",
+  "options": [
+   "do ativo.",
+   "das receitas.",
+   "do passivo.",
+   "das despesas.",
+   "do patrimônio líquido."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-32",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2025, uma sociedade empresária apresentou, em seu Balanço Patrimonial, passivo não circulante de R$45.000. Isso significa que a sociedade empresária deverá liquidar esse passivo",
+  "options": [
+   "no ano de 2026.",
+   "no ano de 2027.",
+   "em qualquer data após 31/12/2026.",
+   "em qualquer data após 31/12/2027.",
+   "não é possível determinar a data de liquidação através da classificação contábil."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-33",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica duas contas do ativo que podem ser classificadas como circulante ou realizável a longo prazo, de acordo com a expectativa do prazo de realização.",
+  "options": [
+   "clientes e estoques.",
+   "clientes e fornecedores.",
+   "fornecedores e impostos a pagar.",
+   "estoques e depreciação acumulada.",
+   "computadores e depreciação acumulada."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-34",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em dezembro de 2025, uma empresa de perícia contábil prestou serviços a terceiros, tendo recebido, à vista, R$200.000. Em relação à equação fundamental do patrimônio, houve variação nos seguintes grupos",
+  "options": [
+   "ativo, apenas.",
+   "patrimônio líquido, apenas.",
+   "ativo e passivo.",
+   "ativo e patrimônio líquido.",
+   "passivo e patrimônio líquido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-35",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/10/2025, uma sociedade empresária aplicou R$40.000 em um fundo de investimento, cujo prazo de resgate é de 5 anos. No Balanço Patrimonial, a contrapartida da diminuição no caixa deve ser reconhecida no seguinte grupo",
+  "options": [
+   "investimentos.",
+   "ativo circulante.",
+   "passivo circulante.",
+   "passivo não circulante",
+   "ativo realizável a longo prazo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-36",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 2025, uma sociedade empresária reconheceu lucro líquido de R$200.000. Do valor, 25% foi destinado à distribuição de dividendos. A apuração do lucro e a distribuição dos dividendos são apresentados, respectivamente, nas seguintes demonstrações contábeis:",
+  "options": [
+   "Demonstração do Resultado e Balanço Patrimonial.",
+   "Balanço Patrimonial e Demonstração do Resultado.",
+   "Demonstração das Mutações do Patrimônio Líquido e Balanço Patrimonial.",
+   "Demonstração do Resultado e Demonstração das Mutações do Patrimônio Líquido.",
+   "Balanço Patrimonial e Demonstração das Mutações do Patrimônio Líquido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-37",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/01/2025, uma sociedade empresária pagou, antecipadamente, o seguro de dois anos de seus veículos. O valor pago foi de R$36.000 e o seguro é apropriado mensalmente de modo linear. No momento do pagamento, o Balanço Patrimonial da sociedade empresária variou do seguinte modo:",
+  "options": [
+   "o ativo circulante e o patrimônio líquido diminuíram em R$36.000.",
+   "o passivo circulante aumentou e o patrimônio líquido diminuiu em R$18.000.",
+   "o ativo circulante diminuiu e o realizável a longo prazo aumentou em R$18.000.",
+   "o ativo realizável a longo prazo e o passivo circulante aumentaram em R$36.000.",
+   "o ativo circulante diminuiu e o realizável a longo prazo aumentou em R$36.000."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-38",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 2024, uma sociedade empresária reconheceu o imposto de renda de R$54.000. O valor foi pago em 2025. Já em 2025, o imposto de renda foi de R$60.000, com pagamento previsto para 2026. Na elaboração da Demonstração do Valor Adicionado da sociedade empresária, em 31/12/2025, referente ao imposto de renda, foi incluído na distribuição do valor adicionado em “Impostos, Taxas e Contribuições” o valor",
+  "options": [
+   "zero.",
+   "R$14.000.",
+   "R$54.000.",
+   "R$60.000.",
+   "R$114.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-39",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/12/2025, uma sociedade empresária tinha R$80.000 em estoque. No mês de dezembro, todo o estoque foi vendido, à vista, por R$200.000. Além disso, a sociedade empresária reconheceu despesas administrativas de R$40.000 e comerciais de R$20.000. Na Demonstração do Resultado mensal da sociedade empresária, relativa ao mês de dezembro, o lucro bruto foi de",
+  "options": [
+   "R$60.000.",
+   "R$80.000.",
+   "R$100.000.",
+   "R$120.000.",
+   "R$200.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-41",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As Cias A, B e C apresentam diferentes políticas de pagamento de salários mensais a seus empregados. Deste modo, o salário de dezembro de 2025 foi pago do seguinte modo: Cia A: no dia 31/12/2025. Cia B: no dia 10/01/2026. Cia C: no dia 01/01/2026. Em relação ao reconhecimento mensal da despesa de salário, pelo Regime de Competência, e de seu pagamento, pelo Regime de Caixa, é correto afirmar que",
+  "options": [
+   "na Cia A, o reconhecimento pelo Regime de Competência acontece antes.",
+   "Na Cia B, o reconhecimento pelo Regime de Competência acontece depois.",
+   "Na Cia C, o reconhecimento pelo Regime de Competência e de Caixa acontecem de modo simultâneo.",
+   "Nas Cias A, B e C, o reconhecimento pelo Regime de Competência e de Caixa acontecem em momentos distintos.",
+   "Nas Cias B e C, o reconhecimento pelo Regime de Competência acontecem antes."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-42",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em dezembro de 2025, uma loja reconheceu receita de vendas de R$900.000. Do valor, 30% foi recebido à vista. O restante dos clientes comprou com cartão de crédito. O recebimento será feito em três parcelas de igual valor, em janeiro, fevereiro e março de 2026. De acordo com o Regime de Competência, a loja reconheceu a seguinte receita relacionada às vendas",
+  "options": [
+   "zero em março.",
+   "R$210.000 em fevereiro.",
+   "R$270.000 em dezembro.",
+   "R$630.000 em janeiro.",
+   "R$900.000 em abril."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-43",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 30/11/2025, uma loja de móveis possuía dez mesas em estoque. Cada mesa era reconhecida por R$800,00 no Balanço Patrimonial da loja e era vendida por R$1.500,00. Em dezembro de 2025, aconteceram os seguintes fatos: 05/12: Compra de 5 mesas por R$900,00, cada. 10/12: Venda de 6 mesas. 15/12: Compra de 3 mesas por R$920,00 cada. 20/12: Venda de 5 mesas. 27/12: Venda de 2 mesas. Considerando que a loja utiliza o custo médio ponderado móvel para avaliar o seu estoque, assinale a opção que indica o saldo do estoque de mesas da loja em 31/12/2025.",
+  "options": [
+   "R$3.452.",
+   "R$4.000.",
+   "R$4.275.",
+   "R$4.367.",
+   "R$4.650."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-44",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma loja de informática vende computadores a empresas. Ela avalia o seu estoque de acordo com o método PEPS. Em 31/10/2025, não havia computadores em estoque. Em novembro, ela realizou as seguintes compras: 08/11: Compra de 4 computadores por R$3.000 cada. 12/11: Compra de 8 computadores por R$3.200 cada. 18/11: Compra de 9 computadores por R$3.300 cada. 25/11: Compra de 7 computadores por R$3.400 cada. Em 28 de novembro, a loja vendeu 25 computadores. Assinale a opção que indica o custo das mercadorias vendidas da loja em novembro.",
+  "options": [
+   "R$75.000.",
+   "R$80.900.",
+   "R$81.340.",
+   "R$82.100.",
+   "R$91.100."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-45",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/07/2024, uma sociedade empresária adquiriu uma lancha para a realização de eventos de divulgação, por R$400.000. Na data, a vida útil foi estimada em 8 anos e não foi considerado valor residual. Além disso, a manutenção anual da lancha é estimada em R$16.000. Assinale a opção que indica a despesa de depreciação da lancha na Demonstração do Resultado da sociedade empresária anual, em 31/12/2025, considerando que ela deprecia os seus ativos imobilizados com base no método da linha reta.",
+  "options": [
+   "R$50.000.",
+   "R$52.000.",
+   "R$66.000.",
+   "R$75.000.",
+   "R$99.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-46",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/01/2025, uma sociedade empresária adquiriu um ativo intangível de vida útil definida por R$60.000, para utilizar em sua atividade fim. A sociedade empresária amortiza esse ativo com base no método da linha reta e estimou, na data, vida útil de 6 anos. Em 31/12/25, a despesa de amortização na Demonstração do Resultado anual da sociedade empresária era de R$8.000. Considerando que não houve reconhecimento de perda de recuperabilidade e nem mudanças de estimativas, o valor residual do ativo intangível foi, inicialmente, estimado em",
+  "options": [
+   "zero.",
+   "R$2.000.",
+   "R$8.000.",
+   "R$10.000",
+   "R$12.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-47",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária adquiriu um pacote de viagens para Fernando de Noronha para premiar os empregados que apresentaram os melhores resultados em 2024. O pacote foi adquirido de uma companhia de turismo especializada e utilizado em maio de 2025. No entanto, os empregados reclamaram que o tempo foi chuvoso durante todo o período da viagem. Deste modo, a sociedade empresária entrou na Justiça contra a companhia de turismo pedindo ressarcimento de seus gastos, já que não foram informados sobre a possibilidade de chuvas na época reservada. Os advogados da companhia de turismo julgaram que a probabilidade de uma saída de recursos ocasionada pela situação é remota. Nesse caso, a companhia de turismo deve",
+  "options": [
+   "reconhecer uma provisão, apenas.",
+   "reconhecer um passivo contingente, apenas.",
+   "reconhecer uma provisão e divulgar em notas explicativas.",
+   "reconhecer um passivo contingente e divulgar em notas explicativas.",
+   "não realizar reconhecimento e nem divulgação relacionados ao fato."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-48",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2024, uma sociedade empresária apresentava, entre seus ativos imobilizados, um terreno, por R$250.000. Ao realizar o teste de recuperabilidade do terreno, a sociedade empresária estimou que o seu valor em uso era de R$240.000, enquanto o valor justo líquido de despesas de venda era de R$258.000. Na Demonstração do Resultado anual da sociedade empresária, em 31/12/2024, houve reconhecimento de despesa com a perda de recuperabilidade do terreno de",
+  "options": [
+   "zero.",
+   "R$2.000.",
+   "R$8.000.",
+   "R$10.000.",
+   "R$18.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-49",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os seguintes elementos patrimoniais constituem o Balanço Patrimonial: I. Ativo II Passivo III Patrimônio Líquido Podem ser ajustados a valor presente, mediante atendimento de critérios específicos, os itens classificados como",
+  "options": [
+   "I, somente.",
+   "I e II, somente.",
+   "I e III, somente.",
+   "II e III, somente.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-52",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2025, uma sociedade empresária apresentava os seguintes saldos em seu Balanço Patrimonial: Estoques: R$10.000 Salários a pagar (30 dias): R$30.000 Disponibilidades: R$40.000 Empréstimo (720 dias): R$50.000 Capital Social: R$60.000 Terreno: R$90.000 Assinale a opção que indica a liquidez imediata da sociedade empresária em 31/12/2025.",
+  "options": [
+   "0,35.",
+   "0,50.",
+   "0,62.",
+   "1,33.",
+   "1,67."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-53",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 2025, os sócios de uma sociedade empresária aumentaram o seu capital social, integralizando R$50.000 em dinheiro. Considerando apenas este fato, é esperado que o aumento no capital social traga o seguinte efeito no indicador de endividamento geral:",
+  "options": [
+   "aumento, uma vez que o ativo total é maior.",
+   "não há alteração, uma vez que o passivo permanece igual.",
+   "não há alteração, uma vez que há aumento no ativo e no patrimônio líquido.",
+   "diminuição, uma vez que a parcela do ativo total que é financiada por capital de terceiros é menor.",
+   "diminuição, uma vez que o aumento no saldo do capital próprio traz uma diminuição no saldo do capital de terceiros."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-54",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária desejava analisar o comportamento das despesas com juros ao longo dos anos. Para isso, deve realizar a análise",
+  "options": [
+   "vertical do Balanço Patrimonial.",
+   "horizontal da Demonstração do Resultado.",
+   "vertical da Demonstração do Resultado.",
+   "horizontal do Balanço Patrimonial.",
+   "vertical da Demonstração dos Fluxos de Caixa."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-55",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma fábrica produz e vende material escolar. Em 2025, a fábrica manteve os custos fixos e o preço de venda. No entanto, o custo da matéria prima utilizada na fabricação teve um aumento de 20%. O aumento irá gerar o seguinte efeito na margem de contribuição e no ponto de equilíbrio contábil, respectivamente:",
+  "options": [
+   "aumento e aumento.",
+   "aumento e diminuição.",
+   "diminuição e aumento.",
+   "diminuição e diminuição.",
+   "aumento e nenhum efeito."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-56",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um escritório de contabilidade presta serviços a terceiros, em um imóvel próprio. O escritório tem 30 empregados trabalhando. Além disso, os sócios esperam reconhecer um lucro líquido mensal de R$40.000. Para determinar a receita mínima com a prestação de serviços necessária para que o escritório apresente pelo menos o lucro esperado é necessário calcular o ponto de equilíbrio",
+  "options": [
+   "contábil.",
+   "econômico.",
+   "financeiro.",
+   "ordinário.",
+   "operacional."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ },
+ {
+  "id": "amazultecnicocontabil-2026-58",
+  "exam": "amazultecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A importação de produtos estrangeiros incorre em impostos. Estes competem.",
+  "options": [
+   "à União, somente.",
+   "aos Estados, somente.",
+   "aos Municípios, somente.",
+   "aos Estados e à União.",
+   "aos Estados e aos Municípios."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-tecnico-em-contabilidade-cnm122-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-atualizado_amazulv2.pdf"
+ }
+]

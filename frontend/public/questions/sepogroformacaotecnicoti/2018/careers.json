@@ -1,0 +1,508 @@
+[
+ {
+  "id": "sepogroformacaotecnicoti-2018-1",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um projeto pode ser definido como sendo “um modelo de empreendimento a ser realizado, com as respectivas previsões de recursos, o tempo de execução e os resultados esperados”. Apesar dos projetos tratarem de diferentes situações, produtos e finalidades, apresentam características comuns. Assinale a opção que indica um termo chave relacionado ao conceito de projeto.",
+  "options": [
+   "Organização Perene.",
+   "Sequência de Processos.",
+   "Organização Transitória.",
+   "Plano de Metas.",
+   "Conjunto de Recursos."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-2",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Matriz de Estrutura Lógica é um instrumento comumente utilizado na configuração de projetos. Entre outros parâmetros, a matriz informa sobre condicionantes externas que podem dificultar que o projeto seja levado a efeito. Assinale a opção que indica como são denominadas as condicionantes externas ao projeto.",
+  "options": [
+   "Premissas",
+   "Externalidades",
+   "Metas",
+   "Finalidades",
+   "Efeitos"
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-3",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O gerenciamento de projetos considera a interação com o ambiente no qual o projeto está inserido como um dos elementos fundamentais para o alcance do seu objetivo. A estratégia de implementação do projeto requer um estudo do ambiente em que ele será inserido. Assinale a opção que indica a perspectiva teórica que fundamenta essa visão de projeto.",
+  "options": [
+   "Teoria de Stakeholders",
+   "Teoria Geral de Sistemas",
+   "Teoria da Contingência",
+   "Teoria da Decisão",
+   "Teoria da Agência"
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-4",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O ciclo de um projeto é constituído, em linhas gerais, por três instâncias técnicas: a modelagem ou configuração, o gerenciamento e a avaliação. Um projeto será considerado bem elaborado quando é gerenciável e pode ser avaliado. Sobre o conceito de modelagem de projetos, assinale a afirmativa correta.",
+  "options": [
+   "É a instância inicial do projeto, que prepara para as outras etapas do projeto.",
+   "É a instância final do projeto, que trata do planejamento e do controle do projeto.",
+   "É a instância inicial do projeto, que trata do monitoramento, a análise e o julgamento das atividades e do produto.",
+   "É a etapa final do projeto, que trata do planejamento e do controle do projeto.",
+   "É a etapa inicial do projeto, que trata do planejamento e do controle do projeto."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-5",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O propósito do gerenciamento de projetos é a condução de um compósito articulado de ações, as quais denominamos de atividades, com vistas ao alcance do objetivo do projeto. A literatura técnica segmenta o gerenciamento de projetos em três fases que têm como características, respectivamente, resultados almejados, execução das atividades planejadas e o controle do desempenho das atividades do projeto. Assinale a opção que apresenta a sequência correta das três fases principais do gerenciamento de projetos.",
+  "options": [
+   "Planejamento, controle, execução e monitoramento.",
+   "Planejamento, monitoramento, execução e controle.",
+   "Planejamento, execução, controle e monitoramento.",
+   "Monitoramento, planejamento e controle.",
+   "Monitoramento, controle e planejamento."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-6",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Os indicadores devem se constituir em prova de que as finalidades do projeto, seu objetivo final e suas metas foram alcançados. Um indicador deve ser essencial ao projeto. Assinale a opção que indica a característica de um bom indicador aplicado em um projeto",
+  "options": [
+   "Padronizável com indicadores dos demais níveis.",
+   "Subjetivamente verificável.",
+   "Indiretamente imputável.",
+   "Objetivamente verificável.",
+   "Aplicável a múltiplos níveis."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-7",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Para a definição da sequência lógica de atividades de um projeto devemos usar técnicas de rede, que representam a ordenação das atividades por meio de uma notação gráfica. Assinale a opção que indica o objetivo da aplicação das técnicas de rede.",
+  "options": [
+   "Reduzir a duração do projeto, racionalizando a sequência das atividades.",
+   "Verificar as atividades sobressalentes do projeto.",
+   "Elaborar o orçamento das atividades em rede.",
+   "Alocar responsáveis para as tarefas a serem executadas.",
+   "Alocar os recursos das atividades em rede."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-8",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No gerenciamento de projetos, todo controle encerra um custo e, nesse sentido, quanto mais elaborado for o mecanismo de controle utilizado menos eficiente ele tende a ser. Desse modo, os gastos em controle, tanto financeiros como de mobilização de recursos, devem ser proporcionais ao orçamento do projeto. Assinale a opção que apresenta uma das regras básicas do controle de projetos.",
+  "options": [
+   "Relevância – os controles servem para assegurar que as atividades ocorram como planejado.",
+   "Aversão ao risco – as taxas de risco devem ser ajustadas aos recursos financeiros.",
+   "Demanda – o controle da demanda serve para estimar a demanda gerada.",
+   "Tolerância – as margens de erro admitidas devem ser estimadas sempre que possível.",
+   "Especificidade – o instrumento de controle deve ser indistintamente aplicável."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-9",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Mapear processos é uma atividade que envolve toda a organização, tendo alto custo e longa duração. Escolher por onde começar envolve questões de ordem política, cultural e operacional. Como auxílio no planejamento do mapeamento sugerimos considerar, além destas questões, outras variáveis. Assinale a opção que apresenta as variáveis mais indicadas para auxiliar o mapeamento, sob o ponto de vista operacional, quando da implementação da Gestão por Processos.",
+  "options": [
+   "Maior número de envolvidos / menor custo / potencial de terceirização / risco operacional e ambiental.",
+   "Processos decisórios / processos corporativos.",
+   "Maturidade do processo / maior impacto para o usuário/cliente / impacto da tecnologia / potencial de terceirização / risco operacional e ambiental.",
+   "Processos recentes / processos novos / maior impacto para o usuário/cliente / impacto da tecnologia.",
+   "Maior custo / priorizado pelos colaboradores / maior impacto para o usuário/cliente."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-10",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Mudar a estrutura funcional de uma empresa para uma estrutura por processo implica definir a responsabilidade pelo andamento do processo, minimizar as transferências, maximizar o agrupamento de atividades e diminuir o gasto de energia (Gonçalves:2000). Assinale a ação que pode ser associada a essa afirmativa.",
+  "options": [
+   "Implementar o escritório de processos como parte da estrutura matricial.",
+   "Reorganizar a estrutura com base na cadeia de valor.",
+   "Implantar uma estrutura hierárquica com limites bem definidos.",
+   "Replicar a estrutura hierárquica por produto.",
+   "Replicar a estrutura hierárquica por área geográfica de venda."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-11",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Leia o fragmento a seguir. O ________ é um empreendimento de carater temporário para criar um produto, serviço ou resultado exclusivo, com início e fim pré-estabelecidos. O processo é _________, representa a dinâmica da instituição para operacionalizar os produtos ou serviços que estão contidos em sua missão. Assinale a opção que apresenta os termos que completam as lacunas do fragmento.",
+  "options": [
+   "projeto – contínuo",
+   "processo - instável",
+   "projeto - imediato",
+   "processo - permanente",
+   "projeto - lógico"
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-12",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Da análise de processos se originam diversas melhorias que podem ser implementadas em curto, médio e longo prazo. Usualmente, as melhorias de médio e longo prazo, demandam a criação de projetos para sua execução. Como forma de controle da implementação dessas melhorias a aplicação de conhecimentos, técnicas e habilidades do Gerenciamento de Projetos são muito importantes. Assinale a opção que indica as metodologias mais utilizadas para efeito de gestão dos projetos.",
+  "options": [
+   "PDCA, 5w2h, PMBOK.",
+   "ISO, PRINCE2, Brainstorming.",
+   "SCRUM, PRINCE2, PMBOK, ISO, CMM.",
+   "HISTO, PMBOK, ISO.",
+   "5w2h, Brainstorming, HISTO."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-13",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre as ferramentas usadas na análise dos processos, que melhoram seus resultados, analise as afirmativas a seguir e assinale V para a verdadeira e F para a falsa. ( ) O histograma é usado para mostrar a frequência com que algo acontece. Por exemplo, mostrar, de forma gráfica, a distribuição de erros por processo. ( ) A técnica de brainstorming, traduzida como tempestade de ideias, é utilizada para comparar os indicadores de desempenho de um processo entre duas organizações, para melhorar os processos internos. ( ) O diagrama de causa e efeito é útil para a análise e melhoria dos processos em geral. Tem como objetivo facilitar a identificação das causas de problemas que devem ser sanados.",
+  "options": [
+   "V – F – V.",
+   "V – V – F.",
+   "F – V – F.",
+   "F – F – F.",
+   "V – V - V."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-14",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Reengenharia defende a mudança radical dos processos e o rompimento com as regras tradicionais, para a obtenção de resultados na forma de agir das organizações. Ele defende ainda a descontinuidade de premissas conservadoras do modelo de produção e dos relacionamentos. Assinale a opção que apresenta os pressupostos de análise quando a Reengenharia é aplicada na gestão organizacional.",
+  "options": [
+   "A Reengenharia não acontece sem a implementação de um escritório de processos.",
+   "A Reengenharia trabalha fortemente a distribuição de poder interno.",
+   "O foco principal da Reengenharia é a satisfação do cliente, independentemente de custos.",
+   "Os requisitos da Reengenharia são os mesmos da Gestão por Processos.",
+   "A Reengenharia se apoia na inovação e na redefinição do negócio e dos processos, investindo, principalmente, em tecnologia e pessoas."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-15",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Leia o fragmento a seguir. “As pessoas com alto nível de ________ são francas consigo mesmas e com os outros e sabem o efeito que seus sentimentos têm sobre si mesmo, sobre as outras pessoas e sobre seu desempenho no trabalho”. Assinale a opção que apresenta o termo que completa a lacuna do fragmento.",
+  "options": [
+   "sociabilidade",
+   "automotivação",
+   "empatia",
+   "autoconhecimento",
+   "autocontrole"
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-16",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre sociabilidade, analise as afirmativas a seguir. I. Todos os gerentes de equipe são pessoas sociáveis. II. As pessoas sociáveis tendem a ser persuasivas. III. As pessoas sociáveis sentem-se confortáveis em trabalhar em equipes diferentes. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-21",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre a Internet e a World Wide Web ou WWW, analise as afirmativas a seguir. I. Extranet é uma rede que utiliza a mesma tecnologia da Internet, restrita ao espaço virtual de uma organização e que é utilizada apenas por funcionários trabalhando remotamente. II. Os navegadores são softwares que implementam a sintaxe Web para apresentar o conteúdo das páginas ao usuário final, por meio de um computador pessoal ou de um dispositivo móvel. III. A Web foi concebida para facilitar o encontro e a organização das informações e do conteúdo da Internet. Está correto o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-24",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre Governo Eletrônico, analise as afirmativas a seguir. I. A solução de inscrição do ENEM na Internet é um exemplo de aplicação G2C – Governo para Cidadão. II. O Governo Eletrônico está alicerçado em três grandes diretrizes: o atendimento ao cidadão, a gestão interna e o fortalecimento da democracia. III. A aplicação G2G – Governo para Governo, consiste em iniciativas destinadas a atender demandas de integração entre diferentes instituições públicas, seja no nível horizontal, seja no vertical. Está correto o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-30",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As políticas públicas passam por diversos estágios que formam um ciclo. As fases do ciclo são interdependentes, isto é, as mudanças em qualquer etapa afetam a etapa seguinte. Assinale a opção que indica as principais etapas do ciclo de políticas públicas.",
+  "options": [
+   "Definição do problema, planejamento e execução.",
+   "Tomada de decisão, formulação de políticas e avaliação.",
+   "Identificação e definição de problemas, formulação de políticas, tomada de decisão, implementação e avaliação.",
+   "Identificação e definição de problemas, tomada de decisão e implementação.",
+   "Formulação de políticas, implementação e avaliação."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-33",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "São sempre vinculados os seguintes elementos do ato administrativo:",
+  "options": [
+   "sujeito e objeto.",
+   "objeto e finalidade.",
+   "forma e motivo.",
+   "competência e finalidade.",
+   "sujeito e competência."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-38",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que apresenta os atributos ou características do Poder de Polícia.",
+  "options": [
+   "Autoexecutoriedade e facticidade.",
+   "Coercibilidade e forma.",
+   "Facticidade e forma.",
+   "Autoexecutoriedade e coercibilidade.",
+   "Discricionariedade e facticidade."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sepogroformacaotecnicoti-2018-39",
+  "exam": "sepogroformacaotecnicoti",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação (Curso de Formação)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei que criou a Agência Nacional de Telecomunicações – ANATEL – estabeleceu, dentre outros requisitos, que ela teria independência administrativa, autonomia financeira e seria vinculada ao Ministério das Comunicações. Isso significa que a ANATEL é",
+  "options": [
+   "uma empresa pública independente.",
+   "uma autarquia especial.",
+   "um ente da Administração Direta.",
+   "um ente da Administração Indireta subordinada ao Poder Executivo (Ministério das Comunicações).",
+   "uma paraestatal."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/E01_Tecnico_em_Tecnologia_de_Informacao_e_Comunicacao_(TTIS)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2022/http://netstorage.fgv.br/sepogro/sepogro_curso_gabarito_definitivo.pdf"
+ }
+]

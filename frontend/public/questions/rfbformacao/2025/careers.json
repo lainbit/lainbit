@@ -1,0 +1,715 @@
+[
+ {
+  "id": "rfbformacao-2025-15",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O Art. 74, §2º, aborda o efeito de uma declaração de compensação enviada à Receita Federal. Esse parágrafo tem o seguinte texto:"
+   },
+   {
+    "text": "§ 2º A compensação declarada à Secretaria da Receita Federal extingue o crédito tributário, sob condição resolutória de sua ulterior homologação."
+   }
+  ],
+  "statement": "Sobre a compensação, esse texto legal e seus efeitos, assinale a afirmativa correta.",
+  "options": [
+   "A declaração de compensação, para surtir efeitos, precisa ser homologada pela Receita Federal.",
+   "A declaração de compensação é forma suspensiva do crédito tributário. isto é, esse crédito só pode ser cobrado após a não homologação por parte da Receita Federal.",
+   "A declaração de compensação é forma de extinção do crédito tributário, isto é, uma vez feita a compensação, o crédito está extinto. Essa extinção, todavia, pode ser revista pela Receita Federal.",
+   "A declaração de compensação é forma de extinção do crédito tributário, isto é, uma vez homologada, o crédito tributário está extinto.",
+   "A declaração de compensação é forma de suspensão do crédito tributário. A essa suspensão, há cláusula resolutiva de suspensão, convertendo em extinção do crédito tributário."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-18",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A cobrança do crédito tributário, além de suas garantias, ainda possui outras ferramentas."
+   }
+  ],
+  "statement": "Sobre essa cobrança e suas medidas coercitivas, assinale a afirmativa correta.",
+  "options": [
+   "Cobrança amigável é o prazo de 30 dias no qual um crédito tributário confessado pelo contribuinte pode ser cobrado, sem outras ações.",
+   "O prazo de 90 dias para envio dos débitos para inscrição em dívida ativa da União tem seu termo inicial no vencimento do tributo.",
+   "Entre as medidas coercitivas a serem implementadas pela RFB está a comunicação aos bancos públicos, para não liberação de créditos oriundos de fundos públicos.",
+   "Finalizada a cobrança amistosa sem o pagamento do crédito tributário, o débito é inscrito em dívida ativa da União. Essa inscrição dá início à fase de execução da dívida.",
+   "O Programa Especial de Regularização Tributária (Pert), instituído pela Lei nº 13.496 é o único parcelamento do qual o contribuinte pode ser excluído, em face de cobrança administrativa."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-20",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "As restituições e as compensações são institutos postos a uso dos contribuintes. Todavia, nem sempre é possível realizar uma declaração compensação ou mesmo um pedido de restituição. Um dos casos se relaciona com a DIRPF (Declaração de Imposto de Renda da Pessoa Física)."
+   }
+  ],
+  "statement": "Sobre a DIRPF e o direito creditório, assinale a afirmativa incorreta.",
+  "options": [
+   "A restituição decorrente da DIRPF não pode ser compensada por meio do programa Per/Dcomp.",
+   "A restituição decorrente da DIRPF não pode ser solicitada no Programa Per/Dcomp.",
+   "A restituição decorrente da DIRPF pode, sim, ser compensada. Mas somente de ofício, ou seja, não pode ser compensada a pedido do contribuinte.",
+   "Valores pagos a maior pelas pessoas físicas podem ser objeto de pedido de restituição, desde que esse pagamento não faça parte da apuração da DIRPF. Um exemplo de valor que não pode ser objeto de restituição, por meio do programa Per/Dcomp, é a retenção na fonte sofrida pela pessoa física.",
+   "No caso de pagamento obrigatório de carnê-leão, como regra, os valores pagos podem ser levados tanto à DIRPF quanto solicitados pelo programa Per/Dcomp. Nesse caso, o pedido só pode ser de restituição, e não de compensação."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-22",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A pandemia da Covid-19 causou impactos que afetaram o fluxo de caixa e as atividades socioeconômicas das empresas. Diante deste cenário, na tentativa de minimizar os danos e compensar esses impactos, o governo federal instituiu diversos benefícios fiscais."
+   }
+  ],
+  "statement": "Sobre a concessão de benefícios fiscais, assinale a afirmativa correta.",
+  "options": [
+   "Em situações de calamidade pública, a concessão de benefício fiscal pode ser efetuada por meio de Medida Provisória.",
+   "Ao requerer a concessão de benefício fiscal no âmbito da RFB, via de regra, o requerente não precisa comprovar sua regularidade fiscal. Essa comprovação é exigida apenas para alguns tipos de benefícios.",
+   "A instituição de um benefício fiscal visa sempre o alcance de objetivos privados, uma vez que a empresa beneficiada não tem nenhuma contrapartida a ser fornecida ao governo.",
+   "Todo e qualquer benefício fiscal pode ser concedido apenas por meio de lei específica.",
+   "A concessão de um benefício fiscal pode ser por meio de lei, geral ou específica, ou por Medida Provisória, a depender do tipo de benefício."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-23",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O arrolamento de bens é um procedimento utilizado no âmbito tributário com o objetivo de garantir o cumprimento de uma obrigação tributária, evitando que o contribuinte esvazie o seu patrimônio durante a fase de julgamento no contencioso administrativo."
+   }
+  ],
+  "statement": "Sobre esse processo, assinale a afirmativa correta.",
+  "options": [
+   "O arrolamento de bens não impede a alienação de um bem que esteja arrolado. Porém, para efetuar a venda desse bem, o contribuinte deve comunicar o fato à União e apresentar outro, de valor igual ou superior, para ser arrolado em substituição.",
+   "Os bens passíveis de arrolamento devem ser, prioritariamente, bens móveis sem necessidade de registo público.",
+   "O arrolamento de bens implica automaticamente na penhora dos bens do contribuinte, tornando-os indisponíveis para qualquer transação.",
+   "O arrolamento se encerra, na RFB, com o parcelamento do crédito tributário que lhe deu causa.",
+   "O arrolamento de bens é uma medida que só pode ser aplicada quando a dívida tributária é de valor inferior a R$ 2.000.000,00."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-24",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A medida cautelar fiscal é uma ferramenta utilizada pela administração tributária para garantir a efetividade da cobrança de créditos tributários."
+   }
+  ],
+  "statement": "Sobre essa medida cautelar fiscal, assinale a opção correta.",
+  "options": [
+   "Ela não pode ser estendida aos sócios e administradores com poder de gestão no período do fato gerador ou do inadimplemento.",
+   "Ela pode ser adotada apenas em casos em que a dívida tributária ultrapasse cinquenta por cento do patrimônio conhecido do devedor.",
+   "Ela tem como objetivo garantir a futura cobrança do crédito tributário, podendo ser aplicada antes da constituição do crédito tributário, como, por exemplo, nos casos em que existir a dilapidação do patrimônio do devedor.",
+   "Ela é obrigatória para todos os contribuintes que possuam dívidas tributárias, independentemente de sua situação financeira.",
+   "O contribuinte que alienar bem arrolado sem comunicar à RFB e sem oferecer bem em substituição, não se sujeita à propositura de medida cautelar fiscal."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-25",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Considere os casos a seguir."
+   },
+   {
+    "text": "I. Uma viajante voltou do exterior trazendo consigo um smartphone e fones de ouvido, acompanhados da fatura de compra, no valor total de US$ 1.448,00. Como o valor dos bens trazidos como bagagem acompanhada excedeu a cota de isenção, ela se dirigiu ao canal “Bens a declarar”, onde acessou a aplicação e-DBV e preencheu a Declaração Eletrônica de Bens do Viajante, efetuando o pagamento do Imposto de Importação por meio de pix. Foi atendida por uma Auditora-Fiscal da Receita Federal do Brasil, que recepcionou a e-DBV no respectivo sistema, conferiu a bagagem e os documentos comprobatórios e verificou que o imposto já estava pago no sistema. Desse modo, a autoridade aduaneira liberou a viajante para a área do Duty Free."
+   },
+   {
+    "text": "II. É chegada a hora de prestar as contas com o Fisco em relação aos rendimentos recebidos no ano-calendário anterior. O contribuinte baixou o programa do IRPF e preencheu a Declaração de Ajuste Anual utilizando a opção de iniciar a declaração a partir da pré-preenchida. Ainda assim, ele teve o cuidado de conferir se as informações recuperadas conferiam com os comprovantes que possuía em mãos. O resultado da declaração foi um imposto a pagar no valor de R$ 483,56. Estando os dados corretos, ele transmitiu a declaração e, depois, efetuou o pagamento do DARF gerado, por meio do seu aplicativo da sua instituição bancária."
+   }
+  ],
+  "statement": "Nos casos acima, estamos diante dos seguintes tipos de lançamento, respectivamente,",
+  "options": [
+   "lançamento por declaração; lançamento por estimativa.",
+   "lançamento por homologação; lançamento por declaração.",
+   "lançamento por declaração; lançamento por homologação.",
+   "lançamento de ofício; lançamento por declaração.",
+   "lançamento por declaração; lançamento de ofício."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-26",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Nos autos de uma ação ordinária, em que se postula a imunidade tributária com relação à contribuição previdenciária patronal, um hospital obteve antecipação de tutela suspendendo a exigibilidade da referida contribuição."
+   },
+   {
+    "text": "Com base nessa decisão, o contribuinte não declarou o correspondente valor em DCTFWeb."
+   },
+   {
+    "text": "Sobre a hipótese apresentada, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. O Fisco tem o poder-dever de lançar a parte não declarada, a fim de evitar a prescrição do crédito tributário."
+   },
+   {
+    "text": "II. No caso, compete à Receita Federal do Brasil somente a aplicação de multa por apresentação da DCTFWeb com incorreções."
+   },
+   {
+    "text": "III. Para evitar a decadência, o Fisco pode/deve efetuar lançamento de ofício da contribuição previdenciária sub judice não declarada pelo contribuinte."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-27",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Sobre prescrição e decadência, avalie as afirmativas a seguir."
+   },
+   {
+    "text": "I. A prescrição refere-se ao prazo para constituição do crédito tributário por meio de lançamento de ofício."
+   },
+   {
+    "text": "II. O prazo de que o Fisco dispõe para efetuar o lançamento, constituindo o crédito tributário, é o prazo decadencial."
+   },
+   {
+    "text": "III. Decadência diz respeito ao prazo para constituição do crédito tributário, enquanto prescrição é o prazo para cobrança do crédito tributário constituído; assim, temos que a decadência é forma de extinção enquanto a prescrição é forma de suspensão do crédito tributário."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-28",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com relação à revisão do lançamento, assinale a afirmativa correta.",
+  "options": [
+   "A impugnação do lançamento interposta tempestivamente impede a autoridade lançadora de rever o lançamento de ofício, cabendo, neste caso, apenas o rito contido no Decreto nº 70.235/72 (PAF).",
+   "Após decisão administrativa definitiva, não mais se autoriza a revisão do lançamento.",
+   "A revisão de ofício pode ser efetuada mesmo após decisão administrativa definitiva, mas antes de que o crédito tributário seja inscrito em Dívida Ativa da União, pois, neste caso, a competência para decidir sobre eventual revisão do lançamento é da Procuradoria-Geral da Fazenda Nacional.",
+   "A revisão de lançamento, à luz de fato não conhecido ou não provado por ocasião do lançamento, pode ser efetuada mesmo após decisão irrecorrível do Conselho Administrativo de Recursos Fiscais, desde que se refira à matéria não apreciada pela autoridade julgadora.",
+   "A revisão de um lançamento de ofício só é possível se o erro verificado puder ser imputado à autoridade lançadora."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-39",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito dos aspectos gerais do sigilo fiscal, avalie a afirmativa correta.",
+  "options": [
+   "As solicitações de dados protegidos por sigilo fiscal por autoridade administrativa no interesse da Administração Pública, desde que cumpridos todos os requisitos, serão atendidas.",
+   "O dever de observância ao sigilo fiscal não está expressamente consignado no Código Tributário Nacional (CTN).",
+   "A permissão de compartilhamento de dados sigilosos concedida pelo Art. 198, inciso II, §1º, do CTN, não abrange as sindicâncias patrimoniais e os processos administrativos de responsabilização.",
+   "É dever da Receita Federal inquirir a Justiça sobre suas motivações ao requisitar dados protegidos por sigilo fiscal.",
+   "Quanto à exceção prevista no Art. 198, inciso II, §1º, do CTN, a infração administrativa investigada deve se restringir a agentes públicos, não alcançando, portanto, outras pessoas físicas ou jurídicas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-40",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Quanto às informações protegidas por sigilo funcional, analise as afirmativas a seguir e assinale (V) para a correta e (F) para a falsa."
+   },
+   {
+    "text": "( ) A divulgação de informações referentes à dívida ativa da União compete à Procuradoria-Geral da Fazenda Nacional."
+   },
+   {
+    "text": "( ) A prestação mútua de assistência entre os fiscos para a fiscalização de tributos e permuta de informações, por estar prevista no Art. 199 do CTN, prescinde de previsão em lei ordinária ou convênio."
+   },
+   {
+    "text": "( ) A Receita divulga dados de Incentivo, renúncia, benefício ou imunidade previstos no CTN, Art. 198, § 3º, IV, por meio de transparência ativa."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – F.",
+   "F – F – V.",
+   "V – F – V.",
+   "F – V – F.",
+   "V – F – F."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-41",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Em se tratando de informações protegidas por sigilo funcional, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) As informações não protegidas por sigilo fiscal não podem ser divulgadas por iniciativa de servidor da RFB, em razão do sigilo funcional."
+   },
+   {
+    "text": "( ) Uma vez lavrado o auto de infração, a RFB deve encaminhar as RFFP ao MPF. Não é necessário aguardar a constituição definitiva do crédito tributário."
+   },
+   {
+    "text": "( ) A Fazenda Pública da União, nos termos do Art. 199 do CTN, pode permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – F – F.",
+   "F – F – V.",
+   "V – V – F.",
+   "F – V – F.",
+   "V – F – V."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-42",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Quanto à possibilidade de fornecimento de informações protegidas por sigilo fiscal, assinale a afirmativa incorreta.",
+  "options": [
+   "A RFB não pode fornecer informações protegidas por sigilo fiscal a senadores, deputados federais, deputados estaduais ou distritais e vereadores.",
+   "Não é possível prestar informações protegidas por sigilo fiscal às Comissões Parlamentares de Inquérito estaduais.",
+   "Poderão ser fornecidas informações protegidas por sigilo fiscal complementares solicitadas pelo MPF ou pela Polícia Federal para instruir procedimentos penais decorrentes de representações fiscais para fins penais.",
+   "Quando a solicitação, com base no Art. 198, §1º, inciso II, do CTN, for amparada em convênio, é necessário verificar se todas as condições e requisitos nele estabelecidos estão sendo cumpridos.",
+   "Para fins de garantia e recuperação de créditos públicos, a RFB pode fornecer à Advocacia-Geral da União informações sobre bens, direitos, rendas e faturamento, disponíveis em quaisquer sistemas da RFB, excetuada a movimentação financeira."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-51",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Sobre o processo administrativo fiscal federal do Brasil, assinale a afirmativa correta.",
+  "options": [
+   "As decisões administrativas em julgamento de processos fiscais contrárias ao sujeito passivo não impedem que ele ingresse na via judicial com o intuito de discutir a mesma matéria.",
+   "De forma semelhante ao que ocorre com o processo judicial civil, no processo administrativo fiscal o contribuinte deve se fazer representar obrigatoriamente por intermédio de um advogado, sob pena de a impugnação do lançamento não ser conhecida.",
+   "O contribuinte é dispensado do pagamento de taxas no contencioso administrativo fiscal somente quando a matéria em litígio envolver a restituição de crédito tributário.",
+   "O contencioso administrativo fiscal federal é regido pelas normas previstas para o Processo Judicial Civil, Lei nº 13.105/ 2015, aplicando-se apenas supletiva e subsidiariamente as disposições contidas no Decreto nº 70.235/1972.",
+   "O processo administrativo fiscal, por ter poder jurisdicional, requer que seus atos sejam praticados no domicílio tributário do sujeito passivo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-52",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. A expressão termo processual corresponde à materialização de um ato processual em uma peça escrita, de acordo com o que se acha previsto em lei."
+   },
+   {
+    "text": "II. Os atos e termos, quando a lei não prescrever forma determinada, deverão ser concisos, sem espaço em branco e sem entrelinhas, rasuras e emendas não ressalvadas."
+   },
+   {
+    "text": "III. Atualmente, todos os processos administrativos fiscais formalizados no âmbito da Secretaria Especial da Receita Federal do Brasil são digitalizados e controlados em sistema eletrônico específico, o e-Processo."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-53",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Determinado contribuinte foi cientificado de um lançamento de ofício, por Edital, publicado no Diário Oficial da União no dia 06/01/2025."
+   }
+  ],
+  "statement": "Considerando que o prazo para impugnação da exigência é de 30 dias, assinale a opção que indica a data limite para a apresentação da contestação.",
+  "options": [
+   "21/01/2025 – terça-feira.",
+   "05/02/2025 – quarta-feira.",
+   "19/02/2025 – quarta-feira.",
+   "20/02/2025 – quinta-feira.",
+   "21/02/2025 – sexta-feira."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-54",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Um contribuinte pessoa jurídica apresentou uma Declaração de Débitos e Créditos Tributários Federais (DCTF) informando como valor a pagar de determinado tributo o total de R$ 15.000,00."
+   },
+   {
+    "text": "O valor declarado foi integralmente pago no prazo previsto na legislação vigente, mas, em procedimento posterior, a Receita Federal detectou que o valor correto devido seria de R$ 23.000,00."
+   }
+  ],
+  "statement": "Nesta situação, considerando-se que a DCTF é considerada instrumento de confissão de dívida tributária, assinale a afirmativa correta.",
+  "options": [
+   "Para cobrança do tributo deve ser efetuado o lançamento de ofício, mediante a lavratura de auto de infração, no valor total de R$ 23.000,00, uma vez que a importância confessada por intermédio da declaração (R$ 15.000,00) não dispensa a necessidade de constituição do crédito tributário pelo lançamento.",
+   "Em se tratando de débito originalmente confessado, eventuais diferenças apuradas devem ser enviadas para inscrição em dívida ativa, para imediata constituição do crédito via notificação do lançamento e cobrança judicial.",
+   "O contribuinte deve ser intimado a apresentar declaração retificadora, por se tratar de lançamento por Declaração.",
+   "Deve ser efetuado o lançamento de ofício, mediante a lavratura de auto de infração ou notificação de lançamento, apenas da diferença devida, no valor de R$ 8.000,00.",
+   "A fazenda publica não poderá mais efetuar a cobrança da diferença devida (R$ 8.000,00), uma vez que o valor declarado foi extinto por pagamento."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-55",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Sobre as medidas de arrolamento de bens e cautelar fiscal, avalie as proposições a seguir."
+   },
+   {
+    "text": "I. O arrolamento de bens é uma medida administrativa criada para garantir o crédito tributário constante dos lançamentos efetuados pela RFB, independentemente do seu valor."
+   },
+   {
+    "text": "II. Ambas as medidas de cautelar fiscal e de arrolamento de bens devem passar pela aprovação prévia do Poder Judiciário antes das suas proposições."
+   },
+   {
+    "text": "III. A medida cautelar fiscal pode ser aplicada no decurso do processo administrativo, caso o contribuinte intente desfazer-se de seus bens arrolados sem comunicação prévia à Receita Federal."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-56",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Quanto ao contencioso administrativo no âmbito da RFB, assinale a afirmativa correta.",
+  "options": [
+   "Pelo Decreto nº 70.235, todas as decisões administrativas de primeira instância devem possibilitar recurso voluntário ao Carf, sob pena de nulidade.",
+   "Para processos de pequeno valor, assim definidos como aqueles cujo crédito tributário seja superior a 60 salários mínimos, a decisão de primeira instância é proferida de forma monocrática.",
+   "Os processos cujo valor seja superior a 60 salários mínimos seguem o rito ordinário, com o julgamento em primeira instância sendo proferido pelas turmas ordinárias de julgamento e a decisão de segunda instância sendo proferida pelo Carf.",
+   "O recurso voluntário não tem prazo para sua interposição, podendo ser apresentado a qualquer tempo pelo contribuinte, desde que não tenha havido ainda a inscrição em dívida ativa da União.",
+   "A apresentação da impugnação inicia a fase contenciosa do processo administrativo fiscal, devendo o contribuinte ser cientificado de que há necessidade do acompanhamento profissional de um advogado para sua apresentação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-57",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Quanto ao julgamento do processo, é correto afirmar que",
+  "options": [
+   "os processos devem ser julgados em rígida ordem cronológica, em observância ao princípio da isonomia entre os contribuintes.",
+   "os processos em que estiverem presentes circunstâncias de existência de crime contra a ordem tributária devem ser remetidos imediatamente ao Juízo Penal para decisão, independentemente da natureza da infração cometida.",
+   "os processos que tenham medida cautelar fiscal ou arrolamento de bens não devem ser priorizados, vez que o crédito tributário está garantido com aquelas medidas.",
+   "os processos de alto valor, assim entendidos aqueles definidos em ato do ministro de Estado da Fazenda, terão prioridade no seu julgamento.",
+   "os processos de compensação de débito tributário somente terão prioridade na sua apreciação se tiverem valor superior a R$ 30 milhões."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-58",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Quanto ao julgamento do processo, assinale a afirmativa correta.",
+  "options": [
+   "O princípio do contraditório e da ampla defesa impede a formalização de auto de infração complementar, devendo o processo ser julgado no estado em se encontra.",
+   "Diligência e perícias somente podem ser autorizadas se forem requeridas pelo contribuinte.",
+   "A realização de perícia deve ser requerida com a apresentação dos motivos justificadores da sua solicitação, acompanhada da formulação dos quesitos referentes aos exames desejados, sob pena de ser considerada não formulada pelo órgão julgador.",
+   "O princípio da livre convicção implica na desobrigação do julgador em fundamentar sua decisão, pois este tem fé pública no que decidir.",
+   "O recurso de ofício somente é aplicável aos julgamentos que deferirem pedido de restituição de valores superiores a R$ 15 milhões."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-59",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Acerca do julgamento em instância especial, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) O recurso especial será apresentado pelo procurador da fazenda nacional somente em casos de decisão contrária à lei ou a evidência de prova."
+   },
+   {
+    "text": "( ) O prazo para interposição do recurso especial é de 30 dias a contar da ciência do acórdão recorrido."
+   },
+   {
+    "text": "( ) Em casos de decisão que negou ou deu provimento ao recurso de ofício não cabe a interposição de recurso especial."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "F – V – V.",
+   "V – F – V.",
+   "F – V – F.",
+   "V – V – F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ },
+ {
+  "id": "rfbformacao-2025-60",
+  "exam": "rfbformacao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor-Fiscal (curso de formação)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Sobre o processo judicial tributário, assinale a afirmativa correta.",
+  "options": [
+   "A ação declaratória fiscal é de iniciativa exclusiva da Fazenda Pública, visando reafirmar seu entendimento em relação à interpretação da legislação tributária pelo Poder Judiciário.",
+   "A impetração do mandado de segurança deve respeitar o prazo máximo de 120 dias contados da ciência, pelo interessado, do ato impugnado, sob pena de extinção do direito a sua impetração.",
+   "A liminar concedida em mandado de segurança preventivo impede a formalização do lançamento para constituição do crédito tributário exigido enquanto perdurar sua eficácia.",
+   "Na ação de repetição de indébito apenas se declara o direito ao contribuinte de receber os valores do pagamento indevido, devendo este, contribuinte, a partir daí, recomeçar o pedido administrativo de restituição na esfera administrativa.",
+   "A cautelar fiscal é uma ação judicial de iniciativa do contribuinte, visando a coibir excessos da administração tributária cometidos em procedimentos administrativos fiscais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-fiscalfrb100-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabdef_cf.pdf"
+ }
+]

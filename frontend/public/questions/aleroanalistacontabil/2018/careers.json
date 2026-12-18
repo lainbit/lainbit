@@ -1,0 +1,600 @@
+[
+ {
+  "id": "aleroanalistacontabil-2018-41",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma editora vende assinaturas digitais anuais do jornal O Mundo. Cada assinatura custa R$ 600,00. O assinante começa a ter acesso ao conteúdo do jornal no momento em que realiza a assinatura.\nO pagamento é feito por meio de cartão de crédito, de modo que a editora só recebe o dinheiro da assinatura no mês seguinte ao pagamento.\nEm janeiro de 2018, 50 pessoas fizeram a assinatura anual. Destas, 30 escolheram por parcelar em três vezes de R$ 200,00, 15 parcelaram em duas vezes de R$ 300,00 e 5 pagaram os R$ 600,00 em uma só vez.\nAssinale a opção correta sobre a receita da editora, considerando que a editora segue o Regime de Caixa.",
+  "options": [
+   "A receita, em janeiro, foi de R$ 2.500,00.",
+   "A receita, em janeiro, foi de R$ 30.000,00.",
+   "A receita, em fevereiro, foi de R$ 13.500,00.",
+   "A receita, em março, foi de R$ 2.250,00.",
+   "A receita, em abril, foi de R$ 16.500,00."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-42",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2017, uma empresa começou uma obra em sua sede. Na data, ela alugou um depósito para guardar os móveis, pagando aluguel antecipado de um ano, no valor de R$6.000,00.\nOs móveis foram transferidos para o depósito, em 01/02/2017, e foram, em sua maioria, retornados para a sede da empresa, em 01/10/2017. A obra acabou em 31/12/2017.\nAssinale a opção correta em relação à apropriação da despesa de aluguel do galpão, considerando que a empresa segue o Regime de Competência.",
+  "options": [
+   "Despesa de R$500,00, nos meses de janeiro a dezembro.",
+   "Despesa de R$667,00, nos meses de janeiro a setembro.",
+   "Despesa de R$667,00, nos meses de fevereiro a outubro.",
+   "Despesa de R$750,00, nos meses de fevereiro a setembro.",
+   "Despesa de R$1.200,00, no mês de fevereiro."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-43",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2017, uma entidade recebeu um terreno para instalar uma fábrica a titulo de subvenção governamental. Na data, o valor justo do terreno era de R$500.000. A entidade tinha outro terreno semelhante a esse em seu ativo, que estava contabilizado pelo valor de custo, de R$200.000.\nEm 31/12/2017, o valor justo do terreno era de R$700.000.\nDe acordo com o Pronunciamento Técnico CPC 07 (R1) Subvenção e Assistência Governamentais assinale a opção que indica a classificação e a mensuração do terreno recebido nas demonstrações contábeis da entidade, em 31/12/2017,",
+  "options": [
+   "Ativo Imobilizado / R$200.000.",
+   "Ativo Imobilizado / R$500.000.",
+   "Ativo Imobilizado / R$700.000.",
+   "Propriedade para Investimento / R$500.000.",
+   "Propriedade para Investimento / R$700.000."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-44",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 46 - Mensuração do Valor Justo, a mensuração do valor justo presume que a transação para a venda do ativo ou transferência do passivo ocorra em primeiro lugar no mercado principal para o ativo ou passivo.\nNa ausência de evidência ao contrário, presume-se que o mercado principal é o mercado",
+  "options": [
+   "no qual a entidade normalmente realizaria a transação para a venda do ativo ou para a transferência do passivo.",
+   "em que a transação é mais vantajosa para a entidade.",
+   "geograficamente mais perto de onde acontecem as transações.",
+   "no qual a entidade realizou transações nos exercícios passados.",
+   "no qual os principais concorrentes da entidade geralmente realizam suas transações."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-45",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Evento subsequente ao período a que se referem as demonstrações contábeis é o evento favorável ou desfavorável que ocorre entre a data final do período a que se referem as demonstrações contábeis e a data na qual é autorizada a emissão dessas demonstrações.\nAssinale a opção que indica um evento subsequente que não origina ajustes.",
+  "options": [
+   "Falência de cliente.",
+   "Declínio do valor justo de investimentos.",
+   "Decisão ou pagamento em processo judicial.",
+   "Descoberta de fraude que mostram que as demonstrações contábeis estavam incorretas.",
+   "Descoberta de erros que mostram que as demonstrações contábeis estavam incorretas."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-46",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade abriu o seu capital em 2017, por meio da emissão de títulos patrimoniais. A abertura foi autorizada pela Comissão de Valores Mobiliários (CVM).\nNo processo, a entidade incorreu em custos de transação diretamente atribuíveis à emissão, no valor de R$100.000. A emissão foi bem sucedida.\nDe acordo com o Pronunciamento Técnico CPC 08 (R1) - Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários, assinale a opção que indica a correta classificação dos custos de transação nas demonstrações contábeis da entidade.",
+  "options": [
+   "Outras Despesas Operacionais na Demonstração do Resultado do Exercício.",
+   "Despesa Financeira na Demonstração do Resultado do Exercício.",
+   "Custos de Transação na Demonstração dos Resultados do Exercício.",
+   "Reserva de Lucros no Balanço Patrimonial.",
+   "Redutor do patrimônio líquido no Balanço Patrimonial."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-47",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Conceitual Básico (R1)- Estrutura Conceitual para elaboração e divulgação de relatório contábil- financeiro, as características qualitativas da informação contábil- financeira podem ser divididas em fundamentais e de melhoria.\nAssinale a opção que indica as características qualitativas fundamentais.",
+  "options": [
+   "Confiabilidade e materialidade.",
+   "Relevância e representação fidedigna.",
+   "Essência sobre a forma e neutralidade.",
+   "Comparabilidade e tempestividade.",
+   "Compreensibilidade e verificabilidade."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-48",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As demonstrações contábeis normalmente são elaboradas tendo como premissa que a entidade está em atividade e irá manter-se em operação por um futuro previsível.\nDe acordo com o Pronunciamento Conceitual Básico (R1) - Estrutura Conceitual para elaboração e divulgação de relatório contábil-financeiro, essa premissa é chamada de",
+  "options": [
+   "continuidade.",
+   "entidade.",
+   "essência sobre a forma.",
+   "comparabilidade.",
+   "tempestividade."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-49",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade comprou um terreno ao lado de uma obra do metrô, com o intuito de valorização.\nAssinale a opção que indica a correta classificação do terreno no balanço patrimonial da entidade.",
+  "options": [
+   "Ativo realizável a longo prazo.",
+   "Ativo não circulante mantido para venda.",
+   "Propriedade para investimento.",
+   "Ativo imobilizado.",
+   "Ativo intangível."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-50",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta um exemplo de transação que deve ser classificada como “Outras receitas e despesas operacionais”, na Demonstração do Resultado do Exercício de uma entidade.",
+  "options": [
+   "Compra e venda de ativo imobilizado.",
+   "Compra de ativo imobilizado.",
+   "Venda de ativo imobilizado.",
+   "Resultado com equivalência patrimonial.",
+   "Recebimento de dividendos."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-52",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/12/2016, uma empresa de consultoria adquiriu computadores para utilizar em sua atividade de prestação de serviços por R$50.000. Do valor, metade foi pago à vista e o restante foi pago em 02/01/2017.\nAssinale a opção que indica a correta classificação na Demonstração dos Fluxos de Caixa da empresa em 31/12/2016 e em 31/12/2017, respectivamente.",
+  "options": [
+   "Atividade de investimento e atividade operacional.",
+   "Atividade de investimento e atividade de financiamento.",
+   "Atividade operacional e atividade de financiamento.",
+   "Atividade operacional e atividade operacional.",
+   "Atividade de investimento e atividade de investimento."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-54",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As opções a seguir apresentam exemplos de transações classificadas como “Valor Adicionado recebido em transferência” na elaboração da Demonstração do Valor Adicionado, à exceção de uma. Assinale-a.",
+  "options": [
+   "Variações cambiais ativas.",
+   "Resultado de equivalência patrimonial.",
+   "Desconto financeiro obtido.",
+   "Receitas relativas à construção de ativos próprios.",
+   "Dividendos relativos a investimentos avaliados ao custo."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-55",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em janeiro de 2015, uma entidade foi acionada na justiça por um antigo funcionário cobrando R$ 60.000 relativos a férias não remuneradas. Os advogados da entidade consideraram que a perda era provável e os contadores reconheceram o valor no passivo da entidade com base no valor presente.\nOs contadores ajustam anualmente o valor solicitado, de modo a refletir a passagem do tempo, descontando a valor presente.\nAssinale a opção que indica a correta contabilização da contrapartida do aumento do passivo.",
+  "options": [
+   "Variação monetária ativa.",
+   "Ajuste de avaliação patrimonial.",
+   "Desconto financeiro.",
+   "Despesa financeira.",
+   "Despesa operacional."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-56",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica uma mudança de estimativa, com base no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.",
+  "options": [
+   "Uma entidade avaliava o seu estoque pelo método do custo médio e passou a usar o método PEPS (“primeiro que entra primeiro que sai”).",
+   "Uma entidade depreciava os seus ativos imobilizados de acordo com o método da linha reta e passou a depreciá-los de acordo com o método dos benefícios gerados.",
+   "Uma entidade utilizava o custo para avaliar suas propriedades destinadas a aluguel e passou a avaliá-las pelo valor justo.",
+   "Uma entidade considerava o risco de perda de um processo na justiça como possível e passou a considerar como provável.",
+   "Uma entidade não havia considerado a baixa de um ativo vendido e passou a considerar."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-57",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2016, uma entidade adquiriu um veículo para ser utilizado em seu negócio por R$ 30.000. A entidade considerava vida útil de seis anos e valor residual de R$ 6.000.\nEm 02/01/2017, a entidade resolveu que, após o período da vida útil, iria doar o veículo.\nObs.: considere que a entidade utiliza o método da linha reta para depreciar seus ativos e que não há indícios de perda de recuperabilidade em nenhum dos anos. Assinale a opção que indica o valor da depreciação acumulada do veículo, que foi contabilizada no balanço patrimonial da entidade em 31/12/2017, e o valor comparativo, referente ao exercício de 31/12/2016, respectivamente.",
+  "options": [
+   "R$ 8.000 e R$ 4.000.",
+   "R$ 8.800 e R$ 5.000.",
+   "R$ 9.200 e R$ 4.000.",
+   "R$ 10.000 e R$ 5.000.",
+   "R$ 10.400 e R$ 5.200."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-58",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2016, uma instituição financeira adquiriu, em uma combinação de negócios, a carteira de clientes de outra instituição independente por R$ 120.000, por seis anos.\nEm 31/12/2016, a instituição fez um estudo e constatou que metade dos clientes da carteira não utilizava seus serviços. Uma nova estimativa concluiu que os benefícios gerados nos anos remanescentes seriam de R$ 80.000.\nNo ano de 2017, a instituição aumentou o seu investimento com marketing e, em novo estudo feito em 31/12/2017, concluiu que os benefícios gerados nos anos remanescentes com a carteira de clientes seriam de R$ 90.000.\nAssinale a opção que indica o valor contábil da carteira de clientes, em 31/12/2017, considerando que a instituição utiliza o método da linha reta para amortizar os seus ativos intangíveis.",
+  "options": [
+   "R$ 64.000.",
+   "R$ 80.000.",
+   "R$ 90.000.",
+   "R$ 100.000.",
+   "R$ 120.000."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-59",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2018, a alta direção de uma empresa decidiu fazer uma reestruturação, extinguindo uma de suas linhas de negócios.\nAssinale a opção que indica os custos que podem ser incluídos na provisão para a reestruturação dessa empresa.",
+  "options": [
+   "Os gastos com marketing.",
+   "O investimento em novos sistemas e redes de distribuição.",
+   "Os gastos com o novo treinamento da equipe que permanece na empresa após o processo.",
+   "As despesas com o remanejamento da equipe que permanece na empresa após o processo.",
+   "O valor da indenização da equipe que não permanece na empresa após o processo."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-60",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2017, uma empresa adquiriu um ar condicionado para o seu escritório. O preço do ar condicionado era de R$ 2.000. Na data, a empresa pagou o frete de $ 200, e a instalação de R$ 600. Além, disso, a empresa estima que os custos de remoção do ar condicionado, ao final da vida útil, serão de R$ 700.\nNa data da compra, a empresa esperava utilizar o ar condicionado por cinco anos e não considerava valor residual.\nEm 31/12/2017, a empresa efetuou uma análise para definir a capacidade de recuperação de seus ativos imobilizados e constatou que o ar condicionado poderia trazer benefícios de R$ 2.600 com o uso e de R$ 3.000 com a venda. Para vender o ar condicionado, a empresa teria que pagar R$ 300 com transporte.\nAssinale a opção que indica o valor do ar condicionado no balanço patrimonial da empresa, em 31/12/2017, após ter sido realizado o teste de recuperabilidade.",
+  "options": [
+   "R$ 2.240.",
+   "R$ 2.600.",
+   "R$ 2.700.",
+   "R$ 2.800.",
+   "R$ 3.000."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-62",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2015, uma entidade obteve um empréstimo bancário no valor de 100 mil dólares, com vencimento em 5 anos. Na data de obtenção do empréstimo, a cotação do dólar era de R$ 3,90. Já o dólar projetado para a data de vencimento do empréstimo era de R$ 5,00.\nEm 31/12/2016, a cotação do dólar era de R$ 3,20 e, em 31/12/2017, era de R$ 3,30.\nAssinale a opção que indica o valor apresentado referente ao empréstimo bancário no passivo da empresa, no balanço patrimonial de 31/12/2017.",
+  "options": [
+   "R$ 170.000.",
+   "R$ 320.000.",
+   "R$ 330.000.",
+   "R$ 390.000.",
+   "R$ 500.000."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-63",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2014, uma empresa que tinha o real como moeda funcional, enviou R$ 200.000 para construir uma subsidiária integral e independente nos Estados Unidos. Na data, a cotação do dólar era de R$ 2,66.\nEm 31/12/2015, a cotação do dólar era de R$3,90.\nAssinale a opção que indica a correta evidenciação do efeito da variação da moeda nas demonstrações contábeis da empresa controladora, em 31/12/2015.",
+  "options": [
+   "Ajuste no Patrimônio Líquido",
+   "Despesa financeira.",
+   "Despesa a apropriar.",
+   "Variação monetária ativa.",
+   "Resultado de Exercícios Futuros."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-64",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa apresentava o seguinte balanço patrimonial em 31/12/2016:\nCaixa: R$ 100.000;\nCapital Social: R$ 100.000.\nNo ano de 2017, aconteceram os seguintes fatos:\n• 02/01: compra de um veículo para ser utilizado nos negócios da empresa por R$ 35.000 à vista. O veículo tinha vida útil fiscal de cinco anos. No entanto, a empresa esperava utilizálo durante sete anos e doá-lo. A empresa utiliza o método da linha reta para depreciar os seus ativos imobilizados.\n• 01/10: reconhecimento de provisão para contingências de\numa causa na justiça, no valor de R$ 15.000.\n• 31/12: Reconhecimento da receita de serviços do ano, no\nvalor de R$ 80.000. Os custos dos serviços prestados foram de R$ 40.000. Todas as transações foram à vista. Assinale a opção que indica o imposto sobre a renda corrente, em 31/12/2017, considerando a alíquota de 34%.",
+  "options": [
+   "R$ 6.120.",
+   "R$ 6.800.",
+   "R$ 11.220.",
+   "R$ 11.900.",
+   "R$ 13.600."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-65",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa apresentava o seguinte balanço patrimonial, em 31/12/2015:\nCaixa: R$ 40.000;\nCapital Social: R$ 40.000.\nEm 2016, a empresa auferiu receitas tributáveis no valor de R$ 50.000 e incorreu em despesas operacionais dedutíveis, no valor de R$ 80.000. Além disso, a empresa incorreu em multas no valor de R$ 5.000.\nEm 2017, a empresa auferiu receitas no valor de R$60.000 e incorreu em despesas, no valor de R$40.000.\nA empresa apresentava perspectiva de lucros futuros em todos os anos.\nAssinale a opção que indica o saldo do imposto sobre a renda diferido apresentado no Balanço Patrimonial da empresa, em 31/12/2017, considerando a alíquota de 34%.",
+  "options": [
+   "R$ 2.040.",
+   "R$ 4.200.",
+   "R$ 6.460.",
+   "R$ 8.160.",
+   "R$ 9.860."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-66",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 30/12/2017, uma entidade efetuou um contrato de arrendamento mercantil de uma máquina no valor de R$ 120.000, pelo prazo de dez anos. De acordo com o contrato, a máquina deverá ser transferida para a entidade ao final dos dez anos. O valor foi pago à vista.\nAssinale a opção que indica a correta contabilização do fato nas demonstrações contábeis da entidade, em 31/12/2017.",
+  "options": [
+   "Despesa operacional de R$ 120.000.",
+   "Despesa financeira de R$ 120.000.",
+   "Despesa antecipada de R$ 120.000 no ativo realizável a longo prazo.",
+   "Despesa antecipada de R$ 12.000 no ativo circulante e despesa antecipada de R$ 108.000 no ativo realizável a longo prazo.",
+   "R$ 120.000 no ativo imobilizado."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-67",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade efetuou um contrato de arrendamento mercantil financeiro de um caminhão. O valor justo do caminhão é de R$ 180.000. A entidade deverá pagar 60 parcelas mensais de R$ 4.000. O valor presente das parcelas é de R$ 165.000.\nAssinale a opção que indica o valor que deve ser reconhecido pela entidade no momento da aquisição.",
+  "options": [
+   "Zero.",
+   "R$ 4.000.",
+   "R$ 165.000.",
+   "R$ 180.000.",
+   "R$ 240.000."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-73",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Se um analista deseja verificar a estrutura de resultado de uma entidade, ele deve ter como foco",
+  "options": [
+   "a análise vertical.",
+   "os índices de liquidez.",
+   "os quocientes de estrutura.",
+   "os índices de rentabilidade.",
+   "os índices de lucratividade."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistacontabil-2018-74",
+  "exam": "aleroanalistacontabil",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Contabilidade)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2017, uma entidade apresentava prazo médio de estocagem de 40 dias, prazo médio de recebimento de clientes de 60 dias e prazo médio de pagamento a fornecedores de 120 dias.\nEm relação a essa entidade, assinale a afirmativa correta.",
+  "options": [
+   "Seu ciclo financeiro é de 20 dias.",
+   "Seu ciclo financeiro é de 60 dias.",
+   "Seu ciclo financeiro é de 120 dias.",
+   "Seu ciclo operacional é de 60 dias.",
+   "Seu ciclo operacional é de 220 dias."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Contabilidade_(NS208)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ }
+]

@@ -1,0 +1,807 @@
+[
+ {
+  "id": "anateleconomia-2024-65",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Havendo heterocedasticidade, os estimadores de mínimos quadrados ordinários serão ineficientes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-66",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na presença de multicolinearidade perfeita, os estimadores de mínimos quadrados ordinários não são únicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-67",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Mesmo na presença de heterocedasticidade, os estimadores das variáveis dependentes são não viesados e consistentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-68",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Mesmo na presença de multicolinearidade imperfeita, os estimadores de mínimos quadrados ordinários são os melhores estimadores lineares não viesados (BLUE – best linear unbiased estimator).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-69",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Quando se adicionam variáveis explicativas ao modelo, espera-se redução da estatística R².",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-70",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando o modelo clássico de regressão linear e a importância das suas hipóteses no contexto de uso intensivo de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na presença de heterocedasticidade, os valores da estatística t são maiores que o esperado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-71",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao modelo econométrico com dados em painel, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No modelo de regressão de efeitos fixos, uma variável binária (dummy) deve ser excluída das entidades quando o intercepto estiver presente na equação, porque uma das entidades é sempre excluída por construção do modelo de estimação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-72",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao modelo econométrico com dados em painel, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A abordagem de efeitos aleatórios (random effects) é geralmente mais eficiente que o método do OLS agrupado, o que justifica a preferência àquela em relação a este.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-73",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao modelo econométrico com dados em painel, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A diferença entre um painel não balanceado e um painel balanceado consiste no fato de que o impacto dos diferentes regressores é aproximadamente o mesmo para painéis balanceados, mas não para painéis não balanceados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-74",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao modelo econométrico com dados em painel, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No modelo de regressão com efeitos fixos, o intercepto é único devido à unicidade dos efeitos idiossincráticos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-75",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao modelo econométrico com dados em painel, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A principal vantagem do uso de dados em painel em comparação com dados cross-section consiste no fato de o modelo em painel permitir a obtenção dos valores críticos na distribuição normal padrão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-76",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos modelos econométricos de séries temporais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "De acordo com o modelo ARCH (heteroscedasticidade condicional autorregressiva), a volatilidade condicional é uma função linear dos quadrados dos resíduos, o que representa uma limitação desse modelo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-77",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos modelos econométricos de séries temporais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Se houver autocorrelação dos resíduos, os estimadores de mínimos quadrados ordinários serão ineficientes, viesados e inconsistentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-78",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos modelos econométricos de séries temporais, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Na presença de raiz unitária, o cálculo do modelo de regressão com as variáveis em nível apresenta o problema de regressão espúria.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-107",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um modelo de regressão linear simples representado pela equação yⱼ = β₀ + β₁xⱼ + ϵⱼ, j é um índice que varia de 1 a 81; β₀ e β₁ são os coeficientes do modelo; yⱼ representa a variável resposta; xⱼ denota a variável regressora; ϵⱼ é o erro aleatório com média zero e variância σ²; e ϵ₁, …, ϵ₈₁ formam um conjunto de erros independentes e identicamente distribuídos."
+   },
+   {
+    "text": "No modelo ajustado pelo método de mínimos quadrados ordinários representado por ŷⱼ = β̂₀ + β̂₁xⱼ, tem-se:"
+   },
+   {
+    "text": "β̂₁ > 0,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (ŷⱼ − ȳ)² = 720,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (yⱼ − ȳ)² = 1.000,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (xⱼ − x̄)² = 80,"
+   },
+   {
+    "text": "em que ȳ = (Σⱼ₌₁⁸¹ yⱼ)/81 = 20 e x̄ = (Σⱼ₌₁⁸¹ xⱼ)/81 = 10."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O coeficiente de determinação do modelo (R²) é igual ou superior a 0,9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-108",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um modelo de regressão linear simples representado pela equação yⱼ = β₀ + β₁xⱼ + ϵⱼ, j é um índice que varia de 1 a 81; β₀ e β₁ são os coeficientes do modelo; yⱼ representa a variável resposta; xⱼ denota a variável regressora; ϵⱼ é o erro aleatório com média zero e variância σ²; e ϵ₁, …, ϵ₈₁ formam um conjunto de erros independentes e identicamente distribuídos."
+   },
+   {
+    "text": "No modelo ajustado pelo método de mínimos quadrados ordinários representado por ŷⱼ = β̂₀ + β̂₁xⱼ, tem-se:"
+   },
+   {
+    "text": "β̂₁ > 0,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (ŷⱼ − ȳ)² = 720,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (yⱼ − ȳ)² = 1.000,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (xⱼ − x̄)² = 80,"
+   },
+   {
+    "text": "em que ȳ = (Σⱼ₌₁⁸¹ yⱼ)/81 = 20 e x̄ = (Σⱼ₌₁⁸¹ xⱼ)/81 = 10."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A estimativa da variância de β̂₁ é igual ou superior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-109",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um modelo de regressão linear simples representado pela equação yⱼ = β₀ + β₁xⱼ + ϵⱼ, j é um índice que varia de 1 a 81; β₀ e β₁ são os coeficientes do modelo; yⱼ representa a variável resposta; xⱼ denota a variável regressora; ϵⱼ é o erro aleatório com média zero e variância σ²; e ϵ₁, …, ϵ₈₁ formam um conjunto de erros independentes e identicamente distribuídos."
+   },
+   {
+    "text": "No modelo ajustado pelo método de mínimos quadrados ordinários representado por ŷⱼ = β̂₀ + β̂₁xⱼ, tem-se:"
+   },
+   {
+    "text": "β̂₁ > 0,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (ŷⱼ − ȳ)² = 720,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (yⱼ − ȳ)² = 1.000,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (xⱼ − x̄)² = 80,"
+   },
+   {
+    "text": "em que ȳ = (Σⱼ₌₁⁸¹ yⱼ)/81 = 20 e x̄ = (Σⱼ₌₁⁸¹ xⱼ)/81 = 10."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A estimativa de σ² é igual ou inferior a 3,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-110",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um modelo de regressão linear simples representado pela equação yⱼ = β₀ + β₁xⱼ + ϵⱼ, j é um índice que varia de 1 a 81; β₀ e β₁ são os coeficientes do modelo; yⱼ representa a variável resposta; xⱼ denota a variável regressora; ϵⱼ é o erro aleatório com média zero e variância σ²; e ϵ₁, …, ϵ₈₁ formam um conjunto de erros independentes e identicamente distribuídos."
+   },
+   {
+    "text": "No modelo ajustado pelo método de mínimos quadrados ordinários representado por ŷⱼ = β̂₀ + β̂₁xⱼ, tem-se:"
+   },
+   {
+    "text": "β̂₁ > 0,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (ŷⱼ − ȳ)² = 720,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (yⱼ − ȳ)² = 1.000,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (xⱼ − x̄)² = 80,"
+   },
+   {
+    "text": "em que ȳ = (Σⱼ₌₁⁸¹ yⱼ)/81 = 20 e x̄ = (Σⱼ₌₁⁸¹ xⱼ)/81 = 10."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A correlação linear de Pearson entre a variável resposta e a regressora é igual ou superior a 0,8.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-111",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um modelo de regressão linear simples representado pela equação yⱼ = β₀ + β₁xⱼ + ϵⱼ, j é um índice que varia de 1 a 81; β₀ e β₁ são os coeficientes do modelo; yⱼ representa a variável resposta; xⱼ denota a variável regressora; ϵⱼ é o erro aleatório com média zero e variância σ²; e ϵ₁, …, ϵ₈₁ formam um conjunto de erros independentes e identicamente distribuídos."
+   },
+   {
+    "text": "No modelo ajustado pelo método de mínimos quadrados ordinários representado por ŷⱼ = β̂₀ + β̂₁xⱼ, tem-se:"
+   },
+   {
+    "text": "β̂₁ > 0,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (ŷⱼ − ȳ)² = 720,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (yⱼ − ȳ)² = 1.000,"
+   },
+   {
+    "text": "Σⱼ₌₁⁸¹ (xⱼ − x̄)² = 80,"
+   },
+   {
+    "text": "em que ȳ = (Σⱼ₌₁⁸¹ yⱼ)/81 = 20 e x̄ = (Σⱼ₌₁⁸¹ xⱼ)/81 = 10."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "β̂₁ = 3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-112",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, considerando uma série temporal {Yₜ} gerada por um processo ARMA(1,1) estacionário representado pela equação Yₜ = 0,45Yₜ₋₁ + ϵₜ − 0,45ϵₜ₋₁, em que {ϵₜ} constitui uma série temporal de ruídos aleatórios independentes com médias iguais a zero e variâncias iguais a 10, com t ∈ ℤ."
+   }
+  ],
+  "statement": "Se a série temporal observada for constituída pelos valores 0, 2, −1, −2, 2, então, com base nesses cinco valores, segundo o modelo ARMA(1,1) em tela e o preditor linear, o valor previsto para a sexta observação será 0,1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-113",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, considerando uma série temporal {Yₜ} gerada por um processo ARMA(1,1) estacionário representado pela equação Yₜ = 0,45Yₜ₋₁ + ϵₜ − 0,45ϵₜ₋₁, em que {ϵₜ} constitui uma série temporal de ruídos aleatórios independentes com médias iguais a zero e variâncias iguais a 10, com t ∈ ℤ."
+   }
+  ],
+  "statement": "A variância de Yₜ é igual a 10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-114",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, considerando uma série temporal {Yₜ} gerada por um processo ARMA(1,1) estacionário representado pela equação Yₜ = 0,45Yₜ₋₁ + ϵₜ − 0,45ϵₜ₋₁, em que {ϵₜ} constitui uma série temporal de ruídos aleatórios independentes com médias iguais a zero e variâncias iguais a 10, com t ∈ ℤ."
+   }
+  ],
+  "statement": "A média do processo ARMA(1,1) em questão é igual a zero.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-115",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, considerando uma série temporal {Yₜ} gerada por um processo ARMA(1,1) estacionário representado pela equação Yₜ = 0,45Yₜ₋₁ + ϵₜ − 0,45ϵₜ₋₁, em que {ϵₜ} constitui uma série temporal de ruídos aleatórios independentes com médias iguais a zero e variâncias iguais a 10, com t ∈ ℤ."
+   }
+  ],
+  "statement": "A autocorrelação entre Yₜ e Yₜ₋₁ é igual a 0,45.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-116",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas (U, V), cuja função de densidade conjunta é dada por f(u, v) = (12/11)(u² + uv + v²), em que c é uma constante positiva, 0 < u < 1 e 0 < v < 1, e u e v representam, respectivamente, os suportes de U e V."
+   }
+  ],
+  "statement": "P(U > 0,5) ≤ 0,50.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-117",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas (U, V), cuja função de densidade conjunta é dada por f(u, v) = (12/11)(u² + uv + v²), em que c é uma constante positiva, 0 < u < 1 e 0 < v < 1, e u e v representam, respectivamente, os suportes de U e V."
+   }
+  ],
+  "statement": "A variância de V é igual ou superior a 0,1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-118",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas (U, V), cuja função de densidade conjunta é dada por f(u, v) = (12/11)(u² + uv + v²), em que c é uma constante positiva, 0 < u < 1 e 0 < v < 1, e u e v representam, respectivamente, os suportes de U e V."
+   }
+  ],
+  "statement": "Os valores esperados de U e de V são iguais a 7/11.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-119",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas (U, V), cuja função de densidade conjunta é dada por f(u, v) = (12/11)(u² + uv + v²), em que c é uma constante positiva, 0 < u < 1 e 0 < v < 1, e u e v representam, respectivamente, os suportes de U e V."
+   }
+  ],
+  "statement": "A função de densidade de probabilidade de U, para 0 < u < 1, é f(u) = (12u² + 6u + 4)/11.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ },
+ {
+  "id": "anateleconomia-2024-120",
+  "exam": "anateleconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas (U, V), cuja função de densidade conjunta é dada por f(u, v) = (12/11)(u² + uv + v²), em que c é uma constante positiva, 0 < u < 1 e 0 < v < 1, e u e v representam, respectivamente, os suportes de U e V."
+   }
+  ],
+  "statement": "A covariância entre U e V é positiva.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/961_ANATEL_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANATEL_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF"
+ }
+]

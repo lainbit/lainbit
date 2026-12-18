@@ -1,0 +1,81 @@
+[
+ {
+  "id": "tjpaprogramador-2020-17",
+  "exam": "tjpaprogramador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auxiliar Judiciário (Programador de Computador)",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Dois colaboradores do setor de informática de uma empresa são responsáveis por fazer a manutenção dos computadores da empresa. Durante certo período de tempo, um dos colaboradores fez manutenção em da quantidade total de computadores da empresa e, nesse mesmo período de tempo, o outro colaborador fez manutenção em dessa quantidade total de computadores, tendo restado 110 computadores sem manutenção."
+   }
+  ],
+  "statement": "Nessa situação, a quantidade total de computadores dessa empresa é igual a",
+  "options": [
+   "130.",
+   "139.",
+   "155.",
+   "159.",
+   "198."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA013_PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA013_PAG_4.PDF"
+ },
+ {
+  "id": "tjpaprogramador-2020-18",
+  "exam": "tjpaprogramador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auxiliar Judiciário (Programador de Computador)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Determinado equipamento é capaz de digitalizar 1.800 páginas em 4 dias, funcionando 5 horas diárias para esse fim. Nessa situação, a quantidade de páginas que esse mesmo equipamento é capaz de digitalizar em 3 dias, operando 4 horas e 30 minutos diários para esse fim, é igual a",
+  "options": [
+   "2.666.",
+   "2.160.",
+   "1.215.",
+   "1.500.",
+   "1.161."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA013_PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA013_PAG_4.PDF"
+ },
+ {
+  "id": "tjpaprogramador-2020-19",
+  "exam": "tjpaprogramador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auxiliar Judiciário (Programador de Computador)",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Considere que, em determinado dia, um computador seja ligado às 5 horas e desligado às 19 horas e que, nesse intervalo de tempo, a porcentagem da memória desse computador que esteja sendo utilizada na hora x seja dada pela expressão"
+   }
+  ],
+  "statement": "Nessa situação, no intervalo de tempo considerado, na hora em que a memória do computador estiver sendo mais demandada, a porcentagem utilizada será igual a",
+  "options": [
+   "12%.",
+   "20%.",
+   "70%.",
+   "80%.",
+   "100%."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA013_PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_507_TJPA013_PAG_4.PDF"
+ }
+]

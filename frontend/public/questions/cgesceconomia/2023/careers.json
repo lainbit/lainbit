@@ -1,0 +1,138 @@
+[
+ {
+  "id": "cgesceconomia-2023-38",
+  "exam": "cgesceconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor do Estado - Economia",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere uma variável aleatória X uniformemente distribuída no intervalo [0,1]."
+   }
+  ],
+  "statement": "A média e a variância de X serão, respectivamente, iguais a",
+  "options": [
+   "0 e 1/3.",
+   "1 e 1.",
+   "1/2 e 1/12.",
+   "1/12 e 1.",
+   "1/6 e 1/24."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/cgesc2022_gabarito_definitivo_retificado_20230327.pdf"
+ },
+ {
+  "id": "cgesceconomia-2023-42",
+  "exam": "cgesceconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor do Estado - Economia",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação às medidas de estatística descritiva, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F)."
+   },
+   {
+    "text": "( ) A mediana é dada pela posição que ocupa a posição (n+1)/2 do conjunto de dados, supondo n o número total de observações."
+   },
+   {
+    "text": "( ) Uma vantagem do uso do coeficiente de variação de Pearson é permitir a comparação de conjuntos de dados distintos, sem a necessidade de igualdade das unidades de medida."
+   },
+   {
+    "text": "( ) A curtose mede o achatamento da curva da função de distribuição de probabilidade, sendo igual a 3 no caso da distribuição normal."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "F, V e V.",
+   "F, V e F.",
+   "V, V e F.",
+   "V, F e V.",
+   "V, V e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/cgesc2022_gabarito_definitivo_retificado_20230327.pdf"
+ },
+ {
+  "id": "cgesceconomia-2023-43",
+  "exam": "cgesceconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor do Estado - Economia",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere o modelo de regressão:"
+   },
+   {
+    "text": "Y = XB + u,"
+   },
+   {
+    "text": "sendo Y um vetor n x 1, X uma matriz n x k, B um vetor k x 1 e u um vetor n x 1. Y é a variável dependente, X representa um conjunto de regressores, B os parâmetros populacionais do modelo e u o termo aleatório."
+   }
+  ],
+  "statement": "As hipóteses a seguir são necessárias para que o estimador de MQO de B seja não viesado, à exceção de uma. Assinale-a.",
+  "options": [
+   "Linearidade nos parâmetros.",
+   "Observações obtidas por meio de uma amostra aleatória.",
+   "Não há colinearidade perfeita entre os regressores.",
+   "Exogeneidade dos regressores.",
+   "Homoscedasticidade dos erros."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/cgesc2022_gabarito_definitivo_retificado_20230327.pdf"
+ },
+ {
+  "id": "cgesceconomia-2023-45",
+  "exam": "cgesceconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor do Estado - Economia",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere o modelo de regressão estimado:"
+   },
+   {
+    "text": "Wi = 0,5 + 0,1*Ei + 0,2*Di + ui,"
+   },
+   {
+    "text": "em que Wi é o logaritmo neperiano do salário, Ei é o logaritmo neperiano dos anos de estudo e Di é uma variável binária igual a 1 se homem e a 0 se mulher."
+   },
+   {
+    "text": "Considere que todas as estimativas são estatisticamente significativas a 1%."
+   }
+  ],
+  "statement": "A partir das estimativas acima, é possível concluir que, em média,",
+  "options": [
+   "para cada ano adicional de estudo, o salário cresce 10%.",
+   "para cada aumento de 1% nos anos de estudo, o salário cresce 0,1%.",
+   "os homens ganham 0,2% a mais do que as mulheres.",
+   "os homens ganham 20% a mais do que as mulheres.",
+   "as mulheres ganham 0,1% a mais do que os homens para cada ano adicional de estudo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/cgesc2022_gabarito_definitivo_retificado_20230327.pdf"
+ }
+]

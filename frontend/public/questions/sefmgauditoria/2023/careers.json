@@ -1,0 +1,749 @@
+[
+ {
+  "id": "sefmgauditoria-2023-13",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. ABC é uma Sociedade Empresária brasileira que constituiu uma subsidiária integral para operar nos Estados Unidos. Esta será avaliada de acordo com o método da equivalência patrimonial."
+   },
+   {
+    "text": "A moeda funcional da Cia. ABC é o real, enquanto foi definido que a investida norte-americana terá como moeda funcional o dólar."
+   },
+   {
+    "text": "Para o início das operações da investida no exterior, a Cia. ABC enviou ativos equivalentes a 5.000 dólares, assim constituídos:"
+   },
+   {
+    "text": "• Estoques, vendidos a prazo, com vencimento em 30 dias: 500 dólares"
+   },
+   {
+    "text": "• Empréstimo, cuja intenção efetiva era a transformação em capital social em até 90 dias: 1000 dólares"
+   }
+  ],
+  "statement": "• Integralização de capital social: 3500 dólares De acordo com a característica do tratamento da variação cambial e a NBC TG 02 (R3) - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis, assinale a opção que indica a apresentação de cada elemento, respectivamente, nas Demonstrações Contábeis Individuais da Cia. ABC.",
+  "options": [
+   "Ativo circulante / Investimento / Investimento.",
+   "Investimento / Investimento / Investimento.",
+   "Ativo circulante / Ativo circulante / Investimento.",
+   "Ativo circulante / Ativo realizável a longo prazo / Investimento.",
+   "Ativo Circulante / Ativo circulante / ativo realizável a longo prazo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-14",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. A tinha participação de 100% na Cia. B."
+   },
+   {
+    "text": "A Cia. B tinha ativos e passivos com terceiros."
+   },
+   {
+    "text": "Em X1, a Cia. A incorpora a Cia. B."
+   }
+  ],
+  "statement": "Assinale a opção que indica o(s) elemento(s) do balanço patrimonial no(s) qual(ais) não deverá haver alteração após a incorporação.",
+  "options": [
+   "Ativo e passivo, apenas.",
+   "Ativo e patrimônio líquido, apenas.",
+   "Passivo e patrimônio líquido, apenas.",
+   "Ativo, apenas.",
+   "Patrimônio líquido, apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-15",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade emitiu debêntures no valor de R$ 100.000. No processo, a entidade incorreu nos seguintes gastos, exclusivamente vinculados ao lançamento destas debêntures:"
+   },
+   {
+    "text": "• Custos de registro: R$ 7.000"
+   },
+   {
+    "text": "• Custos internos administrativos: R$ 6.000"
+   },
+   {
+    "text": "• Custos relativos à elaboração de prospectos e relatórios: R$ 5.000"
+   }
+  ],
+  "statement": "• Remuneração de serviços profissionais de consultores: R$ 10.000 De acordo com a NBC TG 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários, assinale a opção que indica a mensuração e apresentação das debêntures no balanço patrimonial da entidade, na data do registro inicial da captação.",
+  "options": [
+   "R$ 72.000 no passivo.",
+   "R$ 78.000 no passivo.",
+   "R$ 85.000 no passivo.",
+   "R$ 100.000 no passivo e R$ 22.000 no ativo.",
+   "R$ 100.000 no passivo e R$ 28.000 no ativo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-16",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária recebe subvenção governamental por meio de isenção de imposto sobre a renda."
+   }
+  ],
+  "statement": "De acordo com a NBC TG 07 (R2) – Subvenção e Assistência Governamentais, assinale a opção que indica o tratamento contábil da subvenção nas demonstrações contábeis da sociedade empresária.",
+  "options": [
+   "No balanço patrimonial, como aumento no ativo e aumento no patrimônio líquido.",
+   "No balanço patrimonial, como diminuição no passivo e aumento no patrimônio líquido.",
+   "Na demonstração das mutações do patrimônio líquido, como aumento de reserva de capital.",
+   "Na demonstração do resultado do exercício, como reconhecimento de despesa e reconhecimento de receita.",
+   "Não há reconhecimento contábil."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-17",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária produz e vende material de limpeza. Em janeiro de X0, foram contabilizados os seguintes custos:"
+   },
+   {
+    "text": "• Matéria prima: R$ 50.000"
+   },
+   {
+    "text": "• Aluguel da fábrica: R$ 15.000."
+   },
+   {
+    "text": "• Salários dos empregados: R$ 60.000"
+   },
+   {
+    "text": "• Depreciação das máquinas: R$ 12.000"
+   },
+   {
+    "text": "• Conserto das máquinas: R$ 8.000 Conforme contrato de longo prazo, o aluguel da fábrica é reajustado mensalmente em 0,5%."
+   },
+   {
+    "text": "Já as máquinas são depreciadas de acordo com o método das quotas decrescentes."
+   }
+  ],
+  "statement": "Assinale a opção que indica os custos fixos contabilizados pela sociedade empresária em janeiro de X0.",
+  "options": [
+   "R$ 68.000.",
+   "R$ 75.000.",
+   "R$ 80.000.",
+   "R$ 95.000.",
+   "R$ 145.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-18",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade produz e vende bolas de futebol."
+   },
+   {
+    "text": "Em 01/01/X0,o valor do estoque inicial de bolas era de R$ 15.000. No ano de X1, foram reconhecidos os seguintes custos na produção das bolas:"
+   },
+   {
+    "text": "• Matéria prima: R$ 127.000"
+   },
+   {
+    "text": "• Mão de obra direta: R$ 120.000"
+   },
+   {
+    "text": "• Mão de obra indireta: R$ 80.000"
+   },
+   {
+    "text": "• Aluguel da fábrica: R$ 36.000"
+   },
+   {
+    "text": "• Depreciação da máquina: R$ 23.000"
+   }
+  ],
+  "statement": "• Energia: R$ 30.000 Assinale a opção que indica os custos de transformação, considerando que em 31/12/X1, o valor do estoque de bolas era de R$ 5.000.",
+  "options": [
+   "R$ 173.000.",
+   "R$ 209.000.",
+   "R$ 253.000.",
+   "R$ 289.000.",
+   "R$ 416.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-19",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao tipo de custeio, avalie as entidades listadas abaixo."
+   },
+   {
+    "text": "I. Sociedade Empresária Indústria de petróleo."
+   },
+   {
+    "text": "II. Sociedade Empresária de telefonia."
+   },
+   {
+    "text": "III. Sociedade Empresária de construção civil."
+   },
+   {
+    "text": "IV. Sociedade Empresária de saneamento básico."
+   }
+  ],
+  "statement": "V. Sociedade Empresária de Escritório de consultoria. São exemplos de custeio por produção contínua apenas as entidades listadas em",
+  "options": [
+   "I, III e IV.",
+   "I, II e IV.",
+   "I, II e V.",
+   "II, III e IV.",
+   "II, III e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-20",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária deseja apurar o custo dos produtos fabricados conforme a produção. Para isso utiliza uma taxa de aplicação de custos indiretos de produção."
+   },
+   {
+    "text": "A taxa de aplicação calculada foi de R$2,00, enquanto a taxa real dos custos indiretos de produção foi de 2,3."
+   }
+  ],
+  "statement": "A diferença entre as taxas pode ser justificada pelas variações",
+  "options": [
+   "do preço de venda e do desperdício de material.",
+   "do valor monetário dos custos e do preço de venda.",
+   "do volume de produção e do valor monetário dos custos.",
+   "da ociosidade das máquinas e do desperdício de material.",
+   "do desperdício de material e da produtividade da mão de obra."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-22",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma indústria produz e vende canecas. No ano de X5, foram vendidas 45.000 canecas. Nesse ano, a Receita Líquida de Vendas foi de R$ 900.000, enquanto os custos e as despesas fixas foram, respectivamente, de R$ 330.000 e R$ 120.000. Ainda, os custos variáveis totais foram de R$ 360.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a margem de segurança da indústria em X5.",
+  "options": [
+   "16,67%.",
+   "20,00%.",
+   "36,40%.",
+   "38,89%.",
+   "63,64%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-23",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere a amostra de idades a seguir:"
+   },
+   {
+    "text": "25, 18, 21, 21, 22, 22, 23, 23, 25, 26, 28, 29, 31, 30, 52, 28, 55, 18, 22, 20, 27."
+   },
+   {
+    "text": "Em relação a essa amostra, avalie as afirmativas a seguir."
+   },
+   {
+    "text": "I. A mediana é igual a 25."
+   },
+   {
+    "text": "II. A média é maior do que a mediana."
+   },
+   {
+    "text": "III. A moda é menor do que a mediana."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-24",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere a seguinte amostra aleatória simples:"
+   },
+   {
+    "text": "2, 5, 5, 6, 6, 7, 7, 10."
+   }
+  ],
+  "statement": "A variância amostral que corresponde à estimativa não tendenciosa da variância populacional é aproximadamente igual a",
+  "options": [
+   "4,5.",
+   "5,1.",
+   "5,5.",
+   "5,8.",
+   "6,2."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-25",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa população, 50% das pessoas têm uma certa característica C. Se oito pessoas desta população foram aleatoriamente sorteadas com reposição, a probabilidade de que mais de cinco tenham a referida característica é aproximadamente igual a",
+  "options": [
+   "14%.",
+   "18%.",
+   "22%.",
+   "25%.",
+   "29%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-28",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O menor tamanho da amostra aleatória simples para que possamos garantir, com 99% de confiança, que a proporção de sucessos amostral não diferirá da proporção de sucessos populacional por mais de 1% deve ser aproximadamente igual a [dado: se Z ~N(0, 1), P[ Z < 2,58] = 0,995]",
+  "options": [
+   "1.032.",
+   "4.236.",
+   "6.488.",
+   "16.642.",
+   "18.544."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-30",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O SIMPLES Nacional, instituído pela Lei Complementar 123/ 2006, visa a ajudar na formalização das micro e pequenas empresas, mas não é uma opção para todas que tenham receitas inferiores aos limites legais."
+   }
+  ],
+  "statement": "Podem aderir ao SIMPLES",
+  "options": [
+   "As cooperativas de consumo.",
+   "As empresas cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade.",
+   "As empresas que participem do capital de outra pessoa jurídica.",
+   "As empresas que sejam filiais no país de pessoas jurídicas com sede no exterior.",
+   "As empresas que sejam agências no país de pessoas jurídicas com sede no exterior."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-31",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Joana de Sousa adquire em uma licitação da Receita um videogame que havia sido importado do exterior e apreendido pela falta de documento fiscal."
+   }
+  ],
+  "statement": "A base de cálculo do ICMS sobre tal operação, será",
+  "options": [
+   "Valor da mercadoria ou bem constante dos documentos de importação, o imposto sobre operações de câmbio e imposto de importação.",
+   "Valor da mercadoria ou bem constante dos documentos de importação, o imposto sobre operações de câmbio e imposto sobre produtos industrializados.",
+   "Valor da operação.",
+   "Preço corrente no mercado atacadista do estabelecimento remetente.",
+   "Valor da operação acrescido do valor dos impostos de importação e sobre produtos industrializados e de todas as despesas cobradas ou debitadas ao adquirente."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-32",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Acerca da Lei Complementar nº 160/2017 e seu papel na regularização da concessão de certas isenções, incentivos e benefícios fiscais ou financeiro-fiscais de ICMS, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) Mediante convênio de ICMS celebrado no âmbito do Conselho Nacional de Política Fazendária, poderá ser autorizada a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos anteriormente sem tal convênio por legislação estadual publicada até a data de início de produção de efeitos da LC 160/2017."
+   },
+   {
+    "text": "( ) Os convênios de ICMS celebrados no âmbito da LC 160/2017 poderão ser aprovados e ratificados com o voto favorável de, no mínimo, 2/3 (dois terços) das unidades federadas e 1/3 (um terço) das unidades federadas integrantes de cada uma das 5 (cinco) regiões do país."
+   },
+   {
+    "text": "( ) Compete ao Tribunal de Contas de cada Estado ou do Distrito Federal verificar a aplicação, pela União, da sanção de impedimento de receber transferências voluntárias à unidade federada que conceder ou mantiver isenções, incentivos e benefícios fiscais ou financeiro-fiscais de ICMS sem autorização de convênio celebrado no âmbito do Conselho Nacional de Política Fazendária."
+   }
+  ],
+  "statement": "As afirmativas são, na ordem apresentada, respectivamente,",
+  "options": [
+   "V, V e V.",
+   "V, V e F.",
+   "F, V e V.",
+   "F, F e V.",
+   "F, F e F."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-33",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O ICMS, responsável por grande parte da arrecadação dos Estados, incide sobre",
+  "options": [
+   "as operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras.",
+   "as operações de qualquer natureza de que decorra a transferência de propriedade de estabelecimento industrial, comercial ou de outra espécie.",
+   "os serviços de transmissão e distribuição e encargos setoriais vinculados às operações com energia elétrica.",
+   "a entrada de bem importado do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade.",
+   "as operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-34",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A característica e a facilidade do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional é o recolhimento mensal, mediante documento único de arrecadação de tributos."
+   }
+  ],
+  "statement": "Sobre os tributos que serão recolhidos neste documento único, assinale a alternativa correta.",
+  "options": [
+   "A contribuição para manutenção da Seguridade Social, relativa ao trabalhador e o Imposto sobre a Renda da Pessoa Jurídica – IRPJ.",
+   "O imposto sobre Produtos Industrializados – IPI, exceto o incidente na importação de bens e serviços e a contribuição Social sobre o Lucro Líquido – CSLL.",
+   "A contribuição para o PIS/Pasep incidente na importação de bens e serviços e Imposto sobre Operações Relativas à Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS.",
+   "A contribuição previdenciária patronal de prestação de serviços advocatícios e Imposto sobre Serviços de Qualquer Natureza – ISS.",
+   "O imposto sobre a Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente e a Contribuição para o Financiamento da Seguridade Social – COFINS."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-35",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "O imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação – ICMS, pela diversidade de situações possíveis e principalmente por tratar de circulação por Estados membros distintos, tem regras específicas sobre o momento da ocorrência do fato gerador."
+   }
+  ],
+  "statement": "Assinale a opção que indica, corretamente, uma dessas regras.",
+  "options": [
+   "A transmissão de propriedade de mercadoria, quando esta tiver transitado pelo estabelecimento transmitente.",
+   "A entrada no território do Estado de bem ou mercadoria oriundos de outro Estado adquiridos por contribuinte do imposto e destinados ao seu uso ou consumo ou à integração ao seu ativo imobilizado.",
+   "A saída de estabelecimento de contribuinte, de bem ou mercadoria destinados a consumidor final, contribuinte do imposto domiciliado ou estabelecido em outro Estado.",
+   "O fornecimento de mercadoria com prestação de serviços compreendidos na competência tributária dos Municípios.",
+   "O ato final da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-36",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A Sociedade Empresária GrowEver aderiu ao Simples Nacional em 2016 e, no mês de agosto de 2022, acabou extrapolando em 15% (quinze por cento) o limite de receita bruta para as Empresas de Pequeno Porte, apenas vendendo para o mercado nacional. Assinale a opção que indica o que a Sociedade Empresária deverá comunicar à Secretaria da Receita Federal.",
+  "options": [
+   "Sua exclusão do Simples Nacional em setembro de 2022 por ter extrapolado o limite de receita bruta em mais de 10%.",
+   "O prazo de readequação da receita bruta até agosto de 2023.",
+   "Sua exclusão do Simples Nacional em janeiro de 2023 por ter extrapolado o limite de receita bruta em menos de 20%.",
+   "A extrapolação dos limites e se submeter a novas alíquotas.",
+   "Só ter receitas do mercado nacional, o que impedirá sua exclusão do Simples Nacional."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-37",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O produtor rural Dirceu da Silva faz parte da Cooperativa de Produtores de sua cidade no interior de Minas Gerais. Assinale a opção que indica como deve ser recolhido o ICMS devido nas suas remessas de produtos.",
+  "options": [
+   "O ICMS fica suspenso e será recolhido pelo destinatário quando da saída subsequente, esteja sujeita ou não ao pagamento do tributo.",
+   "O ICMS deve ser recolhido pelo produtor na remessa.",
+   "O ICMS fica suspenso e será recolhido pelo destinatário quando da saída subsequente, desde que esteja sujeito ao pagamento do tributo.",
+   "Esta operação está isenta de ICMS.",
+   "O ICMS deverá ser recolhido pela própria Cooperativa ao receber os produtos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-38",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A Sociedade Empresária TOPHIGH atua na formulação de combustíveis, produzindo gasolina e óleo diesel por meio de mistura mecânica de hidrocarbonetos líquidos."
+   }
+  ],
+  "statement": "Assinale a opção que indica corretamente a situação da empresa em relação ao ICMS.",
+  "options": [
+   "Não é contribuinte, por apenas fazer a mistura de combustíveis de forma mecânica.",
+   "Não é contribuinte, por não ser importadora de combustíveis.",
+   "É contribuinte solidária em relação às refinarias.",
+   "É contribuinte subsidiária em relação às refinarias.",
+   "É contribuinte do ICMS."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-39",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A Sociedade Empresária Mar&Sea desenvolve atividade de pesca de crustáceos, moluscos e peixes, atuando em alto mar e fazendo entregas em diversos Estados da federação."
+   }
+  ],
+  "statement": "Para fins da cobrança do ICMS e definição do estabelecimento responsável, considera-se o local da operação ou da prestação",
+  "options": [
+   "o do Estado em que está localizado o adquirente, inclusive consumidor final.",
+   "o de desembarque do produto.",
+   "onde tenha se iniciado a prestação.",
+   "o do estabelecimento do destinatário, quando o destinatário ou o tomador for contribuinte do imposto.",
+   "o do estabelecimento do remetente ou onde tive início a prestação, quando o destinatário ou tomador não for contribuinte do imposto."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgauditoria-2023-40",
+  "exam": "sefmgauditoria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Auditoria e Fiscalização)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "É sabido que o instituto do MEI (Microempreendedor Individual) é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária. Sobre o MEI, assinale a alternativa correta.",
+  "options": [
+   "É vedado impor restrições ao MEI relativamente ao exercício de profissão ou participação em licitações, em função da sua natureza jurídica, exceto quando for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.",
+   "A formalização de MEI tem caráter eminentemente econômico ou fiscal.",
+   "O MEI é modalidade de microempresa.",
+   "O empreendedor que exerce atividades de industrialização, comercialização e prestação de serviços no âmbito rural e efetuar seu registro como MEI, perderá a condição de segurado especial da Previdência Social.",
+   "Para o transportador autônomo de cargas inscrito como MEI, o limite de receita bruta anual será de R$ 81.000,00 (oitenta e um mil reais)."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_auditoria_e_fiscalizacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ }
+]

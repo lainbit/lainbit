@@ -1,0 +1,712 @@
+[
+ {
+  "id": "sefaprestatistico-2026-3",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Certo contribuinte entregou com atraso 30% das declarações eletrônicas que preencheu e 50% dessas declarações entregues continham erros de preenchimento. As declarações entregues por esse contribuinte dentro do prazo não continham erros de preenchimento. Nessa situação hipotética, a probabilidade de se escolher ao acaso uma declaração entregue com erro de preenchimento é igual a",
+  "options": [
+   "0.",
+   "0,15.",
+   "0,30.",
+   "0,50.",
+   "0,80."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-14",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um sistema de auditoria, cada processo administrativo é avaliado de forma independente para a detecção de indícios de fraude e a probabilidade de um processo apresentar fraude é de 0,19. Nessa situação hipotética, definida a variável aleatória X como o número de processos analisados até que se encontre o primeiro caso de fraude, o desvio-padrão de X é igual a",
+  "options": [
+   "1/19.",
+   "36/19.",
+   "91/19.",
+   "90/19.",
+   "125/19."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-20",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Certo trompetista, com dificuldade em executar um trecho musical, decidiu anotar o número de tentativas realizadas até conseguir executar o solo sem erros. No primeiro dia, ele realizou 5 tentativas até acertar as notas, no segundo dia, 3 tentativas, no terceiro dia, 1 tentativa, no quarto dia, 4 tentativas e no quinto dia, 1 tentativa. Com base nessas informações e considerando que cada tentativa corresponde a um ensaio de Bernoulli com parâmetro p desconhecido e que os experimentos realizados em dias diferentes são independentes entre si, assinale a opção na qual é apresentado o intervalo que contém a estimativa de máxima verossimilhança para a probabilidade p de o solo ser executado sem erros.",
+  "options": [
+   "[32%; 40%[",
+   "[0; 8%[",
+   "[16%; 24%[",
+   "[24%; 32%[",
+   "[8%; 16%["
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-21",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando que os azeites de certa marca sejam vendidos em recipientes em cujo rótulo conste a indicação de 500 mL e que a avaliação de uma amostra de 100 recipientes indique a média m = 485 mL e a variância amostral s² = 121 mL², assinale a opção em que é apresentado o intervalo de confiança para a média populacional com coeficiente de confiança de 95% (considere que z95% = 1,96), com precisão de duas casas decimais, sendo s²/n utilizado para calcular a variância populacional, em que n é o tamanho da amostra.",
+  "options": [
+   "]483,90; 486,10[",
+   "]483,04; 486,96[",
+   "]483,79; 486,21[",
+   "]482,84; 487,16[",
+   "]482,63; 487,37["
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-22",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma pesquisa realizada com 400 indivíduos condenados por sentença transitada em julgado, selecionados aleatoriamente, revelou que 70% deles são reincidentes, assim considerados, segundo o Código Penal brasileiro, os agentes que cometem novo crime depois de transitada em julgado a sentença que, no Brasil ou no estrangeiro, o tenha condenado por crime anterior. Com base na situação hipotética precedente, assinale a opção em que é apresentado um intervalo de confiança conservador para a proporção populacional de reincidentes com coeficiente de confiança de 95% (considere que z95% = 1,96).",
+  "options": [
+   "[0,681; 0,719]",
+   "[0,641; 0,759]",
+   "[0,651; 0,749]",
+   "[0,661; 0,739]",
+   "[0,671; 0,729]"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-23",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O índice de reincidência de apenados (proporção de reincidentes em face do total de agentes condenados por sentença transitada em julgado) processados pelo sistema tradicional de justiça é de 70%. Acredita-se que o índice de reincidência de apenados processados pela justiça restaurativa é menor que o índice dos processados pelo sistema tradicional de justiça. Para a verificação dessa conjectura, foram estabelecidas as seguintes hipóteses nula e alternativa."
+   },
+   {
+    "text": "H0: o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual ou inferior a 70%."
+   },
+   {
+    "text": "H1: o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é superior a 70%."
+   },
+   {
+    "text": "Para a testagem da hipótese H0, selecionou-se uma amostra aleatória simples de 210 apenados com sentença transitada em julgado processados pela justiça restaurativa, tendo-se observado que 71% são reincidentes."
+   }
+  ],
+  "statement": "Tendo como base as informações do texto 5A2-II, assinale a opção em que é descrita uma situação que corresponde a um erro indesejável na realização do teste de hipóteses proposto.",
+  "options": [
+   "não rejeitar a afirmação de que o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual a 70% quando na verdade esse índice é superior",
+   "não rejeitar a afirmação de que o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual ou inferior a 70% quando é verdade que esse índice é igual ou inferior",
+   "não rejeitar a afirmação de que o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual a 70% quando na verdade esse índice é inferior",
+   "rejeitar a afirmação de que o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual ou inferior a 70% quando é verdade que esse índice é igual ou inferior",
+   "rejeitar a afirmação de que o índice de reincidência de apenados processados pela abordagem da justiça restaurativa é igual ou inferior a 70% quando na verdade esse índice é superior"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-25",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O dono de um supermercado contratou uma equipe especializada para investigar se a altura em que um produto é exposto aos consumidores afeta seu volume de vendas. Para a investigação, foi escolhido um produto com ampla aceitação dos consumidores, oferecido a preços compatíveis com suas rendas e por ampla variedade de marcas, tanto nacionais quanto estrangeiras."
+   }
+  ],
+  "statement": "Na situação hipotética apresentada no texto 5A2-III, a população a ser estudada corresponde ao conjunto",
+  "options": [
+   "dos números reais positivos não superiores ao preço do produto mais caro vendido no supermercado.",
+   "de todos os habitantes da cidade onde se situa o supermercado.",
+   "dos números reais positivos não superiores à maior altura possível para exposição de produtos nesse supermercado.",
+   "de todos os produtos disponibilizados nas prateleiras do supermercado.",
+   "de todos os clientes que frequentam o supermercado regularmente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-26",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O dono de um supermercado contratou uma equipe especializada para investigar se a altura em que um produto é exposto aos consumidores afeta seu volume de vendas. Para a investigação, foi escolhido um produto com ampla aceitação dos consumidores, oferecido a preços compatíveis com suas rendas e por ampla variedade de marcas, tanto nacionais quanto estrangeiras."
+   }
+  ],
+  "statement": "Assinale a opção em que é apresentada a variável com menor influência nos resultados da investigação mencionada no texto 5A2-III, considerada a necessidade de se evitarem interferências de outros fatores que não a característica de interesse.",
+  "options": [
+   "variação do preço do produto cujo volume de vendas esteja sendo mensurado relativamente à variação, durante o período de realização da investigação, dos preços de bens substitutos",
+   "variação do preço do produto cujo volume de vendas esteja sendo mensurado relativamente à variação, durante o período da investigação, dos preços de bens complementares",
+   "investimento em marketing e propaganda realizado pelo dono da marca do produto imediatamente antes e durante a realização da investigação",
+   "facilidade de acesso dos clientes a produtos substitutos do produto cujo volume de vendas esteja sendo mensurado",
+   "variação no preço do barril de petróleo no mercado internacional"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-28",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os modelos de regressão linear tornaram-se uma maneira comprovada de prever o futuro de forma científica e confiável. Devido ao fato de a regressão linear ser um procedimento estatístico consolidado, as propriedades dos modelos de regressão linear são bem conhecidas."
+   },
+   {
+    "text": "Internet: <ibm.com>.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em um modelo de regressão linear simples, o método de estimação por máxima verossimilhança (EMV)",
+  "options": [
+   "atribui a mesma verossimilhança para todo possível valor dos parâmetros.",
+   "torna os dados observados mais prováveis sob o modelo estatístico assumido.",
+   "sempre fornece os mesmos resultados do método dos mínimos quadrados, independentemente da distribuição dos dados.",
+   "torna os valores preditos segundo o modelo os menores possíveis.",
+   "minimiza o número de erros cometidos pelo modelo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-29",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O método dos mínimos quadrados ordinários será utilizado em um modelo de regressão linear simples para se encontrar a reta que melhor se ajusta aos dados observados em determinada situação.\nNesse caso, o método dos mínimos quadrados ordinários permitirá",
+  "options": [
+   "encontrar uma reta na qual a soma algébrica simples de todos os desvios (positivos e negativos) seja igual a zero, independentemente da magnitude dos erros.",
+   "maximizar a soma dos desvios entre os valores observados e os valores preditos pelo modelo, garantindo que a reta passe pelo maior número possível de pontos.",
+   "minimizar a soma das diferenças absolutas entre os valores observados e os preditos, sem elevá-las ao quadrado, para evitar distorções causadas por valores extremos.",
+   "maximizar a correlação entre as variáveis, ajustando uma reta que force todos os pontos a ficarem equidistantes da linha de regressão.",
+   "minimizar a soma dos quadrados das diferenças verticais entre os valores observados e os valores preditos pela reta de regressão."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-30",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um modelo de regressão linear múltipla com n observações e p variáveis explicativas (além do intercepto) é estimado por meio do método dos mínimos quadrados ordinários (com p < n). O coeficiente de determinação ajustado é substancialmente menor que o coeficiente de determinação não ajustado e a soma dos quadrados dos resíduos é numericamente próxima à soma de quadrados total. Adicionalmente, nenhum dos testes t individuais para os coeficientes apresentam significância estatística ao nível de 5%, embora o teste F global indique que o modelo como um todo é significativo ao mesmo nível.\nNessa situação hipotética,",
+  "options": [
+   "a aparente contradição resulta de heterocedasticidade severa nos resíduos, que afeta os testes t individuais, mas não o teste F global; a análise de resíduos studentizados revelaria padrões de variância crescente, e o uso de erros-padrão robustos de White corrigiria os testes t, tornando-os consistentes com o teste F.",
+   "os resultados indicam violação grave do pressuposto de normalidade dos erros, pois, sob normalidade, os testes t e F devem sempre concordar em suas conclusões; a solução apropriada envolve a aplicação de transformações Box-Cox na variável resposta para restaurar a normalidade e reconciliar os testes.",
+   "os resultados demonstram que o estimador de máxima verossimilhança seria mais apropriado que o estimador de mínimos quadrados para o conjunto de dados, pois, sob normalidade dos erros, ambos os métodos produzem estimativas idênticas, mas com propriedades de teste diferentes, sendo a verossimilhança mais robusta a estruturas de correlação complexas.",
+   "a contradição entre os testes indica que os graus de liberdade foram calculados incorretamente, provavelmente devido à presença de observações duplicadas no conjunto de dados; a correção requer que se identifiquem e removam as duplicatas antes de se reestimar o modelo e recalcular todas as estatísticas de teste.",
+   "os resultados sugerem presença de multicolinearidade substancial entre as variáveis explicativas; embora o conjunto de regressores tenha poder explicativo (teste F significativo), a alta correlação entre eles impede a identificação precisa das contribuições individuais (testes t não significativos), o que resulta em variâncias infladas dos estimadores individuais, mas não afeta a capacidade preditiva conjunta do modelo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-31",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um modelo de regressão múltipla estimado por mínimos quadrados ordinários, observa-se que duas variáveis explicativas apresentam correlação muito alta entre si. Adicionalmente, um dos coeficientes estimados apresenta sinal contrário ao esperado pela teoria, e os erros-padrão dos coeficientes são substancialmente elevados. A partir dessa situação hipotética, é correto concluir que o modelo em questão apresenta",
+  "options": [
+   "endogeneidade, o que viola o pressuposto de exogeneidade das variáveis explicativas e gera estimativas inconsistentes que não convergem para os valores verdadeiros mesmo com amostras grandes.",
+   "autocorrelação dos resíduos, o que provoca perda da propriedade de eficiência dos estimadores e invalida completamente a capacidade preditiva do modelo ajustado.",
+   "erro de especificação por omissão de variável relevante, sendo necessário identificar e incluir a variável faltante para corrigir os sinais inesperados dos coeficientes.",
+   "multicolinearidade, o que resulta em estimativas com variância inflada e interpretações individuais dos coeficientes pouco confiáveis.",
+   "heterocedasticidade, o que implica estimativas viesadas dos coeficientes e torna os testes de hipótese não confiáveis para inferências sobre os parâmetros populacionais."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-32",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um modelo de regressão linear estimado por mínimos quadrados ordinários, a análise gráfica dos resíduos revela que a dispersão dos erros aumenta sistematicamente conforme os valores ajustados crescem. Adicionalmente, observa-se que os testes de hipótese individuais indicam significância estatística para diversos coeficientes, mas o pesquisador suspeita que os intervalos de confiança e os p-valores podem estar incorretos. Nessa situação hipotética, o modelo apresenta",
+  "options": [
+   "endogeneidade resultante da correlação entre variáveis explicativas e o termo de erro, o que torna os estimadores viesados e exige o uso de métodos de variáveis instrumentais para a obtenção de estimativas consistentes.",
+   "multicolinearidade severa entre os regressores, o que provoca instabilidade nas estimativas e inflação artificial da dispersão dos resíduos conforme os valores ajustados aumentam.",
+   "não linearidade na forma funcional, sendo necessário aplicar transformações logarítmicas ou polinomiais para a correção do viés sistemático introduzido pela especificação linear incorreta.",
+   "autocorrelação dos resíduos, o que viola o pressuposto de independência temporal, resultando em estimadores viesados e inconsistentes, que não convergem para os valores verdadeiros populacionais.",
+   "heterocedasticidade, o que viola o pressuposto de variância constante dos erros, resultando em erros-padrão incorretos e inferências estatísticas não confiáveis."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-33",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Ao estimar um modelo de regressão linear simples para explicar o salário em função dos anos de experiência profissional, um pesquisador obteve um coeficiente angular (inclinação) estimado de 2.500 reais por ano de experiência, com um p-valor de 0,001. Com base nessa situação hipotética e considerando um nível de significância de 5%, assinale a opção correta acerca da relação entre experiência e salário.",
+  "options": [
+   "Existe evidência estatística significativa de que há uma relação entre anos de experiência e salário na população, pois o p-valor é menor que o nível de significância estabelecido.",
+   "Não é possível concluir nada sobre a relação entre experiência e salário, pois o p-valor é muito pequeno e indica que os dados são insuficientes para qualquer inferência.",
+   "O p-valor de 0,001 significa que o modelo está 99,9% incorreto, portanto deve-se rejeitar a hipótese de que experiência afeta salário.",
+   "Como o p-valor é diferente de zero, não há relação entre experiência e salário, sendo o coeficiente estimado resultado apenas do acaso.",
+   "O p-valor indica que existe 0,1% de chance de que a experiência realmente influencie o salário, o que é uma probabilidade muito baixa para se considerar a relação como verdadeira."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-34",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um analista tributário analisou a relação entre a cotação do dólar e a arrecadação mensal de ICMS (em milhões de reais). Após estimar o modelo de regressão, ele construiu um intervalo de confiança de 95% para o coeficiente angular (inclinação da reta), tendo obtido o seguinte resultado: [0,8 ; 3,2]. Tendo por base a situação hipotética apresentada, assinale a opção correta acerca da relação entre a cotação do dólar e a arrecadação mensal do ICMS.",
+  "options": [
+   "O intervalo indica que, para cada real adicional na cotação do dólar, a arrecadação do ICMS aumenta exatamente em 2 milhões de reais, que é a média entre 0,8 e 3,2, com margem de erro de 95%.",
+   "O intervalo mostra que há 95% de probabilidade de que o verdadeiro valor do coeficiente esteja entre 0,8 e 3,2 e, portanto, há 5% de chance de que o crescimento da cotação do dólar resulte na diminuição da arrecadação do ICMS.",
+   "Como o intervalo não contém o valor 1, não há relação estatisticamente significativa entre a cotação do dólar e a arrecadação do ICMS, devendo o modelo estimado ser rejeitado.",
+   "Pode-se afirmar com 95% de confiança que existe uma relação positiva entre a cotação do dólar e a arrecadação de ICMS, pois todos os valores do intervalo são positivos e não incluem o zero.",
+   "O intervalo indica que não se pode ter certeza sobre a direção do efeito da cotação do dólar na arrecadação de ICMS, pois o intervalo é muito amplo e contém valores tanto positivos quanto negativos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-35",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Utilizando um modelo de regressão linear simples para relacionar o peso de veículos com seu consumo de combustível, um analista realizou a análise de variância (ANOVA) e obteve um valor F bastante elevado, com p-valor muito próximo de zero. Nessa situação hipotética,",
+  "options": [
+   "o resultado indica que exatamente 50% da variação no consumo pode ser explicada pelo peso do veículo, pois a estatística F mede a proporção de variância explicada em escala percentual.",
+   "o valor F elevado indica a existência de muita variabilidade nos dados, que não pode ser explicada pelo modelo, o que sugere que o peso não é uma boa variável explicativa para o consumo.",
+   "um valor F muito alto é sempre problemático e indica que o modelo está superajustado aos dados, devendo ser descartado e substituído por um modelo mais simples.",
+   "o valor F elevado com p-valor próximo de zero indica que o modelo de regressão como um todo é estatisticamente significativo, ou seja, a variável peso ajuda a explicar a variação no consumo de combustível.",
+   "o p-valor próximo de zero significa que praticamente não há relação entre peso e consumo, pois a probabilidade de associação entre as variáveis é quase nula."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-36",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na aplicação de um modelo de regressão linear múltipla com intercepto, um pesquisador observou que a soma dos quadrados da regressão representava 75% da soma dos quadrados total, o que indicava coeficiente de determinação de 0,75. Ao testar a significância global do modelo por meio do teste F, ele obteve um p-valor de 0,08 ao nível de 5%. O pesquisador, então, decidiu remover uma variável explicativa que apresentou o maior p-valor no teste t individual e reestimar o modelo. No novo modelo, a soma dos quadrados da regressão diminuiu, mas surpreendentemente o teste F global indicou significância ao nível de 5%.\nA partir dessa situação hipotética, assinale a opção correta no que diz respeito à explicação para o fenômeno aparentemente paradoxal verificado.",
+  "options": [
+   "O resultado demonstra que a variável removida estava causando multicolinearidade severa que inflava artificialmente a soma de quadrados da regressão, mas reduzia a estatística F, e sua remoção restaurou a ortogonalidade entre os regressores, o que permitiu que o teste F detectasse corretamente a significância do modelo.",
+   "A aparente melhora na significância resulta de violação do pressuposto de normalidade dos erros no modelo original, que foi parcialmente corrigida pela remoção da variável; a variável excluída estava introduzindo assimetria nos resíduos, e sua ausência aproximou a distribuição dos erros à normalidade, o que validou o teste F.",
+   "O fenômeno é possível e resulta da mudança na estrutura dos graus de liberdade: embora a soma de quadrados da regressão tenha diminuído com a remoção da variável, o quadrado médio da regressão pode ter aumentado e, simultaneamente, o quadrado médio dos resíduos pode ter diminuído suficientemente, o que alterou favoravelmente a razão F, considerando-se especialmente a redução de um grau de liberdade nos regressores.",
+   "O resultado é impossível e indica erro computacional, pois a remoção de qualquer variável explicativa necessariamente reduz tanto a soma de quadrados da regressão quanto a estatística F, dado que o modelo mais complexo sempre se ajusta de forma melhor ou igual aos dados que o modelo mais simples.",
+   "O fenômeno ocorre porque o R-quadrado ajustado, que penaliza a inclusão de variáveis irrelevantes, aumentou no modelo reduzido, e, como o teste F é baseado no R-quadrado ajustado em vez de no R-quadrado usual, a estatística F necessariamente aumenta quando o R-quadrado ajustado aumenta."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-37",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador estima dois modelos de regressão aninhados: o modelo completo contém p variáveis explicativas além do intercepto, e o modelo reduzido, q variáveis explicativas além do intercepto, em que q < p. Ambos os modelos são estimados com os mesmos n dados. Para testar se as (p − q) variáveis adicionais do modelo completo contribuem significativamente para explicar a variação na variável resposta, o pesquisador calcula a diferença entre as somas dos quadrados dos resíduos dos dois modelos e constrói uma estatística F parcial. O teste resulta em um p-valor de 0,12 ao nível de 5%, o que implica a não rejeição da hipótese nula. Simultaneamente, ao examinar o modelo completo, o pesquisador observa que o teste F global é altamente significativo (p-valor < 0,001).\nNessa situação hipotética,",
+  "options": [
+   "a discrepância entre os testes indica violação do pressuposto de homogeneidade de variâncias, em que o modelo completo apresenta heterocedasticidade que não estava presente no modelo reduzido; o teste F parcial é mais sensível a essa violação que o teste F global, o que explica por que um é não significativo enquanto o outro permanece altamente significativo.",
+   "os resultados são consistentes e indicam que, embora o modelo completo como um todo tenha poder explicativo significativo comparado ao modelo apenas com intercepto, as (p − q) variáveis adicionais não contribuem significativamente além da explicação já fornecida pelas q variáveis do modelo reduzido, o que sugere que o modelo mais parcimonioso (reduzido) é adequado e as variáveis extras são redundantes, dado o que já está no modelo.",
+   "os resultados são contraditórios e matematicamente impossíveis, pois, se o modelo completo é globalmente significativo, então qualquer subconjunto de variáveis também deve ser significativo; o erro provavelmente resulta de uso incorreto das somas dos quadrados, devendo o pesquisador utilizar a soma dos quadrados da regressão em vez da soma dos quadrados dos resíduos.",
+   "a aparente inconsistência resulta de multicolinearidade entre as variáveis do modelo completo e as do modelo reduzido, que infla os erros-padrão no teste F parcial, mas não afeta o teste F global, o que resulta em conclusões divergentes que invalidam ambos os testes até que a multicolinearidade seja resolvida.",
+   "os resultados demonstram que as (p − q) variáveis adicionais estão causando sobreajuste no modelo completo, capturando ruído amostral em vez de padrões verdadeiros. O teste F parcial não significativo indica corretamente que essas variáveis deterioram a qualidade preditiva, ao passo que o teste F global permanece significativo devido às q variáveis genuinamente importantes."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-38",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na análise diagnóstica dos resíduos de um modelo de regressão múltipla estimado por mínimos quadrados ordinários, identificam-se três observações com características distintas: a i-ésima observação apresenta resíduo studentizado externamente superior a 3 em valor absoluto, mas baixo valor de alavancagem; a j-ésima observação apresenta alta alavancagem, mas resíduo próximo de zero; e a k-ésima observação apresenta, simultaneamente, resíduo studentizado moderado (aproximadamente 2) e alta alavancagem, o que resulta em distância de Cook substancialmente elevada.\nConsiderando a situação hipotética apresentada e os conceitos de leverage, outliers e observações influentes, assinale a opção correta.",
+  "options": [
+   "A presença simultânea dessas três observações com características distintas invalida o uso de mínimos quadrados ordinários, sendo necessário utilizar métodos robustos de estimação, como regressão quantílica ou M-estimadores, para a obtenção de resultados confiáveis.",
+   "As três observações são igualmente problemáticas e devem ser removidas do conjunto de dados, pois qualquer observação com resíduo elevado ou alta alavancagem viola os pressupostos do modelo de regressão e compromete a validade das inferências estatísticas.",
+   "A i-ésima observação indica heterocedasticidade localizada e deve ser corrigida por meio de ponderação; a j-ésima observação sugere multicolinearidade que envolve essa observação específica; e a k-ésima observação demonstra não linearidade, que requer inclusão de termos polinomiais no modelo.",
+   "Como a k-ésima observação apresenta a maior distância de Cook, ela é necessariamente a única observação que deve ser investigada e potencialmente removida, ao passo que as observações i e j podem ser ignoradas na análise, independentemente de seus valores de resíduo ou alavancagem.",
+   "A i-ésima observação é um outlier sem influência substancial sobre as estimativas; a j-ésima observação tem potencial de influência devido ao leverage, mas está bem ajustada pelo modelo; e a k-ésima observação é genuinamente influente, pois combina posição extrema no espaço dos regressores com inadequação do ajuste, sendo a mais preocupante para a estabilidade das estimativas dos coeficientes."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-39",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um modelo de regressão linear simples estimado por mínimos quadrados ordinários, um analista observa que a análise de variância decompõe apropriadamente a soma de quadrados total em soma de quadrados da regressão e soma de quadrados dos resíduos. Ao examinar o gráfico de resíduos versus valores ajustados, o analista identifica um padrão claro em formato de parábola (U invertido). Adicionalmente, ao calcular a correlação entre os resíduos ordinários e os valores ajustados, ele obtém valor próximo de zero. O analista também nota que, ao estimar o modelo por meio de máxima verossimilhança sob pressuposto de normalidade, os estimadores dos coeficientes de regressão são numericamente idênticos aos obtidos por mínimos quadrados, mas o estimador de máxima verossimilhança da variância do erro é ligeiramente menor que o estimador usual não viesado. Nessa situação hipotética,",
+  "options": [
+   "a identidade numérica entre estimadores MQO e MV dos coeficientes implica que a decomposição da variância pela análise de variância é ótima e, portanto, o padrão parabólico nos resíduos não representa problema real, mas flutuação amostral aleatória, que desapareceria com o aumento do tamanho amostral, o que valida o modelo linear simples estimado.",
+   "o padrão parabólico indica inadequação da forma funcional linear, o que sugere não linearidade na relação verdadeira entre as variáveis, ao passo que a correlação zero entre resíduos ordinários e valores ajustados é uma propriedade algébrica que sempre vale em regressão por mínimos quadrados, não servindo como diagnóstico de adequação do modelo; a diferença entre estimadores MV e MQO da variância reflete que o estimador MV usa divisor n enquanto o não viesado usa n − 2.",
+   "o padrão parabólico demonstra violação do pressuposto de homogeneidade de variâncias, e a solução adequada envolve a utilização de estimadores de mínimos quadrados ponderados, em que os pesos são inversamente proporcionais à variância estimada em cada ponto, o que corrige simultaneamente o padrão residual e aumenta a eficiência dos estimadores.",
+   "o padrão parabólico nos resíduos combinado com correlação zero entre resíduos e valores ajustados indica que o modelo está corretamente especificado e todos os pressupostos são atendidos, pois a propriedade de ortogonalidade entre resíduos e predições é garantida algebricamente pelo método de mínimos quadrados, independentemente da forma funcional.",
+   "a correlação zero entre resíduos e valores ajustados prova que não há heterocedasticidade no modelo, e o padrão parabólico observado é artefato visual causado por observações influentes que devem ser identificadas por meio da distância de Cook e removidas para revelar a verdadeira estrutura linear dos dados."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-40",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Certo pesquisador deseja avaliar o comportamento dos motoristas em um estacionamento. Ele decide entrevistar o motorista de cada décimo carro que entra no local, até obter uma amostra de 50 motoristas. Na situação hipotética precedente, o pesquisador utilizou a técnica de amostragem",
+  "options": [
+   "por conveniência.",
+   "por conglomerados.",
+   "sistemática.",
+   "estratificada.",
+   "aleatória simples."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-41",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa possui 800 funcionárias e 200 funcionários. Para garantir que a amostra mantenha o equilíbrio de gênero presente na empresa, a população é dividida em dois grupos conforme o sexo. Em seguida, realiza-se amostragem aleatória em cada grupo, de modo a selecionar 40 mulheres e 10 homens, o que resulta em uma amostra representativa de 50 pessoas. Na situação hipotética apresentada, utilizou-se a técnica de amostragem",
+  "options": [
+   "estratificada.",
+   "aleatória simples.",
+   "por conveniência.",
+   "por conglomerados.",
+   "sistemática."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-42",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Amostragem é um processo estatístico que consiste na seleção criteriosa de um subconjunto representativo (a amostra) a partir de um conjunto total de dados ou indivíduos (a população). Para que uma amostragem seja classificada tecnicamente como aleatória simples (AAS),",
+  "options": [
+   "a amostra deve conter, obrigatoriamente, pelo menos 10% da população total para garantir precisão estatística.",
+   "a população deve ser dividida em subgrupos homogêneos antes do sorteio.",
+   "a seleção dos elementos deve ocorrer em intervalos fixos a partir de uma lista ordenada.",
+   "o pesquisador deve selecionar os elementos que julgar mais representativos da média populacional.",
+   "qualquer subconjunto de tamanho n da população deve ter a mesma probabilidade de ser selecionado que qualquer outro subconjunto de mesmo tamanho."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-43",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "De uma população composta por N = 500 elementos deseja-se obter uma amostra aleatória simples, sem reposição, de tamanho n = 50. A partir dessas informações, assinale a opção que corresponde à probabilidade de um elemento específico da população ser selecionado na extração da amostra.",
+  "options": [
+   "0,50",
+   "0,002",
+   "0,01",
+   "0,10",
+   "0,25"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-44",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma pesquisa de clima organizacional, o setor de recursos humanos de certa empresa utilizou um software de sorteio aleatório para selecionar 200 funcionários entre os 5.000 existentes. A partir da situação hipotética precedente, assinale a opção que corresponde à técnica de amostragem que foi usada no caso em tela.",
+  "options": [
+   "amostragem por conveniência",
+   "amostragem por conglomerados",
+   "amostragem estratificada",
+   "amostragem aleatória simples",
+   "amostragem sistemática"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-45",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O objetivo central do processo de amostragem é permitir que características, comportamentos ou opiniões observados em um grupo menor possam ser extrapolados e generalizados para todo o universo estudado, economizando-se tempo, recursos financeiros e esforço logístico.\nAssinale a opção que apresenta a principal diferença operacional entre a amostragem estratificada e a amostragem por conglomerados.",
+  "options": [
+   "A amostragem estratificada exige menos informações prévias acerca da população que a amostragem por conglomerados.",
+   "A amostragem estratificada é caracterizada pela mistura dos grupos antes da realização do sorteio, enquanto a amostragem por conglomerados é caracterizada por manter os grupos separados antes da realização do sorteio.",
+   "A amostragem estratificada tem como objetivo reduzir o custo e a logística com o sorteio dos grupos, enquanto a amostragem por conglomerados tem como objetivo garantir a representação de todos os grupos.",
+   "A amostragem estratificada é caracterizada pela realização do sorteio dentro de todos os grupos, enquanto a amostragem por conglomerados é caracterizada por sortear alguns grupos inteiros, sendo os outros ignorados.",
+   "A amostragem estratificada é não probabilística, enquanto a amostragem por conglomerados é probabilística."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-46",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A secretaria de mobilidade urbana de determinado estado pretende realizar uma pesquisa de satisfação sobre o serviço de transporte público prestado no estado, sendo consultadas as populações urbana e rural que habitam seu território. No planejamento da pesquisa, foi sugerida a escolha do método de amostragem estratificada, em vez da amostragem aleatória simples.\nA amostragem estratificada é particularmente recomendada, em lugar da amostragem aleatória simples, quando",
+  "options": [
+   "há um prazo muito curto para a pesquisa.",
+   "se deseja comparar resultados entre subgrupos específicos (p. ex. zona rural versus zona urbana) com precisão controlada.",
+   "há uma população muito homogênea, sem grupos distintos.",
+   "não há nenhuma lista ou cadastro dos membros da população.",
+   "o objetivo principal da realização da amostragem é reduzir o custo logístico de deslocamento do pesquisador."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-47",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para a realização de uma fiscalização, a secretaria de fazenda de determinado estado executou um plano amostral da seguinte forma: primeiro, foram escolhidos, aleatoriamente, sem reposição, três municípios entre os 70 do estado; em seguida, para cada município escolhido, selecionou-se aleatoriamente um setor entre comércio, serviços e indústria; por fim, dentro do conjunto de empresas sediadas no município e atuantes no setor selecionado, escolheu-se uma ao acaso."
+   }
+  ],
+  "statement": "A partir da situação hipotética apresentada no texto 5A4, considerando a probabilidade de as empresas do município selecionado serem fiscalizadas, assinale a opção correta.",
+  "options": [
+   "Após a execução da segunda etapa, todas as empresas do município selecionado na primeira etapa têm igual probabilidade de serem fiscalizadas.",
+   "Antes de se iniciar a execução do plano amostral, todas as empresas do estado têm igual probabilidade de serem fiscalizadas.",
+   "Após a execução da primeira etapa e antes da execução da segunda etapa, há empresas sediadas nos municípios selecionados que têm probabilidade nula de virem a ser fiscalizadas.",
+   "Após a execução da segunda etapa, há empresas do município selecionado na primeira etapa que têm probabilidade nula de serem fiscalizadas.",
+   "Antes de se iniciar a execução do plano amostral, há empresas no estado que têm probabilidade nula de virem a ser fiscalizadas."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ },
+ {
+  "id": "sefaprestatistico-2026-48",
+  "exam": "sefaprestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Fazendário Estadual (Estatístico)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para a realização de uma fiscalização, a secretaria de fazenda de determinado estado executou um plano amostral da seguinte forma: primeiro, foram escolhidos, aleatoriamente, sem reposição, três municípios entre os 70 do estado; em seguida, para cada município escolhido, selecionou-se aleatoriamente um setor entre comércio, serviços e indústria; por fim, dentro do conjunto de empresas sediadas no município e atuantes no setor selecionado, escolheu-se uma ao acaso."
+   }
+  ],
+  "statement": "Considere que certa empresa seja sediada em um dos municípios do estado referido no texto 5A4, e que tal município sedie 250 empresas, sendo 110 do setor de serviços. Nesse caso, a probabilidade de essa empresa vir a ser fiscalizada pela secretaria de fazenda do estado será de",
+  "options": [
+   "1/7.700.",
+   "1/17.500.",
+   "1/27.500.",
+   "1/70.",
+   "1/110."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/1A97E5920FB5343C586C00212F1C3BF531ECDDFBE66542A9C7101C11863822D5.pdf"
+ }
+]

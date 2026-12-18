@@ -1,0 +1,117 @@
+[
+ {
+  "id": "canaasaude-2025-21",
+  "exam": "canaasaude",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Farmacêutico",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um farmacêutico necessita mover um conjunto de arquivos em formato Excel que estão em um desktop na Secretaria de Saúde para um notebook utilizado em atendimentos domiciliares. Os arquivos possuem um total de 10 Megabytes. No entanto, nenhuma das interfaces de redes dos dois computadores está funcionando, apenas as portas USB. Ele decide utilizar um pen drive para efetuar o transporte de dados entre as máquinas. A memória do pen drive é do tipo",
+  "options": [
+   "analógica.",
+   "volátil.",
+   "flash.",
+   "principal.",
+   "ROM."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/farmaceuticocns202-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202401_gabarito_definitivo-compilado-23.03_0.pdf"
+ },
+ {
+  "id": "canaasaude-2025-22",
+  "exam": "canaasaude",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Farmacêutico",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os dispositivos de entrada e saída (E/S) podem ser classificados em dois tipos: dispositivos usados como memória secundária e dispositivos usados como interface homem–computador. Considerando os dispositivos de E/S usados como interface homem–computador, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) A tela de cristal líquido (Liquid Cristal Display – LCD) é composta por cristais que se polarizam para gerar as cores. ( ) Os teclados são um dos componentes do computador com menos contato físico. O teclado possui um conjunto de teclas alfabéticas, numéricas, de pontuação, de símbolos e de controles. ( ) Os mouses sem fio funcionam com tecnologia de radiofrequência. Eles necessitam de pilhas ou baterias para funcionar. Operam com uma frequência de 2,4 GHz, permitindo que o computador reconheça os movimentos a uma distância de 10 metros.",
+  "options": [
+   "V – V – F.",
+   "V – F – V.",
+   "V – F – F.",
+   "F – V – F.",
+   "F – F – V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/farmaceuticocns202-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202401_gabarito_definitivo-compilado-23.03_0.pdf"
+ },
+ {
+  "id": "canaasaude-2025-25",
+  "exam": "canaasaude",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Farmacêutico",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O LibreOffice é uma suíte de escritório que possui interface do usuário muito limpa com diversas ferramentas, incorpora várias aplicações de código aberto e várias barras de ferramentas. A barra comum a todas as ferramentas do LibreOffice 24.8 é a",
+  "options": [
+   "ferramental básico.",
+   "formatação.",
+   "desenhos.",
+   "fórmula.",
+   "padrão."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/farmaceuticocns202-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202401_gabarito_definitivo-compilado-23.03_0.pdf"
+ },
+ {
+  "id": "canaasaude-2025-29",
+  "exam": "canaasaude",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Farmacêutico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um biomédico necessita configurar seu Microsoft Outlook Versão 365. Com relação às ferramentas de configuração de caixa de correio oferecidas pelo Outlook, avalie as afirmativas a seguir. I. Limpar Caixa de Correio permite gerenciar o tamanho da caixa de correio com opções avançadas. II. Esvaziar pasta de Itens Excluídos permite que se exclua permanentemente todos os itens da pasta Itens Excluídos. III. Limpar itens antigos permite renomear itens antigos para um arquivo de backup de dados do Outlook. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/farmaceuticocns202-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202401_gabarito_definitivo-compilado-23.03_0.pdf"
+ },
+ {
+  "id": "canaasaude-2025-30",
+  "exam": "canaasaude",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Farmacêutico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma enfermeira deseja se ausentar temporariamente da sua estação de trabalho; para isso, ela precisa bloquear seu computador para evitar que usuários externos ao setor tenham acesso a prontuários dos pacientes. Assinale a opção que indica a tecla de atalho no Windows 11 que ela deve usar para bloquear o computador.",
+  "options": [
+   "Tecla de logotipo + Seta para cima",
+   "Tecla de logotipo + Seta para baixo",
+   "Tecla de logotipo + L",
+   "CTRL + SHIFT + DEL",
+   "ALT + TAB"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/farmaceuticocns202-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/prefcanaa202401_gabarito_definitivo-compilado-23.03_0.pdf"
+ }
+]

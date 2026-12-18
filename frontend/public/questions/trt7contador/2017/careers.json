@@ -1,0 +1,807 @@
+[
+ {
+  "id": "trt7contador-2017-31",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em determinado exercício social, uma empresa distribuiu dividendos de R$ 28 milhões sobre seu lucro líquido e, nesse mesmo período, foram verificadas as seguintes modificações em saldos patrimoniais:"
+   },
+   {
+    "text": "• diminuição de R$ 17 milhões em contas a receber;"
+   },
+   {
+    "text": "• aumento de R$ 49 milhões em estoques;"
+   },
+   {
+    "text": "• aumento de R$ 123 milhões no imobilizado;"
+   },
+   {
+    "text": "• aumento de R$ 93 milhões em depreciações acumuladas;"
+   },
+   {
+    "text": "• aumento de R$ 44 milhões em fornecedores a pagar;"
+   },
+   {
+    "text": "• aumento de R$ 3 milhões em salários e encargos a pagar;"
+   },
+   {
+    "text": "• aumento de R$ 6 milhões em impostos e contribuições a recolher;"
+   },
+   {
+    "text": "• aumento de R$ 2 milhões em debêntures a resgatar no curto prazo;"
+   },
+   {
+    "text": "• redução de R$ 43 milhões em financiamentos de longo prazo a pagar;"
+   },
+   {
+    "text": "• redução de R$ 2 milhões em impostos parcelados a vencer;"
+   },
+   {
+    "text": "• aumento de R$ 2 milhões no capital social;"
+   },
+   {
+    "text": "• aumento de R$ 112 milhões nas reservas de lucros."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o caixa gerado nas atividades operacionais foi",
+  "options": [
+   "inferior a R$ 50 milhões.",
+   "superior a R$ 50 milhões e inferior a R$ 150 milhões.",
+   "superior a R$ 150 milhões e inferior a R$ 250 milhões.",
+   "superior a R$ 250 milhões."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-32",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa adquiriu um equipamento produtivo, com vida útil estimada de dez anos, pelo valor de R$ 250 mil. A empresa trabalha com um valor residual de 10% para todos os seus ativos produtivos. Ao final do quinto ano de uso, após apurada e contabilizada a depreciação correspondente de todos os ativos da empresa, avaliou-se o valor em uso do referido equipamento produtivo em R$ 125 mil, e o seu valor justo, líquido das despesas de venda, em R$ 135 mil."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a empresa deverá reconhecer uma perda por desvalorização do equipamento no valor de",
+  "options": [
+   "R$ 2,5 mil.",
+   "R$ 10,0 mil.",
+   "R$ 12,5 mil.",
+   "R$ 22,5 mil."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-33",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma loja estava ofertando uma máquina de lavar e secar roupas por determinado preço, que poderia ser parcelado em quatro vezes iguais e sem acréscimo. Se o cliente pagasse à vista, teria um desconto de 10% sobre o valor anunciado. Um cliente, ao certificar-se das condições de venda nessa loja, dirigiu-se a outras lojas, a fim de conferir o preço do bem, e constatou que, nessas outras lojas, o preço à vista era igual ao preço com desconto de 10% que estava sendo oferecido pela primeira loja."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o preço do bem com 10% de desconto corresponde ao",
+  "options": [
+   "custo corrente.",
+   "valor presente.",
+   "valor justo.",
+   "valor realizável."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-34",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um ativo financeiro de determinada empresa classificado, inicialmente, em uma categoria residual foi, posteriormente, mantido nessa mesma categoria. Nessa situação, caso se verifique que o valor contábil do ativo é inferior ao seu valor de mercado, a empresa deverá reconhecer o(a)",
+  "options": [
+   "ganho em conta específica do patrimônio líquido.",
+   "perda em conta específica do patrimônio líquido.",
+   "ganho em conta de resultado.",
+   "perda em conta de resultado."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-35",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa, ao longo de seu último exercício social, obteve faturamento bruto de mercadorias no montante de R$ 291,5 milhões, ICMS de R$ 47,7 milhões e IPI de R$ 26,5 milhões. Nesse período, as compras dessa empresa somaram R$ 138,6 milhões, com ICMS de R$ 22,68 milhões e IPI de R$ 12,7 milhões."
+   }
+  ],
+  "statement": "Nessa situação hipotética, para fins de cálculo, o valor adicionado bruto que a empresa deverá lançar em sua demonstração do valor adicionado é igual a",
+  "options": [
+   "R$ 152,90 milhões.",
+   "R$ 139 milhões.",
+   "R$ 113,98 milhões.",
+   "R$ 291,50 milhões."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-37",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A aplicação da regra contábil do conservadorismo na elaboração do balanço patrimonial pode provocar distorções, erros e enviesar a informação contábil, o que demonstra que o conservadorismo está em desacordo com a característica qualitativa da informação contábil útil denominada",
+  "options": [
+   "verificabilidade.",
+   "relevância.",
+   "materialidade.",
+   "fidedignidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-38",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa adquiriu 100% das ações de outra empresa, a qual apresentava passivo a descoberto. Após ter sido realizada a avaliação a valor justo, constatou-se que a investida possuía um capital social de R$ 70 milhões e prejuízos acumulados de R$ 140 milhões. A compra se deu por R$ 10 milhões em dinheiro."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a investidora deverá contabilizar um goodwill de",
+  "options": [
+   "R$ 140 milhões.",
+   "R$ 80 milhões.",
+   "R$ 10 milhões.",
+   "R$ 150 milhões."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-39",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Para efeito de levantamento da demonstração dos fluxos de caixa, o valor de caixa e equivalentes de caixa é composto por",
+  "options": [
+   "saldos de contas bancárias, ainda que negativos.",
+   "aplicações de renda fixa, em moeda corrente, com resgate imediato.",
+   "disponibilidades em moeda estrangeira de alta volatilidade.",
+   "valores disponíveis em limites de créditos rotativos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-40",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma indústria adquiriu um equipamento produtivo por R$ 320 mil, o qual foi registrado contabilmente e colocado em operação em 13/8/2013. O fabricante estimava a vida útil do equipamento em dez anos. O equipamento será utilizado em dois turnos de oito horas, razão por que será aplicada a depreciação acelerada calculada pelo método da linha reta. A empresa considera um valor residual de 10% para todos os seus equipamentos industriais."
+   }
+  ],
+  "statement": "Nessa situação hipotética, considerando-se que a indústria encerra seu exercício social no dia trinta de setembro de cada ano, é correto afirmar que o valor contábil líquido do equipamento apurado para o balanço de 2017 é igual a",
+  "options": [
+   "R$ 80 mil.",
+   "R$ 108 mil.",
+   "R$ 140 mil.",
+   "R$ 200 mil."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-41",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa, ao final do exercício social de 2016, apurou lucro líquido de R$ 100 mil e apresentou, no balanço patrimonial de 31/12/2016, capital social de R$ 300 mil, saldo da reserva legal de R$ 58 mil e prejuízos acumulados de R$ 40 mil."
+   }
+  ],
+  "statement": "Nessa situação, considerando as destinações para reserva legal, 10% para reserva de contingência, 20% para reserva estatutária, R$ 4 mil para reserva de incentivo fiscal, R$ 6 mil para reserva de lucros específica, e se o estatuto da empresa for omisso, então o valor mínimo de dividendos a serem distribuídos será igual a",
+  "options": [
+   "R$ 20.500.",
+   "R$ 15.000.",
+   "R$ 14.500.",
+   "R$ 21.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-42",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa apresentou, em seu balanço patrimonial ao final do exercício social do ano de 2016, os seguintes valores:"
+   },
+   {
+    "text": "• ativo total: R$ 400 mil;"
+   },
+   {
+    "text": "• investimentos: R$ 50 mil;"
+   },
+   {
+    "text": "• imobilizado: R$ 30 mil;"
+   },
+   {
+    "text": "• passivo circulante: R$ 120 mil."
+   },
+   {
+    "text": "A análise das demonstrações contábeis produziu os seguintes indicadores:"
+   },
+   {
+    "text": "• índice de imobilização do patrimônio líquido: 90%;"
+   },
+   {
+    "text": "• composição do endividamento: 40%."
+   }
+  ],
+  "statement": "Tendo como referência essas informações, é correto afirmar que o valor do ativo intangível da empresa foi igual a",
+  "options": [
+   "R$ 5.000.",
+   "R$ 10.000.",
+   "R$ 20.000.",
+   "R$ 25.000."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-43",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção correspondente a elemento que é classificado no ativo intangível.",
+  "options": [
+   "benfeitorias em imóveis de terceiros",
+   "despesas pré-operacionais",
+   "participações em fundos de investimentos",
+   "ágio pago por rentabilidade futura (goodwill)"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-44",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma companhia enfrenta quatro processos judiciais que, se perdidos, gerarão obrigações de pagamento. Para estipular a soma a ser resguardada para garantir o cumprimento dessas obrigações legais no caso de perda judicial, a companhia cotejou os valores das ações com suas chances de perda, conforme mostra a tabela a seguir."
+   },
+   {
+    "text": "processo valor (R$ mil) chance de perda"
+   },
+   {
+    "text": "1 200 47%"
+   },
+   {
+    "text": "2 350 58%"
+   },
+   {
+    "text": "3 150 30%"
+   },
+   {
+    "text": "4 100 65%"
+   }
+  ],
+  "statement": "Considerando-se essa situação hipotética e as normas contábeis vigentes relativas a provisões, passivos contingentes e ativos contingentes, é correto afirmar que a empresa deverá provisionar o montante de",
+  "options": [
+   "R$ 450.000.",
+   "R$ 650.000.",
+   "R$ 100.000.",
+   "R$ 800.000."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-45",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com os critérios de avaliação do passivo, as obrigações em moeda estrangeira que contenham cláusula de paridade cambial serão",
+  "options": [
+   "convertidas em moeda nacional à taxa de câmbio em vigor na data do balanço.",
+   "mantidas em moeda estrangeira no balanço.",
+   "convertidas em moeda nacional à taxa de câmbio da data da assunção do compromisso.",
+   "convertidas em moeda nacional à média ponderada da taxa de câmbio entre a data de assunção da obrigação e a data do balanço."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-46",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma indústria adquiriu matéria-prima com R$ 220 mil de preço na nota fiscal e pagou R$ 6 mil pelo frete desse produto à transportadora. Nessa negociação, estão presentes as alíquotas: IPI = 10%; ICMS = 20%; PIS (não cumulativo) = 1,65% e COFINS (não cumulativo) = 7,6%."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o valor a ser registrado no ativo para a matéria-prima é igual a",
+  "options": [
+   "R$ 146.850.",
+   "R$ 145.745.",
+   "R$ 147.500.",
+   "R$ 145.650."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-47",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma companhia comprou suas próprias ações para manter em tesouraria e, em momento posterior, as vendeu por valor 50% superior ao valor da compra."
+   }
+  ],
+  "statement": "Nessa situação hipotética, os custos de corretagem de compra das ações e a diferença positiva entre o custo de aquisição das ações e o valor de venda devem ser reconhecidos, respectivamente, como",
+  "options": [
+   "outras despesas do exercício e reserva de capital.",
+   "outras despesas do exercício e outras receitas do exercício.",
+   "acréscimo do custo das ações e reserva de capital.",
+   "acréscimo do custo das ações e outras receitas do exercício."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-48",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa, sujeita ao regime não cumulativo de PIS e COFINS, em determinado período apresentou os seguintes resultados:"
+   },
+   {
+    "text": "• faturamento bruto: R$ 300 mil;"
+   },
+   {
+    "text": "• IPI destacado no valor do faturamento bruto: R$ 30 mil;"
+   },
+   {
+    "text": "• descontos incondicionais: R$ 20 mil;"
+   },
+   {
+    "text": "• descontos condicionais: R$ 40 mil;"
+   },
+   {
+    "text": "• devolução de vendas: R$ 10 mil;"
+   },
+   {
+    "text": "• despesas com fornecimento de água: R$ 20 mil;"
+   },
+   {
+    "text": "• valor de aquisição de bens para revenda: R$ 100 mil."
+   }
+  ],
+  "statement": "Nessa situação, a base de cálculo do PIS e da COFINS é igual a",
+  "options": [
+   "R$ 120.000.",
+   "R$ 100.000.",
+   "R$ 80.000.",
+   "R$ 140.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-49",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os indicadores econômico-financeiros que são extraídos das demonstrações contábeis e que evidenciam a situação financeira da empresa frente a seus diversos compromissos financeiros são denominados indicadores de",
+  "options": [
+   "lucratividade.",
+   "estrutura de capital.",
+   "rentabilidade.",
+   "liquidez."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-50",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os sistemas de custeamento podem ser classificados quanto à forma de apropriação dos custos e quanto à forma de acumulação dos custos. Nesse sentido, o custeio por absorção indica a forma de",
+  "options": [
+   "apropriação de custos utilizada em sistemas de fabricação contínua.",
+   "apropriação de custos que considera, na apuração, tanto os custos fixos como os custos variáveis para determinar o custo do produto.",
+   "acumulação de custos utilizada em sistemas de fabricação descontínua ou realizada mediante ordens.",
+   "acumulação de custos que considera, na apuração, somente os custos variáveis para determinar o custo do produto."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-61",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Os custos incorridos por determinado município com o serviço de iluminação pública devem ser custeados por meio do produto da arrecadação de",
+  "options": [
+   "contribuição de melhoria.",
+   "contribuições sociais.",
+   "impostos em geral.",
+   "taxa específica."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-62",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No cálculo do resultado tributável futuro, os acréscimos decorrentes de diferenças temporárias entre a base fiscal de um ativo e o seu valor contábil no balanço patrimonial são denominados",
+  "options": [
+   "passivo contingente.",
+   "obrigações fiscais diferidas.",
+   "depreciação acumulada.",
+   "bens intangíveis."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-63",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O lucro de exploração inclui",
+  "options": [
+   "o resultado auferido nas operações de conta alheia.",
+   "a parte das receitas financeiras que exceder as despesas financeiras.",
+   "os rendimentos e prejuízos das participações societárias.",
+   "as subvenções para investimento."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-64",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito da base de cálculo negativa da contribuição social sobre o lucro líquido (CSLL) correspondente a determinada pessoa jurídica que exerce atividade de natureza urbana, assinale a opção correta.",
+  "options": [
+   "Em caso de modificação do controle societário, continua válida.",
+   "Deve ser determinada pelas autoridades tributárias.",
+   "Pode ser integralmente compensada no período subsequente.",
+   "No caso de cisão parcial, pode ser proporcionalmente compensada."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-65",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Acerca da contribuição para o financiamento da seguridade social (COFINS), julgue os itens a seguir."
+   },
+   {
+    "text": "I Vendas de produtos a empresa comercial exportadora com o fim específico de exportação são excluídas da base de cálculo da COFINS."
+   },
+   {
+    "text": "II Os créditos da COFINS referentes a imóveis em construção adquiridos para revenda podem ser integralmente descontados pela pessoa jurídica adquirente."
+   },
+   {
+    "text": "III Os custos correspondentes à energia térmica consumida no estabelecimento de pessoa jurídica contribuinte podem ser descontados da base de cálculo da COFINS."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Estão certos apenas os itens I e II.",
+   "Estão certos apenas os itens I e III.",
+   "Estão certos apenas os itens II e III.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-66",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A principal finalidade do imposto sobre serviços (ISS) é a arrecadação de recursos para o titular da competência tributária. Por esse motivo, o ISS configura um tributo essencialmente",
+  "options": [
+   "fiscal.",
+   "indireto.",
+   "adicional.",
+   "pessoal."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-67",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Os segurados obrigatórios da previdência social na condição de empregado incluem",
+  "options": [
+   "a pessoa física que explora atividade agropecuária, a qualquer título.",
+   "aquele que presta serviço de natureza urbana a empresa em caráter eventual.",
+   "a pessoa em exercício de mandato eletivo, desde que não vinculada a regime próprio de previdência social.",
+   "o brasileiro domiciliado e contratado no exterior como empregado de empresa nacional."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-68",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Assinale a opção correspondente a ocorrência que implica a perda, pelo contribuinte, da condição de segurado especial da previdência social.",
+  "options": [
+   "participar de plano de previdência complementar",
+   "explorar atividade turística na propriedade rural em caráter permanente",
+   "ser beneficiário de programa assistencial oficial de governo",
+   "outorgar a outrem até um terço da área do imóvel rural de sua propriedade"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-69",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Se determinado órgão público assinar contrato com instituição sem fins lucrativos, fica dispensada a retenção do imposto de renda, desde que a entidade contratada apresente declaração de que preenche os requisitos legais para o usufruto do benefício. Tal declaração",
+  "options": [
+   "é suficiente para qualquer entidade social sem fins lucrativos.",
+   "poderá ser substituída por consulta feita pela fonte pagadora acerca da permanência da contratada no Simples Nacional.",
+   "deverá ser apresentada pela contratada até o último pagamento do contrato, no caso de prestação de serviços continuados.",
+   "deverá ser apresentada em papel, acompanhada de cópias em número determinado pela fonte pagadora."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ },
+ {
+  "id": "trt7contador-2017-70",
+  "exam": "trt7contador",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito do imposto sobre serviços de qualquer natureza (ISSQN), assinale a opção correta.",
+  "options": [
+   "O ISSQN incide exclusivamente sobre serviços prestados dentro do território nacional.",
+   "O ISSQN incide sobre serviços públicos explorados economicamente mediante concessão.",
+   "Os serviços prestados em decorrência de contratos de comodato não estão sujeitos ao ISSQN.",
+   "A competência tributária sobre o ISSQN se esgota no âmbito dos municípios."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/351_TRT7_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT7_17_ANALISTA_TECNICO/arquivos/Gab_Definitivo_351_TRT7_002_01.pdf"
+ }
+]

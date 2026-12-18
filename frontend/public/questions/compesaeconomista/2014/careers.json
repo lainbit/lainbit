@@ -1,0 +1,48 @@
+[
+ {
+  "id": "compesaeconomista-2014-64",
+  "exam": "compesaeconomista",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Seja um título de R$ 100,00, cujo prazo de vencimento é de 2 meses. Supondo que a taxa de desconto “por fora” é de 10% ao mês. Assinale a opção que indica o valor do desconto composto.",
+  "options": [
+   "R$ 0,81.",
+   "R$ 3,96.",
+   "R$ 12,00.",
+   "R$ 15,00.",
+   "R$ 19,00."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "compesaeconomista-2014-65",
+  "exam": "compesaeconomista",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em relação à análise de investimentos, assinale V para a afirmativa verdadeira e F para a falsa. ( ) A taxa mínima de atratividade representa o custo de oportunidade do capital investido. ( ) O critério do “payback” descontado é uma forma do investidor saber o tempo necessário para ele obter a taxa de retorno do projeto investido. ( ) Se o investidor se depara entre um projeto de investimento A e uma alternativa a ele, denominado B, a escolha por A ocorrerá se o valor presente líquido de A obtido a partir da taxa interna de retorno de B for positivo. As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e F.",
+   "V, F e V.",
+   "V, F e F.",
+   "F, F e V.",
+   "F, F e F."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/compesa_gabarito_definitivo_0.pdf"
+ }
+]

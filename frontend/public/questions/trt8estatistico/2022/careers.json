@@ -1,0 +1,53 @@
+[
+ {
+  "id": "trt8estatistico-2022-29",
+  "exam": "trt8estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A distribuição t de Student com 1 grau de liberdade é equivalente a uma distribuição",
+  "options": [
+   "de Cauchy.",
+   "normal.",
+   "F de Snedecor.",
+   "de Laplace.",
+   "de Pareto."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_009_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_009_01.PDF"
+ },
+ {
+  "id": "trt8estatistico-2022-40",
+  "exam": "trt8estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Seleciona-se um ponto inicial aleatório em uma população ordenada e, em seguida, uma amostra é retirada em intervalos fixados regulares da população. Esse intervalo é calculado dividindo-se o tamanho da população pelo tamanho da amostra desejada."
+   }
+  ],
+  "statement": "A técnica descrita no texto anterior é denominada amostragem",
+  "options": [
+   "aleatória simples.",
+   "estratificada.",
+   "não probabilística.",
+   "sistemática.",
+   "por conglomerados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_009_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_009_01.PDF"
+ }
+]

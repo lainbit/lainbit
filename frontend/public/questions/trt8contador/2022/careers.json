@@ -1,0 +1,332 @@
+[
+ {
+  "id": "trt8contador-2022-21",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Relativamente à elaboração de demonstrações contábeis nos termos das normas e da legislação societária vigentes, julgue os itens seguintes."
+   },
+   {
+    "text": "I Por conservadorismo e prudência, havendo segregação em ativos circulantes e não circulantes, os impostos diferidos ativos devem ser evidenciados no ativo circulante."
+   },
+   {
+    "text": "II É obrigatória a divulgação em notas explicativas do montante do efeito tributário relativo a cada componente dos outros resultados abrangentes."
+   },
+   {
+    "text": "III A informação do montante de dividendos por ação pode ser evidenciada na demonstração de mutações do patrimônio líquido."
+   },
+   {
+    "text": "IV A DVA busca evidenciar a contribuição de cada entidade na formação do produto interno bruto do país, contudo, por uma questão temporal, não consegue evidenciar o PIB gerado nos mesmos termos conceituais da ciência econômica."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Os itens I e II estão certos.",
+   "Os itens I e IV estão certos.",
+   "Os itens II e III estão certos.",
+   "Os itens III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-22",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O custo dos estoques adquiridos ou produzidos para comercialização é integrado por",
+  "options": [
+   "tributos não recuperáveis.",
+   "comissões pagas na venda.",
+   "desperdício anormal na produção.",
+   "frete e manuseio na venda.",
+   "desconto obtido na compra."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-23",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada sociedade industrial adquiriu um equipamento produtivo, colocado imediatamente em operação, reconhecido inicialmente pelo valor de R$ 400 mil, correspondente ao seu custo. A vida útil do ativo foi estimada em 5 milhões de peças produzidas, tendo sido, a partir dessa definição, apropriadas cotas de depreciação mensal de acordo com o volume produzido. A sociedade trabalha com uma expectativa de 10% do custo inicial a título de valor residual. Após a utilização do equipamento na produção de 3 milhões de peças, foi realizada uma avaliação de seu valor recuperável, tendo sido encontrados os valores de R$ 140 mil para venda, já deduzidos os custos de comercialização, e de R$ 160 mil para manutenção em uso."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a sociedade proprietária do equipamento deve",
+  "options": [
+   "reconhecer uma valorização de R$ 16 mil pelo valor em uso superior ao valor contábil líquido.",
+   "contabilizar uma provisão de R$ 44 mil por perda de valor recuperável.",
+   "abster-se de realizar qualquer ajuste no valor contábil líquido do bem.",
+   "provisionar R$ 24 mil por perda de valor recuperável.",
+   "reconhecer uma perda de valor recuperável de R$ 16 mil."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-24",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Ao final de determinado exercício social e antes da apuração do resultado do exercício, uma sociedade de capital aberto apresentava a seguinte posição em seu patrimônio líquido. Capital social: R$ 300 mil"
+   },
+   {
+    "text": "Ágio na emissão de ações: R$ 30 mil"
+   },
+   {
+    "text": "Reserva legal: R$ 58 mil"
+   },
+   {
+    "text": "Reserva estatutária: R$ 9 mil"
+   },
+   {
+    "text": "O lucro líquido apurado no encerramento desse exercício foi de R$ 83 mil."
+   }
+  ],
+  "statement": "Nessas condições, o valor a ser obrigatoriamente destinado à reserva legal é",
+  "options": [
+   "maior que R$ 17.000,00.",
+   "igual a zero.",
+   "maior que zero e menor ou igual a R$ 3.000,00.",
+   "maior que R$ 3.000,00 e menor ou igual a R$ 10.000,00.",
+   "maior que R$ 10.000,00 e menor ou igual a R$ 17.000,00."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-25",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa brasileira de mineração opera em um país estrangeiro no qual não há qualquer tipo de legislação ambiental. A atividade da empresa é sabidamente danosa ao meio ambiente, mas a empresa não possui uma política específica de ressarcimento pelos danos causados, avaliando caso a caso a possível compensação. Estima-se que os danos causados ao meio-ambiente do país estrangeiro possam superar um bilhão de reais."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a referida mineradora deve",
+  "options": [
+   "reconhecer um passivo de um bilhão de reais pelos danos ambientais que está causando.",
+   "abster-se de reconhecer ou divulgar qualquer tipo de obrigação quanto ao caso.",
+   "divulgar o fato em nota explicativa e contabilizar a provisão devida.",
+   "apenas divulgar o fato em nota explicativa.",
+   "apenas contabilizar uma provisão, pela melhor estimativa."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-27",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa industrial atinge seu ponto de equilíbrio contábil ao vender 50 mil unidades de seu único produto. O preço de venda unitário é de R$ 25,00 e o índice da margem de contribuição é 35%."
+   }
+  ],
+  "statement": "Nessa situação hipotética, mantidas constantes todas as demais condições, uma margem de lucro sobre as vendas de 10% será atingida quando o montante de vendas for",
+  "options": [
+   "R$ 1,60 milhão.",
+   "R$ 1,65 milhão.",
+   "R$ 1,70 milhão.",
+   "R$ 1,75 milhão.",
+   "R$ 1,80 milhão."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-28",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "O imobilizado de uma empresa é igual a 15% do total de seus ativos. O índice de imobilização do patrimônio líquido dessa empresa é igual a 0,3."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a relação entre as fontes de recurso dessa empresa será um número",
+  "options": [
+   "menor ou igual a 0,25.",
+   "maior que 0,20 e menor ou igual a 0,50.",
+   "maior que 0,50 e menor ou igual a 0,75.",
+   "maior que 0,75 e menor ou igual a 1.",
+   "maior que 1."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-35",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A espécie de tributo cujo fato gerador é o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível prestado ao contribuinte ou colocado à sua disposição é denominada",
+  "options": [
+   "contribuição social.",
+   "imposto.",
+   "taxa.",
+   "contribuição de melhoria.",
+   "empréstimo compulsório."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-36",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "No que se refere à retenção de tributos e contribuições pela administração pública, na hipótese de aquisição de bens imóveis pertencentes ao ativo não circulante da empresa vendedora, caberá a retenção, na fonte, apenas",
+  "options": [
+   "do imposto de renda e da CSLL.",
+   "do imposto de renda e da COFINS.",
+   "da CSLL e da contribuição para o PIS.",
+   "do imposto de renda, da COFINS e da contribuição para o PIS.",
+   "da contribuição para o PIS e da COFINS."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-37",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A pessoa física maior de dezesseis anos que, por ato volitivo, se inscreve como contribuinte da previdência social do Brasil, desde que não exerça atividade remunerada que implique filiação obrigatória, é denominada",
+  "options": [
+   "empregada.",
+   "trabalhadora avulsa.",
+   "contribuinte individual.",
+   "segurada facultativa.",
+   "segurada especial."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-38",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Integra a base de cálculo para fins de incidência da contribuição social previdenciária",
+  "options": [
+   "o salário-maternidade.",
+   "o auxílio-alimentação.",
+   "a importância recebida a título de férias indenizadas.",
+   "a diária para viagens.",
+   "a parcela recebida a título de vale-transporte."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ },
+ {
+  "id": "trt8contador-2022-40",
+  "exam": "trt8contador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O imposto sobre serviços de qualquer natureza incide sobre",
+  "options": [
+   "os valores intermediados no mercado de títulos e valores mobiliários.",
+   "os serviços provenientes do exterior ou cuja prestação se tenha iniciado no exterior.",
+   "as exportações de serviços para o exterior.",
+   "as prestações de serviços em relação de emprego dos trabalhadores avulsos.",
+   "as prestações de serviços em relação de emprego, dos diretores e membros de conselho fiscal das fundações."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/GAB_DEFINITIVO_759_TRT8_002_01.PDF"
+ }
+]

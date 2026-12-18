@@ -1,0 +1,36 @@
+[
+ {
+  "id": "sefazamarrecadacao-2022-28",
+  "exam": "sefazamarrecadacao",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico de Arrecadação de Tributos Estaduais",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Suponha que o número de carros que chega a uma praça de pedágio siga uma distribuição Poisson, com uma média de 2 carros por minuto."
+   },
+   {
+    "text": "A probabilidade de que, num intervalo de 2 minutos, passe no máximo um carro é aproximadamente igual a"
+   },
+   {
+    "text": "-4"
+   }
+  ],
+  "statement": "[use e = 0,0183]",
+  "options": [
+   "0,09.",
+   "0,12.",
+   "0,17.",
+   "0,20.",
+   "0,22."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico_de_arrecadacao_de_tributos_estaduais_manhacns004_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ }
+]

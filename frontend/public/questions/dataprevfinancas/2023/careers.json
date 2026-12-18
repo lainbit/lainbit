@@ -1,0 +1,974 @@
+[
+ {
+  "id": "dataprevfinancas-2023-58",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A tabela a seguir exibe as informações apresentadas no balanço patrimonial da empresa Alfa Ltda."
+   },
+   {
+    "text": "ativo circulante: R$ 4.000.000"
+   },
+   {
+    "text": "ativo não circulante: R$ 10.000.000"
+   },
+   {
+    "text": "passivo circulante: R$ 5.000.000"
+   },
+   {
+    "text": "passivo não circulante: R$ 7.000.000"
+   },
+   {
+    "text": "patrimônio líquido: R$ 2.000.000"
+   },
+   {
+    "text": "No balanço patrimonial, a Alfa Ltda. também informou que não teve receitas diferidas registradas. Com base na situação hipotética precedente, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O debt ratio da empresa Alfa Ltda. é inferior a 0,8.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-59",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A tabela a seguir exibe as informações apresentadas no balanço patrimonial da empresa Alfa Ltda."
+   },
+   {
+    "text": "ativo circulante: R$ 4.000.000"
+   },
+   {
+    "text": "ativo não circulante: R$ 10.000.000"
+   },
+   {
+    "text": "passivo circulante: R$ 5.000.000"
+   },
+   {
+    "text": "passivo não circulante: R$ 7.000.000"
+   },
+   {
+    "text": "patrimônio líquido: R$ 2.000.000"
+   },
+   {
+    "text": "No balanço patrimonial, a Alfa Ltda. também informou que não teve receitas diferidas registradas. Com base na situação hipotética precedente, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O índice de solvência geral da empresa Alfa Ltda. é superior a 1, o que indica que não há passivo a descoberto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-69",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos conceitos de projeto de investimento, indicadores econômicos de projetos e sua utilização para tomada de decisão."
+   }
+  ],
+  "statement": "Entre os métodos clássicos utilizados para classificação de projetos de investimentos para tomada de decisão, o valor presente líquido (VPL) para análise dos fluxos de caixa é obtido pela diferença entre o valor presente dos benefícios (ou pagamentos) previstos de caixa e o valor presente do fluxo de caixa inicial (valor do investimento, do empréstimo ou do financiamento).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-70",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos conceitos de projeto de investimento, indicadores econômicos de projetos e sua utilização para tomada de decisão."
+   }
+  ],
+  "statement": "Projeto de investimento convencional é aquele que apresenta mais de uma variação de sinal no fluxo de caixa, com a possibilidade de não existir uma raiz positiva ou de haver mais de uma, podendo-se inviabilizar o uso da TIR como critério de viabilidade econômica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-71",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos conceitos de projeto de investimento, indicadores econômicos de projetos e sua utilização para tomada de decisão."
+   }
+  ],
+  "statement": "A origem da taxa mínima de atratividade (TMA) é um indicador que revela o valor mínimo que se espera obter em relação a um retorno de investimento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-72",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos conceitos de projeto de investimento, indicadores econômicos de projetos e sua utilização para tomada de decisão."
+   }
+  ],
+  "statement": "Denomina-se projeto de investimento não-convencional aquele cujo fluxo de caixa tem inicialmente m valores V k negativos (investimentos) e os restantes todos positivos ou nulos, de modo que haja somente uma variação de sinal e, portanto, no máximo uma TIR positiva.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-79",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos elementos das demonstrações contábeis, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Ativos são os recursos econômicos presentes, decorrentes de eventos passados, que se encontram sob o controle de uma entidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-80",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos elementos das demonstrações contábeis, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No balanço patrimonial, um imóvel adquirido por uma empresa industrial com o intuito de auferir receitas de aluguel deve ser classificado no ativo não circulante, no subgrupo investimentos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-81",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos elementos das demonstrações contábeis, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A distribuição de dividendos aos acionistas deve ser registrada a débito de uma conta de despesa e a crédito de uma conta de passivo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-82",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos elementos das demonstrações contábeis, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As receitas oriundas da prestação de serviços a terceiros devem ser reconhecidas na proporção em que se der o ingresso dos recursos cobrados pelos serviços prestados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-83",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos indicadores utilizados para a análise das demonstrações contábeis, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A venda de mercadorias à vista, com lucro, é um evento que não afeta os indicadores de endividamento de uma empresa comercial.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-84",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos indicadores utilizados para a análise das demonstrações contábeis, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Um índice de liquidez corrente inferior a 1,0 sinaliza que os recursos realizáveis no prazo de até 12 meses após a data do balanço patrimonial não serão suficientes para honrar integralmente as obrigações exigíveis no prazo de até 12 meses após a data do balanço patrimonial.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-85",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos investimentos em coligadas e controladas."
+   }
+  ],
+  "statement": "O investimento em coligadas e controladas deve ser reconhecido inicialmente pelo custo, devendo o valor contábil do investimento ser ajustado de modo a refletir os lucros ou prejuízos gerados pela investida após o reconhecimento inicial do investimento pela investidora.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-86",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos investimentos em coligadas e controladas."
+   }
+  ],
+  "statement": "A presunção da existência de influência significativa de uma investidora em relação a uma investida ocorre quando a investidora mantém, direta ou indiretamente, pelo menos 20% do poder de voto da investida, a menos que se possa comprovar que essa influência de fato inexiste.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-99",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos métodos de custeio e à integração da contabilidade de custos com a contabilidade convencional, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O custeio por absorção é o método de apropriação de custos utilizado para a elaboração das demonstrações contábeis.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-100",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos métodos de custeio e à integração da contabilidade de custos com a contabilidade convencional, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No custeio variável, os gastos relativos aos esforços despendidos no processo de venda devem ser contemplados no cálculo do custo do produto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-101",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos métodos de custeio e à integração da contabilidade de custos com a contabilidade convencional, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Após ter o seu cálculo efetuado com base nos preceitos da contabilidade de custos, o valor dos insumos utilizados na produção de bens que envolvam processos de fabricação de curta duração será acumulado na forma de estoques, devendo ser lançado como despesa quando se der o reconhecimento da receita gerada com a venda dos bens produzidos com a utilização dos referidos insumos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-102",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos métodos de custeio e à integração da contabilidade de custos com a contabilidade convencional, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A estimativa da lucratividade proporcionada por cada um dos produtos fabricados por uma empresa é aprimorada quando se passa a utilizar o custeio por absorção ao invés do custeio variável.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-103",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos métodos de custeio e à integração da contabilidade de custos com a contabilidade convencional, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O sistema ABC possibilita a redução do grau de arbitrariedade na alocação dos custos indiretos aos produtos, tendo como base as atividades relevantes postas em prática na empresa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-104",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A companhia ABC fabrica e vende um único produto. As receitas de vendas, os custos e as despesas no período estão presentes na tabela a seguir."
+   },
+   {
+    "text": "vendas: R$ 600.000"
+   },
+   {
+    "text": "custos variáveis: R$ 220.000"
+   },
+   {
+    "text": "custos fixos: R$ 130.000"
+   },
+   {
+    "text": "despesas variáveis: R$ 80.000"
+   },
+   {
+    "text": "despesas fixas: R$ 20.000"
+   },
+   {
+    "text": "Considerando a situação hipotética precedente, e tendo em vista que a empresa fabricou 20.000 unidades do produto durante o período, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O ponto de equilíbrio contábil do produto, calculado em termos de quantidades vendidas, é 10.000 unidades, o que equivale a uma receita de vendas no valor de R$ 300.000,00.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-105",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A companhia ABC fabrica e vende um único produto. As receitas de vendas, os custos e as despesas no período estão presentes na tabela a seguir."
+   },
+   {
+    "text": "vendas: R$ 600.000"
+   },
+   {
+    "text": "custos variáveis: R$ 220.000"
+   },
+   {
+    "text": "custos fixos: R$ 130.000"
+   },
+   {
+    "text": "despesas variáveis: R$ 80.000"
+   },
+   {
+    "text": "despesas fixas: R$ 20.000"
+   },
+   {
+    "text": "Considerando a situação hipotética precedente, e tendo em vista que a empresa fabricou 20.000 unidades do produto durante o período, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O valor da margem de contribuição unitária do produto é R$ 19,00.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-106",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação à fixação de preço de venda com base em custos e à gestão operacional de centros de custo, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Além da margem de lucro desejada pela empresa, a estimativa do markup deve contemplar um percentual destinado à cobertura de outros gastos não incluídos no custo do produto, a exemplo das despesas administrativas e das despesas com vendas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-107",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação à fixação de preço de venda com base em custos e à gestão operacional de centros de custo, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A segmentação em centros de custo é indicada para as organizações com gestão centralizada que pretendem efetuar o controle das áreas que geram receitas significativas, devendo esse controle ser exercido por meio da imposição de limites ao consumo de recursos, sem prejuízo da qualidade dos produtos e serviços oferecidos aos clientes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-108",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação à fixação de preço de venda com base em custos e à gestão operacional de centros de custo, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Na gestão por centros de custo, a classificação dos gastos fabris em diretos ou indiretos e em fixos ou variáveis é determinante para a avaliação da presença da controlabilidade na incorrência desses gastos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-109",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que o valor de determinado empréstimo seja igual a R$58.500, que a taxa de juros mensal seja igual a 1% ao mês e que 1,01⁹ = 1,1, julgue os itens a seguir, relacionados aos sistemas de amortização."
+   }
+  ],
+  "statement": "Supondo-se que a operação de empréstimo tenha prazo de 18 meses e que os pagamentos sejam trimestrais e sem carência, então, pelo sistema de amortização constante, a amortização de cada parcela terá o valor de R$ 9.750.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-110",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que o valor de determinado empréstimo seja igual a R$58.500, que a taxa de juros mensal seja igual a 1% ao mês e que 1,01⁹ = 1,1, julgue os itens a seguir, relacionados aos sistemas de amortização."
+   }
+  ],
+  "statement": "Se o referido empréstimo tiver sido tomado com prazo de 9 meses, com pagamentos mensais e sem carência, então o valor da primeira prestação no sistema misto de amortização será igual a R$ 6.760,00.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-111",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Considerando que o valor de determinado empréstimo seja igual a R$58.500, que a taxa de juros mensal seja igual a 1% ao mês e que 1,01⁹ = 1,1, julgue os itens a seguir, relacionados aos sistemas de amortização."
+   }
+  ],
+  "statement": "No sistema de prestação constante, sem carência, com prestações periódicas e sucessivas, a amortização periódica apresenta comportamento decrescente em relação às prestações, enquanto os juros apresentam comportamento crescente em relação às prestações.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-112",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Com base na análise de investimentos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Suponha-se que um investidor tenha aplicado R$ 100.000 em um título, por 12 meses, a uma taxa nominal de 12% ao ano. Com base na situação hipotética apresentada, se a inflação nesse período tiver sido de 6%, então a taxa de juros real desse investimento terá sido igual a 6%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-113",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Com base na análise de investimentos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Caso um empréstimo de R$ 50.000 seja liquidado em quatro pagamentos mensais e consecutivos de R$ 14.000 cada, então o custo efetivo mensal i desta operação, calculado pelo método da taxa interna de retorno, terá de satisfazer a equação 50.000(1 + i)⁴ − 14.000[(1 + i)³ + (1 + i)² + (1 + i) + 1] = 0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-114",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Com base na análise de investimentos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considere-se que um investidor tenha avaliado realizar um investimento de R$ 27.500 e que tenha sido projetado que esse investimento irá fornecer dois retornos anuais consecutivos, cada um no valor de R$ 15.125. Com base na situação apresentada e considerando-se que o investidor tenha fixado a taxa de atratividade em 10% ao ano, é correto afirmar que o investimento avaliado será atrativo, uma vez que o seu valor presente líquido será positivo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-115",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, acerca dos segurados do Regime Geral de Previdência Social (RGPS)."
+   }
+  ],
+  "statement": "Quem presta serviços por meio de contrato intermitente é filiado ao RGPS na condição de segurado facultativo, dada a prestação de serviços de forma não contínua, com alternância de períodos de prestação de serviços e de inatividade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-116",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, acerca dos segurados do Regime Geral de Previdência Social (RGPS)."
+   }
+  ],
+  "statement": "O recebimento de remuneração ou a dispensa do pagamento de cota condominial pelo exercício da atividade de síndico implica a respectiva filiação ao RGPS como segurado obrigatório, na condição de segurado contribuinte individual.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-117",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, acerca dos segurados do Regime Geral de Previdência Social (RGPS)."
+   }
+  ],
+  "statement": "Os contratos de estágio permitem a filiação dos estudantes com mais de dezesseis anos de idade ao RGPS, na condição de segurados facultativos, no entanto, caso seja comprovada a existência dos requisitos que caracterizam uma relação de emprego, a sua filiação será obrigatória, na qualidade de segurados empregados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-118",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, referentes ao financiamento da seguridade social."
+   }
+  ],
+  "statement": "O exercício de atividade de filiação obrigatória ao RGPS por aposentados e pensionistas desse regime dispensa o recolhimento de contribuição previdenciária sobre os rendimentos auferidos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-119",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, referentes ao financiamento da seguridade social."
+   }
+  ],
+  "statement": "A contribuição do segurado especial incide sobre a receita bruta proveniente da comercialização de sua produção, porém sua arrecadação e seu recolhimento são de responsabilidade da empresa adquirente e devem ocorrer até o dia vinte do mês seguinte àquele a que se referir a contribuição.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ },
+ {
+  "id": "dataprevfinancas-2023-120",
+  "exam": "dataprevfinancas",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Gestão Econômico-Financeira)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com base nas legislações de segurança e medicina do trabalho e previdenciária, julgue o seguinte item."
+   }
+  ],
+  "statement": "É equiparado a acidente de trabalho ato de agressão, sabotagem ou terrorismo praticado, no local e no horário do trabalho, por terceiro ou companheiro de trabalho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_015_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_015_01.PDF"
+ }
+]

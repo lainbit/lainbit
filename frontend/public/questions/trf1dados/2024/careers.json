@@ -1,0 +1,118 @@
+[
+ {
+  "id": "trf1dados-2024-41",
+  "exam": "trf1dados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 1"
+   },
+   {
+    "text": "Um analista judiciário possui um grande número de processos para examinar e avaliar, os quais se enquadram em apenas duas categorias: A e B. Sabe-se que 25% desses processos se enquadram na categoria A. Sabe-se ainda que a probabilidade de o analista aprovar um processo da categoria A é de 0,8, enquanto a probabilidade de que um processo da categoria B seja aprovado pelo analista é de 0,4."
+   }
+  ],
+  "statement": "Com respeito à situação apresentada no texto 1, se um processo é aprovado por esse analista, a probabilidade de que ele pertença à categoria A é:",
+  "options": [
+   "1/5;",
+   "1/4;",
+   "2/5;",
+   "1/2;",
+   "2/3."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/6.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trf1_gabarito_definitivo_v4.pdf"
+ },
+ {
+  "id": "trf1dados-2024-42",
+  "exam": "trf1dados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 1"
+   },
+   {
+    "text": "Um analista judiciário possui um grande número de processos para examinar e avaliar, os quais se enquadram em apenas duas categorias: A e B. Sabe-se que 25% desses processos se enquadram na categoria A. Sabe-se ainda que a probabilidade de o analista aprovar um processo da categoria A é de 0,8, enquanto a probabilidade de que um processo da categoria B seja aprovado pelo analista é de 0,4."
+   }
+  ],
+  "statement": "Com respeito à situação apresentada no texto 1, se 9 processos são examinados, de forma independente, por esse analista, o desvio padrão do número de processos que ele aprova é, aproximadamente:",
+  "options": [
+   "1;",
+   "1,5;",
+   "2;",
+   "2,5;",
+   "3."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/6.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trf1_gabarito_definitivo_v4.pdf"
+ },
+ {
+  "id": "trf1dados-2024-43",
+  "exam": "trf1dados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 1"
+   },
+   {
+    "text": "Um analista judiciário possui um grande número de processos para examinar e avaliar, os quais se enquadram em apenas duas categorias: A e B. Sabe-se que 25% desses processos se enquadram na categoria A. Sabe-se ainda que a probabilidade de o analista aprovar um processo da categoria A é de 0,8, enquanto a probabilidade de que um processo da categoria B seja aprovado pelo analista é de 0,4."
+   }
+  ],
+  "statement": "Com respeito à situação apresentada no texto 1, se 5 processos são examinados, de forma independente, por esse analista, a probabilidade aproximada de que exatamente 2 deles sejam aprovados é:",
+  "options": [
+   "1/2;",
+   "1/4;",
+   "3/8;",
+   "5/16;",
+   "1/32."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/6.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trf1_gabarito_definitivo_v4.pdf"
+ },
+ {
+  "id": "trf1dados-2024-45",
+  "exam": "trf1dados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um concurso para analista, 60% dos candidatos estudaram todo o programa do edital. A probabilidade de que um candidato que estudou todo o programa atinja a pontuação necessária para não ser eliminado na primeira fase é de 0,9. Caso não tenha estudado todo o programa, essa probabilidade reduz-se para 0,15. Se 15.000 candidatos farão a prova, a probabilidade aproximada de que pelo menos 8.970 consigam a pontuação para passar de fase é: Observação: use o Teorema Central do Limite e não aplique correção de continuidade.",
+  "options": [
+   "0,54;",
+   "0,63;",
+   "0,69;",
+   "0,81;",
+   "0,84."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/6.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trf1_gabarito_definitivo_v4.pdf"
+ }
+]

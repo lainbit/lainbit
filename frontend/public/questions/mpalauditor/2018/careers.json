@@ -1,0 +1,508 @@
+[
+ {
+  "id": "mpalauditor-2018-55",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade apresentava, em 01/01/2018, uma conta no banco ABC com saldo de R$ 20.000. No mês de janeiro, dois boletos, com os valores de R$ 12.000 e de R$ 18.000, que estavam em débito automático, venceram e foram pagos pelo banco.\nAssinale a opção que indica a evidenciação da conta no banco ABC, em 31/01/2018.",
+  "options": [
+   "No ativo circulante, R$ 20.000.",
+   "Em conta redutora do ativo circulante, R$ 10.000.",
+   "Em conta redutora do ativo realizável a longo prazo, R$ 10.000",
+   "Em conta do passivo circulante, R$ 10.000.",
+   "Em conta do passivo não circulante, R$ 10.000."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-56",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária que presta consultoria tributária transferiu sua sede de Belo Horizonte para Porto Alegre. Para isso, transferiu seus funcionários para Porto Alegre.\nA sociedade empresária adquiriu apartamentos em um prédio localizado ao lado da nova sede em Porto Alegre para alugar a seus funcionários.\nAssinale a opção que indica a contabilização dos apartamentos no balanço patrimonial da entidade.",
+  "options": [
+   "Ativo Circulante.",
+   "Ativo Realizável a longo prazo.",
+   "Ativo Imobilizado.",
+   "Propriedade para Investimento.",
+   "Patrimônio Líquido."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-57",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade comprou um computador por R$ 3.000. No computador estava embutido um software de segurança no valor de R$ 500, que era intrinsicamente relacionado a ele. A vida dos dois era estimada em três anos. A compra foi realizada à vista.\nAssinale a opção que indica a contrapartida da diminuição do caixa nas demonstrações contábeis da entidade.",
+  "options": [
+   "Aumento de R$ 3.500 no ativo imobilizado",
+   "Aumento de R$ 3.500 no ativo intangível.",
+   "Aumento de R$ 3.000 no ativo imobilizado e reconhecimento de despesa de R$ 500.",
+   "Aumento de R$ 3.000 no ativo imobilizado e de R$ 500 no ativo intangível.",
+   "Aumento de R$ 3.000 no ativo imobilizado e de R$ 500 no ativo realizável a longo prazo."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-58",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre os ativos contingentes, assinale a afirmativa correta.",
+  "options": [
+   "São evidenciados no ativo circulante.",
+   "São evidenciados no ativo realizável a longo prazo.",
+   "São evidenciados no ativo circulante ou no ativo realizável a longo prazo, dependendo do prazo esperado para realização.",
+   "São avaliados periodicamente para garantir que o desenvolvimento nos processos esteja refletido nas demonstrações contábeis.",
+   "São ajustados periodicamente pelo valor presente quando o efeito do valor do dinheiro, no tempo, é material."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-59",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária possuía, em 31/12/2016, capital social no valor de R$ 100.000.\nEm 2017 os sócios resolveram aumentar o capital social da empresa, do seguinte modo:\n• Caixa: R$ 20.000;\n• Imóvel: R$ 50.000, sendo que o valor justo na data era de R$\n80.000;\n• Veículos: R$40.000, sendo que o valor justo da data era de R$\n30.000. Assinale a opção que indica o valor do capital social da sociedade empresária, em 31/12/2017.",
+  "options": [
+   "R$ 130.000,00.",
+   "R$ 200.000,00.",
+   "R$ 210.000,00.",
+   "R$ 230.000,00.",
+   "R$ 240.000,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-60",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade realizou uma captação de recursos por meio de emissão de debêntures, por um valor superior ao nominal. A diferença deverá ser apropriada no resultado, de acordo com o prazo da emissão da debênture.\nAssinale a opção que indica a conta a ser creditada ao longo do prazo das debêntures.",
+  "options": [
+   "Despesa financeira.",
+   "Receita financeira.",
+   "Receita financeira a apropriar.",
+   "Receita operacional.",
+   "Reserva de capital."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-61",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica o objetivo da constituição da reserva de contingências.",
+  "options": [
+   "Equalizar a distribuição de dividendos quando se prevê diminuição no lucro líquido ou prejuízo, decorrentes de fatos extraordinários futuros.",
+   "Equalizar a distribuição de dividendos quando se prevê diminuição no lucro líquido ou prejuízo, decorrentes de perdas de causas na justiça.",
+   "Garantir o financiamento da expansão da entidade, que irá trazer lucros futuros.",
+   "Evitar que a empresa apure prejuízo em um período contábil específico.",
+   "Equalizar a distribuição de dividendos quando há existência de ativos contingentes não reconhecidos."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-62",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 04/01/2016, uma entidade contraiu um empréstimo bancário em um banco localizado nos Estados Unidos no valor de US $ 200,000, com vencimento em cinco anos. Na data, a cotação do dólar era de R$ 4,00.\nEm 31/12/2016, a cotação do dólar era de R$ 3,00 e, em 31/12/2017 de R$ 3,60.\nAssinale a opção que indica o valor pelo qual o empréstimo é contabilizado no passivo das demonstrações contábeis da entidade, de 31/12/2017.",
+  "options": [
+   "R$ 424.000,00.",
+   "R$ 600.000,00.",
+   "R$ 640.000,00.",
+   "R$ 720.000,00.",
+   "R$ 800.000,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-63",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade possuía, em 31/12/2016, dois terrenos, que estavam contabilizados em seu ativo imobilizado, por R$ 600.000 e R$ 850.000.\nEm 2017 a entidade transferiu os dois terrenos para a conta Propriedade para Investimento, pois a intenção passou a ser valorização do capital.\nNa data da transferência, o valor justo de cada um dos terrenos era de R$ 700.000.\nAssinale a opção que indica o efeito da contrapartida do reconhecimento do valor justo dos dois terrenos.",
+  "options": [
+   "Diminuição de R$ 50.000 em ajustes de avaliação patrimonial.",
+   "Aumento de R$ 50.000 em resultado do exercício.",
+   "Diminuição de R$ 50.000 em resultado do exercício.",
+   "Aumento de R$ 100.000 em ajustes de avaliação patrimonial e diminuição de R$ 150.000 no resultado do exercício.",
+   "Diminuição de R$ 150.000 em ajustes de avaliação patrimonial e aumento de R$ 100.000 no resultado do exercício."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-64",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 02/01/2017, a Cia. X possuía um equipamento cujo valor contábil era de R$100.000 em seu balanço patrimonial (ativo imobilizado).\nEm janeiro de 2017 a Cia. X efetuou uma permuta por um equipamento novo com a Cia. Y, cujo preço de compra era de R$180.000. Além de entregar o equipamento, a Cia. X pagou R$50.000, em dinheiro, à Cia. Y.\nAssinale a opção que indica o valor do ativo imobilizado e o efeito no resultado gerado pela transação, em janeiro de 2017.",
+  "options": [
+   "R$ 150.000; receita de zero.",
+   "R$ 150.000; receita de R$ 30.000.",
+   "R$ 180.000; receita de zero.",
+   "R$ 180.000; receita de R$ 30.000.",
+   "R$ 180.000; receita de R$ 80.000."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-65",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 10/01/2017, uma entidade comprou estoques a prazo por R$ 1.200.000, para pagamento em março de 2018. Caso a transação tivesse sido à vista, o valor pago teria sido de R$ 1.000.000.\nAssinale a opção que indica os lançamentos contábeis feitos pela entidade ao efetuar a compra.",
+  "options": [
+   "D - Estoques: R$ 1.200.000; C - Fornecedores: R$ 1.200.000.",
+   "D - Estoques: R$ 1.200.000; C - Despesa financeira a pagar: R$ 200.000; C - Fornecedores: R$ 1.000.000.",
+   "D - Estoques: R$ 1.000.000; C - Fornecedores: R$ 1.000.000.",
+   "D - Estoques: R$ 1.000.000; D - Despesa: R$ 200.000; C - Fornecedores: R$ 1.200.000.",
+   "D - Estoques: R$ 1.000.000; D - Despesa financeira a apropriar: R$ 200.000; C - Fornecedores: 1.200.000."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-66",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As contas listadas a seguir podem ser classificadas como Receitas Financeiras na elaboração da Demonstração do Resultado do Exercício, à exceção de uma. Assinale-a.",
+  "options": [
+   "Descontos obtidos.",
+   "Receitas de títulos vinculados ao mercado aberto.",
+   "Receitas sobre outros investimentos temporários.",
+   "Prêmio de resgate de títulos.",
+   "Receita com equivalência patrimonial."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-67",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica, no patrimônio líquido de uma sociedade empresária, o item que faz parte da reserva de lucro.",
+  "options": [
+   "O ágio na emissão de ações.",
+   "A reserva especial de ágio na incorporação.",
+   "A reserva de incentivos fiscais.",
+   "A alienação de bônus de subscrição.",
+   "A alienação de partes beneficiárias."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-68",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O Balancete de uma entidade apresentava os seguintes saldos, em 31/12/2017:\n• Disponibilidades: R$ 50.000;\n• Estoques com previsão de vendas em 420 dias: R$ 80.000;\n• Clientes com vencimento em 390 dias: R$ 40.000;\n• Perdas estimadas com estoques: R$ 8.000;\n• Perdas estimadas com crédito de liquidação duvidosa de\nclientes: R$ 2.000;\n• Contas a receber pela venda de um terreno em 90 dias: R$\n60.000;\n• Veículo: R$ 50.000;\n• Seguro do veículo pago antecipadamente, em 01/01/2017, apropriado mensalmente de forma linear por dois anos: R$ 12.000;\n• Depreciação acumulada do veículo: R$ 10.000;\n• Perda por teste de recuperabilidade do veículo: R$ 5.000.\nAssinale a opção que indica o valor do ativo circulante no balanço patrimonial da entidade, em 31/12/2017:",
+  "options": [
+   "R$ 110.000.",
+   "R$ 116.000.",
+   "R$ 121.000.",
+   "R$ 154.000.",
+   "R$ 188.000."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-70",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "No Balanço Patrimonial de uma entidade, as aplicações de recursos representam",
+  "options": [
+   "o ativo.",
+   "o passivo.",
+   "o patrimônio líquido.",
+   "o ativo e o patrimônio líquido.",
+   "o passivo e o patrimônio líquido."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-71",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma livraria não possuía, em 31/12/2016, estoque do livro Contabilidade. Em janeiro de 2017, ela adquiriu quinhentas unidades do livro por R$ 35.000. Na compra, incorreu em frete para transporte dos livros, no valor de R$ 3.000. Além disso, mandou preparar folhetos para divulgação exclusiva desse livro, no valor de R$ 5.000.\nEm janeiro de 2017, o livro começou a ser vendido por R$ 100. Nesse mês, cem livros foram vendidos.\nEm fevereiro de 2017, a livraria passou a vender o livro a R$ 80, sendo que cinquenta unidades foram vendidas.\nEm março de 2017, o preço do livro passou a R$ 70 e duzentas unidades foram vendidas.\nEm abril de 2017, a livraria aumentou o preço do livro para R$ 85. No mês, quarenta unidades foram vendidas.\nAssinale a opção que indica o valor do custo das mercadorias vendidas referente ao livro na Demonstração do Resultado do Exercício, de janeiro a abril da livraria.",
+  "options": [
+   "R$ 28.200,00.",
+   "R$ 28.440,00.",
+   "R$ 29.640,00.",
+   "R$ 30.000,00.",
+   "R$ 33.540,00."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-72",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade apresentou os seguintes saldos em seu balancete de 31/12/2017:\nVendas de mercadorias: R$ 500.000;\nEstoque final de mercadorias: R$ 100.000;\nEstoque inicial de mercadorias: R$ 150.000;\nVenda de ativo imobilizado: R$ 100.000;\nCompras de mercadorias: R$ 300.000;\nCusto do ativo imobilizado vendido: R$ 70.000;\nDespesas administrativas: R$ 50.000;\nDespesas comerciais: R$ 40.000;\nDividendos: R$ 10.000;\nDespesa financeira: R$ 30.000;\nReserva para contingências: R$ 12.000;\nImposto sobre a renda e contribuição social: 34% sobre o lucro antes do imposto sobre a renda e contribuição social.\nAssinale a opção que indica o lucro líquido apresentado pela entidade, em 31/12/2017, dado que todas as receitas são tributáveis e todas as despesas são dedutíveis.",
+  "options": [
+   "R$ 29.600,00.",
+   "R$ 31.680,00.",
+   "R$ 33.000,00.",
+   "R$ 39.600,00.",
+   "R$ 59.400,00."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-74",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre os objetivos da análise vertical do balanço patrimonial de uma entidade, assinale a afirmativa correta.",
+  "options": [
+   "Detectar a composição percentual das receitas e despesas, evidenciando aquelas que mais influenciaram na formação do resultado.",
+   "Verificar o comportamento de cada aplicação e a origem dos recursos que compõem o patrimônio da entidade.",
+   "Mostrar a evolução de cada componente que compõe o patrimônio da entidade, período a período.",
+   "Visualizar de modo objetivo e direto a representatividade de cada componente que compõe o patrimônio da entidade.",
+   "Medir a posição financeira da entidade."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-75",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um analista deseja analisar a evolução do resultado de uma entidade.\nSeu foco deve ser a análise",
+  "options": [
+   "horizontal.",
+   "vertical.",
+   "de rentabilidade.",
+   "de lucratividade.",
+   "de liquidez."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-77",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma sociedade empresária apresenta endividamento geral de 0,70. Isso significa que",
+  "options": [
+   "ela é capaz de pagar 70% de suas dívidas de curto prazo com os seus ativos de curto prazo.",
+   "ela é capaz de pagar 70% de suas dívidas totais com os seus ativos com realização a curto e a longo prazo.",
+   "seus ativos totais correspondem a 70% de seus passivos totais.",
+   "do seu ativo total, 30% são financiados por capital próprio.",
+   "de suas dívidas, 30% correspondem a passivos sobre os quais incidem juros."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-78",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade apresentou índice de imobilização de 1,1, em 2016, e de 0,5, em 2017.\nAssinale a opção que indica uma causa para a diminuição do índice.",
+  "options": [
+   "Integralização de capital social em dinheiro.",
+   "Reconhecimento de perdas estimadas com estoque.",
+   "Venda de participação em outras empresas com prejuízo.",
+   "Venda de ativo intangível pelo valor de custo.",
+   "Contratação de mais funcionários."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpalauditor-2018-80",
+  "exam": "mpalauditor",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Auditor do Ministério Público",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica a diferença entre o índice da margem de lucro genuinamente operacional (MGO) e o da margem operacional líquida (MOL).",
+  "options": [
+   "A MGO não leva em consideração os juros e o resultado com operações descontinuadas e a MOL leva.",
+   "A MGO não leva em consideração os impostos e os dividendos distribuídos e a MOL leva.",
+   "A MGO não leva em consideração os juros e os impostos e a MOL leva.",
+   "A MGO não leva em consideração as despesas e as receitas com a venda de ativo imobilizado e a MOL leva.",
+   "A MGO não leva em consideração a receita com equivalência patrimonial e o resultado com operações descontinuadas e a MOL leva."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/08_MPAL2018_Auditor_do_Ministerio_Publico_(NS08)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/mpal/mpal2018_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "anttformacao-2024-95",
+  "exam": "anttformacao",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito das agências reguladoras, bem como acerca da competência, do regimento interno e da estrutura da ANTT, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "As agências reguladoras são caracterizadas pela autonomia funcional, decisória, administrativa e financeira, o que lhes autoriza a realizar diretamente concursos públicos, bem como a alterar, de ofício, o respectivo quadro de pessoal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/019_ANTTCF_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_019_ANTTCF_001_01.PDF"
+ }
+]

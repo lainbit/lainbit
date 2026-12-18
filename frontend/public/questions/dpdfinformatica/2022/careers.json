@@ -1,0 +1,52 @@
+[
+ {
+  "id": "dpdfinformatica-2022-119",
+  "exam": "dpdfinformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "À luz da Lei nº 12.527/2011 — Lei de Acesso à Informação, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "É vedada pela Lei de Acesso à Informação a restrição de acesso a documentos que versem sobre condutas relacionadas à violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPDF_20_ANALISTA/arquivos/548_DPDF_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPDF_20_ANALISTA/arquivos/GAB_DEFINITIVO_548_DPDF_010_01.PDF"
+ },
+ {
+  "id": "dpdfinformatica-2022-120",
+  "exam": "dpdfinformatica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "À luz da Lei nº 12.527/2011 — Lei de Acesso à Informação, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Sociedades de economia mista e entidades controladas direta ou indiretamente pela União, pelos estados, pelo Distrito Federal e pelos municípios subordinam-se à Lei de Acesso à Informação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPDF_20_ANALISTA/arquivos/548_DPDF_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPDF_20_ANALISTA/arquivos/GAB_DEFINITIVO_548_DPDF_010_01.PDF"
+ }
+]

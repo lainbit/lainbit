@@ -1,0 +1,301 @@
+[
+ {
+  "id": "cgespcontabilidade-2025-36",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Lei nº 6.404/1976 e, por extensão, as práticas contábeis no Setor Público (MCASP) enfatizam a importância da informação comparativa para o usuário. O MCASP define comparabilidade como a qualidade da informação que permite aos usuários identificar semelhanças e diferenças entre dois conjuntos de fenômenos. A análise e interpretação dos resultados econômicos e financeiros de uma entidade são frequentemente realizadas utilizando técnicas que se baseiam em dados comparativos. Duas das ferramentas analíticas mais comuns são a Análise Horizontal (AH) e a Análise Vertical (AV). Assinale a opção que descreve corretamente o objetivo e a aplicação primária da Análise Horizontal (AH) e da Análise Vertical (AV).",
+  "options": [
+   "A Análise Horizontal (AH) e a Análise Vertical (AV), são consideradas restrições inerentes à informação contábil, juntamente com a Materialidade e o Custo-benefício.",
+   "A Análise Horizontal (AH) é uma técnica que compara o saldo de uma conta em diferentes períodos (exercício findo versus exercício anterior), sendo ideal para identificar tendências e a taxa de crescimento dos itens.",
+   "A Análise Vertical (AV) compara o desempenho da entidade com a média de mercado, usando indicadores de liquidez (como a Liquidez Relativa), enquanto a Análise Horizontal (AH) compara ativos e passivos.",
+   "A Análise Vertical (AV) mede a evolução das contas patrimoniais e de resultado ao longo de períodos sucessivos, enquanto a Análise Horizontal (AH) mede a proporção de cada item em relação a um total de referência dentro do mesmo período.",
+   "A Análise Horizontal (AH) é restrita ao Balanço Patrimonial e apura o percentual de cada elemento (Ativo Circulante, Passivo Não Circulante) em relação ao Ativo Total, enquanto a Análise Vertical (AV) é usada na Demonstração do Resultado do Exercício para calcular o resultado patrimonial."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-41",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme o disposto no Art. 176 da Lei Federal nº 6.404/1976 (Lei das S.A.), em seu Capítulo XV (Exercício Social e Demonstrações Financeiras), assinale a opção que indica a demonstração financeira cuja elaboração e publicação é obrigatória para todas as companhias abertas, mas da qual a legislação dispensa as companhias fechadas que apresentarem, na data do balanço, um patrimônio líquido inferior a R$ 2.000.000,00 (dois milhões de reais).",
+  "options": [
+   "Demonstração do Resultado do Exercício (DRE), que deve discriminar o lucro ou prejuízo líquido por ação do capital social.",
+   "Balanço Patrimonial (BP), que deve classificar as contas do ativo em ordem decrescente de grau de liquidez.",
+   "Demonstração dos Fluxos de Caixa (DFC), que segrega as alterações do saldo de caixa em, no mínimo, três fluxos: das operações, dos investimentos e dos financiamentos.",
+   "Demonstração de Lucros ou Prejuízos Acumulados (DLPA), que discrimina o saldo do início do período, os ajustes de exercícios anteriores e as transferências para reservas.",
+   "Demonstração do Valor Adicionado (DVA), que registra os elementos que contribuíram para a geração da riqueza e sua distribuição, como empregados, financiadores e acionistas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-43",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A pequena amostra abaixo apresenta os salários mensais, em milhares de reais, de cinco trabalhadores de um certo grupo de atividades. 3,2 2,8 5,2 4,2 4,6 A variância amostral desses salários, calculada pela estimativa de máxima verossimilhança da variância salarial mensal desses trabalhadores é, em milhares de reais, aproximadamente igual a",
+  "options": [
+   "0,56.",
+   "0,78.",
+   "0,97.",
+   "1,34.",
+   "1,56."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-44",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma população muito grande, sabe-se que 20% dos eleitores votaram no candidato A nas últimas eleições. Se seis eleitores dessa população forem aleatoriamente sorteados, a probabilidade de que 2 tenham votado em A nas últimas eleições é aproximadamente igual a",
+  "options": [
+   "0,12.",
+   "0,20.",
+   "0,25.",
+   "0,32.",
+   "0,37."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-45",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para estimar a média μ de uma população descrita por uma variável aleatória contínua suposta normalmente distribuída com variância igual a 400, uma amostra aleatória simples de tamanho 100 foi obtida e apresentou uma média amostral igual a 250. Lembrando que o 97,5% percentil da distribuição normal padrão é igual a 1,96, um intervalo de 95% de confiança para μ será dado aproximadamente por",
+  "options": [
+   "(246; 254).",
+   "(242; 258).",
+   "(237; 263).",
+   "(230; 270).",
+   "(224; 276)."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-47",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X é uma variável aleatória e se Y = 2X + 3, então o coeficiente de correlação entre X e Y é igual a",
+  "options": [
+   "0.",
+   "2/3.",
+   "1/2.",
+   "1.",
+   "3/2."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-48",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A amostra a seguir são 20 observações da quantidade de salários mínimos recebidos por profissionais. 1, 8, 8, 9, 10, 10, 10, 10, 12 15, 15, 16, 16, 18, 20, 20, 29, 30, 30, 38. Deseja-se detectar outliers com base no critério que considera outliers as observações que estão fora do intervalo (Q1 – 1,5D, Q3 + 1,5D), sendo Q1 e Q3 os primeiro e terceiro quartis, e D, a distância interquartil. Nesse caso, assinale a opção que apresenta a totalidade de observações que são consideradas outliers.",
+  "options": [
+   "1.",
+   "1 e 38.",
+   "1, 30, 30 e 38.",
+   "29, 30, 30 e 38.",
+   "38."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-55",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma Secretaria Municipal vai implementar o programa “Transporte Escolar Seguro” para reduzir faltas de estudantes por dificuldade de locomoção. A equipe de monitoramento e avaliação listou três ações necessárias: I. Construir a Matriz de Riscos antes de iniciar o programa. II. Estimar o impacto do programa sobre a taxa de faltas dos alunos após 12 meses de execução, utilizando metodologia causal. III. Planejar que fatores serão medidos antes e depois da implementação. Classifique cada ação como ex ante ou ex post. Assinale a sequência correta, segundo a ordem apresentada.",
+  "options": [
+   "ex post – ex ante – ex post.",
+   "ex ante – ex post – ex ante.",
+   "ex ante – ex ante – ex post.",
+   "ex post – ex post – ex ante.",
+   "ex post – ex ante – ex ante."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-56",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um Município implementou o programa Acelera Alfabetização para elevar o nível de leitura e escrita ao final do 2º ano do Ensino Fundamental. Assinale a opção que apresenta, respectivamente, um indicador de processo e um indicador de resultado coerentes com o programa,",
+  "options": [
+   "% de turmas que cumpriram integralmente a carga horária semanal prevista; % de alunos no nível adequado de alfabetização ao final do 2º ano (avaliação padronizada).",
+   "% de alunos no nível adequado de alfabetização; % de escolas que receberam os kits didáticos.",
+   "% de professores certificados na formação; % de escolas que receberam os kits didáticos.",
+   "% de escolas que receberam kits didáticos; % de professores certificados na formação.",
+   "% de turmas com cinco sessões semanais de alfabetização; número total de kits didáticos enviados."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-57",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O município lançou o programa Fila Zero Digital, que introduziu agendamento por aplicativo para consultas de atenção básica de saúde. Perguntas da avaliação: P1. O aplicativo reduziu o tempo médio de espera para a primeira consulta? P2. Por que parte dos usuários não utiliza o aplicativo, mesmo tendo acesso ao celular? Assinale a alternativa que apresenta, nesta ordem (P1; P2), a abordagem principal mais adequada para responder a cada pergunta.",
+  "options": [
+   "Aplicar questionário para avaliar a satisfação dos usuários com o aplicativo; formulário aberto nas redes sociais do município.",
+   "Uso de diferenças-em-diferenças (DiD) entre unidades com e sem o aplicativo (verificando tendências prévias); grupos focais/entrevistas para explorar barreiras de uso.",
+   "Pesquisa de satisfação online; regressão com efeitos fixos sem grupo de comparação.",
+   "Comparar, no mesmo período, o tempo médio de espera em unidades com aplicativo e unidades sem aplicativo; auditoria de prontuários.",
+   "Avaliação comparando o antes e o depois nas unidades com o aplicativo; entrevistas semiestruturadas com usuários e profissionais."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-58",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere os critérios a seguir. • Eficiência = relação recursos/entregas (ex.: custo por unidade abaixo do benchmark esperado). • Eficácia = cumprimento de metas/objetivos do programa (ex.: meta de cobertura atingida/superada). • Efetividade = mudança observada no problema/público (ex.: estimativa de efeito causal estatisticamente significativa). Assinale a opção que descreve um programa eficiente e eficaz, mas sem evidência de efetividade.",
+  "options": [
+   "Meta de cobertura atingida; custo por unidade abaixo do benchmark; estimativa estatisticamente não significativa do efeito causal do programa.",
+   "Meta de cobertura atingida; custo por unidade acima do benchmark; estimativa estatisticamente significativa do efeito causal do programa.",
+   "Meta de cobertura não atingida; custo por unidade abaixo do benchmark; estimativa estatisticamente significativa do efeito causal do programa.",
+   "Meta de cobertura atingida; custo por unidade acima do benchmark; estimativa estatisticamente não significativa do efeito causal do programa.",
+   "Meta de cobertura não atingida; custo por unidade abaixo do benchmark; estimativa estatisticamente não significativa do efeito causal do programa."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-59",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Dados da Companhia de Engenharia de Tráfego (CET) revelam uma redução de 47,2% no número de mortes de motociclistas, caindo de 36, em 2023, para 19, em 2024. Disponível em: https://prefeitura.sp.gov.br/web/pinheiros/w/faixa-azul-em-s%C3%A3o-paulo-redu%C3%A7%C3%A3o-de-47-nas-mortes-de-motociclistas. A análise (…) aplica modelos de Diferença-em-Diferenças específicos de adoção escalonada para estimar os efeitos da intervenção. Em todas as especificações, os impactos estimados foram pequenos e estatisticamente indistintos de zero. LOUREIRO, Michele. Estudo não encontra relação direta entre Faixa Azul e redução de sinistros em São Paulo. Centro de Estudos das Cidades – Insper. São Paulo. Sobre a natureza da evidência e a conclusão cabível, à luz do enunciado, assinale a afirmativa correta.",
+  "options": [
+   "PMSP: evidência causal; Insper: o estudo é apenas descritivo por causa da metodologia empregada.",
+   "PMSP: comparação antes–depois é correlacional, sem contrafactual; Insper: avaliação causal com contrafactual (DiD de adoção escalonada) que não detectou efeito significativo, portanto não se pode afirmar causalidade.",
+   "Ambos apresentam evidências causais.",
+   "As estimativas “indistintas de zero” significam que o efeito da Faixa Azul é negativo; logo a Faixa Azul piora os sinistros.",
+   "A divergência se explica porque a PMSP mediu eficácia e o Insper mediu eficiência; portanto, não há conflito metodológico."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ },
+ {
+  "id": "cgespcontabilidade-2025-60",
+  "exam": "cgespcontabilidade",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor (Contabilidade)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Leia o trecho a seguir. Declarar que um programa foi efetivo exige evidência de que mudanças no problema/público-alvo ocorreram em condições reais e são atribuíveis à intervenção; cumprir metas operacionais (eficácia) não é suficiente. PORQUE Eficácia refere-se ao grau de alcance das metas/objetivos pactuados no desenho (outputs/resultados intermediários), enquanto efetividade diz respeito às mudanças finais no problema/público em contexto real; por isso, julgar efetividade requer vincular a mudança observada à intervenção, e não apenas registrar metas cumpridas. Sobre o trecho, assinale a afirmativa correta.",
+  "options": [
+   "A assertiva e a razão são verdadeiras, e a razão é uma justificativa correta da assertiva.",
+   "A assertiva e a razão são verdadeiras, mas a razão não justifica a assertiva.",
+   "A assertiva é verdadeira, e a razão é falsa.",
+   "A assertiva é falsa, e a razão é verdadeira.",
+   "A assertiva e a razão são falsas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns2a05-auditor-estadual-de-controle-cge-contabilidade-publica-e-financas-cns2a05-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-estadual-de-controle-cge-definitivo.pdf"
+ }
+]

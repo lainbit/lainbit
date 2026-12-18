@@ -1,0 +1,639 @@
+[
+ {
+  "id": "canaatecnico-2025-1",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a opção que apresenta a frase que se encontra na voz passiva.",
+  "options": [
+   "A nossa civilização é marcada pela linguagem gráfica.",
+   "A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado.",
+   "Nossa cultura é basicamente uma cultura de livros.",
+   "Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura.",
+   "Nossas religiões derivam de livros."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-2",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto I."
+   },
+   {
+    "text": "A Escrita"
+   },
+   {
+    "text": "A nossa civilização é marcada pela linguagem gráfica. A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado. Nossa cultura é basicamente uma cultura de livros. Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura."
+   },
+   {
+    "text": "Nossas religiões derivam de livros: o islamismo vem do Corão, escrito por Maomé; os Dez Mandamentos de Moisés foi um livro escrito em pedra. Nosso cristianismo está contido em um livro, a Bíblia. É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal. Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação."
+   },
+   {
+    "text": "Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono. São as certidões, os atestados, os relatórios, são os diplomas. O documento é basicamente um documento gráfico, e a simples expressão gráfica vale mais do que todas as evidências. Numa quase caricatura podemos dizer que o atestado de óbito é mais importante que o cadáver, o diploma mais do que a habilitação. Sem a linguagem escrita é praticamente impossível a existência no seio da civilização. O analfabeto é um pária que não se comunica com o mundo, não influi e pouco é influenciado. AMARAL VIEIRA, R. A. O futuro da comunicação. Ed. Achiame. 1981."
+   }
+  ],
+  "statement": "O segundo parágrafo do texto funciona como",
+  "options": [
+   "explicação de como a escrita funciona na engrenagem da sociedade moderna.",
+   "comprovação da importância da escrita, ao citar as grandes religiões monoteístas.",
+   "demonstração de como a escrita é fonte de verdade, destacando os livros fundadores das religiões.",
+   "exemplo das funções da língua escrita citadas no primeiro parágrafo.",
+   "dado comprovador de que a escrita facilita a comunicação humana."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-4",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“São as certidões, os atestados, os relatórios, são os diplomas.” O segmento textual citado mostra",
+  "options": [
+   "situações em que a língua escrita é importante.",
+   "exemplos de documentos na sociedade moderna.",
+   "casos de escrita em situações de menor relevância.",
+   "dados que facilitam a comunicação social.",
+   "momentos em que a escrita valoriza documentos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-5",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto I."
+   },
+   {
+    "text": "A Escrita"
+   },
+   {
+    "text": "A nossa civilização é marcada pela linguagem gráfica. A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado. Nossa cultura é basicamente uma cultura de livros. Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura."
+   },
+   {
+    "text": "Nossas religiões derivam de livros: o islamismo vem do Corão, escrito por Maomé; os Dez Mandamentos de Moisés foi um livro escrito em pedra. Nosso cristianismo está contido em um livro, a Bíblia. É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal. Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação."
+   },
+   {
+    "text": "Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono. São as certidões, os atestados, os relatórios, são os diplomas. O documento é basicamente um documento gráfico, e a simples expressão gráfica vale mais do que todas as evidências. Numa quase caricatura podemos dizer que o atestado de óbito é mais importante que o cadáver, o diploma mais do que a habilitação. Sem a linguagem escrita é praticamente impossível a existência no seio da civilização. O analfabeto é um pária que não se comunica com o mundo, não influi e pouco é influenciado. AMARAL VIEIRA, R. A. O futuro da comunicação. Ed. Achiame. 1981."
+   }
+  ],
+  "statement": "Leia o trecho a seguir. “Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação.” A palavra entre parênteses significa",
+  "options": [
+   "a tradução de falas importantes dos filmes.",
+   "a informação sobre dados técnicos do filme.",
+   "a explicação sobre cenas confusas do filme.",
+   "a referência às verdades históricas dos filmes.",
+   "a fala dos personagens grafada ao pé da cena."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-6",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto I."
+   },
+   {
+    "text": "A Escrita"
+   },
+   {
+    "text": "A nossa civilização é marcada pela linguagem gráfica. A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado. Nossa cultura é basicamente uma cultura de livros. Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura."
+   },
+   {
+    "text": "Nossas religiões derivam de livros: o islamismo vem do Corão, escrito por Maomé; os Dez Mandamentos de Moisés foi um livro escrito em pedra. Nosso cristianismo está contido em um livro, a Bíblia. É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal. Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação."
+   },
+   {
+    "text": "Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono. São as certidões, os atestados, os relatórios, são os diplomas. O documento é basicamente um documento gráfico, e a simples expressão gráfica vale mais do que todas as evidências. Numa quase caricatura podemos dizer que o atestado de óbito é mais importante que o cadáver, o diploma mais do que a habilitação. Sem a linguagem escrita é praticamente impossível a existência no seio da civilização. O analfabeto é um pária que não se comunica com o mundo, não influi e pouco é influenciado. AMARAL VIEIRA, R. A. O futuro da comunicação. Ed. Achiame. 1981."
+   }
+  ],
+  "statement": "Leia o trecho a seguir. “Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação.” As orações subordinadas do período acima devem ser classificadas corretamente como",
+  "options": [
+   "concessiva e comparativa.",
+   "comparativa e consecutiva.",
+   "consecutiva e conformativa.",
+   "concessiva e final.",
+   "final e temporal."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-8",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto I."
+   },
+   {
+    "text": "A Escrita"
+   },
+   {
+    "text": "A nossa civilização é marcada pela linguagem gráfica. A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado. Nossa cultura é basicamente uma cultura de livros. Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura."
+   },
+   {
+    "text": "Nossas religiões derivam de livros: o islamismo vem do Corão, escrito por Maomé; os Dez Mandamentos de Moisés foi um livro escrito em pedra. Nosso cristianismo está contido em um livro, a Bíblia. É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal. Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação."
+   },
+   {
+    "text": "Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono. São as certidões, os atestados, os relatórios, são os diplomas. O documento é basicamente um documento gráfico, e a simples expressão gráfica vale mais do que todas as evidências. Numa quase caricatura podemos dizer que o atestado de óbito é mais importante que o cadáver, o diploma mais do que a habilitação. Sem a linguagem escrita é praticamente impossível a existência no seio da civilização. O analfabeto é um pária que não se comunica com o mundo, não influi e pouco é influenciado. AMARAL VIEIRA, R. A. O futuro da comunicação. Ed. Achiame. 1981."
+   }
+  ],
+  "statement": "O Texto I deve estar inserido entre textos",
+  "options": [
+   "narrativos e descritivos.",
+   "dissertativos informativos.",
+   "dissertativos argumentativos.",
+   "injuntivos.",
+   "descritivos e injuntivos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-9",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Leia a frase a seguir. “Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono.” Assinale a opção que mostra a forma de reescrever essa frase que modifica o seu sentido original.",
+  "options": [
+   "A comunicação escrita, na engrenagem da sociedade moderna, senta-se em trono.",
+   "A comunicação escrita senta-se em trono, na engrenagem da sociedade moderna.",
+   "Na engrenagem da moderna sociedade, a comunicação escrita senta-se em trono.",
+   "Na engrenagem moderna da sociedade, a comunicação escrita senta-se em trono.",
+   "Senta-se em trono, na engrenagem da sociedade moderna, a comunicação escrita."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-10",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto I."
+   },
+   {
+    "text": "A Escrita"
+   },
+   {
+    "text": "A nossa civilização é marcada pela linguagem gráfica. A escrita domina a nossa vida; é uma instituição social tão forte quanto a nação e o Estado. Nossa cultura é basicamente uma cultura de livros. Pela escrita acumulamos conhecimentos, transmitimos ideias, fixamos nossa cultura."
+   },
+   {
+    "text": "Nossas religiões derivam de livros: o islamismo vem do Corão, escrito por Maomé; os Dez Mandamentos de Moisés foi um livro escrito em pedra. Nosso cristianismo está contido em um livro, a Bíblia. É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal. Mesmo a televisão – e mais do que ela o cinema – lança mão dos recursos da linguagem escrita (legenda) para facilitar a comunicação."
+   },
+   {
+    "text": "Na engrenagem da sociedade moderna, a comunicação escrita senta-se em trono. São as certidões, os atestados, os relatórios, são os diplomas. O documento é basicamente um documento gráfico, e a simples expressão gráfica vale mais do que todas as evidências. Numa quase caricatura podemos dizer que o atestado de óbito é mais importante que o cadáver, o diploma mais do que a habilitação. Sem a linguagem escrita é praticamente impossível a existência no seio da civilização. O analfabeto é um pária que não se comunica com o mundo, não influi e pouco é influenciado. AMARAL VIEIRA, R. A. O futuro da comunicação. Ed. Achiame. 1981."
+   }
+  ],
+  "statement": "O trecho “É a cartilha, é o livro escolar, é a literatura expressa graficamente, é o jornal.” mostra",
+  "options": [
+   "livros de onde derivaram nossas religiões.",
+   "exemplos de usos da língua escrita.",
+   "casos de obras que acompanham a vida humana.",
+   "obras de cultura que só usam língua escrita.",
+   "exemplos didáticos da comunicação escrita."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-11",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere dois conjuntos numéricos finitos A e B tais que: • A ∪ B = {2, 3, 4, 5} • A ∩ B = {2} Com base nessas informações, é correto afirmar que",
+  "options": [
+   "um dos conjuntos é necessariamente vazio.",
+   "um dos conjuntos é necessariamente unitário.",
+   "A e B têm a mesma quantidade de elementos.",
+   "A e B têm quantidades diferentes de elementos.",
+   "A e B podem ter a mesma quantidade de elementos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-13",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um grupo é formado por, exatamente, 9 crianças com idades no intervalo que vai de 10 anos a 13 anos (incluídos esses dois valores). É certo que, entre essas crianças,",
+  "options": [
+   "pelo menos três têm a mesma idade.",
+   "duas têm mais de 12 anos.",
+   "duas têm 12 anos.",
+   "apenas uma tem 11 anos.",
+   "apenas uma tem 10 anos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-14",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma planta baixa, a representação de uma casa corresponde a um retângulo de lados 6 cm e 9 cm. Uma parte dentro da casa, também retangular, foi destinada à cozinha. Sabendo-se que os retângulos ocupados pela cozinha e pela casa são semelhantes, conclui-se que, na planta baixa, o perímetro do retângulo que representa a cozinha tem",
+  "options": [
+   "17 cm.",
+   "18 cm.",
+   "19 cm.",
+   "20 cm.",
+   "22 cm."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-15",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Três objetos são capazes de manter as suas temperaturas inalteradas, a não ser que sejam colocados em contato entre si. Nesse caso, os objetos em contato transferem calor entre si até que todos fiquem com a mesma temperatura. Os corpos são: • A, inicialmente com temperatura de 70 °C; • B, inicialmente com temperatura de 66 °C; • C, inicialmente com temperatura de 56 °C. O corpo A é posto em contato com o corpo B e, depois de alcançado o equilíbrio entre esses dois corpos, o corpo B é posto em contato com o corpo C, até que se atinja o equilíbrio entre eles. Não há qualquer outro contato entre os corpos. Após o segundo equilíbrio, a temperatura do corpo A é",
+  "options": [
+   "igual à temperatura do corpo B.",
+   "6 °C menor do que a temperatura do corpo B.",
+   "6 °C maior do que a temperatura do corpo B.",
+   "4 °C menor do que a temperatura do corpo B.",
+   "4 °C maior do que a temperatura do corpo B."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-16",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sandro realiza um programa de redução de tabagismo. As quantidades de cigarros fumados diariamente por ele nos últimos 5 dias da semana estão indicadas a seguir. • terça-feira: 16 cigarros; • quarta-feira: 14 cigarros; • quinta-feira: 12 cigarros; • sexta-feira: 10 cigarros; • sábado: 13 cigarros. O seu consumo médio de cigarros nesse período foi",
+  "options": [
+   "maior do que a quantidade consumida na terça-feira.",
+   "maior do que a quantidade consumida na quarta-feira.",
+   "menor do que a quantidade consumida na quinta-feira.",
+   "menor do que a quantidade consumida na sexta-feira.",
+   "igual à quantidade consumida no sábado."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-17",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma certa quantidade de dinheiro foi dividida em duas partes diretamente proporcionais a 1 e 2 e submetidas a diferentes rentabilidades pelo mesmo intervalo de tempo, o que fez com que ambas aumentassem de valor. A parte menor teve rentabilidade de 50% enquanto a maior rendeu 20%. Com isso, o valor total resgatado foi de R$ 780,00. Se as duas partes iniciais tivessem exatamente os mesmos valores, mas as rentabilidades fossem trocadas, o valor total resgatado seria",
+  "options": [
+   "R$ 50,00 maior.",
+   "R$ 60,00 maior.",
+   "R$ 80,00 maior.",
+   "R$ 60,00 menor.",
+   "R$ 50,00 menor."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-18",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma sacola, há 12 mangas. Sabe-se que, infelizmente, 3 delas estão estragadas. Se duas mangas forem sorteadas ao acaso, a probabilidade de que uma delas esteja estragada e a outra não, é de",
+  "options": [
+   "9/22.",
+   "9/44.",
+   "7/22.",
+   "3/44.",
+   "3/22."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-19",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere, no plano cartesiano, os pontos A (1,2) e B (5,2). Assinale a opção que indica um ponto do plano cartesiano que equidista dos pontos A e B.",
+  "options": [
+   "(0,0).",
+   "(1,6).",
+   "(6,1).",
+   "(3,7).",
+   "(7,3)."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-20",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere um número inteiro par. Se o seu dobro for somado à sua metade, o resultado é, certamente, um múltiplo de",
+  "options": [
+   "3.",
+   "4.",
+   "5.",
+   "6.",
+   "7."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-21",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre servidores proxies, analise as afirmativas a seguir I. É um software que impede que os usuários conheçam detalhes do endereçamento dos recursos da rede acessada; ele interpreta uma solicitação e, caso possa ser atendida, a remete para um servidor interno cujo endereço é desconhecido para o remetente. II. É um elemento que se encontra com frequência em roteadores Wi-Fi de redes locais, mas também em servidores de correios eletrônico e de bancos de dados. III. Pode-se ter uma máquina na rede periférica tão somente com a função de proxy; neste caso, por extensão, a máquina é também denominada proxy (processador ou computador ou servidor proxy). Como normalmente a máquina proxy é um roteador, ela é, por si só, um firewall. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e II apenas.",
+   "II e III apenas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-22",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Leo usa o navegador Google Chrome e deseja atualizar a página atual e limpar o cache do navegador. Assinale a opção que indica a tecla de atalho de teclado a ser usada.",
+  "options": [
+   "Ctrl + Shift + Del",
+   "Ctrl + Shift + R",
+   "Ctrl + Shift + N",
+   "Ctrl + T",
+   "Ctrl + N"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-23",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Mauro necessita proteger sua conta no WhatsApp. Considerando como referencial a opção configurações avançadas do menu privacidade, disponível no menu configurações da ferramenta, analise as afirmativas a seguir. I. A opção bloquear mensagens de contas desconhecidas protege a conta e melhora o desempenho do seu dispositivo. II. A opção descobrir o endereço IP nas ligações facilita a descoberta da localização dos invasores, onde as ligações recebidas pelo dispositivo serão monitoradas usando diferentes servidores do WhatsApp. III. A opção ativar pré-visualização de links maliciosos evita que sites maliciosos descubram seu endereço IP e o WhatsApp não exibirá mensagem de alerta dos links compartilhados em uma conversa. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "II, apenas.",
+   "III, apenas.",
+   "I e II apenas.",
+   "II e III apenas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-25",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Existem diversos tipos de barramento de E/S em um computador. Um barramento é um conjunto de linhas de comunicação pelas quais se estabelecem as interligações entre dispositivos de computação e seu desempenho pode ser medido de diversas formas. Com relação ao desempenho dos barramentos, analise as afirmativas a seguir. I. É medido pela sua largura de banda (quantidade de bits que podem ser transmitidos simultaneamente), geralmente potências de 2: 8 bits, 16 bits, 32 bits, 64 bits. II. Pode ser expresso pela velocidade da transmissão que permite, medida em bps (bits por segundo) e seus múltiplos: 10 bps, 160 Kbps, 100 Mbps, 1 Gbps. III. Pode ser expresso pelo comprimento das linhas de comunicação (em quantidade de nanômetros), geralmente potências de 10: 100 nm, 1.000 nm, 10.000 nm. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-27",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Mariana está redigindo um contrato de locação de equipamentos e precisa usar as funcionalidades de revisão de texto oferecidas pelo MS Word. As opções disponíveis em botão marcação simples do menu revisão são",
+  "options": [
+   "marcação simples, marcações compostas, sem marcação.",
+   "marcação genuína, marcação simples, marcações por usuário.",
+   "marcação simples, todas as marcações, sem marcação, original.",
+   "marcação simples, marcação temporal, sem marcação, original.",
+   "marcação genuína, marcações compostas, sem marcação, marcações por usuário."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-28",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Elton é um técnico de informática recém-contratado pela Prefeitura, o qual precisa usar serviços de armazenamento e recuperação de qualquer quantidade de dados em nuvem. Assinale a opção que indica os serviços que podem ser usados a qualquer momento e de qualquer lugar na web.",
+  "options": [
+   "s3 e dropbox.",
+   "pass e icloud.",
+   "saas e github.",
+   "b64 e onedrive.",
+   "iass e google drive."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ },
+ {
+  "id": "canaatecnico-2025-29",
+  "exam": "canaatecnico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Agente de Serviços Técnicos",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Impress 7.0 do Pacote LibreOffice permite editar vários itens dos slides mestres. São edições válidas, exceto:",
+  "options": [
+   "plano de fundo.",
+   "objeto de fundo.",
+   "atributos de texto.",
+   "atributos de segurança.",
+   "tamanho e posicionamento dos quadros."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-de-servicos-tecnicos-em-enfermagemcnt104-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/canaa-dos-carajas-gabarito-definitivo-compilado-13.04_0.pdf"
+ }
+]

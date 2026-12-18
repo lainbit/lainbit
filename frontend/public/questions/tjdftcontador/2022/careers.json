@@ -1,0 +1,435 @@
+[
+ {
+  "id": "tjdftcontador-2022-21",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Diante de cenário de redução de receitas e aumento dos prazos de recebimento, uma entidade precisou recorrer a uma instituição financeira para poder honrar compromissos de curto prazo."
+   },
+   {
+    "text": "A entidade obteve um empréstimo no valor de R$ 50.000,00, com taxa de juros inferior à praticada no mercado, cujo pagamento se daria em duas parcelas, com vencimento em 12 e 24 meses da data da transação, ocorrida em 01/07/20x1."
+   }
+  ],
+  "statement": "Considerando as informações fornecidas, é correto afirmar que:",
+  "options": [
+   "ao final do exercício de 20x1, o montante do empréstimo contraído deve constar no Passivo Não Circulante;",
+   "não há impacto no montante do Ativo Circulante no exercício de 20x1;",
+   "o índice de liquidez seca da entidade apresentou redução no final do exercício de 20x1;",
+   "o patrimônio líquido tende a não ser impactado com a transação;",
+   "os juros envolvidos na operação devem ser reconhecidos por competência."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-22",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma determinada entidade opera em um mercado com significativa variação dos preços dos materiais adquiridos para estoque e posterior comercialização. No mercado em que a entidade opera, a tendência é de aumento frequente nos preços. Considerando esse cenário, ao ser consultado pelo diretor-presidente da entidade sobre os efeitos dos diferentes critérios de controle de estoques, o contador afirmou, corretamente, que:",
+  "options": [
+   "o método do custo médio ponderado tende a reduzir o custo das vendas;",
+   "o método PEPS tende a gerar menor custo das mercadorias vendidas;",
+   "o método PEPS tende a gerar menor saldo de estoques;",
+   "o método UEPS tende a gerar maior saldo de estoques;",
+   "os métodos de controle de estoque não influenciam no resultado das vendas."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-23",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "As características qualitativas da informação financeira útil identificam os tipos de informações que tendem a ser mais úteis a investidores e credores para que tomem decisões sobre a entidade."
+   }
+  ],
+  "statement": "A tratar de tais características, o texto da Estrutura Conceitual afirma que:",
+  "options": [
+   "a representação neutra da informação contábil reduz a capacidade de julgamento dos usuários;",
+   "a utilidade das informações financeiras é aumentada se elas forem materiais;",
+   "o custo é uma restrição generalizada sobre a capacidade da entidade de fornecer informações financeiras úteis;",
+   "o valor confirmatório é um atributo das informações financeiras quando elas são compreensíveis;",
+   "o valor preditivo é um atributo das informações financeiras quando elas são tempestivas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-24",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Na perspectiva da Demonstração dos Fluxos de Caixa, os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo."
+   }
+  ],
+  "statement": "Quanto a esse componente, o Pronunciamento CPC 03 dispõe que:",
+  "options": [
+   "a gestão de caixa desconsidera o investimento do excesso de caixa em equivalentes de caixa;",
+   "há circunstâncias em que saldos bancários a descoberto são incluídos como componente de caixa e equivalentes de caixa;",
+   "um investimento normalmente deve ser enquadrado como equivalente de caixa se for resgatável a partir de noventa dias;",
+   "o risco de mudança de valor é um fator secundário na qualificação de um investimento como equivalente de caixa;",
+   "investimentos em instrumentos patrimoniais são considerados como equivalentes de caixa se forem resgatáveis no curto prazo."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-25",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Caso I:"
+   },
+   {
+    "text": "No primeiro trimestre de um exercício financeiro, um ente público recebeu uma notificação de abertura de processo judicial, no qual foi requerida uma indenização por danos causados a um grupo empresarial em decorrência de erros no processamento de informações tributárias em exercícios anteriores. A indenização requerida foi de R$ 100.000,00. Após análise dos documentos processuais, a assessoria jurídica avaliou que é provável que o ente tenha que pagar a indenização, mas ainda não dispunha de elementos suficientes para uma mensuração confiável."
+   }
+  ],
+  "statement": "Considerando os elementos apresentados no Caso I e as disposições do Pronunciamento CPC 25, em suas demonstrações contábeis do período em referência, o ente público deve:",
+  "options": [
+   "aguardar o julgamento final da ação;",
+   "registrar uma reserva de contingência de R$ 100.000,00;",
+   "se eximir de divulgar o caso, por falta de materialidade;",
+   "tratar o caso como passivo contingente;",
+   "tratar o caso como uma provisão."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-26",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Caso I:"
+   },
+   {
+    "text": "No primeiro trimestre de um exercício financeiro, um ente público recebeu uma notificação de abertura de processo judicial, no qual foi requerida uma indenização por danos causados a um grupo empresarial em decorrência de erros no processamento de informações tributárias em exercícios anteriores. A indenização requerida foi de R$ 100.000,00. Após análise dos documentos processuais, a assessoria jurídica avaliou que é provável que o ente tenha que pagar a indenização, mas ainda não dispunha de elementos suficientes para uma mensuração confiável."
+   },
+   {
+    "text": "Considere que a notificação de abertura de processo judicial abordada no Caso I foi recebida em 31 de março de 20x1. As demonstrações contábeis de 20x0 do ente foram concluídas no dia 03 de março de 20x1. Após análise do gestor e sua equipe, foram autorizadas em 19 de março de 20x1 e enviadas ao respectivo órgão de controle em 02 de abril do mesmo exercício. Em 01 de maio de 20x1, o órgão de controle divulgou parecer sobre as demonstrações contábeis."
+   }
+  ],
+  "statement": "A partir dessas informações e das disposições do CPC 24 - Evento Subsequente, a notificação de abertura de processo judicial:",
+  "options": [
+   "deve ser objeto de apontamento no parecer do órgão de controle;",
+   "é um evento subsequente que gera ajustes nas demonstrações contábeis;",
+   "é um evento subsequente que não gera ajustes nas demonstrações contábeis;",
+   "implica a necessidade de retificação de erro de exercícios anteriores;",
+   "não atende ao conceito de evento subsequente."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-27",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. Alfa é detentora de 70% do capital da Cia. Beta. No último exercício financeiro, a Cia. Beta vendeu R$ 1.200,00 para a Cia. Alfa, a qual mantém 50% das compras feitas junto à"
+   },
+   {
+    "text": "Cia. Beta em seus estoques. As duas entidades acordaram que as vendas intercompanhias seriam realizadas com um lucro de"
+   },
+   {
+    "text": "30% sobre o valor das vendas."
+   },
+   {
+    "text": "Os saldos do Balanço Patrimonial de ambas estão apresentados a seguir."
+   },
+   {
+    "text": "Quadro I"
+   },
+   {
+    "text": "Balanço Patrimonial Cia. Alfa Cia. Beta"
+   },
+   {
+    "text": "ATIVO"
+   },
+   {
+    "text": "ATIVO CIRCULANTE R$ 4.310,00 R$ 2.280,00"
+   },
+   {
+    "text": "Caixa e equivalentes R$ 1.100,00 R$ 640,00"
+   },
+   {
+    "text": "Clientes R$ 1.960,00 R$ 1.120,00"
+   },
+   {
+    "text": "Estoques R$ 980,00 R$ 520,00"
+   },
+   {
+    "text": "Despesas antecipadas R$ 270,00 R$-"
+   },
+   {
+    "text": "ATIVO NÃO CIRCULANTE R$ 13.690,00 R$ 5.320,00"
+   },
+   {
+    "text": "Ativo Realizável a longo prazo R$ 1.850,00 R$ 790,00"
+   },
+   {
+    "text": "Investimentos R$ 3.640,00 R$ 1.000,00"
+   },
+   {
+    "text": "Imobilizado R$ 6.200,00 R$ 3.100,00"
+   },
+   {
+    "text": "Intangível R$ 2.000,00 R$ 430,00"
+   },
+   {
+    "text": "TOTAL DO ATIVO R$ 18.000,00 R$ 7.600,00"
+   },
+   {
+    "text": "PASSIVO + PATRIMÔNIO LÍQUIDO"
+   },
+   {
+    "text": "PASSIVO CIRCULANTE R$ 5.560,00 R$ 1.640,00"
+   },
+   {
+    "text": "Fornecedores R$ 2.160,00 R$ 720,00"
+   },
+   {
+    "text": "Obrigações tributárias R$ 1.650,00 R$ 490,00"
+   },
+   {
+    "text": "Empréstimos R$ 1.750,00 R$ 250,00"
+   },
+   {
+    "text": "Resultados a realizar R$ - R$ 180,00"
+   },
+   {
+    "text": "PASSIVO NÃO CIRCULANTE R$3.940,00 R$ 760,00"
+   },
+   {
+    "text": "Empréstimos R$ 1.940,00 R$ 760,00"
+   },
+   {
+    "text": "Financiamentos R$ 2.000,00 R$-"
+   },
+   {
+    "text": "PATRIMÔNIO LÍQUIDO R$ 8.500,00 R$ 5.200,00"
+   },
+   {
+    "text": "Capital social e Reservas R$ 8.500,00 R$ 5.200,00"
+   },
+   {
+    "text": "TOTAL DO PASSIVO + PL R$ 18.000,00 R$ 7.600,00"
+   }
+  ],
+  "statement": "Após os ajustes de consolidação (Quadro I), o saldo de estoque consolidado é de:",
+  "options": [
+   "R$ 720,00;",
+   "R$ 900,00;",
+   "R$ 1.320,00;",
+   "R$ 1.500,00;",
+   "R$ 1.680,00."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-28",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. Alfa é detentora de 70% do capital da Cia. Beta. No último exercício financeiro, a Cia. Beta vendeu R$ 1.200,00 para a Cia. Alfa, a qual mantém 50% das compras feitas junto à"
+   },
+   {
+    "text": "Cia. Beta em seus estoques. As duas entidades acordaram que as vendas intercompanhias seriam realizadas com um lucro de"
+   },
+   {
+    "text": "30% sobre o valor das vendas."
+   },
+   {
+    "text": "Os saldos do Balanço Patrimonial de ambas estão apresentados a seguir."
+   },
+   {
+    "text": "Quadro I"
+   },
+   {
+    "text": "Balanço Patrimonial Cia. Alfa Cia. Beta"
+   },
+   {
+    "text": "ATIVO"
+   },
+   {
+    "text": "ATIVO CIRCULANTE R$ 4.310,00 R$ 2.280,00"
+   },
+   {
+    "text": "Caixa e equivalentes R$ 1.100,00 R$ 640,00"
+   },
+   {
+    "text": "Clientes R$ 1.960,00 R$ 1.120,00"
+   },
+   {
+    "text": "Estoques R$ 980,00 R$ 520,00"
+   },
+   {
+    "text": "Despesas antecipadas R$ 270,00 R$-"
+   },
+   {
+    "text": "ATIVO NÃO CIRCULANTE R$ 13.690,00 R$ 5.320,00"
+   },
+   {
+    "text": "Ativo Realizável a longo prazo R$ 1.850,00 R$ 790,00"
+   },
+   {
+    "text": "Investimentos R$ 3.640,00 R$ 1.000,00"
+   },
+   {
+    "text": "Imobilizado R$ 6.200,00 R$ 3.100,00"
+   },
+   {
+    "text": "Intangível R$ 2.000,00 R$ 430,00"
+   },
+   {
+    "text": "TOTAL DO ATIVO R$ 18.000,00 R$ 7.600,00"
+   },
+   {
+    "text": "PASSIVO + PATRIMÔNIO LÍQUIDO"
+   },
+   {
+    "text": "PASSIVO CIRCULANTE R$ 5.560,00 R$ 1.640,00"
+   },
+   {
+    "text": "Fornecedores R$ 2.160,00 R$ 720,00"
+   },
+   {
+    "text": "Obrigações tributárias R$ 1.650,00 R$ 490,00"
+   },
+   {
+    "text": "Empréstimos R$ 1.750,00 R$ 250,00"
+   },
+   {
+    "text": "Resultados a realizar R$ - R$ 180,00"
+   },
+   {
+    "text": "PASSIVO NÃO CIRCULANTE R$3.940,00 R$ 760,00"
+   },
+   {
+    "text": "Empréstimos R$ 1.940,00 R$ 760,00"
+   },
+   {
+    "text": "Financiamentos R$ 2.000,00 R$-"
+   },
+   {
+    "text": "PATRIMÔNIO LÍQUIDO R$ 8.500,00 R$ 5.200,00"
+   },
+   {
+    "text": "Capital social e Reservas R$ 8.500,00 R$ 5.200,00"
+   },
+   {
+    "text": "TOTAL DO PASSIVO + PL R$ 18.000,00 R$ 7.600,00"
+   }
+  ],
+  "statement": "Após os procedimentos de consolidação dos balanços das companhias Alfa e Beta (Quadro I), foi apurado que o indicador de Imobilização dos Recursos Não Correntes alcançou o valor de:",
+  "options": [
+   "0,75;",
+   "0,86;",
+   "1,04;",
+   "1,11;",
+   "1,29."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftcontador-2022-42",
+  "exam": "tjdftcontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Contabilidade)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Após a implantação de um novo sistema de controle contábil, uma entidade pública registrou uma variação anormal no custo dos seus estoques. Após uma análise criteriosa nos parâmetros do sistema, foi detectado que um item estava sendo equivocadamente contabilizado no custo dos estoques."
+   }
+  ],
+  "statement": "Tal item se refere a gastos com:",
+  "options": [
+   "manuseio;",
+   "contratação de seguro;",
+   "impostos de importação;",
+   "tributos não recuperáveis;",
+   "armazenagem e comercialização."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_contabilidadens-cont_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "stnauditoreconomia-2024-41",
+  "exam": "stnauditoreconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor Federal (Econômico-Financeira)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Um investidor vende 1.000 opções de venda de um ativo-objeto que vale R$100 por R$1 cada. O preço de exercício das opções é R$98. Ele não desfaz a sua posição até o vencimento. Sabendo-se que o preço da ação no vencimento foi R$92, o resultado líquido para o investidor (despreze a taxa de juros) é",
+  "options": [
+   "lucro de R$1.000.",
+   "prejuízo de R$6.000.",
+   "lucro de R$6.000.",
+   "prejuízo de R$1.000.",
+   "prejuízo de R$5.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/area-economico-financeiracns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/stn2024_gabaritos_manha-e-tarde_sdjsldds.pdf"
+ },
+ {
+  "id": "stnauditoreconomia-2024-42",
+  "exam": "stnauditoreconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor Federal (Econômico-Financeira)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em sua carteira de renda fixa, uma sociedade empresária tem um recebimento de R$1.000.000 indexado ao CDI com vencimento daqui a 1 ano. Ela realiza um swap DI x PRE com um banco para trocar o fluxo de caixa para prefixado (o swap tem principal igual a R$1.000.000 e prazo de 1 ano). As taxas do banco para o swap são 15% ao ano (paga) e 16% ao ano (recebe). O fluxo de caixa líquido da sociedade empresária (considere a dívida e o swap) é de",
+  "options": [
+   "R$1.160.000.",
+   "-R$1.150.000.",
+   "R$1.000.000 reajustado pelo CDI do período (1 ano).",
+   "-R$1.160.000.",
+   "R$1.150.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/area-economico-financeiracns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/stn2024_gabaritos_manha-e-tarde_sdjsldds.pdf"
+ },
+ {
+  "id": "stnauditoreconomia-2024-43",
+  "exam": "stnauditoreconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor Federal (Econômico-Financeira)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em relação à regulamentação e à supervisão do sistema financeiro nacional brasileiro, assinale a afirmativa correta.",
+  "options": [
+   "A CVM (Comissão de Valores Mobiliários) é responsável por garantir a estabilidade financeira e o controle inflacionário.",
+   "O CMN (Conselho Monetário Nacional) é incumbido de executar a política cambial.",
+   "O COPOM (Comitê de Política Monetária) tem a responsabilidade de estabelecer a taxa básica de juros.",
+   "A SUSEP (Superintendência de Seguros Privados) é responsável pela emissão de moeda no Brasil.",
+   "O Banco Central é encarregado de definir as metas de inflação."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/area-economico-financeiracns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/stn2024_gabaritos_manha-e-tarde_sdjsldds.pdf"
+ },
+ {
+  "id": "stnauditoreconomia-2024-44",
+  "exam": "stnauditoreconomia",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor Federal (Econômico-Financeira)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em relação aos títulos do Tesouro Nacional, assinale a afirmativa correta.",
+  "options": [
+   "Um investimento em LTN protege o investidor contra a inflação porque é um título prefixado.",
+   "Um investimento em NTN-F protege o investidor contra a inflação porque é um título pós-fixado.",
+   "Ao se comprar uma LFT, o investidor tem certeza de que ganhará exatamente 100% da taxa SELIC efetiva.",
+   "A NTN-B é um título que protege contra a inflação, mas possui risco.",
+   "Ao comprar uma NTN-B, o investidor já sabe de antemão quanto irá receber no vencimento do título."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/area-economico-financeiracns101-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/stn2024_gabaritos_manha-e-tarde_sdjsldds.pdf"
+ }
+]

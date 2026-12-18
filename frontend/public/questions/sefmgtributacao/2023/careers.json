@@ -1,0 +1,291 @@
+[
+ {
+  "id": "sefmgtributacao-2023-31",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A autarquia estadual “Instituto de Previdência do Estado Alfa”, em sua lei de criação, ficou responsável pela fiscalização e cobrança da contribuição previdenciária tributária devida pelos servidores públicos estaduais. José, servidor do Estado Alfa, não concordando com a alíquota de tal contribuição previdenciária que lhe era aplicada, resolveu contestar tal cobrança perante a referida autarquia. Esgotadas as duas instâncias administrativas da autarquia previstas em lei para impugnação do lançamento de tal contribuição, José resolveu recorrer da decisão de segunda instância da autarquia ao Secretário Estadual da Fazenda (a cuja Secretaria a autarquia está vinculada), conforme também lhe era facultado por lei."
+   }
+  ],
+  "statement": "Diante desse cenário, o recurso de José ao Secretário Estadual da Fazenda pode ser classificado como:",
+  "options": [
+   "recurso de apelação.",
+   "recurso de agravo de instrumento.",
+   "recurso hierárquico impróprio.",
+   "recurso de embargos de divergência.",
+   "recurso de reconsideração."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-32",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Álvaro Nogueira fez sua declaração de Imposto sobre a Renda de Pessoa Física (IRPF) de 2019 e não declarou valores recebidos a título de pareceres contábeis por ele emitidos para algumas sociedades empresárias."
+   }
+  ],
+  "statement": "Assinale a opção que indica como deve ser feito o lançamento do tributo referente a tais valores.",
+  "options": [
+   "Por depender de informações do contribuinte, apenas por ele, por meio de Declaração Retificadora.",
+   "Por meio de declaração retificadora do contribuinte e revisão da Administração, quando provocada pelo interessado.",
+   "Por meio de revisão de ofício pela Administração, após o prazo de cinco anos da homologação.",
+   "Por meio de revisão de ofício pela Administração, se comprovada omissão em relação a tais valores, dentro do prazo de homologação.",
+   "O contribuinte deve ser intimado para que ele retifique sua declaração."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-33",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Júlio Peçanha teve, em uma execução fiscal proposta contra ele, a penhora de um automóvel. Os embargos por ele apresentados foram rejeitados. A Fazenda Nacional, dias antes do leilão, adjudicou o bem pelo valor da avaliação."
+   }
+  ],
+  "statement": "Sobre a conduta da Fazenda Nacional, Júlio",
+  "options": [
+   "pode se opor, afinal o valor alcançado no leilão pode ser maior.",
+   "pode se opor, pois a Fazenda Nacional só poderia adjudicar após o primeiro leilão sem interessados.",
+   "não pode se opor, pois a Fazenda Nacional pode adjudicar pelo valor da avaliação, antes do leilão.",
+   "pode se opor, pois a Fazenda Nacional só poderia adjudicar após o segundo leilão sem interessados.",
+   "não pode se opor, desde que a Fazenda Nacional prove que o valor é igual ao da melhor oferta."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-34",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A Certidão de Dívida Ativa (CDA) é um documento essencial para a propositura da ação de execução fiscal."
+   },
+   {
+    "text": "A respeito de tal certidão e de sua relação com a execução fiscal, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) O valor da causa na ação de execução fiscal será o da dívida constante da CDA, com os encargos legais."
+   },
+   {
+    "text": "( ) A ausência de CDA na petição inicial da ação de execução fiscal pode ser arguida por meio de exceção de pré-executividade."
+   },
+   {
+    "text": "( ) Até a decisão de primeira instância, a CDA poderá ser emendada ou substituída, assegurada ao executado a devolução do prazo para embargos."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e V.",
+   "V, V e F.",
+   "V, F e F.",
+   "F, F e V.",
+   "F, F e F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-35",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Acerca da medida cautelar fiscal prevista na Lei nº 8.397/1992, relevante instrumento de auxílio ao Fisco, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) A União, os Estados, o Distrito Federal e os Municípios são os únicos legitimados a instaurar o procedimento cautelar fiscal."
+   },
+   {
+    "text": "( ) Não é possível que o requerimento da medida cautelar fiscal preceda a constituição do crédito tributário."
+   },
+   {
+    "text": "( ) O procedimento cautelar fiscal poderá ser instaurado em relação tanto à Dívida Ativa Tributária como à Dívida Ativa Não-Tributária."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e V.",
+   "V, V e F.",
+   "V, F e F.",
+   "F, F e V.",
+   "F, F e F."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-36",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Uma Igreja aluga seu estacionamento para uma sociedade empresária administrá-lo, recebendo um valor fixo mensal que é usado para custear as despesas com pessoal, luz e água. A Igreja foi comunicada que, a partir de agosto de 2023, a Prefeitura da cidade irá cobrar IPTU desse estacionamento. Assinale a opção que indica a medida judicial que deve ser proposta pela Igreja, antes da vigência da lei.",
+  "options": [
+   "Ação Declaratória de Inexigibilidade de Tributo.",
+   "Ação de Representação de Inconstitucionalidade.",
+   "Ação Declaratória de Inconstitucionalidade.",
+   "Exceção de pré-executividade.",
+   "Ação Anulatória."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-37",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A Procuradoria da Fazenda de Minas Gerais teve acesso às provas de que João Felisberto, notificado para pagamento de uma multa tributária de ITCD, passou a colocar seus bens em nome de terceiros, ainda dentro do prazo para pagamento da multa. Assinale a opção que indica a medida judicial tributária que deve ser proposta.",
+  "options": [
+   "Execução Fiscal com Pedido de Liminar.",
+   "Ação Anulatória dos negócios jurídicos realizados.",
+   "Mandado de Segurança.",
+   "Medida Cautelar Fiscal.",
+   "Ação de Cancelamento no Registro de Imóveis."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-38",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A sociedade empresária Somente Imóveis, administradora de imóveis de terceiros, foi intimada de forma escrita pela Receita Federal a prestar informações referentes aos aluguéis pagos a um dos seus clientes, que possui 6 (seis) apartamentos por ela administrados."
+   },
+   {
+    "text": "A sociedade empresária procurou um advogado que a aconselhou a não responder e assim ela agiu."
+   }
+  ],
+  "statement": "Sobre a hipótese narrada, à luz do CTN, assinale a afirmativa correta.",
+  "options": [
+   "A sociedade empresária está correta, porque envolve sigilo bancário e só o BACEN ou ordem judicial podem obrigá-la a prestar tais informações.",
+   "A sociedade empresária não está correta, desde que no contrato com o cliente não exista cláusula vedando o fornecimento dessas informações.",
+   "A sociedade empresária está correta, porque o pedido da Receita Federal é ilegal.",
+   "A sociedade empresária não está correta, porque ela está obrigada a prestar todas as informações de que disponha com relação aos bens, negócios ou atividades de terceiros.",
+   "A sociedade empresária está correta, porque envolve sigilo bancário e só o Judiciário pode obrigá-la a prestar tais informações."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-39",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A legislação tributária brasileira prevê o depósito do montante integral do tributo e sua consignação em pagamento."
+   }
+  ],
+  "statement": "Assinale a opção que indica as diferenças entre essas modalidades.",
+  "options": [
+   "O depósito do montante integral suspende o crédito tributário e a consignação o extingue; este exige outros fundamentos, tais como a subordinação do pagamento do tributo ao pagamento de outro ou ao cumprimento de obrigação acessória.",
+   "A consignação pode versar sobre créditos que o consignante não se propõe a pagar, porque ainda pretende impugnar a validade desses créditos.",
+   "O depósito integral e a consignação em pagamento extinguem o crédito tributário; este exige outros fundamentos, tais como a subordinação do pagamento do tributo ao pagamento de outro ou ao cumprimento de obrigação acessória.",
+   "O depósito integral extingue o crédito tributário e a consignação só o suspende.",
+   "O depósito integral e a consignação em pagamento suspendem o crédito tributário; este exige outros fundamentos, tais como a subordinação do pagamento do tributo ao pagamento de outro ou de penalidade."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ },
+ {
+  "id": "sefmgtributacao-2023-40",
+  "exam": "sefmgtributacao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auditor Fiscal (Tributação)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Nas Execuções Fiscais, à luz da Lei nº 6.830/1980, o despacho inicial do juiz não importa em ordem para",
+  "options": [
+   "citação.",
+   "interrupção da prescrição quando ordenada a citação.",
+   "arresto, se o executado não tiver domicílio ou dele se oculta.",
+   "penhora, se não for paga a dívida, nem garantida a execução, por meio de depósito, fiança ou seguro garantia.",
+   "registro da penhora ou do arresto, com obrigação de pagamento de custas ou outras despesas."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_fiscal_da_receita_estadual_tributacaocns003_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazmg2022_gabarito_definitivo_atualizado_28.02.2023.pdf"
+ }
+]

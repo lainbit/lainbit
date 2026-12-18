@@ -1,0 +1,485 @@
+[
+ {
+  "id": "tjseestatistico-2023-41",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Joaquim jogou um dado de seis faces, não viciado, por duas vezes, uma após a outra. A probabilidade de o resultado do segundo lançamento ser maior que o do primeiro lançamento é de:",
+  "options": [
+   "1/12;",
+   "1/6;",
+   "1/3;",
+   "5/12;",
+   "1/2."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-42",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quanto aos lançamentos de um dado de seis faces, não viciado, conclui-se que:",
+  "options": [
+   "o valor esperado do resultado é três;",
+   "a distribuição dos resultados é unimodal;",
+   "a probabilidade de o resultado ser igual a seis é menor que 0,16;",
+   "o jogo tem distribuição multinomial;",
+   "a média, a mediana e a moda coincidem."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-43",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que um setor de criação de senhas pessoais para acesso a processos sigilosos tenha apenas um funcionário responsável para atendimento ao público. Sabe-se que nesse local chegam em média 12 pessoas para atendimento, por hora. Sabe-se também que o funcionário consegue atender em média 15 pessoas por hora, ou seja, um cidadão a cada 4 minutos. O tempo médio de espera de um cidadão para ser atendido é de:",
+  "options": [
+   "4 minutos;",
+   "5 minutos;",
+   "6 minutos;",
+   "9 minutos;",
+   "16 minutos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-44",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um período histórico, verificou-se que dos 10 mil processos semelhantes julgados por diversos julgadores, 8 mil tiveram a liminar concedida a favor. Considerando a normalidade dentro de um intervalo de 3 desvios padrões, se um determinado julgador concedeu 780 liminares a favor entre os 900 processos julgados por ele, pode-se inferir, estatisticamente, que o julgador:",
+  "options": [
+   "está sobrecarregado;",
+   "concede liminares abaixo da média;",
+   "concede mais liminares que qualquer outro julgador;",
+   "concede liminares aleatoriamente com probabilidade de 50%;",
+   "concede liminares acima do normal."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-45",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que uma pessoa está sendo julgada em 1ª instância sobre o cometimento de um crime. A probabilidade, a priori, de a pessoa ser condenada é de 20%. Para esses casos, há dois tipos de evidências (A e B). Se a pessoa é culpada, a evidência A aparece em 70% dos casos, e a evidência B, em 90% dos casos. Já se a pessoa é inocente, a evidência A aparece em 10% dos casos, e a evidência B, em 5% dos casos. Considerando esses dados, indique aproximadamente a cada quantos julgamentos uma pessoa inocente será condenada, mesmo na ausência de qualquer uma das duas evidências:",
+  "options": [
+   "20;",
+   "143;",
+   "200;",
+   "317;",
+   "2.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-46",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A função poder de um teste de hipóteses é uma medida importante para avaliar a capacidade de o teste detectar uma diferença ou efeito verdadeiro, caso ele exista. A função poder é definida como a probabilidade de:",
+  "options": [
+   "rejeitar a hipótese nula falsa;",
+   "rejeitar a hipótese nula verdadeira;",
+   "aceitar a hipótese nula verdadeira;",
+   "aceitar a hipótese nula, dada a hipótese alternativa verdadeira;",
+   "rejeitar a hipótese alternativa, dada a hipótese nula verdadeira."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-48",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A medida utilizada para comparar a variabilidade de variáveis com diferentes desvios padrões e diferentes médias é:",
+  "options": [
+   "coeficiente de correlação de Pearson;",
+   "coeficiente de correlação de Spearman;",
+   "coeficiente de variação;",
+   "covariância;",
+   "quantil."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-49",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa tentativa de melhorar o esquema de atendimento, um médico procurou estimar o tempo médio que gasta com cada paciente. Uma amostra de 30 pacientes acusou uma média de 40 minutos, com desvio padrão de 4 minutos. Se, em vez da amostra de 30 pacientes, tivesse sido adotada uma amostra de 60 pacientes:",
+  "options": [
+   "a estimativa do tempo médio de atendimento seria menor;",
+   "a estimativa do tempo médio de atendimento seria maior;",
+   "o erro da estimativa do tempo médio de atendimento dos pacientes seria maior;",
+   "o erro da estimativa do tempo médio de atendimento dos pacientes seria menor;",
+   "nada poderia ser afirmado sobre o erro da estimativa do tempo médio de atendimento."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-50",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um fabricante garante que, no mínimo, 95% de seus produtos estão dentro das especificações. Na dúvida, um auditor testa 200 peças e detecta 17 defeituosas. A 5% de significância, ele conclui que a alegação do fabricante é: Obs: Por aproximação e simplificação rejeita-se a hipótese nula para estatísticas maiores que 2, em módulo.",
+  "options": [
+   "provavelmente falsa;",
+   "certamente falsa;",
+   "provavelmente verdadeira;",
+   "certamente verdadeira;",
+   "impossível de ser verificada."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-51",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os assuntos referentes à modelagem estatística, é correto afirmar que:",
+  "options": [
+   "em um modelo de regressão simples, os resíduos padronizados são correlacionados;",
+   "a multicolinearidade ocorre quando os regressores são ortogonais;",
+   "as medidas de influência são importantes principalmente para detectar valores discrepantes de dados;",
+   "os estimadores de máxima verossimilhança dos parâmetros do modelo de regressão logística são não viciados e de variância mínima;",
+   "quando se rejeita a hipótese nula de significância utilizando-se o teste t para um regressor, isso significa que, ao nível de significância fixado, todos os coeficientes dos regressores considerados são diferentes de zero."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-52",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um modelo de regressão linear simples, se o coeficiente angular é zero, conclui-se que:",
+  "options": [
+   "o intercepto é nulo;",
+   "o tamanho da amostra é insuficiente;",
+   "a covariância entre as variáveis é nula;",
+   "as observações são excessivamente dispersas;",
+   "não existe nenhuma relação entre as variáveis."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-53",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se P(B) = P(A | B) = P(C | A ∩ B) = 1/2 , então P(A ∩ B ∩ C) é igual a:",
+  "options": [
+   "1/2;",
+   "1/4;",
+   "1/8;",
+   "1/16;",
+   "1/32."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-55",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha uma população composta de N unidades populacionais. Deseja-se realizar um planejamento amostral dividindo-se a população em grupos segundo algumas características conhecidas na população sob estudo, e de cada um desses grupos são selecionadas amostras em proporções convenientes. A técnica de amostragem indicada nesse caso é:",
+  "options": [
+   "aleatória simples;",
+   "estratificada;",
+   "sistemática;",
+   "por conveniência;",
+   "por conglomerados."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-56",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre teste de hipóteses, é correto afirmar que:",
+  "options": [
+   "ocorre erro do tipo II quando a hipótese nula é verdadeira e rejeitada;",
+   "ocorre erro do tipo II quando a hipótese nula é falsa e não é rejeitada;",
+   "o p-valor representa a probabilidade de que a hipótese nula seja verdadeira;",
+   "o poder de um teste aumenta quando a probabilidade do erro do tipo I diminui;",
+   "os erros do tipo I e do tipo II não são relacionados."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-57",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sabe-se que a variância da variável aleatória X é igual a 8, enquanto a da variável aleatória Y é 2. Além disso, a variância de X-Y é nula. Então, a covariância entre X e Y vale:",
+  "options": [
+   "0;",
+   "1;",
+   "3;",
+   "5;",
+   "7."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-58",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Amostra: {1,2,3,4,5,6,7,8,9,10} Considerando a amostra de dados acima, é correto afirmar que: Obs: Considere arredondamento para uma casa decimal.",
+  "options": [
+   "a média é igual a 5,0;",
+   "a mediana é igual a 5,5;",
+   "a moda é igual a 5,5;",
+   "o desvio padrão é igual a 3,0;",
+   "a assimetria é positiva."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-59",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X é uma variável aleatória com média 20 e variância 4, então a variável Y = 5X – 100 tem média e variância iguais, respectivamente, a:",
+  "options": [
+   "0 e 4;",
+   "0 e 20;",
+   "0 e 100;",
+   "100 e 4;",
+   "100 e 20."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-60",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quanto à transformação de variáveis aleatórias que seguem uma distribuição de probabilidade determinada, NÃO se pode garantir que:",
+  "options": [
+   "a soma de n variáveis aleatórias independentes e identicamente distribuídas Bernoulli com parâmetro p tem distribuição Binomial com parâmetros n e p;",
+   "a soma de n variáveis aleatórias independentes e identicamente distribuídas Exponencial com parâmetro λ tem distribuição Exponencial com parâmetro n*λ;",
+   "a soma de n variáveis aleatórias independentes e identicamente distribuídas Poisson com parâmetro λ tem distribuição Poisson com parâmetro n*λ;",
+   "a soma dos quadrados de n variáveis aleatórias independentes e identicamente distribuídas Normal Padrão tem distribuição Qui-quadrado com n graus de liberdade;",
+   "a distribuição t de Student com n graus de liberdade tem distribuição Normal Padrão quando n tende a infinito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-61",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O atributo A tem seis classes e o atributo B tem cinco. Se a amostra é suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência, distribuição:",
+  "options": [
+   "qui-quadrado com 20 graus de liberdade;",
+   "qui-quadrado com 30 graus de liberdade;",
+   "t de student com 20 graus de liberdade;",
+   "t de student com 30 graus de liberdade;",
+   "normal."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-62",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um analista gostaria de estimar a quantidade média de processos administrativos com 95% de confiança. Assuma que o desvio padrão é conhecido e igual a 5 processos. A margem de erro aceita é 0,25. O menor tamanho amostral que o analista deve usar é, aproximadamente: Obs: assuma que a estatística teste utilizada é 1,96.",
+  "options": [
+   "6;",
+   "39;",
+   "307;",
+   "384;",
+   "1.537."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ },
+ {
+  "id": "tjseestatistico-2023-63",
+  "exam": "tjseestatistico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A média e o desvio padrão de uma distribuição binomial são, respectivamente, 20 e 2. O número de ensaios (n) dessa distribuição é:",
+  "options": [
+   "1;",
+   "25;",
+   "40;",
+   "80;",
+   "400."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-estatisticaaj-est-tipo-1.docx.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf"
+ }
+]

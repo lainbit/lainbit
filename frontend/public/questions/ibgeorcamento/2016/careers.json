@@ -1,0 +1,48 @@
+[
+ {
+  "id": "ibgeorcamento-2016-41",
+  "exam": "ibgeorcamento",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista (Orçamento e Finanças)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com o Decreto-Lei nº 200/1967, a Administração Direta se constitui dos serviços integrados na estrutura administrativa dos poderes que compõem o ente. Considerando a estrutura da Administração Pública Federal, o único órgão que NÃO integra essa estrutura é:",
+  "options": [
+   "Banco Central do Brasil;",
+   "Controladoria Geral da União;",
+   "Ministério da Defesa;",
+   "Ministério Público Federal;",
+   "Tribunal de Contas da União."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Analista_-_Orcamento_e_Financas_(AN-ORF)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ },
+ {
+  "id": "ibgeorcamento-2016-67",
+  "exam": "ibgeorcamento",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Analista (Orçamento e Finanças)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "João recebeu a fatura de R$ 2.600,00 do cartão de crédito que cobra 10% de juros ao mês. No dia do vencimento, pagou R$ 1.000,00, um mês depois pagou mais R$ 1.000,00 e, um mês depois desse pagamento, liquidou a dívida. Sabendo-se que João não utilizou o cartão nesse período, o valor do último pagamento de João foi de:",
+  "options": [
+   "R$ 720,00;",
+   "R$ 786,00;",
+   "R$ 836,00;",
+   "R$ 860,00;",
+   "R$ 1.046,00."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/Prova120416ibge_-___IBGE_Analista_-_Orcamento_e_Financas_(AN-ORF)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ibge/ibge_analista_gabarito_definitivo_retificado16.05.pdf"
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "id": "codemigestrategicoprojetos-2015-43",
+  "exam": "codemigestrategicoprojetos",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Projetos de Investimentos",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "No passado, gestores empresariais apresentavam certa predileção pelo uso da técnica de avaliação econômico-financeira de projetos de investimento conhecida como Taxa Interna de Retorno – TIR. Atualmente, a técnica conhecida como Valor Presente Líquido – VPL passou a receber mais atenção dos gestores nesse tipo de análise. É correto afirmar que o método VPL é mais confiável que o da TIR, pois o(a):",
+  "options": [
+   "TIR apresentará uma ou duas respostas;",
+   "TIR poderá sugerir uma má decisão;",
+   "TIR calculará a taxa de desconto que torna o VPL negativo;",
+   "VPL é confiável na análise de projetos com prazos diferentes;",
+   "VPL considera a depreciação lançada contabilmente."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Projetos_de_Investimentos_(ANESTPROIN)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategicoprojetos-2015-44",
+  "exam": "codemigestrategicoprojetos",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Projetos de Investimentos",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "O ativo “Caixa” é um dos ativos menos rentáveis em uma empresa. Portanto, os fluxos de caixa gerados por seus projetos devem ser direcionados também para a aquisição de ativos que apresentem maior rentabilidade, caso contrário, os financiadores da empresa prefeririam receber de volta seus recursos aportados. Nesse sentido, ao realizar a avaliação econômico-financeira de projetos de investimento conhecida como Valor Presente Líquido – VPL em uma empresa de capital acionário, um analista que preze pela riqueza dos acionistas considerará que os fluxos de caixa gerados pelo projeto serão reinvestidos a uma taxa igual à taxa:",
+  "options": [
+   "de fundos de renda fixa;",
+   "de fundos de renda variável;",
+   "mínima de atratividade;",
+   "interna de retorno calculada;",
+   "livre de risco europeia."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Projetos_de_Investimentos_(ANESTPROIN)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategicoprojetos-2015-45",
+  "exam": "codemigestrategicoprojetos",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Projetos de Investimentos",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um analista estratégico de projetos de investimento estimou o tempo de geração de benefícios futuros de um projeto em 13 (treze) anos. O único fluxo de caixa negativo do projeto é o investimento inicial, sendo os demais todos maiores que zero. Ao calcular o payback descontado do projeto, o analista utilizou o custo médio ponderado de capital da empresa calculado em 25% a.a., encontrando 6 (seis) anos como resultado. Dessa maneira, caso o analista seja coerente e proceda corretamente em seus cálculos, ele encontrará para o mesmo projeto:",
+  "options": [
+   "payback simples ou nominal> 6 anos; VPL > 0; TIR > 25% a.a.;",
+   "payback simples ou nominal > 6 anos; VPL = 0; TIR = 25% a.a.;",
+   "payback simples ou nominal > 6 anos; VPL < 0; TIR < 25% a.a.;",
+   "payback simples ou nominal < 6 anos; VPL > 0; TIR > 25% a.a.;",
+   "payback simples ou nominal < 6 anos; VPL < 0; TIR < 25% a.a.."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Projetos_de_Investimentos_(ANESTPROIN)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategicoprojetos-2015-60",
+  "exam": "codemigestrategicoprojetos",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Projetos de Investimentos",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "A abertura do capital de uma empresa (IPO na sigla em inglês) pode ser uma maneira de o investidor que tenha patrocinado o projeto inicial obter o retorno esperado. Contudo, o momento do IPO depende basicamente do ciclo de vida do negócio e do chamado “apetite” do mercado para comprar ações de uma empresa. Entre as vantagens que a captação de recursos via IPO representa frente a outras modalidades de obtenção de recursos, é possível elencar:",
+  "options": [
+   "aumento das reservas líquidas da empresa com pagamento correspondente de juros; e necessidade de estabelecimento de uma estrutura de Relações com Investidores para lidar com os novos sócios;",
+   "aumento no caixa no caso de uma emissão primária sem a necessidade de pagamento de juros sobre este capital; e criação de uma moeda de troca na aquisição ou incorporação de outra empresa;",
+   "aumento da visibilidade, possibilitando eventuais fusões, aquisições ou incorporações; e necessidade de atendimento a normas específicas relacionadas à divulgação de informações ao mercado;",
+   "diversificação das fontes de financiamento, possibilitando efetuar estratégias de crescimento; e necessidade de estabelecimento de uma estrutura de Relações com Investidores para lidar com os novos sócios;",
+   "possibilidade de remuneração diferenciada da equipe através de opções de compra de ações da empresa; e necessidade de atendimento a normas específicas relacionadas à divulgação de informações ao mercado."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Projetos_de_Investimentos_(ANESTPROIN)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "codemigestrategicoprojetos-2015-65",
+  "exam": "codemigestrategicoprojetos",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Analista Estratégico de Projetos de Investimentos",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a Lei Federal nº 11.079, de 2004, as Parcerias Público-Privadas em seu sentido estrito podem ser consideradas concessões administrativas ou concessões patrocinadas. No caso da concessão administrativa:",
+  "options": [
+   "o parceiro público compromete-se a complementar a receita advinda das tarifas cobradas dos usuários, o que torna possível a exploração de atividades potencialmente deficitárias;",
+   "o parceiro público é beneficiário de parte do lucro auferido na exploração do serviço objeto da concessão, percentual esse que é determinado discricionariamente pelo concessionário;",
+   "a Administração Pública é usuária direta ou indireta do contrato de prestação de serviço, e é ela quem definirá unilateralmente o quanto deseja pagar ao concessionário;",
+   "o parceiro público é beneficiário de parte do lucro auferido na exploração do serviço objeto da concessão, percentual esse a ser negociado diretamente com o concessionário;",
+   "a Administração Pública é usuária direta ou indireta do contrato de prestação de serviço, ainda que envolva execução de obra ou fornecimento e instalação de bens."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/CODEMIG_Analista_de_Desenvolvimento_Economico_-_Analista_Estrategico_de_Projetos_de_Investimentos_(ANESTPROIN)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/codemig/codemig_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "sesmtestatistico-2024-48",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma urna contém 10 bolas idênticas numeradas de 1 a 10. Se duas bolas forem retiradas ao acaso, sem reposição, a probabilidade de que ambas sejam números pares é igual a",
+  "options": [
+   "2/9.",
+   "1/4.",
+   "1/5.",
+   "2/7."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-49",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "10 pessoas estão reunidas numa sala; 6 são homens e 4 são mulheres. Se 4 pessoas diferentes forem sorteadas para compor um grupo de trabalho, a probabilidade de que duas sejam homens e duas sejam mulheres é igual a",
+  "options": [
+   "1/3",
+   "1/2",
+   "3/7",
+   "2/3"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-50",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "S é um conjunto que contém 6 elementos. Um de seus subconjuntos será aleatoriamente sorteado. A probabilidade de que esse subconjunto tenha apenas 1 elemento é igual a",
+  "options": [
+   "3/32",
+   "1/64",
+   "5/32",
+   "7/64"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-51",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Estima-se que, numa população, 10% das pessoas adultas sofram de algum problema associado ao estresse. Se cinco pessoas dessa população forem sorteadas (com reposição), a probabilidade de que mais de uma apresente algum problema associado ao estresse é estimada em, aproximadamente,",
+  "options": [
+   "0,08",
+   "0,26",
+   "0,70",
+   "0,74"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-63",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se as seguintes famílias de densidades pertencem à família exponencial: I. Distribuição Normal II. Distribuição Poisson III. Distribuição Bernoulli IV. Distribuição Geométrica Pertencem de fato à família exponencial",
+  "options": [
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-67",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para estimar um parâmetro p (uma proporção de “sucessos”) de uma distribuição Bernoulli, uma amostra aleatória simples de tamanho 625 foi obtida e mostrou um número de “sucessos” igual a 344. Lembre que se Z ~N (0, 1), então P[ - 1,96 < Z < 1,96 ] = 0,95; assim, um intervalo de 95% de confiança estimado para p, no pior caso, será dado aproximadamente por",
+  "options": [
+   "(0,53; 0,57).",
+   "(0,51; 0,59).",
+   "(0,48; 0,62).",
+   "(0,45; 0,65)."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-70",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A regressão logística é uma técnica recomendada para situações em que a variável dependente é de natureza dicotômica ou binária, podendo as variáveis independentes ser categóricas ou não. As características da regressão logística incluem as a seguir listadas, à exceção de uma. Assinale-a.",
+  "options": [
+   "Facilidade para lidar com variáveis independentes categóricas.",
+   "Fornece resultados probabilísticos.",
+   "Requer número expressivo de suposições.",
+   "Apresenta alto grau de confiabilidade."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-71",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação ao modelo Box & Jenkins, avalie se as afirmações a seguir. I. O processo temporal pelo método de Box & Jenkins é representado por um conjunto de processos estocásticos denominados modelos ARIMA (autoregressive integrated moving average) no qual, em cada instante de tempo t, existe um conjunto de valores, aos quais estão associadas possibilidades de ocorrência, que a série pode assumir. II. O problema é descobrir qual processo gera a série em estudo, ou seja, qual modelo representa melhor a série. III. A metodologia Box & Jenkins é aplicada aos processos estocásticos não estacionários. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-73",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa regressão linear simples, avalie se os principais problemas detectados por intermédio da análise dos resíduos incluem: I. Não-linearidade da relação entre X e Y. II. Não normalidade dos erros. III. Heterocedasticidade. IV. Correlação entre os erros. V. Presença de outliers. Estão corretos:",
+  "options": [
+   "I, II, III, IV e V.",
+   "I, II, III e IV, apenas.",
+   "II, III, IV e V, apenas.",
+   "III, IV e V, apenas."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-76",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Na estimação de modelos de média móvel autoregressivos (ARMA) em uma série temporal, avalie se é necessário que o processo seja: I. Estocástico. II. Estacionário. III. Ergótico. Está correto o que se apresenta em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-79",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Pretende-se estimar a proporção populacional de pessoas p que têm um certo atributo. Planeja-se obter uma amostra aleatória simples que assegure que a probabilidade de a proporção amostral de pessoas com o tal atributo na amostra não difira do valor de p por mais de 3% com 95% de confiança. Lembrando que o valor de percentil 97,5% da distribuição normal padrão é 1,96, o tamanho da amostra deve ser, no mínimo, aproximadamente igual a",
+  "options": [
+   "987.",
+   "1026.",
+   "1067.",
+   "1234."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ },
+ {
+  "id": "sesmtestatistico-2024-80",
+  "exam": "sesmtestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quando usamos o método de amostragem estratificada devemos especificar quantos elementos da amostra serão retirados em cada estrato. Há três tipos usualmente empregados com este fim: a uniforme, a proporcional e a ótima. Em relação à amostragem estratificada, avalie as afirmativas a seguir: I. Na amostragem estratificada uniforme, sorteia-se um mesmo número de elementos em cada estrato; esse método é particularmente indicado quando não se pode supor que os estratos têm aproximadamente o mesmo tamanho. II. Na amostragem estratificada proporcional, o número de elementos sorteados em cada estrato é proporcional ao número de elementos existentes no estrato. III. A amostragem estratificada ótima sorteia, em cada estrato, um número de elementos proporcional ao número de elementos do estrato e também à variação da variável de interesse no estrato, medida pelo seu desvio-padrão. Está correto o que se afirma em",
+  "options": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns316-estatistico-cns316-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-ses-mt-v2.pdf"
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "aletoeconomista-2024-64",
+  "exam": "aletoeconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Legislativo Ciências Econômicas",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "No regime de juros simples, as taxas de juros anuais proporcional e equivalente à taxa de 10% ao mês, são iguais, respectivamente, a",
+  "options": [
+   "100% e 120%.",
+   "120% e 120%.",
+   "214% e 120%.",
+   "120% e 214%.",
+   "214% e 214%."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-ciencias-economicascns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ },
+ {
+  "id": "aletoeconomista-2024-65",
+  "exam": "aletoeconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Legislativo Ciências Econômicas",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em relação aos sistemas de amortização, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) Os juros no sistema SAC decrescem a cada período a uma taxa constante igual a i×VA, em que i é a taxa de juros e VA é o valor da amortização. ( ) O valor da amortização no sistema francês crescem a cada período, a uma razão de progressão geométrica igual a (1+i), em que i é a taxa de juros. ( ) A última prestação no sistema SAC pode ser calculada como VA×(1+i), em que i é a taxa de juros e VA é o valor da amortização. As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V.",
+   "V – V – F.",
+   "V – F – V.",
+   "F – F – V.",
+   "F – F – F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-ciencias-economicascns108-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf"
+ }
+]

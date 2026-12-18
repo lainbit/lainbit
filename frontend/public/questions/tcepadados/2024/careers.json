@@ -1,0 +1,117 @@
+[
+ {
+  "id": "tcepadados-2024-40",
+  "exam": "tcepadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito de preços em processo licitatório para aquisição de bens e contratação de serviços em geral, é correto afirmar que",
+  "options": [
+   "o preço dos itens deve ser levantado prioritariamente por meio de pesquisa direta com no mínimo 3 (três) fornecedores.",
+   "a utilização de dados de preços publicados em mídia especializada para fins de licitação não deve ser utilizada pela Administração.",
+   "o critério de julgamento de menor preço por itens deve ser adotado quando for demonstrada a inviabilidade de se promover a adjudicação por grupo.",
+   "o sistema de registro de preços pode ser utilizado pela Administração, observado o índice de atualização de preços correspondente.",
+   "a pesquisa baseada na base nacional de notas fiscais eletrônicas não é permitida."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103-auditor-de-controle-externo-administrativa-ciencia-de-dadoscns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf"
+ },
+ {
+  "id": "tcepadados-2024-62",
+  "exam": "tcepadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A densidade de probabilidade de uma variável aleatória segue a função p(x) = 1 – | x |, caso | x | < 1, ou 0, caso contrário. Ao retirar-se uma amostra aleatória x, a probabilidade de -3,0 < x < 0,8 é:",
+  "options": [
+   "0,96.",
+   "0,98.",
+   "0,99.",
+   "0,92.",
+   "0,04."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103-auditor-de-controle-externo-administrativa-ciencia-de-dadoscns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf"
+ },
+ {
+  "id": "tcepadados-2024-63",
+  "exam": "tcepadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Num pote foram colocadas 8 bolas, sendo 2 amarelas, 2 azuis, 2 vermelhas e 2 brancas. Ao se retirar do pote uma amostra aleatória simples de 4 bolas, a probabilidade de que ela contenha apenas uma bola de cada cor é",
+  "options": [
+   "4/9.",
+   "9/35.",
+   "9/70.",
+   "4/7.",
+   "8/35."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103-auditor-de-controle-externo-administrativa-ciencia-de-dadoscns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf"
+ },
+ {
+  "id": "tcepadados-2024-64",
+  "exam": "tcepadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere a existência de duas caixas idênticas A e B. Na caixa A são colocadas duas bolinhas de cor verde e duas bolinhas cor-de-rosa. Na caixa B são colocadas quatro bolinhas de cor verde. Em seguida, executam-se sequencialmente os passos a seguir: 1. Escolhe-se, aleatoriamente, uma das caixas, sem, no entanto, identificá-la. 2. Retira-se uma bolinha da caixa escolhida, que revela possuir a cor verde. 3. Retira-se uma segunda bolinha da caixa escolhida, que também acaba por possuir a cor verde. A sequência que indica a evolução das probabilidades de que a caixa inicialmente escolhida seja a caixa A ou a caixa B, respectivamente, imediatamente após os passos 1, 2, e 3, é dada por:",
+  "options": [
+   "{1/2, 1/2}, {1/3, 2/3}, {1/13, 12/13}",
+   "{1/2, 1/2}, {1/3, 2/3}, {1/7, 6/7}",
+   "{1/2, 1/2}, {1/7, 6/7}, {1/13, 12/13}",
+   "{1/2, 1/2}, {1/3, 2/3}, {1/5, 4/5}",
+   "{1/2, 1/2}, {1/5, 4/5}, {1/13, 12/13}."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103-auditor-de-controle-externo-administrativa-ciencia-de-dadoscns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf"
+ },
+ {
+  "id": "tcepadados-2024-65",
+  "exam": "tcepadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Testes de hipóteses são ferramentas estatísticas que viabilizam a tomada de decisões com base em dados, mesmo quando há incerteza. A respeito dessas ferramentas, relacione cada definição com as características a que elas mais se adequam: 1. Teste-z 2. Teste-t 3. ANOVA 4. Teste chi-quadrado (χ²) ( ) Usado(a) para comparar as médias de duas amostras independentes, com amostragens suficientemente grandes e desvios-padrão conhecidos. ( ) Usado(a) para comparar as médias de duas ou mais amostras independentes, normalmente distribuídas. ( ) Usado(a) para comparar as médias de duas amostras independentes, com pequeno número de amostras ou com desvio-padrão desconhecido. ( ) Usado(a) para verificar a normalidade de uma amostra. A relação correta, na ordem apresentada, é",
+  "options": [
+   "1 – 2 – 3 – 4.",
+   "2 – 3 – 1 – 4.",
+   "1 – 3 – 2 – 4.",
+   "2 – 1 – 4 – 3.",
+   "3 – 2 – 4 – 1."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103-auditor-de-controle-externo-administrativa-ciencia-de-dadoscns103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcepa-1108_gabaritos-para-publicacao_definitivo_20240913.pdf"
+ }
+]

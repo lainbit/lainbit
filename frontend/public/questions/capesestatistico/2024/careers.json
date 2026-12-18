@@ -1,0 +1,1195 @@
+[
+ {
+  "id": "capesestatistico-2024-51",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória contínua X possui função de distribuição acumulada dada pela expressão a seguir, na qual a é um parâmetro tal que a ∈ (0,1)."
+   },
+   {
+    "text": "F(x) = 1 − aˣ, se x ≥ 0; F(x) = 0, se x < 0."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se a = 0,75, então o primeiro quartil de X é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-52",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória contínua X possui função de distribuição acumulada dada pela expressão a seguir, na qual a é um parâmetro tal que a ∈ (0,1)."
+   },
+   {
+    "text": "F(x) = 1 − aˣ, se x ≥ 0; F(x) = 0, se x < 0."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "P(X = 0,5) = 1 − √a.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-53",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória contínua X possui função de distribuição acumulada dada pela expressão a seguir, na qual a é um parâmetro tal que a ∈ (0,1)."
+   },
+   {
+    "text": "F(x) = 1 − aˣ, se x ≥ 0; F(x) = 0, se x < 0."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A função de densidade da variável aleatória X é dada pela forma f(x), tal que f(x) = xaˣ⁻¹, se x ≥ 0, e f(x) = 0, se x < 0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-54",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória contínua X possui função de distribuição acumulada dada pela expressão a seguir, na qual a é um parâmetro tal que a ∈ (0,1)."
+   },
+   {
+    "text": "F(x) = 1 − aˣ, se x ≥ 0; F(x) = 0, se x < 0."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na transformação Y = 1 − a^X, a variável aleatória Y segue uma distribuição contínua com média 1/2 e variância 1/12.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-55",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória contínua X possui função de distribuição acumulada dada pela expressão a seguir, na qual a é um parâmetro tal que a ∈ (0,1)."
+   },
+   {
+    "text": "F(x) = 1 − aˣ, se x ≥ 0; F(x) = 0, se x < 0."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A média de X é −1/(ln a).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-56",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A sequência de variáveis aleatórias contínuas W₁, W₂, ..., Wₙ representa uma amostra aleatória simples de tamanho n retirada de uma população descrita por uma função de densidade na forma f(w) = 504 × w⁵(1 − w)³, na qual 0 ≤ w ≤ 1."
+   },
+   {
+    "text": "Considerando as informações precedentes, julgue os itens a seguir, com relação às variáveis aleatórias W̄ = (1/n) Σᵢ₌₁ⁿ Wᵢ e V = (1/(n − 1)) Σᵢ₌₁ⁿ (Wᵢ − W̄)²."
+   }
+  ],
+  "statement": "A variância de W̄ é inferior a 1/n.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-57",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A sequência de variáveis aleatórias contínuas W₁, W₂, ..., Wₙ representa uma amostra aleatória simples de tamanho n retirada de uma população descrita por uma função de densidade na forma f(w) = 504 × w⁵(1 − w)³, na qual 0 ≤ w ≤ 1."
+   },
+   {
+    "text": "Considerando as informações precedentes, julgue os itens a seguir, com relação às variáveis aleatórias W̄ = (1/n) Σᵢ₌₁ⁿ Wᵢ e V = (1/(n − 1)) Σᵢ₌₁ⁿ (Wᵢ − W̄)²."
+   }
+  ],
+  "statement": "Se n = 5 e se a variância populacional for representada como σ², a quantidade 4 × V/σ² segue uma distribuição qui-quadrado com 4 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-58",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A sequência de variáveis aleatórias contínuas W₁, W₂, ..., Wₙ representa uma amostra aleatória simples de tamanho n retirada de uma população descrita por uma função de densidade na forma f(w) = 504 × w⁵(1 − w)³, na qual 0 ≤ w ≤ 1."
+   },
+   {
+    "text": "Considerando as informações precedentes, julgue os itens a seguir, com relação às variáveis aleatórias W̄ = (1/n) Σᵢ₌₁ⁿ Wᵢ e V = (1/(n − 1)) Σᵢ₌₁ⁿ (Wᵢ − W̄)²."
+   }
+  ],
+  "statement": "W̄ converge em probabilidade para 0,5 à medida que n → +∞.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-59",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A sequência de variáveis aleatórias contínuas W₁, W₂, ..., Wₙ representa uma amostra aleatória simples de tamanho n retirada de uma população descrita por uma função de densidade na forma f(w) = 504 × w⁵(1 − w)³, na qual 0 ≤ w ≤ 1."
+   },
+   {
+    "text": "Considerando as informações precedentes, julgue os itens a seguir, com relação às variáveis aleatórias W̄ = (1/n) Σᵢ₌₁ⁿ Wᵢ e V = (1/(n − 1)) Σᵢ₌₁ⁿ (Wᵢ − W̄)²."
+   }
+  ],
+  "statement": "O valor esperado da variável aleatória V é igual a um valor inferior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-60",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A sequência de variáveis aleatórias contínuas W₁, W₂, ..., Wₙ representa uma amostra aleatória simples de tamanho n retirada de uma população descrita por uma função de densidade na forma f(w) = 504 × w⁵(1 − w)³, na qual 0 ≤ w ≤ 1."
+   },
+   {
+    "text": "Considerando as informações precedentes, julgue os itens a seguir, com relação às variáveis aleatórias W̄ = (1/n) Σᵢ₌₁ⁿ Wᵢ e V = (1/(n − 1)) Σᵢ₌₁ⁿ (Wᵢ − W̄)²."
+   }
+  ],
+  "statement": "Se μ representa a média populacional e se n = 10, então a razão (W̄ − μ)/√(V/10) segue uma distribuição t de Student com 9 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-61",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que as variáveis aleatórias X e Y sejam normais, mutuamente independentes e identicamente distribuídas, e supondo que μ e σ representem, respectivamente, a média e o desvio padrão dessas distribuições, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se μ = 0 e σ = 1, então X² + Y² segue distribuição qui-quadrado com dois graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-62",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que as variáveis aleatórias X e Y sejam normais, mutuamente independentes e identicamente distribuídas, e supondo que μ e σ representem, respectivamente, a média e o desvio padrão dessas distribuições, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se S = X + Y e D = X − Y, então S e D são variáveis aleatórias independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-63",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que as variáveis aleatórias X e Y sejam normais, mutuamente independentes e identicamente distribuídas, e supondo que μ e σ representem, respectivamente, a média e o desvio padrão dessas distribuições, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Nas condições apresentadas, Var[X + Y] > Var[X − Y].",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-64",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que as variáveis aleatórias X e Y sejam normais, mutuamente independentes e identicamente distribuídas, e supondo que μ e σ representem, respectivamente, a média e o desvio padrão dessas distribuições, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A razão (X − Y)/(2σ) se distribui conforme uma distribuição normal padrão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-65",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, com base na distribuição de probabilidade condicional P(X = x|W = w) = (e⁻ʷwˣ)/x!, em que x = 0, 1, 2, 3 ..., w > 0 e W segue uma distribuição exponencial com média igual a 1."
+   }
+  ],
+  "statement": "E[Var(X|W)] = W.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-66",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, com base na distribuição de probabilidade condicional P(X = x|W = w) = (e⁻ʷwˣ)/x!, em que x = 0, 1, 2, 3 ..., w > 0 e W segue uma distribuição exponencial com média igual a 1."
+   }
+  ],
+  "statement": "Var(X) = 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-67",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, com base na distribuição de probabilidade condicional P(X = x|W = w) = (e⁻ʷwˣ)/x!, em que x = 0, 1, 2, 3 ..., w > 0 e W segue uma distribuição exponencial com média igual a 1."
+   }
+  ],
+  "statement": "E(X|W = w) = w.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-68",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, com base na distribuição de probabilidade condicional P(X = x|W = w) = (e⁻ʷwˣ)/x!, em que x = 0, 1, 2, 3 ..., w > 0 e W segue uma distribuição exponencial com média igual a 1."
+   }
+  ],
+  "statement": "P(X = 3) = 1/16.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-69",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, com base na distribuição de probabilidade condicional P(X = x|W = w) = (e⁻ʷwˣ)/x!, em que x = 0, 1, 2, 3 ..., w > 0 e W segue uma distribuição exponencial com média igual a 1."
+   }
+  ],
+  "statement": "O valor esperado da variável aleatória X é igual a w.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-70",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, considerando duas variáveis aleatórias R e S, tais que E[R] = E[S] = 0, E[R²] = 9, E[S²] = 4 e Cov[R, S] = −6."
+   }
+  ],
+  "statement": "Se R segue uma distribuição t de Student, então seu grau de liberdade é igual a 2,25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-71",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, considerando duas variáveis aleatórias R e S, tais que E[R] = E[S] = 0, E[R²] = 9, E[S²] = 4 e Cov[R, S] = −6."
+   }
+  ],
+  "statement": "Se R e S seguem distribuições normais, então a combinação linear R + (3/2)S também segue uma distribuição normal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-72",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, considerando duas variáveis aleatórias R e S, tais que E[R] = E[S] = 0, E[R²] = 9, E[S²] = 4 e Cov[R, S] = −6."
+   }
+  ],
+  "statement": "A correlação entre (R + S) e (R − S) é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-73",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os seguintes itens, considerando duas variáveis aleatórias R e S, tais que E[R] = E[S] = 0, E[R²] = 9, E[S²] = 4 e Cov[R, S] = −6."
+   }
+  ],
+  "statement": "O valor esperado de (R + S)² é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-74",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X, de média E(X) = μ e variância Var(X) = σ², uma amostra aleatória de tamanho n é constituída por um conjunto {X₁, X₂, ⋯, Xₙ} de n variáveis aleatórias idênticas a X e estatisticamente independentes entre si. Essa amostra aleatória de X tem média amostral definida como sendo a variável aleatória X̄ₙ = (X₁ + X₂ + ⋯ + Xₙ)/n. Se um estimador estatístico para um parâmetro θ, associado à distribuição de probabilidade de X, for denotado por θ̂, então o estimador para μ, da referida amostra aleatória, será μ̂ₙ = X̄ₙ."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir, considerando que os resultados do teorema do limite central são fundamentais para embasar a análise da qualidade dos estimadores estatísticos de um parâmetro."
+   }
+  ],
+  "statement": "O estimador θ̂ de um parâmetro θ, baseado no método da função de verossimilhança, é não enviesado e suficiente, isto é, E(θ̂) = θ.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-75",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X, de média E(X) = μ e variância Var(X) = σ², uma amostra aleatória de tamanho n é constituída por um conjunto {X₁, X₂, ⋯, Xₙ} de n variáveis aleatórias idênticas a X e estatisticamente independentes entre si. Essa amostra aleatória de X tem média amostral definida como sendo a variável aleatória X̄ₙ = (X₁ + X₂ + ⋯ + Xₙ)/n. Se um estimador estatístico para um parâmetro θ, associado à distribuição de probabilidade de X, for denotado por θ̂, então o estimador para μ, da referida amostra aleatória, será μ̂ₙ = X̄ₙ."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir, considerando que os resultados do teorema do limite central são fundamentais para embasar a análise da qualidade dos estimadores estatísticos de um parâmetro."
+   }
+  ],
+  "statement": "É correto afirmar que E(μ̂ₙ) = μ e √Var(μ̂ₙ) = σ/n.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-76",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X, de média E(X) = μ e variância Var(X) = σ², uma amostra aleatória de tamanho n é constituída por um conjunto {X₁, X₂, ⋯, Xₙ} de n variáveis aleatórias idênticas a X e estatisticamente independentes entre si. Essa amostra aleatória de X tem média amostral definida como sendo a variável aleatória X̄ₙ = (X₁ + X₂ + ⋯ + Xₙ)/n. Se um estimador estatístico para um parâmetro θ, associado à distribuição de probabilidade de X, for denotado por θ̂, então o estimador para μ, da referida amostra aleatória, será μ̂ₙ = X̄ₙ."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir, considerando que os resultados do teorema do limite central são fundamentais para embasar a análise da qualidade dos estimadores estatísticos de um parâmetro."
+   }
+  ],
+  "statement": "A variável normalizada e centralizada do estimador μ̂ₙ = X̄ₙ é (μ̂ₙ − μ)√n/σ e tem, assintoticamente, distribuição normal unitária N(0, 1) para n → ∞.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-77",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X, de média E(X) = μ e variância Var(X) = σ², uma amostra aleatória de tamanho n é constituída por um conjunto {X₁, X₂, ⋯, Xₙ} de n variáveis aleatórias idênticas a X e estatisticamente independentes entre si. Essa amostra aleatória de X tem média amostral definida como sendo a variável aleatória X̄ₙ = (X₁ + X₂ + ⋯ + Xₙ)/n. Se um estimador estatístico para um parâmetro θ, associado à distribuição de probabilidade de X, for denotado por θ̂, então o estimador para μ, da referida amostra aleatória, será μ̂ₙ = X̄ₙ."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir, considerando que os resultados do teorema do limite central são fundamentais para embasar a análise da qualidade dos estimadores estatísticos de um parâmetro."
+   }
+  ],
+  "statement": "Para uma amostra aleatória da variável X, cuja distribuição depende de m parâmetros {θ₁, θ₂, ⋯, θₘ}, deve-se obter m estimadores, minimizando a função de verossimilhança L(θ₁, θ₂, ⋯, θₘ).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-78",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X, de média E(X) = μ e variância Var(X) = σ², uma amostra aleatória de tamanho n é constituída por um conjunto {X₁, X₂, ⋯, Xₙ} de n variáveis aleatórias idênticas a X e estatisticamente independentes entre si. Essa amostra aleatória de X tem média amostral definida como sendo a variável aleatória X̄ₙ = (X₁ + X₂ + ⋯ + Xₙ)/n. Se um estimador estatístico para um parâmetro θ, associado à distribuição de probabilidade de X, for denotado por θ̂, então o estimador para μ, da referida amostra aleatória, será μ̂ₙ = X̄ₙ."
+   },
+   {
+    "text": "Com base nessas informações, julgue os itens a seguir, considerando que os resultados do teorema do limite central são fundamentais para embasar a análise da qualidade dos estimadores estatísticos de um parâmetro."
+   }
+  ],
+  "statement": "Para um valor 0 < α < 1, o intervalo de confiança, com confiança 1 − α, para a estimativa de E(X) = μ, utilizando-se o estimador ûₙ, será assintoticamente (n → ∞) dado por (X̄ₙ − z_α σ/√n, X̄ₙ + z_α σ/√n), em que z_α é o quantil α da distribuição N(0, 1).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-79",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "Considere que, para uma regressão linear simples da relação Y = β₀ + β₁X, em uma amostra de 32 valores de X, obteve-se: β̂₁ = 2 como estimativa para β₁; soma dos quadrados dos resíduos igual a 600; e Σᵢ₌₁³² (Xᵢ − X̄)² = 2.000, em que X̄ é a média dos valores de X na amostra. Considere ainda que tenha sido feito o teste da hipótese de não existir a relação linear Y = β₀ + β₁X, tomando-se como hipótese nula que β₁ = 0. Nessas condições, assumindo um teste com erro de tipo I igual a 5%, é correto afirmar que a hipótese de não existir a relação linear deve ser aceita.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-80",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "Na análise de adequação do modelo, é fundamental verificar se a variância dos resíduos não depende da variável X.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-81",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "Para um modelo de regressão linear, vale a relação linear E(Y) = β₀ + β₁X para a média E(Y) da variável Y.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-82",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "Para um modelo de regressão que não seja simples, a soma dos resíduos não será nula.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-84",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "Um estimador não viciado para a variância de β̂ᵢ é obtido pela variância amostral dada por S² = SQE/[(n − 2) Σᵢ(Xᵢ − X̄)²], em que X̄ = Σᵢ Xᵢ/n e a variável centralizada de β̂ᵢ, normalizada por S, tem uma distribuição t de Student com n − 1 graus de liberdade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-85",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um modelo de regressão linear entre uma variável aleatória Y (dependente) e uma variável não aleatória X (independente) é definido por Y = β₀ + β₁X + ϵ, em que ϵ, denominado erro aleatório, é uma variável aleatória independente de X com média E(ϵ) = 0 e desvio padrão Var(ϵ) = σ². Um modelo de regressão linear é essencialmente um modelo para a probabilidade condicional de Y com relação a X, denotada por P(Y|X); ele é chamado de simples se ϵ for uma variável aleatória gaussiana. Fixando-se n valores X₁, X₂, ⋯, Xₙ para a variável independente X, pode-se definir n variáveis aleatórias Yᵢ = β₀ + β₁Xᵢ + ϵᵢ, com i = 1, ⋯, n. Pelo método dos mínimos quadrados, é possível obter estimadores β̂₀ e β̂₁ para os parâmetros β₀ e β₁ e definir o Ŷᵢ = β̂₀ + β̂₁Xᵢ como o estimador para Yᵢ. Nesse contexto, são definidos os erros, denominados resíduos, como Yᵢ − Ŷᵢ = eᵢ, a soma dos quadrados dos resíduos SQE = Σᵢ eᵢ², a soma dos quadrados totais SQT = Σᵢ(Yᵢ − Ȳ)² e a soma dos quadrados de regressão SQR = Σᵢ(Ŷᵢ − Ȳ)², com Ȳ = Σᵢ Yᵢ/n."
+   },
+   {
+    "text": "Com base nessas informações, julgue os próximos itens, considerando uma variável T, com média nula e desvio padrão unitário, definida por uma distribuição t de Student com 30 graus de liberdade, que tenha o seguinte intervalo com probabilidade de 0,95: P(−2,042 < T < 2,042) = 0,95."
+   }
+  ],
+  "statement": "O coeficiente de determinação para um modelo de regressão linear é definido como r² = (SQT − SQE)/SQT e sua raiz quadrada corresponde ao coeficiente de correlação linear entre as variáveis Y e X.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-86",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X e um parâmetro θ, associado à distribuição de probabilidade de X, pode-se utilizar um estimador θ̂ para testar a hipótese do parâmetro θ assumir um valor específico θ₀. A fim de construir um teste, é necessário conhecer a distribuição do estimador, que definirá uma estatística de teste, e supor como hipótese nula, H₀, a hipótese de que θ = θ₀. Para esse teste, existem dois tipos de erros: tipo I, rejeitar a hipótese H₀ quando ela é verdadeira; tipo II, não rejeitar a hipótese H₀ quando ela é falsa."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Testes de hipótese nulas com probabilidade de erro de tipo II muito pequenos são muito significativos para provar a verdade da hipótese nula.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-87",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X e um parâmetro θ, associado à distribuição de probabilidade de X, pode-se utilizar um estimador θ̂ para testar a hipótese do parâmetro θ assumir um valor específico θ₀. A fim de construir um teste, é necessário conhecer a distribuição do estimador, que definirá uma estatística de teste, e supor como hipótese nula, H₀, a hipótese de que θ = θ₀. Para esse teste, existem dois tipos de erros: tipo I, rejeitar a hipótese H₀ quando ela é verdadeira; tipo II, não rejeitar a hipótese H₀ quando ela é falsa."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se o estimador θ̂ tem intervalo de aceitação com probabilidade 1 − α, então a probabilidade do erro de tipo I será α.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-88",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X e um parâmetro θ, associado à distribuição de probabilidade de X, pode-se utilizar um estimador θ̂ para testar a hipótese do parâmetro θ assumir um valor específico θ₀. A fim de construir um teste, é necessário conhecer a distribuição do estimador, que definirá uma estatística de teste, e supor como hipótese nula, H₀, a hipótese de que θ = θ₀. Para esse teste, existem dois tipos de erros: tipo I, rejeitar a hipótese H₀ quando ela é verdadeira; tipo II, não rejeitar a hipótese H₀ quando ela é falsa."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Em alguns casos, dependendo do tipo de distribuição para o estimador θ̂, é possível definir erros muito pequenos para os dois tipos de erros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-89",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para uma variável aleatória X e um parâmetro θ, associado à distribuição de probabilidade de X, pode-se utilizar um estimador θ̂ para testar a hipótese do parâmetro θ assumir um valor específico θ₀. A fim de construir um teste, é necessário conhecer a distribuição do estimador, que definirá uma estatística de teste, e supor como hipótese nula, H₀, a hipótese de que θ = θ₀. Para esse teste, existem dois tipos de erros: tipo I, rejeitar a hipótese H₀ quando ela é verdadeira; tipo II, não rejeitar a hipótese H₀ quando ela é falsa."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Testes com probabilidade de erro de tipo I pequenos são significativos para provar a falsidade de hipótese nula H₀.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-90",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a técnicas de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em uma amostragem estratificada, deve-se fixar a probabilidade de escolher um elemento do estrato como igual à porcentagem do estrato em relação à população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-91",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a técnicas de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O tipo de amostragem é sistemático se, em uma linha de produção, a cada 50 itens produzidos, o último é retirado para fazer uma amostra semanal e medir a quantidade de itens com defeitos; porém, se os itens retirados forem estatisticamente descorrelacionados, as propriedades de avaliação de erros inferenciais desse tipo de amostragem devem ser consideradas como equivalentes a amostragens aleatórias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-92",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a técnicas de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em uma população que se divide em estratos, não é possível obter resultados significativos para as inferências feitas a partir de uma amostragem aleatória simples, portanto, isso implica que se deve necessariamente escolher amostras estratificadas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-93",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a técnicas de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em uma amostragem aleatória simples, qualquer amostra de determinado tamanho terá a mesma probabilidade de ser escolhida.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-94",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a técnicas de amostragem, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Considerando a população de trabalhadores de fábricas de roupas em determinada região, a seleção aleatória de algumas fábricas para se medir as características dos seus trabalhadores representa uma amostragem aleatória simples dos trabalhadores de fábricas de roupas da região.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ },
+ {
+  "id": "capesestatistico-2024-95",
+  "exam": "capesestatistico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista em Ciência e Tecnologia (Estatística)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere os seguintes intervalos, respectivamente com probabilidades 0,95 e 0,90, para uma variável aleatória Z com distribuição de probabilidade normal com média nula e desvio padrão unitário N(0,1): P(−1,96 < Z < 1,96) = 0,95 e P(−1,65 < Z < 1,65) = 0,90."
+   },
+   {
+    "text": "A partir dessas informações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considere que, em uma cidade, a renda dos trabalhadores do setor turístico tem desvio padrão de 500 reais e, em uma amostra aleatória desses 100 trabalhadores, obteve-se uma renda média de 2.000 reais. Nesse caso, o intervalo de confiança, com 95% de confiança, para a renda média dos trabalhadores do setor turístico dessa cidade é [1.902, 2.098].",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/GAB_DEFINITIVO_947_CAPES_004_01.PDF"
+ }
+]

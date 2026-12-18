@@ -1,0 +1,117 @@
+[
+ {
+  "id": "aleptecnicoadm-2024-49",
+  "exam": "aleptecnicoadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo (Administrativo)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A memória RAM é uma memória volátil, que tem a possibilidade de ler e escrever dados de um modo fácil e rápido. A RAM é dividida em duas tecnologias: dinâmica (DRAM) e estática (SRAM). Uma célula de memória dinâmica (DRAM)",
+  "options": [
+   "é mais simples e maior que uma célula de memória estática (SRAM).",
+   "é mais densa e mais cara que sua versão SRAM correspondente.",
+   "é um pouco mais rápida do que a memória SRAM.",
+   "é usada para memória cache enquanto a SRAM é usada para memória principal.",
+   "requer o suporte de um circuito de refresh (atualização)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-administrativoe3cnm002-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale-pr-gabarito-definitivo-cargos-do-edital-3-retificado.pdf"
+ },
+ {
+  "id": "aleptecnicoadm-2024-50",
+  "exam": "aleptecnicoadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo (Administrativo)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Você está criando um documento no Microsoft 365 Word e deseja aplicar uma formatação específica a todas as ocorrências de um termo ao longo do texto. Assinale a opção que apresenta o recurso do Word que deve ser usado para realizar essa tarefa de maneira mais eficiente.",
+  "options": [
+   "Estilo de Parágrafo",
+   "Quebras de Seção",
+   "Substituir",
+   "Efeitos de Texto",
+   "Marcador"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-administrativoe3cnm002-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale-pr-gabarito-definitivo-cargos-do-edital-3-retificado.pdf"
+ },
+ {
+  "id": "aleptecnicoadm-2024-51",
+  "exam": "aleptecnicoadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo (Administrativo)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao apertar o botão ‘N’ do Microsoft 365 Powerpoint no Windows, em sua configuração padrão, durante o modo apresentação, este comando faz com que a apresentação",
+  "options": [
+   "encerrar a apresentação.",
+   "exibir um slide branco vazio.",
+   "retorne ao slide anterior.",
+   "avance para o próximo slide.",
+   "exibir um slide preto vazio."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-administrativoe3cnm002-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale-pr-gabarito-definitivo-cargos-do-edital-3-retificado.pdf"
+ },
+ {
+  "id": "aleptecnicoadm-2024-52",
+  "exam": "aleptecnicoadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo (Administrativo)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto do Windows 11, assinale a opção que indica o recurso que se destaca como uma adição significativa para aprimorar a experiência de trabalho remoto e colaboração.",
+  "options": [
+   "Snap Layouts.",
+   "Microsoft Teams Integrado.",
+   "DirectStorage.",
+   "Cortana Assistente Virtual.",
+   "Modo Tablet Aprimorado."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-administrativoe3cnm002-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale-pr-gabarito-definitivo-cargos-do-edital-3-retificado.pdf"
+ },
+ {
+  "id": "aleptecnicoadm-2024-53",
+  "exam": "aleptecnicoadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico Legislativo (Administrativo)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Ubuntu Linux, a principal função do comando grep é",
+  "options": [
+   "criar um diretório.",
+   "listar os processos em execução no sistema.",
+   "copiar arquivos de um local para outro.",
+   "procurar por padrões em arquivos de texto.",
+   "criar arquivos compactados."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-legislativo-administrativoe3cnm002-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ale-pr-gabarito-definitivo-cargos-do-edital-3-retificado.pdf"
+ }
+]

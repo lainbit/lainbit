@@ -1,0 +1,25 @@
+[
+ {
+  "id": "tcmspeconomia-2015-94",
+  "exam": "tcmspeconomia",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Agente de Fiscalização (Economia)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Rômulo, presidente da empresa SDFG, está analisando um projeto cujo investimento inicial é de R$ 2.600,00. Ele sabe que esse projeto vai gerar entradas de caixa no valor de R$ 1.000,00, durante três anos consecutivos (a primeira entrada seria um ano após o investimento inicial). A empresa tem custo de capital de 10% ao ano. Com base no critério do valor presente líquido do projeto, sabe-se que a empresa SDFG:",
+  "options": [
+   "adotará o projeto, pois seu valor presente líquido é positivo em aproximadamente R$ 110,00;",
+   "adotará o projeto, pois seu valor presente líquido é negativo em aproximadamente R$ 110,00;",
+   "não adotará o projeto, pois seu valor presente líquido é positivo em aproximadamente R$ 110,00;",
+   "não adotará o projeto, pois seu valor presente líquido é negativo em aproximadamente R$ 110,00;",
+   "precisa de mais informação para analisar se adotará ou não o projeto com base no critério do valor presente líquido."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tcmsp/TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tcmsp/tcmsp_gabarito_definitivo.pdf"
+ }
+]

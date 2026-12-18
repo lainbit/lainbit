@@ -1,0 +1,90 @@
+[
+ {
+  "id": "tcescti-2026-30",
+  "exam": "tcescti",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor Fiscal de Controle Externo (Computação)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca da responsabilização com base na Lei de Improbidade Administrativa (Lei nº 8.429/92), levando em conta a moderna orientação dos Tribunais Superiores, após as modificações promovidas pela Lei nº 14.230/2021, assinale a afirmativa correta.",
+  "options": [
+   "Apenas os atos de improbidade que importam em enriquecimento ilícito admitem a responsabilização do agente em razão de culpa grave, nos demais casos é necessário dolo específico para fins de aplicação das penalidades previstas na respectiva norma.",
+   "A revogação de conduta constante do rol dos atos de improbidade que atentam contra os princípios da Administração Pública não deve ser considerada nos processos em curso que estiverem em fase recursal, os quais deverão prosseguir com base na redação antiga da lei.",
+   "O novo regime prescricional previsto na norma em comento é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei, diante da necessidade de observância dos princípios da segurança jurídica, do acesso à Justiça e da proteção da confiança.",
+   "O Ministério Público tem legitimidade exclusiva para o ajuizamento da ação de improbidade que importa em prejuízo ao erário, não sendo admitida a propositura da demanda pelo ente ou entidade lesada pela conduta ímproba.",
+   "A caracterização do ato de improbidade que causa prejuízo ao erário em razão da conduta de dispensa indevida de processo licitatório independe da comprovação do efetivo prejuízo, pois o dano é presumido (in re ipsa). Direito (Administrativo, Constitucional e Financeiro)"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns003-auditor-fiscal-de-controle-externo-ciencias-da-computacao-sistemas-de-informacao-engenharia-de-computacao-e-engenharia-de-software-cns003-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-tce-sc_0.pdf"
+ },
+ {
+  "id": "tcescti-2026-33",
+  "exam": "tcescti",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor Fiscal de Controle Externo (Computação)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em março de 2026, após a observância do contraditório e da ampla defesa, Bernardo foi condenado, pelo juízo competente no Estado de Santa Catarina, pela prática de ato doloso de improbidade administrativa, sendo-lhe aplicada a penalidade de multa civil no montante de vinte e quatro vezes o valor da sua remuneração."
+   }
+  ],
+  "statement": "Nesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que Bernardo praticou a conduta de",
+  "options": [
+   "descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela Administração Pública com entidades privadas.",
+   "frustrar a licitude de processo seletivo para celebração de parcerias com entidades sem fins lucrativos, acarretando perda patrimonial efetiva.",
+   "conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie.",
+   "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+   "celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns003-auditor-fiscal-de-controle-externo-ciencias-da-computacao-sistemas-de-informacao-engenharia-de-computacao-e-engenharia-de-software-cns003-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-tce-sc_0.pdf"
+ },
+ {
+  "id": "tcescti-2026-36",
+  "exam": "tcescti",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor Fiscal de Controle Externo (Computação)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João e Pedro almejavam concorrer ao cargo eletivo de Deputado Estadual, na eleição a ser realizada no ano subsequente."
+   },
+   {
+    "text": "Ao consultarem um especialista na matéria, considerando suas relações pessoais e histórico profissional, foi-lhe informado o seguinte:"
+   },
+   {
+    "text": "I. João está inabilitado para o exercício de outra função pública."
+   },
+   {
+    "text": "II. Pedro é alcançado por uma causa de inelegibilidade, insuscetível de ser afastada pelo instituto da desincompatibilização."
+   }
+  ],
+  "statement": "Considerando o teor dessas informações, é correto afirmar que",
+  "options": [
+   "João e Pedro tiveram os direitos políticos suspensos.",
+   "João e Pedro sofreram restrições em sua cidadania ativa.",
+   "João, diversamente de Pedro, não teve os direitos políticos afetados.",
+   "João é alcançado por restrições mais amplas do que as que recaem sobre Pedro.",
+   "Pedro sofreu uma restrição em sua cidadania passiva, decorrente da ocupação de cargo público."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns003-auditor-fiscal-de-controle-externo-ciencias-da-computacao-sistemas-de-informacao-engenharia-de-computacao-e-engenharia-de-software-cns003-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-tce-sc_0.pdf"
+ }
+]

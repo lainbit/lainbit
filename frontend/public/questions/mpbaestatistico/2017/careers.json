@@ -1,0 +1,278 @@
+[
+ {
+  "id": "mpbaestatistico-2017-31",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O exame de um conjunto de dados mostra que a distribuição de frequências do número por classe de renda de envolvidos em um tipo bem específico de investigação, conduzida pelo Ministério Público, é fortemente assimétrica à esquerda. Com base nessa informação, é correto afirmar que:",
+  "options": [
+   "a maior parte dos envolvidos estão entre os 20% mais ricos da população;",
+   "a maior frequência de envolvidos está numa classe de indivíduos de mais baixa renda;",
+   "a renda média dos envolvidos é menor do que ou igual à da maioria dos envolvidos;",
+   "a maior parte dos envolvidos estão entre os 20% mais pobres da população;",
+   "a renda média dos envolvidos é maior do que ou igual à da maioria da população."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-35",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que um sorteio seja realizado entre duas turmas de desembargadores, uma com 7 e outra com 9 membros, para saber qual delas examinará a questão da redução da maioridade penal. Na menor turma 4 juízes são contrários, enquanto na maior apenas 2 acham que a maioridade não deve ser reduzida. Depois de sorteada a turma, um juiz é escolhido, de forma aleatória, para atuar como o relator. Ele é a favor da redução. Então, a probabilidade de que a turma menor tenha sido a escolhida é:",
+  "options": [
+   "49/76;",
+   "9/15;",
+   "2/9;",
+   "27/76;",
+   "6/15."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-36",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um criminoso está avaliando se vale a pena ou não recorrer ao instituto da colaboração premiada. Caso não recorra, a sua probabilidade de ser condenado é igual a p, com 12 anos de reclusão. Se resolver delatar, pode pegar 6 anos de prisão, com probabilidade de 0,4, ou 10 anos, com a probabilidade complementar. Supondo que a decisão será tomada com base na esperança matemática da pena, o criminoso deve:",
+  "options": [
+   "não delatar se o valor de p for inferior a 0,75;",
+   "delatar se o valor de p for superior a 0,55;",
+   "não delatar caso o valor de p seja superior a 0,80;",
+   "mostrar-se indiferente caso o valor de p seja 0,70;",
+   "delatar caso o valor de p seja inferior a 0,60."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-38",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A experiência mostra que a probabilidade de que diligências efetuadas pela Polícia Federal a pedido do MP sejam exitosas é de 0,60. Uma sequência de diligências será realizada, em vários endereços, até que provas contra um agente público, que está envolvido, sejam encontradas. Sobre as operações, é fato que:",
+  "options": [
+   "a probabilidade de que sejam necessárias mais do que 5 diligências é 0,145;",
+   "a probabilidade de que sejam necessárias mais do que 3 diligências é 0,064;",
+   "em média serão necessárias mais do que 4 diligências;",
+   "a probabilidade de que sejam necessárias no máximo 2 diligências é igual a 0,24;",
+   "à medida que novas tentativas são realizadas, a probabilidade de sucesso na diligência seguinte vai aumentando."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-40",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Estatísticas mostram que as pessoas de classe alta cometem mais frequentemente o crime de corrupção, enquanto os de classe média e baixa estão, em geral, envolvidos em roubos ou furtos. Sabe-se que a probabilidade de alguém ser ladrão sendo de classe alta é de 0,06, enquanto a probabilidade de ser corrupto pertencendo à classe média ou baixa é de 0,04. Se considerada a população, em geral, a probabilidade de um corrupto é de 0,045. Considerando-se que na população em estudo existe 1 indivíduo de classe alta para cada 7 de classe média ou baixa, ao se fazer um sorteio aleatório de um indivíduo, é correto afirmar que a probabilidade de que ele seja:",
+  "options": [
+   "ladrão e de classe alta é de 0,0080;",
+   "corrupto e de classe média ou baixa é de 0,0300;",
+   "ladrão e de classe média ou baixa é de 0,0075;",
+   "corrupto e de classe alta é de 0,0100;",
+   "de classe alta dado que é corrupto é de 0,0900."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-41",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que o número de demandas que chegam ao Ministério Público (MP), por semana, é variável aleatória com distribuição uniforme no intervalo (10,20). Já a capacidade de atendimento do MP, também semanal, é outra uniforme, distribuída entre 13 e 21, é correto afirmar que, em uma dada semana:",
+  "options": [
+   "a probabilidade de que todas as demandas sejam atendidas é de 37/160;",
+   "a probabilidade de que todas as demandas sejam atendidas é de 111/160;",
+   "em média, 2 demandas deixarão de ser atendidas por semana;",
+   "a probabilidade de que nem todas as demandas sejam atendidas é de 56/160;",
+   "a probabilidade de que todas as demandas sejam atendidas é de 98/160."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-59",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em modelos de regressão linear existem três métodos de estimação mais frequentemente empregados. São eles o de Mínimos Quadrados Ordinários (MQO), o do Melhor Estimador Linear Não Tendencioso (BLUE) e o de Máxima Verossimilhança (MV). Sobre esses métodos, supondo válidos os pressupostos básicos do modelo, é correto afirmar que:",
+  "options": [
+   "todos geram os mesmos estimadores para os parâmetros da equação do modelo;",
+   "os estimadores de MQO estão baseados nas propriedades dos próprios estimadores;",
+   "os estimadores de MV são todos não tendenciosos;",
+   "os estimadores obtidos pelo BLUE são mais eficientes do que os de MQO e de MV;",
+   "os estimadores de MV não dependem da distribuição de probabilidades dos erros."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-60",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma regressão linear as propriedades dos estimadores de MQO estão relacionadas com a validade dos pressupostos sobre os erros aleatórios. Sobre essa correspondência entre propriedades e pressupostos, é correto afirmar que:",
+  "options": [
+   "se as variâncias dos erros não são constantes, os estimadores tornam-se inconsistentes;",
+   "em havendo autocorrelação serial dos erros, MQO irá gerar estimadores tendenciosos;",
+   "se houver correlação entre qualquer explicativa e os erros, os estimadores serão ineficientes;",
+   "caso os erros não sejam normais, não é possível garantir as propriedades assintóticas dos estimadores;",
+   "se alguma das variáveis explicativa for estocástica, os estimadores de MQO serão assintoticamente tendenciosos."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-64",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em modelos de regressão múltipla, alguns pressupostos complementares são formulados para que os parâmetros possam ser estimados de forma satisfatória. Um deles trata da micronumerosidade e outro do tamanho da amostra. Sobre essas duas adições, é correto afirmar que:",
+  "options": [
+   "quanto mais intensa for a micronumerosidade, mais precisos serão os estimadores de MQO;",
+   "o número de parâmetros de um modelo deve ser sempre superior ao tamanho da amostra disponível para a estimação;",
+   "quanto maior o número de parâmetros em uma regressão, menor será a variância estimada dos erros;",
+   "se duas variáveis estão provocando a micronumerosidade, ambas devem ser excluídas da equação de regressão;",
+   "a micronumerosidade pode não ser um problema sério caso a regressão seja usada para projeções e não para estimações."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-67",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma amostra deve ser selecionada de uma população com o objetivo de estimar a proporção de pessoas que apresentam uma determinada característica. Nas últimas três vezes que foi pesquisada, essa proporção ficou bem próxima de 40%, com intervalo de variação de 2%. Nesses casos, para graus de confiança 68,26% (z = 1), 86,63% (z = 1,5) e 95,45% (z = 2), os tamanhos de amostras foram respectivamente:",
+  "options": [
+   "600, 1.350 e 2.400;",
+   "2.400, 1.350 e 600;",
+   "600, 900 e 1.200;",
+   "1.200, 900 e 600;",
+   "625, 1.300, 2.500."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-68",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico resolve realizar um levantamento de campo através de uma amostra por conglomerados, selecionando todos os indivíduos dos clusters previamente selecionados. Sobre esse desenho amostral, é correto afirmar que:",
+  "options": [
+   "é bem mais dispendioso do que a maior parte dos outros desenhos utilizados, pois implica elevados custos de deslocamento das equipes de coleta;",
+   "o coeficiente de variação de cada um dos clusters tende a ser menor do que no caso da utilização de estratos;",
+   "apresenta uma fragilidade intrínseca, já que parcelas consideráveis da população não são passíveis de seleção;",
+   "depende da validade de hipóteses sobre a semelhança de composição das unidades amostrais que, internamente, devem ser heterogêneas;",
+   "o recurso à amostra por conglomerados pode estar relacionado à disponibilidade de cadastros, indispensáveis à adoção dessa técnica em qualquer nível de seleção."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "mpbaestatistico-2017-69",
+  "exam": "mpbaestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Analista Técnico (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As amostras, quanto à forma de seleção, podem ser do tipo probabilístico ou não probabilístico. Como exemplos dessas últimas, podem ser citados os casos de amostras obtidas por cotas, por conveniência ou em bola de neve. Sobre essas três modalidades, e nessa ordem, é correto afirmar que:",
+  "options": [
+   "tem baixo custo de execução, é selecionada de forma recorrente e guarda semelhança com a amostra estratificada;",
+   "guarda semelhança com a amostra estratificada, tem baixo custo de execução e é selecionada de forma recorrente;",
+   "tem alto custo de execução, é selecionada de forma recorrente e guarda semelhança com a amostra estratificada;",
+   "é selecionada de forma recorrente, guarda semelhança com a amostra estratificada e tem baixo custo de execução;",
+   "guarda semelhança com a amostra estratificada, é realizada de forma recorrente e tem baixo custo de execução."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/mpba2017/MPBA_Analista_Tecnico_-_Estatistica_(AN-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/mpba2017/mpba2017_gabarito_definitivo.pdf"
+ }
+]

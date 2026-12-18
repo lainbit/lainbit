@@ -1,0 +1,511 @@
+[
+ {
+  "id": "antteconomia-2023-64",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a probabilidade e variáveis aleatórias, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Ao se lançar quatro vezes uma moeda balanceada, a observação da sequência de caras e coroas fornecerá um espaço amostral com 8 elementos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-73",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando Φ⁻¹(0,95) = 1,65 e Φ⁻¹(0,975) = 1,96, julgue os itens a seguir, relativos à inferência estatística."
+   }
+  ],
+  "statement": "No caso de Θ ser um estimador não viesado de uma variável θ, se T for uma variável aleatória qualquer, então o estimador Θ′ = Θ + T é também um estimador não viesado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-74",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando Φ⁻¹(0,95) = 1,65 e Φ⁻¹(0,975) = 1,96, julgue os itens a seguir, relativos à inferência estatística."
+   }
+  ],
+  "statement": "Em um teste de hipóteses, um erro do tipo II é cometido ao se rejeitar a hipótese nula quando ela é efetivamente verdadeira.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-79",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, referentes a regressão linear e séries temporais."
+   }
+  ],
+  "statement": "A homoscedasticidade é condição necessária para que um modelo de regressão linear seja não viesado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-93",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsecutivos, considerando um empréstimo no regime de juros simples em que a taxa de juros contratada é igual a 6% ao mês."
+   }
+  ],
+  "statement": "O montante será o dobro do capital em menos de um ano.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-94",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsecutivos, considerando um empréstimo no regime de juros simples em que a taxa de juros contratada é igual a 6% ao mês."
+   }
+  ],
+  "statement": "A taxa de juros bimestral equivalente à taxa contratada é de 12,36%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-97",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um apartamento foi financiado para ser pago em 20 anos, em prestações mensais, sendo feito o primeiro pagamento no mês seguinte à contratação do empréstimo. O valor financiado é de R$ 600.000 e a taxa de juros contratada, de 0,75% ao mês, será constante. A amortização poderá ocorrer pelo sistema de amortizações constantes (SAC) ou pelo sistema Price."
+   },
+   {
+    "text": "Tendo como referência essa situação hipotética, e desconsiderando os efeitos da inflação no período, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No SAC, o valor da centésima prestação será menor que R$ 5.200.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-98",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um apartamento foi financiado para ser pago em 20 anos, em prestações mensais, sendo feito o primeiro pagamento no mês seguinte à contratação do empréstimo. O valor financiado é de R$ 600.000 e a taxa de juros contratada, de 0,75% ao mês, será constante. A amortização poderá ocorrer pelo sistema de amortizações constantes (SAC) ou pelo sistema Price."
+   },
+   {
+    "text": "Tendo como referência essa situação hipotética, e desconsiderando os efeitos da inflação no período, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os juros pagos em cada mês no SAC são decrescentes; no sistema Price, eles são constantes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-99",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "João investiu R$ 12.000 em um título que paga cupons semestrais de 6% de juros. O primeiro cupom será pago seis meses depois da aquisição do título. O prazo do investimento é de 5 anos."
+   },
+   {
+    "text": "A partir da situação hipotética precedente, e desconsiderando a inflação do período, julgue o item a seguir."
+   }
+  ],
+  "statement": "No último semestre, quando o título for quitado, João receberá exatamente os R$ 12.000 investidos inicialmente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-103",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que {0, 1, 1, 1, 1, 2, 3, 3, 3, 7} seja um conjunto de dados referente à variável quantitativa X, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A média amostral de X é superior a 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-106",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que {0, 1, 1, 1, 1, 2, 3, 3, 3, 7} seja um conjunto de dados referente à variável quantitativa X, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A moda do conjunto de dados é igual a 7.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-107",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que {0, 1, 1, 1, 1, 2, 3, 3, 3, 7} seja um conjunto de dados referente à variável quantitativa X, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O primeiro quartil do conjunto de dados é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-108",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que {0, 1, 1, 1, 1, 2, 3, 3, 3, 7} seja um conjunto de dados referente à variável quantitativa X, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O desvio padrão amostral de X é inferior a 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-114",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que uma caixa contenha 10 esferas visualmente indistinguíveis, sendo 6 esferas de aço inoxidável e as outras 4 de aço comum, julgue os próximos itens."
+   }
+  ],
+  "statement": "Considere que um experimento seja realizado da seguinte forma: uma esfera é retirada aleatoriamente da caixa; se ela for de aço comum, o experimento será encerrado imediatamente; se ela for de aço inoxidável, ela será devolvida à caixa, sendo esse processo repetido até que uma bola de aço comum seja retirada da caixa. Nessa situação hipotética, a probabilidade de que o experimento seja encerrado na segunda retirada de uma bola da caixa é inferior a 0,25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-115",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que uma caixa contenha 10 esferas visualmente indistinguíveis, sendo 6 esferas de aço inoxidável e as outras 4 de aço comum, julgue os próximos itens."
+   }
+  ],
+  "statement": "Caso oito esferas sejam retiradas aleatoriamente da caixa de uma só vez, a probabilidade de restar na caixa uma esfera de cada tipo é superior a 0,50.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-116",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que uma caixa contenha 10 esferas visualmente indistinguíveis, sendo 6 esferas de aço inoxidável e as outras 4 de aço comum, julgue os próximos itens."
+   }
+  ],
+  "statement": "Se três esferas forem selecionadas aleatoriamente da caixa, com reposição, a probabilidade de haver uma única esfera de aço comum na amostra será igual a 0,144.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-117",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que E₁ e E₂ sejam eventos mutuamente independentes e que E₁ e E₃ sejam eventos mutuamente excludentes, de maneira que 0 < P(Eₖ) < 1 para todo k ∈ {1, 2, 3, 4}\u0010."
+   }
+  ],
+  "statement": "Se P(E₃) = 0,4, então P(E₁) ≤ 0,6.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-118",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que E₁ e E₂ sejam eventos mutuamente independentes e que E₁ e E₃ sejam eventos mutuamente excludentes, de maneira que 0 < P(Eₖ) < 1 para todo k ∈ {1, 2, 3, 4}\u0010."
+   }
+  ],
+  "statement": "E₁ ⊂ E₂.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-119",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que E₁ e E₂ sejam eventos mutuamente independentes e que E₁ e E₃ sejam eventos mutuamente excludentes, de maneira que 0 < P(Eₖ) < 1 para todo k ∈ {1, 2, 3, 4}\u0010."
+   }
+  ],
+  "statement": "Se P(E₁) = P(E₂) = 0,5, então P(E₁ ∪ E₂) = 0,75.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ },
+ {
+  "id": "antteconomia-2023-120",
+  "exam": "antteconomia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Especialista em Regulação (Economia)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando que E₁ e E₂ sejam eventos mutuamente independentes e que E₁ e E₃ sejam eventos mutuamente excludentes, de maneira que 0 < P(Eₖ) < 1 para todo k ∈ {1, 2, 3, 4}\u0010."
+   }
+  ],
+  "statement": "Se P(E₁) = P(E₃) = 0,1, então P(E₁ ∩ E₃) = 0,01.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_003_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/GAB_DEFINITIVO_951_ANTT_003_01.PDF"
+ }
+]

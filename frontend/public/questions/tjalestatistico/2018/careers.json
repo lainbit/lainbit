@@ -1,0 +1,324 @@
+[
+ {
+  "id": "tjalestatistico-2018-33",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sabe-se que a probabilidade de condenação em 1ª instância, para certo juízo, é igual a 1/5, enquanto a probabilidade de que a decisão seja alterada por um recurso é igual a 1/3. Se, em qualquer caso, as partes estão dispostas a recorrer até a 3ª instância, a probabilidade de que haja uma absolvição é:",
+  "options": [
+   "24/45;",
+   "21/45;",
+   "20/45;",
+   "16/45;",
+   "9/45."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-36",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um tribunal é composto por 5 desembargadores, sendo três mais severos e dois menos rigorosos. Os mais severos não aceitam recursos em 40% dos casos e os outros em apenas 20%. Uma apelação chega ao Tribunal, um desembargador é sorteado e o recurso é negado. A probabilidade de que tenha sido apreciado por um dos menos rigorosos é igual a:",
+  "options": [
+   "2/7;",
+   "3/4;",
+   "5/7;",
+   "1/4;",
+   "1/3."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-39",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam X, Y e W três variáveis que representam quantidades que são, de alguma forma, conhecidas: X = número de crimes cometidos Y = número de crimes notificados W = número de crimes solucionados Adicionalmente são conhecidas as seguintes estatísticas: E(X.Y) = 268, E(W.Y) = 26, E(X.W) = 85, E(X) = 25, E(Y) = 10, E(W) = 3, DP(X) = 5 e DP(W) = DP(Y) = 4 Considerando as tendências lineares entre as variáveis como medidas para fins de avaliações, é correto afirmar que:",
+  "options": [
+   "a relação entre notificados e cometidos é mais fraca do que a observada entre cometidos e solucionados;",
+   "há uma tendência para que um aumento de crimes solucionados afete negativamente o volume de notificações;",
+   "a medida adimensional para a dispersão da quantidade de crimes cometidos é maior do que a de solucionados;",
+   "a medida de associação entre cometidos e notificados é 40% maior do que a medida entre cometidos e solucionados;",
+   "a solução de uma quantidade maior de crimes tende a reduzir a quantidade de crimes cometidos."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-41",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "De um lote de 12 processos, três serão sorteados para fins de avaliação por parte do Conselho Nacional de Justiça (CNJ). Em cinco dos processos originais houve condenação do réu, e nos demais, absolvição. Assim, a probabilidade de que a maior parte dos processos a serem sorteados seja de absolvições é igual a:",
+  "options": [
+   "9/33;",
+   "7/22;",
+   "14/22;",
+   "5/33;",
+   "15/22."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-42",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma sala de espera da Defensoria Pública, 20 pessoas estão aguardando o atendimento. São brasileiros, todos naturais da região sudeste do país. Supondo que o local de nascimento dessas pessoas seja aleatório, a probabilidade de que os três primeiros a serem atendidos tenham nascido em diferentes unidades da federação é igual a:",
+  "options": [
+   "1/4;",
+   "3/5;",
+   "1/2;",
+   "3/4;",
+   "3/8."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-54",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre as propriedades dos estimadores, para pequenas e grandes amostras, é correto afirmar que:",
+  "options": [
+   "a não tendenciosidade é uma condição necessária para a suficiência de um estimador;",
+   "a consistência de um dado estimador pressupõe que a sua tendenciosidade assintótica seja nula;",
+   "a igualdade entre a variância e o limite de Cramér-Rao correspondente é uma condição necessária para a eficiência;",
+   "a eficiência assintótica é uma propriedade baseada na ideia de velocidade de convergência da variância;",
+   "os estimadores robustos são mais apropriados para os casos em que a amostra não contiver outliers."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-55",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O Método de Mínimos Quadrados (MQ), o Método dos Momentos (MM) e o de Máxima Verossimilhança (MV) estão entre os mais usados para estimação pontual de parâmetros. Sobre esses, é correto afirmar que:",
+  "options": [
+   "os estimadores de MM são específicos para a estimação dos momentos centrais da distribuição;",
+   "o Método de MV não se aplica para pequenas amostras, mesmo quando a distribuição da população é conhecida;",
+   "o Método de MQ, quando utilizado para o momento central de segunda ordem, produz um estimador não tendencioso;",
+   "os estimadores de MV, quando aplicados a distribuições da família exponencial, gozam de propriedades assintóticas;",
+   "o Método dos Momentos conduz, invariavelmente, a estimadores não tendenciosos dos parâmetros populacionais."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-58",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A Lei dos Grandes Números se apresenta em duas versões, uma versão forte e outra fraca. Sobre essas duas versões, é correto afirmar que:",
+  "options": [
+   "a lei forte expressa é condição necessária para que se tenha uma convergência em probabilidade;",
+   "a lei fraca é equivalente a uma convergência quase certa;",
+   "a lei fraca pode ser empregada para verificar a propriedade de consistência de estimadores pontuais;",
+   "a lei fraca expressa é condição necessária para que se tenha uma convergência em distribuição;",
+   "a lei forte é usada para mostrar que o conceito frequencial de probabilidade converge para o conceito clássico."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-69",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre a formulação geral de teste de hipóteses, empregando a distribuição Normal, é correto afirmar que:",
+  "options": [
+   "fixo o tamanho da amostra e o valor simulado na região crítica, quanto maior a probabilidade do erro do Tipo I, menor será a do Tipo II;",
+   "os erros do Tipo I e do Tipo II são complementares quando o teste de hipóteses é unicaudal;",
+   "a potência de um teste é uma função monótona quando o teste é do tipo bicaudal;",
+   "em um teste unicaudal, quando o p-valor coincide com o nível de significância, a hipótese nula é rejeitada;",
+   "tanto a rejeição quanto a não rejeição da hipótese nula implicam a geração de evidências estatísticas."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-71",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os pressupostos do modelo de regressão linear simples estão relacionados às propriedades dos estimadores de Mínimos Quadrados Ordinários (MQO), Melhor Estimador Linear Não Tendencioso (BLUE) e Máxima Verossimilhança (MV). Sobre essas vinculações, é correto afirmar que:",
+  "options": [
+   "a construção dos estimadores BLUE e MV usa diretamente os pressupostos, enquanto de MQO não;",
+   "a normalidade dos erros pode ser dispensada para garantir as propriedades assintóticas dos estimadores de MQO;",
+   "a eficiência dos estimadores de MQO não depende da identidade com os estimadores BLUE correspondentes;",
+   "os pressupostos da heterocedasticidade e da autocorrelação nula são essenciais à consistência dos estimadores de MV;",
+   "o pressuposto de que a variável explicativa é do tipo não estocástica impacta a consistência dos estimadores de MQO e MV, poupando os estimadores BLUE."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-73",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No caso da seleção de Modelos de Regressão Múltipla por meio do grau de aderência e do nível de captura das variações da variável explicada, alguns cuidados devem ser tomados. Dentre esses, cabe destacar que:",
+  "options": [
+   "a introdução de uma variável explicativa pode reduzir o grau de aderência medido pelo coeficiente de determinação;",
+   "a relação de causa e efeito entre as variáveis do modelo pode ser assegurada por estatísticas R2 e F-Snedecor elevadas;",
+   "ao contrário do coeficiente R2 clássico, o R2 ajustado tem um padrão monótono à variação do número de regressores;",
+   "em regressões que não apresentem intercepto, a relevância do R2 para a avaliação do modelo fica amplificada;",
+   "o R2 ajustado penaliza a introdução de novos regressores, mas ainda assim pode sinalizar uma melhoria do modelo."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-75",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A multicolinearidade é uma das dificuldades que pode ocorrer no processo de estimação de Modelos de Regressão Múltipla. Em casos mais severos, a multicolinearidade chega a impossibilitar a obtenção de estimativa, mas mesmo quando tal não se dá, outros problemas podem advir. Como exemplo, seria possível dizer que:",
+  "options": [
+   "os estimadores de mínimos quadrados dos parâmetros tornam-se menos eficientes, por aumento das variâncias;",
+   "algumas das variáveis perdem por completo a sua capacidade de explicar o comportamento da variável dependente;",
+   "o resultado da inferência estatística sobre o modelo torna-se menos confiável, por viés da estatística F-Snedecor;",
+   "é necessário usar a estatística t-Student para testar as variáveis e retirar do modelo aquelas menos significativas;",
+   "os resultados da inferência do modelo como um todo e sobre os parâmetros, individualmente, podem ser inconsistentes."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-78",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para o planejamento de uma pesquisa de campo, do ponto de vista estatístico, existem três aspectos fundamentais a definir, quais sejam: a população alvo, o modo de seleção e o tamanho da amostra. Esses aspectos estão logicamente interligados e sobre eles é correto afirmar que:",
+  "options": [
+   "a pesquisa por conglomerados tende a ampliar o tamanho de amostra necessário;",
+   "os indivíduos que serão alvo da pesquisa não precisam de uma característica em comum para delimitar população;",
+   "em comum, os modos de seleção demandam a existência de um cadastro exaustivo;",
+   "o cálculo do tamanho da amostra depende do conhecimento a respeito do tamanho da população;",
+   "mesmo quando a população é finita, é possível sortear uma amostra grande, com probabilidades de ocorrência iguais."
+  ],
+  "answer": "E",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjalestatistico-2018-80",
+  "exam": "tjalestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A seleção amostral pode ser feita, em geral, por dois métodos. As amostras podem ser probabilísticas e não probabilísticas. No caso de amostras não probabilísticas há uma preocupação com a representatividade, mas sem garantias da aleatoriedade. Sobre esse tipo de seleção, é correto afirmar que:",
+  "options": [
+   "a probabilidade de seleção tem distribuição hipergeométrica;",
+   "a amostragem por julgamento é recomendada para os casos em que a população em estudo é grande;",
+   "é frequentemente aplicada naqueles casos em que uma parte relevante da população está inacessível;",
+   "a amostragem por cotas guarda semelhança com a seleção por conglomerados, em razão da homogeneidade dos grupos;",
+   "em levantamentos quantitativos a amostragem em Bola de Neve se destaca entre os métodos não probabilísticos."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/tjal/TJ_AL_2018_Analista_Judiciario_-_Apoio_Especializado_-__Estatistica_(AJ-ESTAT)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/tjal/tjal2018_gabarito_definitivo.pdf"
+ }
+]

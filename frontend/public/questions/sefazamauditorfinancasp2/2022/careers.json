@@ -1,0 +1,209 @@
+[
+ {
+  "id": "sefazamauditorfinancasp2-2022-9",
+  "exam": "sefazamauditorfinancasp2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Finanças e Controle do Tesouro Estadual",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária, que presta serviços de consultoria, apresentou os seguintes saldos em sua Demonstração do Resultado do Exercício, em 31/12/X0:"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Receita de serviços: R$500.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Descontos concedidos: R$15.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Abatimentos: R$10.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Juros auferidos: R$50.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Prêmio de resgate de debêntures: R$16.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Receita com equivalência patrimonial: R$20.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Receita de títulos vinculados ao mercado aberto: R$21.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Custo dos Serviços Prestados: R$200.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Despesas gerais: R$80.000;"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Comissões e despesas bancárias: R$8.000; e"
+   },
+   {
+    "text": ""
+   },
+   {
+    "text": "Variações monetárias das obrigações: R$18.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o resultado financeiro da sociedade empresária, em 31/12/X0.",
+  "options": [
+   "R$9.000.",
+   "R$32.000.",
+   "R$38.000.",
+   "R$46.000.",
+   "R$54.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_financas_e_controle_do_tesouro_estadual_tardecns202_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sefazamauditorfinancasp2-2022-10",
+  "exam": "sefazamauditorfinancasp2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Finanças e Controle do Tesouro Estadual",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma sociedade empresária, que trabalha com a revenda de mercadorias, está localizada em um país onde a inflação é de 30% ao ano."
+   },
+   {
+    "text": "Em 01/01/X1, seu estoque, que era avaliado pelo método PEPS (primeiro que entra, primeiro que sai), passou a ser avaliado pelo custo médio ponderado móvel."
+   }
+  ],
+  "statement": "Ao refazer suas demonstrações contábeis referentes ao ano de X0 pelo método do Custo Médio, em comparação ao método PEPS, e considerando que o custo de compra do produto segue a inflação do país, foi constatado que",
+  "options": [
+   "o lucro bruto era maior.",
+   "o lucro líquido era maior.",
+   "a receita de vendas era maior.",
+   "o custo das mercadorias vendidas era menor.",
+   "a despesa com imposto sobre a renda e com contribuição social era menor."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_financas_e_controle_do_tesouro_estadual_tardecns202_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sefazamauditorfinancasp2-2022-11",
+  "exam": "sefazamauditorfinancasp2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Finanças e Controle do Tesouro Estadual",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 26 (R1) - Apresentação das Demonstrações Contábeis, a entidade deve divulgar suas demonstrações contábeis, quando não forem elaboradas de acordo com o seguinte pressuposto:",
+  "options": [
+   "continuidade.",
+   "neutralidade.",
+   "conservadorismo.",
+   "essência sobre a forma.",
+   "regime de competência."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_financas_e_controle_do_tesouro_estadual_tardecns202_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sefazamauditorfinancasp2-2022-12",
+  "exam": "sefazamauditorfinancasp2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Finanças e Controle do Tesouro Estadual",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade adquire mercadorias para revenda no valor de R$50.000 à vista. A alíquota incidente do ICMS é de 18%."
+   }
+  ],
+  "statement": "Assinale a opção que indica os lançamentos contábeis na entidade, no momento da compra.",
+  "options": [
+   "D – Estoque: R$50.000. C - ICMS a recuperar: R$9.000. C – Caixa: R$41.000.",
+   "D – Estoque: R$50.000. D - ICMS a recuperar: R$9.000. C - ICMS a pagar: R$9.000. C – Caixa: R$50.000.",
+   "D – Estoque: R$50.000. D - ICMS a recuperar: R$9.000. C – Caixa: R$59.000.",
+   "D – Estoque: R$41.000. D - ICMS a recuperar: R$9.000. C – Caixa: R$50.000.",
+   "D – Estoque: R$41.000. C - ICMS a pagar: R$9.000. C – Caixa: R$32.000."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_financas_e_controle_do_tesouro_estadual_tardecns202_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "sefazamauditorfinancasp2-2022-38",
+  "exam": "sefazamauditorfinancasp2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor de Finanças e Controle do Tesouro Estadual",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O módulo Scorecard and Strategy Management do Business Intelligence Enterprise Edition da Oracle permite que analistas desenvolvam Balanced Scorecards."
+   },
+   {
+    "text": "O módulo fornece perspectivas padrão, em que o analista poderá definir estratégias e estruturas que assegurem estabilidade e sucesso em todas as perspectivas do negócio."
+   }
+  ],
+  "statement": "As quatro perspectivas padrão são",
+  "options": [
+   "econômica – financeira – custos – KPI.",
+   "econômica – cliente – materiais – desempenho.",
+   "econômica – cliente – fluxo de trabalho – crescimento.",
+   "financeira – cliente – parceiros – aprendizado e crescimento.",
+   "financeira – cliente – processo interno – aprendizado e crescimento. Administração Financeira e"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor_de_financas_e_controle_do_tesouro_estadual_tardecns202_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/sefazam2022_gabarito_definitivo.pdf"
+ }
+]

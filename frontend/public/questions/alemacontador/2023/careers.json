@@ -1,0 +1,645 @@
+[
+ {
+  "id": "alemacontador-2023-31",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "João trabalha na Cia X. Seu salário mensal, que é pago no último dia do mês trabalhado, é de R$15.000."
+   },
+   {
+    "text": "Em janeiro de X0, João obteve um adiantamento de R$5.000 com a empresa, para ser descontado do salário de março."
+   }
+  ],
+  "statement": "Assinale a opção que indica os lançamentos contábeis realizados em 31/03/X0:",
+  "options": [
+   "D- Despesa de salários R$10.000 C- Disponibilidades R$10.000",
+   "D- Despesa de saláriosR$15.000 C- Disponibilidades R$15.000",
+   "D- Despesa de salários R$10.000 D- Adiantamento a empregados R$5.000 C- Disponibilidades R$15.000",
+   "D- Despesa de salários R$15.000 C- Disponibilidades R$10.000 C- Despesa a pagar R$5.000",
+   "D- Despesa de salários R$15.000 C- Disponibilidades R$10.000 C- Adiantamentos a empregados R$5.000"
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-32",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "As despesas com propaganda podem ser contabilizadas, na Demonstração do Resultado do Exercício, como despesas de venda ou como despesas administrativas."
+   }
+  ],
+  "statement": "Em relação à diferenciação na contabilização, assinale a afirmativa correta.",
+  "options": [
+   "Quando a propaganda é de um produto, será despesa de venda, quando diz respeito a vários produtos, será despesa administrativa.",
+   "Quando a propaganda é vinculada a um exercício social, será despesa de venda, quando a mais de um exercício, será despesa administrativa.",
+   "Quando a propaganda é direcionada a um meio de comunicação, será despesa de venda, quando a vários meios digitais , será despesa administrativa.",
+   "Quando a propaganda é vinculada à promoção de vendas de produtos será despesa de venda, quando representa propaganda institucional, será despesa administrativa.",
+   "Quando a propaganda é realizada após do lançamento do produto, será despesa de venda , quando é realizada antes do lançamento do produto, é despesa administrativa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-33",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Na constituição de uma empresa, foi definido que o capital autorizado seria de R$800.000. Deste, foram subscritos R$650.000."
+   },
+   {
+    "text": "Em 31/12/X0, o capital a integralizar era de R$80.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica o capital social realizado da empresa em 31/12/X0:",
+  "options": [
+   "R$150.000",
+   "R$570.000",
+   "R$650.000",
+   "R$720.000",
+   "R$800.000"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-34",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/01/X0, uma sociedade empresária adquiriu, por R$200.000 à vista, uma máquina para utilizar em seus negócios. O frete da máquina foi de R$1.000 e a sua instalação de R$4.000. Na data, foi estimado que a máquina poderia produzir 20.000 unidades do produto “abc”, sendo a produção estimada do seguinte modo:"
+   },
+   {
+    "text": "Ano Produção"
+   },
+   {
+    "text": "X0 2.000"
+   },
+   {
+    "text": "X1 4.000"
+   },
+   {
+    "text": "X2 8.000"
+   },
+   {
+    "text": "X3 3.000"
+   },
+   {
+    "text": "X4 2.000"
+   },
+   {
+    "text": "X5 1.000"
+   },
+   {
+    "text": "A sociedade empresária inicialmente depreciava os seus ativos imobilizados pelo método dos benefícios gerados."
+   },
+   {
+    "text": "Em 01/01/X3, os contadores da sociedade empresária julgaram que seria mais adequado depreciar os seus ativos imobilizados de acordo com o método da linha reta. Na data, foi estimado que a máquina poderia ser utilizada por mais 5 anos a partir desta data, sendo o valor residual zero."
+   }
+  ],
+  "statement": "Assinale a opção que indica a depreciação acumulada da máquina em 31/12/X4.",
+  "options": [
+   "R$164.000.",
+   "R$166.100.",
+   "R$168.100.",
+   "R$190.000.",
+   "R$194.750."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-35",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a Lei nº 6.404/1976 e modificações, o saldo das reservas de lucros, exceto as para contingências, de incentivos fiscais e de lucros a realizar, não poderá ultrapassar o capital social."
+   },
+   {
+    "text": "Atingindo esse limite, a assembleia deverá deliberar sobre a aplicação do excesso."
+   }
+  ],
+  "statement": "A aplicação poderá ser feita",
+  "options": [
+   "na liquidação de passivos ou na compra de ativos.",
+   "no aumento do capital social ou na compra de ações em tesouraria.",
+   "na constituição de reservas de lucros para expansão ou na compra de ações em tesouraria.",
+   "na constituição de reservas de lucros para expansão ou na distribuição de dividendos.",
+   "no aumento do capital social ou na distribuição de dividendos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-36",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 01/01/X0, uma editora brasileira adquiriu os direitos autorais de uma coleção de livros franceses por R$300.000. O contrato tinha vigência de 5 anos a partir de 01/07/X0, quando o primeiro livro ficou pronto para ser lançado. A editora contratou um profissional para traduzir o primeiro livro; ele recebeu R$30.000 pelo serviço. Além disso, a editora organizou uma festa de lançamento do livro, na qual foram gastos R$20.000."
+   },
+   {
+    "text": "A editora amortiza os seus contratos de direitos autorais de acordo com o método da linha reta."
+   }
+  ],
+  "statement": "Assinale a opção que indica a despesa de amortização dos direitos autorais do livro em 31/12/X0.",
+  "options": [
+   "R$30.000.",
+   "R$33.000.",
+   "R$60.000.",
+   "R$66.000.",
+   "R$70.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-37",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Cia. Azul possui 85% de participação na Cia. Branca, contabilizando o investimento pelo método da equivalência patrimonial."
+   },
+   {
+    "text": "Em 31/12/X0, a Cia. Branca distribuiu à Cia Azul dividendos no valor de R$40.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização dos dividendos recebidos nas demonstrações contábeis da Cia. Azul em 31/12/X0, em contrapartida ao aumento de caixa.",
+  "options": [
+   "Aumento no Passivo.",
+   "Redução em Investimentos.",
+   "Aumento em Investimentos.",
+   "Aumento em Patrimônio Líquido.",
+   "Redução no Patrimônio Líquido."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-38",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com o intuito de aumentar o seu saldo em caixa, uma sociedade empresária emitiu, em 01/01/X0, ações, captando R$150.000 e debêntures, captando R$80.000."
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização do aumento em caixa e equivalentes de caixa, ocasionado pelas duas emissões, na Demonstração dos Fluxos de Caixa da sociedade empresária no ano de X0.",
+  "options": [
+   "Fluxo de caixa gerado pela atividade operacional: R$230.000.",
+   "Fluxo gerado pela atividade de investimentos: R$230.000.",
+   "Fluxo de caixa gerado pela atividade de financiamento: R$230.000.",
+   "Fluxo de caixa gerado pela atividade de investimento: R$150.000 e pela atividade operacional: R$80.000.",
+   "Fluxo de caixa gerado pela atividade de financiamento: R$150.000 e pela atividade de investimento: R$80.000."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-39",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade possui contas bancárias em três diferentes instituições. Em 31/12/X0, os saldos eram os seguintes:"
+   },
+   {
+    "text": "Banco Saldo da conta"
+   },
+   {
+    "text": "Alfa R$ 20.000"
+   },
+   {
+    "text": "Beta R$ 18.000"
+   },
+   {
+    "text": "Gama -R$ 10.000"
+   }
+  ],
+  "statement": "Assinale a opção que indica a contabilização da conta no banco Gama no balanço patrimonial da entidade.",
+  "options": [
+   "Passivo circulante.",
+   "Ativo circulante.",
+   "Redutora do ativo circulante.",
+   "Ativo realizável a longo prazo.",
+   "Redutora do ativo realizável a longo prazo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-41",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a Lei nº 6.404/1976 e modificações, as operações de incorporação, fusão e cisão serão submetidas à deliberação da assembleia-geral das companhias interessadas mediante explicação, na qual serão expostos os pontos a seguir, à exceção de um. Assinale-o.",
+  "options": [
+   "O efeito estimado nas cotações futuras das ações na bolsa de valores.",
+   "Os motivos ou fins da operação e o interesse da companhia na sua realização.",
+   "O valor de reembolso das ações a que terão direito os acionistas dissidentes.",
+   "As ações que os acionistas preferenciais receberão e as razões para a modificação dos seus direitos, se prevista.",
+   "A composição, após a operação, segundo espécies e classes das ações, do capital das companhias que deverão emitir ações em substituição às que se deverão extinguir."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-42",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A incorporação, fusão ou cisão da companhia emissora de debêntures em circulação dependerá da prévia aprovação dos debenturistas, reunidos em assembleia especialmente convocada com esse fim."
+   }
+  ],
+  "statement": "Se for assegurado aos debenturistas que o desejarem, durante o prazo mínimo de 6 meses a contar da data da publicação das atas das assembleias relativas à operação, o resgate das debêntures de que forem titulares",
+  "options": [
+   "a aprovação pela assembleia será dispensada.",
+   "a incorporação, fusão ou cisão será antecipada.",
+   "uma auditoria de caráter especial será realizada.",
+   "uma demonstração financeira intermediária deverá ser publicada.",
+   "a avaliação da debênture será baseada na forma, em detrimento à essência."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-45",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O leilão representa uma modalidade de licitação. Ele será precedido da divulgação do edital em sítio eletrônico oficial, que conterá os aspectos a seguir, à exceção de um. Assinale-o.",
+  "options": [
+   "A indicação do lugar onde estão os móveis, os veículos e os semoventes.",
+   "A especificação de eventuais ônus, gravames ou pendências existentes sobre os bens a serem leiloados.",
+   "A denominação dos antigos proprietários dos bens e o motivo pelo qual os mesmos estão sendo leiloados.",
+   "A descrição do bem, com suas características, e, no caso de imóvel, sua situação e suas divisas, com remissão à matrícula e aos registros.",
+   "O valor pelo qual o bem foi avaliado, o preço mínimo pelo qual poderá ser alienado, as condições de pagamento e, se for o caso, a comissão do leiloeiro designado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-46",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em relação à diferenciação entre os custos e as despesas em uma empresa industrial, assinale a afirmativa correta.",
+  "options": [
+   "Os custos representam gastos, enquanto as despesas são desembolsos.",
+   "Os custos representam o evento econômico, enquanto as despesas o evento financeiro.",
+   "Os custos são considerados investimentos, enquanto as despesas são consideradas perdas.",
+   "Os custos relacionam-se ao processo produtivo, enquanto as despesas estão principalmente relacionadas com as áreas comercial e administrativa.",
+   "Os custos são contabilizados de acordo com ao regime de competência, enquanto as despesas com o regime de caixa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-47",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma entidade utiliza o custeio por absorção. A entidade incorre nos seguintes custos e despesas em seu processo operacional: custos diretos, custos indiretos e despesas de vendas."
+   }
+  ],
+  "statement": "De acordo com o método do custeio por absorção, são alocados aos produtos",
+  "options": [
+   "os custos diretos, apenas.",
+   "os custos indiretos, apenas.",
+   "os custos diretos e indiretos, apenas.",
+   "os custos diretos e as despesas de vendas, apenas.",
+   "os custos diretos, os custos indiretos e as despesas de vendas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-51",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Um marco para a evolução da Contabilidade foi o processo de convergência das normas contábeis às normas internacionais."
+   },
+   {
+    "text": "Em relação às consequências ao processo de convergência das normas contábeis, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V):"
+   },
+   {
+    "text": "( ) Aumento do custo do capital que deriva da processo."
+   },
+   {
+    "text": "( ) Redução de riscos nos investimentos internacionais, sob a forma de empréstimo financeiro ou sob a forma de participação societária."
+   },
+   {
+    "text": "( ) Maior facilidade de comunicação internacional no mundo dos negócios com o uso de uma linguagem contábil mais homogênea."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V – V – V.",
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – V.",
+   "F – F – V."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-52",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a NBC TG Estrutura Conceitual- Estrutura Conceitual para Relatório Financeiro, os investidores, credores por empréstimos e outros credores, existentes e potenciais, representam os principais usuários aos quais se destinam os relatórios financeiros para fins gerais."
+   }
+  ],
+  "statement": "De acordo com a norma, a administração da entidade que reporta não é considerada usuário primário, uma vez que",
+  "options": [
+   "pode obter internamente as informações financeiras de que precisa.",
+   "é a responsável direta pela elaboração destes relatórios financeiros.",
+   "tem necessidades de informação diferentes e possivelmente conflitantes em relação aos demais usuários.",
+   "sua necessidade é mais restrita e específica, enquanto os relatórios financeiros são mais abrangentes.",
+   "trabalha com representações exatas, enquanto os relatórios financeiros baseiam-se em estimativas, julgamentos e modelos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-53",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a NBC TG Estrutura Conceitual- Estrutura Conceitual para Relatório Financeiro, ativo é um direito que tem o potencial de produzir benefícios econômicos, presente e controlado pela entidade, como resultado de eventos passados."
+   }
+  ],
+  "statement": "As opções a seguir indicam exemplos de direitos que representam ativos reconhecidos pela Contabilidade e que correspondem à obrigação de outra parte, à exceção de uma. Assinale-a.",
+  "options": [
+   "Direitos de receber caixa.",
+   "Direitos de receber produtos ou serviços.",
+   "Direitos de influenciar a tomada de decisões estratégicas.",
+   "Direitos de trocar recursos econômicos com outra parte em condições favoráveis.",
+   "Direitos de beneficiar-se de obrigação de outra parte para transferir um recurso econômico se ocorrer evento futuro incerto especificado."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-56",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "A fim de antecipar fluxo de caixa, uma empresa comercial privada descontou uma duplicata de R$ 60.000,00 junto a uma instituição financeira."
+   },
+   {
+    "text": "Nessa operação, após descontados os juros, o IOF devido e a taxa de administração de R$ 80,00, a empresa recebeu R$ 52.000,00 líquidos. A instituição financeira desconta duplicatas a juros simples de 1,8% ao mês. O IOF é cobrado por meio de duas alíquotas que incidem sobre o valor da duplicata:"
+   },
+   {
+    "text": "I. a primeira, fixada em 0,38%;"
+   },
+   {
+    "text": "II. a segunda, de 0,0041% ao dia."
+   }
+  ],
+  "statement": "Considerando-se o mês comercial, conclui-se que a duplicata foi descontada com um prazo de antecedência",
+  "options": [
+   "menor do que 120 dias.",
+   "maior do que 120 dias e menor do que 150 dias.",
+   "maior do que 150 dias e menor do que 180 dias.",
+   "maior do que 180 dias e menor do que 210 dias.",
+   "maior do que 210 dias."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-57",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um empréstimo foi concedido para ser quitado em 4 prestações mensais, iguais e consecutivas no valor de R$ 6.615,00, sendo a primeira delas paga um mês após a contratação do empréstimo. Entretanto, esse primeiro pagamento não foi efetuado na data prevista. Na data do pagamento da 2ª prestação, o devedor decide quitar toda a sua dívida, pagando os atrasados, a prestação vigente e trazendo os pagamentos futuros a valor presente. Os juros contratados são de 5% ao mês e o credor cobra, em caso de atraso, apenas multa moratória fixa de 2% sobre o valor atrasado."
+   }
+  ],
+  "statement": "Para quitar a sua dívida, o devedor precisará pagar",
+  "options": [
+   "R$ 25.662,30.",
+   "R$ 25.860,75.",
+   "R$ 25.993,05.",
+   "R$ 26.000,00.",
+   "R$ 26.042,05."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-58",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma aplicação sofre capitalização composta diariamente. Após 60 dias, o rendimento dessa aplicação foi de 0,54% a.m. Considerando o mês comercial, a taxa mensal efetiva dessa operação foi",
+  "options": [
+   "1,00018 30 – 1",
+   "1,00018 60 – 1",
+   "1,00009 30 – 1",
+   "1,00009 60 – 1",
+   "0,0054"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ },
+ {
+  "id": "alemacontador-2023-59",
+  "exam": "alemacontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Técnico de Gestão (Contador)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um capital de R$ 32.400,00 é aplicado à taxa composta de 20% ao ano, durante dois anos e três meses. Se esse valor fosse submetido à convenção linear, o montante final seria, com relação ao montante obtido na aplicação original,"
+   }
+  ],
+  "statement": "[Dado: 1,20 2,25 = 1,507]",
+  "options": [
+   "R$ 1.620,00 maior.",
+   "R$ 324,00 menor.",
+   "R$ 324,00 maior.",
+   "R$ 162,00 menor.",
+   "R$ 162,00 maior."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-tecnico-de-gestao-administrativa-contadorcns112-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/alema-2023-gabarito-final-para-publicacao-retificado-04.10.2023.pdf"
+ }
+]

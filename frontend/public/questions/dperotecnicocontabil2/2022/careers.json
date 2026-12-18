@@ -1,0 +1,932 @@
+[
+ {
+  "id": "dperotecnicocontabil2-2022-19",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação a conceitos, objetivos e finalidade da contabilidade, julgue os próximos itens."
+   },
+   {
+    "text": "I O principal objetivo da contabilidade inclui fornecer informação útil ao usuário, para a tomada de decisão."
+   },
+   {
+    "text": "II Não é finalidade da contabilidade controlar o patrimônio da instituição, pois isso cabe aos sistemas de inventário."
+   },
+   {
+    "text": "III A contabilidade tem a responsabilidade de criar o sistema gerencial para apuração de custos."
+   },
+   {
+    "text": "IV A principal função da contabilidade é apurar os tributos federais, estaduais e municipais."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item I está certo.",
+   "Apenas os itens II e III estão certos.",
+   "Apenas os itens II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-20",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O patrimônio líquido de uma entidade é composto por",
+  "options": [
+   "reservas, capital social e inventário.",
+   "reservas, capital social e financiamentos.",
+   "imobilizado, capital social e inventário.",
+   "reservas, capital social e aporte dos sócios.",
+   "imobilizado, caixa e capital social."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-21",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ocorre melhora no patrimônio líquido da empresa quando há",
+  "options": [
+   "venda de imobilizado pelo valor contábil.",
+   "reversão da provisão de contingência por decisão judicial favorável.",
+   "ganho de capital em função da valorização das ações próprias negociadas em bolsa de valores.",
+   "recebimento de vendas a prazo.",
+   "pagamento de fornecedores de acordo com o prazo contratual."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-22",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A próxima tabela apresenta as contas de determinada empresa."
+   },
+   {
+    "text": "conta valor (em R$)"
+   },
+   {
+    "text": "ações em tesouraria 50.000,00"
+   },
+   {
+    "text": "capital social 180.000,00"
+   },
+   {
+    "text": "clientes 82.000,00"
+   },
+   {
+    "text": "depreciação acumulada 35.000,00"
+   },
+   {
+    "text": "disponível 10.000,00"
+   },
+   {
+    "text": "empréstimos para coligada 23.000,00"
+   },
+   {
+    "text": "estoques 40.000,00"
+   },
+   {
+    "text": "fornecedores 20.000,00"
+   },
+   {
+    "text": "imobilizado 105.000,00"
+   },
+   {
+    "text": "reserva de capital 15.000,00"
+   },
+   {
+    "text": "reserva legal 12.000,00"
+   },
+   {
+    "text": "reserva de lucro 20.000,00"
+   }
+  ],
+  "statement": "De acordo com a equação fundamental da contabilidade, o passivo dessa empresa é igual a",
+  "options": [
+   "R$ 20.000,00.",
+   "R$ 28.000,00.",
+   "R$ 68.000,00.",
+   "R$ 40.000,00.",
+   "R$ 48.000,00."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-23",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação aos atos e fatos administrativos, assinale a opção correta.",
+  "options": [
+   "A compra de estoque é um fato misto, pois aumenta o estoque no ativo e o fornecedor no passivo.",
+   "A compra de imobilizado mediante financiamento bancário é considerada um fato permutativo do ativo.",
+   "O aporte de capital dos sócios é um fato modificativo da estrutura de capital.",
+   "O passivo aumenta quando dívidas são contraídas no sistema financeiro, o que é considerado um fato permutativo.",
+   "O recebimento de clientes é um fato modificativo do ativo, pois aumenta o caixa na totalidade da venda."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-24",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na equação patrimonial,",
+  "options": [
+   "o ativo está inversamente relacionado ao passivo.",
+   "o ativo está inversamente relacionado ao patrimônio líquido.",
+   "o patrimônio líquido está diretamente relacionado ao ativo.",
+   "o passivo está diretamente relacionado ao patrimônio líquido.",
+   "o patrimônio líquido está diretamente relacionado ao passivo."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-25",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A respeito das contas de receitas e despesas, assinale a opção correta.",
+  "options": [
+   "Receitas representam o reconhecimento de um passivo, com o aumento de obrigações a serem cumpridas para com os clientes.",
+   "Despesa representa a entrada de elementos no ativo, sob a forma de dinheiro ou de direitos a receber.",
+   "As contas de receitas e despesas, denominadas contas patrimoniais, são encerradas no final do período, para a apuração do resultado.",
+   "As contas de despesas são de natureza credora e as contas de receita são de natureza devedora.",
+   "As contas de receitas e de despesas são contas de resultado, também denominadas de contas temporárias, pois seus saldos são encerrados para apurar o resultado da entidade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-26",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que indica apenas contas credoras.",
+  "options": [
+   "bancos, terrenos e patentes",
+   "promissórias a pagar, lucros acumulados e capital",
+   "duplicatas a receber, patentes e edificações",
+   "despesa de salários, empréstimos e capital",
+   "bancos, equipamentos e caixa"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-27",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação aos registros contábeis e ao plano de contas, assinale a opção correta.",
+  "options": [
+   "No momento da contratação de funcionários, deve ser feito o respectivo registro contábil no passivo, na conta salários a pagar.",
+   "O aporte de capital por meio de ativo imobilizado não deve ser registrado na empresa, pois os sócios são os proprietários de suas quotas.",
+   "Quando do recebimento da proposta de venda de produtos do fornecedor, com oferta de desconto por grande quantidade comprada, deve ser feito o respectivo registro no passivo.",
+   "A venda de imóvel próprio da empresa mediante financiamento bancário pelo comprador não constitui fato contábil passível de registro.",
+   "A mudança patrimonial de empresa controlada é passível de registro contábil na controladora, em função do método de equivalência patrimonial."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-28",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Entre as contas do ativo, são de natureza credora as contas",
+  "options": [
+   "cheques a compensar e investimento em coligadas.",
+   "depreciação acumulada e investimentos em coligadas.",
+   "cheques a compensar e clientes.",
+   "depreciação acumulada e provisão para devedores duvidosos.",
+   "títulos e valores mobiliários e reserva de capital."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-29",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ao efetuar a escrituração contábil no livro diário, o contador deve informar, entre outros itens, a data em que o fato contábil ocorreu,",
+  "options": [
+   "a conta devedora, a conta credora, o histórico que represente a essência econômica da transação e o saldo das contas debitadas e creditadas.",
+   "os valores debitados e creditados e o saldo das contas.",
+   "o valor do registro contábil e o saldo das contas.",
+   "a conta devedora, a conta credora, o histórico que represente a essência econômica da transação e o valor do registro contábil.",
+   "a relação das contas patrimoniais e de resultados e respectivos saldos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-30",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No dia 3/4/2021, determinada empresa comprou, a prazo, no valor de R$ 3.000,00, mercadorias para revenda. Ao registrar o fato contábil, o contador fez equivocadamente o seguinte lançamento."
+   },
+   {
+    "text": "D – Estoque de mercadorias R$ 30.000,00"
+   },
+   {
+    "text": "C – Fornecedores R$ 30.000,00"
+   }
+  ],
+  "statement": "Nessa situação hipotética, para retificar corretamente o lançamento efetuado, o contador deve fazer um lançamento de",
+  "options": [
+   "estorno, debitando à conta Fornecedores e creditando à conta Estoque de mercadorias R$ 30.000,00, sem nenhum outro lançamento complementar.",
+   "correção, debitando à conta Estoque de mercadorias e creditando à conta Fornecedores R$ 3.000,00.",
+   "complementação, debitando à conta Estoque de mercadorias e creditando à conta Fornecedores R$ 27.000,00.",
+   "complementação, debitando à conta Fornecedores e creditando à conta Estoque de mercadorias R$ 27.000,00.",
+   "estorno, debitando à conta Fornecedores e creditando à conta Estoque de mercadorias R$ 27.000,00."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-31",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Em 1.º/7/2019, os sócios de uma empresa decidiram aumentar o capital da empresa com a integralização de R$ 10.000,00 em moeda corrente e a transferência de um automóvel avaliado em R$ 15.000,00."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o fato contábil gerou um lançamento de",
+  "options": [
+   "primeira fórmula, com uma conta debitada e uma conta creditada.",
+   "segunda fórmula, com mais de uma conta debitada e só uma conta creditada.",
+   "terceira fórmula, com uma conta debitada e mais de uma conta creditada.",
+   "terceira fórmula, com mais de uma conta debitada e só uma conta creditada.",
+   "quarta fórmula, com mais de uma conta debitada e mais de uma conta creditada."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-32",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que mostra o evento que, ao ser registrado por uma contabilidade que utiliza o método das partidas dobradas para registrar os fatos contábeis, altera a situação líquida da empresa.",
+  "options": [
+   "constituição de reserva de lucro",
+   "recebimento de duplicatas",
+   "obtenção de empréstimo",
+   "compra de estoque a prazo",
+   "venda de mercadorias à vista"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-33",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Certa empresa efetuou a compra de mercadoria a prazo. O boleto decorrente dessa compra era de R$ 20.000,00 e previa juros de 5% ao mês. O pagamento desse boleto foi feito com três dias de atraso."
+   }
+  ],
+  "statement": "Considerando essa situação hipotética, assinale a opção que mostra o correto lançamento contábil, com valores em reais, correspondente à operação em questão.",
+  "options": [
+   "D – Fornecedores 20.000,00 D – Juros ativos 100,00 C – Disponível 20.100,00",
+   "D – Fornecedores 20.000,00 C – Juros passivos 100,00 C – Disponível 19.900,00",
+   "D – Fornecedores 20.000,00 D – Juros passivos 100,00 C – Disponível 20.100,00",
+   "D – Fornecedores 20.000,00 D – Juros passivos 33,33 C – Disponível 20.033,33",
+   "D – Fornecedores 20.000,00 D – Juros ativos 33,33 C – Disponível 20.033,33"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-34",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção que apresenta corretamente o registro contábil gerado, quando da venda de mercadoria, pelo pagamento de frete para a entrega da mercadoria ao cliente.",
+  "options": [
+   "D – Despesa de venda C – Disponibilidade",
+   "D – Estoque de mercadorias C – Disponibilidade",
+   "D – Frete a pagar C – Disponibilidade",
+   "D – Estoque de mercadorias C – Contas a pagar",
+   "D – Despesa de venda C – Contas a pagar"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-35",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No dia 5/1/2021, determinada empresa comprou 10 camisetas por R$ 5,00 cada, para revenda. Ao receber o pedido, a empresa devolveu duas dessas camisetas, por estarem com defeito, e efetuou o respectivo registro na escrituração. No dia 20/1/2021, a empresa fez o pagamento antecipado dessa compra e recebeu um desconto condicional de 5%."
+   }
+  ],
+  "statement": "Considerando essa situação hipotética, assinale a opção que mostra o lançamento correto que a empresa deve ter registrado no dia 20/1/2021.",
+  "options": [
+   "D – Fornecedores 40,00 C – Disponível 38,00 C – Desconto financeiro obtido 2,00",
+   "D – Fornecedores 38,00 D – Desconto financeiro obtido 2,00 C – Disponível 40,00",
+   "D – Fornecedores 40,00 C – Disponível 40,00",
+   "D – Fornecedores 50,00 C – Disponível 47,50 C – Desconto financeiro obtido 2,50",
+   "D – Fornecedores 38,00 C – Disponível 38,00"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-36",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa efetuou, em 30/6/2021, o pagamento, em dinheiro, de R$ 12.000,00, correspondentes a 12 meses de aluguel de uma sala comercial, imediatamente ocupada pela empresa."
+   }
+  ],
+  "statement": "Considerando que se trata de despesa relevante para a empresa e que o seu exercício social vai do dia 1.º de janeiro a 31 de dezembro de cada ano, assinale a opção correta, referente à situação hipotética apresentada.",
+  "options": [
+   "A empresa tinha de efetuar o seguinte lançamento em 30/6/2021. D – Despesa de aluguel 12.000 C – Caixa 12.000",
+   "A empresa tinha de efetuar o seguinte lançamento em 30/6/2021. D – Despesa antecipada 12.000 C – Caixa 12.000",
+   "Em 31/12/2021, o valor da despesa decorrente da operação era de R$ 12.000,00.",
+   "A despesa diferida decorrente da operação representava R$ 12.000,00 em 31/12/2021.",
+   "Em 31/12/2021, o valor do ativo circulante decorrente da operação era de R$ 5.000,00."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-37",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "No dia 30/6/2021, a empresa Alfa apresentava um saldo de R$ 45.000,00, na conta Máquinas e equipamentos, correspondente a uma máquina de xerox, mesmo saldo da conta de depreciação acumulada desse bem. No mesmo dia, a empresa vendeu tal máquina por R$ 5.000,00 e comprou uma nova por R$ 40.000,00. A empresa não possuía outros ativos imobilizados."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o valor do imobilizado da empresa Alfa",
+  "options": [
+   "reduziu-se em R$ 5.000,00.",
+   "aumentou em R$ 5.000,00.",
+   "aumentou em R$ 45.000,00.",
+   "aumentou em R$ 40.000,00.",
+   "permaneceu o mesmo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-38",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O balancete de verificação",
+  "options": [
+   "é elaborado a partir dos saldos do livro diário e visa à conferência da igualdade matemática dos registros realizados a débito e a crédito.",
+   "é o instrumento correto para identificar eventos não registrados pelo contador no livro diário.",
+   "permite a identificação de eventos registrados em duplicidade pelo contador.",
+   "visa atender às necessidades de informação dos usuários externos, embora sua elaboração não seja obrigatória pela legislação comercial e societária.",
+   "de uma empresa, mesmo quando demonstra igualdade entre os saldos devedores e credores, não exclui uma possível ocorrência de erro nas demonstrações contábeis da empresa."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-39",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A conciliação bancária consiste na comparação dos saldos da conta bancária, via extrato bancário, com os valores registrados pela contabilidade na conta Bancos, podendo resultar em lançamentos contábeis. Com relação a esse procedimento, assinale a opção correta.",
+  "options": [
+   "Taxa de manutenção de conta descontada pelo banco e ainda não registrada pela contabilidade gera diferença a maior no saldo contábil em relação ao extrato bancário.",
+   "As diferenças identificadas em conciliação bancária são oriundas de erros cometidos pela contabilidade ou pela instituição financeira.",
+   "Cheques de cliente depositados na conta bancária e devolvidos por falta de fundos geram diferença a menor no saldo contábil em comparação com o extrato bancário, desde que já registrados na escrituração comercial.",
+   "Cheque emitido e contabilizado pela empresa, mas ainda não depositado pelo fornecedor, gera diferença a maior no saldo contábil em relação ao extrato bancário.",
+   "Depósitos em trânsito geram diferença a menor no saldo contábil em comparação com o extrato bancário, desde que já registrados na escrituração comercial."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-40",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação ao balanço patrimonial, o ativo deve ser classificado como não circulante quando",
+  "options": [
+   "for mantido essencialmente com o propósito de ser negociado.",
+   "a sua realização for esperada para até doze meses após a data do balanço.",
+   "o seu consumo for pretendido no decurso normal do ciclo operacional da entidade.",
+   "for mantido, por mais de um período, para uso na produção ou no fornecimento de mercadorias.",
+   "for um equivalente de caixa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-41",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O critério de avaliação de estoque que consiste em somar o valor do estoque inicial adicionado às compras do mês, sendo o total resultante dividido pelo somatório das quantidades iniciais mais as quantidades adquiridas, denomina-se",
+  "options": [
+   "custo específico.",
+   "primeiro a entrar, primeiro a sair (PEPS).",
+   "custo médio ponderado.",
+   "último a entrar, primeiro a sair (UEPS).",
+   "custo médio mensal."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-42",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Cabe à administração da entidade eleger o método de apresentação das despesas na demonstração do resultado mais relevante e confiável, atendidas as exigências legais. Entretanto, o método que, quando não for usado, deve ser divulgado adicionalmente é o",
+  "options": [
+   "da função das despesas.",
+   "misto.",
+   "direto.",
+   "da natureza das despesas.",
+   "indireto."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-43",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma lavanderia adquiriu uma máquina de lavar roupa pelo valor de R$ 30.000 e gastou mais R$ 3.000 para colocá-la em funcionamento no início do exercício."
+   }
+  ],
+  "statement": "Sabendo-se que a vida útil dessa máquina é de 5 anos e que não haverá valor residual, é correto afirmar que o valor da depreciação contabilizado na demonstração do resultado será o mesmo no método linear e no método da soma dos dígitos no",
+  "options": [
+   "primeiro ano.",
+   "segundo ano.",
+   "quinto ano.",
+   "terceiro ano.",
+   "quarto ano."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-44",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma pessoa fez um investimento de R$ 2.500 em uma aplicação financeira remunerada a juros simples. Após 18 meses, o valor resgatado foi de R$ 2.860. A taxa de juros anual desse investimento foi de",
+  "options": [
+   "9,0%.",
+   "9,38%.",
+   "9,6%.",
+   "14,4%.",
+   "10,03%."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-45",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um servidor público fez um empréstimo consignado no valor de R$ 6.000 a uma taxa de juros de 1,5% ao mês, cujo pagamento se dará em 8 prestações. Sabendo-se que a instituição financeira que concedeu o empréstimo adota o sistema de amortização francês, é correto afirmar que o valor da primeira prestação será de",
+  "options": [
+   "R$ 90.",
+   "R$ 840.",
+   "R$ 750.",
+   "R$ 801,50.",
+   "R$ 820,75."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-48",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O custeio do serviço de iluminação pública pode ser cobrado na fatura de consumo de energia elétrica pelos municípios desde que estes, por lei, criem",
+  "options": [
+   "um imposto.",
+   "uma taxa.",
+   "um empréstimo compulsório.",
+   "uma tarifa.",
+   "uma contribuição."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-49",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O tributo que tem como um dos seus fatos geradores o exercício regular do poder de polícia é",
+  "options": [
+   "o imposto.",
+   "a taxa.",
+   "a contribuição de melhoria.",
+   "a contribuição parafiscal.",
+   "o empréstimo compulsório."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-50",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico 00 (R2) – Estrutura Conceitual para Relatório Financeiro, a existência de controle é requisito necessário para que se possa enquadrar recurso econômico no conceito de ativo. Nesse sentido, assinale a opção que apresenta condição que, de acordo com o referido pronunciamento técnico, é suficiente para configurar existência de controle de recurso econômico por parte de uma entidade.",
+  "options": [
+   "A entidade deter a propriedade do recurso econômico.",
+   "A entidade deter a custódia do recurso econômico.",
+   "A entidade deter os direitos em relação aos benefícios econômicos gerados pelo recurso econômico.",
+   "A entidade deter a capacidade presente de direcionar o uso do recurso econômico e obter os recursos econômicos que possam dele fluir.",
+   "A entidade ter o direito de empregar o recurso econômico em suas atividades."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-51",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 04 (R1) – Ativo Intangível, a utilização do método do custo para mensuração de ativo intangível com vida útil definida requer a realização de ajustes no valor contábil original do referido ativo, de modo que este seja apresentado",
+  "options": [
+   "ao custo corrente.",
+   "ao custo, deduzidas a depreciação acumulada e eventuais perdas acumuladas por redução ao seu valor recuperável.",
+   "ao custo, deduzidas a amortização acumulada e eventuais perdas acumuladas por redução ao seu valor recuperável.",
+   "ao custo, deduzida a provisão para ajuste ao seu valor provável de realização.",
+   "ao custo, deduzida a provisão para ajuste ao seu valor presente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-52",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, reivindicação feita por entidade, por meio de processo judicial cujo desfecho seja considerado incerto, deve ser",
+  "options": [
+   "reconhecida como ativo.",
+   "reconhecida como passivo contingente.",
+   "reconhecida como receita diferida.",
+   "registrada em contas de compensação.",
+   "divulgada pela entidade quando for provável a entrada de benefícios futuros."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-53",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 12 – Ajuste a Valor Presente, assinale a opção correspondente ao tratamento contábil que deve ser adotado por empresas adquirentes de mercadorias a prazo em relação a eventuais juros embutidos na transação.",
+  "options": [
+   "Registrar juros embutidos como despesas antecipadas.",
+   "Excluir juros embutidos do custo de aquisição de mercadorias e apropriá-los ao resultado pela fluência do prazo concedido pelo fornecedor para quitação da dívida.",
+   "Registrar juros embutidos como parte do custo de aquisição de mercadorias, em contrapartida à conta do passivo que representa dívidas a pagar ao fornecedor.",
+   "Excluir juros embutidos do custo de aquisição de mercadorias e apropriá-los ao resultado na mesma proporção do valor de parcelas pagas ao fornecedor, até que se dê a liquidação final da operação.",
+   "Excluir de juros embutidos do custo de aquisição de mercadorias e apropriá-los ao resultado na data de aquisição de mercadorias."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-54",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base no Pronunciamento Técnico CPC 26 (R1) – Apresentação das Demonstrações Contábeis, assinale a opção correspondente à obrigação que deve ser classificada como passivo não circulante no balanço patrimonial.",
+  "options": [
+   "Obrigação que deve ser liquidada durante o ciclo operacional normal da empresa.",
+   "Obrigação mantida essencialmente com a finalidade de ser negociada.",
+   "Obrigação que deve ser liquidada em até 12 meses após a data do balanço.",
+   "Obrigação que deve ser liquidada em até 12 meses após a data do balanço e que dê ao devedor o direito de liquidá-la por meio da emissão de títulos patrimoniais em favor do credor.",
+   "Obrigação em relação à qual o credor tem o direito incondicional de diferir sua liquidação durante, pelo menos, 12 meses após a data do balanço."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-55",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Pronunciamento Técnico CPC 03 (R2) – Demonstração dos Fluxos de Caixa, assinale a opção que se refere à forma como a amortização de empréstimos obtidos em instituições financeiras deve ser classificada na Demonstração dos Fluxos de Caixa de uma empresa.",
+  "options": [
+   "entrada de caixa advinda de atividades de financiamento",
+   "saída de caixa advinda de atividades de financiamento",
+   "saída de caixa advinda de atividades operacionais",
+   "entrada de caixa advinda de atividades de investimento",
+   "saída de caixa advinda de atividades de investimento"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ },
+ {
+  "id": "dperotecnicocontabil2-2022-59",
+  "exam": "dperotecnicocontabil2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a legislação societária, as aplicações de recursos em ações de outras empresas classificadas como disponíveis para venda devem ser avaliadas no balanço patrimonial utilizando-se como critério o",
+  "options": [
+   "valor justo.",
+   "método da equivalência patrimonial.",
+   "custo de aquisição, ajustado ao valor provável de realização, quando este for inferior.",
+   "valor presente.",
+   "custo de reposição."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/GAB_DEFINITIVO_641_DPE_RO_012_01.PDF"
+ }
+]

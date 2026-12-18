@@ -1,0 +1,577 @@
+[
+ {
+  "id": "dataprevcontabil-2026-41",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade apresenta a sua Demonstração do Resultado a seus usuários externos de acordo com as diretrizes do Pronunciamento Técnico CPC 26 (R1) - Apresentação das Demonstrações Contábeis e da Lei nº 6.404/1976 e alterações. Em 2026, a entidade começou a elaborar, internamente, a demonstração de acordo com as diretrizes do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis. Os contadores da entidade julgaram que a informação produzida era mais relevante. No entanto, não havia comparabilidade com o exercício anterior. De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, a elaboração da Demonstração do Resultado, internamente, de acordo com a nova norma, pode ser considerada",
+  "options": [
+   "adequada, uma vez que a relevância é uma característica qualitativa fundamental.",
+   "inadequada, uma vez que a comparabilidade é uma característica qualitativa fundamental.",
+   "adequada, uma vez que, com a adoção de uma nova norma, a perda de comparabilidade nos primeiros anos é inevitável.",
+   "inadequada, uma vez que não há hierarquia entre as características qualitativas, que devem ser igualmente respeitadas.",
+   "inadequada, uma vez que a aplicação das características qualitativas de melhoria é um processo iterativo que não segue uma ordem prescrita."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-42",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/07/2024, uma entidade adquiriu equipamentos de informática por R$ 10.000. A vida útil dos equipamentos foi estimada em 5 anos e não foi considerado valor residual. Além disso, a entidade deprecia os seus ativos imobilizados de acordo com o método da linha reta. Em 31/12/2024, a entidade verificou que o valor recuperável dos equipamentos era de R$ 8.000. Já em 31/12/2025, verificou que o valor recuperável era de R$ 7.800. Em 31/12/2025, a entidade deve reconhecer, na Demonstração do Resultado, uma reversão da perda de recuperabilidade de",
+  "options": [
+   "R$ 200.",
+   "R$ 778.",
+   "R$ 800.",
+   "R$ 1.000.",
+   "R$ 1.578."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-43",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com o intuito de aumentar o saldo em disponibilidades, uma entidade emitiu, em 2020, R$ 700.000 em debêntures. Em 2025, as debêntures foram resgatadas. Na Demonstração dos Fluxos de Caixa, em 2020 e 2025, respectivamente, a emissão e o resgate das debêntures foram reconhecidos como fluxo de caixa gerado e consumido pela atividade",
+  "options": [
+   "Operacional e Operacional.",
+   "de Investimento e de Investimento.",
+   "de Financiamento e de Financiamento.",
+   "de Investimento e de Financiamento.",
+   "de Financiamento e de Investimento."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-44",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade que trabalha com tecnologia da informação desenvolveu, após anos de experiência, uma lista de clientes com nome, contato, histórico de compras e preferências. A lista é de acesso exclusivo da entidade. Apesar de não ser possível determinar com confiabilidade o custo da lista, a entidade estimava, em 31/12/2025, que ela poderia trazer benefícios econômicos futuros de R$ 30.000, em cinco anos. Assinale a opção que indica o reconhecimento da lista de clientes no Balanço Patrimonial da entidade, em 31/12/2025.",
+  "options": [
+   "R$ 30.000, em ativo intangível.",
+   "R$ 30.000 em ativo imobilizado.",
+   "R$ 30.000 em ativo realizável a longo prazo.",
+   "R$ 5.000 em ativo circulante e R$ 25.000 em ativo realizável a longo prazo.",
+   "Não há reconhecimento."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-46",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade adquiriu participação em uma investida em uma transação classificada como Compra Vantajosa, de acordo com o Pronunciamento Técnico CPC 15 (R1) - Combinação de Negócios. A entidade adquirente se certificou de que todos os ativos adquiridos e todos os passivos assumidos foram corretamente identificados. Desse modo, a entidade adquirente deve reconhecer o acréscimo, na data da aquisição, diretamente na Demonstração",
+  "options": [
+   "do Resultado.",
+   "dos Fluxos de Caixa.",
+   "dos Lucros e Prejuízos Acumulados.",
+   "de Outros Resultados Abrangentes.",
+   "das Mutações do Patrimônio Líquido."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-47",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/09/2025, a Cia. X adquiriu participação na Cia. Y por R$ 86.400. Na data, a Cia. Y apresentava os seguintes saldos em seu Balanço Patrimonial: • Disponibilidades: R$ 20.000; • Terrenos: R$ 70.000; e • Patrimônio Líquido: R$ 90.000. Na data da compra, no processo de alocação do preço pago, foi avaliado que os terrenos da Cia. Y apresentavam valor de mercado de R$ 80.000 e identificado que a Cia. Y tinha uma marca que podia ser mensurada por R$ 8.000. Ao analisar os valores de aquisição, constatou-se que a Cia. X adquiriu a seguinte participação na Cia. Y:",
+  "options": [
+   "80,00%.",
+   "86,40%.",
+   "88,16%.",
+   "96,00%.",
+   "98,18%."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-48",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2024, uma entidade apresentava os seguintes saldos em seu ativo circulante, no Balanço Patrimonial: • Disponibilidades: R$ 10.000; • Estoques: R$ 20.000; e • Clientes: R$ 61.750. O estoque era formado por 400 unidades do produto “X”. Cada unidade de estoque era vendida, na data, por R$ 54,00. Além disso, em notas explicativas a entidade informou que o saldo em “Clientes” era líquido das perdas estimadas com crédito de liquidação, que eram estimadas em 5% das vendas. Na elaboração do Balanço Patrimonial, em 31/12/2025, a entidade estimou inadimplência de 4%. Além disso, cada unidade do estoque, na data, era vendida por R$ 47,00. Em 31/12/2025, a entidade apresentou o Balanço Patrimonial do ano e a demonstração comparativa, referente a 31/12/2024. Considerando apenas esses fatos, com base no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, assinale a opção que indica o saldo do ativo circulante, em 31/12/2025 e 31/12/2024, respectivamente.",
+  "options": [
+   "R$ 88.080 e R$ 89.280.",
+   "R$ 88.080 e R$ 91.750.",
+   "R$ 91.200 e R$ 90.550.",
+   "R$ 91.200 e R$ 91.750.",
+   "R$ 91.200 e R$ 92.400."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-49",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade tem como política administrativa pagar os salários de seus empregados no 3º dia útil do mês seguinte ao trabalhado. Como os salários dos empregados referentes ao mês de dezembro não haviam sido pagos, em 16/01/2026, os empregados entraram na Justiça contra a entidade requerendo o valor do pagamento dos salários e outros direitos trabalhistas. O fato foi considerado, pelos consultores jurídicos da entidade, um litígio trabalhista relevante para ela. Em 20/01/2026, a emissão das demonstrações contábeis dessa entidade, referentes a 31/12/2025, foi autorizada. De acordo com o Pronunciamento Técnico CPC 24 - Evento Subsequente, assinale a opção que indica o impacto desse fato no conjunto das demonstrações contábeis da entidade encerradas em 31/12/2025.",
+  "options": [
+   "Ajuste no resultado, apenas.",
+   "Ajuste no balanço patrimonial, apenas.",
+   "Divulgação do fato em nota explicativa, apenas.",
+   "Ajuste no balanço patrimonial e no resultado, apenas.",
+   "Ajuste no balanço patrimonial e no resultado e divulgação do fato em nota explicativa."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-50",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade que trabalha com tecnologia da informação possui uma van que costumava realizar o transporte de seus empregados e era classificada como ativo imobilizado, em seu Balanço Patrimonial. Como havia pouca adesão dos empregados, em 01/01/2026, a entidade descontinuou esse benefício e passou a utilizar a van para realizar o serviço de transporte para terceiros. Em 2026, a van passou a ser reconhecida no Balanço Patrimonial da entidade como",
+  "options": [
+   "ativo imobilizado e deixou de ser depreciada.",
+   "ativo realizável a longo prazo e deixou de ser depreciada.",
+   "propriedade para investimento e deixou de ser depreciada.",
+   "ativo imobilizado e continuou sendo depreciada de acordo com a vida útil.",
+   "propriedade para investimento e continuou sendo depreciada de acordo com a vida útil."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-51",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 2025, uma entidade reconheceu, em sua Demonstração do Resultado, receitas operacionais, tributáveis, de R$300.000, que foram recebidas à vista, e uma despesa com a constituição de provisão para gastos, com garantia no valor de R$90.000. Há expectativa firme de que a entidade continue a obter lucro nos períodos seguintes. Considerando a alíquota de imposto de renda e a contribuição social de 34%, de acordo com o Pronunciamento CPC 32 - Tributos sobre o Lucro, no ano, é reconhecido um",
+  "options": [
+   "ativo diferido de R$ 30.600.",
+   "ativo diferido de R$ 71.400.",
+   "passivo diferido de R$ 30.600.",
+   "passivo diferido de R$ 71.400.",
+   "passivo diferido de R$ 102.000."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-52",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2025, as Cias Alfa, Beta e Gama apresentavam os seguintes saldos em seus Balanços Patrimoniais: • Cia. Alfa: Ativo: R$ 60.000; Patrimônio Líquido: R$ 60.000. • Cia. Beta: Ativo: R$ 10.000; Patrimônio Líquido: R$ 10.000. • Cia. Gama: Ativo: R$ 20.000; Passivo: R$ 5.000; Patrimônio Líquido: R$ 15.000. Nas empresas, o patrimônio líquido é constituído, apenas, pelo capital social. Em 01/01/2026, a Cia. Alfa adquiriu 70% de participação na Cia. Beta por R$ 7.000, e 100% de participação na Cia. Gama por R$ 15.000. O Balanço Patrimonial Consolidado, após as aquisições, apresentava, no Patrimônio Líquido, o seguinte saldo:",
+  "options": [
+   "R$ 35.000.",
+   "R$ 60.000.",
+   "R$ 70.000.",
+   "R$ 85.000.",
+   "R$ 90.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-54",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na prestação de um serviço da Cia. Alfa para a Cia. Beta, é acordado com o cliente que a contraprestação será realizada por meio da prestação de um serviço da Cia. Beta para a Cia. Alfa, e não por meio de um pagamento em termos de caixa. De acordo com o Pronunciamento Técnico CPC 47- Receita de Contrato com Cliente, para determinar o preço de transação para o contrato, a entidade deve mensurar a contraprestação não monetária pelo",
+  "options": [
+   "valor justo.",
+   "custo corrente.",
+   "valor de liquidação.",
+   "valor histórico corrigido.",
+   "valor referente à margem de contribuição."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-55",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/01/2025, uma entidade reconheceu, em seu Balanço Patrimonial, uma provisão para contingências de R$40.000 no passivo não circulante. Como o valor do dinheiro no tempo era considerado material para a entidade, a provisão foi descontada a valor presente, e a variação da provisão foi reconhecida como despesa financeira, na Demonstração do Resultado, em 31/12/2025. De acordo com o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes, o procedimento está",
+  "options": [
+   "incorreto, uma vez que a variação da provisão deve ser reconhecida como receita financeira.",
+   "incorreto, uma vez que a variação da provisão deve ser reconhecida como despesa operacional.",
+   "incorreto, uma vez que as provisões para contingências não devem ser descontadas a valor presente.",
+   "correto, uma vez que todas a provisões para contingências devem ser descontadas a valor presente para refletir o valor do dinheiro no tempo.",
+   "correto, uma vez que quando o desconto a valor presente é utilizado, o valor contábil da provisão aumenta a cada período para refletir a passagem do tempo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-56",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade presta serviços de tecnologia a clientes individuais. De acordo com a política da entidade, as vendas são realizadas, apenas, mediante recebimento por cartão de crédito. A taxa cobrada pela administradora do cartão de crédito é de 5% da receita, a cada venda. Além disso, a entidade paga uma taxa fixa anual de R$ 1.800 para a administradora do cartão de crédito. Em 2025, a entidade prestou serviços a 45 clientes, sendo que cada um pagou R$ 20.000 por eles. Assinale a opção que indica a receita líquida apurada pela entidade, em 2025.",
+  "options": [
+   "R$ 825.000.",
+   "R$ 853.200.",
+   "R$ 855.000.",
+   "R$ 898.200.",
+   "R$ 900.000."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-57",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ao analisar a Demonstração dos Fluxos de Caixa de uma entidade, elaborada pelo método indireto, um contator verificou que a despesa de depreciação foi somada ao lucro líquido do exercício no cálculo do lucro ajustado. O fato pode ser considerado",
+  "options": [
+   "incorreto, uma vez que as despesas devem ser subtraídas.",
+   "incorreto, uma vez que essa despesa não gera impacto no lucro ajustado.",
+   "correto, uma vez que essa despesa, pela sua natureza, não afeta o caixa.",
+   "correto, uma vez que essa despesa diz respeito à atividade de investimento.",
+   "correto, uma vez que essa despesa diz respeito à atividade de financiamento."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-58",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade presta serviços de consultoria a terceiros em um prédio alugado. Em 01/12/2025, a entidade pagou, antecipadamente, o aluguel de 24 meses, que foi de R$ 360.000. O imóvel começou a ser utilizado nesse dia. Além disso, a despesa de aluguel é apropriada mensalmente, de modo linear. No Balanço Patrimonial anual, em 31/12/2025, a despesa antecipada reconhecida no Ativo Realizável a Longo Prazo era de",
+  "options": [
+   "zero.",
+   "R$ 165.000.",
+   "R$ 180.000.",
+   "R$ 195.000.",
+   "R$ 360.000."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-60",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Cia. X prestava serviços de informática e era controlada pela Cia. Y. Em 30/11/2025, a Cia. X apresentava os seguintes saldos em seu Balanço Patrimonial: • Disponibilidades: R$ 20.000; • Terreno: R$ 15.000; e • Patrimônio Líquido: R$ 35.000. Em dezembro de 2025, aconteceram as seguintes transações entre a Cia. X e a Cia. Y: • prestação de serviços da Cia. X para a Cia. Y por R$ 9.000 com recebimento previsto para 3 meses. Os custos dos serviços prestados foram de R$ 4.000, pagos à vista. • venda de um terreno da Cia. X para a Cia. Y por R$ 20.000, com recebimento previsto para 15 meses. • concessão de empréstimo da Cia. X para a Cia. Y no valor de R$ 8.000, com recebimento previsto para 9 meses. Em 31/12/2025, o ativo circulante da Cia. X era de",
+  "options": [
+   "R$ 8.000.",
+   "R$ 9.000.",
+   "R$ 17.000.",
+   "R$ 25.000.",
+   "R$ 37.000."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-61",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 30/12/2025, uma entidade apresentava os seguintes saldos em seu Balanço Patrimonial: • Ativo: R$ 800.000; • Passivo: R$ 300.000; e • Patrimônio Líquido: R$ 500.000. Em 31/12/2025, a entidade declarou distribuição de dividendos obrigatórios de R$ 40.000. O valor deverá ser pago aos acionistas no primeiro trimestre de 2026. Ao analisar o indicador de endividamento geral da entidade, constatou-se que, em 31/12/2025, a seguinte porcentagem do ativo era financiada por capital próprio:",
+  "options": [
+   "57,50.",
+   "60,52.",
+   "62,50.",
+   "65,78.",
+   "67,50."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-62",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade elabora a sua Demonstração do Resultado mensalmente. Em agosto de 2026, aconteceram os seguintes fatos: • Reconhecimento de R$ 400.000 referentes à receita com a prestação de serviços. Do valor, 80% foram recebidos no próprio mês e o restante será recebido nos meses seguintes. • Reconhecimento dos custos com o serviço prestado de R$ 150.000, pagos no próprio mês. • Reconhecimento e pagamento de R$ 30.000, referentes a despesas de salários do pessoal administrativo. • Reconhecimento de R$ 5.000 referentes à despesa de aluguel, que havia sido paga, antecipadamente, no início do ano. • Reconhecimento de R$ 3.000, referentes às despesas gerais, para pagamento em setembro. • Reconhecimento do imposto sobre a renda e da contribuição social correspondente a 34% sobre o lucro apurado antes do imposto sobre a renda e da contribuição social. Todas as receitas são tributáveis e as despesas dedutíveis. Na análise vertical da Demonstração do Resultado mensal, em 31/08/2026, o lucro líquido correspondia, aproximadamente, à seguinte porcentagem da receita com a prestação dos serviços:",
+  "options": [
+   "27,23.",
+   "28,26.",
+   "28,88.",
+   "34,98.",
+   "36,30."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-63",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade prestadora de serviços possuía uma impressora em seu escritório, que era utilizada para a impressão dos relatórios. A impressora era depreciada de acordo com o método da linha reta. No entanto, em 2025, ela passou a ser depreciada de acordo com a quantidade das páginas impressas. Ao classificar os custos da prestação dos serviços, é correto afirmar que os custos com a depreciação da impressora, em 2024 e em 2025, eram, respectivamente,",
+  "options": [
+   "fixo e semifixo.",
+   "fixo e variável.",
+   "variável e fixo.",
+   "semivariável e semifixo.",
+   "semifixo e semivariável."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-64",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade prestadora de serviços de consultoria apresentava, em janeiro de 2026, ponto de equilíbrio financeiro de 140 horas. Cada hora de consultoria era vendida por R$ 600. Já os custos e as despesas fixos eram os seguintes: • Aluguel: R$ 12.000; • Depreciação: R$ 8.000; e • Salários: R$ 16.000. A entidade decidiu aumentar, em fevereiro de 2026, o preço da hora cobrada para R$ 640, mantendo todos os outros valores inalterados. Desse modo, em fevereiro de 2026, o ponto de equilíbrio financeiro foi de",
+  "options": [
+   "104 horas.",
+   "110 horas.",
+   "114 horas.",
+   "117 horas.",
+   "122 horas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-65",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade presta serviços de tecnologia. A entidade iniciou o mês de julho de 2026 prestando serviços a três clientes, X, Y e Z. Os preços cobrados pelos serviços prestados aos clientes X, Y e Z eram, respectivamente, R$ 50.000, R$ 70.000 e R$ 90.000, enquanto os custos e as despesas variáveis eram de R$ 20.000, R$ 30.000 e R$ 40.000, respectivamente. Em 01/07/2026, havia apenas um especialista trabalhando na entidade. A entidade constatou que o serviço em X, Y e Z demandava, respectivamente, 50, 70 e 85 horas de trabalho do especialista. No entanto, o especialista poderia trabalhar, apenas, 160 horas no mês. Considerando que a entidade tinha como objetivo principal o retorno financeiro, deve-se percorrer a seguinte ordem de prioridade de clientes para a prestação de serviços:",
+  "options": [
+   "X, Y e Z.",
+   "X, Z e Y.",
+   "Z, X e Y.",
+   "Z, Y e X.",
+   "Y, X e Z."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-66",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com relação aos impostos de competência da União sobre a importação de produtos estrangeiros, quando o produto é apreendido ou abandonado e levado a leilão, a base de cálculo do imposto é o",
+  "options": [
+   "valor justo.",
+   "preço original.",
+   "custo histórico.",
+   "preço da arrematação.",
+   "custo corrente de reposição."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-68",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma entidade recebeu um benefício fiscal do Governo, por meio da depreciação acelerada de suas máquinas para fins fiscais. Desse modo, enquanto a vida útil das máquinas é estimada em 10 anos, a entidade deprecia esses ativos, para fins fiscais, em 2 anos. Por conta da diferença temporária na depreciação, a entidade reconhece um",
+  "options": [
+   "ativo diferido, em Investimentos.",
+   "ativo diferido, no Ativo Imobilizado.",
+   "passivo diferido, em Passivo Circulante.",
+   "passivo diferido, em Passivo não Circulante.",
+   "ativo diferido, no Ativo Realizável a Longo Prazo."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ },
+ {
+  "id": "dataprevcontabil-2026-69",
+  "exam": "dataprevcontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de TI (Contabilidade)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 01/01/2026, uma entidade de serviços aplicou R$ 80.000 em um fundo de investimentos com renda fixa, com vencimento em 6 meses e taxa de juros mensal de 4%, em regime de juros compostos. Considerando apenas esses fatos, no final da aplicação, a entidade irá reconhecer, em sua Demonstração do Resultado semestral, uma receita",
+  "options": [
+   "financeira de R$ 17.332,23.",
+   "financeira de R$ 21.225,52.",
+   "operacional de R$ 17.332,23.",
+   "operacional de R$ 21.225,52.",
+   "de investimento de R$ 17.332,23."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-tecnologia-da-informacao-contabilidade-cns008-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/18.11-gabarito-definitivo_ajustado.pdf"
+ }
+]

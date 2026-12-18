@@ -1,0 +1,925 @@
+[
+ {
+  "id": "dataprevengenharia-2023-71",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto à administração direta e indireta, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A DATAPREV é uma autarquia e seus servidores são regidos pela Consolidação das Leis do Trabalho (CLT), embora o acesso aos respectivos cargos dependa da aprovação em concurso público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-72",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto à administração direta e indireta, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A criação de ministérios por intermédio de lei é exemplo de descentralização da administração pública, uma vez que eles desempenham suas atividades com autonomia, seguindo as diretrizes da Presidência da República.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-73",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto à administração direta e indireta, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "As agências reguladoras são consideradas autarquias sob regime especial, criadas por lei e dotadas de poder regulamentar e normativo nos limites nela estabelecidos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-74",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos atos administrativos, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Nos atos administrativos complexos, há vontade de mais de um órgão, sem qualquer subordinação entre eles, o que diferencia aqueles atos dos atos compostos, os quais dependem da verificação ou aprovação de outro agente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-75",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos atos administrativos, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Haja vista o interesse público, os atos administrativos têm presunção absoluta de legitimidade, de maneira que somente o Poder Judiciário pode afastar sua aplicação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-76",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao processo administrativo, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A notificação do interessado no processo administrativo, de forma a permitir-lhe acesso aos autos e informá-lo do fato sobre o qual deve apresentar defesa, garante a observância da ampla defesa e do contraditório, afastando o cerceamento de defesa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-77",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação ao processo administrativo, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os atos devem ser realizados em dias úteis, no horário normal de funcionamento da repartição em que tramitar o processo, porém podem ser concluídos depois desse horário, caso já iniciados, ainda que eventual adiamento não ocasione prejuízo ao curso regular do procedimento ou dano ao interessado e à administração pública.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-78",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos agentes públicos e das funções públicas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Caso ocupante exclusivamente de cargo em comissão seja exonerado sob o fundamento de ter praticado ato de improbidade administrativa, mas se comprove que ele não cometeu tal conduta, o ato de exoneração deverá ser anulado, ante a teoria dos motivos determinantes, ainda que a exoneração não necessite de fundamentação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-79",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos agentes públicos e das funções públicas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "É pacificado o entendimento de que os magistrados se incluem na categoria dos agentes políticos, que são os titulares dos cargos estruturais da organização política do país, razão pela qual constituem os formadores da vontade superior do Estado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-80",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos agentes públicos e das funções públicas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O acesso a cargos e empregos públicos somente se dá por intermédio de concurso público de provas ou de provas e títulos, conforme a complexidade do cargo ou emprego.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-81",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto aos poderes administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "É ínsita ao poder regulamentar a possibilidade de especificar procedimentos previstos na lei.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-82",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Quanto aos poderes administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O poder de polícia é a faculdade de que dispõe a administração pública para condicionar e restringir o uso e gozo de bens, atividades e direitos individuais, em benefício da coletividade ou do próprio Estado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-83",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à contratação de obras e serviços de engenharia, julgue os itens que se segue."
+   }
+  ],
+  "statement": "O Regime Diferenciado de Contratações Públicas (RDC) é aplicável às licitações e aos contratos necessários à realização de obras e serviços de engenharia para infraestrutura, construção, requalificação, urbanização e regularização fundiária no âmbito das políticas públicas de desenvolvimento urbano e habitação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-84",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à contratação de obras e serviços de engenharia, julgue os itens que se segue."
+   }
+  ],
+  "statement": "No processo licitatório para contratação de obras e serviços de engenharia, conforme regulamento, o valor estimado, acrescido do percentual de benefícios e despesas indiretas (BDI) de referência e dos encargos sociais (ES) cabíveis, será definido, preferencialmente, por meio de pesquisa na base nacional de notas fiscais eletrônicas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-85",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à contratação de obras e serviços de engenharia, julgue os itens que se segue."
+   }
+  ],
+  "statement": "Nas contratações de obras e serviços de engenharia de grande vulto, poderá ser exigida a prestação de garantia, na modalidade seguro-garantia, com cláusula de retomada, em percentual equivalente a até 30% do valor inicial do contrato.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-86",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "variável: X, Y"
+   },
+   {
+    "text": "média amostral: 8, 8"
+   },
+   {
+    "text": "desvio padrão amostral: 4, 5"
+   },
+   {
+    "text": "Com base nas informações do quadro precedente, que apresenta estatísticas descritivas referentes a duas variáveis quantitativas, X e Y, e sabendo que a covariância amostral entre elas é igual a 15, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O coeficiente de correlação linear de Pearson entre as variáveis X e Y é superior a 0,6.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-87",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "variável: X, Y"
+   },
+   {
+    "text": "média amostral: 8, 8"
+   },
+   {
+    "text": "desvio padrão amostral: 4, 5"
+   },
+   {
+    "text": "Com base nas informações do quadro precedente, que apresenta estatísticas descritivas referentes a duas variáveis quantitativas, X e Y, e sabendo que a covariância amostral entre elas é igual a 15, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O modelo Ŷ = 2X − 10 representa a reta de regressão linear simples da variável Y sobre a variável X ajustada pelo método de mínimos quadrados ordinários.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-88",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "variável: X, Y"
+   },
+   {
+    "text": "média amostral: 8, 8"
+   },
+   {
+    "text": "desvio padrão amostral: 4, 5"
+   },
+   {
+    "text": "Com base nas informações do quadro precedente, que apresenta estatísticas descritivas referentes a duas variáveis quantitativas, X e Y, e sabendo que a covariância amostral entre elas é igual a 15, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se Z = (2X + Y)/3, então a média amostral de Z é igual a 8.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-89",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "variável: X, Y"
+   },
+   {
+    "text": "média amostral: 8, 8"
+   },
+   {
+    "text": "desvio padrão amostral: 4, 5"
+   },
+   {
+    "text": "Com base nas informações do quadro precedente, que apresenta estatísticas descritivas referentes a duas variáveis quantitativas, X e Y, e sabendo que a covariância amostral entre elas é igual a 15, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A variância amostral da diferença X − Y é igual a 11.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-90",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Três eventos aleatórios, A, B e C, possuem probabilidade de ocorrência igual a P(A) = 0,5, P(B) = 0,3 e P(C) = 0,2, respectivamente."
+   },
+   {
+    "text": "Com base nessas informações, e considerando P(A ∩ B) = 0, P(A ∩ C) = 0 e P(B ∩ C) = 0, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Os eventos A e B são independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-91",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Três eventos aleatórios, A, B e C, possuem probabilidade de ocorrência igual a P(A) = 0,5, P(B) = 0,3 e P(C) = 0,2, respectivamente."
+   },
+   {
+    "text": "Com base nessas informações, e considerando P(A ∩ B) = 0, P(A ∩ C) = 0 e P(B ∩ C) = 0, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O valor da probabilidade condicional P(B|B ∪ C) é igual a 0,3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-92",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Três eventos aleatórios, A, B e C, possuem probabilidade de ocorrência igual a P(A) = 0,5, P(B) = 0,3 e P(C) = 0,2, respectivamente."
+   },
+   {
+    "text": "Com base nessas informações, e considerando P(A ∩ B) = 0, P(A ∩ C) = 0 e P(B ∩ C) = 0, julgue os seguintes itens."
+   }
+  ],
+  "statement": "P(A ∪ C) = 0,7.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-93",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Três eventos aleatórios, A, B e C, possuem probabilidade de ocorrência igual a P(A) = 0,5, P(B) = 0,3 e P(C) = 0,2, respectivamente."
+   },
+   {
+    "text": "Com base nessas informações, e considerando P(A ∩ B) = 0, P(A ∩ C) = 0 e P(B ∩ C) = 0, julgue os seguintes itens."
+   }
+  ],
+  "statement": "P(A ∩ B ∩ C) = 0,03.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-94",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico foi realizado para testar a hipótese nula H₀: μ ≤ 37 contra a hipótese alternativa H₁: μ > 37, em que μ denota a média populacional. Nesse estudo, que foi efetuado mediante amostragem aleatória simples de tamanho n = 30, obteve-se uma média amostral igual a 38 e variância amostral igual a 750. Com base nessa situação hipotética, e supondo que a população siga uma distribuição normal, julgue os seguintes itens, sabendo que P(T > 1,7) = 0,05, em que T segue uma distribuição t de Student com 29 graus de liberdade."
+   }
+  ],
+  "statement": "O p-valor do teste em questão é inferior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-95",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico foi realizado para testar a hipótese nula H₀: μ ≤ 37 contra a hipótese alternativa H₁: μ > 37, em que μ denota a média populacional. Nesse estudo, que foi efetuado mediante amostragem aleatória simples de tamanho n = 30, obteve-se uma média amostral igual a 38 e variância amostral igual a 750. Com base nessa situação hipotética, e supondo que a população siga uma distribuição normal, julgue os seguintes itens, sabendo que P(T > 1,7) = 0,05, em que T segue uma distribuição t de Student com 29 graus de liberdade."
+   }
+  ],
+  "statement": "38 ± 1,7 representa uma estimativa intervalar de 90% de confiança para a média populacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-96",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico foi realizado para testar a hipótese nula H₀: μ ≤ 37 contra a hipótese alternativa H₁: μ > 37, em que μ denota a média populacional. Nesse estudo, que foi efetuado mediante amostragem aleatória simples de tamanho n = 30, obteve-se uma média amostral igual a 38 e variância amostral igual a 750. Com base nessa situação hipotética, e supondo que a população siga uma distribuição normal, julgue os seguintes itens, sabendo que P(T > 1,7) = 0,05, em que T segue uma distribuição t de Student com 29 graus de liberdade."
+   }
+  ],
+  "statement": "Se o nível de significância do teste for igual a 5%, então não haverá evidências estatísticas contra a hipótese nula, mesmo que a média amostral seja superior a 37.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-97",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico foi realizado para testar a hipótese nula H₀: μ ≤ 37 contra a hipótese alternativa H₁: μ > 37, em que μ denota a média populacional. Nesse estudo, que foi efetuado mediante amostragem aleatória simples de tamanho n = 30, obteve-se uma média amostral igual a 38 e variância amostral igual a 750. Com base nessa situação hipotética, e supondo que a população siga uma distribuição normal, julgue os seguintes itens, sabendo que P(T > 1,7) = 0,05, em que T segue uma distribuição t de Student com 29 graus de liberdade."
+   }
+  ],
+  "statement": "Se o tamanho da amostra fosse maior que 30, então o valor da probabilidade P(T > 1,7) seria superior a 0,05.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-98",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo estatístico foi realizado para testar a hipótese nula H₀: μ ≤ 37 contra a hipótese alternativa H₁: μ > 37, em que μ denota a média populacional. Nesse estudo, que foi efetuado mediante amostragem aleatória simples de tamanho n = 30, obteve-se uma média amostral igual a 38 e variância amostral igual a 750. Com base nessa situação hipotética, e supondo que a população siga uma distribuição normal, julgue os seguintes itens, sabendo que P(T > 1,7) = 0,05, em que T segue uma distribuição t de Student com 29 graus de liberdade."
+   }
+  ],
+  "statement": "O teste em questão é unilateral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-99",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para determinado levantamento estatístico, 100 domicílios serão selecionados aleatoriamente de uma população constituída por 3.650 domicílios. Cada domicílio selecionado será visitado por um entrevistador, que coletará as informações desejadas sobre todas as pessoas residentes nesse domicílio. A respeito desse plano amostral, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Cada domicílio representa uma unidade amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-100",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para determinado levantamento estatístico, 100 domicílios serão selecionados aleatoriamente de uma população constituída por 3.650 domicílios. Cada domicílio selecionado será visitado por um entrevistador, que coletará as informações desejadas sobre todas as pessoas residentes nesse domicílio. A respeito desse plano amostral, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O levantamento estatístico descrito remete a uma amostragem aleatória estratificada, na qual cada domicílio representa um estrato da população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-101",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos ao Microsoft Word e ao Microsoft Excel avançado."
+   }
+  ],
+  "statement": "O Microsoft Word permite que se utilizem modelos personalizados da Microsoft, mas impede a criação de modelos a partir de documentos existentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-102",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos ao Microsoft Word e ao Microsoft Excel avançado."
+   }
+  ],
+  "statement": "No Microsoft Excel, é possível referenciar células que estão em outras planilhas da mesma pasta de trabalho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-103",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos ao Microsoft Word e ao Microsoft Excel avançado."
+   }
+  ],
+  "statement": "A célula de uma planilha do Microsoft Excel pode conter dados de uma página da Internet.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-104",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos ao Microsoft Word e ao Microsoft Excel avançado."
+   }
+  ],
+  "statement": "JavaScript é a linguagem de programação utilizada para escrever macros no Microsoft Excel.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ },
+ {
+  "id": "dataprevengenharia-2023-105",
+  "exam": "dataprevengenharia",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de TI (Engenharia Civil)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos ao Microsoft Word e ao Microsoft Excel avançado."
+   }
+  ],
+  "statement": "Macros podem ser criadas utilizando-se um gravador de macros embutido no Microsoft Excel, que registra ações enquanto se executa uma tarefa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_008_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/GAB_DEFINITIVO_893_DATAPREV_008_01.PDF"
+ }
+]

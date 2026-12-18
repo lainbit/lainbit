@@ -1,0 +1,398 @@
+[
+ {
+  "id": "aleroanalistaestatistica-2018-41",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A e B são dois eventos tais que P[A] = 0,4 e P[B] = 0,8.\nOs valores mínimo e máximo da probabilidade condicional P[A|B] são, respectivamente,",
+  "options": [
+   "0 e 0,4.",
+   "0,25 e 0,5.",
+   "0,2 e 0,4.",
+   "0,4 e 0,5.",
+   "0,15 e 0,4."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf",
+  "support": [
+   {
+    "text": "AO FINAL DA PROVA HÁ TABELAS DA DISTRIBUIÇÃO NORMAL PADRÃO E T-STUDENT. USE-AS, SE PRECISAR."
+   }
+  ]
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-42",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "10% das lâmpadas fabricadas pela empresa A queimam antes de 1000h de funcionamento. Das fabricadas pela empresa B, 5% queima antes de 1000h de funcionamento. Das fabricadas pela empresa C, 1% queima antes de 1000h de funcionamento. Em uma grande loja de varejo, 20% das lâmpadas em estoque são da marca A, 30% são da marca B e 50% são da marca C.\nUma lâmpada é escolhida ao acaso do estoque dessa loja. A probabilidade de que ela não queime antes de 1000h de funcionamento é igual a",
+  "options": [
+   "0,76.",
+   "0,84.",
+   "0,92.",
+   "0,96.",
+   "0,98."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-43",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma urna I contém inicialmente 4 bolas azuis e 6 bolas vermelhas; nessa ocasião, a urna II contém 5 bolas azuis e 4 bolas vermelhas, e a urna III, 2 azuis e 7 vermelhas.\nUma bola é sorteada da urna I e colocada na urna II. Em seguida, uma bola é sorteada da urna II e colocada na urna III. Por fim, uma bola é sorteada da urna III.\nA probabilidade de que a bola sorteada da urna III seja azul é igual a",
+  "options": [
+   "0,166.",
+   "0,182.",
+   "0,254.",
+   "0,352.",
+   "0,368."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-44",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dois eventos A e B são tais que A ⊂ B. Avalie se, nesse caso, as afirmativas a seguir estão corretas.\nI. P[A] ≤ P[B].\nII. P[A|B] = P[A]/P[B].\nIII. P[B|A] = 1.\nAssinale:",
+  "options": [
+   "se somente I estiver correta.",
+   "se somente II estiver correta.",
+   "se somente I e II estiverem corretas.",
+   "se somente II e III estiverem corretas.",
+   "se I, II e III estiverem corretas."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-53",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Acerca da soma de variáveis aleatórias, avalie se as afirmativas a seguir, estão corretas.\nI. A soma de n variáveis aleatórias independentes e identicamente distribuídas Bernoulli com parâmetro p, tem distribuição binomial com parâmetros n e p.\nII. A soma de n variáveis aleatórias independentes e identicamente distribuídas Poisson com parâmetro λ tem distribuição Poisson com parâmetro nλ.\nIII. A soma de n variáveis aleatórias independentes e identicamente distribuídas exponencial com parâmetro λ tem distribuição gama com parâmetros n e λ. Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-54",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os volumes com que são preenchidos os frascos de perfume produzidos por certa marca são normalmente distribuídos com média 100 mL e desvio padrão de 2 mL. Frascos que apresentam menos de 95 mL ou mais de 105 mL de perfume são considerados fora dos limites e inadequados pelo controle de qualidade.\nA porcentagem de frascos produzidos com volume considerado inadequado é igual a",
+  "options": [
+   "0,64%.",
+   "1,24%.",
+   "2,05%.",
+   "2,48%.",
+   "2,96%."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-55",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Estima-se que 10% da população economicamente ativa, de certo Estado, estejam desempregados. Usando essa estimativa, se uma amostra aleatória simples de 400 pessoas dessa população economicamente ativa for observada, a probabilidade de que menos de 6% ou mais de 14% estejam desempregados é, aproximadamente, igual a",
+  "options": [
+   "0,0076.",
+   "0,0124.",
+   "0,0568.",
+   "0,0876.",
+   "0,1052."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-56",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha uma amostra aleatória simples de tamanho 2 de uma densidade exponencial com parâmetro λ > 0, e seja Y a menor das observações.\nNesse caso, Y tem distribuição",
+  "options": [
+   "exponencial (λ).",
+   "exponencial (2λ).",
+   "exponencial (λ/2).",
+   "gama(2, λ).",
+   "gama(2, 2λ)."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-58",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se X e Y são variáveis aleatórias independentes e identicamente distribuídas N(0, 1), então X/Y tem distribuição",
+  "options": [
+   "N(0, 1).",
+   "N(0, 4).",
+   "Cauchy (0, 1).",
+   "Qui-quadrado com 1 grau de liberdade.",
+   "Qui-quadrado com 2 graus de liberdades."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-59",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que uma amostra aleatória simples de tamanho 100 de uma distribuição Poisson com parâmetro λ = 4 será observada. Com base no teorema do limite central, a probabilidade de que a média amostral seja maior do que 4,5 é, aproximadamente, igual a",
+  "options": [
+   "0%.",
+   "0,62%.",
+   "1,24%.",
+   "2,5%.",
+   "4,22%."
+  ],
+  "answer": "B",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-60",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma loja recebe em média 100 clientes por dia com um desvio padrão de 10 clientes. A probabilidade de que, em um período de 100 dias, essa loja receba menos de 9.800 clientes é, aproximadamente, igual a",
+  "options": [
+   "0.",
+   "0,006.",
+   "0,0145.",
+   "0,0228.",
+   "0,0485."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-66",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se as afirmativas a seguir, relacionadas à estimação por máxima verossimilhança de um parâmetro θ, são falsas (F) ou verdadeiras (V).\n( ) A função de verossimilhança de um conjunto de variáveis aleatórias é definida como a função de densidade (ou de probabilidade) conjunta dessas variáveis olhada como função de θ.\n( ) Se X , X , ..., X é uma amostra aleatória simples de uma 1 2 n densidade uniforme no intervalo (0, θ), o estimador de máxima verossimilhança de θ é máx{Xi}, ou seja, é a n-ésima estatística de ordem.\n( ) Se X , X , ..., X é uma amostra aleatória simples de uma 1 2 n densidade N(µ, σ 2 ), σ conhecida, o estimador de máxima verossimilhança de µ é a média amostral.\nNa ordem apresentada, as afirmativas são, respectivamente,",
+  "options": [
+   "F, V e F.",
+   "V, F e F.",
+   "F, V e V.",
+   "V, F e V.",
+   "V, V e V."
+  ],
+  "answer": "E",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-67",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Avalie se as seguintes famílias de distribuições são uma família exponencial:\nI. A família de distribuições Poisson com média desconhecida.\nII. A família de distribuições normais com média conhecida e variância desconhecida.\nIII. A família de distribuições Beta com parâmetro α conhecido e parâmetro β desconhecido.\nIV. A família de distribuições Uniforme no intervalo (0, θ), θ parâmetro desconhecido.\nSão de fato famílias exponenciais",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-70",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para estimar a proporção p de eleitores que, em um dado momento, pretendiam votar em certo candidato em uma eleição futura, uma amostra de 625 eleitores foi observada e constatouse que, na amostra, 312 eleitores disseram que pretendiam votar no candidato.\nUm intervalo aproximado de 99% de confiança para p é dado por",
+  "options": [
+   "(0,40; 0,60).",
+   "(0,42; 0,58).",
+   "(0,45; 0,55).",
+   "(0,47; 0,53).",
+   "(0,48; 0,52)."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-73",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Acerca da amostragem estratificada, analise as afirmativas a seguir.\nI. Visa a produzir estimativas mais precisas, produzir estimativas para a população toda e para subpopulações.\nII. Em geral, quanto menos os elementos de cada estrato forem parecidos entre si e também entre os estratos, maior será a precisão dos estimadores.\nIII. A estratificação produz necessariamente estimativas mais eficientes do que a amostragem aleatória simples.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-74",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória populacional tem média desconhecida e variância 25. O tamanho da amostra aleatória simples para que possamos garantir, com 95% de confiança, que o valor da média amostral não se afastará do da média populacional por mais de 0,2 unidade, deve ser maior ou igual a",
+  "options": [
+   "1296.",
+   "2304.",
+   "2401.",
+   "2500.",
+   "2916."
+  ],
+  "answer": "C",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ },
+ {
+  "id": "aleroanalistaestatistica-2018-79",
+  "exam": "aleroanalistaestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo (Estatística)",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre as vantagens da amostragem por conglomerados, avalie as afirmativas a seguir.\nI. O plano amostral é mais eficiente já que dentro dos conglomerados os elementos tendem a ser mais parecidos.\nII. Não há necessidade de uma lista de identificação dos elementos da população.\nIII. Tem, em geral, menor custo por elemento, principalmente quando o custo por observação cresce se aumenta a distância entre os elementos.\nEstá correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_Analista_Legislativo_-_Estatistica_(NS214)_Tipo_1.pdf",
+  "key": "https://web.archive.org/web/2023/http://netstorage.fgv.br/alero/ALERO2018_gabarito_definitivo_nsnm_-_retificado.pdf"
+ }
+]

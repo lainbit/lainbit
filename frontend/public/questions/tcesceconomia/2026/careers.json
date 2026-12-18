@@ -1,0 +1,30 @@
+[
+ {
+  "id": "tcesceconomia-2026-81",
+  "exam": "tcesceconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auditor Fiscal de Controle Externo (Economia)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Uma prefeitura de uma cidade localizada no Estado de Santa Catarina avalia um projeto de investimento que exige desembolso inicial de R$ 1.000,00 e gera uma entrada líquida de R$ 1.100,00 ao final de um ano."
+   }
+  ],
+  "statement": "Sabendo que a taxa mínima de atratividade é de 5% ao ano, é correto concluir que",
+  "options": [
+   "o valor presente líquido (VPL) é negativo, logo o projeto deve ser rejeitado.",
+   "o VPL é igual a zero e a taxa interna de retorno (TIR) é de 5%.",
+   "o VPL é positivo e a TIR é superior a 5%, de modo que o projeto deve ser aceito.",
+   "o VPL é positivo, mas a TIR é inferior a 5%, de modo que o projeto deve ser rejeitado.",
+   "o VPL e a TIR não podem ser calculados, porque há apenas um fluxo de caixa futuro."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns005-auditor-fiscal-de-controle-externo-economia-cns005-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-tce-sc_0.pdf"
+ }
+]

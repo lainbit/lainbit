@@ -1,0 +1,596 @@
+[
+ {
+  "id": "angrabercarista-2019-1",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 01 A 03 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO I."
+   },
+   {
+    "text": "Texto I “Os homens ficam felizes quando veem uma nova estação se aproximar, como se uma coisa nova estivesse para sobrevir; com a mudança das estações, a vida dos seres humanos é consumida.”"
+   }
+  ],
+  "statement": "A razão de os homens ficarem felizes com a aproximação de uma nova estação, segundo o Texto I, é",
+  "options": [
+   "a possibilidade de viver mais.",
+   "a expectativa de novidades.",
+   "a vinda de paisagens exuberantes na primavera.",
+   "a chegada de mudanças.",
+   "a possibilidade de uma vida mais longa."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-2",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“Os homens ficam felizes / quando veem uma nova estação se aproximar”. As duas frases mostram, respectivamente,",
+  "options": [
+   "causa / efeito.",
+   "condição / ação.",
+   "opinião / justificativa.",
+   "consequência / causa.",
+   "ação / localização."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-3",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“.... com a mudança das estações,” Se esse segmento fosse transformado numa oração reduzida, a forma correta seria",
+  "options": [
+   "ao mudarem as estações.",
+   "porque mudam as estações.",
+   "por causa da mudança das estações.",
+   "se mudarem as estações.",
+   "caso mudem as estações."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-4",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A relação entre tira e dá não se repete de forma idêntica em",
+  "options": [
+   "faz / desfaz.",
+   "olha / vê.",
+   "leva / traz.",
+   "cria / destrói.",
+   "inicia / termina."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-5",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 04 E 05 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO II."
+   },
+   {
+    "text": "Texto II “O tempo tudo tira e tudo dá; tudo se transforma, nada se destrói.”"
+   }
+  ],
+  "statement": "Assinale a opção que indica o elemento que participa da construção do Texto II.",
+  "options": [
+   "Linguagem coloquial.",
+   "Comparação.",
+   "Paralelismo.",
+   "Redundância.",
+   "Humorismo."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-6",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 06 E 07 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO III. Texto III “O tempo é a coisa mais preciosa que um homem pode gastar.”"
+   }
+  ],
+  "statement": "O Texto III mostra uma forma de superlativo. Assinale a frase em que aparece uma outra forma de superlativo.",
+  "options": [
+   "O tempo é uma coisa bem preciosa.",
+   "O tempo é mais precioso que o dinheiro.",
+   "Nada é mais precioso que o tempo.",
+   "O dinheiro é menos precioso que o tempo.",
+   "O tempo é tão precioso quanto o dinheiro."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-7",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 06 E 07 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO III. Texto III “O tempo é a coisa mais preciosa que um homem pode gastar.”"
+   }
+  ],
+  "statement": "No Texto III, a forma “pode gastar” é uma locução verbal, ou seja, forma uma só oração. Assinale a opção que apresenta uma forma verbal que também corresponde a uma locução verbal.",
+  "options": [
+   "manda gastar.",
+   "deixa gastar.",
+   "deve gastar.",
+   "sente gastar.",
+   "vê gastar."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-9",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“Todos os meus dias são adeuses”. Essa frase significa que",
+  "options": [
+   "a vida é uma trajetória de poucos dias.",
+   "a cada dia passado temos menos um dia de vida.",
+   "nunca encontramos as mesmas pessoas todos os dias.",
+   "as coisas são sempre as mesmas todos os dias.",
+   "sempre mudamos diariamente de lugar."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-10",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“O tempo passa e o homem não percebe isso.” O pronome isso se refere",
+  "options": [
+   "ao homem não perceber o tempo passar.",
+   "ao passar do tempo.",
+   "o tempo e o homem passarem.",
+   "a não percepção do homem.",
+   "à passagem do homem pela vida."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-11",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“O tempo falta apenas para quem não sabe aproveitá-lo.” A forma verbal aproveitá-lo mostra um pronome enclítico em forma correta. Assinale a forma verbal a seguir, do presente de indicativo do verbo aproveitar, que traz um pronome enclítico em forma incorreta.",
+  "options": [
+   "aproveito-o.",
+   "aproveitá-lo.",
+   "aproveita-o.",
+   "aproveitamo-no.",
+   "aproveitam-no."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-12",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“Todas as coisas têm seu tempo, existe o momento certo para cada uma delas sob o céu.” Assinale a frase em que houve troca indevida entre sob/sobre.",
+  "options": [
+   "Quem é feliz não repara nas horas que passam sobre seus olhos.",
+   "O homem não tem porto, o tempo passa sobre a margem.",
+   "Os homens muito discutem sobre o tempo.",
+   "Sob o aspecto físico, o tempo não existe.",
+   "Sob o meu ponto de vista, o tempo que passa é o que não vivemos."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-14",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 14 A 15 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO IV."
+   },
+   {
+    "text": "Texto IV “Nada do que é grande surge repentinamente, nem mesmo a uva nem os figos. Se agora me disseres: ‘Quero um figo’, respondo-te: ´E preciso tempo.’ Antes de tudo deixa virem as flores, depois que se desenvolvam os frutos e que amadureçam.”"
+   }
+  ],
+  "statement": "No Texto IV, a forma verbal que vem antes de seu sujeito é",
+  "options": [
+   "surge.",
+   "é.",
+   "virem.",
+   "desenvolvam.",
+   "amadureçam."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-15",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "ATENÇÃO! AS QUESTÕES 14 A 15 DEVEM SER RESPONDIDAS A PARTIR DO TEXTO IV."
+   },
+   {
+    "text": "Texto IV “Nada do que é grande surge repentinamente, nem mesmo a uva nem os figos. Se agora me disseres: ‘Quero um figo’, respondo-te: ´E preciso tempo.’ Antes de tudo deixa virem as flores, depois que se desenvolvam os frutos e que amadureçam.”"
+   }
+  ],
+  "statement": "O Texto IV tem a estrutura de um diálogo em que se emprega a segunda pessoa (tu). Se mudássemos para a terceira pessoa do singular, a quantidade de palavra a serem modificadas seria",
+  "options": [
+   "5.",
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-16",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um remédio infantil deve ser ministrado na proporção de 3 gotas para cada quilo da criança, não devendo, no entanto, ultrapassar a dose de 24 gotas. Para uma criança com 7 kg, devem ser dadas",
+  "options": [
+   "18 gotas.",
+   "21 gotas.",
+   "24 gotas.",
+   "27 gotas.",
+   "30 gotas."
+  ],
+  "answer": "B",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-17",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O plantão de Débora é de 5 horas de trabalho e mais 20 minutos para o lanche. Se hoje o plantão de Débora começar às 7h45min, ela terminará o plantão às",
+  "options": [
+   "12h5min.",
+   "12h45min.",
+   "12h55min.",
+   "13h5min.",
+   "13h15min."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-18",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Nas 3 caixas A, B e C estão, respectivamente, 33, 29 e 43 bolas. Fez-se uma redistribuição das bolas de tal modo que a caixa A ficou com uma bola a mais do que a caixa B e a caixa B com uma bola a mais do que a caixa C. A caixa A tem agora",
+  "options": [
+   "33 bolas.",
+   "34 bolas.",
+   "35 bolas.",
+   "36 bolas.",
+   "37 bolas."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-19",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere como verdadeiras as sentenças: I. Pedro é baiano ou Maria é carioca. II. Se Maria é carioca, então Sérgio é paulista. III. Sérgio não é paulista. É verdade concluir que",
+  "options": [
+   "Pedro é baiano.",
+   "Pedro não é baiano.",
+   "Maria é carioca.",
+   "Se Maria não é carioca, então Pedro não é baiano.",
+   "Se Pedro é baiano, então Sérgio é paulista."
+  ],
+  "answer": "A",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-20",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma urna X contém apenas 17 bolas azuis e uma urna Y contém apenas 13 bolas vermelhas. Treze bolas são passadas da urna X para a urna Y e, a seguir, onze bolas escolhidas aleatoriamente são passadas da urna Y para a urna X. Após essas transferências, é correto afirmar que",
+  "options": [
+   "há treze bolas azuis na urna Y.",
+   "há onze bolas vermelhas na urna X.",
+   "há, no mínimo, quatro bolas azuis na urna X.",
+   "há, no mínimo, seis bolas vermelhas na urna Y.",
+   "o número de bolas vermelhas na urna X é igual ao número de bolas azuis na urna Y."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-21",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um funcionário atende, em média, 4 clientes por hora. Para aumentar em 25% o número médio de clientes atendidos por hora, esse funcionário tem que diminuir o tempo médio de atendimento de cada cliente em",
+  "options": [
+   "1 minuto.",
+   "2 minutos.",
+   "3 minutos.",
+   "4 minutos.",
+   "5 minutos."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-23",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma caixa contém uma grande quantidade de bastões coloridos, todos de mesmo tamanho. Cada bastão tem uma única cor e há 4 cores disponíveis. Deseja-se encaixar os bastões formando triângulos equiláteros, que podem ter os 3 lados com cores diferentes, podem ter 2 lados da mesma cor e o terceiro lado com cor diferente ou, ainda, os 3 lados da mesma cor. O número de triângulos diferentes que podem ser formados é",
+  "options": [
+   "24.",
+   "22.",
+   "21.",
+   "20.",
+   "18."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-24",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Júlia pagou uma conta de R$ 150,00, após o vencimento, com 7% de juros. O valor total pago por Júlia foi de",
+  "options": [
+   "R$ 157,00.",
+   "R$ 158,50.",
+   "R$ 160,50.",
+   "R$ 162,00.",
+   "R$ 167,00."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-25",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Os lados de um retângulo têm, respectivamente, 20m e 32m. Aumentando-se 2m na medida de cada lado, a área do retângulo aumentará",
+  "options": [
+   "4m².",
+   "16m².",
+   "64m².",
+   "108m².",
+   "128m²."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-26",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Antônio ofereceu pequena vantagem pecuniária a João, servidor público, para que este último conseguisse uma vaga no hospital municipal a que estava vinculado. Desse modo, o filho de Antônio, que necessitava de cuidados urgentes, poderia ser atendido com preferência sobre os demais pacientes. Considerando o bem a ser realizado e a vantagem a ser auferida, a proposta foi aceita por João e o filho de Antônio foi atendido e curado. Considerando os elementos estruturais da ética do serviço público, a conduta de João é",
+  "options": [
+   "inaceitável, considerando que podia, mas não queria praticar a ação.",
+   "aceitável, considerando que podia, queria e deveria praticar a ação.",
+   "inaceitável, considerando que não podia e não deveria praticar a ação.",
+   "aceitável, já que o juízo de valor negativo seria afastado pelas características do juízo de fato.",
+   "inaceitável, considerando que, embora devesse, não podia praticar a ação."
+  ],
+  "answer": "C",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "angrabercarista-2019-29",
+  "exam": "angrabercarista",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Berçarista",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Maria, servidora pública, era extremamente dedicada ao serviço. Tinha perfeita consciência de suas habilidades profissionais e não tinha qualquer receio das dificuldades a serem enfrentadas. Além disso, conseguia interagir com os colegas de repartição, contribuindo para a construção de um ambiente de total harmonia, o mesmo ocorrendo com o público em geral. A partir dos referenciais de ética e de relações humanas, Maria tem",
+  "options": [
+   "autoimagem mediana e é direcionada pelo princípio hierárquico.",
+   "narcisismo elevado e estrutura relacional bem aprimorada.",
+   "grande autoestima e é direcionada pelo princípio hierárquico.",
+   "elevada autoestima e grande capacidade de socialização.",
+   "autoimagem baixa e grande capacidade de socialização."
+  ],
+  "answer": "D",
+  "source": "http://netstorage.fgv.br/angra2019/Angra2019_NM01_Bercarista_(NM01)_Tipo_1.pdf",
+  "key": "http://netstorage.fgv.br/angra2019/angra2019_gabarito_definitivo.pdf"
+ }
+]

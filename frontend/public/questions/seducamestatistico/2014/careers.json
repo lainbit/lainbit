@@ -1,0 +1,209 @@
+[
+ {
+  "id": "seducamestatistico-2014-31",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se A e B são eventos, assinale V para a afirmativa verdadeira e F para a falsa. ( ) Se A e B são independentes, P[A∪B] = P[A] + P[B] – P[A]P[B]. ( ) Se A e B são mutuamente exclusivos, então A e B são independentes. ( ) Se A e B são independentes, então são mutuamente exclusivos. As afirmativas são, respectivamente,",
+  "options": [
+   "F, F e F.",
+   "V, F e F.",
+   "V, V e F.",
+   "F, V e V.",
+   "V, V e V."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-33",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se, numa população, 10% das pessoas sofrem de um determinado distúrbio, então se uma amostra aleatória de tamanho 4 for obtida, a probabilidade de que mais de duas apresentem tal distúrbio é igual a",
+  "options": [
+   "0,0037",
+   "0,1264",
+   "0,2567",
+   "0,2892",
+   "0,3235"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-34",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dois dados serão lançados. Se X representa a soma dos dois números e Y é o resultado do primeiro dado, então a probabilidade condicional de Y ser igual a 6 dado que X é igual a 10 é",
+  "options": [
+   "1/6",
+   "1/5",
+   "1/4",
+   "1/3",
+   "2/5"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-35",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que pessoas procurem certo caixa eletrônico de acordo com um processo Poisson com uma taxa média de uma pessoa a cada dois minutos. A probabilidade de que, num intervalo de quatro minutos, menos de duas pessoas procurem esse caixa é, aproximadamente, igual a (use e⁻² ≅ 0,135)",
+  "options": [
+   "0,270",
+   "0,405",
+   "0,473",
+   "0,525",
+   "0,567"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-36",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma variável aleatória contínua X tem distribuição uniforme no intervalo (0, θ). A variância de X é igual a",
+  "options": [
+   "1/θ",
+   "θ/4",
+   "θ²/12",
+   "θ³/3",
+   "θ⁴/4"
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-42",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que os pesos de universitários do sexo masculino sejam normalmente distribuídos com média de 68 kg e desvio padrão 8 kg e que os pesos das universitárias sejam normalmente distribuídos com média de 65 kg e desvio padrão 6 kg. Se quatro rapazes e quatro moças dessa população universitária forem aleatoriamente escolhidos, a probabilidade de que a soma dos pesos das moças seja maior do que a soma dos pesos dos rapazes é igual a",
+  "options": [
+   "0",
+   "0,1346",
+   "0,1854",
+   "0,2743",
+   "0,5"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-45",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que os pesos de indivíduos adultos do sexo masculino numa população sejam normalmente distribuídos com média μ e variância σ². Uma amostra aleatória simples de tamanho 5 foi obtida e apresentou os seguintes dados (em kg): 70,0; 72,5; 74,0; 75,5; 78,0. A estimativa de máxima verossimilhança da variância populacional é igual a",
+  "options": [
+   "6,5",
+   "7,3",
+   "8,2",
+   "9,1",
+   "10,0"
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-53",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma prova terá 225 questões tipo certo-errado (ou seja, cada questão só tem duas alternativas de respostas, certo ou errado). Será aprovado o aluno que acertar ao menos 150 questões. Se um aluno marcar aleatoriamente as respostas, a probabilidade de que ele seja aprovado é aproximadamente igual a",
+  "options": [
+   "0",
+   "0,01",
+   "0,05",
+   "0,125",
+   "0,155"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ },
+ {
+  "id": "seducamestatistico-2014-54",
+  "exam": "seducamestatistico",
+  "year": 2014,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma regressão linear múltipla, se a soma quadrática total, devido à regressão e devido ao erro são representadas respectivamente por SQT, SQR e SQE, então o coeficiente de determinação pode ser calculado como",
+  "options": [
+   "SQE/SQT",
+   "SQR/SQE",
+   "1 – SQR/SQE",
+   "1 – SQE/SQT",
+   "SQT/SQR"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/nivel_superior_completo_estatistico_tipo01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/seduc/SEDUC_gabarito_definitivo_superior-retificado_(ok).pdf"
+ }
+]

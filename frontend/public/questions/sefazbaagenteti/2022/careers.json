@@ -1,0 +1,48 @@
+[
+ {
+  "id": "sefazbaagenteti-2022-65",
+  "exam": "sefazbaagenteti",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Agente de Tributos (Tecnologia da Informação)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a afirmação: “À noite, todos os gatos são pretos.” Se essa frase é falsa, é correto concluir que",
+  "options": [
+   "De dia, todos os gatos são pretos.",
+   "À noite, todos os gatos são brancos.",
+   "De dia há gatos que não são pretos.",
+   "À noite há, pelo menos, um gato que não é preto.",
+   "À noite nenhum gato é preto."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente_de_tributos_estaduais_tecnologia_da_informacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/saebba2022_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "sefazbaagenteti-2022-70",
+  "exam": "sefazbaagenteti",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Agente de Tributos (Tecnologia da Informação)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Quatro pessoas deverão fazer um trabalho de pesquisa sobre certo tema. O trabalho pode ser feito individualmente ou em dupla. O número de modos diferentes que essas 4 pessoas podem se arrumar para fazer o trabalho é",
+  "options": [
+   "6.",
+   "8.",
+   "9.",
+   "10.",
+   "12."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente_de_tributos_estaduais_tecnologia_da_informacaocns002_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/saebba2022_gabarito_definitivo_0.pdf"
+ }
+]

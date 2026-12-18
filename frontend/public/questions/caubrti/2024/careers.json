@@ -1,0 +1,92 @@
+[
+ {
+  "id": "caubrti-2024-19",
+  "exam": "caubrti",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de TI",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Os cartões de resposta de certa prova de itens de julgamento certo (C) ou errado (E) foram depositados em uma urna G. A prova consistia de 5 itens, de modo que, em cada cartão de resposta, há 5 campos para marcação C e 5 para marcação E. A pontuação dessa prova foi definida da seguinte maneira: para cada marcação de um item em conformidade com o gabarito da prova, são atribuídos 2 pontos positivos; para cada marcação de um item em desconformidade com o gabarito da prova, são atribuídos 2 pontos negativos; as marcações em branco não acarretam pontuação positiva nem negativa; não é admitida dupla marcação (marcação, para algum item, de ambos os campos C e E). Foi observado, ainda, que"
+   },
+   {
+    "text": "• não existe cartão de respostas depositado na urna G que contenha dupla marcação (marcação de C e E para algum item);"
+   },
+   {
+    "text": "• cada cartão presente na urna G corresponde a uma das distintas possibilidades de preenchimento de cartão de respostas."
+   },
+   {
+    "text": "Com base nessa situação hipotética, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Retirando-se ao acaso um cartão de respostas da urna G, a probabilidade de que seja atribuída nota igual a 2 a esse cartão é igual à probabilidade de que lhe seja atribuída nota igual a − 2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/921_CAU_BR_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/GAB_DEFINITIVO_921_CAU_BR_CB1_01.PDF"
+ },
+ {
+  "id": "caubrti-2024-28",
+  "exam": "caubrti",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de TI",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Determinada autarquia federal pretende firmar contrato administrativo para a contratação de estudo e serviços técnicos de arquitetura especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização."
+   },
+   {
+    "text": "A partir dessa situação hipotética, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Autarquia é órgão público despersonalizado que integra a administração pública indireta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/921_CAU_BR_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/GAB_DEFINITIVO_921_CAU_BR_CB1_01.PDF"
+ },
+ {
+  "id": "caubrti-2024-32",
+  "exam": "caubrti",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de TI",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Maria apresentou pedido administrativo perante a repartição pública onde seu marido João exerce cargo em comissão. O pedido foi negado e Maria interpôs recurso administrativo dirigido a João, que é o chefe do órgão e autoridade hierarquicamente superior ao servidor que negou o pedido de Maria. Ao analisar o recurso, João acatou o pedido de Maria em decisão administrativa, sem indicar os fatos e os fundamentos jurídicos."
+   },
+   {
+    "text": "A partir dessa situação hipotética, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Cargo em comissão é aquele que exige concurso público para ser provido.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/921_CAU_BR_CB1_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CAU_BR_23/arquivos/GAB_DEFINITIVO_921_CAU_BR_CB1_01.PDF"
+ }
+]

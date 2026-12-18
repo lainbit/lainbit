@@ -1,0 +1,415 @@
+[
+ {
+  "id": "tjdftestatistico-2022-22",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A média de um conjunto de dados com 1.600 registros é 4. Entretanto, constatou-se que as “não respostas” foram imputadas indevidamente como zero. Assim, os registros foram corrigidos a partir da substituição desses valores por “NR”, ou seja, retirando as “não respostas” do cálculo da média. A nova média obtida foi 5."
+   }
+  ],
+  "statement": "Com base nas informações acima, conclui-se que a proporção de “não respostas” era de:",
+  "options": [
+   "5%;",
+   "10%;",
+   "15%;",
+   "20%;",
+   "25%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-24",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um analista realiza três plantões noturnos por semana durante um mês. O sorteio dos dias da semana é aleatório. Assim, os plantões são selecionados aleatoriamente em quaisquer dias da semana: domingo, segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira, sábado."
+   },
+   {
+    "text": "Considere sábado e domingo como dias consecutivos."
+   }
+  ],
+  "statement": "A probabilidade de que o analista não seja escalado para dias consecutivos é:",
+  "options": [
+   "3/5;",
+   "3/7;",
+   "1/3;",
+   "1/5;",
+   "1/7."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-26",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Um restaurante oferece 7 sabores de pizza, sendo que cada pizza só pode ter 1 sabor, isto é, o restaurante não permite a mistura de sabores dentro da mesma pizza."
+   },
+   {
+    "text": "Um grupo de amigos pretende pedir 4 pizzas."
+   }
+  ],
+  "statement": "O número possível de escolhas é:",
+  "options": [
+   "35;",
+   "40;",
+   "55;",
+   "105;",
+   "210."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-28",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A Vara Cível de determinada comarca realiza 200 audiências por mês. No mês passado, em 120 audiências o autor era assistido pela Defensoria Pública e, nas outras 80 audiências restantes, o demandante esteve representado por advogado particular. Sorteiam-se, aleatoriamente e sem reposição, 80 audiências desse último mês."
+   }
+  ],
+  "statement": "O número mais provável de audiências em que atuam os defensores públicos é de:",
+  "options": [
+   "48;",
+   "49;",
+   "50;",
+   "51;",
+   "52."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-31",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma grande amostra foi selecionada para estimar o tempo médio de tramitação de um tipo particular de ação em uma comarca. Essa amostra demonstrou que o intervalo bilateral de 95% de confiança para o tempo médio de tramitação estava entre 8 e 10 anos."
+   },
+   {
+    "text": "Com o objetivo de aumentar a precisão dessa estimativa, um estatístico resolveu diminuir a confiança para 85%."
+   }
+  ],
+  "statement": "O novo intervalo de confiança passou a ser, aproximadamente, igual a:",
+  "options": [
+   "9 ± 0,26;",
+   "9 ± 0,34;",
+   "9 ± 0,72;",
+   "9 ± 0,88;",
+   "9 ± 1,44."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-37",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A distribuição conjunta dos preços de um determinado componente eletrônico importado e nacional segue uma distribuição normal bivariada."
+   },
+   {
+    "text": "O preço do produto importado segue uma distribuição normal com média R$ 100,00 e desvio padrão R$ 20,00, enquanto o preço do produzido nacional segue uma distribuição normal com média R$ 80,00 e desvio padrão R$ 10,00. A correlação entre os preços do componente eletrônico importado e nacional é 90%."
+   },
+   {
+    "text": "Selecionou-se uma amostra aleatória de unidades comerciais que oferecem esse produto nas duas versões."
+   }
+  ],
+  "statement": "Usando a notação para a distribuição normal N(µ; σ²), sendo µ, a média e σ² a variância, a distribuição condicional dos preços do produto nacional, sabendo que o preço do produto importado é R$ 105,00, é:",
+  "options": [
+   "N(82,25; 19);",
+   "N(82,25; 190,5);",
+   "N(82,25; 192);",
+   "N(89,00; 19);",
+   "N(89,00; 190,5)."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-38",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um Tribunal de Justiça deseja obter uma amostra de tamanho 3.000 de uma população de 60.000 ações. Esse Tribunal possui um cadastro em que cada ação está associada, sequencialmente, a um número (começando com o número 1 e terminando com o número 60.000)."
+   },
+   {
+    "text": "De posse do referido cadastro e considerando o tamanho da amostra solicitada, o pesquisador utilizou o seguinte procedimento para a seleção da amostra:"
+   },
+   {
+    "text": "1. Determinou o intervalo de seleção da amostra dividindo o total da população pelo tamanho da amostra: 60.000/3.000=20;"
+   },
+   {
+    "text": "2. Elegeu aleatoriamente um número inteiro, entre [1, 20]. Essa foi a primeira ação selecionada;"
+   },
+   {
+    "text": "3. A próxima ação selecionada foi definida pela soma do intervalo de seleção ao número selecionado na etapa 2."
+   },
+   {
+    "text": "E, assim, sucessivamente, foram determinados os próximos elementos, acrescentando-se ao selecionado anteriormente o intervalo de seleção da amostra."
+   },
+   {
+    "text": "O número escolhido na etapa de número 2 foi 17; logo, a primeira ação selecionada foi a de número 17; a seguinte, a de número 37, seguida da de número 57, e assim sucessivamente."
+   }
+  ],
+  "statement": "O milésimo elemento selecionado nessa amostra foi a ação de número:",
+  "options": [
+   "19.937;",
+   "19.957;",
+   "19.977;",
+   "19.997;",
+   "20.017."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-41",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A função que representa um fenômeno físico é y = 10+ 4x. Sabendo-se que x é uma variável aleatória com variância igual a 10, a variância de y é:",
+  "options": [
+   "40;",
+   "50;",
+   "160;",
+   "170;",
+   "400."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-43",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estatístico deseja selecionar uma amostra aleatória simples, com reposição, de uma população em que a variância é conhecida e igual a 40.000."
+   },
+   {
+    "text": "A amostra precisa atender ao seguinte critério:"
+   },
+   {
+    "text": "A amplitude máxima do intervalo bilateral de 95% de confiança para a média populacional deve ser de 200."
+   }
+  ],
+  "statement": "O menor tamanho de amostra que atende à condição descrita acima é:",
+  "options": [
+   "16;",
+   "15;",
+   "5;",
+   "4;",
+   "3."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-46",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estatístico deseja testar se os efeitos de utilizar dois lubrificantes, de marcas diferentes, no processo de fabricação de uma indústria, são distintos."
+   },
+   {
+    "text": "Para isso, ele planeja executar um experimento controlado, aplicando cada marca de lubrificantes em uma amostra de máquinas idênticas, ou seja, a escolha das máquinas não afeta o resultado do teste. As amostras de máquinas para testar cada lubrificante têm o mesmo tamanho."
+   },
+   {
+    "text": "Desse modo, o estatístico selecionou uma amostra aleatória simples, supondo a população infinita, com distribuição normal, e desvios padrões conhecidos iguais a 1,5 e 1,6."
+   }
+  ],
+  "statement": "O número de máquinas selecionadas para testar cada lubrificante, de tal forma que o erro na estimação da diferença entre as médias observadas seja menor que 1, com 95% de confiança, é:",
+  "options": [
+   "7;",
+   "10;",
+   "12;",
+   "14;",
+   "19."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-47",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duas sociedades empresárias, X e Y, produzem o mesmo produto e têm seus processos de produção sob controle e centrados no ponto médio da faixa de especificação."
+   },
+   {
+    "text": "Ambas operam com os limites de tolerâncias de 3 desvios padrões, ou seja, 3 sigmas acima e 3 sigmas abaixo do ponto médio."
+   }
+  ],
+  "statement": "Sabe-se que a amplitude da faixa de especificação é 0,21 e que os desvios padrões para as unidades X e Y são, respectivamente, 0,03 e 0,04. Com base na capacidade do processo (Cp), conclui-se que:",
+  "options": [
+   "Cp de X é 1,75, o que indica que esta unidade deve produzir um menor número de itens defeituosos que a unidade Y;",
+   "Cp de X é 1,17, o que indica que esta unidade deve produzir um maior número de itens defeituosos que a unidade Y;",
+   "Cp de Y é 1,5, o que indica que esta unidade deve produzir um maior número de itens defeituosos que a unidade X;",
+   "Cp de Y é 0,88, o que indica que esta unidade deve produzir um maior número de itens defeituosos que a unidade X;",
+   "Cp de Y é 0,88, o que indica que esta unidade deve produzir um menor número de itens defeituosos que a unidade X."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-52",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O gestor de uma grande sociedade empresária, para definir metas e indicadores de desempenho, cria uma base de dados com os resultados da última avaliação realizada com os funcionários. Essa avaliação formou uma base que pretende ser utilizada para tomada de decisões como promoções, aumentos salariais, transferências e até demissões."
+   },
+   {
+    "text": "Cada funcionário foi avaliado segundo os critérios de pontualidade, assiduidade, motivação, satisfação no trabalho e cumprimento das tarefas designadas, recebendo uma nota de 0 a 10 pontos para cada critério. Para simplificar a análise, agruparam-se os funcionários por similaridade de acordo com os critérios mencionados."
+   }
+  ],
+  "statement": "A técnica de análise multivariada mais adequada para criar os grupos e analisar o desempenho dos funcionários é:",
+  "options": [
+   "Análise de componentes principais;",
+   "Análise fatorial;",
+   "Análise discriminante;",
+   "Análise de cluster;",
+   "Análise de correspondência."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftestatistico-2022-59",
+  "exam": "tjdftestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um sistema de fila de um cartório com servidor único, fila ilimitada e fonte de chegada ilimitada."
+   },
+   {
+    "text": "Suponha que as chegadas ocorrem de acordo com uma distribuição de Poisson, e os atendimentos, de acordo com uma distribuição exponencial."
+   }
+  ],
+  "statement": "Se chegam em média 20 clientes por hora e o número médio de clientes no cartório é 2, cada cliente gasta, em média, para ser atendido:",
+  "options": [
+   "10 minutos;",
+   "8 minutos;",
+   "6 minutos;",
+   "4 minutos;",
+   "2 minutos."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_estatisticans-est_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ }
+]

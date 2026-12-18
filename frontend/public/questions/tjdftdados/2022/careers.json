@@ -1,0 +1,67 @@
+[
+ {
+  "id": "tjdftdados-2022-28",
+  "exam": "tjdftdados",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere um conjunto de dados com n = 10 observações, cujas nove primeiras observações são"
+   },
+   {
+    "text": "7,6 4,1 8,8 4,2 5,1 7,4 8,8 5,9 3,1"
+   }
+  ],
+  "statement": "Sabendo-se que a média amostral do conjunto completo é x_bar = 4,2, a amplitude dos dados é:",
+  "options": [
+   "4,2;",
+   "5,7;",
+   "16,1;",
+   "17,2;",
+   "21,8."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_analise_de_dadosns-ada_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjdftdados-2022-29",
+  "exam": "tjdftdados",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Análise de Dados)",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um analista é contratado para analisar dados de volume de suco de laranja produzido em duas fábricas da mesma empresa."
+   },
+   {
+    "text": "Suponha que sejam medidos 16 lotes na fábrica A e 61 lotes na fábrica B, e que as médias amostrais tenham sido A_bar = 104 e B_bar = 112, com somas de desvios quadráticos em relação à média S^2_A = 40.000 e S^2_B = 100.000, respectivamente."
+   },
+   {
+    "text": "A chefia quer saber se uma fábrica tem menor variabilidade em relação à outra."
+   }
+  ],
+  "statement": "O teste a ser usado e o valor da sua estatística de teste são, respectivamente:",
+  "options": [
+   "teste T e o valor da estatística é -1.6;",
+   "teste T e o valor da estatística é -0.8;",
+   "teste F e o valor da estatística é -0.8;",
+   "teste F e o valor da estatística é 0.8;",
+   "teste F e o valor da estatística é 1.6."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_-_analise_de_dadosns-ada_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjdft2022_gabarito_definitivo.pdf"
+ }
+]

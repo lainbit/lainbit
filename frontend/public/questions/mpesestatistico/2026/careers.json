@@ -1,0 +1,486 @@
+[
+ {
+  "id": "mpesestatistico-2026-22",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma doença afeta uma certa porcentagem desconhecida de uma população local. Um teste rápido tem probabilidade de 90% de dar positivo caso o paciente esteja doente (verdadeiro positivo), e 30% de dar positivo, caso o paciente esteja saudável (falso positivo). Com base em uma amostra aleatória de tamanho relevante da população foi constatado que a probabilidade de um paciente que apresentou teste rápido positivo estar realmente doente é de 50%. A porcentagem da população local afetada pela doença é de",
+  "options": [
+   "7%.",
+   "25%.",
+   "30%.",
+   "50%.",
+   "67%."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-23",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para estimar um parâmetro associado a uma variável aleatória, foi adotado o seguinte procedimento:"
+   },
+   {
+    "text": "1. Inicialmente, foi definida uma distribuição de probabilidade para o parâmetro de interesse com base em conhecimento prévio, sem considerar os dados da amostra;"
+   },
+   {
+    "text": "2. Em seguida, foram coletadas observações da variável aleatória e especificado um modelo estatístico que descreve como esses dados se relacionam com o parâmetro de interesse;"
+   },
+   {
+    "text": "3. Depois disso, a distribuição inicialmente atribuída ao parâmetro foi revista à luz das informações fornecidas pela amostra observada; e"
+   },
+   {
+    "text": "4. Por fim, a partir da distribuição obtida após essa revisão, foram calculadas estimativas da média e da variância do parâmetro de interesse."
+   }
+  ],
+  "statement": "O procedimento descrito corresponde à(ao)",
+  "options": [
+   "Teste de hipóteses.",
+   "Inferência bayesiana.",
+   "Análise de correlação.",
+   "Cálculo da estatística t de Student.",
+   "Construção do intervalo de confiança."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-26",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que tange às contratações de bens e serviços de Tecnologia da Informação (TI), conforme disposições da Lei nº 14.133/2021, analise as afirmativas a seguir."
+   },
+   {
+    "text": "I. Nas contratações de TI, a Administração poderá definir o objeto da licitação com base exclusiva em marca ou modelo específico, desde que isso facilite a padronização tecnológica da organização."
+   },
+   {
+    "text": "II. O Diálogo Competitivo é uma modalidade de licitação que pode ser aplicada em projetos de TI que envolvam inovação tecnológica ou quando a Administração não consegue definir, com precisão suficiente, as especificações técnicas do objeto."
+   },
+   {
+    "text": "III. A contratação de soluções de TI deverá priorizar, sempre que possível, especificações baseadas em desempenho ou requisitos funcionais, evitando restrições indevidas à competitividade."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "II, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-34",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam 3 cartas. A primeira carta é azul de ambos os lados. A segunda e a terceira cartas possuem um lado azul e o outro verde. Uma carta e o seu lado são escolhidos aleatoriamente. Se esse lado é azul, ao se escolher uma nova carta e um novo lado, também aleatoriamente e sem reposição, a probabilidade que esse novo lado também seja azul é de",
+  "options": [
+   "1/4.",
+   "1/2.",
+   "5/8.",
+   "2/3.",
+   "3/4."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-36",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo sobre a renda mensal de um determinado estrato da população, um pesquisador selecionou amostras aleatórias dessa população e, com base nelas, calculou estatísticas como a média e a variância amostrais. Considerando a Lei dos Grandes Números (LGN) e o Teorema Central do Limite (TCL), analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa."
+   },
+   {
+    "text": "( ) Pela LGN, a média amostral da renda mensal tende a se aproximar da média da renda mensal da população, conforme o tamanho da amostra aumenta."
+   },
+   {
+    "text": "( ) O TCL estabelece que, conforme o tamanho da amostra aumenta a distribuição da renda mensal, tende a se aproximar de uma distribuição normal."
+   },
+   {
+    "text": "( ) Segundo o TCL a variância da renda mensal diminui conforme o aumento do tamanho da amostra."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "F – F – F.",
+   "F – V – V.",
+   "V – F – F.",
+   "V – F – V.",
+   "V – V – V."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-40",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com relação ao método dos momentos na estimação de parâmetros, assinale a afirmativa correta.",
+  "options": [
+   "O método dos momentos incorpora, necessariamente, informação prévia na estimação dos parâmetros.",
+   "Os estimadores obtidos pelo método dos momentos são sempre não viesados.",
+   "Na estimação da média populacional, o método dos momentos conduz ao mesmo estimador obtido pelo método dos mínimos quadrados.",
+   "Para tamanho amostral fixado, o método dos momentos produz estimadores de variância mínima.",
+   "O método dos momentos é especialmente eficaz quando o tamanho da amostra é pequeno."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-41",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com relação aos métodos de estimação e aos modelos de regressão, assinale a afirmativa correta.",
+  "options": [
+   "No modelo linear generalizado, a variável resposta deve, necessariamente, possuir distribuição normal.",
+   "O estimador de máxima verossimilhança somente pode ser utilizado em modelos com variável resposta contínua.",
+   "Na regressão linear, o método dos mínimos quadrados estima os parâmetros pela minimização da soma dos quadrados dos resíduos.",
+   "No modelo de regressão linear, o coeficiente de correlação de Pearson entre a variável resposta observada e seu preditor linear ajustado é, idealmente, nulo.",
+   "Os estimadores de Mínimos Quadrados Ordinários, no modelo de regressão linear, estimam apenas o coeficiente angular, não permitindo estimar o intercepto do modelo."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-43",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No âmbito de uma auditoria interna do Ministério Público para avaliar a eficiência processual, um analista estatístico precisou comparar o tempo de tramitação (em dias) de inquéritos civis entre três promotorias independentes: a Promotoria de Defesa do Patrimônio Público, a de Defesa do Consumidor e a de Defesa do Meio Ambiente."
+   },
+   {
+    "text": "Após realizar os testes de aderência, constatou-se que os dados de todas as unidades não seguem uma distribuição normal e apresentam forte assimetria à direita."
+   }
+  ],
+  "statement": "Para testar se existe diferença significativa entre as distribuições do tempo de tramitação dessas três promotorias, o teste não paramétrico mais adequado é o",
+  "options": [
+   "Teste de Friedman.",
+   "Teste de Kruskal-Wallis.",
+   "Teste de Mann-Whitney.",
+   "Teste de postos sinalizados de Wilcoxon.",
+   "Teste t de Student para amostras independentes."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-44",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um estudo piloto avaliando uma nova política de habitação, 6 famílias foram selecionadas: 3 participaram do programa (Grupo Experimental) e 3 não participaram (Grupo Controle)."
+   },
+   {
+    "text": "Ao final do período, observou-se que:"
+   },
+   {
+    "text": "No Grupo Experimental: as 3 famílias melhoraram suas condições habitacionais."
+   }
+  ],
+  "statement": "No Grupo Controle: apenas 1 família melhorou suas condições habitacionais, enquanto 2 permaneceram na mesma situação. Considerando o Teste Exato de Fisher para testar a hipótese unilateral de que a política habitacional aumenta a probabilidade de melhoria, ou seja, o grupo experimental é superior ao controle, o p-valor exato é",
+  "options": [
+   "0,05.",
+   "0,10.",
+   "0,20.",
+   "0,30.",
+   "0,40."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-47",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No desenho de pesquisas de avaliação de impacto de políticas públicas, a escolha do método de amostragem é fundamental para garantir a validade externa e a representatividade dos dados coletados."
+   },
+   {
+    "text": "Suponha que um gestor público deseje realizar uma pesquisa de satisfação sobre um novo programa de habitação popular. Para garantir que a amostra reflita fielmente a diversidade da população beneficiária, ele decide dividir a população total em subgrupos homogêneos por faixa de renda e, em seguida, realizar um sorteio aleatório dentro de cada um desses subgrupos."
+   }
+  ],
+  "statement": "O método de amostragem descrito acima é classificado como",
+  "options": [
+   "Amostragem Estratificada.",
+   "Amostragem Aleatória Simples.",
+   "Amostragem por Conveniência.",
+   "Amostragem por Conglomerados.",
+   "Amostragem por Bola de Neve."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-48",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O Ministério Público, no exercício de sua função fiscalizadora, decide realizar uma auditoria em uma Prefeitura para verificar a regularidade de 5.000 contratos de prestação de serviços firmados no último biênio."
+   },
+   {
+    "text": "Diante da impossibilidade de analisar todos os processos, a equipe técnica opta por uma Amostragem Aleatória Simples (AAS) para estimar a proporção de contratos com indícios de superfaturamento."
+   }
+  ],
+  "statement": "Sobre os parâmetros que influenciam o cálculo do tamanho da amostra nesse cenário, assinale a afirmativa correta.",
+  "options": [
+   "O cálculo do tamanho da amostra para variáveis qualitativas na AAS dispensa a utilização do escore Z (distribuição normal), baseando-se apenas na média aritmética da população.",
+   "Para reduzir custos, o Ministério Público pode aumentar o Nível de Confiança de 95% para 99%, o que resultará em uma redução proporcional no tamanho da amostra necessária.",
+   "O tamanho da amostra é diretamente proporcional à margem de erro (erro amostral) admitida: quanto maior o erro tolerado pelos peritos, maior deverá ser o número de contratos analisados.",
+   "Caso a população de contratos fosse considerada infinita ou muito grande, o tamanho da amostra passaria a depender primordialmente do nível de confiança e do erro tolerável, tornando-se virtualmente independente do tamanho total da população.",
+   "Na ausência de informações prévias sobre a variabilidade do fenômeno (a proporção real de contratos irregulares), o estatístico deve adotar p = 0,1 (10%) no cálculo, pois esse valor minimiza a variância e gera uma amostra mais econômica."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-49",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No contexto de auditoria de demonstrações financeiras, o auditor muitas vezes utiliza variáveis auxiliares, como por exemplo, o valor contábil para projetar o valor total auditado de uma população. Sobre a distinção técnica e a aplicabilidade do estimador de razão em comparação ao estimador de regressão, assinale a afirmativa correta.",
+  "options": [
+   "O estimador de razão é considerado um caso mais geral e complexo, do qual o estimador de regressão deriva quando o intercepto da amostra é nulo.",
+   "O uso do estimador de regressão é recomendado apenas quando a correlação entre a variável auxiliar e a variável de interesse é baixa ou inexistente.",
+   "Diferente do estimador de regressão, o estimador de razão é classificado como um estimador não enviesado para qualquer tamanho de amostra selecionado pelo auditor.",
+   "O estimador de razão é a escolha técnica ideal quando a relação linear entre os valores auditados e os valores contábeis apresenta um intercepto significativamente diferente de zero.",
+   "O estimador de regressão tende a ser mais preciso e eficiente que o de razão quando a relação entre as variáveis é linear, mas não é estritamente proporcional (não passa pela origem)."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-50",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No âmbito de um Tribunal de Justiça, a distribuição automatizada de processos deve observar o princípio constitucional do Juiz Natural, exigindo que o sorteio seja equitativo entre todos os magistrados de mesma competência."
+   }
+  ],
+  "statement": "Para garantir que, estatisticamente, nenhum Juiz seja sobrecarregado ou subutilizado em relação aos seus pares devido a falhas no sistema de sorteio, a propriedade do gerador de números aleatórios (RNG) que deve ser priorizada é a",
+  "options": [
+   "Uniformidade.",
+   "Independência.",
+   "Alta Velocidade de Ciclo.",
+   "Criptografia Assimétrica.",
+   "Reprodutibilidade por Semente."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-51",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A Câmara Municipal de uma grande metrópole utiliza um servidor central para o peticionamento eletrônico. Para garantir a confiabilidade, o sistema é modelado como uma Cadeia de Markov em Tempo Contínuo (CMTC) com dois estados:"
+   },
+   {
+    "text": "• Estado 0: Sistema Operante (Disponível para vereadores e cidadãos)."
+   },
+   {
+    "text": "• Estado 1: Sistema em Falha (Indisponível, aguardando manutenção)."
+   },
+   {
+    "text": "As estatísticas de monitoramento indicam que:"
+   },
+   {
+    "text": "1. A taxa de falha do servidor (λ) é de 0,02 falhas por hora (o que significa que o sistema funciona, em média, 50 horas antes de falhar)."
+   },
+   {
+    "text": "2. A taxa de reparo (μ) pela equipe de TI é de 0,5 reparos por hora (o que significa que o conserto leva, em média, 2 horas)."
+   }
+  ],
+  "statement": "Com base nas informações apresentadas, pode-se dizer que a disponibilidade de estado estacionário do sistema, ou seja, a probabilidade de o sistema estar operante a longo prazo, é de, aproximadamente,",
+  "options": [
+   "0,90.",
+   "0,92.",
+   "0,95.",
+   "0,96.",
+   "0,99."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-53",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O setor de inteligência de um Tribunal de Justiça deseja analisar o perfil de produtividade das Comarcas do Estado."
+   },
+   {
+    "text": "O banco de dados contém múltiplas variáveis correlacionadas, como o número de novos processos, o tempo médio de tramitação, a taxa de congestionamento e o número de magistrados."
+   },
+   {
+    "text": "O objetivo inicial é simplificar o conjunto de dados, transformando essas variáveis originais em um número menor de índices sintéticos que retenham a maior parte da variação original, facilitando a criação de um ranking de eficiência sem a redundância das informações correlacionadas."
+   }
+  ],
+  "statement": "Assinale a opção que apresenta o método de Estatística Multivariada mais apropriado para o objetivo especificado.",
+  "options": [
+   "Análise Discriminante.",
+   "Análise de Agrupamentos.",
+   "Análise de Regressão Múltipla.",
+   "Análise de Variância Multivariada.",
+   "Análise de Componentes Principais."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesestatistico-2026-60",
+  "exam": "mpesestatistico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Estatístico)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "À luz da Lei nº 8.429/1992 com as alterações promovidas pela Lei nº 14.230/2021, assinale a afirmativa correta:",
+  "options": [
+   "A configuração de ato de improbidade administrativa independe da demonstração de dolo quando houver violação aos princípios da Administração Pública, bastando a comprovação da ilegalidade do ato.",
+   "A responsabilização de particulares por ato de improbidade administrativa depende da comprovação de vínculo contratual formal com a Administração Pública.",
+   "A ocorrência de dano ao erário exige a demonstração de enriquecimento ilícito do agente público ou de terceiro beneficiado pelo ato.",
+   "A divergência interpretativa razoável da lei ou a ocorrência de erro administrativo não configuram, por si sós, ato de improbidade administrativa.",
+   "O prazo prescricional para propositura da ação de improbidade administrativa é de dez anos, contado da ocorrência do fato ou do término do vínculo do agente público com a Administração."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-estatistico-cns119-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ }
+]

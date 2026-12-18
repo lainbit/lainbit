@@ -1,0 +1,495 @@
+[
+ {
+  "id": "trt13estatistico-2022-26",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Joana, servidora pública federal, ocupante de cargo de provimento efetivo há uma década, almejava obter licença para resolver um grave problema particular, afeto à administração de uma empresa deixada por seu falecido pai."
+   }
+  ],
+  "statement": "Ao se inteirar sobre a existência de licença dessa natureza no âmbito da Lei nº 8.112/1990, foi-lhe corretamente informado que",
+  "options": [
+   "em razão da prevalência do interesse público sobre o privado, a lei não prevê licença dessa natureza.",
+   "a licença alvitrada pode ser deferida pelo prazo máximo de dois anos, sendo que Joana somente receberia sua remuneração no primeiro ano.",
+   "a licença alvitrada pode ser deferida por até três anos, sem remuneração, não podendo ter a sua duração reduzida ou cessada por decisão superveniente.",
+   "a licença alvitrada pode ser deferida por até três anos, sem remuneração, podendo ser interrompida a qualquer tempo, a pedido de Joana ou no interesse do serviço.",
+   "a licença alvitrada pode ser deferida por até um ano, sem prejuízo da remuneração, podendo ser interrompida a qualquer tempo, a pedido de Joana ou no interesse do serviço."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-28",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Igor, servidor público federal ocupante de cargo de provimento efetivo, encontrava-se em débito com o erário. Apesar disso, ao fim de processo administrativo disciplinar, no qual lhe foram assegurados o contraditório e a ampla defesa, a autoridade competente decidiu demiti-lo, mas foi informada por um assessor a respeito do referido débito."
+   }
+  ],
+  "statement": "À luz dessa narrativa e considerando os balizamentos estabelecidos pela Lei nº 8.112/1990, é correto afirmar que a autoridade competente",
+  "options": [
+   "não pode demitir João, que será posto em disponibilidade até a quitação do débito.",
+   "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de inscrição em dívida ativa.",
+   "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de sofrer a penhora de seus vencimentos.",
+   "pode demitir João, que terá o prazo de sessenta dias para quitar o débito, sob pena de sofrer o arresto de seus vencimentos.",
+   "não pode demitir João, que permanecerá exercendo suas funções até quitar o débito existente, mediante desconto mensal não superior a 10% dos seus vencimentos."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-30",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "João, servidor público federal ocupante de cargo de provimento efetivo, sofreu grave acidente quando se encontrava no exercício de suas funções regulares. Em razão da limitação que sofreu em sua capacidade física, conforme verificado em inspeção médica, viu-se impossibilitado de voltar a exercer a função anterior."
+   }
+  ],
+  "statement": "Considerando os termos dessa narrativa, é correto afirmar que João deve ser",
+  "options": [
+   "necessariamente aposentado.",
+   "necessariamente exonerado.",
+   "readaptado, se estiverem presentes os requisitos exigidos e, caso não haja cargo vago, atuará como excedente, até a ocorrência da vaga.",
+   "readaptado, se estiverem presentes os requisitos exigidos e, caso não haja cargo vago, posto em disponibilidade, até a ocorrência de vaga.",
+   "transferido para cargo diverso, de carreira distinta, de atribuições afins, respeitada a habilitação exigida, nível de escolaridade e equivalência de vencimentos."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-33",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os dados a seguir são uma amostra de idades:"
+   },
+   {
+    "text": "26 28 30 32 32 34 36 38"
+   }
+  ],
+  "statement": "O desvio padrão dessas idades é igual a",
+  "options": [
+   "2.",
+   "3.",
+   "4.",
+   "5.",
+   "6."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-34",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os dados a seguir são uma amostra de pesos aproximados, em kg, de homens adultos:"
+   },
+   {
+    "text": "67, 55, 102, 77, 88, 89, 100, 78, 69, 65, 65, 101, 98, 65, 68"
+   }
+  ],
+  "statement": "A mediana desses pesos é",
+  "options": [
+   "76.",
+   "77.",
+   "77,5.",
+   "78.",
+   "78,5."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-35",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se escolhemos ao acaso um número de três algarismos, a probabilidade de que seus três algarismos sejam distintos é igual a",
+  "options": [
+   "46%.",
+   "50%.",
+   "60%.",
+   "72%.",
+   "78%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-37",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considere o experimento de se lançar aleatoriamente dois dados. Sejam A, B e C os eventos:"
+   },
+   {
+    "text": "A = o resultado do primeiro dado é ímpar."
+   },
+   {
+    "text": "B = o resultado do segundo dado é ímpar."
+   },
+   {
+    "text": "C = a soma dos dois resultados é ímpar."
+   },
+   {
+    "text": "Avalie então se as seguintes afirmativas estão corretas:"
+   },
+   {
+    "text": "I. A e B são independentes. II. A e C são independentes. III. A, B e C são independentes."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-38",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o lançamento aleatório de dois dados honestos. Se X é a variável aleatória que calcula o módulo da diferença entre os dois números obtidos, então o valor mais provável de X é igual a",
+  "options": [
+   "0.",
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-41",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se uma moeda honesta for lançada 2.025 vezes, sabemos que esperam-se 1.012,5 “caras”. A probabilidade de que o número observado de “caras”, em 2.025 lançamentos, não seja menor do que 1.000 nem maior do que 1.025 é aproximadamente igual a",
+  "options": [
+   "0,24.",
+   "0,29.",
+   "0,42.",
+   "0,58.",
+   "0,71."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-42",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa empresa há seis gerentes e quatro superintendentes. Se quatro dessas pessoas forem selecionadas ao acaso para formar uma comissão de quatro membros, a probabilidade de que dois gerentes e dois superintendentes sejam escolhidos é aproximadamente igual a",
+  "options": [
+   "0,43.",
+   "0,50.",
+   "0,54.",
+   "0,59.",
+   "0,63"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-43",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória discreta X tem função de probabilidade dada por"
+   },
+   {
+    "text": "x 2 4 6 8 10"
+   },
+   {
+    "text": "p(x) 0,2 0,1 0,4 0,1 0,2"
+   }
+  ],
+  "statement": "A soma dos valores da média e da variância de Y = 2X + 5 é igual a",
+  "options": [
+   "32,0.",
+   "36,8.",
+   "40,2.",
+   "45,8.",
+   "52,4."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-44",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as seguintes afirmativas acerca da mediana de uma variável aleatória X estão corretas:"
+   },
+   {
+    "text": "I. Se m é a mediana de X então P[X ≤ m] ≥ 0,5 e P[ X ≥ m] ≥ 0,5. II. A mediana é uma medida mais resistente a valores extremos do que a média. III. Se a distribuição de probabilidades de X tem assimetria negativa, então o valor da mediana de X é menor do que o da média de X."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-45",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "X e Y são variáveis aleatórias tais que"
+   },
+   {
+    "text": "E[ X ] = 5, E[ Y ] = 3, Var[X ] = 16, Var[ Y ] = 4, E[ XY ] = 10."
+   }
+  ],
+  "statement": "O coeficiente de correlação entre X e Y é igual a",
+  "options": [
+   "– 0,625.",
+   "– 0,240.",
+   "0,166.",
+   "0,348.",
+   "0,765."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-46",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Supondo amostra aleatória simples, usando o teorema central do limite e considerando, ainda, o pior caso, o tamanho da amostra para que possamos garantir, com 99% de confiança, que o valor de uma proporção amostral não diferirá do valor da proporção populacional por mais de 2% é, no mínimo, aproximadamente igual a",
+  "options": [
+   "1.640.",
+   "2.720.",
+   "3.105.",
+   "3.458.",
+   "4.160."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-61",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Análise de Componentes Principais (ACP), avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V)."
+   },
+   {
+    "text": "I. O objetivo principal da ACP é obter variáveis não correlacionadas que retenham a maior parte da estrutura de variabilidade e correlação, a partir das variáveis originais, por meio de transformações lineares para reduzir a dimensão, medida pelo número de variáveis, da matriz de dados. II. A ACP possibilita a compreensão de aspectos do comportamento dos dados difíceis de serem deduzidos a partir das variáveis originais. III. Em geral, a ACP permite que se usem metodologias de análise univariada."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, F e V.",
+   "F, V e V.",
+   "V, V e V.",
+   "F, F e F.",
+   "V, F e F."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-64",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as seguintes afirmativas acerca da amostragem estratificada estão corretas:"
+   },
+   {
+    "text": "I. A amostragem estratificada consiste em se dividir a população em grupos (os estratos) de acordo com uma ou mais características conhecidas dessa população. II. Em cada estrato uma amostra aleatória é observada. III. Os principais objetivos são produzir estimativas mais precisas e, também, obter estimativas para a população completa e para subpopulações. IV. Em geral, quanto menos os elementos de cada estrato forem parecidos entre si e parecidos entre os estratos, mais precisos serão os estimadores."
+   }
+  ],
+  "statement": "Estão corretas as afirmativas",
+  "options": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "II e III, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ },
+ {
+  "id": "trt13estatistico-2022-70",
+  "exam": "trt13estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as afirmativas a seguir, relativas à Análise fatorial, estão corretas:"
+   },
+   {
+    "text": "I. É usada para investigar padrões em um número grande de variáveis e determinar se a informação pode ser resumida a um conjunto menor de fatores, ou seja, ela determina se é possível reduzir o número de dimensões necessárias para se descrever dados derivados de um grande número de medidas. II. Como princípio básico da análise fatorial, devem ser retidos apenas fatores com autovalores pequenos. III. São critérios para definir o número de fatores que serão extraídos, além do critério do autovalor: critério do diagrama de inclinação e critério da porcentagem de variância. IV. Após a definição do número de fatores do modelo, os passos seguintes são: extração dos fatores e rotação dos fatores."
+   }
+  ],
+  "statement": "Estão corretas as afirmativas:",
+  "options": [
+   "I, II e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "anacformacao-2024-1",
+  "exam": "anacformacao",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base no código de ética do servidor público no contexto da ANAC, julgue o item a seguir."
+   }
+  ],
+  "statement": "A base da ética própria do servidor público é dirigida precipuamente a ele como pessoa, de modo que não é considerado impróprio que ele receba para si algo que só lhe seja ofertado por causa da sua condição de servidor público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/017_ANAC23CF_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/GAB_DEFINITIVO_017_ANAC23CF_001_01.PDF"
+ },
+ {
+  "id": "anacformacao-2024-2",
+  "exam": "anacformacao",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Curso de Formação",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base nos direitos e deveres dos servidores, julgue o item subsequente."
+   }
+  ],
+  "statement": "É defeso aos servidores da ANAC receber presentes, tais como brindes e hospitalidades, oferecidos por quem tenha interesse em decisão sua ou de colegiado do qual participe.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/017_ANAC23CF_001_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ANAC_23/arquivos/GAB_DEFINITIVO_017_ANAC23CF_001_01.PDF"
+ }
+]

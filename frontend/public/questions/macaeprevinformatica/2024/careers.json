@@ -1,0 +1,117 @@
+[
+ {
+  "id": "macaeprevinformatica-2024-56",
+  "exam": "macaeprevinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Previdenciário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Segurança da informação é a prática de proteger dados de acesso não autorizado, uso, divulgação, interrupção, modificação ou destruição. Em um mundo cada vez mais digital, onde informações sensíveis são armazenadas e transmitidas online, a segurança da informação tornou-se uma preocupação crucial para indivíduos, empresas e governos. A seguinte prática é considerada um procedimento de segurança essencial para proteger informações sensíveis em uma organização:",
+  "options": [
+   "realizar backup regular dos dados e garantir que os backups sejam armazenados em locais seguros e separados da rede principal.",
+   "compartilhar senhas de sistemas críticos com membros da equipe para garantir acesso rápido em caso de emergência.",
+   "desativar as atualizações automáticas de software para evitar problemas de compatibilidade com sistemas antigos.",
+   "armazenar informações confidenciais em dispositivos móveis sem criptografia para facilitar o acesso remoto.",
+   "utilizar um único sistema de autenticação para todos os aplicativos e serviços da organização, mesmo que sejam acessados por diferentes tipos de dispositivos."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-previdenciario-informaticacnm103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ed.-2-macaeprev2024_recursos_gabarito_definitivo_compilado.pdf"
+ },
+ {
+  "id": "macaeprevinformatica-2024-57",
+  "exam": "macaeprevinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Previdenciário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ameaças Cibernéticas referem-se a qualquer tipo de ataque ou risco que visa comprometer a integridade, confidencialidade ou disponibilidade de sistemas de computação e dados através da internet ou redes digitais. Estas ameaças podem vir de uma variedade de fontes, incluindo hackers, malware, e vulnerabilidades em software e hardware. Entre as principais ameaças podemos citar vírus e worms. Assinale a afirmativa que melhor descreve a principal diferença entre vírus e worms.",
+  "options": [
+   "Um vírus precisa da interação do usuário para se espalhar, geralmente através da execução de arquivos infectados, enquanto um worm pode se propagar automaticamente através de redes sem a necessidade de interação do usuário.",
+   "Os vírus são programados para danificar arquivos específicos no sistema, enquanto os worms apenas coletam informações pessoais do usuário.",
+   "Os worms podem se instalar em um sistema sem qualquer tipo de acesso externo, enquanto os vírus requerem um ponto de acesso externo para se espalhar.",
+   "Os vírus são mais rápidos na infecção de redes de computadores, enquanto os worms são conhecidos por causar danos físicos ao hardware.",
+   "Os worms têm a capacidade de alterar a configuração do sistema operacional para ocultar sua presença, enquanto os vírus não têm essa capacidade."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-previdenciario-informaticacnm103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ed.-2-macaeprev2024_recursos_gabarito_definitivo_compilado.pdf"
+ },
+ {
+  "id": "macaeprevinformatica-2024-58",
+  "exam": "macaeprevinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Previdenciário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um certificado digital é, em essência, uma identidade eletrônica. É um arquivo eletrônico que associa uma chave pública a uma pessoa física ou jurídica, garantindo a autenticidade e a integridade das informações trocadas em ambientes digitais. Imagine-o como um RG digital, mas com funcionalidades muito mais abrangentes. Assinale a afirmativa correta sobre a certificação digital.",
+  "options": [
+   "Certificados digitais são utilizados para garantir a identidade de uma pessoa ou organização na internet, e são emitidos por uma autoridade certificadora (CA) confiável.",
+   "Certificados digitais são usados exclusivamente para criptografar e-mails, e não têm aplicação em outros tipos de comunicação na internet.",
+   "Certificados digitais não podem ser utilizados para autenticação em websites, apenas para garantir a integridade dos arquivos.",
+   "Certificados digitais são gerados automaticamente por navegadores da web e não requerem a intervenção de uma autoridade certificadora.",
+   "Certificados digitais são aplicáveis apenas a sites governamentais e não são necessários para sites comerciais ou pessoais."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-previdenciario-informaticacnm103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ed.-2-macaeprev2024_recursos_gabarito_definitivo_compilado.pdf"
+ },
+ {
+  "id": "macaeprevinformatica-2024-59",
+  "exam": "macaeprevinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Previdenciário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Criptografia é a prática de transformar informações legíveis em um formato codificado, incompreensível para aqueles que não possuem a chave de decodificação. Essa técnica milenar, utilizada desde os tempos antigos, é fundamental para garantir a segurança da comunicação e a proteção de dados na era digital. Assinale a afirmativa correta acerca de criptografia.",
+  "options": [
+   "A criptografia simétrica usa a mesma chave para criptografar e descriptografar dados, enquanto a criptografia assimétrica utiliza um par de chaves, uma pública e uma privada.",
+   "Criptografia assimétrica é mais rápida que a criptografia simétrica e é mais adequada para criptografar grandes volumes de dados.",
+   "A criptografia simétrica não requer a troca de chaves entre as partes envolvidas na comunicação.",
+   "Criptografia assimétrica não pode ser usada para garantir a autenticidade de mensagens, apenas para garantir a confidencialidade.",
+   "Os algoritmos de criptografia simétrica são menos seguros que os algoritmos de criptografia assimétrica, pois são mais simples e fáceis de quebrar."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-previdenciario-informaticacnm103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ed.-2-macaeprev2024_recursos_gabarito_definitivo_compilado.pdf"
+ },
+ {
+  "id": "macaeprevinformatica-2024-60",
+  "exam": "macaeprevinformatica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Previdenciário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um backup de dados é uma cópia de segurança dos seus arquivos, documentos, fotos, vídeos e outros dados importantes, armazenada em um local diferente do original. É como um seguro para seus dados, garantindo que você possa recuperá-los em caso de perda, seja por falha do dispositivo, ataque cibernético, desastre natural ou qualquer outro imprevisto. Assinale a opção que descreve corretamente um conceito de backup e os diferentes tipos de backup.",
+  "options": [
+   "Backup completo copia todos os arquivos e pastas do sistema, enquanto backup incremental copia apenas os arquivos que foram modificados desde o último backup completo ou incremental.",
+   "Backup diferencial copia todos os arquivos alterados desde o último backup completo, e backup incremental copia todos os arquivos alterados desde o último backup diferencial.",
+   "Backup contínuo é uma técnica onde todos os arquivos são copiados a cada hora, enquanto backup periódico é realizado apenas uma vez por mês.",
+   "Backup completo é sempre mais rápido e consome menos espaço do que backup incremental, pois copia apenas arquivos modificados desde o último backup completo.",
+   "Backup incremental realiza uma cópia de todos os arquivos do sistema a cada vez que é executado, independentemente de quando o último backup foi feito."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-previdenciario-informaticacnm103-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/ed.-2-macaeprev2024_recursos_gabarito_definitivo_compilado.pdf"
+ }
+]

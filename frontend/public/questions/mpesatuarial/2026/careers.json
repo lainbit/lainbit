@@ -1,0 +1,58 @@
+[
+ {
+  "id": "mpesatuarial-2026-55",
+  "exam": "mpesatuarial",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Atuarial)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "A Lei nº 9.796/1999 estabelece as normas gerais para a compensação financeira entre o Regime Geral de Previdência Social (RGPS) e os Regimes Próprios de Previdência Social (RPPS). Na operacionalização do sistema COMPREV, os gestores lidam com o Fluxo Mensal (repasse das parcelas correntes), o Fluxo Acumulado (valores retroativos entre o pedido e o deferimento) e o Estoque (benefícios antigos ainda não compensados)."
+   }
+  ],
+  "statement": "Com base nas definições e regras contidas na lei, assinale a afirmativa incorreta.",
+  "options": [
+   "O regime instituidor é aquele que concedeu e paga o benefício ao segurado ou dependente, utilizando o tempo de contribuição ou de serviço averbado proveniente de outro regime.",
+   "O regime de origem é aquele ao qual o segurado esteve vinculado sem que dele receba atualmente o benefício, sendo o responsável pelo repasse da compensação.",
+   "A compensação financeira será devida nos casos de aposentadoria programada, mas não para os benefícios de risco de pensão por morte de servidor em atividade.",
+   "O regime instituidor deve apresentar ao regime de origem os dados necessários, incluindo o tempo de contribuição utilizado para a concessão do benefício.",
+   "A compensação financeira dar-se-á com base na contagem recíproca de tempo de contribuição, respeitando-se para a averbação as restrições previstas pela Constituição Federal."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-atuarial-cns105-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ },
+ {
+  "id": "mpesatuarial-2026-56",
+  "exam": "mpesatuarial",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Agente Técnico (Atuarial)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "A Constituição Federal de 1988 estabeleceu as diretrizes para a seguridade social no Brasil, definindo suas áreas de atuação e as regras de acesso aos benefícios e serviços."
+   }
+  ],
+  "statement": "Sobre a estrutura e o funcionamento desse sistema, assinale a afirmativa correta.",
+  "options": [
+   "A assistência social e a saúde pública integram a seguridade social e, diferentemente da previdência social, possuem caráter não contributivo, sendo acessíveis mesmo na ausência de contribuição prévia.",
+   "A filiação à previdência social é compulsória para quem exerce atividade remunerada, com ou sem vínculo empregatício, enquanto a saúde pública é restrita àqueles que comprovam hipossuficiência econômica.",
+   "A seguridade social abrange exclusivamente o seguro social, administrado pelo INSS, sendo as ações de saúde e assistência consideradas políticas públicas independentes, cada qual vinculada ao respectivo Ministério.",
+   "O sistema de previdência social, por sua natureza securitária, exige o exercício de atividade remunerada e estabelece a filiação facultativa como regra geral para os trabalhadores.",
+   "O tripé da seguridade social é formado por saúde, assistência e previdência, sendo que os três exigem contribuição direta para a manutenção do equilíbrio atuarial."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-atuarial-cns105-tipo-1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-mpes-servidor-31082026.pdf"
+ }
+]

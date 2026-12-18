@@ -1,0 +1,277 @@
+[
+ {
+  "id": "stmestatistica-2018-52",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": ", é tal que = (R$ 5.000) r."
+   }
+  ],
+  "statement": "O coeficiente de variação de X é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-54",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": ", é tal que = (R$ 5.000) r."
+   }
+  ],
+  "statement": "P(X > 5.000 | X > 1.000) < P(X > 5.000).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-55",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": ", é tal que = (R$ 5.000) r."
+   }
+  ],
+  "statement": "A mediana da distribuição do custo unitário X é inferior a R$ 5.000.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-98",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear com erros heteroscedásticos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para corrigir a heteroscedasticidade, como regra geral, é suficiente fazer a regressão da variável dependente em função das raízes quadradas das variáveis independentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-99",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear com erros heteroscedásticos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para um modelo de regressão linear na forma Y = α + βX + e, em que Y representa a variável resposta, X é a variável regressora, e e denota o erro aleatório, o teste de Goldfeld–Quandt consiste em fazer duas regressões: uma com os maiores valores de X e outra com os menores valores de X, e verificar se as variâncias são distintas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-100",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando um modelo de regressão linear com erros heteroscedásticos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para um modelo de regressão linear múltiplo, o teste de White permite detectar a heteroscedasticidade a partir da regressão de cada erro estimado da regressão original com as variáveis explicativas e seus inversos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-101",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da autocorrelação dos erros de um modelo de regressão linear, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A autocorrelação dos erros, desde que não seja unitária em termos absolutos, insere um viés nas estimativas da variável dependente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-102",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da autocorrelação dos erros de um modelo de regressão linear, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O teste de Durbin–Watson é um teste que permite identificar a autocorrelação serial de primeira ordem.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-103",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da autocorrelação dos erros de um modelo de regressão linear, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Como regra geral, a presença de autocorrelação dos erros é um problema que não pode ser corrigido, de modo que a modelagem por regressão deve ser abandonada quando detectado esse problema.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-104",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da autocorrelação dos erros de um modelo de regressão linear, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Ocorre autocorrelação dos erros caso os erros da regressão sigam um processo autorregressivo de ordem 1, ou seja, um AR(1).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ },
+ {
+  "id": "stmestatistica-2018-105",
+  "exam": "stmestatistica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da autocorrelação dos erros de um modelo de regressão linear, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Na presença de autocorrelação de erros, o estimador mais eficiente da regressão por mínimos quadrados ordinários continua sendo BLUE (best linear unbiased estimator), ou seja, melhor estimador linear não viesado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_005_01.PDF"
+ }
+]

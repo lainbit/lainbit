@@ -1,0 +1,767 @@
+[
+ {
+  "id": "cpnujeestatistica-2024-51",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando as técnicas empregadas em resumos de dados levantados de uma população."
+   }
+  ],
+  "statement": "Na construção de um histograma, a altura das barras verticais deve ser proporcional à frequência observada de cada valor mensurado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-52",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando as técnicas empregadas em resumos de dados levantados de uma população."
+   }
+  ],
+  "statement": "Ao se agrupar os dados de uma variável quantitativa contínua por faixas (classes) de valores para se construir uma tabela de frequências, a perda de informação será tanto maior quanto maior for o número de classes escolhidas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-53",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando as técnicas empregadas em resumos de dados levantados de uma população."
+   }
+  ],
+  "statement": "A partir de uma tabela de frequências absolutas de uma variável qualitativa nominal, é possível recuperar os valores originais da série de dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-54",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando as técnicas empregadas em resumos de dados levantados de uma população."
+   }
+  ],
+  "statement": "Ao se adotar uma escala ordinal para a descrição dos valores mensurados para uma variável, a moda é uma medida de posição apropriada para descrever os dados, mas a mediana não o é.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-56",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, considerando as técnicas empregadas em resumos de dados levantados de uma população."
+   }
+  ],
+  "statement": "Embora seja possível representar graficamente uma variável contínua como uma variável discreta, não é possível representar graficamente variáveis discretas como se fossem contínuas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-95",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "\u0019",
+    "kind": "source"
+   },
+   {
+    "text": "que permite a obtenção de uma estimativa intervalar para o parâmetro de interesse."
+   },
+   {
+    "text": "A Ouvidoria de um tribunal realizou uma pesquisa para saber a opinião dos seus usuários internos (servidores que trabalham nesse tribunal) e externos (advogados, partes de processos, estudantes e sociedade) acerca dos serviços prestados. Para tanto, publicou em seu site o formulário da pesquisa e encaminhou e-mail para todos os advogados cadastrados no sistema. Ao final do processo, verificou-se o preenchimento do formulário por 1.127 usuários."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos a essa amostragem."
+   }
+  ],
+  "statement": "O envio de e-mails para todos os advogados cadastrados caracteriza a amostra como sistemática.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-96",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "\u0019",
+    "kind": "source"
+   },
+   {
+    "text": "que permite a obtenção de uma estimativa intervalar para o parâmetro de interesse."
+   },
+   {
+    "text": "A Ouvidoria de um tribunal realizou uma pesquisa para saber a opinião dos seus usuários internos (servidores que trabalham nesse tribunal) e externos (advogados, partes de processos, estudantes e sociedade) acerca dos serviços prestados. Para tanto, publicou em seu site o formulário da pesquisa e encaminhou e-mail para todos os advogados cadastrados no sistema. Ao final do processo, verificou-se o preenchimento do formulário por 1.127 usuários."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos a essa amostragem."
+   }
+  ],
+  "statement": "A abrangência da análise das 1.127 respostas obtidas limita-se à parcela da população que respondeu voluntariamente à pesquisa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-97",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "\u0019",
+    "kind": "source"
+   },
+   {
+    "text": "que permite a obtenção de uma estimativa intervalar para o parâmetro de interesse."
+   },
+   {
+    "text": "A Ouvidoria de um tribunal realizou uma pesquisa para saber a opinião dos seus usuários internos (servidores que trabalham nesse tribunal) e externos (advogados, partes de processos, estudantes e sociedade) acerca dos serviços prestados. Para tanto, publicou em seu site o formulário da pesquisa e encaminhou e-mail para todos os advogados cadastrados no sistema. Ao final do processo, verificou-se o preenchimento do formulário por 1.127 usuários."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos a essa amostragem."
+   }
+  ],
+  "statement": "Todo usuário desse tribunal teve a mesma oportunidade de ser incluído na pesquisa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-98",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "\u0019",
+    "kind": "source"
+   },
+   {
+    "text": "que permite a obtenção de uma estimativa intervalar para o parâmetro de interesse."
+   },
+   {
+    "text": "A Ouvidoria de um tribunal realizou uma pesquisa para saber a opinião dos seus usuários internos (servidores que trabalham nesse tribunal) e externos (advogados, partes de processos, estudantes e sociedade) acerca dos serviços prestados. Para tanto, publicou em seu site o formulário da pesquisa e encaminhou e-mail para todos os advogados cadastrados no sistema. Ao final do processo, verificou-se o preenchimento do formulário por 1.127 usuários."
+   },
+   {
+    "text": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos a essa amostragem."
+   }
+  ],
+  "statement": "O tamanho da amostra é suficiente para a análise da opinião de todos os usuários desse tribunal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-99",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito do método dos mínimos quadrados."
+   }
+  ],
+  "statement": "A equação de regressão fornece a base para determinar várias estimativas por ponto, ou seja, um intervalo de predição completo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-101",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito do método dos mínimos quadrados."
+   }
+  ],
+  "statement": "Formulada a equação de regressão, pode-se utilizá-la para estimar o valor da variável dependente, dado o valor da variável independente; entretanto, a estimação deve ser feita dentro do intervalo dos valores da variável independente originalmente amostrados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-102",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito do método dos mínimos quadrados."
+   }
+  ],
+  "statement": "São verificadas a correlação e a regressão linear perfeitas quando todos os pontos amostrais encontram-se sobre uma reta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-103",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, a respeito do método dos mínimos quadrados."
+   }
+  ],
+  "statement": "A reta de regressão de y sobre x permite estimar x para determinados valores de y.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-104",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da análise de variância, julgue os próximos itens."
+   }
+  ],
+  "statement": "Uma das possibilidades de delineamento em blocos é a análise de variância de duas classificações.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-105",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da análise de variância, julgue os próximos itens."
+   }
+  ],
+  "statement": "O procedimento de teste é grandemente afetado por violações da hipótese de normalidade, quando as populações são unimodais e os tamanhos das amostras são aproximadamente iguais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-106",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da análise de variância, julgue os próximos itens."
+   }
+  ],
+  "statement": "Em um experimento, a interação de dois fatores indica que os dois tratamentos são independentes e que o efeito particular dos níveis de tratamento de um fator difere segundo os níveis de tratamento do outro fator.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-107",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito da análise de variância, julgue os próximos itens."
+   }
+  ],
+  "statement": "Quando a hipótese nula for tal que as médias da população sejam diferentes, a suposição de igual variância também implicará que o teste se relacione com a hipótese de que as médias são obtidas da mesma população.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-109",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das funções da administração, do processo decisório e dos tipos de departamentalização na administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A departamentalização funcional potencializa o surgimento de atrito entre os colaboradores do departamento, o que é considerado uma desvantagem em relação a outros tipos de departamentalização.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-110",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das funções da administração, do processo decisório e dos tipos de departamentalização na administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A dimensão racional do planejamento corresponde ao poder de decisão envolvido na tomada de uma decisão estratégica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-111",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das funções da administração, do processo decisório e dos tipos de departamentalização na administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "No processo decisório, a racionalidade limitada está relacionada ao tempo escasso, às informações restritas e aos recursos limitados para lidar com problemas complexos e multidimensionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-112",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A respeito de comportamento organizacional, julgue os próximos itens."
+   }
+  ],
+  "statement": "A teoria comportamental da expectância está baseada em três construtos básicos: a valência, a expectância e a instrumentalidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-113",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A respeito de comportamento organizacional, julgue os próximos itens."
+   }
+  ],
+  "statement": "É correto afirmar que colaboradores com foco em melhoria e desenvolvimento contínuo têm senso de inconformismo com o status quo, isto é, atitude crítica quanto ao presente e preocupação constante com o aprimoramento dos serviços prestados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-114",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A respeito de comportamento organizacional, julgue os próximos itens."
+   }
+  ],
+  "statement": "A ubiquidade da liderança principal indica que ela é a ligação e a interação entre todos os líderes da organização para assegurar uma atuação sistêmica e abrangente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-115",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à competência interpessoal nas organizações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No campo da inteligência emocional, a autogestão correlaciona-se com o desenvolvimento de maior tolerância à frustração, bem como com o controle da raiva e de possíveis comportamentos agressivos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-116",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à competência interpessoal nas organizações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O autoconhecimento, como competência interpessoal, associa-se ao processo psicológico no qual o ego se torna progressivamente inconsciente de sua própria natureza, experimentando a diferenciação de suas identidades coletivas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-117",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à competência interpessoal nas organizações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O viés de autoconveniência ocorre, por exemplo, quando o colaborador atribui a si mesmo tanto os sucessos e os acertos quanto os erros e as falhas do trabalho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-118",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que concerne ao gerenciamento de conflitos nas organizações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A abordagem estrutural no gerenciamento de conflitos abarca as fases de desativação, confrontação direta e colaboração entre as partes envolvidas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-119",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que concerne ao gerenciamento de conflitos nas organizações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No âmbito do gerenciamento de conflitos, o denominado etnocentrismo acontece quando um colaborador de determinada cultura recorre a seus valores culturais como parâmetros para resolver um conflito em um ambiente de trabalho cujos padrões culturais são diferentes dos seus.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ },
+ {
+  "id": "cpnujeestatistica-2024-120",
+  "exam": "cpnujeestatistica",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista Judiciário (Estatística)",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que concerne ao gerenciamento de conflitos nas organizações, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O estilo de transigência no gerenciamento de conflitos é apropriado quando os objetivos de ambos os lados são igualmente importantes ou quando os componentes têm igual poder e ambos os lados querem reduzir as diferenças.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_010_01.PDF"
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "id": "tjroestatistico-2015-21",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que A e B são dois eventos quaisquer, tais que P(A) = 0,7 e P(A U B) = 0,9. Então, se eles são independentes, pode-se afirmar que P(B) é igual a:",
+  "options": [
+   "0,6;",
+   "3/4;",
+   "2/3;",
+   "0,2;",
+   "1/2."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-22",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A probabilidade de chover em determinado dia, dado que choveu no dia anterior, é de 0,6. Se a probabilidade de chover em um dia qualquer é de 0,3, a probabilidade de dois dias de chuva seguidos é de:",
+  "options": [
+   "0,15;",
+   "0,18;",
+   "0,30;",
+   "0,40;",
+   "0,50."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-24",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o plenário de um tribunal superior composto por 11 ministros, sendo duas mulheres e nove homens. Uma turma com cinco integrantes será escolhida ao acaso para apreciação de determinados processos. A probabilidade de que tal turma seja mista, do ponto de vista do gênero, é igual a:",
+  "options": [
+   "2/11;",
+   "3/11;",
+   "5/11;",
+   "8/11;",
+   "9/11."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-25",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma população a probabilidade de que um indivíduo tenha cometido crimes contra o patrimônio é de 0,024 e contra pessoas é de 0,043. Já a probabilidade de que tenha cometido ambos os crimes é de 0,018. Então, a probabilidade de que o indivíduo tenha cometido ao menos um dos crimes é de:",
+  "options": [
+   "0,025;",
+   "0,049;",
+   "0,061;",
+   "0,067;",
+   "0,085."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-28",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se o número médio de funcionários por vara, em uma Justiça Especializada, é de 12, enquanto a moda é de 9, é possível que a mediana do número de funcionários seja igual a:",
+  "options": [
+   "7;",
+   "8;",
+   "10;",
+   "13;",
+   "16."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-29",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa localidade que conta apenas com duas varas de justiça e onde os processos são distribuídos de forma aleatória, sabe-se que o juiz “A” condena os réus com probabilidade de 0,45 e o juiz “B” absolve com probabilidade 0,85. Logo, a probabilidade de que um réu qualquer seja absolvido é de:",
+  "options": [
+   "0,30;",
+   "0,35;",
+   "0,65;",
+   "0,70;",
+   "0,75."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-30",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que o número de advogados atendidos por um diretor de vara, por dia, é uma variável aleatória distribuída uniformemente entre 11 e 25, inclusive. Então, se em um dia qualquer, até certo horário, 18 advogados foram atendidos, a probabilidade de que mais de 23 sejam atendidos naquele dia é:",
+  "options": [
+   "1/4;",
+   "2/7;",
+   "4/7;",
+   "5/15;",
+   "8/15."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-38",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sejam X, Y e Z variáveis aleatórias tais que Var (X) = Var (Y) = Var (Z) = 6, Cov (X,Y) = -3 e Z não correlacionada com as outras duas. Logo, a variância de W = 3X – 2Y + Z é igual a:",
+  "options": [
+   "24;",
+   "48;",
+   "72;",
+   "90;",
+   "120."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-39",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que o valor das causas de ações (X) do juizado especial de certa localidade seja normalmente distribuído com média 20 (salários mínimos) e variância 25. Além disso, estão disponíveis as seguintes informações da normal-padrão (Z): P(|Z|>1,25)=0,21, P(|Z|>1,50)=0,13, P(|Z|>1,75)=0,08 Então a probabilidade de que P(X > 26,25) é de:",
+  "options": [
+   "4,0%;",
+   "6,5%;",
+   "8,0%;",
+   "10,5%;",
+   "21,0%."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-40",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A Lei dos Grandes Números existe em duas versões que tratam de convergências de tipos distintos. A Lei Fraca e a Lei Forte abordam, respectivamente, convergências:",
+  "options": [
+   "em probabilidade e em distribuição;",
+   "quase certa e em probabilidade;",
+   "em distribuição e quase certa;",
+   "em distribuição e em probabilidade;",
+   "em probabilidade e quase certa."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-41",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Seja um conjunto de variáveis aleatórias que representa o número de processos autuados por dia nas 25 varas que compõem um tribunal, todas identicamente distribuídas com média 15 e variância 16. Adicionalmente, são dadas as seguintes informações sobre a normal-padrão: P(|Z|>1,25)=0,21, P(|Z|>1,50)=0,13, P(|Z|>1,75)=0,08 Assim sendo, a probabilidade de que mais de 405 processos sejam autuados em determinado dia é igual a:",
+  "options": [
+   "4,0%;",
+   "6,5%;",
+   "8,0%;",
+   "13,0%;",
+   "21,0%."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-42",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O Teorema do Limite Central é um dos resultados mais importantes da teoria das probabilidades. Na verdade, decorre diretamente de uma aplicação “prática” da:",
+  "options": [
+   "convergência quase certa;",
+   "convergência em probabilidade;",
+   "convergência em distribuição;",
+   "probabilidade condicional;",
+   "máxima verossimilhança."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-48",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre a realização de testes de razão de verossimilhança, a partir de uma AAS de tamanho n, é correto afirmar que:",
+  "options": [
+   "é um teste baseado na estatística t-Student quando a variância da população é desconhecida;",
+   "tem a vantagem de poder ser aplicado mesmo se o formato da distribuição da população for desconhecido;",
+   "é baseada em dois limites superiores para função de máxima verossimilhança da amostra, um restrito e outro irrestrito;",
+   "a estatística do teste pode variar entre Zero e Um;",
+   "a estatística do teste de razão de verossimilhança tem distribuição Qui-quadrado com (n-1) graus de liberdade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ },
+ {
+  "id": "tjroestatistico-2015-49",
+  "exam": "tjroestatistico",
+  "year": 2015,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Num modelo de regressão linear, a violação dos pressupostos de homocedasticidade e do emprego de variáveis explicativas não estocásticas, mantidas as demais hipóteses, poderá causar a perda, por parte dos estimadores de MQO, respectivamente, das propriedades de:",
+  "options": [
+   "não tendenciosidade e eficiência assintótica;",
+   "consistência e eficiência;",
+   "suficiência e completude;",
+   "eficiência e consistência;",
+   "não tendenciosidade assintótica e suficiência."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/TJ_RO_Analista_Judiciario_-_Especialidade_-_Estatistico_(AJ-EST)_Tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro/tjro_gabarito_definitivo.pdf"
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "id": "ineacontador-2013-51",
+  "exam": "ineacontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A reserva de lucro, que utiliza como limite o percentual do Capital Social atualizado, é denominada",
+  "options": [
+   "contingência.",
+   "legal.",
+   "lucros a realizar.",
+   "de capital.",
+   "futuro aumento de capital."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/contador_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineacontador-2013-52",
+  "exam": "ineacontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A teoria da contabilidade que divide as contas em patrimoniais e de resultado, é denominada",
+  "options": [
+   "reditualista",
+   "personalista.",
+   "aziendalista.",
+   "materialista.",
+   "patrimonialista."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/contador_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineacontador-2013-54",
+  "exam": "ineacontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com relação às demonstrações contábeis, assinale a afirmativa correta.",
+  "options": [
+   "A conta “veículos” sempre será classificada no Balanço Patrimonial no ativo não circulante, tanto sendo destinada à formação da frota para uso como para revenda fazendo parte de sua operação principal.",
+   "O lucro líquido apurado na demonstração do resultado do exercício, é transferido integralmente para a conta lucros acumulados do patrimônio líquido do balanço patrimonial.",
+   "O recebimento da conta “Clientes” e o pagamento da conta “Fornecedores” afetam o saldo do “Caixa líquido consumido nas atividades operacionais” constante da demonstração do fluxo de caixa.",
+   "O método direto de elaboração da demonstração do fluxo de caixa, parte do lucro líquido do exercício, é ajustado pelas receitas e despesas que não afetam o Caixa nem o Equivalente-Caixa.",
+   "As despesas com depreciação afetam o saldo do balanço patrimonial, o lucro apurado na demonstração do resultado do exercício e o saldo final do fluxo de caixa pelo método direto."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/contador_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineacontador-2013-58",
+  "exam": "ineacontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A afirmativa “a falta de integridade e tempestividade na produção e na divulgação da informação contábil pode ocasionar a perda de sua relevância” faz referência ao Princípio de Contabilidade denominado",
+  "options": [
+   "continuidade.",
+   "relevância.",
+   "oportunidade.",
+   "prudência.",
+   "competência."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/contador_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ },
+ {
+  "id": "ineacontador-2013-59",
+  "exam": "ineacontador",
+  "year": 2013,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa que indica a forma como uma empresa escritura o fato “débito na conta bancária de uma pessoa jurídica em razão do pagamento de empréstimos bancários acrescidos de juros da competência mensal não provisionados anteriormente”.",
+  "options": [
+   "D = Empréstimos Bancários; D = Juros Passivos; C = Banco conta movimento.",
+   "D = Empréstimos Bancários; D = Juros a Pagar; C = Banco conta movimento.",
+   "D = Banco conta movimento; C = Empréstimos Bancários; C = Juros Passivos.",
+   "D = Banco conta movimento; C = Empréstimos Bancários; C = Juros a Pagar.",
+   "D = Banco conta movimento; C = Empréstimos Bancários;"
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/contador_-_tipo_01.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/inea-rj2013_gabarito_definitivo_0.pdf"
+ }
+]

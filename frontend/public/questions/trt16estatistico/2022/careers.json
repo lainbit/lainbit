@@ -1,0 +1,492 @@
+[
+ {
+  "id": "trt16estatistico-2022-43",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na sala 1 há 12 alunos do sexo masculino e 8 do feminino; na sala 2 há 10 alunos do sexo masculino e 9 do feminino. Um aluno da sala 1 é aleatoriamente escolhido e conduzido à sala 2. Em seguida, um aluno da sala 2, já com o sorteado na sala 1 incluído, é aleatoriamente escolhido."
+   }
+  ],
+  "statement": "A probabilidade de que o aluno sorteado na sala 2 seja do sexo feminino é igual a",
+  "options": [
+   "0,42.",
+   "0,47.",
+   "0,50.",
+   "0,53.",
+   "0,55."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-44",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dois dados serão lançados aleatoriamente sobre uma mesa e os números resultantes nas faces superiores serão anotados."
+   }
+  ],
+  "statement": "Se X é o valor absoluto de diferença entre os dois números, então a probabilidade de que X seja igual a 3 é igual a",
+  "options": [
+   "1/12.",
+   "1/8.",
+   "1/6.",
+   "1/3.",
+   "1/2."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-45",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma moeda honesta será lançada 10 vezes. Se X é o número de caras observadas, então a variância de X vale",
+  "options": [
+   "1,0.",
+   "1,5.",
+   "2,0.",
+   "2,5.",
+   "3,0."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-53",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A soma dos quadrados de n variáveis aleatórias independentes e identicamente distribuídas N(0, 1) tem distribuição",
+  "options": [
+   "N(n, 1)",
+   "N(n, n² )",
+   "qui-quadrado com (n – 1) graus de liberdade",
+   "qui-quadrado com n graus de liberdade",
+   "N(n, n)"
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-58",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Numa dada população, 50% das pessoas são do sexo feminino. Usando o teorema central do limite, se uma amostra aleatória simples de tamanho n = 1.225 dessa população for observada, a probabilidade de que, na amostra, a porcentagem de pessoas do sexo feminino seja menor do que 0,46 ou maior do que 0,54 é aproximadamente igual a",
+  "options": [
+   "0.",
+   "0,045.",
+   "0,085.",
+   "0,125.",
+   "0,150."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-59",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma fábrica produz N itens, dos quais K são defeituosos. Se n itens diferentes forem sorteados aleatoriamente dessa produção, então o número de itens defeituosos nessa amostra tem distribuição",
+  "options": [
+   "binomial.",
+   "exponencial.",
+   "uniforme discreta.",
+   "hipergeométrica.",
+   "Poisson."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-60",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um exemplo de variável aleatória cuja distribuição de probabilidades é tal que a média é sempre igual a variância é a",
+  "options": [
+   "binomial.",
+   "exponencial.",
+   "uniforme discreta.",
+   "hipergeométrica.",
+   "Poisson."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-61",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Suponha que experimentos Bernoulli independentes sejam realizados até que o primeiro “sucesso” aconteça. Se X é o número de tentativas anteriores a esse primeiro “sucesso”, avalie se as afirmativas a seguir sobre a distribuição de X estão corretas."
+   },
+   {
+    "text": "I. X tem distribuição geométrica."
+   },
+   {
+    "text": "II. E[X] = (1 – p)/p"
+   }
+  ],
+  "statement": "III. Var[X] = (1 – p)/p² Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-66",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se p é uma proporção populacional, o tamanho da amostra necessário para que possamos garantir, com 95% de confiança, que o valor da proporção amostral não se afastará do valor de p por mais de 2% é, aproximadamente, igual a",
+  "options": [
+   "1.600.",
+   "1.800.",
+   "2.000.",
+   "2.200.",
+   "2.400."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-68",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as seguintes afirmativas acerca dos pressupostos do teste de postos sinalizados de Wilcoxon são falsas (F) ou verdadeiras (V):"
+   },
+   {
+    "text": "1. A população das diferenças tem distribuição que pode ser assimétrica ou simétrica."
+   },
+   {
+    "text": "2. Cada par é escolhido aleatoriamente e de forma independente."
+   },
+   {
+    "text": "3. Os dados podem ser medidos em escala nominal."
+   }
+  ],
+  "statement": "As afirmativas são, respectivamente,",
+  "options": [
+   "V, V e V.",
+   "V, F e V.",
+   "F, V e V.",
+   "F, V e F.",
+   "F, F e F."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-69",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para testar se a proporção p de pessoas infectadas pela dengue já é superior a 10%, num dado momento, uma amostra aleatória simples de 400 pessoas será observada e será usado o critério de decisão que decide por p > 10% se ao menos 48 pessoas estiverem infectadas."
+   }
+  ],
+  "statement": "O nível de significância associado a esse critério é aproximadamente igual a",
+  "options": [
+   "0,01.",
+   "0,02.",
+   "0,05.",
+   "0,09.",
+   "0,12."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-72",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "“Este esquema amostral é usado quando há uma subdivisão da população em grupos que sejam bastante semelhantes entre si, mas com fortes discrepâncias dentro dos grupos, de modo que cada um possa ser uma pequena representação da população de interesse específico.” O trecho faz referência à amostragem",
+  "options": [
+   "aleatória simples.",
+   "estratificada.",
+   "por conglomerados.",
+   "sistemática.",
+   "não probabilística."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-73",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as seguintes afirmativas a respeito das propriedades do estimador razão estão, em geral, corretas."
+   },
+   {
+    "text": "I. O estimador razão é aproximadamente não viciado se o tamanho da amostra é suficientemente grande."
+   },
+   {
+    "text": "II. Para amostras pequenas, o estimador razão apresentará pequeno viés ou viés nulo com grande probabilidade."
+   },
+   {
+    "text": "III. O viés pode ser calculado considerando-se o truncamento na expansão em série de Taylor, a partir do termo de interesse; quanto menor a ordem do truncamento, mais preciso é o resultado."
+   }
+  ],
+  "statement": "Está correto apenas o que se afirma em",
+  "options": [
+   "I.",
+   "II.",
+   "I e III.",
+   "II e III.",
+   "I e II."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-74",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie se as propriedades desejadas em um gerador de números aleatórios incluem:"
+   },
+   {
+    "text": "I. Ser computacionalmente eficiente."
+   },
+   {
+    "text": "II. O período deve ser muito longo."
+   },
+   {
+    "text": "III. Os sucessivos valores devem ser independentes e uniformemente distribuídos."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-77",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As afirmativas a seguir, acerca da análise de componentes principais (ACP) estão corretas, à exceção de uma. Assinale-a.",
+  "options": [
+   "É uma técnica estatística que transforma linearmente um conjunto original de variáveis, inicialmente correlacionadas entre si, num segundo conjunto menor de variáveis não correlacionadas.",
+   "Cada componente principal é uma combinação linear de todas as variáveis originais.",
+   "Os componentes principais são estimados com o propósito de reter, em ordem de estimação, o máximo de informação, em termos da variação total contida nos dados.",
+   "É particularmente recomendada quando se tem mais variáveis do que unidades amostrais.",
+   "Os componentes principais são obtidos por meio da diagonalização de matrizes simétricas positivas semidefinidas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-78",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Avalie as seguintes afirmativas acerca da Análise Discriminante Linear (ADL) estão corretas:"
+   },
+   {
+    "text": "I. Análise Discriminante Linear é usada para classificar e visualizar dados e reduzir dimensão do problema."
+   },
+   {
+    "text": "II. A ideia é dividir o espaço de dados em regiões que representam as classes e usar uma regra de alocação para alocar cada observação em alguma região."
+   },
+   {
+    "text": "III. O que se espera com a aplicação da ADL é que a variância entre classes seja maximizada em relação à variância intraclasse."
+   }
+  ],
+  "statement": "Está correto o que se afirma em",
+  "options": [
+   "I, apenas.",
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16estatistico-2022-79",
+  "exam": "trt16estatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário Estatística",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em relação a características das séries temporais, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V):"
+   },
+   {
+    "text": "I. A autocorrelação avalia o modo como uma observação, num dado instante, está relacionada com as observações passadas; em particular, a autocorrelação de primeira ordem caracteriza séries nas quais uma observação está correlacionada com a observação imediatamente anterior."
+   },
+   {
+    "text": "II. A tendência de uma série temporal é uma medida do padrão de crescimento (positivo ou negativo) da variável em um certo período de tempo."
+   },
+   {
+    "text": "III. A sazonalidade mede se há padrões de comportamento que se repetem em épocas específicas."
+   },
+   {
+    "text": "IV. Dizemos que uma série temporal apresenta estacionariedade se a variável em estudo se comporta de modo aleatório ao longo do tempo ao redor de uma média constante."
+   }
+  ],
+  "statement": "As afirmativas são respectivamente",
+  "options": [
+   "V, V, V e V.",
+   "V, V, F e F.",
+   "F, F, V e V.",
+   "V, F, V e V.",
+   "V, V, V e F."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_administrativa_-_estatisticacnsm007_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ }
+]
