@@ -71,6 +71,7 @@ import Data.Int (ceil, toNumber)
 import Data.Ord (abs)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String as String
+import Data.Tuple (Tuple(..))
 
 type Stamp = { count :: Int, by :: String }
 
@@ -207,9 +208,9 @@ adopt moment id state room = room
   card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick, live: state.card.live, marks: state.card.marks <#> \marks -> marks { letters = map (String.take 1) (Array.take 20 marks.letters) } }
 
 newer :: forall r. { stamp :: Stamp | r } -> { stamp :: Stamp | r } -> Maybe { stamp :: Stamp | r }
-newer mine theirs
-  | compare theirs.stamp mine.stamp == GT = Just theirs
-  | otherwise = Nothing
+newer mine theirs = if rank theirs.stamp > rank mine.stamp then Just theirs else Nothing
+  where
+  rank { count, by } = Tuple count by
 
 clockFrom :: Number -> Told -> Maybe Clock
 clockFrom moment told = do
