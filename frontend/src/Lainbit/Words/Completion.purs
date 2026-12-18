@@ -31,6 +31,7 @@ type Commands =
   , table :: Entry
   , picture :: Entry
   , photo :: Entry
+  , sound :: Entry
   , mindMap :: Entry
   , divider :: Entry
   , contents :: Entry
@@ -58,6 +59,7 @@ type Words =
       { table :: String
       , picture :: String
       , photo :: String
+      , sound :: String
       , mindMap :: String
       , contents :: String
       , page :: String
@@ -105,6 +107,7 @@ pt =
       , table: { label: "Tabela", words: "table planilha grade" }
       , picture: { label: "Imagem", words: "foto figura arquivo enviar" }
       , photo: { label: "Foto do caderno", words: "camera caderno tirar foto imagem" }
+      , sound: { label: "Áudio", words: "gravar voz falar microfone som explicar" }
       , mindMap: { label: "Mapa mental", words: "mapa mental ideias ramos esquema" }
       , divider: { label: "Divisória", words: "linha separador" }
       , contents: { label: "Índice", words: "sumario toc conteudo" }
@@ -125,6 +128,7 @@ pt =
       { table: "linhas e colunas"
       , picture: "do computador ou do celular"
       , photo: "abre a câmera"
+      , sound: "explique falando"
       , mindMap: "a lista abaixo vira mapa"
       , contents: "títulos da página"
       , page: "dentro desta"
@@ -166,6 +170,7 @@ en =
       , table: { label: "Table", words: "grid spreadsheet" }
       , picture: { label: "Image", words: "photo figure file upload" }
       , photo: { label: "Notebook photo", words: "camera notebook take picture" }
+      , sound: { label: "Audio", words: "record voice speak microphone sound explain" }
       , mindMap: { label: "Mind map", words: "mind map ideas branches diagram" }
       , divider: { label: "Divider", words: "line separator rule" }
       , contents: { label: "Table of contents", words: "toc outline summary" }
@@ -186,6 +191,7 @@ en =
       { table: "rows and columns"
       , picture: "from computer or phone"
       , photo: "opens the camera"
+      , sound: "explain it out loud"
       , mindMap: "the list below becomes a map"
       , contents: "page headings"
       , page: "inside this one"

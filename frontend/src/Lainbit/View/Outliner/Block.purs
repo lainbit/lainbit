@@ -64,6 +64,7 @@ mkBlock = do
     body ctx row = case contentOf row of
       CodeBlock snippet -> widgets.code ctx row snippet
       TableBlock table -> widgets.table ctx row table
+      SoundBlock sound -> widgets.sound ctx row sound
       PictureBlock picture -> widgets.picture ctx row picture
       Equation inner -> widgets.equation ctx row inner
       Prose -> prose ctx row

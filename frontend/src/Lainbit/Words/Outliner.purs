@@ -63,6 +63,22 @@ type Words =
       , map :: String
       , outline :: String
       }
+  , sound ::
+      { caption :: String
+      , asking :: String
+      , recording :: String
+      , stop :: String
+      , saving :: String
+      , missing :: String
+      , refused :: String
+      , record :: String
+      , unkept :: String
+      , remove :: String
+      , play :: String
+      , pause :: String
+      , position :: String
+      , speed :: String
+      }
   }
 
 words :: Words
@@ -128,6 +144,22 @@ pt =
       , map: "Ver como mapa"
       , outline: "Ver como lista"
       }
+  , sound:
+      { caption: "Legenda"
+      , asking: "Esperando o microfone..."
+      , recording: "Gravando"
+      , stop: "Parar e guardar"
+      , saving: "Guardando o áudio..."
+      , missing: "Este áudio não está neste aparelho"
+      , refused: "A gravação não começou. Libere o microfone no navegador e tente de novo."
+      , record: "Gravar"
+      , unkept: "Não coube no navegador. Este áudio some quando você fechar a página."
+      , remove: "Tirar áudio"
+      , play: "Ouvir"
+      , pause: "Pausar"
+      , position: "Posição do áudio"
+      , speed: "Velocidade"
+      }
   }
 
 en :: Words
@@ -189,5 +221,21 @@ en =
       , enlarge: "View full screen"
       , map: "Show as map"
       , outline: "Show as list"
+      }
+  , sound:
+      { caption: "Caption"
+      , asking: "Waiting for the microphone..."
+      , recording: "Recording"
+      , stop: "Stop and save"
+      , saving: "Saving the audio..."
+      , missing: "This audio is not on this device"
+      , refused: "Recording did not start. Allow the microphone in your browser and try again."
+      , record: "Record"
+      , unkept: "It did not fit in the browser. This audio goes away when you close the page."
+      , remove: "Remove audio"
+      , play: "Listen"
+      , pause: "Pause"
+      , position: "Audio position"
+      , speed: "Speed"
       }
   }

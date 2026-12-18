@@ -12,6 +12,7 @@ module Lainbit.Editor.Rows
   , letterCount
   , opening
   , followed
+  , continued
   , turned
   , recolored
   , erased
@@ -103,6 +104,11 @@ followed :: Edit -> Edit
 followed edit = case Outline.caretBelow edit.caret.id edit.doc of
   Just _ -> edit
   Nothing -> edit { doc = (Outline.append "" edit.doc).doc }
+
+continued :: Doc -> Edit
+continued doc = case Array.last doc.rows of
+  Just row | row.text == "" -> { doc, caret: { id: row.id, offset: 0 } }
+  _ -> Outline.append "" doc
 
 turned :: Format.Kind -> Array Row -> Doc -> Doc
 turned kind rows doc = foldl turn doc rows

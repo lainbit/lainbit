@@ -30,7 +30,7 @@ import Lainbit.View.Outliner.MenuReturn (useBlockMenu)
 import Lainbit.View.Outliner.Commands (commands)
 import Lainbit.View.Outliner.Drag (useDrag)
 import Lainbit.View.Outliner.Formatting (decorate, format, insertCode)
-import Lainbit.View.Outliner.Paste (pasteBeside, pickPicture)
+import Lainbit.View.Outliner.Paste (pasteBeside, pickPicture, recordSound)
 import Lainbit.View.Outliner.SelectionBar (selectionBar)
 import Lainbit.View.Outliner.Session (MathSpot, Session, useSession)
 import Lainbit.View.Toolbar (Actions, toolbar)
@@ -115,9 +115,8 @@ mkOutliner = do
         setLoaded (Just loadedPage)
         small <- isNarrow
         awaited <- isAwaited name
-        when tools
-          if awaited then editing.apply (opening initial)
-          else when (eager && not small && Outline.isBlank initial) do
+        if awaited then editing.apply (opening initial)
+        else when (tools && eager && not small && Outline.isBlank initial) do
             for_ (Array.head initial.rows) \row -> cursor.moveTo { id: row.id, offset: 0 }
       stopListening <- onPageHide page.flush
       pure do
@@ -161,6 +160,7 @@ mkOutliner = do
             , askLink: setLinkRequests (_ + 1)
             , onNewPage
             , pickPicture: pickPicture session
+            , recordSound: recordSound session
             }
         , drag
         , blockMenu

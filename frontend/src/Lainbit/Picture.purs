@@ -3,6 +3,7 @@ module Lainbit.Picture
   , Found(..)
   , fromText
   , toText
+  , tidy
   , freshSource
   , keep
   , look
@@ -17,7 +18,7 @@ import Data.Array as Array
 import Data.Array.NonEmpty as NonEmpty
 import Data.Either (Either(..))
 import Data.Maybe (Maybe(..), fromMaybe, maybe)
-import Data.String (Pattern(..), length, stripPrefix, take, trim)
+import Data.String (Pattern(..), Replacement(..), length, replaceAll, stripPrefix, take, trim)
 import Data.String.Regex (Regex, match)
 import Data.String.Regex.Flags (noFlags)
 import Data.String.Regex.Unsafe (unsafeRegex)
@@ -60,6 +61,9 @@ fromText text = do
 
 toText :: Picture -> String
 toText { source, caption } = "![" <> caption <> "](" <> source <> ")"
+
+tidy :: String -> String
+tidy = replaceAll (Pattern "]") (Replacement ")") <<< replaceAll (Pattern "\n") (Replacement " ")
 
 prefix :: String
 prefix = "picture:"

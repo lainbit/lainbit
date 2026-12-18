@@ -27,8 +27,11 @@ import Lainbit.Stage as Stage
 import Lainbit.Types (Ahead, Card, Grade(..), Option, Roadmap, Topic)
 import Lainbit.View.Finish (Schedule)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Parts (itemPage)
 import Lainbit.View.Picture (mkSheet)
 import Lainbit.Picture (Picture)
+import Lainbit.Sound (Sound)
+import Lainbit.View.Sound (mkSound)
 import Lainbit.View.Remind (remind)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
@@ -67,14 +70,14 @@ type Actions =
   }
 
 mkReview :: Component Props
-mkReview = mkSheet >>= \sheetView -> component "Review" \{ onError, plan, onAnswered, recalls, schedule, touch } -> React.do
+mkReview = mkSheet >>= \sheetView -> mkSound >>= \soundView -> component "Review" \{ onError, plan, onAnswered, recalls, schedule, touch } -> React.do
   loaded /\ setLoaded <- useState' Nothing
   ahead /\ setAhead <- useState' Nothing
 
   let begin queue = setLoaded (Just { queue, past: [], revealed: false, chosen: Nothing, sending: false, only: "" })
 
   useEffectOnce do
-    Api.run onError (append <$> traverse (recallCard schedule) recalls <*> Api.dueCards) begin
+    Api.run onError (append <$> (Api.pages >>= \written -> traverse (recallCard schedule (map _.name written)) recalls) <*> Api.dueCards) begin
     pure (pure unit)
 
   let
@@ -170,7 +173,7 @@ mkReview = mkSheet >>= \sheetView -> component "Review" \{ onError, plan, onAnsw
             setAhead Nothing
             onAnswered
         }
-      Just card -> cardView sheetView plan schedule session card (actionsFor session card)
+      Just card -> cardView { picture: sheetView, sound: \sound -> soundView { sound, edit: Nothing } } plan schedule session card (actionsFor session card)
 
 selected :: Roadmap -> Session -> Array Card
 selected plan session
@@ -192,22 +195,30 @@ advance grade card queue = case grade of
   Again -> Array.snoc (without card queue) (card { memory = Just (Memory.review Again (elapsedOf card) card.memory).memory, elapsed = Just 0 })
   _ -> without card queue
 
-recallCard :: Schedule -> Topic -> Aff Card
-recallCard { plan, day } topic = do
+recallCard :: Schedule -> Array String -> Topic -> Aff Card
+recallCard { plan, day } written topic = do
   notes <- Api.page topic.title
+  items <- traverse itemNotes (Array.filter (\item -> Array.elem (itemPage topic item) written) (map _.text topic.goals))
   let
-    written = Outline.fromBlocks notes.blocks
     kept = Object.lookup topic.slug plan.kept
   pure
     { cardId: "topic/" <> topic.slug
     , page: topic.title
     , front: topic.title
-    , back: if Outline.isBlank written then [] else Outline.toBlocks (written { properties = Object.empty })
+    , back: bare (Outline.fromBlocks notes.blocks) <> Array.concat items
     , options: Nothing
     , memory: map _.memory kept
     , elapsed: kept >>= \k -> (day - _) <$> fromIso k.last
     , topic: Just topic.slug
     }
+
+  where
+  bare doc = if Outline.isBlank doc then [] else Outline.toBlocks (doc { properties = Object.empty })
+
+  itemNotes item = do
+    notes <- Api.page (itemPage topic item)
+    let blocks = bare (Outline.fromBlocks notes.blocks)
+    pure (if Array.null blocks then [] else Array.cons { indent: 0, text: "### " <> item } blocks)
 
 elapsedOf :: Card -> Int
 elapsedOf card = fromMaybe 0 card.elapsed
@@ -368,8 +379,8 @@ undoButton :: Effect Unit -> JSX
 undoButton undo = R.button
   { className: "quiet", type: "button", title: words.undoHint, onClick: handler_ undo, children: [ Icon.undo, R.text words.undo ] }
 
-cardView :: (Picture -> JSX) -> Roadmap -> Schedule -> Session -> Card -> Actions -> JSX
-cardView sheet plan schedule session card actions = R.div
+cardView :: { picture :: Picture -> JSX, sound :: Sound -> JSX } -> Roadmap -> Schedule -> Session -> Card -> Actions -> JSX
+cardView views plan schedule session card actions = R.div
   { className: "review " <> look.tone
   , children:
       [ progressBar answered (answered + left)
@@ -443,7 +454,7 @@ cardView sheet plan schedule session card actions = R.div
     , children:
         [ if Array.null card.back then maybe empty withoutNotes topic
           else if Array.null answerLines then empty
-          else Markup.renderOutline sheet answerLines
+          else Markup.renderOutline views answerLines
         , if lapses < 4 then empty else R.p { className: "stubborn", children: [ R.text (words.stubborn lapses) ] }
         , R.div { className: if missed then "grades is-single" else "grades", children: grades }
         ]

@@ -30,7 +30,7 @@ derive instance Eq Trigger
 
 type Match = { trigger :: Trigger, query :: String, from :: Int, to :: Int }
 
-data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | NewCode String | NewPicture Boolean | Quiz | Paint (Maybe String) | Duplicate | Erase
+data Insertion = Insert String Int | TurnInto Kind | NewPage | NewTable | NewCode String | NewPicture Boolean | NewSound | Quiz | Paint (Maybe String) | Duplicate | Erase
 
 type Item = { label :: String, hint :: String, icon :: JSX, group :: String, action :: Insertion }
 
@@ -110,6 +110,7 @@ commands today =
   , basic _.table words.hints.table Icon.table NewTable
   , basic _.picture words.hints.picture Icon.image (NewPicture false)
   , basic _.photo words.hints.photo Icon.camera (NewPicture true)
+  , basic _.sound words.hints.sound Icon.microphone NewSound
   , basic _.mindMap words.hints.mindMap Icon.branches (Insert " #map" 5)
   , basic _.divider "---" Icon.divider (Insert "---" 0)
   , basic _.contents words.hints.contents Icon.contents (Insert "[TOC]" 0)
@@ -168,6 +169,7 @@ accept newPage match item text = case item.action of
   NewTable -> bare
   NewCode _ -> bare
   NewPicture _ -> bare
+  NewSound -> bare
   Paint _ -> bare
   Duplicate -> bare
   Erase -> bare

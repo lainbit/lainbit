@@ -3,6 +3,7 @@ module Lainbit.View.Icon
   , whatsApp
   , image
   , camera
+  , microphone
   , branches
   , search
   , flame
@@ -336,6 +337,9 @@ image = icon [ "M7 4.5h10A2.5 2.5 0 0 1 19.5 7v10a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.
 
 camera :: JSX
 camera = icon [ "M4.5 9A2 2 0 0 1 6.5 7h2l1.5-2h4l1.5 2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z", "M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" ]
+
+microphone :: JSX
+microphone = icon [ "M12 3.5a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3z", "M5.500 11a6.500 6.500 0 0 0 13 0", "M12 17.500v3" ]
 
 branches :: JSX
 branches = icon [ "M12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z", "M13.5 12H17", "M10.5 12H7", "M17 12l2-4", "M17 12l2 4", "M7 12L5 8", "M7 12l-2 4" ]

@@ -30,6 +30,8 @@ import Lainbit.Rich (Mark(..), Node)
 import Lainbit.Rich as Rich
 import Lainbit.Route (href)
 import Lainbit.Route as Route
+import Lainbit.Sound (Sound)
+import Lainbit.Sound as Sound
 import Lainbit.Table (Table)
 import Lainbit.Table as Table
 import Lainbit.Types (Block)
@@ -162,8 +164,8 @@ keepPress = containing (pure unit)
 keepClick :: EventHandler
 keepClick = stopping (pure unit)
 
-renderOutline :: (Picture -> JSX) -> Array Block -> JSX
-renderOutline sheet blocks = R.div { className: "outline", children: map row blocks }
+renderOutline :: { picture :: Picture -> JSX, sound :: Sound -> JSX } -> Array Block -> JSX
+renderOutline views blocks = R.div { className: "outline", children: map row blocks }
   where
   row block = R.div
     { className: "block " <> styleOf (kindOf block.text)
@@ -171,10 +173,11 @@ renderOutline sheet blocks = R.div { className: "outline", children: map row blo
     , children:
         [ R.span { className: "handle", children: [ R.span { className: "bullet", children: [] } ] }
         , lead block.text
-        , case Table.fromText block.text, Picture.fromText block.text of
-            Just table, _ -> renderTable table
-            Nothing, Just picture -> sheet picture
-            Nothing, Nothing
+        , case Table.fromText block.text, Sound.fromText block.text, Picture.fromText block.text of
+            Just table, _, _ -> renderTable table
+            _, Just sound, _ -> views.sound sound
+            _, _, Just picture -> views.picture picture
+            _, _, _
               | block.text == "---" -> R.hr {}
               | otherwise -> R.div { className: "block-text", children: render (body block.text) }
         ]

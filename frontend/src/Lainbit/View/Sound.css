@@ -1,0 +1,155 @@
+.block:has(> .sound) {
+  padding-block: 8px;
+}
+
+.sound {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  min-width: 0;
+  max-width: 480px;
+  margin: 0;
+}
+
+.sound-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 60px;
+  padding: 9px 14px 9px 10px;
+  border-radius: min(18px, var(--radius));
+  background: var(--panel);
+}
+
+.sound-main {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--ink);
+
+  & .icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.sound-track {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.sound-time {
+  flex: none;
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sound-speed {
+  flex: none;
+  min-width: 46px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+
+  &:hover {
+    color: var(--text);
+  }
+}
+
+.sound-bar.is-recording .sound-main {
+  background: #ff8468;
+  color: #2a0f08;
+  animation: sound-pulse 1.6s ease-in-out infinite;
+}
+
+.sound-live {
+  flex: 1;
+  font-weight: 600;
+}
+
+.sound-note {
+  flex: 1;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.sound-again {
+  display: inline-flex;
+  flex: none;
+  gap: 6px;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.sound-foot {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.sound-caption {
+  flex: 1;
+  min-width: 0;
+  padding: 2px 10px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.sound-drop {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  color: var(--muted);
+
+  &:hover {
+    color: var(--text);
+  }
+
+  & .icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@keyframes sound-pulse {
+  50% {
+    transform: scale(0.92);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sound-bar.is-recording .sound-main {
+    animation: none;
+  }
+}

@@ -10,7 +10,6 @@ import Data.Array as Array
 import Data.Foldable (for_)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), maybe)
-import Data.String (Pattern(..), Replacement(..), replaceAll)
 import Data.String.CodeUnits (length)
 import Effect (Effect)
 import Lainbit.Code as Code
@@ -24,12 +23,15 @@ import Lainbit.Outline (Row)
 import Lainbit.Outline as Outline
 import Lainbit.Picture (Picture)
 import Lainbit.Picture as Picture
+import Lainbit.Sound (Sound)
+import Lainbit.Sound as Sound
 import Lainbit.Table (Table)
 import Lainbit.Table as Table
 import Lainbit.View.Outliner.Context (Context)
 import Lainbit.View.Outliner.Equation as Equation
 import Lainbit.View.Outliner.Ids (blockId)
 import Lainbit.View.Picture (mkPicture)
+import Lainbit.View.Sound (mkSound)
 import Lainbit.View.Table (mkTable)
 import React.Basic (JSX)
 
@@ -37,6 +39,7 @@ type Widgets =
   { code :: Context -> Row -> Snippet -> JSX
   , table :: Context -> Row -> Table -> JSX
   , picture :: Context -> Row -> Picture -> JSX
+  , sound :: Context -> Row -> Sound -> JSX
   , equation :: Context -> Row -> String -> JSX
   }
 
@@ -45,6 +48,7 @@ mkWidgets = do
   codeEditor <- Code.mkCodeEditor
   tableEditor <- mkTable
   pictureView <- mkPicture
+  soundView <- mkSound
   let
     selectOnly ctx row = ctx.commands.perform (Command.Select { anchor: row.id, head: row.id })
 
@@ -103,11 +107,18 @@ mkWidgets = do
     picture :: Context -> Row -> Picture -> JSX
     picture { session: { doc, editing } } row shownPicture = pictureView
       { picture: shownPicture
-      , onCaption: \caption -> editing.typeIn row.id (Outline.setText row.id (Picture.toText shownPicture { caption = tidy caption }) doc)
+      , onCaption: \caption -> editing.typeIn row.id (Outline.setText row.id (Picture.toText shownPicture { caption = Picture.tidy caption }) doc)
       , onRemove: editing.clear row
       }
-      where
-      tidy = replaceAll (Pattern "]") (Replacement ")") <<< replaceAll (Pattern "\n") (Replacement " ")
+
+    sound :: Context -> Row -> Sound -> JSX
+    sound { session: { doc, editing } } row shownSound = soundView
+      { sound: shownSound
+      , edit: Just
+          { onCaption: \caption -> editing.typeIn row.id (Outline.setText row.id (Sound.toText shownSound { caption = Picture.tidy caption }) doc)
+          , onRemove: editing.clear row
+          }
+      }
 
     equation :: Context -> Row -> String -> JSX
     equation ctx@{ session: { name, doc, visible, cursor, editing } } row inner = Equation.equation
@@ -129,4 +140,4 @@ mkWidgets = do
       , onClear: editing.apply (cleared row.id doc)
       , onLeave: cursor.setFocus (Focus.left row.id)
       }
-  pure { code, table, picture, equation }
+  pure { code, table, picture, sound, equation }

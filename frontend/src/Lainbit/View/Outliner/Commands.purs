@@ -44,6 +44,7 @@ type Env =
   , askLink :: Effect Unit
   , onNewPage :: (String -> Effect Unit) -> Effect Unit
   , pickPicture :: Boolean -> RowId -> Effect Unit
+  , recordSound :: RowId -> Outline.Doc -> Effect Unit
   }
 
 type Commands =
@@ -56,7 +57,7 @@ type Commands =
   }
 
 commands :: Env -> Commands
-commands { session, today, pages, openMenu, askLink, onNewPage, pickPicture } =
+commands { session, today, pages, openMenu, askLink, onNewPage, pickPicture, recordSound } =
   { perform, choose, choices, showsMenu, onKey, onSelectionKey }
   where
   doc = session.doc
@@ -126,6 +127,7 @@ commands { session, today, pages, openMenu, askLink, onNewPage, pickPicture } =
       Completion.NewPicture isCamera -> do
         edits.change withoutTrigger
         pickPicture isCamera row.id
+      Completion.NewSound -> recordSound row.id withoutTrigger
       Completion.Paint color -> stayOn (Outline.setColor row.id color withoutTrigger)
       Completion.Duplicate -> stayOn (Outline.duplicate (Outline.single row.id) withoutTrigger)
       Completion.Erase -> do
