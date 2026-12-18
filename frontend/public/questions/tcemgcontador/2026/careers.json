@@ -1,0 +1,357 @@
+[
+ {
+  "id": "tcemgcontador-2026-45",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "O plano de contas é parte integrante da escrituração contábil da entidade. Acerca desse tema, julgue os itens a seguir."
+   },
+   {
+    "text": "I Quanto maior o detalhamento desejado pela administração, maior será o número de contas que comporá o plano de contas."
+   },
+   {
+    "text": "II A descrição e a finalidade de cada conta são indispensáveis ao plano de contas."
+   },
+   {
+    "text": "III O plano de contas é formado por um conjunto de contas organizadas em níveis e hierarquias, o que permite a classificação e o registro das operações financeiras e patrimoniais de uma entidade."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-46",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A respeito dos atos e fatos administrativos que acontecem em uma entidade, é correto afirmar que",
+  "options": [
+   "a compra de um veículo financiado não afeta o caixa da empresa e, por isso, não deve ser registrado pela contabilidade.",
+   "a venda de um ativo imobilizado por valor superior ao registrado na contabilidade configura um fato misto.",
+   "a venda de mercadoria a prazo configura um fato permutativo.",
+   "a contratação de um funcionário que iniciará suas atividades no mês seguinte é um fato que deve ser registrado pela contabilidade.",
+   "a compra de um equipamento à vista configura um fato modificativo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-47",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Cada empresa deve elaborar seu plano de contas de acordo com seu porte, volume e tipo de atividades operacionais, sempre respeitando a legislação vigente. Acerca desse tema, assinale a opção que apresenta a correta classificação das contas contábeis participação em coligadas e crédito tributário decorrente de prejuízo fiscal.",
+  "options": [
+   "investimento e ativo circulante",
+   "investimento e ativo realizável a longo prazo",
+   "investimento e intangível",
+   "ativo circulante e ativo realizável a longo prazo",
+   "ativo circulante e ativo circulante"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-48",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 3A3"
+   },
+   {
+    "text": "Determinada empresa, antes do encerramento do exercício, apresentava saldo nas contas, conforme tabela a seguir."
+   },
+   {
+    "text": "conta saldo (em R$)"
+   },
+   {
+    "text": "adiantamento de clientes 2.000"
+   },
+   {
+    "text": "caixa 10.000"
+   },
+   {
+    "text": "capital social 22.700"
+   },
+   {
+    "text": "clientes 5.000"
+   },
+   {
+    "text": "custo da mercadoria vendida 2.500"
+   },
+   {
+    "text": "depreciação acumulada 2.000"
+   },
+   {
+    "text": "despesas administrativas 1.000"
+   },
+   {
+    "text": "financiamento 10.000"
+   },
+   {
+    "text": "fornecedores 3.500"
+   },
+   {
+    "text": "imposto a recolher 300"
+   },
+   {
+    "text": "mercadorias 7.000"
+   },
+   {
+    "text": "receita líquida 3.000"
+   },
+   {
+    "text": "reserva de lucro 2.000"
+   },
+   {
+    "text": "veículos 20.000"
+   }
+  ],
+  "statement": "Com base nas informações apresentadas no texto 3A3, é correto afirmar que",
+  "options": [
+   "as obrigações com terceiros totalizavam R$ 13.800.",
+   "após a apuração do resultado, a empresa apresentará uma situação líquida deficitária em R$ 500.",
+   "após a apuração do resultado, a empresa apresentará uma situação líquida superavitária em R$ 24.200.",
+   "a situação líquida da empresa antes da apuração do resultado era de R$ 22.700.",
+   "as aplicações da empresa totalizavam R$ 42.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-49",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Texto 3A3"
+   },
+   {
+    "text": "Determinada empresa, antes do encerramento do exercício, apresentava saldo nas contas, conforme tabela a seguir."
+   },
+   {
+    "text": "conta saldo (em R$)"
+   },
+   {
+    "text": "adiantamento de clientes 2.000"
+   },
+   {
+    "text": "caixa 10.000"
+   },
+   {
+    "text": "capital social 22.700"
+   },
+   {
+    "text": "clientes 5.000"
+   },
+   {
+    "text": "custo da mercadoria vendida 2.500"
+   },
+   {
+    "text": "depreciação acumulada 2.000"
+   },
+   {
+    "text": "despesas administrativas 1.000"
+   },
+   {
+    "text": "financiamento 10.000"
+   },
+   {
+    "text": "fornecedores 3.500"
+   },
+   {
+    "text": "imposto a recolher 300"
+   },
+   {
+    "text": "mercadorias 7.000"
+   },
+   {
+    "text": "receita líquida 3.000"
+   },
+   {
+    "text": "reserva de lucro 2.000"
+   },
+   {
+    "text": "veículos 20.000"
+   }
+  ],
+  "statement": "Ao analisar as contas apresentadas no texto 3A3, é correto afirmar que a empresa apresentava, antes do encerramento do exercício,",
+  "options": [
+   "apenas contas patrimoniais.",
+   "5 contas de natureza devedora e 6 contas de natureza credora.",
+   "11 contas patrimoniais e 3 contas de resultado.",
+   "7 contas de natureza devedora e 7 contas de natureza credora.",
+   "10 contas patrimoniais e 4 contas de resultado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-50",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Constituem lançamentos de terceira fórmula",
+  "options": [
+   "débito (contas a pagar) e crédito (juros passivos a transcorrer).",
+   "débito (caixa) e crédito (capital).",
+   "débito (caixa), débito (juros passivos a transcorrer) e crédito (empréstimos bancários).",
+   "débito (veículos), crédito (bancos conta movimento) e crédito (contas a pagar).",
+   "débito (estoque de produtos semiacabados), débito (despesas de manutenção), crédito (materiais diversos) e crédito (matérias primas)."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-51",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Considere que, na folha de pagamento de um empregado de determinada empresa, no fechamento de um mês para pagamento no mês seguinte, conste as seguintes informações: salário bruto de R$ 3.000; adiantamento realizado de R$ 1.500; contribuição sindical de R$ 100; INSS do empregado no valor de R$ 250; imposto de renda na fonte de R$ 70."
+   }
+  ],
+  "statement": "A partir da situação hipotética precedente, é correto afirmar que o provisionamento dessa folha de pagamento gerará um incremento no passivo do empregador no montante de",
+  "options": [
+   "R$ 420.",
+   "R$ 1.080.",
+   "R$ 1.420.",
+   "R$ 1.500.",
+   "R$ 1.920."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-52",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O balancete de verificação, apesar de ser uma importante ferramenta prévia ao levantamento das demonstrações contábeis, é incapaz de detectar",
+  "options": [
+   "a omissão completa de um lançamento.",
+   "um lançamento com diferença de valor entre o débito e o crédito.",
+   "um lançamento com omissão de uma partida, a débito ou a crédito.",
+   "um erro de soma.",
+   "a troca de natureza de uma conta."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-53",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O rol de itens do balanço patrimonial é composto",
+  "options": [
+   "dos ganhos de capital.",
+   "da matéria-prima consumida na produção.",
+   "do custo dos produtos vendidos.",
+   "das receitas auferidas.",
+   "das perdas incorridas."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ },
+ {
+  "id": "tcemgcontador-2026-54",
+  "exam": "tcemgcontador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na demonstração de resultado de exercício, contribui(em) para a formação do resultado final do período",
+  "options": [
+   "o ajuste de avaliação patrimonial de imóvel destinado a investimento.",
+   "o custo de produção do período.",
+   "os ganhos ou as perdas com equivalência patrimonial no país.",
+   "a variação cambial não realizada de investimentos no exterior.",
+   "as perdas com benefícios pós-emprego."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/3422016E039040021DE299BA96CF130F5FD3F653FDDAA2F4183B89EC70E49ACB.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MG_25/arquivos/81168576449F21A275AC980C72D0F51CF440563A0A0125DBB8D4EF0B87DF92D1.pdf"
+ }
+]

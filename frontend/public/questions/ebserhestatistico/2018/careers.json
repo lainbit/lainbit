@@ -1,0 +1,424 @@
+[
+ {
+  "id": "ebserhestatistico-2018-56",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os tempos de duração de exames de cateterismo cardíaco (Y, em minutos) efetuados por determinada equipe médica seguem uma distribuição normal com média µ e desvio padrão σ, ambos desconhecidos. Em uma amostra aleatória simples de 16 tempos de duração desse tipo de exame, observou-se tempo médio amostral igual a 58 minutos, e desvio padrão amostral igual a 4 minutos."
+   },
+   {
+    "text": "A partir da situação hipotética apresentada e considerando Φ(2) = 0,977, em que Φ(z) representa a função de distribuição acumulada de uma distribuição normal padrão e z é um desvio padronizado, julgue os itens que se seguem, com relação ao teste de hipóteses H₀ = µ ≥ 60 minutos, contra Hₐ = µ < 60 minutos, em que H₀ e Hₐ denotam, respectivamente, as hipóteses nula e alternativa."
+   }
+  ],
+  "statement": "Ao se aplicar o teste t de Student com nível de significância igual a 2,3%, conclui-se haver evidências estatisticamente significativas contra a hipótese H₀.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-57",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os tempos de duração de exames de cateterismo cardíaco (Y, em minutos) efetuados por determinada equipe médica seguem uma distribuição normal com média µ e desvio padrão σ, ambos desconhecidos. Em uma amostra aleatória simples de 16 tempos de duração desse tipo de exame, observou-se tempo médio amostral igual a 58 minutos, e desvio padrão amostral igual a 4 minutos."
+   },
+   {
+    "text": "A partir da situação hipotética apresentada e considerando Φ(2) = 0,977, em que Φ(z) representa a função de distribuição acumulada de uma distribuição normal padrão e z é um desvio padronizado, julgue os itens que se seguem, com relação ao teste de hipóteses H₀ = µ ≥ 60 minutos, contra Hₐ = µ < 60 minutos, em que H₀ e Hₐ denotam, respectivamente, as hipóteses nula e alternativa."
+   }
+  ],
+  "statement": "Nesse teste de hipóteses, comete-se o erro do tipo II caso a hipótese H₀ seja rejeitada, quando, na verdade, H₀ não deveria ser rejeitada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-58",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os tempos de duração de exames de cateterismo cardíaco (Y, em minutos) efetuados por determinada equipe médica seguem uma distribuição normal com média µ e desvio padrão σ, ambos desconhecidos. Em uma amostra aleatória simples de 16 tempos de duração desse tipo de exame, observou-se tempo médio amostral igual a 58 minutos, e desvio padrão amostral igual a 4 minutos."
+   },
+   {
+    "text": "A partir da situação hipotética apresentada e considerando Φ(2) = 0,977, em que Φ(z) representa a função de distribuição acumulada de uma distribuição normal padrão e z é um desvio padronizado, julgue os itens que se seguem, com relação ao teste de hipóteses H₀ = µ ≥ 60 minutos, contra Hₐ = µ < 60 minutos, em que H₀ e Hₐ denotam, respectivamente, as hipóteses nula e alternativa."
+   }
+  ],
+  "statement": "Se o teste for efetuado com nível de significância igual a 1%, o poder do teste será igual a 99% para qualquer valor hipotético µ.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-59",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os tempos de duração de exames de cateterismo cardíaco (Y, em minutos) efetuados por determinada equipe médica seguem uma distribuição normal com média µ e desvio padrão σ, ambos desconhecidos. Em uma amostra aleatória simples de 16 tempos de duração desse tipo de exame, observou-se tempo médio amostral igual a 58 minutos, e desvio padrão amostral igual a 4 minutos."
+   },
+   {
+    "text": "A partir da situação hipotética apresentada e considerando Φ(2) = 0,977, em que Φ(z) representa a função de distribuição acumulada de uma distribuição normal padrão e z é um desvio padronizado, julgue os itens que se seguem, com relação ao teste de hipóteses H₀ = µ ≥ 60 minutos, contra Hₐ = µ < 60 minutos, em que H₀ e Hₐ denotam, respectivamente, as hipóteses nula e alternativa."
+   }
+  ],
+  "statement": "O P-valor (ou nível descritivo do teste) foi superior a 2,3%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-86",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O referido estudo contemplou um conjunto de dados obtidos de n = 11 municípios.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-87",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A correlação linear entre o número de leitos hospitalares por habitante (y) e o indicador de qualidade de vida (x) foi igual a 0,9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-88",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A razão F da tabela ANOVA refere-se ao teste de significância estatística do intercepto β₀, em que se testa a hipótese nula H₀: β₀ = 0 contra a hipótese alternativa Hₐ: β₀ ≠ 0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-89",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O desvio padrão amostral do número de leitos por habitante foi superior a 10 leitos por habitante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-90",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A estimativa de σ² foi igual a 10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-91",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Determinado estudo considerou um modelo de regressão linear simples na forma yᵢ = β₀ + β₁xᵢ + εᵢ, em que yᵢ representa o número de leitos por habitante existente no município i; xᵢ representa um indicador de qualidade de vida referente a esse mesmo município i, para i = 1, ..., n. A componente εᵢ representa um erro aleatório com média 0 e variância σ². A tabela a seguir mostra a tabela ANOVA resultante do ajuste desse modelo pelo método dos mínimos quadrados ordinários."
+   },
+   {
+    "text": "fonte de variação | soma dos quadrados | graus de liberdade | média dos quadrados | razão F | P-valor\nmodelo | 900 | 1 | 900 | 90 | < 0,001\nerro | 100 | 10 | 10 |  | \ntotal | 1.000 | 11 |  |  | "
+   },
+   {
+    "text": "A partir das informações e da tabela apresentadas, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O R² ajustado (Adjusted R Square) foi inferior a 0,9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-97",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo de análise fatorial considerou um conjunto de dados constituído por cinco variáveis. Restringindo-se aos dois primeiros fatores, a tabela a seguir mostra as cargas fatoriais correspondentes a essas variáveis e as respectivas comunalidades."
+   },
+   {
+    "text": "variáveis | cargas fatoriais γ₁ | cargas fatoriais γ₂ | comunalidades\n1 | 0,9 | 0,1 | c₁\n2 | 0,9 | 0,1 | c₂\n3 | 0,8 | 0,1 | c₃\n4 | 0,2 | 0,9 | c₄\n5 | 0,5 | 0,1 | c₅"
+   },
+   {
+    "text": "Com referência a essas informações e à tabela precedente, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "As comunalidades c₁ e c₂ são iguais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-98",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um estudo de análise fatorial considerou um conjunto de dados constituído por cinco variáveis. Restringindo-se aos dois primeiros fatores, a tabela a seguir mostra as cargas fatoriais correspondentes a essas variáveis e as respectivas comunalidades."
+   },
+   {
+    "text": "variáveis | cargas fatoriais γ₁ | cargas fatoriais γ₂ | comunalidades\n1 | 0,9 | 0,1 | c₁\n2 | 0,9 | 0,1 | c₂\n3 | 0,8 | 0,1 | c₃\n4 | 0,2 | 0,9 | c₄\n5 | 0,5 | 0,1 | c₅"
+   },
+   {
+    "text": "Com referência a essas informações e à tabela precedente, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "A variação explicada pelos dois primeiros fatores foi superior a 70% da variação total.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-99",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se estimar o total de carboidratos existentes em um lote de 500.000 g de macarrão integral. Para esse fim, foi retirada uma amostra aleatória simples constituída por 5 pequenas porções desse lote, conforme a tabela seguinte, que mostra a quantidade x amostrada, em gramas, e a quantidade de carboidratos encontrada, y, em gramas."
+   },
+   {
+    "text": "amostra | x | y\n1 | 100 | 60\n2 | 80 | 40\n3 | 90 | 40\n4 | 120 | 50\n5 | 110 | 60"
+   },
+   {
+    "text": "Com base nas informações e na tabela apresentadas, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considerando o estimador de razão, estima-se que existem 250.000 g de carboidratos nesse lote de macarrão integral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ },
+ {
+  "id": "ebserhestatistico-2018-100",
+  "exam": "ebserhestatistico",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Administrativo (Estatística)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Deseja-se estimar o total de carboidratos existentes em um lote de 500.000 g de macarrão integral. Para esse fim, foi retirada uma amostra aleatória simples constituída por 5 pequenas porções desse lote, conforme a tabela seguinte, que mostra a quantidade x amostrada, em gramas, e a quantidade de carboidratos encontrada, y, em gramas."
+   },
+   {
+    "text": "amostra | x | y\n1 | 100 | 60\n2 | 80 | 40\n3 | 90 | 40\n4 | 120 | 50\n5 | 110 | 60"
+   },
+   {
+    "text": "Com base nas informações e na tabela apresentadas, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considerando-se o modelo de regressão linear na forma y = ax + ε, em que ε denota o erro aleatório com média nula e variância V, e a representa o coeficiente angular, a estimativa de mínimos quadrados ordinários do coeficiente a é igual ou superior a 0,5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA006__PAG_4.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/GAB_DEFINITIVO_393_EBSERHADMINISTRATIVA006.PDF"
+ }
+]

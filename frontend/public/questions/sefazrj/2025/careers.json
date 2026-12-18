@@ -1,0 +1,2351 @@
+[
+ {
+  "id": "sefazrj-2025-51",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sociedade anônima do setor comercial deve reconhecer contabilmente como despesa, no momento de sua ocorrência,",
+  "options": [
+   "proposição dos dividendos a serem distribuídos aos acionistas.",
+   "ICMS incidente sobre a compra de mercadorias para revenda.",
+   "adiantamento de recursos por serviços que lhe serão prestados no mês seguinte.",
+   "consumo de material de expediente.",
+   "descontos comerciais obtidos de um fornecedor de mercadorias."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-52",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção em que são apresentados os ativos que, segundo a legislação societária, estão sujeitos à provisão para ajuste ao valor de mercado, quando este valor for inferior ao custo de aquisição desses ativos.",
+  "options": [
+   "direitos classificados no intangível",
+   "direitos que tenham por objeto mercadorias do comércio da companhia",
+   "direitos classificados no imobilizado",
+   "investimentos em participação no capital social de outras sociedades",
+   "aplicações em instrumentos financeiros destinados à negociação"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-53",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a opção em que é indicado o evento contábil que é evidenciado na demonstração das mutações do patrimônio líquido da organização e que representa um aumento do valor do patrimônio líquido durante o período coberto pela referida demonstração.",
+  "options": [
+   "aquisição de ações de emissão própria",
+   "aumento de capital social com a utilização de reservas de lucros",
+   "reversão da reserva para contingências constituída em período anterior",
+   "valor obtido com a venda de partes beneficiárias",
+   "proposição dos dividendos a serem distribuídos aos acionistas"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-54",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "As informações a seguir estão relacionadas a determinado ativo imobilizado de uma companhia aberta, ao final de certo exercício social."
+   },
+   {
+    "text": "• valor contábil: R$ 250.000"
+   },
+   {
+    "text": "• valor justo: R$ 240.000"
+   },
+   {
+    "text": "• valor em uso: R$ 230.000"
+   },
+   {
+    "text": "• valor residual: R$ 50.000"
+   },
+   {
+    "text": "• despesas incrementais diretamente atribuíveis à venda do ativo imobilizado: R$ 3.000"
+   }
+  ],
+  "statement": "Com base nos dados hipotéticos apresentados, é correto afirmar que o valor da perda por desvalorização do ativo em apreço é",
+  "options": [
+   "R$ 0.",
+   "R$ 10.000.",
+   "R$ 13.000.",
+   "R$ 20.000.",
+   "R$ 60.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-55",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A amortização de empréstimos de longo prazo por uma companhia aberta do setor industrial deve ser apresentada na demonstração dos fluxos de caixa da referida companhia como",
+  "options": [
+   "fluxo de caixa das atividades de financiamento.",
+   "caixa e equivalentes de caixa.",
+   "fluxo de caixa das atividades de investimento.",
+   "fluxos de caixa em base líquida.",
+   "fluxo de caixa das atividades operacionais."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-71",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Acerca da aplicabilidade das normas constitucionais e dos direitos e garantias fundamentais, assinale a opção correta.",
+  "options": [
+   "Senador da República que tenha nascido em país estrangeiro durante o período em que seu pai, diplomata, estava a serviço do Brasil naquele país estrangeiro não poderá presidir a respectiva casa legislativa visto que não é considerado brasileiro nato.",
+   "As manifestações favoráveis e contrárias às questões que, aprovadas pelas câmaras municipais, tenham sido submetidas às consultas populares ocorrerão durante as campanhas eleitorais, garantida aos grupos manifestantes a utilização de propaganda gratuita no rádio e na televisão.",
+   "A norma constitucional que estabelece a impossibilidade de prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel, tem eficácia contida, de modo que o legislador infraconstitucional pode restringir sua aplicação.",
+   "A norma constitucional que estabelece a possibilidade de interceptação telefônica por ordem judicial para fins de investigação criminal ou instrução processual penal é classificada como norma de eficácia plena, portanto compete ao juízo analisar as hipóteses e a necessidade da medida, sem a necessidade de previsão em norma infraconstitucional.",
+   "Aquele que fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente poderá readquiri-la, porém na condição de nacionalidade derivada."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-72",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que concerne à organização político-administrativa do Estado, assinale a opção correta com base na Constituição Federal de 1988 (CF) e na jurisprudência do Supremo Tribunal Federal (STF).",
+  "options": [
+   "Por integrarem a União, os territórios federais possuem a mesma autonomia conferida aos estados e ao Distrito Federal, sendo seu governador, assim como nos estados e no Distrito Federal, eleito pelos seus cidadãos.",
+   "O plebiscito previsto para o desmembramento de estado pressupõe a oitiva somente da população que resida na parte do estado a ser desmembrada.",
+   "É constitucional a definição de hierarquia dos créditos da dívida pública, havendo a seguinte ordem de preferência: União; estados e Distrito Federal; e, por último, municípios.",
+   "O desmembramento dos estados está condicionado à aprovação do Congresso Nacional, mediante lei complementar, e da população diretamente interessada, por meio de plebiscito, após divulgação dos estudos de viabilidade estadual, apresentados e publicados na forma da lei.",
+   "Ao mencionar os municípios como integrantes do sistema federativo, a CF confere ênfase à autonomia municipal, cuja essência contém a autoadministração e o autogoverno."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-73",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Em relação à administração pública, aos servidores públicos e ao Poder Executivo, assinale a opção correta.",
+  "options": [
+   "O presidente da República pode criar órgão público, mediante decreto, desde que tal criação não implique aumento de despesa.",
+   "No âmbito da União, dos estados, do Distrito Federal e dos municípios, o servidor abrangido por regime próprio de previdência será aposentado aos 62 anos de idade se mulher, e aos 65 anos de idade se homem, observados o tempo de contribuição e os demais requisitos estabelecidos em lei federal.",
+   "O presidente da República, na vigência de seu mandato, não pode ser responsabilizado por crime comum, somente por crime de responsabilidade.",
+   "A CF estabelece que os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo.",
+   "O limite de remuneração do serviço público é o subsídio mensal, em espécie, dos ministros do STF, sendo aplicado a todos os órgãos da administração direta, às autarquias, às fundações públicas, às empresas públicas e às sociedades de economia mista."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-74",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que diz respeito ao Poder Legislativo e ao processo legislativo, assinale a opção correta.",
+  "options": [
+   "A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, cinco por cento do eleitorado nacional, distribuído por pelo menos dez estados, com não menos de um por cento dos eleitores de cada um deles.",
+   "A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto em sessão legislativa subsequente à sessão de sua rejeição e mediante proposta da maioria simples dos membros de ambas as casas do Congresso Nacional.",
+   "As comissões parlamentares de inquérito detêm poderes de investigação próprios das autoridades judiciais, porém não podem determinar busca e apreensão domiciliar, tampouco intercepção telefônica, haja vista a cláusula de reserva de jurisdição.",
+   "As medidas provisórias perderão eficácia se não forem convertidas em lei no prazo de sessenta dias, prorrogável uma vez por igual período, ainda que esteja em curso o intervalo de recesso do Congresso Nacional, hipótese em que haverá possibilidade de convocação extraordinária.",
+   "No âmbito federal, a matéria tributária é de iniciativa privativa do presidente da República; no âmbito estadual, é de iniciativa privativa do governador do respectivo estado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-75",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Em relação ao Poder Judiciário e às funções essenciais à justiça, assinale a opção correta.",
+  "options": [
+   "A competência do Tribunal de Justiça do Rio de Janeiro é definida na respectiva Constituição do estado, sendo a lei de organização judiciária de iniciativa do próprio Tribunal de Justiça.",
+   "Na ausência de membro do Ministério Público na comarca, poderá o juiz indicar membro ad hoc ou dativo dentre os advogados que atuem perante aquele órgão jurisdicional, com o objetivo de garantir maior celeridade para a prestação funcional.",
+   "Os membros do Poder Judiciário, do Ministério Público, da advocacia pública e da defensoria pública gozam, após dois anos de exercício, de vitaliciedade, sendo necessário o trânsito em julgado de sentença para a perda do cargo.",
+   "A defensoria pública é instituição permanente, essencial à função jurisdicional do Estado, à qual competem a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, a todos os cidadãos.",
+   "Compete ao Conselho Nacional de Justiça o controle da atuação administrativa, financeira e jurisdicional do Poder Judiciário, além do cumprimento dos deveres funcionais dos juízes e serventuários da justiça."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-76",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Lei estadual que seja anterior à promulgação da CF e com ela seja incompatível pode ser impugnada por meio de",
+  "options": [
+   "arguição de descumprimento de preceito fundamental proposta no STF.",
+   "representação interventiva proposta no STF.",
+   "ação direta de inconstitucionalidade proposta no STF.",
+   "ação direta de inconstitucionalidade proposta no Tribunal de Justiça do Rio de Janeiro.",
+   "ação direta de inconstitucionalidade por omissão proposta no STF."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-77",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A representação de inconstitucionalidade de lei ou ato normativo estadual ou municipal em face da Constituição do estado do Rio de Janeiro pode ser proposta",
+  "options": [
+   "por subseção do conselho seccional da Ordem dos Advogados do Brasil em cidades do estado que tenham mais de 100 mil habitantes.",
+   "por procurador de justiça que atue perante o Tribunal de Justiça do Rio de Janeiro.",
+   "por sindicato com sede na cidade do Rio de Janeiro.",
+   "pelo defensor público geral do estado do Rio de Janeiro.",
+   "por um terço dos vereadores no exercício do mandato nos municípios do estado do Rio de Janeiro."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-79",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito dos agentes públicos e de seu regime jurídico, assinale a opção correta, considerando as disposições da Constituição Federal de 1988 (CF) e, no que couber, a jurisprudência do STF.",
+  "options": [
+   "É permitido aos auditores fiscais da receita estadual do Rio de Janeiro acumular seu cargo público com outro de professor.",
+   "Nas hipóteses em que permitida a acumulação de cargos conforme a CF, a soma da remuneração de ambos os cargos não poderá exceder o subsídio mensal, em espécie, dos ministros do STF.",
+   "O membro de Poder, o detentor de mandato eletivo, os ministros de Estado e os secretários estaduais e municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação.",
+   "Pratica nepotismo inconstitucional a autoridade nomeante que nomeia seu cônjuge para o exercício do cargo de secretário de estado.",
+   "O servidor público estável somente perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-80",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito dos poderes da administração pública, o poder hierárquico",
+  "options": [
+   "é o poder concedido à administração pública que lhe confere liberdade para valorar a conveniência e a oportunidade da prática de atos administrativos.",
+   "tem por objetivo ordenar, coordenar, controlar e corrigir as atividades administrativas, no âmbito interno da administração pública.",
+   "é a faculdade da administração pública de complementar a norma naquilo que não seja privativo a lei, sendo uma das formas pelas quais se expressa a função normativa do Poder Executivo.",
+   "controla o desempenho das funções executivas e a conduta interna dos servidores da administração pública, responsabilizando-os pelas faltas cometidas.",
+   "é a faculdade de que dispõe a administração pública para condicionar e restringir o uso e o gozo de bens, atividades e direitos individuais, em benefício da coletividade ou do próprio Estado."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-81",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que diz respeito à responsabilidade civil do Estado, assinale a opção correta.",
+  "options": [
+   "Cabe ao particular o ônus probatório para afastar excludentes de responsabilidade civil do Estado.",
+   "A culpa concorrente é causa excludente da responsabilidade civil do Estado, uma vez que rompe o nexo de causalidade.",
+   "A teoria adotada no Brasil em relação ao nexo de causalidade para a responsabilidade civil do Estado é a da equivalência dos antecedentes causais.",
+   "Para a caracterização da responsabilidade civil estatal, a existência de um dano, a ação ou omissão administrativa e a ocorrência de nexo causal entre o dano e a ação ou omissão são os três requisitos mínimos para a aplicação da responsabilidade objetiva, inexistindo causa excludente da responsabilidade estatal.",
+   "Apesar de a responsabilidade civil do Estado ser objetiva, o direito de regresso da administração pública somente ocorrerá quando houver dolo ou culpa do agente."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-82",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca dos serviços públicos, assinale a opção correta.",
+  "options": [
+   "Considera-se autorização a delegação de serviço público por prazo certo mediante prévia licitação na modalidade concorrência ou diálogo competitivo.",
+   "Considera-se concessão de serviço público a delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre capacidade para seu desempenho, por sua conta e risco.",
+   "A tarifa, como instrumento de remuneração do concessionário de serviço público, é exigida diretamente dos usuários e tem natureza tributária.",
+   "Constituem princípios inerentes ao regime jurídico dos serviços públicos o princípio da continuidade do serviço, o da mutabilidade do regime jurídico e o da igualdade dos usuários.",
+   "Incumbe à concessionária a execução do serviço concedido, cabendo a ela responder por todos os prejuízos causados ao poder concedente, aos usuários ou a terceiros, com a possibilidade de a fiscalização exercida pelo órgão competente excluir ou atenuar essa responsabilidade."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-84",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Constitui ato de improbidade administrativa que causa lesão ao erário a ação ou omissão dolosa de agente público que",
+  "options": [
+   "deixe de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades.",
+   "aceite emprego, comissão ou atividade de consultoria ou assessoramento para pessoa jurídica que tenha interesse suscetível de ser amparada por ação ou omissão decorrente das atribuições do agente público, durante a atividade.",
+   "conceda benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie.",
+   "perceba vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+   "utilize, em obra ou serviço particular, qualquer bem móvel de propriedade de entidade do Poder Executivo, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essa entidade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-85",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que se refere a licitações e contratos administrativos, assinale a opção correta.",
+  "options": [
+   "O contratado não pode, durante a vigência do contrato, contratar cônjuge de dirigente do órgão contratante, sendo desnecessário que a proibição conste expressamente do edital de licitação, porque englobada na proibição de nepotismo.",
+   "O processo licitatório para registro de preços será realizado na modalidade concorrência, diálogo competitivo ou pregão.",
+   "No processo licitatório para registro de preços, será adotado o critério de julgamento de técnica e preço ou de técnica aliada ao maior desconto sobre o preço estimado ou a tabela de preços praticada no mercado.",
+   "O critério de julgamento por maior retorno econômico deve ser utilizado preferencialmente nas compras realizadas pelos órgãos públicos, a fim de garantir maior economia para a administração pública.",
+   "Diálogo competitivo é a modalidade de licitação em que a administração pública realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-87",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Podem ter vigência temporária"
+   },
+   {
+    "text": "I todas as leis brasileiras."
+   },
+   {
+    "text": "II apenas as leis estaduais, distritais e municipais."
+   },
+   {
+    "text": "III apenas as leis originárias do Poder Executivo."
+   },
+   {
+    "text": "IV apenas as leis infraconstitucionais originárias do Congresso Nacional."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas o item IV está certo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-88",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "A incapacidade civil dos menores poderá cessar",
+  "options": [
+   "pela colação de grau em curso de ensino superior, para aqueles que tenham mais de dezoito anos de idade e comprovem renda própria, podendo ser cessada mediante instrumento público ou por decisão judicial.",
+   "pela concessão de emancipação pelos pais, para aqueles que tenham idade superior a dezoito anos e inferior a vinte e um, sendo imprescindível a decisão judicial.",
+   "pelo exercício de emprego público efetivo, para aqueles que tenham idade superior a dezoito anos e inferior a vinte e um, podendo ser cessada mediante instrumento público ou por decisão judicial.",
+   "pelo casamento, para aqueles que tenham entre dezesseis e dezoito anos incompletos de idade, sendo imprescindível a decisão judicial.",
+   "pela emancipação, para aqueles que tenham entre dezesseis e dezoito anos incompletos de idade, prescindindo-se de decisão judicial caso haja autorização dos pais."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-89",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Vinte amigos instituíram uma associação civil por prazo indeterminado, sem fins lucrativos, com o objetivo de acolher e proteger animais domésticos abandonados e garantir seu bem-estar. No entanto, houve uma divergência interna entre os membros da associação, de modo que, agora, determinado grupo de associados pretende excluir outros cinco associados."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a exclusão de associados é",
+  "options": [
+   "admissível pela via administrativa, desde que haja justa causa, assim reconhecida em procedimento que assegure direito de defesa e de recurso dos associados que se pretende excluir, nos termos previstos no estatuto da associação.",
+   "inadmissível através de assembleia, ainda que convocada especialmente para esse fim, ou de qualquer instrumento administrativo decorrente de normatização interna corporis.",
+   "admissível através de assembleia convocada especialmente para esse fim, desde que a exclusão seja aprovada por maioria absoluta dos associados.",
+   "admissível apenas pela via judicial, desde que os associados que buscam a exclusão demonstrem a impossibilidade de convivência pacífica e harmoniosa com os associados que se pretende excluir.",
+   "admissível apenas pela via judicial, desde que os associados que buscam a exclusão comprovem que os associados que se pretende excluir não cumprem as normas contidas nos instrumentos normativos da associação."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-91",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Paulo vendeu por R$ 120.000 um veículo de sua propriedade a Clara, que se comprometeu a pagar o preço no prazo de seis meses após firmado o contrato. Cinco meses depois de decorrido o referido prazo, Clara procurou Paulo e lhe ofereceu em pagamento um veículo avaliado em R$ 145.000."
+   }
+  ],
+  "statement": "Nessa situação hipotética, Paulo",
+  "options": [
+   "poderá recusar a oferta de Clara, já que a legislação civil em vigor assegura a ele o direito de recusar prestação diversa da que lhe é devida.",
+   "não poderá recusar a oferta de Clara, já que a legislação civil em vigor admite a dação em pagamento como instrumento de quitação de dívida.",
+   "poderá recusar a oferta de Clara, salvo se esta renunciar expressamente o valor excedente à obrigação, caso em que a recusa passa a ser ilegítima.",
+   "poderá recusar a oferta de Clara exclusivamente em decorrência do fato de a proposta ter ocorrido cinco meses após o prazo do vencimento.",
+   "poderá recusar a oferta de Clara porque a obrigação de pagar quantia certa não pode ser adimplida de forma diversa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-92",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Acerca de aspectos relativos aos contratos, julgue os itens a seguir."
+   },
+   {
+    "text": "I Nas relações contratuais, é lícito aos contratantes instituir obrigações a serem cumpridas em favor de terceiros."
+   },
+   {
+    "text": "II É válido o contrato que verse sobre bens que o contratante tem a receber a título de herança de seu pai, ainda que este, ao momento da pactuação, esteja vivo."
+   },
+   {
+    "text": "III O adquirente que tiver ciência de que a coisa adquirida em contrato de compra e venda é litigiosa não poderá demandar o vendedor pela evicção."
+   },
+   {
+    "text": "IV Em caso de vício oculto existente ao tempo da tradição, se a coisa perecer em poder do alienatário, o alienante será responsabilizado pelos danos suportados pelo alienatário, ainda que o perecimento seja decorrente de outra causa que não o referido vício."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e III.",
+   "I e IV.",
+   "II e IV.",
+   "I, II e III.",
+   "II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-93",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à responsabilidade civil e à obrigação de indenizar, julgue os itens a seguir."
+   },
+   {
+    "text": "I O incapaz jamais poderá ser responsabilizado pelos danos causados por ele a terceiros."
+   },
+   {
+    "text": "II O empregador responderá civilmente pelos danos causados pelo seu empregado a terceiros se o ato lesivo for praticado em razão do trabalho para o qual o empregado foi contratado."
+   },
+   {
+    "text": "III A obrigação de reparar os danos materiais causados a terceiros cessa com a morte do autor do dano."
+   },
+   {
+    "text": "IV A responsabilidade civil decorrente de homicídio comporta indenização por danos de ordem material e moral."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e III.",
+   "II e IV.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_001_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-101",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto 2A1-I, a noção de estratégia de ficção é",
+  "options": [
+   "exemplificada mais de uma vez ao longo do texto.",
+   "descrita como uma habilidade determinante para a formação da identidade carioca.",
+   "conceituada de maneira técnica a partir de sua manifestação em uma obra literária.",
+   "apresentada como forma de fuga permanente à realidade.",
+   "listada como um fenômeno irrefreável que se observa em camadas mais pobres da sociedade."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-102",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O trecho “De dentro da máscara, nada ao redor é realidade” (penúltimo período do texto 2A1-I)",
+  "options": [
+   "exprime um juízo de valor sobre a realidade.",
+   "indica uma forma de criar histórias extravagantes.",
+   "reflete um elemento do tema central do texto.",
+   "exemplifica uma tentativa de mudar a realidade.",
+   "expressa uma valorização do excesso de ficção."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-103",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No terceiro parágrafo do texto 2A1-I, o vocábulo “ele” (último período) retoma, por coesão, o termo",
+  "options": [
+   "“Machado” (terceiro período).",
+   "“rapaz” (primeiro período).",
+   "“negro” (primeiro período).",
+   "“bombom” (segundo período).",
+   "“pregão” (segundo período)."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-104",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Julgue os itens a seguir, relativos a aspectos linguísticos do texto 2A1-I."
+   },
+   {
+    "text": "I Seria mantida a correção gramatical do trecho “Não se trata de inventar histórias” (primeiro período do segundo parágrafo) caso ele fosse assim reescrito: Isso não se trata de inventar histórias."
+   },
+   {
+    "text": "II Estaria preservada a correção gramatical do primeiro período do quarto parágrafo caso se substituísse o segmento “com as quais convivia” por que eu convivia."
+   },
+   {
+    "text": "III Sem prejuízo da correção gramatical do primeiro período do último parágrafo, a forma pronominal “se” poderia ser deslocada para a posição proclítica — se negar."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-105",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No penúltimo período do quarto parágrafo do texto 2A1-I, a palavra “tipo” é empregada com o sentido de",
+  "options": [
+   "indivíduo.",
+   "intérprete.",
+   "gênero.",
+   "modelo.",
+   "artesão."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-106",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que a proposta de substituição apresentada para termo presente no texto 2A1-I preserva tanto os sentidos quanto a correção gramatical do texto.",
+  "options": [
+   "“se apropriou” (último período do terceiro parágrafo) por tomou",
+   "“desfilam” (sexto período do último parágrafo) por se exibem",
+   "“gostei” (primeiro período do primeiro parágrafo) por apreciei",
+   "“escolhe” (último período do texto) por se decide",
+   "“resisto” (terceiro período do quarto parágrafo) por me recuso"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-107",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto 2A1-I, a vírgula logo após o vocábulo “funcionava” (primeiro período do quarto parágrafo) é empregada para",
+  "options": [
+   "marcar o deslocamento de uma oração adverbial.",
+   "isolar elementos que exercem a mesma função sintática.",
+   "introduzir uma oração de valor adversativo.",
+   "separar orações aditivas com sujeitos diferentes.",
+   "delimitar uma oração com valor explicativo."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-108",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Nunca gostei do excesso de realidade presente na boca dos arautos que falam sobre o Rio, seja em mesa de bar, entrevista de canal a cabo ou seminário de universitárias charmosas. Na cidade, eu procuro a ficção."
+   },
+   {
+    "text": "Não se trata de inventar histórias, nem de negar-se ao mundo, aos objetos e às relações formativas desta civilização carioca. Trata-se de fruir, de buscar ao longo do dia o direito a esse instante. Ele é possível até mesmo sob o sol a pino, quando você é um camelô e arruma fileiras amarelas e vermelhas de bombons Serenata de Amor sobre a lona de plástico azul na calçada, imitando a vitrine da loja de roupa de grife atrás."
+   },
+   {
+    "text": "Neste momento, você deve negar-se a qualquer entendimento sociológico da vida deste rapaz que produza compaixão, pois logo em seguida ele vai oferecer três bombons por um real com uma voz anasalada, num pregão que lembra o negro que vendia cocada em Dom Casmurro. Ele sabe que a forma de executar o pregão é decisiva para que você compre ou não o bombom. Mesmo sem ter lido Machado, ele já se apropriou das estratégias de ficção."
+   },
+   {
+    "text": "Quando comecei a perceber que essa estratégia do camelô funcionava, decidi treinar estratégias de ficção com as pessoas com as quais convivia. Gosto de ver a reação desse carioca diante de quem faz uso de estratégias ficcionais. Não resisto a uma roda na rua, principalmente as do Largo da Carioca. Paro sempre para ver o tipo que ameaça pular no aro de bicicleta com facas espetadas para a plateia de office-boys e transeuntes diversos. Ele nunca pula, mas seus gestos e o seu tom de voz são decisivos no atraso de documentos de escritórios no centro da cidade."
+   },
+   {
+    "text": "Não é fácil negar-se ao excesso de realidade. É preciso treinamento. Gosto de treinar no carnaval. Gosto de ir a Oswaldo Cruz. Ligo minha câmera e fico sentado no meio-fio esperando a performática saída de quase cem bate-bolas de um pequeno portão de chapa de aço. Eles desfilam cores, bexigadas furiosas no chão e sons incompreensíveis. Melhor mesmo é estar dentro desse grupo, usando uma dessas fantasias e participando dessa saída explosiva. De dentro da máscara, nada ao redor é realidade. Você escolhe como contar."
+   },
+   {
+    "text": "Marcus Vinícius Faustini. Guia afetivo da periferia. Rio de Janeiro: Aeroplano, 2009 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto 2A1-I, pertencem à mesma classe de palavras os vocábulos",
+  "options": [
+   "“grife” (último período do segundo parágrafo) e “compre” (penúltimo período do terceiro parágrafo).",
+   "“presente” (primeiro período do primeiro parágrafo) e “carioca” (primeiro período do segundo parágrafo).",
+   "“anasalada” (primeiro período do terceiro parágrafo) e “cocada” (primeiro período do terceiro parágrafo).",
+   "“plástico” (último período do segundo parágrafo) e “sociológico” (primeiro período do terceiro parágrafo).",
+   "“ameaça” (penúltimo período do quarto parágrafo) e “atraso” (último período do quarto parágrafo)."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-109",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que é apresentada a ideia principal do texto 2A1-II.",
+  "options": [
+   "Os pensamentos se relacionam estruturalmente às sentenças, sendo ambos constituídos de partes menores.",
+   "A possibilidade de segmentar sentenças depende da forma como os pensamentos se combinam entre si.",
+   "A capacidade de compreender sentenças e pensamentos novos é típica dos seres humanos.",
+   "A possibilidade de construir infinitas sentenças decorre da existência de sílabas.",
+   "Os pensamentos são qualitativa e estruturalmente uniformes entre os seres humanos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-110",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No primeiro parágrafo do texto 2A1-II, a expressão “Essa analogia” (último período) refere-se à",
+  "options": [
+   "distinção entre sentença e pensamento.",
+   "atribuição de roupagem, pela linguagem, a pensamentos.",
+   "decomposição da sentença em segmentos.",
+   "aplicação da relação todo-parte a pensamentos.",
+   "apreensão de pensamentos por meio de palavras."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-112",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que é apresentada proposta de reescrita gramaticalmente correta e coerente para o seguinte trecho do primeiro período do último parágrafo do texto 2A1-II: “então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos.”",
+  "options": [
+   "pois podemos compreender como, a partir de poucas partes da sentença, é possível formar uma grande variedade de sentenças, que, por sua vez, correspondem à uma grande variedade de pensamentos.",
+   "podemos outrossim, compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, as quais, por sua vez, correspondem uma grande variedade de pensamentos.",
+   "podemos compreender assim, como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, a que, por sua vez, corresponde a uma grande variedade de pensamentos.",
+   "logo podemos compreender como a partir de poucas partes da sentença, é possível formar uma grande variedade de sentenças, às quais por sua vez corresponde uma grande variedade de pensamentos.",
+   "podemos, pois, compreender como é possível, a partir de poucas partes da sentença, formar uma grande variedade de sentenças, a que, por sua vez, corresponde uma grande variedade de pensamentos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-113",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A correção gramatical e a coerência do texto 2A1-II seriam mantidas caso fosse isolado por vírgulas o trecho",
+  "options": [
+   "“quando aplicamos” (penúltimo período do primeiro parágrafo).",
+   "“ao pensamento” (penúltimo período do primeiro parágrafo).",
+   "“no pensamento” (terceiro período do primeiro parágrafo).",
+   "“como imagem” (terceiro período do primeiro parágrafo).",
+   "“que correspondem” (terceiro período do primeiro parágrafo)."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-114",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a opção em que há correta correspondência entre o termo destacado e seu respectivo valor semântico no texto 2A1-II.",
+  "options": [
+   "“que” (último período do primeiro parágrafo) – consequência",
+   "“como”, em “como compostos de partes simples” ( primeiro período do segundo parágrafo) – causa",
+   "“por” (último período do primeiro parágrafo) – lugar",
+   "“Com” (segundo período do primeiro parágrafo) – companhia",
+   "“ainda” (segundo período do primeiro parágrafo) – tempo"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-115",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "É surpreendente o que a linguagem consegue fazer. Com poucas sílabas, ela consegue expressar um incalculável número de pensamentos, a tal ponto que, até para um pensamento pela primeira vez apreendido por um ser humano, ela encontra uma roupagem por meio da qual um outro ser humano é capaz de apreendê-lo, ainda que esse pensamento lhe seja inteiramente novo. Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença, de modo que a estrutura da sentença sirva como imagem da estrutura do pensamento. É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte. Essa analogia, porém, é tão clara e, de modo geral, tão pertinente que dificilmente nos deixamos perturbar por suas eventuais imperfeições."
+   },
+   {
+    "text": "Se encaramos os pensamentos como compostos de partes simples, e se a estas correspondem, por sua vez, partes simples da sentença, então podemos compreender como é possível formar, a partir de poucas partes da sentença, uma grande variedade de sentenças, às quais, por sua vez, corresponde uma grande variedade de pensamentos. Cabe aqui perguntar como o pensamento se constrói e como suas partes são combinadas de modo que o todo se torne algo mais do que as partes isoladamente."
+   },
+   {
+    "text": "Gottlob Frege. Pensamentos compostos. Uma investigação lógica. Tradução: Paulo Alcoforado.",
+    "kind": "source"
+   },
+   {
+    "text": "In: Educação e Filosofia. v. 14, n. 27/28, p. 243-268, 2000 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No primeiro período do segundo parágrafo do texto 2A1-II, os termos “correspondem” e “corresponde” concordam, respectivamente, com",
+  "options": [
+   "“estas” e “uma grande variedade de sentenças”.",
+   "“partes simples da sentença” e “uma grande variedade de pensamentos”.",
+   "“partes simples da sentença” e “uma grande variedade de sentenças”.",
+   "“os pensamentos” e “uma grande variedade de pensamentos”.",
+   "“estas” e “uma grande variedade de pensamentos”."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-116",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Na teoria clássica da administração, o princípio defendido por Fayol, segundo o qual os funcionários e administradores são alocados nas diversas áreas funcionais da organização, tais como a técnica, a administrativa, a contábil, a financeira e a de segurança, com base na especialização, denomina-se",
+  "options": [
+   "disciplina.",
+   "autoridade e responsabilidade.",
+   "divisão do trabalho.",
+   "unidade de direção.",
+   "unidade de comando."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-117",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta no que se refere às funções administrativas nas organizações.",
+  "options": [
+   "A função controle concentra-se na padronização do desempenho, mediante procedimentos e inspeções, e na proteção dos bens organizacionais.",
+   "No nível operacional, a função direção compreende a gerência e a alocação de recursos com vistas à ação organizacional e liderança.",
+   "O componente pessoas, concernente à função planejamento, diz respeito à designação de cada colaborador para ocupar um cargo ou função, que é parte específica do trabalho geral da organização.",
+   "No nível departamental, a função organização focaliza cada tarefa, atividade ou operação especificamente, mediante a descrição e análise dos cargos.",
+   "O desenho organizacional consiste na definição da estrutura organizacional mais adequada ao ambiente, estratégia, tecnologia, pessoas, atividades e tamanho da organização."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-118",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito ao planejamento estratégico organizacional, julgue os itens seguintes."
+   },
+   {
+    "text": "I Mercados em expansão e novos segmentos no mercado com alta rentabilidade constituem pontos fortes de uma organização que devem ser explorados."
+   },
+   {
+    "text": "II Ausência de fatores de diferenciação e debilitada visibilidade no mercado representam fraquezas de uma organização."
+   },
+   {
+    "text": "III Na matriz GUT, a letra G associa-se ao fator que mede o impacto de um problema ou demanda para os demais processos de negócio da organização."
+   },
+   {
+    "text": "IV O uso da ferramenta 5W2H facilita a implementação de melhorias, independentemente da racionalização dos processos de trabalho."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e II.",
+   "I e IV.",
+   "II e III.",
+   "I, III e IV.",
+   "II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-119",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, em relação aos fatores que estão relacionados ao sucesso na implementação do balanced scorecard nas organizações."
+   },
+   {
+    "text": "I adoção de visão estratégica real"
+   },
+   {
+    "text": "II identificação das metas estratégicas de forma abrangente e precisa"
+   },
+   {
+    "text": "III comunicação eficiente do plano estratégico a todos os colaboradores da organização"
+   },
+   {
+    "text": "IV alocação de recursos adequada e suficiente à execução das metas estratégicas"
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I, II e III estão certos.",
+   "Apenas os itens I, II e IV estão certos.",
+   "Apenas os itens I, III e IV estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-120",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O tipo de departamentalização relacionado à sequência do método produtivo, na qual cada departamento consiste em um centro de produção, e indicado para situações cujo foco é a tecnologia e para quando os atributos da tecnologia utilizada e dos produtos ou serviços produzidos são estáveis e permanentes denomina-se departamentalização por",
+  "options": [
+   "área geográfica.",
+   "projeto.",
+   "processo.",
+   "função.",
+   "clientela."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-121",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 121,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta no que concerne à cultura organizacional, à motivação e liderança, e à comunicação nas organizações.",
+  "options": [
+   "No processo de comunicação, tanto o emissor quanto o receptor veem e escutam com base em suas próprias necessidades, motivações e experiências, ao que se chama de percepção inclusiva.",
+   "Os valores dominantes e as irregularidades nos comportamentos observados são características definidoras da cultura de uma organização.",
+   "Na cultura organizacional, o componente filosofia consiste nas políticas que afirmam as crenças sobre como os colaboradores ou clientes devem ser tratados.",
+   "O enriquecimento de tarefas constitui uma forma de construir motivadores extrínsecos ao próprio trabalho.",
+   "O sistema administrativo do tipo consultivo pende mais para o lado autocrático que para o lado participativo, sendo encontrado em organizações industriais mais avançadas."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-122",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 122,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Os colaboradores buscam um relacionamento humano mais próximo e franco, caracterizado pelo respeito mútuo, pela confiança recíproca e pela amizade autêntica. Nas organizações, o aspecto descrito está associado a",
+  "options": [
+   "oportunidades de crescimento e desenvolvimento.",
+   "reconhecimento e recompensas.",
+   "divertimento, alegria e satisfação.",
+   "liberdade e autonomia.",
+   "camaradagem e coleguismo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-123",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 123,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta a respeito da gestão por competências nas organizações.",
+  "options": [
+   "A introdução da gestão por competências nas organizações tende a dificultar o relacionamento entre gestores e liderados, em face dos constantes feedbacks.",
+   "As pessoas dotadas de competências possuem maior potencial para desempenhar suas tarefas, embora tal condição lese diretamente sua produtividade.",
+   "A gestão por competências aumenta o viés pessoal, visto que prioriza a seleção do candidato cujas competências melhor se adéquam às estratégias organizacionais.",
+   "Uma das dificuldades da implantação da gestão por competências nas organizações é a existência de dissociação entre a gestão de competências e as estratégias organizacionais.",
+   "A gestão por competências estabelece a necessidade de treinamentos e concentra-se no mais adequado para aprimorar as capacidades do colaborador, sendo ineficaz para transformá-las em vantagem competitiva."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-124",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 124,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Considerando as contribuições dos principais teóricos para a gestão da qualidade, julgue os itens seguintes."
+   },
+   {
+    "text": "I Shewhart foi um dos pioneiros na aplicação da estatística ao controle de qualidade, tendo preparado o primeiro rascunho do que viria a ser conhecido como carta de controle."
+   },
+   {
+    "text": "II Deming defendia a constância de propósitos para a melhoria do produto e do serviço, para que a organização se tornasse competitiva, se mantivesse em atividade e gerasse empregos."
+   },
+   {
+    "text": "III Ishikawa contribuiu para o desenvolvimento da visão ampla da qualidade, com ênfase no lado humano, tendo desenvolvido o diagrama de causa e efeito."
+   },
+   {
+    "text": "IV Segundo Juran, há duas dimensões no conceito de qualidade: uma externa, relativa às necessidades dos consumidores, e uma interna, relacionada à correta execução do produto ou serviço."
+   },
+   {
+    "text": "V A proposta de Feigenbaurn é a de que devem existir limites de tolerância, ao invés de valores fixos, para as especificações de projeto."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I, II, III e IV.",
+   "I, II, III e V.",
+   "I, II, IV e V.",
+   "I, III, IV e V.",
+   "II, III, IV e V."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-125",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 125,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção em que é apresentada a denominação da ferramenta que, usada na gestão de qualidade, é caracterizada pela representação de seus resultados em um gráfico de pontos cartesianos que permite verificar se existe relação de causa e efeito entre duas variáveis de natureza quantitativa e possibilita encontrar a intensidade da relação entre as variáveis pesquisadas.",
+  "options": [
+   "folha de verificação",
+   "carta de controle",
+   "diagrama de Pareto",
+   "diagrama de dispersão",
+   "histograma"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-126",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 126,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção correta no que se refere à elaboração, análise e avaliação de projetos nas organizações.",
+  "options": [
+   "Com o desenrolar do projeto, a incerteza a respeito do risco diminui na mesma proporção em que diminui a quantidade dos recursos arriscada.",
+   "A análise do ciclo de vida do projeto é imprópria na determinação do que foi, ou não, realizado pelo projeto.",
+   "A imprecisão relativa aos prazos e custos propendem a aumentar com a conclusão de cada fase.",
+   "Os momentos finais do projeto são favoráveis a novas ideias e criatividade relacionadas aos processos de mudança, inclusive as corretivas.",
+   "A velocidade de desenvolvimento do projeto, na maioria das vezes, segue o padrão denominado lento-rápido-lento."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-127",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 127,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As metodologias ágeis de gestão de projetos caracterizam-se pela",
+  "options": [
+   "construção de projetos em torno de colaboradores motivados, em um ambiente de confiança e com suporte necessário para a execução do trabalho.",
+   "comunicação protocolar na transmissão de informações para e entre a equipe de desenvolvimento do projeto.",
+   "priorização da satisfação do chefe da equipe de projeto mediante a entrega contínua e adiantada do projeto com valor agregado.",
+   "aversão às mudanças nos requisitos, principalmente as solicitadas tardiamente no desenvolvimento do projeto.",
+   "participação diária de colaboradores do negócio organizacional e desenvolvedores, segregados de suas funções, durante todo o projeto."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-128",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 128,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "ano | quantidade de processos não conformes"
+   },
+   {
+    "text": "2015 | 30"
+   },
+   {
+    "text": "2016 | 27"
+   },
+   {
+    "text": "2017 | 35"
+   },
+   {
+    "text": "2018 | 27"
+   },
+   {
+    "text": "2019 | 25"
+   },
+   {
+    "text": "2020 | 28"
+   },
+   {
+    "text": "2021 | 27"
+   },
+   {
+    "text": "2022 | 27"
+   },
+   {
+    "text": "2023 | 29"
+   },
+   {
+    "text": "2024 | 31"
+   }
+  ],
+  "statement": "Com base na tabela precedente, que evidencia a distribuição, por ano, de ocorrências de não conformidades em processos administrativos sancionadores, assinale a opção em que é corretamente apresentada a moda para essa distribuição.",
+  "options": [
+   "27",
+   "28,6",
+   "25",
+   "35",
+   "28"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-129",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 129,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No mapeamento de processos, a ferramenta utilizada na representação do fluxograma das transações integrantes de um processo de prestação de serviço é denominada",
+  "options": [
+   "método CPM.",
+   "blueprinting.",
+   "gráfico de Weibull.",
+   "mapofluxograma.",
+   "diagrama homem-máquina."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-130",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 130,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Uma organização apresentou, no início do ano, um total de ativo no valor de R$ 60.000, um passivo exigível de R$ 45.000 e contabilizou, ao final do ano, um lucro líquido do exercício de R$ 3.000."
+   }
+  ],
+  "statement": "Nessa situação hipotética, a organização obteve, sobre o capital próprio, uma rentabilidade de",
+  "options": [
+   "71,42%.",
+   "70,00%.",
+   "50,00%.",
+   "20,00%.",
+   "6,66%."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-146",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 146,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Durante uma auditoria, verificou-se que, no ano de 2024, as receitas de determinada empresa haviam sido de R$ 350.000, enquanto suas despesas operacionais haviam sido de R$ 200.000. Além disso, foi feita a previsão de que as despesas operacionais da empresa aumentariam para R$ 240.000 no ano de 2025."
+   }
+  ],
+  "statement": "Na situação hipotética precedente, para que a margem de lucro da empresa em 2025 seja mantida igual à de 2024, o valor previsto das receitas para o ano de 2025 deverá ser igual a",
+  "options": [
+   "R$ 560.000.",
+   "R$ 466.666.",
+   "R$ 420.000.",
+   "R$ 390.000.",
+   "R$ 385.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-147",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 147,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Caso se realize um investimento em um fundo que rende 20% de juros a cada dois anos, com capitalização composta, então, ao final do sexto ano, o valor inicialmente investido terá aumentado",
+  "options": [
+   "0,8%.",
+   "6,12%.",
+   "44%.",
+   "60%.",
+   "72,8%."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-148",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 148,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Suponha que uma empresa possua um título a receber no valor de R$ 591.500 com vencimento em quatro anos e que a taxa de desconto seja de 30% ao biênio, com capitalização composta. Nesse caso, o valor presente do referido título é",
+  "options": [
+   "R$ 236.600.",
+   "R$ 289.835.",
+   "R$ 350.000.",
+   "R$ 369.687.",
+   "R$ 455.000."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-149",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 149,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Acerca das diferentes taxas de juros, assinale a opção correta.",
+  "options": [
+   "A taxa de juros efetiva é sempre maior que a taxa de juros real.",
+   "Para um mesmo período, a taxa de juros efetiva sempre será inferior à taxa de juros nominal.",
+   "A taxa de juros real é aquela que considera os efeitos da inflação.",
+   "Quanto maior a frequência de capitalização, menor será a taxa de juros efetiva.",
+   "A taxa de juros real é sempre igual a taxa de juros efetiva."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-150",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 150,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere que Joana venha realizando, todos os anos, sempre no mês de julho, aplicações de R$ 20.000 em um fundo de investimento que paga 10% de juros compostos ao ano. Nesse caso, se Joana verificar seu saldo logo após o quarto depósito, ela encontrará um valor igual a",
+  "options": [
+   "R$ 117.128.",
+   "R$ 92.820.",
+   "R$ 106.480.",
+   "R$ 408.408.",
+   "R$ 88.000."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-151",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 151,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere que um empréstimo de R$ 240.000 tenha sido realizado pelo sistema de amortização constante e deva ser quitado em 12 parcelas mensais. Nessa situação, se a taxa de juros for de 2% ao mês, então o valor dos juros pagos na quarta parcela será igual a",
+  "options": [
+   "R$ 4.000.",
+   "R$ 3.600.",
+   "R$ 400.",
+   "R$ 3.200.",
+   "R$ 4.800."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-152",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 152,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa pretende realizar um investimento de R$ 400.000 que possui uma expectativa de três retornos anuais consecutivos com valor fixo de R$ 170.368."
+   }
+  ],
+  "statement": "Nesse caso, considerando-se que a taxa de desconto é de 10% ao ano, é correto afirmar que o valor presente líquido dessa proposta de investimento é igual a",
+  "options": [
+   "R$ 111.104.",
+   "R$ 66.640.",
+   "R$ 66.048.",
+   "R$ 23.680.",
+   "−R$ 16.000."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-153",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 153,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A taxa interna de retorno (TIR)",
+  "options": [
+   "relaciona-se ao período de retorno do capital investido.",
+   "é a taxa de desconto que iguala a zero o valor presente líquido das entradas e saídas de caixa do investimento.",
+   "é a taxa de desconto que maximiza o valor presente líquido dos fluxos de caixa do investimento.",
+   "reduz o custo do investimento inicial ao menor valor possível.",
+   "é a taxa de desconto que gera o menor prejuízo percentual em relação ao investimento realizado."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-155",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 155,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um auditor fiscal está analisando os valores de notas fiscais emitidas por um grupo de empresas durante determinado período. Ao organizar os valores em ordem crescente e calcular os quartis, ele observa que o primeiro quartil (Q₁) é igual a R$ 1.000 e o terceiro quartil (Q₃) é igual a R$ 9.000."
+   }
+  ],
+  "statement": "Com base nessa situação, é correto afirmar que a diferença entre esses dois valores, Q₃ − Q₁, chamada de amplitude interquartílica, representa uma medida de",
+  "options": [
+   "dispersão.",
+   "curtose.",
+   "posição.",
+   "assimetria (positiva).",
+   "assimetria (negativa)."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-156",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 156,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Y | frequência absoluta"
+   },
+   {
+    "text": "20 | 13"
+   },
+   {
+    "text": "40 | 13"
+   },
+   {
+    "text": "total | 26"
+   }
+  ],
+  "statement": "Considerando que o quadro precedente mostra a distribuição de frequência absoluta de uma variável quantitativa discreta Y, assinale a opção que apresenta corretamente sua variância amostral.",
+  "options": [
+   "10",
+   "20",
+   "104",
+   "400",
+   "676"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-157",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 157,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um auditor verificou que a probabilidade de determinado tipo de documento, quando feito em papel, ser preenchido corretamente é igual a P(C|A) = 0,4. Por outro lado, a probabilidade de esse mesmo documento ser preenchido corretamente por meio de um aplicativo computacional é igual a P(C|B) = 0,7. Cada interessado deve optar por apenas uma das modalidades — papel ou aplicativo —, não sendo possível preencher o documento simultaneamente pelas duas formas."
+   }
+  ],
+  "statement": "Considerando a situação hipotética precedente e sabendo que o preenchimento por aplicativo computacional representa 90% dos casos, assinale a opção em que é apresentada a probabilidade de um processo ser preenchido corretamente, ou seja, P(C).",
+  "options": [
+   "0,28",
+   "0,40",
+   "0,55",
+   "0,67",
+   "0,70"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-158",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 158,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Supondo que as probabilidades de ocorrência de dois eventos independentes sejam P(G) = 0,4 e P(H) = 0,6, e considerando que Gᶜ e Hᶜ denotem, respectivamente, os eventos complementares a G e H, assinale a opção correta.",
+  "options": [
+   "P(G|H) = 0,6",
+   "P(G ∪ H) = 1",
+   "P(G ∩ H) = 0",
+   "P(Gᶜ ∩ Hᶜ) = 0,24",
+   "P(Hᶜ|G) = 0,6"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-159",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 159,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com o objetivo de avaliar o cumprimento das obrigações acessórias relativas à emissão de documentos fiscais eletrônicos, a equipe de auditoria da secretaria da fazenda de certo estado decidiu realizar uma fiscalização em estabelecimentos comerciais de médio porte. Devido ao grande número de empresas distribuídas por todo o território estadual, os auditores decidiram, em um primeiro momento, selecionar aleatoriamente 10 municípios dentre os 92 existentes. Em seguida, todos os estabelecimentos comerciais localizados em cada um dos municípios sorteados foram incluídos na amostra e inspecionados quanto à regularidade do uso do sistema de emissão de notas fiscais."
+   }
+  ],
+  "statement": "Nessa situação hipotética, o tipo de levantamento amostral descrito corresponde à amostragem",
+  "options": [
+   "sistemática.",
+   "aleatória por conglomerados.",
+   "aleatória estratificada com alocação ótima.",
+   "aleatória simples.",
+   "aleatória estratificada com alocação proporcional."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-160",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 160,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "estrato | tamanho populacional | V"
+   },
+   {
+    "text": "I | 1.000 | 25"
+   },
+   {
+    "text": "II | 1.000 | 9"
+   },
+   {
+    "text": "III | 2.000 | 1"
+   }
+  ],
+  "statement": "Considere que o quadro precedente apresente informações populacionais para o planejamento de uma amostragem aleatória estratificada, em que V denota a variância populacional da variável de interesse. Nesse caso, se o tamanho total da amostra for igual a 100, considerando-se a alocação ótima de Neyman, o tamanho da amostra referente ao estrato III será igual a",
+  "options": [
+   "20.",
+   "30.",
+   "40.",
+   "50.",
+   "60."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-161",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 161,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O princípio do direito tributário referente à proibição das isenções heterônomas está diretamente relacionado à",
+  "options": [
+   "isonomia tributária.",
+   "uniformidade geográfica.",
+   "vedação à discriminação baseada em procedência ou destino.",
+   "capacidade contributiva.",
+   "competência tributária."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-162",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 162,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção em que é indicado o tributo que pode ser cobrado pelo novo valor antes de decorridos noventa dias da data em que tenha sido publicada a lei que o majorou.",
+  "options": [
+   "IOF",
+   "IPI",
+   "taxa de coleta de lixo",
+   "contribuição social",
+   "ICMS"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-163",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 163,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Segundo o entendimento majoritário do Supremo Tribunal Federal (STF), o sistema vigente de classificação de tributos quanto à sua espécie segue a teoria",
+  "options": [
+   "dicotômica.",
+   "tricotômica.",
+   "bipartite.",
+   "tripartite.",
+   "pentapartite."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-164",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 164,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Entende-se por capacidade tributária ativa a aptidão para",
+  "options": [
+   "assumir a responsabilidade tributária.",
+   "arrecadar e fiscalizar tributos.",
+   "adquirir e exercer direitos e obrigações na seara tributária.",
+   "realizar o fato gerador de uma obrigação tributária.",
+   "figurar como contribuinte."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-165",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 165,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A imunidade tributária é uma hipótese de",
+  "options": [
+   "garantia infraconstitucional de não incidência tributária.",
+   "exclusão do crédito tributário.",
+   "extinção do crédito tributário.",
+   "norma negativa de competência tributária.",
+   "dispensa do pagamento do tributo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-166",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 166,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com base no que prevê o Código Tributário Nacional, é correto afirmar que os tratados internacionais sobre matéria tributária que tenham sido devidamente internalizados",
+  "options": [
+   "são normas complementares à legislação tributária.",
+   "não são cogentes.",
+   "modificam a legislação tributária interna.",
+   "são válidos se compatíveis com a legislação tributária interna.",
+   "não são oponíveis ao fisco."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-167",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 167,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A legislação tributária inovadora pode ser aplicada a atos pretéritos se",
+  "options": [
+   "for expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados.",
+   "o ato for fraudulento.",
+   "o ato tiver implicado no não pagamento do tributo, de acordo com a norma então vigente.",
+   "defini-los como infração, excluída a aplicação de penalidade à infração dos dispositivos modificados.",
+   "cominar penalidade menos branda."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-169",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 169,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "São modalidades de suspensão do crédito tributário",
+  "options": [
+   "o depósito do seu montante integral, a dação em pagamento em bens imóveis e a moratória.",
+   "a remissão, a dação em pagamento em bens imóveis e o parcelamento.",
+   "o depósito do seu montante integral, a transação e a remissão.",
+   "a moratória, o parcelamento e a dação em pagamento em bens imóveis.",
+   "o depósito do seu montante integral, a moratória e o parcelamento."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-170",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 170,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Pode haver incidência de ICMS",
+  "options": [
+   "na transmissão do domínio do credor para o devedor decorrente da extinção da alienação fiduciária em garantia.",
+   "na transferência de bens móveis salvados de sinistro para companhias seguradoras.",
+   "em operações interestaduais de energia elétrica destinada à comercialização.",
+   "no fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares.",
+   "em operações com ouro como ativo financeiro."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-171",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 171,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com a Resolução CGSN n.º 140/2018, para fins de opção e permanência no regime tributário do simples nacional, são consideradas receitas brutas as que decorram de",
+  "options": [
+   "verbas de patrocínio e venda de bens do ativo imobilizado.",
+   "gorjetas, royalties e verbas de patrocínio.",
+   "royalties, ganhos líquidos auferidos em aplicações de renda variável e gorjetas.",
+   "ganhos líquidos auferidos em aplicações de renda fixa, venda de bens do ativo imobilizado e royalties.",
+   "venda de bens do ativo imobilizado, verbas de patrocínio e ganhos líquidos auferidos em aplicações de renda variável."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-172",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 172,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "Determinada lei estadual que previa isenção de ICMS foi declarada inconstitucional pelo STF, pelo fato de a isenção não ter sido aprovada por convênio entre os estados. Essa declaração de inconstitucionalidade não previu nenhuma modulação dos efeitos no tempo. Posteriormente, a isenção foi devidamente convalidada pelos estados, tendo a nova lei previsto a remissão retroativa dos créditos de ICMS decorrentes da isenção declarada inconstitucional."
+   }
+  ],
+  "statement": "No caso hipotético em apreço, conforme a Lei Complementar n.º 160/2017, as sanções decorrentes do não pagamento do tributo durante o período abrangido pela remissão serão afastadas",
+  "options": [
+   "a partir da data da convalidação da isenção, admitidas apenas a restituição e a compensação de tributo.",
+   "a partir da data da entrada em vigor da nova lei, permitidas a restituição e a compensação e vedada a apropriação de crédito extemporâneo.",
+   "retroativamente à data original de concessão da isenção, permitindo-se a restituição, a compensação de tributo e a apropriação de crédito extemporâneo.",
+   "retroativamente à data original de concessão da isenção, vedadas a restituição, a compensação de tributo e a apropriação de crédito extemporâneo.",
+   "a partir da data da convalidação da isenção, vedadas a restituição, a compensação de tributo e a apropriação de crédito extemporâneo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-173",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 173,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Com o advento da Emenda Constitucional n.º 132/2023, os conflitos entre os entes federativos e o Comitê Gestor do Imposto sobre Bens e Serviços relativos a esse imposto devem ser julgados",
+  "options": [
+   "pela justiça estadual.",
+   "pela justiça federal.",
+   "pelo STF.",
+   "pelo Superior Tribunal de Justiça.",
+   "pelos tribunais de justiça."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ },
+ {
+  "id": "sefazrj-2025-174",
+  "exam": "sefazrj",
+  "year": 2025,
+  "day": 2,
+  "booklet": "Auditor",
+  "number": 174,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Caso os trechos de ida e volta no transporte internacional de passageiros sejam vendidos em conjunto, a base de cálculo da contribuição sobre bens e serviços (CBS) será",
+  "options": [
+   "a metade do valor cobrado.",
+   "o valor de mercado da passagem de volta.",
+   "o valor cobrado.",
+   "o valor de mercado da passagem de ida.",
+   "arbitrado pela administração tributária."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf"
+ }
+]

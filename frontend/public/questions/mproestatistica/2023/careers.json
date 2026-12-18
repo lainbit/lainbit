@@ -1,0 +1,638 @@
+[
+ {
+  "id": "mproestatistica-2023-31",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com relação ao conjunto de dados {9, 5, 1, 2, 8}, o coeficiente de assimetria proporcionado pelo terceiro momento central é igual a",
+  "options": [
+   "−22,25.",
+   "−0,25.",
+   "0.",
+   "+5,6.",
+   "+150."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-32",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando-se uma variável aleatória contínua X cuja função de distribuição de probabilidade acumulada é representada por F(x), na qual x ∈ ℝ, e sabendo que F(x₂) − F(x₁) = x₂ − x₁, com 0 < x₁ < x₂ < 1, conclui-se que a variância de X é igual a",
+  "options": [
+   "1/12.",
+   "1/3.",
+   "1/2.",
+   "1.",
+   "3/2."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-33",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma variável aleatória discreta W assume três valores conforme a distribuição de probabilidade a seguir, na qual a e b são valores tais que 0 < a < b."
+   },
+   {
+    "text": "P(W = 0) = a/b,"
+   },
+   {
+    "text": "P(W = 1) = 2a/b,"
+   },
+   {
+    "text": "P(W = 2) = 3a/b."
+   }
+  ],
+  "statement": "Com base nessas informações, conclui-se que a média de W é igual a",
+  "options": [
+   "1.",
+   "4/3.",
+   "3/2.",
+   "7/4.",
+   "2."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-34",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando-se que X seja uma variável aleatória discreta tal que P(X > x) = 0,8ˣ⁺¹, para x ∈ {0, 1, 2, 3, ...}, conclui-se que P(X = 2) é igual a",
+  "options": [
+   "0,8.",
+   "0,64.",
+   "0,16.",
+   "0,128.",
+   "0,1024."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-35",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Duas variáveis aleatórias X e Y são tais que P(X = x|Y = y) = yˣ(1 − y)¹⁻ˣ, em que x ∈ {0, 1}, com Y seguindo distribuição uniforme contínua no intervalo (0,1). Nesse caso, conclui-se que X segue a distribuição",
+  "options": [
+   "uniforme contínua no intervalo (0,1).",
+   "beta, com parâmetros 0,5 e 0,5.",
+   "binomial, com parâmetros n = 2 e p = 0,25.",
+   "de Poisson, com média igual a 0,5.",
+   "de Bernoulli, com probabilidade de sucesso p = 0,5."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-36",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Se uma amostra aleatória simples de tamanho n = 10 for retirada de uma distribuição exponencial com média igual a 0,5, então a distribuição do valor mínimo dessa amostra terá desvio padrão igual a",
+  "options": [
+   "20.",
+   "5.",
+   "0,2.",
+   "0,1.",
+   "0,05."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-37",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Duas variáveis aleatórias de Bernoulli B₁ e B₂ são tais que E[B₁] = 0,7, E[B₂] = 0,6 e E[B₁B₂] = 0,42."
+   }
+  ],
+  "statement": "Nesse caso, P(B₁ = 1, B₂ = 0) será igual a",
+  "options": [
+   "0,12.",
+   "0,18.",
+   "0,28.",
+   "0,42.",
+   "0,49."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-38",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere uma amostra aleatória simples de tamanho n retirada de uma distribuição com média 1 e variância 5. Se X̄ₙ representa a média amostral dessa amostra de tamanho n, então a variável aleatória √n(1/X̄ₙ − 1), à medida que n aumenta, converge em distribuição para uma distribuição normal com média 0 e variância",
+  "options": [
+   "5.",
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-39",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O valor esperado de uma variável aleatória contínua com função de densidade de probabilidade f(x) = c√(x⁵), na qual x ∈ [0,1] e c é uma constante real positiva, é igual a",
+  "options": [
+   "1/2.",
+   "1/3.",
+   "3/4.",
+   "7/9.",
+   "4/5."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-40",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que X₁, X₂, …, Xₙ sejam variáveis aleatórias independentes e identicamente distribuídas, em que cada Xₖ segue uma distribuição qui-quadrado com 1 grau de liberdade (k ∈ {1,2, …, n}). Acerca da soma Sₙ = X₁ + X₂ + ⋯ + Xₙ, quando n → ∞, há convergência em distribuição para a distribuição normal padrão se Sₙ for padronizada como",
+  "options": [
+   "(Sₙ − n)/√n.",
+   "(Sₙ − n)/(1/√n).",
+   "(Sₙ − n)/√(2n).",
+   "(Sₙ − 1)/(1/√n).",
+   "(Sₙ − n)/2."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-41",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dado que os estimadores são importantes ferramentas estatísticas na realização de testes de hipóteses, é desejável que um estimador",
+  "options": [
+   "seja não viesado e tenha consistência, potência e suficiência.",
+   "seja não viesado e tenha eficiência, potência e suficiência.",
+   "seja não viesado e tenha suficiência, eficiência e consistência.",
+   "seja não viesado e tenha consistência, eficiência e potência.",
+   "tenha suficiência, eficiência, consistência e potência."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-42",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere-se que um levantamento tenha sido feito para verificar se a média da quantidade de processos por mês no ano de 2022 (X) tinha aumentado em relação à média histórica de processos, que é de 20 por mês. Nessa hipótese, sabendo-se que, em 2022, ∑ᵢ₌₁¹² xᵢ = 288, ∑ᵢ₌₁¹² xᵢ² = 7068, então o valor da estatística t é aproximadamente",
+  "options": [
+   "0.",
+   "3,68.",
+   "–3,68.",
+   "0,98.",
+   "–0,98."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-44",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No cálculo do intervalo de confiança para a média populacional, dado um nível de confiança γ de 90%, e considerando-se P(Z > 1,645) = 0,05, P(Z > 2,575) = 0,01, P(Z > 2,32) = 0,02, P(Z > 1,96) = 0,025, P(Z > 1,645) = 0,05, P(Z > 1,28) = 0,10, o quantil da distribuição normal (Zγ/2) a ser utilizado será",
+  "options": [
+   "inferior a 1,0.",
+   "superior a 1,0 e inferior a 1,5.",
+   "superior a 1,5 e inferior a 2,0.",
+   "superior a 2,0 e inferior a 2,5.",
+   "superior a 2,5."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-45",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um teste qui-quadrado de independência entre duas variáveis que apresentam as categorias ALTO, MÉDIO e BAIXO, o número de graus de liberdade será igual a",
+  "options": [
+   "5.",
+   "4.",
+   "3.",
+   "2.",
+   "1."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-46",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para o conjunto {5, 2, 3, 4, 1, 5, 1}, as estimativas da mediana e da média serão, respectivamente, iguais a",
+  "options": [
+   "4 e 4.",
+   "4 e 3.",
+   "3 e 4.",
+   "3 e 3.",
+   "2 e 3."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-47",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assinale a opção em que é apresentado o estimador da variância populacional σ², pelo método de máxima verossimilhança, para uma variável aleatória X ~ N(μ, σ²).",
+  "options": [
+   "σ̂² = ∑ᵢ₌₁ⁿ (xᵢ − x̄)²/(n − 1)",
+   "σ̂² = √(∑ᵢ₌₁ⁿ (xᵢ − x̄)²/(n − 1))",
+   "σ̂² = ∑ᵢ₌₁ⁿ |xᵢ − x̄|/n",
+   "σ̂² = ∑ᵢ₌₁ⁿ (xᵢ − x̄)²/n",
+   "σ̂² = ∑ᵢ₌₁ᴺ (xᵢ − μ)²/N"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-48",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assinale a opção correta, considerando que, em um teste de hipóteses, a decisão de rejeição ou não da hipótese nula (H₀) pode ser tomada com base na relação entre o nível de significância (α) e o p-valor.",
+  "options": [
+   "Se α > p-valor, então H₀ não será rejeitada.",
+   "Se α > p-valor, então H₀ será rejeitada.",
+   "Se α < p-valor, então H₀ não será rejeitada.",
+   "Se α = p-valor, então H₀ será rejeitada.",
+   "Se α ≤ p-valor, então H₀ não será rejeitada."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-50",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quando há dois tipos de testes estatísticos, é possível decidir qual deles utilizar medindo-se a potência dos testes. Se a probabilidade do erro do tipo I for denotada por α e a do tipo II, por β, então o poder do teste será igual a",
+  "options": [
+   "1 − α.",
+   "β.",
+   "1 − β.",
+   "α − β.",
+   "α."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-51",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Uma pesquisa médica investigou a relação entre a idade de um paciente, em anos, e o tempo, em segundos, que ele levava para reagir a certo estímulo. A partir dos dados observados, obteve-se a equação Y = 80,5 + 0,9X, em que X corresponde à idade do paciente e Y corresponde ao tempo de reação do paciente, como modelo de regressão linear simples ajustado. Com base nessa situação hipotética e sabendo que as estimativas dos coeficientes do referido modelo foram obtidas pelo método dos mínimos quadrados ordinários, julgue os itens seguintes."
+   },
+   {
+    "text": "I A correlação linear entre as variáveis X e Y é positiva."
+   },
+   {
+    "text": "II Estima-se que, a cada aumento de 1 ano na idade do paciente, o tempo de reação esperado aumenta em 0,9 segundo."
+   },
+   {
+    "text": "III Caso um paciente de 30 anos de idade apresente tempo de resposta de 100 segundos, o valor absoluto da diferença entre o valor efetivo e o valor previsto é de 7,5 segundos."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-54",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assinale a opção em que é apresentada situação na qual o conjunto de variáveis aleatórias {X₁, X₂, X₃, X₄} denota uma amostra aleatória simples de tamanho 4, com reposição retirada de uma distribuição de Bernoulli.",
+  "options": [
+   "As variáveis aleatórias são independentes, em que cada Xₖ segue distribuição de Bernoulli com probabilidade de sucesso p, para todo k ∈ {1,2,3,4}.",
+   "X₁ segue distribuição de Bernoulli com probabilidade de sucesso π, e X₂, X₃ e X₄ seguem distribuição de Bernoulli com probabilidade de sucesso ρ, com π ≠ ρ.",
+   "X₁ e X₂ seguem distribuição de Bernoulli com probabilidade de sucesso π, e X₃ e X₄ seguem distribuição de Bernoulli com probabilidade de sucesso ρ, com π ≠ ρ.",
+   "As variáveis aleatórias são correlacionadas, e cada Xₖ segue distribuição de Bernoulli com probabilidade de sucesso p, para todo k ∈ {1,2,3,4}.",
+   "X₁ segue distribuição de Bernoulli com probabilidade de sucesso p₁ e X₂ segue de Bernoulli com probabilidade de sucesso p₂ > p₁."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-55",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma seguradora realizará uma pesquisa para estimar o gasto mensal dos proprietários de automóveis com o seguro automotivo. Nessa estimativa, para o nível de 90% de confiança, deseja-se uma margem de erro de R$ 50,00, haja vista que o desvio-padrão populacional dos gastos com seguro é de, aproximadamente, R$ 120,00. Nessa situação hipotética, a quantidade de proprietários que deverão ser selecionados para a pesquisa é igual a",
+  "options": [
+   "13.",
+   "14.",
+   "15.",
+   "16.",
+   "17."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-56",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas das amostras, julgue os itens seguintes."
+   },
+   {
+    "text": "I Na amostragem aleatória simples, cada uma das amostras possíveis possui a mesma chance de ser selecionada."
+   },
+   {
+    "text": "II Uma possível vantagem da amostra aleatória estratificada, em relação à amostra aleatória simples, é a possibilidade da redução do erro padrão da estimativa de um parâmetro populacional."
+   },
+   {
+    "text": "III Na amostragem aleatória simples sem reposição, os elementos da amostra são independentes."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-58",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No ajuste de uma reta de regressão linear simples pelo método dos mínimos quadrados de uma variável Y em uma variável X, o coeficiente de determinação observado foi igual a 0,0625. Nesse caso hipotético, o módulo do coeficiente de correlação amostral entre X e Y é igual a",
+  "options": [
+   "0,24.",
+   "0,25.",
+   "0,26.",
+   "0,27.",
+   "0,28."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-59",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que a intensidade da correlação entre duas variáveis, X e Y, seja dada pelo coeficiente de correlação linear de Pearson, também denominado r de Pearson, julgue os itens a seguir."
+   },
+   {
+    "text": "I Em uma correlação positiva, observa-se uma relação inequívoca de causa e efeito entre as variáveis X e Y."
+   },
+   {
+    "text": "II Se r = 0, então existe uma correlação espúria entre as variáveis X e Y."
+   },
+   {
+    "text": "III Quanto maior for o valor de r, menor será a diferença entre os valores estimados pelo modelo matemático e os valores reais obtidos pelo experimento."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ },
+ {
+  "id": "mproestatistica-2023-60",
+  "exam": "mproestatistica",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Estatística",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma cidade composta por 7.600 eleitores, pretende-se estimar a porcentagem daqueles que avaliam positivamente a gestão do atual prefeito municipal. Nessa situação hipotética, o tamanho da amostra aleatória simples que garanta um erro amostral não superior a 5% será igual a",
+  "options": [
+   "380.",
+   "392.",
+   "410.",
+   "423.",
+   "438."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/GAB_DEFINITIVO_869_MPE_RO_SERVIDOR_006_01.PDF"
+ }
+]
