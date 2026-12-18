@@ -1,0 +1,2427 @@
+[
+ {
+  "id": "tjam-2019-1",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Desde 1996, o criptógrafo Nick Szabo defende a ideia de que sistemas legais, sem alteração de sua essência, podem ser aperfeiçoados com recursos da tecnologia da informação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-2",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os contratos inteligentes diferem dos contratos legais clássicos, entre outras razões, por não utilizarem linguagem imprecisa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-3",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A tecnologia abre possibilidades para que os contratos sejam cumpridos em função da ação rápida de advogados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-4",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As soluções de aperfeiçoamento de contratos legais baseadas em tecnologia da informação tornam mais dispendioso o acompanhamento do cumprimento das cláusulas contratuais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-5",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O texto indica dois desafios para a implantação dos contratos inteligentes: a falta de desenvolvimento de pesquisas na área da economia compartilhada e o ambiente regulatório do setor.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-6",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Infere-se do texto que Nick Szabo somente concretizou sua proposta de contratos inteligentes em 2014.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-7",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Tendo como referência as ideias do texto CB1A1-I, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Conforme o último parágrafo do texto, ainda não há certeza de que carros, casas e outros ativos da economia compartilhada realmente vão interagir com a rede universal de compartilhamento desenvolvida pela Slock.it.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-8",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto CB1A1-I"
+   },
+   {
+    "text": "Em 1996, no artigo Contratos inteligentes, o criptógrafo Nick Szabo predizia que a Internet mudaria para sempre a natureza dos sistemas legais. A justiça do futuro, dizia, estaria baseada em uma tecnologia chamada contratos inteligentes."
+   },
+   {
+    "text": "Os contratos legais com que habitualmente trabalham os advogados estão escritos em linguagem frequentemente ambígua e sujeita a interpretações diversas. Um contrato inteligente é um acordo escrito em código de software, que, como linguagem de programação, é claro e objetivo. O contrato se executa de maneira automática quando se cumprem as condições acordadas. Ambas as partes podem ter certeza quase total de que o acordo se cumprirá tal como foi combinado. E tudo ocorre em uma rede descentralizada de computadores. Não há nada que as partes possam fazer para evitar o cumprimento do contrato."
+   },
+   {
+    "text": "Imaginemos que Alice compre um automóvel com um crédito bancário, mas deixe de pagar suas prestações. Uma manhã, introduz sua chave digital no veículo, e a porta não abre. Foi bloqueada por falta de cumprimento do contrato. Minutos depois, chega o funcionário do banco com outra chave digital. Abre a porta, liga o motor e parte com o veículo. O contrato inteligente bloqueou, de maneira automática, o uso do dispositivo digital por Alice, porque ela não cumpriu o contrato. O banco recupera o veículo, sem perder tempo com advogados."
+   },
+   {
+    "text": "Szabo propôs os contratos inteligentes nos anos 90 do século passado. Mas, durante muito tempo, a proposta ficou só na ideia. Até que, em 2014, um jovem russo-canadense de 19 anos de idade, Vitalik Buterin, lançou a Ethereum, uma legaltech que mantém registro compartilhado com a rede bitcoin, mas tem linguagem de programação mais sofisticada que permite a gravação de contratos inteligentes. Os contratos inteligentes prometem automatizar muitas das ações que historicamente se fizeram por meio de sistemas legais, com redução de seus custos e aumento de sua velocidade e segurança."
+   },
+   {
+    "text": "Ainda que o segmento esteja em fase inicial, aos poucos vão surgindo mais legaltechs para aplicar contratos inteligentes em diferentes setores da economia. Um dos principais desafios está no ambiente regulatório — em particular, no reconhecimento legal desses contratos. “Hoje contamos com projetos de implementação de contratos inteligentes com validade legal, como OpenLaw, da ConsenSys (Estados Unidos da América – EUA), Accord Project (EUA e Reino Unido), Agrello (Estônia) e dezenas de pequenos empreendimentos pelo mundo”, afirma o advogado especializado em novas tecnologias Albi Rodriguez Jaramillo, cofundador da comunidade LegalBlock."
+   },
+   {
+    "text": "Um segundo desafio é desenvolver a infraestrutura necessária para que os contratos inteligentes possam ser executados. Isso inclui a criação de fechaduras inteligentes que respondam às ordens desses contratos. Elas farão a hipotética devedora Alice não conseguir abrir o carro por ter deixado de pagar as prestações. A empresa Slock.it desenvolve uma rede universal de compartilhamento (universal sharing network) na qual, espera-se, vão interagir carros, casas e outros ativos da economia compartilhada. Será uma peça fundamental para o desenvolvimento dos contratos inteligentes na nova economia."
+   },
+   {
+    "text": "Federico Ast. Como faremos justiça? – A chegada dos contratos inteligentes. In: ÉPOCA negócios. 9/12/2018. Internet: <https://epocanegocios.globo.com> (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "A respeito das propriedades linguísticas e dos sentidos do texto CB1A1-I, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Embora o texto seja predominantemente dissertativo, seu terceiro parágrafo é essencialmente narrativo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-35",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a conceitos básicos de informática, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Um certificado digital validado por uma autoridade certificadora permite associar uma mensagem ao seu remetente, garantindo-se, assim, a autenticidade da comunicação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-36",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a conceitos básicos de informática, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "As intranets utilizam tecnologias da Internet para viabilizar a comunicação entre os empregados de uma empresa, permitindo-lhes compartilhar informações e trabalhar de forma colaborativa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAMCB2__PAG_3.PDF"
+ },
+ {
+  "id": "tjam-2019-41",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a atos administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As certidões emitidas pela administração pública possuem fé pública, pois um dos atributos dos atos administrativos é a sua presunção de veracidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-42",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a atos administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em razão do exercício da sua prerrogativa de autotutela, a administração poderá revogar seus atos administrativos válidos, com efeitos ex tunc.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-43",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a atos administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "De acordo com a teoria dos motivos determinantes, a validade de um ato administrativo vincula-se aos motivos indicados como seus fundamentos, de modo que, se inexistentes ou falsos os motivos, o ato torna-se nulo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-44",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a atos administrativos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A homologação é ato administrativo unilateral e vinculado, praticado a posteriori, pelo qual a administração pública reconhece a legalidade de um ato jurídico, tal como ocorre na homologação de procedimento licitatório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-45",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O prefeito de um município, agindo dolosamente, deixou de prestar as contas devidas em relação aos recursos financeiros que havia recebido em virtude de convênio firmado com o governo do estado. A partir dessa situação hipotética, julgue os itens seguintes, considerando o que dispõe a Lei n.º 8.429/1992."
+   }
+  ],
+  "statement": "Quando agiu com dolo ao deixar de prestar as contas, o prefeito praticou ato de improbidade administrativa atentatório aos princípios da administração pública.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-46",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O prefeito de um município, agindo dolosamente, deixou de prestar as contas devidas em relação aos recursos financeiros que havia recebido em virtude de convênio firmado com o governo do estado. A partir dessa situação hipotética, julgue os itens seguintes, considerando o que dispõe a Lei n.º 8.429/1992."
+   }
+  ],
+  "statement": "Em virtude da gravidade de sua conduta, o prefeito está sujeito às sanções de suspensão dos direitos políticos, pelo prazo de oito anos a dez anos, e perda de eventuais valores acrescidos ilicitamente ao seu patrimônio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-47",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O prefeito de um município, agindo dolosamente, deixou de prestar as contas devidas em relação aos recursos financeiros que havia recebido em virtude de convênio firmado com o governo do estado. A partir dessa situação hipotética, julgue os itens seguintes, considerando o que dispõe a Lei n.º 8.429/1992."
+   }
+  ],
+  "statement": "A ação principal de improbidade administrativa pode ser ajuizada pelo Ministério Público, pelo ente federativo prejudicado ou por terceiro interessado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-48",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, tendo como referência as disposições do Estatuto dos Funcionários Públicos Civis do Estado do Amazonas (Lei n.º 1.762/1986)."
+   }
+  ],
+  "statement": "A licença sem remuneração para tratar de assuntos particulares é direito do servidor, mas se limita ao prazo máximo de dois anos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-49",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, tendo como referência as disposições do Estatuto dos Funcionários Públicos Civis do Estado do Amazonas (Lei n.º 1.762/1986)."
+   }
+  ],
+  "statement": "A cassação de aposentadoria é aplicável a inativo que tiver praticado, quando em atividade, falta punível com suspensão ou demissão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-50",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca de licitações e contratos administrativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No âmbito do regime diferenciado de contratações públicas (RDC), o regime de execução indireta de empreitada integral é admitido para obras, ainda que não exista o respectivo projeto executivo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-51",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca de licitações e contratos administrativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A Lei n.º 8.666/1993 autoriza a administração pública a modificar, unilateralmente, contratos administrativos para melhor adequação às finalidades do interesse público, respeitados os direitos do contratado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-52",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A administração pública pretende celebrar parceria, sem repasse de recursos financeiros, com determinada organização da sociedade civil, para a consecução de finalidades de interesse público e recíproco no âmbito da educação pública. Com relação a essa situação hipotética, julgue o próximo item, de acordo com a Lei n.º 13.019/2014."
+   }
+  ],
+  "statement": "O instrumento adequado para a referida parceria é o acordo de cooperação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-53",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca da responsabilidade civil do Estado, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O Estado não é civilmente responsável por danos causados por seus agentes se existente causa excludente de ilicitude penal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-54",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca da responsabilidade civil do Estado, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Em caso de aplicação de lei de efeitos concretos que gere danos ou prejuízos a pessoas determinadas, é possível a responsabilização civil do Estado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-55",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções essenciais à justiça, julgue os próximos itens."
+   }
+  ],
+  "statement": "A legitimação constitucional para o ajuizamento de ação civil pública para proteção do meio ambiente é exclusiva do Ministério Público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-56",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções essenciais à justiça, julgue os próximos itens."
+   }
+  ],
+  "statement": "Compete à Advocacia-Geral da União exercer as atividades de consultoria jurídica e representação judicial dos Poderes Executivo, Legislativo e Judiciário federais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-57",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, relativos ao Poder Judiciário."
+   }
+  ],
+  "statement": "O Estatuto da Magistratura, lei complementar de iniciativa privativa do STF, pode prever a delegação de competência a servidores para a prática de atos de administração e de mero expediente, desde que tais atos não possuam caráter decisório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-58",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, relativos ao Poder Judiciário."
+   }
+  ],
+  "statement": "Um terço das vagas nos tribunais de justiça é reservado a advogados de notório saber jurídico e reputação ilibada com mais de dez anos de efetiva atividade profissional e a membros do Ministério Público com mais de dez anos de carreira.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-59",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, relativos ao Poder Judiciário."
+   }
+  ],
+  "statement": "Órgão fracionário de tribunal de justiça que, por razões de segurança jurídica, deixar de aplicar lei estadual, sem declarar expressamente a sua inconstitucionalidade, terá violado a cláusula de reserva de plenário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-61",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao Poder Legislativo, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No âmbito do controle político repressivo de constitucionalidade, o Congresso Nacional tem competência para sustar decreto do presidente da República que exorbite do poder regulamentar.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-62",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao Poder Legislativo, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Deputados estaduais e vereadores gozam de imunidade material somente no exercício do mandato e na circunscrição do município sede do Poder Legislativo do qual são integrantes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-63",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao Poder Legislativo, julgue os itens seguintes."
+   }
+  ],
+  "statement": "As comissões parlamentares de inquérito criadas no âmbito das câmaras municipais possuem os mesmos poderes de investigação das autoridades judiciais, inclusive para determinar a condução coercitiva de eventuais investigados, para fins de interrogatório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-64",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à competência legislativa dos entes federativos, julgue o item a seguir."
+   }
+  ],
+  "statement": "Os estados possuem competência legislativa suplementar em matéria de licitações e contratos administrativos, sendo de observância obrigatória as normas gerais editadas pela União sobre o tema.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-65",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos direitos e das garantias fundamentais, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O direito à liberdade de imprensa abrange a garantia do sigilo da fonte.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-66",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos direitos e das garantias fundamentais, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "É cabível mandado de segurança para proteger direito líquido e certo contra ilegalidade praticada por diretor de sociedade de economia mista em decisão que homologa o resultado de licitação ou em atos de gestão comercial.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-67",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos direitos e das garantias fundamentais, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Os direitos constitucionais da pessoa presa incluem o direito à identificação dos responsáveis pela prisão, o direito ao silêncio e o direito à assistência da família e de advogado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-68",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne à Lei de Introdução às Normas do Direito Brasileiro, à pessoa natural, aos direitos da personalidade e à desconsideração de pessoa jurídica, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em se tratando de indivíduo de nacionalidade estrangeira domiciliado no Brasil, as regras sobre o começo e o fim da sua personalidade, seu nome, sua capacidade civil e seus direitos de família são aquelas da legislação vigente no seu país de origem.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-69",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne à Lei de Introdução às Normas do Direito Brasileiro, à pessoa natural, aos direitos da personalidade e à desconsideração de pessoa jurídica, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Embora o direito à honra seja personalíssimo, o direito de exigir sua reparação econômica, no caso de dano moral, se transmite aos sucessores do ofendido, caso este tenha falecido.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-70",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne à Lei de Introdução às Normas do Direito Brasileiro, à pessoa natural, aos direitos da personalidade e à desconsideração de pessoa jurídica, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Situação hipotética: Renata, casada com Carlos, ajuizou ação de divórcio litigioso com partilha de bens. Na instrução do processo, ela demonstrou que bens pessoais de seu cônjuge haviam sido indevidamente ocultados no patrimônio de pessoa jurídica da qual Carlos era sócio-administrador. Assertiva: Nesse caso, o ordenamento jurídico brasileiro permite que seja utilizado o instituto da desconsideração inversa da personalidade jurídica para atingir os bens ocultados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-71",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne à Lei de Introdução às Normas do Direito Brasileiro, à pessoa natural, aos direitos da personalidade e à desconsideração de pessoa jurídica, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na hipótese de dois cônjuges, com idades diferentes, terem falecido na mesma ocasião e não ser possível identificar com precisão quem faleceu primeiro, deve-se presumir que a morte do comoriente mais velho precedeu a do mais novo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-72",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Código Civil, julgue os próximos itens, acerca de classes de bens, associações, fundações, prova do fato jurídico e atos jurídicos."
+   }
+  ],
+  "statement": "O espólio e a massa falida são exemplos de bens coletivos classificados como universalidade de fato.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-73",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Código Civil, julgue os próximos itens, acerca de classes de bens, associações, fundações, prova do fato jurídico e atos jurídicos."
+   }
+  ],
+  "statement": "No âmbito de uma associação, os associados submetem-se a direitos e obrigações recíprocos, devendo pautar-se na boa-fé objetiva, sob pena de exclusão da associação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-74",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Código Civil, julgue os próximos itens, acerca de classes de bens, associações, fundações, prova do fato jurídico e atos jurídicos."
+   }
+  ],
+  "statement": "A modificação de regra prevista em estatuto de fundação privada deve ser aprovada pela maioria absoluta das pessoas responsáveis pela gerência da fundação e somente produzirá efeitos após decisão homologatória do Poder Judiciário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-75",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Código Civil, julgue os próximos itens, acerca de classes de bens, associações, fundações, prova do fato jurídico e atos jurídicos."
+   }
+  ],
+  "statement": "Confissão realizada por representante legal ou voluntário será sempre nula, porque, segundo o Código Civil, aquele que não é capaz de dispor do direito não tem legitimidade para realizar confissão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-76",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "De acordo com o Código Civil, julgue os próximos itens, acerca de classes de bens, associações, fundações, prova do fato jurídico e atos jurídicos."
+   }
+  ],
+  "statement": "Situação hipotética: No exercício de determinado direito de natureza civil, um indivíduo agiu de forma abusiva, excedendo os limites impostos pela finalidade econômica e social do referido direito e causando dano a terceiro. Assertiva: Nesse caso, a caracterização da responsabilidade desse indivíduo independe da comprovação de culpa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-77",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Por necessidade de salvar pessoa de sua família de grave dano iminente, Celso assumiu obrigação excessivamente onerosa com determinada sociedade empresária. Posteriormente, ajuizou ação judicial requerendo a anulação do negócio jurídico por vício de consentimento. Considerando essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A anulação do referido negócio jurídico depende da demonstração de que a sociedade empresária tinha conhecimento da situação de grave risco vivenciada pelo familiar de Celso.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-78",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Por necessidade de salvar pessoa de sua família de grave dano iminente, Celso assumiu obrigação excessivamente onerosa com determinada sociedade empresária. Posteriormente, ajuizou ação judicial requerendo a anulação do negócio jurídico por vício de consentimento. Considerando essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Segundo a doutrina civilista, ainda que demonstrados os requisitos necessários para caracterizar o vício de consentimento, será possível que, em vez da anulação do negócio jurídico, seja realizada a sua revisão com o devido reequilíbrio econômico-financeiro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-79",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito da disciplina jurídica dos contratos no direito civil."
+   }
+  ],
+  "statement": "De acordo com o Código Civil, a extinção de um contrato em razão da ocorrência de situação prevista em cláusula resolutiva expressa depende de pronunciamento judicial para que possa produzir seus regulares efeitos jurídicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-80",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito da disciplina jurídica dos contratos no direito civil."
+   }
+  ],
+  "statement": "Haja vista a boa-fé objetiva, o segurado possui o dever de informar a ocorrência de sinistro ao segurador, logo que tomar conhecimento desse fato, e adotar as medidas necessárias para mitigar suas consequências, sob pena de perder o direito a indenização.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-81",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito da disciplina jurídica dos contratos no direito civil."
+   }
+  ],
+  "statement": "No direito civil, há exceções ao princípio da relatividade dos efeitos contratuais, como, por exemplo, nos institutos da estipulação em favor de terceiro e do contrato com pessoa a declarar.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-82",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Acerca do disposto no Código de Processo Civil (CPC) sobre as normas processuais civis, os deveres das partes e dos procuradores, a intervenção de terceiros e a forma dos atos processuais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em observância ao princípio da economia processual, a fundamentação de decisão que não admite recurso pode limitar-se à mera indicação de precedente com força vinculante ou persuasiva reconhecida pelo CPC.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-83",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Acerca do disposto no Código de Processo Civil (CPC) sobre as normas processuais civis, os deveres das partes e dos procuradores, a intervenção de terceiros e a forma dos atos processuais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Caso a fazenda pública não apresente impugnação em cumprimento de sentença que enseje a expedição de precatório, os honorários de sucumbência deverão ser fixados por equidade e de forma módica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-84",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Acerca do disposto no Código de Processo Civil (CPC) sobre as normas processuais civis, os deveres das partes e dos procuradores, a intervenção de terceiros e a forma dos atos processuais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Ao tratar da intervenção de terceiros, o CPC prevê a possibilidade de atuação do amicus curiae em causa relevante que tramite em primeira instância porque essa modalidade de intervenção de terceiros não se restringe a ações, incidentes e recursos existentes nos tribunais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-85",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Acerca do disposto no Código de Processo Civil (CPC) sobre as normas processuais civis, os deveres das partes e dos procuradores, a intervenção de terceiros e a forma dos atos processuais, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Situação hipotética: Ao celebrarem contrato de parceria, duas sociedades empresárias firmaram cláusula de eleição de foro que estabelecia que eventual litígio de natureza patrimonial referente ao contrato deveria ser julgado na comarca de Manaus. Assertiva: Nessa situação hipotética, a referida cláusula possui natureza de negócio processual típico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-86",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às providências preliminares e de saneamento, à reconvenção e a processos de execução, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Caso o saneamento do feito seja realizado em audiência designada para esse fim, as partes terão o prazo de cinco dias úteis para pedir esclarecimentos ou solicitar ajustes quanto ao decidido pelo magistrado sobre a organização do processo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-87",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às providências preliminares e de saneamento, à reconvenção e a processos de execução, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Caso o réu apresente reconvenção no procedimento comum, o autor reconvindo será intimado, na pessoa de seu advogado, para apresentar resposta, não sendo necessário que o patrono da parte autora possua procuração com poderes específicos para esse ato.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-88",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às providências preliminares e de saneamento, à reconvenção e a processos de execução, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "De acordo com o STJ, é vedado ao depositário de bem penhorado recusar encargo que lhe tenha sido atribuído pelo magistrado para guarda e conservação da coisa depositada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-89",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Caio ajuizou ação contra determinada sociedade empresária e apresentou pedido único de repetição de valor decorrente de cobrança indevida, requerendo, ainda, a concessão de tutela de urgência. Após a apresentação de defesa pela ré, o juiz prolatou sentença em que concedeu a tutela provisória e, no mesmo pronunciamento, julgou o pedido procedente de forma definitiva. A sociedade empresária interpôs recurso de apelação requerendo a reforma total da sentença. Considerando essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O juiz está autorizado pelo ordenamento processual a conceder a tutela provisória no momento de prolação de sua sentença.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-90",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Caio ajuizou ação contra determinada sociedade empresária e apresentou pedido único de repetição de valor decorrente de cobrança indevida, requerendo, ainda, a concessão de tutela de urgência. Após a apresentação de defesa pela ré, o juiz prolatou sentença em que concedeu a tutela provisória e, no mesmo pronunciamento, julgou o pedido procedente de forma definitiva. A sociedade empresária interpôs recurso de apelação requerendo a reforma total da sentença. Considerando essa situação hipotética, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Ao analisar a admissibilidade do recurso em primeiro grau, o magistrado, se considerar que estão presentes todos os pressupostos recursais, deverá recebê-lo apenas no efeito devolutivo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-91",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ação de improbidade administrativa, mandado de segurança, ação popular e ação civil pública, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na ação de improbidade administrativa, é possível a formação de litisconsórcio entre agente público e particular que tenha sido beneficiado do ato ímprobo, hipótese em que o mesmo regime prescricional será aplicado para ambos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-92",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ação de improbidade administrativa, mandado de segurança, ação popular e ação civil pública, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Situação hipotética: Determinado servidor público impetrou mandado de segurança alegando possuir direito líquido e certo à implementação em folha de pagamento de determinada vantagem pecuniária. Em sua petição inicial, informou que a prova documental necessária para demonstrar seu direito estava em posse da administração pública, solicitando previamente a exibição do documento. Assertiva: Nessa situação, o juiz deve extinguir o processo sem resolução do mérito, porque o incidente solicitado pelo autor é incompatível com a via mandamental.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-93",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ação de improbidade administrativa, mandado de segurança, ação popular e ação civil pública, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Decisão do magistrado que, em sede de ação popular, deferir liminar determinando a imediata suspensão de ato lesivo ao patrimônio público é recorrível por agravo de instrumento, com a possibilidade de atribuição de efeito suspensivo pelo tribunal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-94",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ação de improbidade administrativa, mandado de segurança, ação popular e ação civil pública, julgue os itens a seguir."
+   }
+  ],
+  "statement": "De acordo com a Lei n.º 7.347/1985 (Lei da Ação Civil Pública), é nulo o inquérito civil que não observe o princípio do contraditório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-95",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue os itens a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados."
+   }
+  ],
+  "statement": "Se comprovada a prática do crime, Pierre responderá por estupro de vulnerável, haja vista a idade da vítima.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-96",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue os itens a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados."
+   }
+  ],
+  "statement": "Caso fique comprovado o consentimento de Júnia para a prática do ato sexual, a conduta de Pierre será considerada atípica.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-97",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue os itens a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados."
+   }
+  ],
+  "statement": "No caso em questão, se comprovada a prática do crime, a ação penal cabível será pública incondicionada, pois não há previsão de ação pública condicionada à representação em crimes contra a dignidade sexual.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-98",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue os itens a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados."
+   }
+  ],
+  "statement": "Se Pierre for condenado por estupro, o regime de cumprimento de pena será integralmente fechado, por se tratar de crime hediondo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-99",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Júnia, de quatorze anos de idade, acusa Pierre, de dezoito anos de idade, de ter praticado crime de natureza sexual consistente em conjunção carnal forçada no dia do último aniversário da jovem. Pierre, contudo, alega que o ato sexual foi consentido. A respeito dessa situação hipotética, julgue os itens a seguir, tendo como referência aspectos legais e jurisprudenciais a ela relacionados."
+   }
+  ],
+  "statement": "Se comprovado que Júnia agiu com má-fé ao dar causa à instauração de processo judicial contra Pierre, ela poderá ser responsabilizada pelo crime de comunicação falsa de crime.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-100",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a pena, sua aplicação e a medidas de segurança."
+   }
+  ],
+  "statement": "Condenado a pena de quatro anos de reclusão que não seja reincidente deverá cumpri-la, desde o início, no regime semiaberto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-101",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a pena, sua aplicação e a medidas de segurança."
+   }
+  ],
+  "statement": "No concurso formal, caso o agente tenha praticado dois crimes mediante uma ação dolosa, devem-se aplicar cumulativamente as penas se os crimes concorrentes resultarem de desígnios autônomos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-102",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a pena, sua aplicação e a medidas de segurança."
+   }
+  ],
+  "statement": "É possível submeter o agente inimputável a tratamento ambulatorial se o ato criminoso por ele praticado for punível com pena de detenção.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-103",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Pedro, com vinte e dois anos de idade, e Paulo, com vinte anos de idade, foram denunciados pela prática de furto contra Ana. A defesa de Pedro alegou inimputabilidade. Paulo confessou o crime, tendo afirmado que escolhera a vítima porque, além de idosa, ela era sua tia. Com relação a essa situação hipotética, julgue os itens subsecutivos, a respeito de imputabilidade penal, crimes contra o patrimônio, punibilidade e causas de extinção e aplicação de pena."
+   }
+  ],
+  "statement": "Pedro será condenado se comprovado que, no momento do furto, por caso fortuito, estava completamente embriagado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-104",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Pedro, com vinte e dois anos de idade, e Paulo, com vinte anos de idade, foram denunciados pela prática de furto contra Ana. A defesa de Pedro alegou inimputabilidade. Paulo confessou o crime, tendo afirmado que escolhera a vítima porque, além de idosa, ela era sua tia. Com relação a essa situação hipotética, julgue os itens subsecutivos, a respeito de imputabilidade penal, crimes contra o patrimônio, punibilidade e causas de extinção e aplicação de pena."
+   }
+  ],
+  "statement": "Se, em virtude de perturbação de saúde mental, Pedro não for inteiramente capaz de entender o caráter ilícito do seu ato ou de determinar-se de acordo com esse entendimento, a pena imposta a ele poderá ser reduzida.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-105",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Pedro, com vinte e dois anos de idade, e Paulo, com vinte anos de idade, foram denunciados pela prática de furto contra Ana. A defesa de Pedro alegou inimputabilidade. Paulo confessou o crime, tendo afirmado que escolhera a vítima porque, além de idosa, ela era sua tia. Com relação a essa situação hipotética, julgue os itens subsecutivos, a respeito de imputabilidade penal, crimes contra o patrimônio, punibilidade e causas de extinção e aplicação de pena."
+   }
+  ],
+  "statement": "Uma vez que a vítima é tia de Paulo, a ação penal será pública condicionada a representação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-106",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Pedro, com vinte e dois anos de idade, e Paulo, com vinte anos de idade, foram denunciados pela prática de furto contra Ana. A defesa de Pedro alegou inimputabilidade. Paulo confessou o crime, tendo afirmado que escolhera a vítima porque, além de idosa, ela era sua tia. Com relação a essa situação hipotética, julgue os itens subsecutivos, a respeito de imputabilidade penal, crimes contra o patrimônio, punibilidade e causas de extinção e aplicação de pena."
+   }
+  ],
+  "statement": "Em relação a Paulo, o prazo prescricional será reduzido à metade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-107",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Pedro, com vinte e dois anos de idade, e Paulo, com vinte anos de idade, foram denunciados pela prática de furto contra Ana. A defesa de Pedro alegou inimputabilidade. Paulo confessou o crime, tendo afirmado que escolhera a vítima porque, além de idosa, ela era sua tia. Com relação a essa situação hipotética, julgue os itens subsecutivos, a respeito de imputabilidade penal, crimes contra o patrimônio, punibilidade e causas de extinção e aplicação de pena."
+   }
+  ],
+  "statement": "Na dosimetria da pena, Pedro e Paulo farão jus a circunstância atenuante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-108",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Lúcio é investigado pela prática de latrocínio. Durante a investigação, apurou-se a participação de Carlos no crime, tendo sido decretada de ofício a sua prisão temporária. A partir dessa situação hipotética e do que dispõe a legislação, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Como Lúcio está solto, o inquérito policial não terá prazo para ser concluído.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-109",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Lúcio é investigado pela prática de latrocínio. Durante a investigação, apurou-se a participação de Carlos no crime, tendo sido decretada de ofício a sua prisão temporária. A partir dessa situação hipotética e do que dispõe a legislação, julgue os itens seguintes."
+   }
+  ],
+  "statement": "É ilegal a prisão temporária de Carlos, porque, apesar de o crime de latrocínio admiti-la, não poderia ter sido decretada de ofício pelo juiz.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-110",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Lúcio é investigado pela prática de latrocínio. Durante a investigação, apurou-se a participação de Carlos no crime, tendo sido decretada de ofício a sua prisão temporária. A partir dessa situação hipotética e do que dispõe a legislação, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Se constatado que a participação de Carlos no crime foi de menor importância, será cabível a proposta de suspensão condicional do processo em favor dele.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-111",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Lúcio é investigado pela prática de latrocínio. Durante a investigação, apurou-se a participação de Carlos no crime, tendo sido decretada de ofício a sua prisão temporária. A partir dessa situação hipotética e do que dispõe a legislação, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Carlos poderá impetrar habeas corpus em seu próprio benefício, ainda que não seja advogado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-112",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Lúcio é investigado pela prática de latrocínio. Durante a investigação, apurou-se a participação de Carlos no crime, tendo sido decretada de ofício a sua prisão temporária. A partir dessa situação hipotética e do que dispõe a legislação, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Recebida a denúncia, não será mais cabível prisão temporária para Lúcio e Carlos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-113",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a citação, intimação, nulidade, interceptação telefônica e prazos processuais."
+   }
+  ],
+  "statement": "Realizada a citação por hora certa, se o réu cientificado não comparecer em juízo, deverão ser suspensos o processo penal e o curso do prazo prescricional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-114",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a citação, intimação, nulidade, interceptação telefônica e prazos processuais."
+   }
+  ],
+  "statement": "A intimação de defensor nomeado por juiz deve ser feita pessoalmente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-115",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a citação, intimação, nulidade, interceptação telefônica e prazos processuais."
+   }
+  ],
+  "statement": "No processo penal, os prazos são contados, em regra, da data da intimação, e não da juntada aos autos do mandado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-116",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a citação, intimação, nulidade, interceptação telefônica e prazos processuais."
+   }
+  ],
+  "statement": "Em observância aos princípios do contraditório e da ampla defesa, a citação nula não se convalida se o réu comparecer espontaneamente em juízo antes de o ato consumar-se.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-117",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a citação, intimação, nulidade, interceptação telefônica e prazos processuais."
+   }
+  ],
+  "statement": "Não havendo autorização do juízo competente, a interceptação de comunicações telefônicas será prova ilícita.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-118",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Hugo é investigado pela prática de lesão corporal seguida de morte contra Márcia, crime esse cometido em Manaus. A autoridade policial realizou interceptação telefônica e tomou conhecimento de que Hugo havia confessado ser o autor do crime ao irmão da vítima, Miguel. Acerca dessa situação hipotética, julgue os itens a seguir, com base no que dispõe a legislação de regência."
+   }
+  ],
+  "statement": "Por se tratar de crime de lesão corporal seguida de morte, não se admite o emprego de interceptação telefônica nas investigações.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-119",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Hugo é investigado pela prática de lesão corporal seguida de morte contra Márcia, crime esse cometido em Manaus. A autoridade policial realizou interceptação telefônica e tomou conhecimento de que Hugo havia confessado ser o autor do crime ao irmão da vítima, Miguel. Acerca dessa situação hipotética, julgue os itens a seguir, com base no que dispõe a legislação de regência."
+   }
+  ],
+  "statement": "Miguel poderá habilitar-se como assistente de acusação enquanto não transitar em julgado a sentença penal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ },
+ {
+  "id": "tjam-2019-120",
+  "exam": "tjam",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "support": [
+   {
+    "text": "Hugo é investigado pela prática de lesão corporal seguida de morte contra Márcia, crime esse cometido em Manaus. A autoridade policial realizou interceptação telefônica e tomou conhecimento de que Hugo havia confessado ser o autor do crime ao irmão da vítima, Miguel. Acerca dessa situação hipotética, julgue os itens a seguir, com base no que dispõe a legislação de regência."
+   }
+  ],
+  "statement": "A competência para processar e julgar Hugo, se este figurar como réu, será do tribunal do júri da comarca de Manaus.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM005__MATRIZ.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/GAB_DEFINITIVO_MATRIZ_481_TJAM005__PAG_4.PDF"
+ }
+]

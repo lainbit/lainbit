@@ -1,0 +1,1841 @@
+[
+ {
+  "id": "bnb-2018-1",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-I"
+   },
+   {
+    "text": "O carrinho de compras do sítio eletrônico está lotado, e o preço total agrada. Animado, você digita todas as informações referentes ao cartão de crédito e, sem entender, observa a transação ser negada. Mais tarde, descobre que o banco tinha considerado suspeito aquele seu procedimento virtual, uma vez que tinha características semelhantes às de uma fraude. Decepcionante, não? E muito comum."
+   },
+   {
+    "text": "A fim de melhorar a experiência dos consumidores em compras pela Internet, cientistas do Instituto de Tecnologia de Massachusetts, nos Estados Unidos da América, desenvolveram um sistema baseado em princípios de aprendizagem de máquina."
+   },
+   {
+    "text": "A aprendizagem de máquina para a detecção de fraude é baseada em equações matemáticas e algoritmos e funciona em duas etapas. Na primeira, o sistema recebe exemplificações de compras legítimas e ilegítimas. Em seguida, a máquina avalia compras reais, levando em consideração os padrões observados. O sistema funciona mais ou menos como nossos neurônios. A partir de números e fórmulas, une ponto a ponto informações sobre características de transações já feitas pelo usuário — como valores médios gastos, horários de compra, uso de celular, pontos usados, principais estabelecimentos —, até chegar a uma probabilidade de fraude final. Com cada constatação, o programa consegue melhorar os padrões aprendidos."
+   },
+   {
+    "text": "Segundo um arquiteto de software de uma empresa não participante do estudo, o modo como a máquina aprende os padrões antes de começar a analisar compras interfere diretamente no registro de falsos positivos e fraudes reais. “Se a prepararmos apenas para detectar casos de não fraude, podemos aumentar os riscos de fraudes que passam. Sendo assim, precisamos aumentar ao máximo o balanço de situações apresentadas à máquina para não pesar um lado mais do que o outro”, detalha."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca das ideias e de aspectos linguísticos do texto 2A1-I, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Infere-se do texto que a técnica de ensinar máquinas permite um planejamento simples e eficaz para detectar fraudes bancárias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-2",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-I"
+   },
+   {
+    "text": "O carrinho de compras do sítio eletrônico está lotado, e o preço total agrada. Animado, você digita todas as informações referentes ao cartão de crédito e, sem entender, observa a transação ser negada. Mais tarde, descobre que o banco tinha considerado suspeito aquele seu procedimento virtual, uma vez que tinha características semelhantes às de uma fraude. Decepcionante, não? E muito comum."
+   },
+   {
+    "text": "A fim de melhorar a experiência dos consumidores em compras pela Internet, cientistas do Instituto de Tecnologia de Massachusetts, nos Estados Unidos da América, desenvolveram um sistema baseado em princípios de aprendizagem de máquina."
+   },
+   {
+    "text": "A aprendizagem de máquina para a detecção de fraude é baseada em equações matemáticas e algoritmos e funciona em duas etapas. Na primeira, o sistema recebe exemplificações de compras legítimas e ilegítimas. Em seguida, a máquina avalia compras reais, levando em consideração os padrões observados. O sistema funciona mais ou menos como nossos neurônios. A partir de números e fórmulas, une ponto a ponto informações sobre características de transações já feitas pelo usuário — como valores médios gastos, horários de compra, uso de celular, pontos usados, principais estabelecimentos —, até chegar a uma probabilidade de fraude final. Com cada constatação, o programa consegue melhorar os padrões aprendidos."
+   },
+   {
+    "text": "Segundo um arquiteto de software de uma empresa não participante do estudo, o modo como a máquina aprende os padrões antes de começar a analisar compras interfere diretamente no registro de falsos positivos e fraudes reais. “Se a prepararmos apenas para detectar casos de não fraude, podemos aumentar os riscos de fraudes que passam. Sendo assim, precisamos aumentar ao máximo o balanço de situações apresentadas à máquina para não pesar um lado mais do que o outro”, detalha."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca das ideias e de aspectos linguísticos do texto 2A1-I, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Para aprender, primeiramente, as máquinas recebem dados de compras — tanto as efetivamente realizadas pelo usuário/dono do cartão quanto outras consideradas ilegítimas —; depois, elas avaliam compras reais, levando em conta padrões detectados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-3",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-I"
+   },
+   {
+    "text": "O carrinho de compras do sítio eletrônico está lotado, e o preço total agrada. Animado, você digita todas as informações referentes ao cartão de crédito e, sem entender, observa a transação ser negada. Mais tarde, descobre que o banco tinha considerado suspeito aquele seu procedimento virtual, uma vez que tinha características semelhantes às de uma fraude. Decepcionante, não? E muito comum."
+   },
+   {
+    "text": "A fim de melhorar a experiência dos consumidores em compras pela Internet, cientistas do Instituto de Tecnologia de Massachusetts, nos Estados Unidos da América, desenvolveram um sistema baseado em princípios de aprendizagem de máquina."
+   },
+   {
+    "text": "A aprendizagem de máquina para a detecção de fraude é baseada em equações matemáticas e algoritmos e funciona em duas etapas. Na primeira, o sistema recebe exemplificações de compras legítimas e ilegítimas. Em seguida, a máquina avalia compras reais, levando em consideração os padrões observados. O sistema funciona mais ou menos como nossos neurônios. A partir de números e fórmulas, une ponto a ponto informações sobre características de transações já feitas pelo usuário — como valores médios gastos, horários de compra, uso de celular, pontos usados, principais estabelecimentos —, até chegar a uma probabilidade de fraude final. Com cada constatação, o programa consegue melhorar os padrões aprendidos."
+   },
+   {
+    "text": "Segundo um arquiteto de software de uma empresa não participante do estudo, o modo como a máquina aprende os padrões antes de começar a analisar compras interfere diretamente no registro de falsos positivos e fraudes reais. “Se a prepararmos apenas para detectar casos de não fraude, podemos aumentar os riscos de fraudes que passam. Sendo assim, precisamos aumentar ao máximo o balanço de situações apresentadas à máquina para não pesar um lado mais do que o outro”, detalha."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Acerca das ideias e de aspectos linguísticos do texto 2A1-I, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No primeiro parágrafo do texto, predomina o tipo textual narrativo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-7",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-I"
+   },
+   {
+    "text": "O carrinho de compras do sítio eletrônico está lotado, e o preço total agrada. Animado, você digita todas as informações referentes ao cartão de crédito e, sem entender, observa a transação ser negada. Mais tarde, descobre que o banco tinha considerado suspeito aquele seu procedimento virtual, uma vez que tinha características semelhantes às de uma fraude. Decepcionante, não? E muito comum."
+   },
+   {
+    "text": "A fim de melhorar a experiência dos consumidores em compras pela Internet, cientistas do Instituto de Tecnologia de Massachusetts, nos Estados Unidos da América, desenvolveram um sistema baseado em princípios de aprendizagem de máquina."
+   },
+   {
+    "text": "A aprendizagem de máquina para a detecção de fraude é baseada em equações matemáticas e algoritmos e funciona em duas etapas. Na primeira, o sistema recebe exemplificações de compras legítimas e ilegítimas. Em seguida, a máquina avalia compras reais, levando em consideração os padrões observados. O sistema funciona mais ou menos como nossos neurônios. A partir de números e fórmulas, une ponto a ponto informações sobre características de transações já feitas pelo usuário — como valores médios gastos, horários de compra, uso de celular, pontos usados, principais estabelecimentos —, até chegar a uma probabilidade de fraude final. Com cada constatação, o programa consegue melhorar os padrões aprendidos."
+   },
+   {
+    "text": "Segundo um arquiteto de software de uma empresa não participante do estudo, o modo como a máquina aprende os padrões antes de começar a analisar compras interfere diretamente no registro de falsos positivos e fraudes reais. “Se a prepararmos apenas para detectar casos de não fraude, podemos aumentar os riscos de fraudes que passam. Sendo assim, precisamos aumentar ao máximo o balanço de situações apresentadas à máquina para não pesar um lado mais do que o outro”, detalha."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Julgue os próximos itens, relativos aos sentidos e a aspectos linguísticos do texto 2A1-I."
+   }
+  ],
+  "statement": "No terceiro parágrafo, os travessões isolam trecho que exemplifica “características de transações já feitas pelo usuário”.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-16",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-II"
+   },
+   {
+    "text": "Não podemos descartar a operação humana por trás dos sistemas, muito menos a presença de analistas reais. Vamos supor que um sistema de aprendizagem de máquina perceba que todas as pessoas com índice de massa corporal regular tomam café com açúcar, enquanto todas as pessoas com índice elevado tomam a bebida com adoçante. A inteligência artificial poderá inferir, assim, que o adoçante é o responsável pela obesidade dos usuários, o que nós sabemos, pela nossa inteligência humana, que não é bem assim."
+   },
+   {
+    "text": "O sistema de aprendizagem de máquina diminui a ocorrência de falsos positivos e deve contribuir para cortes de gastos. Contudo, não podemos deixar de considerar uma pessoa que esteja por trás do sistema, pronta para lidar com casos realmente duvidosos, que mereçam ser mais bem avaliados."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "Com relação às ideias do texto 2A1-II, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "De acordo com o texto, a inteligência artificial cometeria um equívoco se associasse o adoçante à causa da obesidade das pessoas com índice de massa corporal elevado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-18",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Texto 2A1-II"
+   },
+   {
+    "text": "Não podemos descartar a operação humana por trás dos sistemas, muito menos a presença de analistas reais. Vamos supor que um sistema de aprendizagem de máquina perceba que todas as pessoas com índice de massa corporal regular tomam café com açúcar, enquanto todas as pessoas com índice elevado tomam a bebida com adoçante. A inteligência artificial poderá inferir, assim, que o adoçante é o responsável pela obesidade dos usuários, o que nós sabemos, pela nossa inteligência humana, que não é bem assim."
+   },
+   {
+    "text": "O sistema de aprendizagem de máquina diminui a ocorrência de falsos positivos e deve contribuir para cortes de gastos. Contudo, não podemos deixar de considerar uma pessoa que esteja por trás do sistema, pronta para lidar com casos realmente duvidosos, que mereçam ser mais bem avaliados."
+   },
+   {
+    "text": "Correio Braziliense, 1.º/10/2018, p. 14 (com adaptações).",
+    "kind": "source"
+   },
+   {
+    "text": "A respeito de aspectos linguísticos e dos sentidos do texto 2A1-II, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Os vocábulos “trás”, “é” e “nós” recebem acento gráfico em obediência à mesma regra de acentuação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-48",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito do sistema operacional Linux e do editor de texto Word 2013."
+   }
+  ],
+  "statement": "No sistema operacional Linux, é possível utilizar duas extensões para nomear os arquivos. Assim, nesse sistema, um arquivo poderia ser nomeado, por exemplo, como contrato_BNB.tar.gz.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-49",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito do sistema operacional Linux e do editor de texto Word 2013."
+   }
+  ],
+  "statement": "Quando se cria um diretório no ambiente Linux, são criados outros dois diretórios: o “.”, que faz referência ao diretório anterior, dentro da árvore de diretórios; e o “..”, que faz referência ao diretório atual.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-50",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito do sistema operacional Linux e do editor de texto Word 2013."
+   }
+  ],
+  "statement": "Na utilização do terminal de qualquer sistema operacional Linux, como o Ubuntu, o aparecimento do caractere $ no prompt de comando significa que o usuário que esteja conectado é o superusuário root.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-51",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito do sistema operacional Linux e do editor de texto Word 2013."
+   }
+  ],
+  "statement": "O Word 2013 permite fazer referência cruzada de itens localizados em um mesmo documento e também de itens localizados em documentos separados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-52",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito do sistema operacional Linux e do editor de texto Word 2013."
+   }
+  ],
+  "statement": "O Word 2013, por padrão, cria quebras de texto automaticamente nas células das tabelas, mas é possível alterar essa configuração.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-53",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos protocolos web e ao navegador Mozilla Firefox em sua versão mais atual, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Instruções típicas como USER e PASS são permitidas pelo protocolo POP.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-54",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos protocolos web e ao navegador Mozilla Firefox em sua versão mais atual, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Diferentemente do SMTP, o protocolo IMAP permite que sejam utilizadas aplicações de acesso a terminal, como o Telnet.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-55",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos protocolos web e ao navegador Mozilla Firefox em sua versão mais atual, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Uma das ferramentas mais completas do Mozilla Firefox é o corretor ortográfico, que é instalado no navegador e contém todos os idiomas em um único dicionário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-57",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de pesquisas na Web e de vírus e ataques a computadores, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Situação hipotética: Foram realizadas duas pesquisas na Web por meio do Google. Na primeira, inseriu-se na caixa de pesquisa a expressão site:bnb.com.br. Na segunda, inseriu-se na caixa de pesquisa a expressão site: bnb.com.br. Assertiva: Em ambos os casos, os resultados obtidos serão exatamente os mesmos, pois o Google não distingue o uso de espaço entre o termo de pesquisa e o símbolo ou a palavra.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-58",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de pesquisas na Web e de vírus e ataques a computadores, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O Google permite que seja realizada uma combinação de pesquisas por meio do operador OR. Dessa forma, é possível, por exemplo, encontrar resultados que contenham as palavras crédito ou investimento em uma única pesquisa, por meio da inserção de crédito OR investimento na caixa de pesquisa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-59",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de pesquisas na Web e de vírus e ataques a computadores, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Entre as categorias de antivírus disponíveis gratuitamente, a mais confiável e eficiente é o scareware, pois os antivírus dessa categoria fazem uma varredura nos arquivos e são capazes de remover 99% dos vírus existentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-60",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de pesquisas na Web e de vírus e ataques a computadores, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se um rootkit for removido de um sistema operacional, esse sistema não voltará à sua condição original, pois as mudanças nele implementadas pelo rootkit permanecerão ativas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-61",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a riscos decorrentes do processo de concessão de crédito, com base na regulamentação em vigor."
+   }
+  ],
+  "statement": "A possibilidade de perda associada ao decréscimo dos ganhos esperados provocado pela deterioração da qualidade creditícia do tomador do crédito é uma situação contemplada no conceito de risco de mercado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-62",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a riscos decorrentes do processo de concessão de crédito, com base na regulamentação em vigor."
+   }
+  ],
+  "statement": "O risco legal associado à inadequação ou à deficiência em contratos firmados com clientes beneficiários de recursos faz parte do risco operacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-65",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação às operações de crédito realizadas pelas instituições financeiras, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O crédito direto ao consumidor (CDC) é uma modalidade de financiamento destinada à aquisição de bens e serviços cujo beneficiário é o consumidor ou usuário final.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-66",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação às operações de crédito realizadas pelas instituições financeiras, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Nas operações de desconto de duplicatas, o desconto comercial simples, também conhecido como desconto por fora, ocorre quando os juros são calculados sobre o valor nominal, ou futuro, da duplicata descontada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-67",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação às operações de crédito realizadas pelas instituições financeiras, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A operação de crédito rural destinada à aquisição de bens ou serviços que serão usufruídos em vários períodos de produção é classificada como uma operação de custeio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-68",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de elementos e de requisitos relativos aos Cs de crédito (caráter, capacidade, capital, colateral e condições), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O C de colateral diz respeito à capacidade de o cliente oferecer ativos que garantam à instituição financeira que lhe tenha concedido o crédito uma segurança adicional quanto ao retorno dos recursos emprestados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-69",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de elementos e de requisitos relativos aos Cs de crédito (caráter, capacidade, capital, colateral e condições), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O C de capital representa exclusivamente o volume de recursos que o tomador do crédito mantém disponível em caixa com o objetivo de honrar obrigação resultante de crédito que lhe tenha sido concedido por instituição financeira.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-70",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito do Banco Central do Brasil e das instituições públicas federais, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "É competência privativa do Banco Central do Brasil autorizar as instituições financeiras a alienar ou, de alguma outra forma, transferir o seu controle acionário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-72",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a instituições do Sistema Financeiro Nacional, julgue o próximo item."
+   }
+  ],
+  "statement": "A sociedade de crédito ao microempreendedor e à empresa de pequeno porte está autorizada a captar recursos do público e a emitir títulos e valores mobiliários destinados a oferta pública.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-73",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação a microcrédito e a operações de microcrédito, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O microcrédito é um tipo de crédito especializado que não se destina ao financiamento do consumo, mas que, de forma assistida, apoia negócios de pequeno porte conduzidos por pessoas de baixa renda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-75",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a procedimentos para abertura, movimentação e encerramento de conta-corrente, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para a abertura de conta-corrente, é obrigatória a completa identificação do depositante, mediante o preenchimento de ficha-proposta, cujas informações deverão ser verificadas pela instituição financeira a partir dos documentos originais apresentados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-76",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a procedimentos para abertura, movimentação e encerramento de conta-corrente, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para o cancelamento de autorização de débito automático em conta-corrente, é obrigatório, em quaisquer circunstâncias, que o cliente comprove a liquidação da fatura programada para pagamento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-77",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a procedimentos para abertura, movimentação e encerramento de conta-corrente, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O fato de o cliente manter em determinada instituição financeira compromissos decorrentes de outras obrigações contratuais caracteriza impedimento para o encerramento, a seu pedido, de sua conta-corrente nessa instituição.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-78",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Determinado banco comercial incluiu o nome de um cliente no cadastro de emitentes de cheques sem fundos (CCF), visto que, na segunda apresentação do cheque por seu credor, o cliente não possuía recursos suficientes em conta para a liquidação da obrigação. Posteriormente, o cliente pagou a obrigação ao credor e ficou de posse do cheque emitido."
+   },
+   {
+    "text": "Considerando essa situação hipotética, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A exclusão do nome do cliente do CCF ocorrerá mediante sua solicitação ao administrador do cadastro, a quem, para comprovar o cumprimento da obrigação, apresentará o cheque que tenha motivado a inclusão do seu nome naquele cadastro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-79",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Determinado banco comercial incluiu o nome de um cliente no cadastro de emitentes de cheques sem fundos (CCF), visto que, na segunda apresentação do cheque por seu credor, o cliente não possuía recursos suficientes em conta para a liquidação da obrigação. Posteriormente, o cliente pagou a obrigação ao credor e ficou de posse do cheque emitido."
+   },
+   {
+    "text": "Considerando essa situação hipotética, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Comprovado o cumprimento da obrigação ao credor, o banco em questão deverá comandar a exclusão do nome do cliente do CCF dentro do prazo de cinco dias úteis, contados da data da entrega do pedido do cliente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-80",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de depósitos bancários, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Na captação de recursos por meio de depósitos à vista, as instituições financeiras podem oferecer a seus clientes bonificações, prêmios e outras vantagens, como o pagamento de juros pelos recursos depositados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-81",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de depósitos bancários, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "As diferenças entre recibo de depósito bancário e certificado de depósito bancário incluem o fato de o certificado poder ser transferido por meio de endosso, sendo, portanto, negociável em mercado secundário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-82",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação a fundos de investimentos, depósitos de poupança e títulos de capitalização, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Um valor que for depositado em conta de poupança no dia 10 de outubro e sacado no dia 9 de novembro do mesmo ano será remunerado à taxa de juros de 0,5% ao mês mais a taxa referencial, caso a meta da taxa SELIC seja superior a 8,5% ao ano.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-83",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação a fundos de investimentos, depósitos de poupança e títulos de capitalização, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Um capital aplicado em título de capitalização produzirá montante inferior ao gerado pela aplicação do mesmo capital, pelo mesmo período, em caderneta de poupança, visto que, nos títulos de capitalização, os custos relativos a premiações, no caso de haver sorteios, e as despesas administrativas do emissor são descontados dos pagamentos efetuados no título.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-84",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Com relação a fundos de investimentos, depósitos de poupança e títulos de capitalização, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Os fundos de investimento que se destinam a clientes com perfil mais conservador e que invistam em ativos cuja rentabilidade acompanhe, direta ou indiretamente, indicador de desempenho predefinido qualificam-se como fundos referenciados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-85",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Carlos pretende adquirir um plano de previdência privada para complementar os benefícios que obtiver no regime geral de previdência social. Seu projeto é investir por mais de dez anos e deseja que os recursos investidos no plano de previdência privada sejam deduzidos do imposto de renda."
+   },
+   {
+    "text": "Com referência a essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "O plano mais indicado para Carlos é um vida gerador de benefícios livres (VGBL) com tributação progressiva.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-86",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Carlos pretende adquirir um plano de previdência privada para complementar os benefícios que obtiver no regime geral de previdência social. Seu projeto é investir por mais de dez anos e deseja que os recursos investidos no plano de previdência privada sejam deduzidos do imposto de renda."
+   },
+   {
+    "text": "Com referência a essa situação hipotética, julgue os próximos itens."
+   }
+  ],
+  "statement": "Caso Carlos deseje adquirir um seguro de vida associado ao plano de previdência, o produto mais adequado é um plano gerador de benefícios livres (PGBL), que permite deduzir o prêmio do seguro do imposto de renda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-87",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, acerca dos serviços de compensação de cheques e outros títulos."
+   }
+  ],
+  "statement": "A Centralizadora da Compensação de Cheques (COMPE), sistema operado pelo Banco do Brasil S.A., é responsável pela compensação interbancária de cheques.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-88",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens seguintes, acerca dos serviços de compensação de cheques e outros títulos."
+   }
+  ],
+  "statement": "O saldo depositado em conta-corrente por meio de cheque pode ficar bloqueado para saque do titular da conta por até cinco dias úteis.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-89",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito do Sistema de Pagamentos Brasileiro (SPB)."
+   }
+  ],
+  "statement": "As operações com títulos públicos federais são liquidadas financeiramente no Sistema Especial de Liquidação e de Custódia (SELIC), que integra o SPB como uma infraestrutura do mercado financeiro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-90",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito do Sistema de Pagamentos Brasileiro (SPB)."
+   }
+  ],
+  "statement": "O Banco Central do Brasil atua como provedor de serviços de liquidação, operando o Sistema de Transferência de Reservas, no qual ocorre a liquidação final de todas as obrigações financeiras do Sistema Financeiro Nacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-91",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, a respeito de garantias fidejussórias, considerando a instrumentalidade na formalização dessas garantias e a responsabilidade atribuída ao avalista e(ou) ao fiador."
+   }
+  ],
+  "statement": "No caso do aval, a responsabilidade pelo pagamento da dívida é solidária, ou seja, tanto o devedor quanto o avalista são responsáveis pelo montante integral da dívida; no caso da fiança, a responsabilidade é subsidiária, e existe o benefício de ordem, isto é, o fiador somente será acionado se o devedor principal não cumprir a obrigação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-92",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, a respeito de garantias fidejussórias, considerando a instrumentalidade na formalização dessas garantias e a responsabilidade atribuída ao avalista e(ou) ao fiador."
+   }
+  ],
+  "statement": "Para que um dos cônjuges possa prestar fiança ou aval, é necessário, exceto no caso de casamento em regime de separação absoluta de bens, que haja o consentimento expresso do outro cônjuge, situação denominada outorga uxória ou marital.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-93",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de títulos de crédito, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Caso um cheque seja apresentado para pagamento em data anterior à que nele esteja estipulada, ele deverá ser devolvido pela instituição financeira, mesmo que a conta sacada disponha de saldo suficiente para honrá-lo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-94",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de títulos de crédito, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O prazo de apresentação de um cheque para pagamento é de seis meses, a contar da data de sua emissão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-95",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de títulos de crédito, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na nota promissória, é requisito essencial o nome do credor no título, não se admitindo nota promissória ao portador.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-96",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Acerca de títulos de crédito, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A triplicata é extraída em caso de haver extravio ou perda da duplicata.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-97",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Um contrato pode ser definido, de modo geral, como um acordo de vontade entre partes. Acerca de contratos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O Código Civil brasileiro nomina diversos tipos de contratos, sendo ilícito às partes estipular contratos inominados ou atípicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-98",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Um contrato pode ser definido, de modo geral, como um acordo de vontade entre partes. Acerca de contratos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Os requisitos de validade dos contratos, como de qualquer negócio jurídico, incluem agente capaz, objeto lícito, possível, determinado ou determinável, e forma prescrita ou não defesa em lei.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-99",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Um contrato pode ser definido, de modo geral, como um acordo de vontade entre partes. Acerca de contratos, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em um contrato de compra e venda, um dos contratantes se obriga a transferir o domínio de certa coisa, enquanto o outro se obriga a pagar-lhe certo preço em dinheiro, sendo nulo o contrato que deixa ao arbítrio exclusivo de uma das partes a fixação do preço.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-100",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito de cédulas e notas de créditos, que são instrumentos facilitadores das operações bancárias."
+   }
+  ],
+  "statement": "A cédula de crédito industrial é uma promessa de pagamento em dinheiro sem garantia real, ao passo que a nota de crédito industrial é uma promessa de pagamento em dinheiro com garantia real.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-101",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, a respeito de cédulas e notas de créditos, que são instrumentos facilitadores das operações bancárias."
+   }
+  ],
+  "statement": "A cédula de crédito bancário é um título executivo extrajudicial e representa dívida em dinheiro, certa, líquida e exigível, decorrente de operação de crédito de qualquer modalidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-102",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a penhor e hipoteca, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Penhor é uma constrição judicial, em que um bem do devedor é apreendido para garantir a quitação de dívida objeto de ação judicial.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-103",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a penhor e hipoteca, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A hipoteca é um direito real de garantia sobre bens imóveis; por isso, não se aplica a aeronaves e navios, que têm natureza móvel.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-104",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito do ato jurídico perfeito, julgue o item subsecutivo."
+   }
+  ],
+  "statement": "O ato jurídico perfeito é aquele já consumado segundo a lei vigente ao tempo em que tenha sido efetuado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-107",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de números reais e de funções de variáveis reais, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Situação hipotética: Carlos possui uma quantidade de revistas que é maior que 500 e menor que 700. Separando as revistas em conjuntos de 8 revistas, Carlos verificou que sobrou um grupo com 3 revistas. O mesmo acontecia quando ele separava as revistas em conjuntos de 14 ou em conjuntos de 20 revistas: sempre sobrava um conjunto com 3 revistas. Assertiva: Nesse caso, é correto afirmar que Carlos possui 563 revistas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-108",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de números reais e de funções de variáveis reais, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Situação hipotética: Sandra selecionou questões de concursos públicos passados para resolver e, assim, se preparar para o concurso em que pretende concorrer. Ela selecionou 98 questões de matemática, 70 questões de português, 56 questões de informática e 42 questões de direito, que deverão ser resolvidas em determinada quantidade de dias. Ela estabeleceu as seguintes regras de estudo:\n• em todos os dias, ela deve resolver questões de todas essas disciplinas;\n• de cada uma dessas disciplinas, ela deve resolver, diariamente, sempre a mesma quantidade de questões;\n• essas quantidades de questões a serem resolvidas diariamente de cada disciplina devem ser as máximas possíveis para que, no período determinado, ela consiga resolver todas as questões de todas as disciplinas.\nAssertiva: Nessa situação, de todas as disciplinas, Sandra deverá resolver 19 questões por dia durante 14 dias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-109",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a análise combinatória e probabilidade."
+   }
+  ],
+  "statement": "A quantidade de números naturais distintos, de cinco algarismos, que se pode formar com os algarismos 1, 2, 3, 4 e 5, de modo que 1 e 2 fiquem sempre juntos e em qualquer ordem, é inferior a 25.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-110",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a análise combinatória e probabilidade."
+   }
+  ],
+  "statement": "A quantidade de maneiras distintas de 5 meninos e 4 meninas serem organizados em fila única de forma que meninos e meninas sejam intercalados e 2 meninos ou 2 meninas nunca fiquem juntos é inferior a 3.000.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-112",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos a análise combinatória e probabilidade."
+   }
+  ],
+  "statement": "Se 9 cidades forem interligadas por rodovias, de forma que entre quaisquer duas dessas cidades haja apenas uma rodovia interligando-as e essa rodovia não passe por nenhuma outra cidade, então essa malha viária será composta de 72 rodovias.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-114",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em cada um dos itens a seguir é apresentada uma situação hipotética, seguida de uma assertiva a ser julgada, a respeito de proporcionalidade, divisão proporcional, média e porcentagem."
+   }
+  ],
+  "statement": "Todos os caixas de uma agência bancária trabalham com a mesma eficiência: 3 desses caixas atendem 12 clientes em 10 minutos. Nessa situação, 5 desses caixas atenderão 20 clientes em menos de 10 minutos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-115",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em cada um dos itens a seguir é apresentada uma situação hipotética, seguida de uma assertiva a ser julgada, a respeito de proporcionalidade, divisão proporcional, média e porcentagem."
+   }
+  ],
+  "statement": "Vilma, Marta e Cláudia trabalham em uma mesma agência bancária. Vilma está nesse emprego há 5 anos, Marta, há 7 anos e Cláudia, há 12 anos. Para premiar a eficiência dessas funcionárias, a direção do banco concedeu-lhes uma bonificação de R$ 12.000, que deverão ser divididos entre as três, de forma diretamente proporcional aos respectivos tempos de serviço. Nesse caso, Vilma receberá mais de R$ 3.000 de bonificação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-116",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em cada um dos itens a seguir é apresentada uma situação hipotética, seguida de uma assertiva a ser julgada, a respeito de proporcionalidade, divisão proporcional, média e porcentagem."
+   }
+  ],
+  "statement": "Um digitador digita, em média, sem interrupção, 80 palavras por minuto e gasta 25 minutos para concluir um trabalho. Nessa situação, para que o digitador conclua o mesmo trabalho em 20 minutos, sem interrupção, ele terá que digitar, em média, 90 palavras por minuto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-117",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Sabe-se que o custo efetivo total de um financiamento é determinado pela taxa operacional que inclui todos os encargos e despesas que incidem na operação, por exemplo, taxa de juros cobrada pela instituição, seguros, registro de contrato, entre outras. Nesse sentido, ao se compararem taxas operacionais de instituições financeiras distintas para determinada operação de financiamento, a mais vantajosa para o cliente sempre será aquela que apresenta a menor taxa de juros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-118",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se em determinado ano a taxa de juros aparente for de 10% ao ano e se a taxa real de juros nesse período for de 12%, então, nesse ano, a taxa de inflação será negativa, ou seja, haverá deflação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ },
+ {
+  "id": "bnb-2018-120",
+  "exam": "bnb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Bancário",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "No que se refere a matemática financeira, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Situação hipotética: Um cliente tomou R$ 60.000 de empréstimo em um banco. A quantia foi entregue no ato, sem prazo de carência, e deverá ser quitada pelo sistema de amortização constante (SAC) em 12 prestações mensais consecutivas e com a primeira prestação vencendo um mês após a tomada do empréstimo. A taxa de juros contratada foi de 2% ao mês. Assertiva: Nesse caso, o valor da sexta prestação será de R$ 5.700.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/MATRIZ_424_BNB002__PAG_6.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/BANCO_DO_NORDESTE_18/arquivos/GAB_DEFINITIVO_424_BNB_002_00_MATRIZ.PDF"
+ }
+]
