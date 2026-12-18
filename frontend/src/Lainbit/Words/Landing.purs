@@ -52,7 +52,7 @@ type Words =
   , social :: { image :: String, alt :: String, locale :: String }
   , other :: { name :: String, address :: String, tag :: String }
   , open :: String
-  , hero :: { badge :: String, title :: String, mark :: String, lead :: String, start :: String, source :: String, logos :: Boolean }
+  , hero :: { title :: String, mark :: String, lead :: String, start :: String, source :: String, logos :: Boolean }
   , shot :: { file :: String, alt :: String }
   , notes :: { next :: String, finish :: String }
   , figures :: Array Figure
@@ -86,12 +86,11 @@ portuguese facts =
   , other: { name: "English", address: "/en", tag: "en" }
   , open: "Abrir o app"
   , hero:
-      { badge: "Grátis e de código aberto"
-      , title: "Seu plano de estudos para o ENEM, de graça"
+      { title: "Seu plano de estudos para o ENEM, de graça"
       , mark: "de graça"
-      , lead: "Diga quanto tempo você tem por dia e o lainbit monta seu cronograma, com questões de provas de verdade, redação, simulados e revisão. Sem cadastro."
+      , lead: "Diga quanto tempo você tem por dia e o lainbit monta seu cronograma, com questões de provas de verdade, redação, simulados e revisão. Grátis, sem cadastro e de código aberto."
       , start: "Montar meu plano"
-      , source: "Ver o código"
+      , source: "Ver o código-fonte"
       , logos: true
       }
   , shot: { file: "/shots/today.webp", alt: "Tela Hoje com as três tarefas do dia, redação, linguagens e matemática" }
@@ -184,12 +183,11 @@ english facts =
   , other: { name: "Português", address: "/?lang=pt", tag: "pt-BR" }
   , open: "Open the app"
   , hero:
-      { badge: "Free and open source"
-      , title: "A computer science degree, at your own pace"
+      { title: "A computer science degree, at your own pace"
       , mark: "your own pace"
-      , lead: "Complete free university courses, in the order a degree would teach them. No sign up and nothing to pay."
+      , lead: "Complete free university courses, in the order a degree would teach them. Free, no sign up and open source."
       , start: "Start studying"
-      , source: "See the code"
+      , source: "See the source code"
       , logos: false
       }
   , shot: { file: "/shots/course.webp", alt: "Course page with semesters, the next lecture and a finish date" }
