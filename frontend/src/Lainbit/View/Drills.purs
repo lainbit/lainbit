@@ -6,12 +6,14 @@ import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Foldable (intercalate, sum)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.String as String
 import Data.Traversable (traverse)
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
-import Lainbit.Exam.Questions (Answers, Shelf)
+import Lainbit.Dom (onWindowKey)
+import Lainbit.Exam.Questions (Answers, Question, Shelf)
 import Lainbit.Exam.Questions as Bank
 import Lainbit.Route (Route(..), href, navigate)
 import Lainbit.Stage as Stage
@@ -112,8 +114,14 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
     setPicked Nothing
     pure (pure unit)
 
+  useEffect (map _.id question /\ picked) do
+    onWindowKey \key -> question >>= \q -> case picked of
+      Nothing -> choose q <$> letterFor q (String.toUpper key)
+      Just _ | key == "Enter" || key == "ArrowRight" -> Just next
+      _ -> Nothing
+
   let
-    mine = Array.filter (\a -> a.area == area) (Object.values answers)
+    mine =Array.filter (\a -> a.area == area) (Object.values answers)
     rights = Array.length (Array.filter _.right mine)
 
     summary =
@@ -267,3 +275,6 @@ listed :: Array String -> String
 listed names = case Array.unsnoc names of
   Just { init, last } | not (Array.null init) -> intercalate ", " init <> " e " <> last
   _ -> intercalate "" names
+
+letterFor :: Question -> String -> Maybe String
+letterFor q key = Array.find (\letter -> Bank.shownLetter q letter == key) (Array.mapWithIndex (\index _ -> Bank.letterAt index) q.options)

@@ -35,6 +35,7 @@ type Props =
   , prefer :: String -> Maybe String -> Effect Unit
   , update :: Update
   , classroom :: Classroom
+  , questionsFor :: String -> Int
   }
 
 mkTrail :: Component Props
@@ -51,7 +52,7 @@ unfoldedId :: String
 unfoldedId = "unfolded-topic"
 
 trail :: Props -> String -> (String -> Effect Unit) -> JSX
-trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
+trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom, questionsFor } unfolded unfold = R.div
   { className: "trail"
   , children:
       [ R.header
@@ -64,7 +65,7 @@ trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, updat
               , maybe empty begin next
               ]
           }
-      , R.nav { className: "area-tiles", _aria: Object.singleton "label" words.trail.areas, children: map tile own }
+      , R.nav { className: "area-tiles", style: R.css { "--columns": show (balanced (Array.length own)) }, _aria: Object.singleton "label" words.trail.areas, children: map tile own }
       , R.div { className: "subjects", children: map subject (Array.filter (\t -> t.track == chosen) own) }
       ]
   }
@@ -106,7 +107,10 @@ trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, updat
 
   begin topic = R.div
     { className: "actions"
-    , children: [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then words.path.continue else words.path.startWith) topic.title) ] } ]
+    , children:
+        [ R.a { className: "button primary", href: href (Topic topic.slug), children: [ R.text ((if topic.status == Learning then words.path.continue else words.path.startWith) topic.title) ] }
+        , if careers then R.a { className: "button", href: href (Drills ""), children: [ R.text "Treinar com questões de provas" ] } else empty
+        ]
     }
 
   subject :: Track -> JSX
@@ -150,6 +154,7 @@ trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, updat
         [ R.header_
             [ R.h3_ [ R.text topic.title ]
             , R.a { className: "button", href: href (Topic topic.slug), children: [ R.text words.trail.open ] }
+            , drillButton topic
             , R.button { type: "button", title: words.close, onClick: handler_ (unfold topic.slug), children: [ Icon.close ] }
             , R.p_ [ R.text topic.summary ]
             , before topic
@@ -176,6 +181,10 @@ trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, updat
             }
         ]
     }
+
+  drillButton topic = case questionsFor topic.slug of
+    0 -> empty
+    count -> R.a { className: "button", href: href (Drills topic.slug), children: [ R.text (if count == 1 then "1 questão" else show count <> " questões") ] }
 
   numbered step = R.span { className: "stop-step", children: [ R.text (show step) ] }
 
@@ -266,3 +275,8 @@ down total = SVG.svg
   bend index
     | index >= total = ""
     | otherwise = " C" <> joinWith " " (map show [ sideAt (index - 1), index * 102, sideAt index, index * 102, sideAt index, index * 102 + 51 ])
+
+balanced :: Int -> Int
+balanced count = (count + rows - 1) / rows
+  where
+  rows = max 1 ((count + 5) / 6)

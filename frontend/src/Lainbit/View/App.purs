@@ -255,8 +255,8 @@ mkApp loaders = do
       Api.run onError Api.roadmap setPlan
       Route.listen (Stage.travel <<< setRoute)
 
-    useEffect (onTopic route) do
-      when (onTopic route && Array.null shelves) (Api.run (const (pure unit)) Bank.shelves setShelves)
+    useEffect (needsShelves route) do
+      when (needsShelves route && Array.null shelves) (Api.run (const (pure unit)) Bank.shelves setShelves)
       pure (pure unit)
 
     useEffect (map (\t -> { slug: t.slug, finished: Exam.isFinished t }) plan.topics) do
@@ -479,8 +479,8 @@ mkApp loaders = do
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
-        Trail track -> trail { course: Computing, track, plan, teachers, prefer, update: updateTopic, classroom }
-        Careers track -> trail { course: CivilService, track, plan, teachers, prefer, update: updateTopic, classroom }
+        Trail track -> trail { course: Computing, track, plan, teachers, prefer, update: updateTopic, classroom, questionsFor: const 0 }
+        Careers track -> trail { course: CivilService, track, plan, teachers, prefer, update: updateTopic, classroom, questionsFor: \slug -> Bank.countFor slug shelves }
         Drills slug -> drills { topic: slug, catalog: plan.topics, today: Days.toIso examDay, onError, onSaved: refreshPages, touch }
         Path -> path { plan, visits, today, pace: Settings.pace settings, setPace: \hours -> changeSettings (Settings.withPace hours settings) }
         Projects -> projects plan
@@ -550,7 +550,7 @@ mkApp loaders = do
                   [ if isBrazilian then focusSwitch { focus, choose: setFocus } else empty
                   , places { route, stats: waiting, facts: factsLeft }
                   , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
-                  , if studies CivilService then careers { here: careerTrack, drilling: isDrill, inside: shownCourse == Just CivilService, tracks: plan.tracks } else empty
+                  , if studies CivilService || shownCourse == Just CivilService then careers { here: careerTrack, drilling: isDrill, inside: shownCourse == Just CivilService, tracks: plan.tracks } else empty
                   , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
               , foot: if Device.active then copyRow (folderNote folders) ownCopies else empty
@@ -691,6 +691,11 @@ breadcrumbs pages course = case _ of
   ancestor p = { label: pageTitle p.name, target: Page p.name }
   trailTo path here = R.nav { className: "breadcrumbs", children: map crumb path <> [ R.span_ [ R.text here ] ] }
   crumb { label, target } = R.a { key: label, href: Route.href target, children: [ R.text label ] }
+
+needsShelves :: Route -> Boolean
+needsShelves = case _ of
+  Careers _ -> true
+  other -> onTopic other
 
 onTopic :: Route -> Boolean
 onTopic = case _ of

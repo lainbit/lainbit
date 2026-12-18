@@ -12,8 +12,12 @@
 
   & .question-topic,
   & .question-exam {
-    flex: 1 1 220px;
-    max-width: 360px;
+    flex: 0 1 auto;
+    max-width: 320px;
+  }
+
+  & > .exam-chip {
+    margin-left: auto;
   }
 }
 
