@@ -7,7 +7,7 @@ import Data.Foldable (for_)
 import Data.IORef (readIORef, writeIORef)
 import Data.List (find)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isNothing)
+import Data.Maybe (fromMaybe, isJust, isNothing)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Gallery qualified
