@@ -75,9 +75,9 @@
   }
 
   @media (min-width: 761px) {
-    min-height: 290px;
-    margin-bottom: 64px;
-    padding-bottom: 76px;
+    min-height: 340px;
+    margin-bottom: 56px;
+    padding-bottom: 60px;
   }
 
   @media (max-width: 760px) {

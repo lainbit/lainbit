@@ -111,8 +111,7 @@
   }
 
   @media (min-width: 761px) {
-    min-height: 440px;
-    padding-bottom: 84px;
+    padding-bottom: 40px;
 
     & h1 {
       margin-right: -232px;

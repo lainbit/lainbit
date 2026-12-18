@@ -12,7 +12,6 @@
 
   & .cover {
     @media (min-width: 761px) {
-      margin-bottom: 52px;
       padding-top: 88px;
     }
   }

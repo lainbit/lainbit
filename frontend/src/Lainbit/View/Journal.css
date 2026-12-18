@@ -93,8 +93,8 @@
     padding: 28px var(--side) 34px;
 
     @media (min-width: 761px) {
-      min-height: 310px;
-      margin-bottom: 44px;
+      min-height: 340px;
+      margin-bottom: 56px;
       padding: 72px var(--side) 40px;
     }
 
