@@ -10,8 +10,8 @@ W, H = 1200, 630
 
 CARDS = {
     "pt": dict(
-        title="Seu plano de estudos para o ENEM, de graça",
-        lead="Questões de provas, redação, simulados e Sisu",
+        title="Estude de graça\npara o ENEM\ne concursos",
+        lead="Mais de 100 mil questões com gabarito oficial",
     ),
     "en": dict(
         title="A computer science degree, at your own pace",
@@ -60,7 +60,7 @@ def card(language, words):
     draw.text((144, 70), "lainbit", font=font("gabarito", 700, 40), fill="#ffffff")
     title = font("gabarito", 700, 70)
     y = 170
-    for line in wrapped(draw, words["title"], title, 700):
+    for line in [line for part in words["title"].split("\n") for line in wrapped(draw, part, title, 700)]:
         draw.text((72, y), line, font=title, fill="#ffffff")
         y += 76
     draw.text((72, y + 22), words["lead"], font=font("onest", 500, 30), fill="#ffffff")

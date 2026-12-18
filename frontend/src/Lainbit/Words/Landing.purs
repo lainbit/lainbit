@@ -86,7 +86,7 @@ portuguese facts =
   , address: "/"
   , title: "lainbit, estudo grátis para ENEM, vestibulares e concursos"
   , description: "Resolva grátis " <> over facts.questions <> " questões de vestibulares e concursos públicos, com gabarito oficial, aulas, cronograma para o ENEM, simulados e revisão."
-  , social: { image: "/social/pt.jpg", alt: "lainbit, seu plano de estudos para o ENEM, de graça", locale: "pt_BR" }
+  , social: { image: "/social/pt.jpg", alt: "lainbit, estude de graça para o ENEM e concursos, com mais de 100 mil questões", locale: "pt_BR" }
   , other: { name: "English", address: "/en", tag: "en" }
   , open: "Abrir o app"
   , hero:
