@@ -3,6 +3,7 @@ module Lainbit.Stage
   , travel
   , repaint
   , fold
+  , present
   , Throw(..)
   , deal
   , petalsFrom
@@ -58,7 +59,7 @@ import Web.HTML.Window as Window
 data Throw = Back | Away
 
 kinds :: Array String
-kinds = [ "is-repainting", "is-travelling", "is-diving", "is-forward", "is-backward", "is-folding", "is-dealing", "is-back", "is-away" ]
+kinds = [ "is-repainting", "is-travelling", "is-diving", "is-forward", "is-backward", "is-folding", "is-dealing", "is-back", "is-away", "is-presenting" ]
 
 touched :: Ref (Maybe Element)
 touched = unsafePerformEffect (Ref.new Nothing)
@@ -273,6 +274,9 @@ fold update = do
     cover <- coverNow
     for_ cover naming
     play [ "is-folding" ] (flushed update) (for_ cover unnaming)
+
+present :: Effect Unit -> Effect Unit
+present update = play [ "is-presenting" ] (flushed update) (pure unit)
 
 deal :: Throw -> Effect Unit -> Effect Unit
 deal throw update = play [ "is-dealing", way ] (flushed update) (pure unit)
