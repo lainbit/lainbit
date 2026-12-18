@@ -9,11 +9,11 @@ import Data.Foldable (for_, traverse_)
 import Data.Int (toNumber)
 import Data.Map (Map)
 import Data.Map as Map
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), maybe)
 import Data.Nullable (null)
 import Data.String as String
 import Effect (Effect)
-import Effect.Aff (Aff, Milliseconds(..), attempt, delay, launchAff_)
+import Effect.Aff (Aff, Milliseconds(..), attempt, delay, joinFiber, launchAff, launchAff_)
 import Effect.Class (liftEffect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
@@ -102,13 +102,14 @@ dial :: Net -> String -> Int -> Effect Unit
 dial net tracker failures = do
   isLive <- Ref.new false
   holder <- Ref.new Nothing
+  early <- if failures == 0 then Just <$> launchAff (gather net (capacity - 1)) else pure Nothing
   socket <- Socket.open tracker
     { onOpen: during net $ Ref.read holder >>= traverse_ \socket -> do
         let line = { tracker, socket, isLive }
         Ref.write true isLive
         Ref.modify_ (Map.insert tracker line) net.lines
         tellReach net
-        launchAff_ (call net line (capacity - 1) [])
+        launchAff_ (maybe (gather net (capacity - 1)) joinFiber early >>= speak net line true [])
     , onText: \text -> during net $ Ref.read holder >>= traverse_ \socket ->
         for_ (Tracker.hear net.place text) (follow net socket)
     , onClose: during net do
@@ -117,6 +118,7 @@ dial net tracker failures = do
         when worked do
           Ref.modify_ (Map.delete tracker) net.lines
           tellReach net
+        unless worked $ for_ early \made -> launchAff_ (joinFiber made >>= liftEffect <<< traverse_ (forget net <<< _.id))
         let count = if worked then 1 else failures + 1
         launchAff_ do
           delay (Milliseconds (min 60000.0 (5000.0 * toNumber count)))
@@ -127,16 +129,18 @@ dial net tracker failures = do
 tellReach :: Net -> Effect Unit
 tellReach net = Ref.read net.lines >>= net.handlers.onReach <<< not <<< Map.isEmpty
 
-call :: Net -> Line -> Int -> Array String -> Aff Unit
-call net line amount stale = do
+gather :: Net -> Int -> Aff (Array Tracker.Offer)
+gather net amount = do
   isFull <- liftEffect (Map.size <$> Ref.read net.links) <#> (_ >= capacity - 1)
-  offers <- if isFull then pure [] else Array.catMaybes <$> parTraverse (const (prepare net)) (Array.range 1 amount)
-  whileLive do
-    liftEffect do
-      Socket.send (Tracker.announce net.place (amount == capacity - 1) offers) line.socket
-      traverse_ (forget net) stale
-    delay (Milliseconds 30000.0)
-    whileLive (call net line 2 (map _.id offers))
+  if isFull then pure [] else Array.catMaybes <$> parTraverse (const (prepare net)) (Array.range 1 amount)
+
+speak :: Net -> Line -> Boolean -> Array String -> Array Tracker.Offer -> Aff Unit
+speak net line isFirst stale offers = whileLive do
+  liftEffect do
+    Socket.send (Tracker.announce net.place isFirst offers) line.socket
+    traverse_ (forget net) stale
+  delay (Milliseconds 30000.0)
+  whileLive (gather net 2 >>= speak net line false (map _.id offers))
   where
   whileLive next = do
     isLive <- liftEffect (Ref.read line.isLive)

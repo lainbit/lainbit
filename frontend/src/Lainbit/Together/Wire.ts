@@ -17,17 +17,27 @@ type Handlers = {
   onClose: () => void;
 };
 
-const patience = 4000;
+const patience = 2500;
+
+const grace = 120;
 
 const gathered = (connection: RTCPeerConnection): Promise<string> =>
   new Promise((resolve) => {
+    let last: ReturnType<typeof setTimeout> | undefined;
+
     const finish = () => {
       clearTimeout(timer);
+      clearTimeout(last);
       resolve(connection.localDescription?.sdp ?? "");
     };
 
     const timer = setTimeout(finish, patience);
 
+    connection.addEventListener("icecandidate", ({ candidate }) => {
+      if (candidate?.type === "srflx") {
+        last ??= setTimeout(finish, grace);
+      }
+    });
     connection.addEventListener("icegatheringstatechange", () => {
       if (connection.iceGatheringState === "complete") {
         finish();
@@ -39,11 +49,18 @@ const gathered = (connection: RTCPeerConnection): Promise<string> =>
     }
   });
 
-const tune = async (sender: RTCRtpSender): Promise<void> => {
+const tallest = 900;
+
+const tune = async ({ sender }: RTCRtpTransceiver): Promise<void> => {
   const settings = sender.getParameters();
 
   for (const encoding of settings.encodings) {
-    encoding.maxBitrate = 1_500_000;
+    encoding.maxBitrate = 1_200_000;
+    encoding.maxFramerate = 8;
+    encoding.scaleResolutionDownBy = Math.max(
+      1,
+      (sender.track?.getSettings().height ?? tallest) / tallest,
+    );
   }
 
   await sender.setParameters(settings);
@@ -58,6 +75,12 @@ const load = async ({ lanes, outgoing }: Wire): Promise<void> => {
   ];
 
   await Promise.all(lanes.map(({ sender }, index) => sender.replaceTrack(tracks[index] ?? null)));
+
+  const picture = lanes[1];
+
+  if (screen && picture) {
+    await tune(picture);
+  }
 };
 
 const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void => {
@@ -74,7 +97,6 @@ const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void
     if (voice && picture && sound) {
       wire.lanes = lanes;
       load(wire).catch(() => undefined);
-      tune(picture.sender).catch(() => undefined);
       handlers.onMedia({
         voice: new MediaStream([voice.receiver.track]),
         picture: new MediaStream([picture.receiver.track]),
