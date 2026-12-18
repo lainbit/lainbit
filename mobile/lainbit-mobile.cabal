@@ -30,12 +30,16 @@ library
                       Lainbit.Mobile.Notebook
                       Lainbit.Mobile.Pieces
                       Lainbit.Mobile.Rich
+                      Lainbit.Mobile.Screen.Areas
+                      Lainbit.Mobile.Screen.Course
                       Lainbit.Mobile.Screen.Customize
+                      Lainbit.Mobile.Screen.Discipline
                       Lainbit.Mobile.Screen.Drawer
                       Lainbit.Mobile.Screen.Finder
                       Lainbit.Mobile.Screen.Journal
                       Lainbit.Mobile.Screen.Library
                       Lainbit.Mobile.Screen.Note
+                      Lainbit.Mobile.Screen.Projects
                       Lainbit.Mobile.Session
                       Lainbit.Mobile.Settings
                       Lainbit.Mobile.Tokens
