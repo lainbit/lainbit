@@ -5,11 +5,12 @@ import Prelude
 import Data.Array as Array
 import Data.Foldable (for_)
 import Data.Int as Int
-import Data.Maybe (maybe)
+import Data.Maybe (Maybe(..), isJust, maybe)
 import Data.String (take)
+import Foreign.Object as Object
 import Lainbit.Art (art, edge)
-import Lainbit.Exam (Step(..), Upcoming, alerts, roster, stepName, steps, upcoming, whenLeft)
-import Lainbit.Exam.Days (Day, fromParts, monthLength, monthName, monthNames, parts, weekdayName, weekdayOf, toIso)
+import Lainbit.Exam (Chosen, Step(..), Upcoming, alerts, stageName, steps, upcoming, whenLeft)
+import Lainbit.Exam.Days (Day, fromParts, monthLength, monthName, parts, toIso, weekdayName, weekdayOf)
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..), Route(..), href)
 import Lainbit.View.Exam.Desk (Desk, strip)
@@ -22,112 +23,165 @@ import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState', (/\))
 import React.Basic.Hooks as React
 
-type Draft = { exam :: String, step :: Step, day :: Day, warn :: Int }
+type Row = { key :: String, exam :: Chosen, step :: Step, found :: Maybe Upcoming }
 
 mkDates :: Component Desk
 mkDates = component "ExamDates" \desk -> React.do
-  draft /\ setDraft <- useState' { exam: maybe "enem" _.id (Array.head desk.plan.exams), step: Signup, day: desk.day + 30, warn: 7 }
+  opened /\ setOpened <- useState' ""
+  month /\ setMonth <- useState' desk.day
+  warn /\ setWarn <- useState' 7
 
   let
     all = upcoming desk.day desk.plan
-    ahead = Array.filter (\one -> one.left >= 0) all
-    gone = Array.reverse (Array.filter (\one -> one.left < 0) all)
-    thisYear = (parts desk.day).year
+    isPlanned id = Array.any (\exam -> exam.id == id) desk.plan.exams
+    dropped = Array.nubByEq (\one other -> one.id == other.id)
+      (Array.filter (\exam -> not (isPlanned exam.id)) (map (\one -> { id: one.exam, name: one.name, date: Nothing }) desk.plan.dates))
 
-    examName id = maybe (maybe id _.name (Array.find (\one -> one.id == id) roster)) _.name (Array.find (\one -> one.id == id) desk.plan.exams)
+    close = setOpened ""
 
-    add = do
-      id <- Store.freshId
-      desk.revise \plan -> plan { dates = Array.snoc plan.dates { id, exam: draft.exam, name: examName draft.exam, step: draft.step, day: toIso draft.day, warn: draft.warn } }
+    open row = do
+      setMonth (maybe desk.day _.day row.found)
+      setWarn (maybe 7 _.deadline.warn row.found)
+      setOpened row.key
 
-    remove id = desk.revise \plan -> plan { dates = Array.filter (\one -> one.id /= id) plan.dates }
+    editDate id edit = desk.revise \plan -> plan { dates = map (\one -> if one.id == id then edit one else one) plan.dates }
 
-    rewarn id warn = desk.revise \plan -> plan { dates = map (\one -> if one.id == id then one { warn = warn } else one) plan.dates }
+    setExamDay id date = desk.revise \plan -> plan { exams = map (\exam -> if exam.id == id then exam { date = date } else exam) plan.exams }
 
-    warnChoice label value apply = select
-      { id: ""
-      , className: "warn-choice"
-      , label
-      , align: End
-      , value: show value
-      , options: map (\n -> { value: show n, label: warnLabel n, hint: "" }) (Array.sort (Array.nub (Array.snoc warns value)))
-      , onChange: \chosen -> for_ (Int.fromString chosen) apply
-      }
+    isExamDay row = maybe (row.step == FirstRound) (not <<< _.isOwn) row.found
 
-    row one = R.li
-      { key: one.deadline.id
-      , className: "deadline" <> (if one.left >= 0 && one.left <= one.deadline.warn then " is-near" else "") <> (if one.left < 0 then " is-gone" else "")
+    choose row day = do
+      if isExamDay row then setExamDay row.exam.id (Just (toIso day))
+      else case row.found of
+        Just one -> editDate one.deadline.id _ { day = toIso day }
+        Nothing -> do
+          id <- Store.freshId
+          desk.revise \plan -> plan { dates = Array.snoc plan.dates { id, exam: row.exam.id, name: row.exam.name, step: row.step, day: toIso day, warn } }
+      close
+
+    remove row one = do
+      if one.isOwn then desk.revise \plan -> plan { dates = Array.filter (\other -> other.id /= one.deadline.id) plan.dates }
+      else setExamDay row.exam.id Nothing
+      close
+
+    rewarn row value = do
+      setWarn value
+      for_ row.found \one -> editDate one.deadline.id _ { warn = value }
+
+    emptyRow exam step = { key: "new-" <> exam.id <> "-" <> stageName exam.id step, exam, step, found: Nothing }
+
+    rowsOf exam step = dated <> if isPlanned exam.id && Array.null dated || opened == blankRow.key then [ blankRow ] else []
+      where
+      blankRow = emptyRow exam step
+      dated = map (\one -> { key: one.deadline.id, exam, step, found: Just one })
+        (Array.filter (\one -> one.deadline.exam == exam.id && one.deadline.step == step) all)
+
+    calendar row = R.div
+      { className: "milestone-calendar"
       , children:
-          [ leaf one.day
-          , R.div
-              { className: "deadline-text"
+          [ R.div
+              { className: "milestone-calendar-head"
               , children:
-                  [ R.strong_ [ R.text (stepName one.deadline.step <> ", " <> one.deadline.name) ]
-                  , R.span_ [ R.text (weekdayName (weekdayOf one.day) <> ", " <> whenLeft one.left) ]
+                  [ turn "is-back" "Mês anterior" (first - 1)
+                  , R.strong { _aria: Object.singleton "live" "polite", children: [ R.text (monthName shown.month <> " de " <> show shown.year) ] }
+                  , turn "is-next" "Próximo mês" (first + length)
                   ]
               }
-          , if not one.isOwn then R.a { className: "deadline-edit", href: href (Exam Setup), children: [ R.text "Mudar no plano" ] }
-            else if one.left < 0 then empty
-            else warnChoice ("Aviso de " <> stepName one.deadline.step) one.deadline.warn (rewarn one.deadline.id)
-          , if one.isOwn then R.button
-              { type: "button"
-              , className: "deadline-drop"
-              , title: "Apagar " <> stepName one.deadline.step <> ", " <> one.deadline.name
-              , onClick: handler_ (remove one.deadline.id)
-              , children: [ Icon.trash ]
-              }
-            else empty
-          ]
-      }
-
-    examChip exam = R.button
-      { key: exam.id
-      , type: "button"
-      , className: "exam-chip exam-tab" <> if draft.exam == exam.id then " is-active" else ""
-      , onClick: handler_ (setDraft draft { exam = exam.id })
-      , children: [ logo exam.id, R.text exam.name ]
-      }
-
-    stepChip step = R.button
-      { key: stepName step
-      , type: "button"
-      , className: "exam-chip" <> if draft.step == step then " is-active" else ""
-      , onClick: handler_ (setDraft draft { step = step })
-      , children: [ R.text (stepName step) ]
-      }
-
-    now = parts draft.day
-    setDay wanted = setDraft draft { day = fromParts (wanted { date = min wanted.date (monthLength wanted.year wanted.month) }) }
-    numbers = map (\n -> { value: show n, label: show n, hint: "" })
-    piece label value options apply = select
-      { id: "", className: "date-choice", label, align: End, value: show value, options, onChange: \chosen -> for_ (Int.fromString chosen) apply }
-
-    form = R.section
-      { className: "deadline-form"
-      , children:
-          [ R.h2_ [ R.text "Marcar uma data" ]
-          , R.div { className: "exam-chips", children: map examChip desk.plan.exams }
-          , R.div { className: "exam-chips", children: map stepChip steps }
           , R.div
-              { className: "date-pick"
-              , children:
-                  [ piece "Dia" now.date (numbers (Array.range 1 (monthLength now.year now.month))) \date -> setDay (now { date = date })
-                  , piece "Mês" now.month (Array.mapWithIndex (\index name -> { value: show (index + 1), label: name, hint: "" }) monthNames) \month -> setDay (now { month = month })
-                  , piece "Ano" now.year (numbers (Array.sort (Array.nub (Array.cons now.year (Array.range thisYear (thisYear + 3)))))) \year -> setDay (now { year = year })
-                  , warnChoice "Quando avisar" draft.warn \warn -> setDraft draft { warn = warn }
-                  ]
+              { className: "milestone-calendar-days"
+              , children: map weekday [ 6, 0, 1, 2, 3, 4, 5 ] <> Array.mapWithIndex dayButton (Array.range first (first + length - 1))
               }
-          , R.button { type: "button", className: "primary", onClick: handler_ add, children: [ R.text ("Marcar " <> stepName draft.step <> ", " <> examName draft.exam) ] }
-          , sources
           ]
       }
-
-    sources = case Array.mapMaybe (\exam -> (\papers -> { exam, papers }) <$> (Array.find (\one -> one.id == exam.id) roster >>= _.papers)) desk.plan.exams of
-      [] -> empty
-      found -> R.p
-        { className: "muted deadline-sources"
-        , children: [ R.text "As datas mudam todo ano. Confira no site oficial: " ] <> Array.intercalate [ R.text ", " ] (map (\{ exam, papers } -> [ R.a { key: exam.id, href: papers.url, target: "_blank", rel: "noreferrer", children: [ R.text exam.name ] } ]) found) <> [ R.text "." ]
+      where
+      shown = parts month
+      first = fromParts shown { date = 1 }
+      length = monthLength shown.year shown.month
+      turn side title day = R.button
+        { type: "button", className: "milestone-calendar-turn " <> side, title, onClick: handler_ (setMonth day), children: [ Icon.chevron ] }
+      weekday index = R.span { key: "weekday-" <> show index, className: "milestone-calendar-weekday", children: [ R.text (take 3 (weekdayName index)) ] }
+      dayButton index day = R.button
+        { key: show day
+        , type: "button"
+        , className: "milestone-calendar-day"
+            <> (if day < desk.day then " is-past" else "")
+            <> (if day == desk.day then " is-today" else "")
+            <> (if map _.day row.found == Just day then " is-chosen" else "")
+        , style: if index == 0 then R.css { gridColumnStart: (weekdayOf first + 1) `mod` 7 + 1 } else R.css {}
+        , _aria: Object.fromHomogeneous
+            { label: show (index + 1) <> " de " <> monthName shown.month <> " de " <> show shown.year
+            , pressed: if map _.day row.found == Just day then "true" else "false"
+            }
+        , onClick: handler_ (choose row day)
+        , children: [ R.text (show (index + 1)) ]
         }
+
+    options row =
+      [ if isExamDay row then empty
+        else select
+          { id: ""
+          , className: "warn-choice"
+          , label: "Quando avisar"
+          , align: Start
+          , value: show warn
+          , options: map (\n -> { value: show n, label: warnLabel n, hint: "" }) (Array.sort (Array.nub (Array.snoc warns warn)))
+          , onChange: \chosen -> for_ (Int.fromString chosen) (rewarn row)
+          }
+      , if row.step == Call && isJust row.found then R.button
+          { type: "button", className: "quiet", onClick: handler_ (open (emptyRow row.exam Call)), children: [ R.text "Marcar outra chamada" ] }
+        else empty
+      , maybe empty
+          (\one -> R.button { type: "button", className: "quiet", onClick: handler_ (remove row one), children: [ R.text "Tirar a data" ] })
+          row.found
+      ]
+
+    rowView row = R.li
+      { key: row.key
+      , className: "milestone" <> maybe "" mood row.found <> if isOpen then " is-open" else ""
+      , children:
+          [ R.button
+              { type: "button"
+              , className: "milestone-row"
+              , onClick: handler_ (if isOpen then close else open row)
+              , _aria: Object.singleton "expanded" (if isOpen then "true" else "false")
+              , children:
+                  [ maybe (R.span { className: "milestone-blank", children: [ Icon.plus ] }) (leaf <<< _.day) row.found
+                  , R.span
+                      { className: "milestone-text"
+                      , children:
+                          [ R.strong_ [ R.text (stageName row.exam.id row.step) ]
+                          , case maybe (stageHint row.step) (\one -> weekdayName (weekdayOf one.day) <> ", " <> whenLeft one.left) row.found of
+                              "" -> empty
+                              line -> R.small_ [ R.text line ]
+                          ]
+                      }
+                  , R.span { className: "milestone-act", children: [ R.text (if isOpen then "Fechar" else if isJust row.found then "Mudar" else "Escolher o dia") ] }
+                  ]
+              }
+          , if isOpen then R.div { className: "milestone-panel", children: [ calendar row, R.div { className: "milestone-options", children: options row } ] } else empty
+          ]
+      }
+      where
+      isOpen = opened == row.key
+      mood one
+        | one.left < 0 = " is-gone"
+        | one.left <= one.deadline.warn = " is-near"
+        | otherwise = ""
+
+    examView exam = R.section
+      { key: exam.id
+      , children:
+          [ R.div
+              { className: "milestone-exam"
+              , children:
+                  [ logo exam.id
+                  , R.h2_ [ R.text exam.name ]
+                  , maybe empty (\url -> R.a { href: url, target: "_blank", rel: "noreferrer", children: [ R.text "Ver datas no site oficial" ] }) (official exam.id)
+                  ]
+              }
+          , R.ol { className: "milestones", children: map rowView (Array.concatMap (rowsOf exam) steps) }
+          ]
+      }
 
   pure $ R.div
     { className: "exam dates-plan"
@@ -138,24 +192,33 @@ mkDates = component "ExamDates" \desk -> React.do
                 [ edge
                 , art "alarm"
                 , R.h1_ [ R.text "Datas" ]
-                , R.p_ [ R.text "Inscrição, isenção, provas, resultado e chamada. O aviso aparece em Hoje antes de cada uma." ]
+                , R.p_ [ R.text "Toque em uma etapa e escolha o dia. Quando estiver perto, o aviso aparece em Hoje." ]
                 ]
             }
         , strip Dates
         , R.div
             { className: "sheet tone-coral"
-            , children:
-                [ R.section_
-                    [ R.h2_ [ R.text "Próximas" ]
-                    , if Array.null ahead then R.p { className: "muted", children: [ R.text "Nenhuma data marcada ainda. Comece pela inscrição." ] }
-                      else R.ol { className: "deadlines", children: map row ahead }
-                    ]
-                , form
-                , if Array.null gone then empty else R.section_ [ R.h2_ [ R.text "Já passaram" ], R.ol { className: "deadlines", children: map row gone } ]
-                ]
+            , children: map examView (desk.plan.exams <> dropped) <>
+                [ R.a { key: "setup", className: "milestone-setup", href: href (Exam Setup), children: [ R.text "Vai fazer outra prova? Adicione no plano" ] } ]
             }
         ]
     }
+
+stageHint :: Step -> String
+stageHint = case _ of
+  Waiver -> "Último dia para pedir"
+  Signup -> "Último dia para se inscrever"
+  Results -> "Dia em que a nota sai"
+  Call -> "Dia em que sai a lista de aprovados"
+  _ -> ""
+
+official :: String -> Maybe String
+official = case _ of
+  "enem" -> Just "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+  "fuvest" -> Just "https://www.fuvest.br/"
+  "unicamp" -> Just "https://www.comvest.unicamp.br/"
+  "unesp" -> Just "https://vestibular.unesp.br/"
+  _ -> Nothing
 
 alertList :: Desk -> JSX
 alertList desk = case alerts desk.day desk.plan of
@@ -171,7 +234,7 @@ alertList desk = case alerts desk.day desk.plan of
             , children:
                 [ leaf one.day
                 , R.span_
-                    [ R.strong_ [ R.text (stepName one.deadline.step <> ", " <> one.deadline.name) ]
+                    [ R.strong_ [ R.text (stageName one.deadline.exam one.deadline.step <> ", " <> one.deadline.name) ]
                     , R.small_ [ R.text (soon one.left) ]
                     ]
                 ]

@@ -54,7 +54,7 @@ module Lainbit.Exam
   , Deadline
   , Upcoming
   , steps
-  , stepName
+  , stageName
   , upcoming
   , alerts
   , whenLeft
@@ -240,14 +240,19 @@ nextExam today plan = Array.head (Array.sortWith _.day (Array.filter (\exam -> e
   dated exam = { name: exam.name, day: _ } <$> (exam.date >>= fromIso)
 
 steps :: Array Step
-steps = [ Signup, Waiver, FirstRound, SecondRound, Results, Call ]
+steps = [ Waiver, Signup, FirstRound, SecondRound, Results, Call ]
 
-stepName :: Step -> String
-stepName = case _ of
+stageName :: String -> Step -> String
+stageName exam = case _ of
   Signup -> "Inscrição"
   Waiver -> "Isenção da taxa"
-  FirstRound -> "Prova"
-  SecondRound -> "Segunda fase"
+  FirstRound
+    | exam == "enem" -> "Primeiro dia de prova"
+    | exam == "other" -> "Prova"
+    | otherwise -> "Primeira fase"
+  SecondRound
+    | exam == "enem" -> "Segundo dia de prova"
+    | otherwise -> "Segunda fase"
   Results -> "Resultado"
   Call -> "Chamada"
 

@@ -1,34 +1,62 @@
-.deadlines {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.milestone-exam {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  margin-bottom: 16px;
+
+  & h2 {
+    flex: 1;
+    margin: 0;
+  }
+
+  & a {
+    font-size: 15px;
+    font-weight: 600;
+  }
 }
 
-.deadline {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  padding: 10px 12px 10px 10px;
+.milestones {
   border-radius: min(18px, var(--radius));
   background: var(--panel);
+}
 
-  &.is-near {
-    box-shadow: inset 0 0 0 2px var(--accent);
+.milestone + .milestone {
+  border-top: 1px solid var(--line);
+}
+
+.milestone-row {
+  display: flex;
+  gap: 16px;
+  justify-content: start;
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 18px 12px 14px;
+  border-radius: min(18px, var(--radius));
+  background: none;
+  text-align: left;
+
+  &:hover {
+    background: var(--raised);
   }
 
-  &.is-gone {
-    background: none;
-    opacity: 0.6;
-  }
-
-  & .warn-choice {
-    flex: none;
+  .is-gone > & > :not(.milestone-act) {
+    opacity: 0.55;
   }
 }
 
-.deadline-text {
+.milestone-blank {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 2px dashed color-mix(in srgb, var(--muted) 55%, transparent);
+  border-radius: 9px;
+  color: var(--muted);
+}
+
+.milestone-text {
   display: grid;
   flex: 1;
   gap: 2px;
@@ -38,10 +66,118 @@
     font: 700 16px/1.25 var(--display);
   }
 
-  & span {
+  & small {
     color: var(--muted);
     font-size: 14px;
+    font-weight: 400;
   }
+
+  .is-near & small {
+    color: color-mix(in srgb, var(--accent) var(--vivid, 80%), var(--text));
+    font-weight: 700;
+  }
+}
+
+.milestone-act {
+  flex: none;
+  color: var(--muted);
+  font-size: 15px;
+
+  .milestone-row:hover & {
+    color: var(--text);
+  }
+}
+
+.milestone-panel {
+  display: grid;
+  gap: 12px;
+  padding: 4px 14px 18px 76px;
+
+  @media (max-width: 760px) {
+    padding-left: 14px;
+  }
+}
+
+.milestone-calendar {
+  max-width: 380px;
+}
+
+.milestone-calendar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+
+  & strong {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+.milestone-calendar-turn {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: none;
+
+  &:hover {
+    background: var(--raised);
+  }
+
+  &.is-back .icon {
+    transform: rotate(180deg);
+  }
+}
+
+.milestone-calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.milestone-calendar-weekday {
+  padding: 4px 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  text-transform: lowercase;
+}
+
+.milestone-calendar-day {
+  height: 44px;
+  padding: 0;
+  border-radius: min(12px, var(--radius));
+  background: none;
+
+  &:hover {
+    background: var(--raised);
+  }
+
+  &.is-past {
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  &.is-today {
+    box-shadow: inset 0 0 0 2px var(--line);
+  }
+
+  &.is-chosen, &.is-chosen:hover {
+    background: var(--tone);
+    color: var(--ink);
+  }
+}
+
+.milestone-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+}
+
+.milestone-setup {
+  justify-self: start;
+  font-weight: 600;
 }
 
 .deadline-leaf {
@@ -96,54 +232,6 @@
   }
 }
 
-.deadline-drop {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  color: var(--muted);
-
-  &:hover {
-    background: var(--raised);
-    color: var(--text);
-  }
-
-  & .icon {
-    width: 18px;
-    height: 18px;
-  }
-}
-
-.deadline-edit {
-  flex: none;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.deadline-form {
-  display: grid;
-  gap: 16px;
-  justify-items: start;
-
-  & h2 {
-    margin-bottom: 0;
-  }
-
-  & .date-pick {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-}
-
-.deadline-sources {
-  margin: 0;
-  font-size: 14px;
-}
-
 .deadline-alerts {
   display: flex;
   flex-wrap: wrap;
@@ -194,15 +282,5 @@
     color: color-mix(in srgb, var(--accent) var(--vivid, 80%), var(--text));
     font-size: 14px;
     font-weight: 700;
-  }
-}
-
-@media (max-width: 760px) {
-  .deadline {
-    flex-wrap: wrap;
-  }
-
-  .deadline-text {
-    flex-basis: calc(100% - 140px);
   }
 }
