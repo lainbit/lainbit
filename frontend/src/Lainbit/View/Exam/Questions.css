@@ -116,19 +116,6 @@
   font-size: 13px;
 }
 
-.question-years,
-.question-language {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.question-years .exam-chip,
-.question-language .exam-chip {
-  padding: 7px 14px;
-  font-size: 15px;
-}
-
 .question-figure {
   display: block;
   max-width: 100%;

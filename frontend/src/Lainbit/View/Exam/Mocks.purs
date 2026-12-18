@@ -6,13 +6,14 @@ import Control.Alt ((<|>))
 import Data.Array as Array
 import Data.Foldable (for_, maximum, minimum)
 import Data.Int (toNumber)
+import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (joinWith, trim)
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
-import Lainbit.Art (art, edge)
+import Lainbit.Art (art, edge, prop)
 import Lainbit.Dom (onEdit)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Exam (Mock, Part, areas, duration, hitsOf, percentOf, roster, scoreOf, totalOf)
@@ -27,9 +28,12 @@ import Lainbit.Exam.Sitting as Sitting
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
 import Lainbit.Stage as Stage
+import Lainbit.View.Drills.Subjects (counted)
 import Lainbit.View.Exam.Desk (Desk, strip)
 import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Practice (field)
+import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.DOM.SVG as SVG
@@ -48,7 +52,8 @@ mkMocks = component "ExamMocks" \desk -> React.do
   chosen /\ setChosen <- useState' (maybe "enem" _.id (Array.head desk.plan.exams))
   draft /\ setDraft <- useState' (Nothing :: Maybe Draft)
   shelves /\ setShelves <- useState' ([] :: Array Shelf)
-  starting /\ setStarting <- useState' false
+  pickedAreas /\ setPickedAreas <- useState' ([] :: Array String)
+  removing /\ setRemoving <- useState' ""
   pickedYear /\ setPickedYear <- useState' (Nothing :: Maybe Int)
   language /\ setLanguage <- useState' "en"
   active /\ setActive <- useState' (Nothing :: Maybe Sitting)
@@ -57,7 +62,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
   useEffectOnce do
     Sitting.load >>= setActive
     Bank.loadLanguage >>= setLanguage
-    Api.run (const (pure unit)) Bank.shelves \found -> do
+    Api.run desk.onError Bank.shelves \found -> do
       setShelves found
       newestItems (setItems <<< Just) (Array.reverse (Array.sort (Array.nub (map _.year (Array.filter (\shelf -> shelf.exam == "enem") found)))))
     pure (pure unit)
@@ -88,106 +93,169 @@ mkMocks = component "ExamMocks" \desk -> React.do
     year = fromMaybe 0 (Array.find (\one -> Just one == pickedYear) years <|> Array.head years)
     paperChoices = if year == 0 then [] else Sitting.choices shelves chosen year
 
-    begin choice = do
+    choice = Array.find (\one -> one.areas == pickedAreas) paperChoices <|> Array.head paperChoices
+
+    begin { areas: wanted, minutes } = do
       let
         sitting =
           { exam: chosen
           , year
-          , areas: choice.areas
-          , language: if chosen == "enem" && Array.elem "languages" choice.areas then Just language else Nothing
+          , areas: wanted
+          , language: if chosen == "enem" && Array.elem "languages" wanted then Just language else Nothing
           , chosen: Object.empty
           , flagged: []
           , at: 0
-          , minutes: choice.minutes
+          , minutes
           , started: toIso desk.day
           }
       Sitting.save sitting
-      Clock.start (Sitting.titleOf { exam: chosen, year, areas: choice.areas }) (href (Exam (Sitting ""))) choice.minutes
+      Clock.start (Sitting.titleOf { exam: chosen, year, areas: wanted }) (href (Exam (Sitting ""))) minutes
       navigate (Exam (Sitting ""))
 
-    yearChip one = R.button
-      { key: show one
-      , type: "button"
-      , className: "exam-chip" <> if one == year then " is-active" else ""
-      , onClick: handler_ (setPickedYear (Just one))
-      , children: [ R.text (show one) ]
+    examChoice = field "Prova" false $ select
+      { id: "mock-exam"
+      , className: "question-exam"
+      , label: "Prova"
+      , align: Start
+      , value: chosen
+      , options: map (\one -> { value: one.id, label: labelOf one.id, hint: "" }) roster
+      , onChange: \id -> setChosen id *> setDraft Nothing *> setPickedYear Nothing
       }
 
-    paperCard choice = R.li
-      { key: choice.label
+    yearChoice =
+      if Array.length years < 2 then empty
+      else field "Ano" false $ select
+        { id: "mock-year"
+        , className: "question-exam"
+        , label: "Ano"
+        , align: Start
+        , value: show year
+        , options: map (\one -> { value: show one, label: show one, hint: "" }) years
+        , onChange: setPickedYear <<< Int.fromString
+        }
+
+    languageChoice =
+      if not isEnem then empty
+      else field "Língua" false $ select
+        { id: "mock-language"
+        , className: "question-exam"
+        , label: "Língua estrangeira"
+        , align: Start
+        , value: language
+        , options: [ { value: "en", label: "Inglês", hint: "" }, { value: "es", label: "Espanhol", hint: "" } ]
+        , onChange: \code -> setLanguage code *> Bank.saveLanguage code
+        }
+
+    doneBefore areasOfPaper = Array.last (Array.filter (\mock -> maybe false (\taken -> taken.year == year && taken.areas == areasOfPaper) mock.taken) mocks)
+
+    paperTile one = R.li
+      { key: one.label
+      , className: if Array.length one.areas > 1 then "is-wide" else ""
       , children:
           [ R.button
               { type: "button"
-              , className: "paper-card"
-              , onClick: handler_ (begin choice)
+              , className: "paper-tile " <> (if Array.length one.areas > 1 then toneOfPaper one.areas else maybe "" toneOf (Array.head one.areas)) <> (if Just one.areas == map _.areas choice then " is-active" else "")
+              , _aria: Object.singleton "pressed" (if Just one.areas == map _.areas choice then "true" else "false")
+              , onClick: handler_ (setPickedAreas one.areas)
               , children:
-                  [ R.strong_ [ R.text choice.label ]
-                  , R.span { className: "muted", children: [ R.text (choice.hint <> (if choice.hint == "" then "" else ", ") <> show choice.count <> " questões, " <> duration choice.minutes) ] }
+                  [ R.span { className: "drill-scene", children: map (prop <<< sceneOf) one.areas }
+                  , R.span
+                      { className: "drill-words"
+                      , children:
+                          [ R.strong_ [ R.text one.label ]
+                          , R.span_ [ R.text (maybe (if one.hint == "" then counted one.count "questão" "questões" else one.hint) (\mock -> "Você acertou " <> show (hitsOf mock) <> " de " <> show (totalOf mock)) (doneBefore one.areas)) ]
+                          ]
+                      }
                   ]
               }
           ]
       }
 
-    languageChip code name = R.button
-      { key: code
-      , type: "button"
-      , className: "exam-chip" <> if language == code then " is-active" else ""
-      , onClick: handler_ (setLanguage code *> Bank.saveLanguage code)
-      , children: [ R.text name ]
+    startBar one = R.div
+      { className: "paper-bar"
+      , children:
+          [ R.div
+              { className: "drill-words"
+              , children:
+                  [ R.strong_ [ R.text (Sitting.titleOf { exam: chosen, year, areas: one.areas }) ]
+                  , R.span_ [ R.text (counted one.count "questão" "questões" <> " em " <> duration one.minutes), R.span { className: "paper-more", children: [ R.text (". O tempo corre assim que você começar" <> (if isEnem then ", e a nota sai pela TRI." else ".")) ] } ]
+                  ]
+              }
+          , R.button { type: "button", className: "primary", onClick: handler_ (begin one), children: [ R.text "Começar" ] }
+          ]
       }
 
     starter = case active of
       Just now -> R.section
-        { className: "paper-start is-going"
+        { className: "paper-going"
         , children:
-            [ R.h2_ [ R.text "Prova em andamento" ]
-            , R.p_ [ R.text (Sitting.titleOf { exam: now.exam, year: now.year, areas: now.areas } <> ". " <> show (Object.size now.chosen) <> " respondidas até agora.") ]
-            , R.div { className: "essay-tools", children: [ R.a { className: "button primary", href: href (Exam (Sitting "")), children: [ R.text "Continuar a prova" ] } ] }
+            [ art "bit"
+            , R.div
+                { className: "drill-words"
+                , children:
+                    [ R.h2_ [ R.text "Prova em andamento" ]
+                    , R.span_ [ R.text (Sitting.titleOf { exam: now.exam, year: now.year, areas: now.areas } <> ", " <> counted (Object.size now.chosen) "respondida" "respondidas" <> " até agora") ]
+                    ]
+                }
+            , R.a { className: "button primary", href: href (Exam (Sitting "")), children: [ R.text "Continuar a prova" ] }
             ]
         }
-      Nothing | starting && not (Array.null years) -> R.section
-        { className: "paper-start"
-        , children:
-            [ R.h2_ [ R.text "Fazer uma prova aqui" ]
-            , R.p { className: "muted", children: [ R.text "Questões de verdade, com o tempo da prova correndo. No fim sai a correção e, no Enem, a nota pela TRI." ] }
-            , R.div { className: "question-years", children: map yearChip years }
-            , if chosen == "enem" then R.div { className: "question-language", children: [ R.span { className: "muted", children: [ R.text "Língua estrangeira" ] }, languageChip "en" "Inglês", languageChip "es" "Espanhol" ] } else empty
-            , R.ul { className: "paper-cards", children: map paperCard paperChoices }
-            ]
-        }
-      Nothing | starting -> R.p { className: "muted", children: [ R.text "Ainda não temos provas dessa banca aqui. Dá para anotar o resultado de uma prova feita no papel." ] }
-      Nothing -> empty
+      Nothing -> R.section_
+        [ R.div
+            { className: "drill-choose"
+            , children:
+                [ R.h2_ [ R.text "Escolha uma prova" ]
+                , R.div { className: "drill-filters", children: [ examChoice, yearChoice, languageChoice ] }
+                ]
+            }
+        , papers
+        ]
 
-    examTab exam = R.button
-      { key: exam.id
-      , type: "button"
-      , className: "exam-chip exam-tab" <> if exam.id == chosen then " is-active" else ""
-      , onClick: handler_ (setChosen exam.id *> setDraft Nothing)
-      , children: [ logo exam.id, R.text exam.name ]
-      }
+    papers
+      | Array.null shelves = R.p { className: "muted", children: [ R.text "Carregando as provas…" ] }
+      | Array.null years = R.p { className: "muted", children: [ R.text (if chosen == "other" then "Fez a prova de outra banca? Anote o resultado logo abaixo." else "Ainda não temos provas da " <> labelOf chosen <> " aqui. Faça no papel e anote o resultado logo abaixo.") ] }
+      | otherwise = R.div
+          { className: "paper-choice"
+          , children:
+              [ R.ul { className: "paper-tiles", children: map paperTile paperChoices }
+              , maybe empty startBar choice
+              ]
+          }
 
     number label value change = R.input
       { type: "text", inputMode: "numeric", className: "number", title: label, value: if value == 0 then "" else show value, placeholder: "0", onChange: Store.onNumber change }
 
-    partField now index part = R.li
-      { key: part.area
-      , className: toneOf part.area
+    scoreField { key, tone, label, title, value, change, total: outOf } = R.li
+      { key
+      , className: "paper-score " <> tone
       , children:
-          [ R.span_ [ R.text (nameOf part.area) ]
-          , number ("Acertos em " <> nameOf part.area) part.right (\value -> setPart now index part { right = value })
-          , if isEnem then R.span { className: "muted", children: [ R.text ("de " <> show part.total) ] }
-            else R.span { className: "muted", children: [ R.text "de ", number "Total de questões" part.total (\value -> setPart now index part { total = value }) ] }
+          [ R.label_ [ R.span { className: "paper-score-name", children: [ R.text label ] }, number title value change ]
+          , R.span { className: "muted", children: outOf }
           ]
+      }
+
+    partField now index part = scoreField
+      { key: part.area
+      , tone: toneOf part.area
+      , label: nameOf part.area
+      , title: "Acertos em " <> nameOf part.area
+      , value: part.right
+      , change: \value -> setPart now index part { right = value }
+      , total:
+          if isEnem then [ R.text ("de " <> show part.total) ]
+          else [ R.text "de ", number "Total de questões" part.total (\value -> setPart now index part { total = value }) ]
       }
 
     setPart now index part = setDraft (Just (now { parts = fromMaybe now.parts (Array.updateAt index part now.parts) }))
 
     form now = R.form
       { className: "mock-form"
+      , _aria: Object.singleton "label" "Anotar uma prova do papel"
       , onSubmit: preventing $ when (isValid now.parts) (save now)
       , children:
-          [ R.input { type: "text", className: "mock-name", value: now.name, title: "Nome do simulado", placeholder: "Qual prova? Enem 2023, simulado da escola...", onChange: onEdit \edit -> setDraft (Just (now { name = edit.value })) }
-          , R.ul_ (Array.mapWithIndex (partField now) now.parts <> if isEnem then [ essayField now ] else [])
+          [ R.input { type: "text", className: "mock-name", value: now.name, title: "Nome do simulado", placeholder: "Qual prova? Enem 2023, simulado da escola…", autoFocus: true, onChange: onEdit \edit -> setDraft (Just (now { name = edit.value })) }
+          , R.ul { className: "paper-scores", children: Array.mapWithIndex (partField now) now.parts <> if isEnem then [ essayField now ] else [] }
+          , if Array.any (\part -> part.total > 0 && part.right > part.total) now.parts then R.p { className: "paper-warning", role: "alert", children: [ R.text "Os acertos não podem passar do total de questões." ] } else empty
           , R.div
               { className: "essay-tools"
               , children:
@@ -198,25 +266,25 @@ mkMocks = component "ExamMocks" \desk -> React.do
           ]
       }
 
-    essayField now = R.li
+    essayField now = scoreField
       { key: "essay"
-      , className: "tone-coral"
-      , children:
-          [ R.span_ [ R.text "Redação" ]
-          , number "Nota da redação" now.essay (\value -> setDraft (Just (now { essay = value })))
-          , R.span { className: "muted", children: [ R.text "de 1000" ] }
-          ]
+      , tone: "tone-coral"
+      , label: "Redação"
+      , title: "Nota da redação"
+      , value: now.essay
+      , change: \value -> setDraft (Just (now { essay = value }))
+      , total: [ R.text "de 1000" ]
       }
 
     total = if isEnem then 180 else maybe 0 totalOf (Array.last mocks)
     hasTrend = Array.length (Array.filter (\mock -> maybe false (not <<< Object.isEmpty) mock.scores) mocks) >= 2
 
     goalView
-      | total == 0 = empty
+      | total == 0 || (Array.null mocks && goal == 0) = empty
       | otherwise = R.label
           { className: "mock-goal"
           , children:
-              [ R.text "Minha meta"
+              [ R.text "Meta de acertos"
               , number "Meta de acertos" goal (\value -> desk.revise \now -> now { goals = Object.insert chosen (min total value) now.goals })
               , R.span { className: "muted", children: [ R.text ("de " <> show total) ] }
               ]
@@ -225,58 +293,104 @@ mkMocks = component "ExamMocks" \desk -> React.do
     mockRow mock = R.li
       { key: mock.id
       , children:
-          [ R.span { className: "theme-source", children: [ R.text (maybe "" brief (fromIso mock.day)) ] }
-          , R.div_
-              [ if isJust mock.taken then R.a { className: "mock-title", href: href (Exam (Sitting mock.id)), children: [ R.strong_ [ R.text mock.name ] ] } else R.strong_ [ R.text (if mock.name == "" then "Simulado" else mock.name) ]
-              , R.div { className: "mock-parts", children: if Array.length mock.parts > 1 || isJust mock.scores then map (partView mock) mock.parts <> maybe [] (\value -> [ scoreView "tone-coral" "Redação" value ]) mock.essay else [] }
-              ]
+          [ R.div
+              { className: "drill-words"
+              , children:
+                  [ if isJust mock.taken then R.a { className: "mock-title", href: href (Exam (Sitting mock.id)), children: [ R.strong_ [ R.text mock.name ] ] } else R.strong_ [ R.text (titled mock) ]
+                  , R.span_ [ R.text (maybe "" brief (fromIso mock.day) <> if isJust mock.taken then "" else ", feita no papel") ]
+                  , if Array.length mock.parts > 1 || isJust mock.scores then R.div { className: "mock-parts", children: map (partView mock) mock.parts <> maybe [] (\value -> [ scoreView "tone-coral" "Redação" value ]) mock.essay } else empty
+                  ]
+              }
           , case scoreOf mock of
-              Just score -> R.span { className: "mock-hits", children: [ R.strong_ [ R.text (show score) ], R.text " de média" ] }
-              Nothing -> R.span { className: "mock-hits", children: [ R.strong_ [ R.text (show (hitsOf mock)) ], R.text (" de " <> show (totalOf mock)) ] }
-          , R.button { type: "button", className: "quiet", title: "Apagar " <> mock.name, onClick: handler_ (desk.revise \now -> now { mocks = Array.filter (\other -> other.id /= mock.id) now.mocks }), children: [ Icon.close ] }
+              Just score -> R.p { className: "mock-hits", children: [ R.strong_ [ R.text (show score) ], R.text " de média" ] }
+              Nothing -> R.p { className: "mock-hits", children: [ R.strong_ [ R.text (show (hitsOf mock)) ], R.text (" de " <> show (totalOf mock)) ] }
+          , if removing == mock.id then R.div
+              { className: "mock-asking"
+              , children:
+                  [ R.button { type: "button", className: "danger", onClick: handler_ (setRemoving "" *> desk.revise \now -> now { mocks = Array.filter (\other -> other.id /= mock.id) now.mocks }), children: [ R.text "Apagar" ] }
+                  , R.button { type: "button", className: "quiet", onClick: handler_ (setRemoving ""), children: [ R.text "Manter" ] }
+                  ]
+              }
+            else R.button { type: "button", className: "quiet mock-remove", title: "Apagar " <> titled mock, _aria: Object.singleton "label" ("Apagar " <> titled mock), onClick: handler_ (setRemoving mock.id), children: [ Icon.close ] }
           ]
       }
+
+    titled mock = if mock.name == "" then "Simulado" else mock.name
+
+    results = R.section
+      { className: "mock-results"
+      , children:
+          [ R.div
+              { className: "drill-choose"
+              , children:
+                  [ R.div
+                      { className: "drill-words"
+                      , children:
+                          [ R.h2_ [ R.text "Seus resultados" ]
+                          , if Array.null mocks then R.span_ [ R.text "Cada prova que você fizer aqui ou no papel entra nesta lista, para você ver a nota subir." ] else empty
+                          ]
+                      }
+                  , if isJust draft then empty else R.button { type: "button", className: "mock-note", onClick: handler_ (setDraft (Just blankDraft)), children: [ Icon.plus, R.text "Anotar prova do papel" ] }
+                  ]
+              }
+          , maybe empty form draft
+          , if isEnem then trend mocks else empty
+          , if Array.null mocks || (isEnem && hasTrend) then empty else climb goal total mocks
+          , goalView
+          , if Array.null mocks then empty else R.ul { className: "mock-list", children: map mockRow (Array.reverse mocks) }
+          ]
+      }
+
+    summary = case Array.last (Array.sortWith _.day plan.mocks) of
+      Nothing -> "Provas de verdade, com o tempo correndo e a correção no fim."
+      Just latest -> counted (Array.length plan.mocks) "prova feita" "provas feitas" <> ", " <> show (percentOf latest) <> "% de acertos na última"
 
     partView mock part = scoreView (toneOf part.area) (nameOf part.area) (fromMaybe part.right (mock.scores >>= Object.lookup part.area))
 
     scoreView tone name value = R.span { key: name, className: "mock-part " <> tone, children: [ R.span { className: "plan-bear" }, R.text (name <> " " <> show value) ] }
 
   pure $ R.div
-    { className: "exam"
+    { className: "exam drill-training tone-blue"
     , children:
         [ R.header
-            { className: "cover tone-blue"
+            { className: "cover drill-strip"
             , children:
                 [ edge
-                , art "SchoolMath"
-                , R.h1_ [ R.text "Simulados" ]
-                , R.p_ [ R.text "Faça uma prova antiga aqui, com tempo e correção, ou anote uma que fez no papel." ]
-                , if draft == Nothing && active == Nothing then R.div
-                    { className: "actions"
-                    , children:
-                        [ R.button { className: "primary", type: "button", onClick: handler_ (setStarting true), children: [ R.text "Fazer uma prova aqui" ] }
-                        , R.button { className: "quiet", type: "button", onClick: handler_ (setStarting false *> setDraft (Just blankDraft)), children: [ R.text "Anotar um simulado" ] }
-                        ]
+                , R.div
+                    { className: "drill-pair"
+                    , _aria: Object.singleton "hidden" "true"
+                    , children: [ prop "SchoolMath", art "bit" ]
                     }
-                  else empty
+                , R.h1_ [ R.text "Simulados" ]
+                , R.p_ [ R.text summary ]
                 ]
             }
         , strip Mocks
         , R.div
-            { className: "sheet tone-blue"
+            { className: "sheet"
             , children:
-                [ if Array.length plan.exams > 1 then R.div { className: "exam-chips", children: map examTab plan.exams } else empty
-                , starter
-                , maybe empty form draft
-                , if isEnem then trend mocks else empty
-                , if Array.null mocks || (isEnem && hasTrend) then empty else climb goal total mocks
-                , goalView
-                , if Array.null mocks then empty else R.ul { className: "mock-list", children: map mockRow (Array.reverse mocks) }
-                , maybe empty (\papers -> R.p { className: "exam-name", children: [ if Array.length plan.exams > 1 then empty else logo chosen, R.a { href: papers.url, target: "_blank", rel: "noreferrer", children: [ R.text papers.label ] } ] }) sheet.papers
+                [ starter
+                , results
+                , maybe empty (\link -> R.p { className: "exam-name", children: [ logo chosen, R.a { href: link.url, target: "_blank", rel: "noreferrer", children: [ R.text link.label ] } ] }) sheet.papers
                 ]
             }
         ]
     }
+
+labelOf :: String -> String
+labelOf id = if id == "other" then "Outra" else Bank.examName id
+
+sceneOf :: String -> String
+sceneOf = case _ of
+  "humanities" -> "Geography"
+  "sciences" -> "flask"
+  "math" -> "SchoolMath"
+  _ -> "Portuguese"
+
+toneOfPaper :: Array String -> String
+toneOfPaper wanted
+  | Array.elem "languages" wanted && Array.length wanted == 2 = "tone-pink"
+  | otherwise = "tone-purple"
 
 nameOf :: String -> String
 nameOf id = maybe "Acertos" _.name (Array.find (\area -> area.id == id) areas)
