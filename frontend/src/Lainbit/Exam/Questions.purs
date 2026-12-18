@@ -196,6 +196,16 @@ examName = case _ of
   "receita" -> "Receita Federal"
   "tjsp" -> "TJ-SP"
   "trt8" -> "TRT-8"
+  "pfdelegado" -> "PF (Delegado)"
+  "inssanalista" -> "INSS (Analista)"
+  "pcal" -> "PC-AL"
+  "pcro" -> "PC-RO"
+  "pcse" -> "PC-SE"
+  "tjam" -> "TJ-AM"
+  "tjpa" -> "TJ-PA"
+  "sefazal" -> "Sefaz-AL"
+  "sefazdf" -> "SEEC-DF"
+  "sefazrs" -> "Sefaz-RS"
   other -> String.toUpper other
 
 sourceName :: Question -> String
@@ -222,9 +232,13 @@ bancaOf = case _ of
   "tjsp" -> Just "Vunesp"
   "trt8" -> Just "Cebraspe"
   "receita" -> Just "FGV"
+  "basa" -> Just "Cesgranrio"
   other
+    | Array.elem other cebraspe -> Just "Cebraspe"
     | String.take 3 other == "trt" -> Just "FCC"
     | otherwise -> Nothing
+  where
+  cebraspe = [ "pfdelegado", "inssanalista", "anm", "bnb", "pcal", "pcro", "pcse", "stj", "tjam", "tjpa", "sefazal", "sefazdf", "sefazrs" ]
 
 isJudgement :: Question -> Boolean
 isJudgement question = question.options == [ "Certo", "Errado" ]

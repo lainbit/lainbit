@@ -61,7 +61,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
     topicOf slug = Array.find (\t -> t.slug == slug) catalog
     titleOf slug = maybe slug _.title (topicOf slug)
 
-    examIds = Array.nub (map _.exam shelves)
+    examIds = Array.nub (map _.exam (Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves))
     loaded = fromMaybe [] questions
 
     fits q = (topic == "" || Array.elem topic q.topics)
