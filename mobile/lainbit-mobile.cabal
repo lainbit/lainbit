@@ -20,6 +20,7 @@ library
     import:           shared
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Mobile.Atlas
+                      Lainbit.Mobile.Choices
                       Lainbit.Mobile.Dress
                       Lainbit.Mobile.Finder
                       Lainbit.Mobile.Footsteps

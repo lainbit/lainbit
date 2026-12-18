@@ -4,6 +4,7 @@ module Lainbit.Mobile.Screen.Review.Options
 
 import Data.Text qualified as T
 import Lainbit.Flashcard (Option (..))
+import Lainbit.Mobile.Choices
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Rich (runs)
@@ -18,50 +19,29 @@ optionList session links options =
     (zipWith3 optionRow [0 ..] ['A' ..] options)
   where
     optionRow index letter option =
-      row
-        ( [ keyed (number index)
-          , padding 12 18 12 12
-          , corner radius.bar
-          , gap 14
-          , fill ground
-          ]
-            <> [onTap (Pick index) | not session.revealed]
-        )
-        [ stack
-            [ keyed "letter"
-            , width 36
-            , height 36
-            , corner radius.control
-            , fill (if plainLook then raised else darkInk)
-            ]
-            [badge]
-        , rich
-            ([keyed "text", grow, ink color] <> body 500 18 <> [leading 25.2])
-            (runs "body" links option.text)
-        ]
-      where
-        picked = session.chosen == Just index
-        plainLook = not session.revealed || not (option.right || picked)
-        (ground, color)
-          | not session.revealed = (panel, foreground)
-          | option.right = (green.tone, darkInk)
-          | picked = (danger, darkInk)
-          | otherwise = (panel, muted)
+      choiceRow
+        (number index)
+        mark
+        (if session.revealed then Nothing else Just (Pick index))
         badge
-          | plainLook =
-              label
-                ( [ keyed "name"
-                  , place Middle Middle
-                  , ink color
-                  ]
-                    <> body 700 18
-                )
-                (T.singleton letter)
-          | otherwise =
+        ( rich
+            ([keyed "text", grow, ink (choiceInk mark)] <> body 500 18 <> [leading 25.2])
+            (runs "body" links option.text)
+        )
+      where
+        mark
+          | not session.revealed = Untried
+          | option.right = Correct
+          | session.chosen == Just index = Mistaken
+          | otherwise = Dimmed
+        badge
+          | mark `elem` [Correct, Mistaken] =
               icon
-                (if option.right then "check-heavy" else "close")
+                (if mark == Correct then "check-heavy" else "close")
                 24
                 paper
-                [ keyed "verdict"
-                , place Middle Middle
-                ]
+                [keyed "verdict", place Middle Middle]
+          | otherwise =
+              label
+                ([keyed "name", place Middle Middle, ink (choiceInk mark)] <> body 700 18)
+                (T.singleton letter)
