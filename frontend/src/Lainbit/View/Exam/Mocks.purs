@@ -78,7 +78,8 @@ mkMocks = component "ExamMocks" \desk -> React.do
 
     isValid parts = Array.any (\part -> part.right > 0) parts && Array.all (\part -> part.total > 0 && part.right <= part.total) parts
 
-    save { name, parts, essay } = do
+    save { name, parts: written, essay } = do
+      let parts = Array.filter (\part -> part.right > 0) written
       id <- Store.freshId
       Stage.petalsFrom
       desk.touch
