@@ -16,7 +16,7 @@ module Lainbit.Roadmap
   , suggestions
   ) where
 
-import Data.Aeson (FromJSON, ToJSON)
+import Data.Aeson (FromJSON, FromJSONKey, ToJSON, ToJSONKey)
 import Data.Graph (SCC (..), stronglyConnComp)
 import Data.List (sortOn)
 import Data.Map.Strict qualified as Map
@@ -69,7 +69,7 @@ data Track
   | Banking
   | SocialSecurity
   deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
-  deriving anyclass (ToJSON)
+  deriving anyclass (ToJSON, FromJSON, ToJSONKey, FromJSONKey)
 
 trackName :: Track -> Text
 trackName = \case
