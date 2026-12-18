@@ -30,11 +30,12 @@ type Props =
   , markOf :: String -> Mark
   , locked :: Boolean
   , onPick :: String -> Effect Unit
+  , beside :: String -> JSX
   , after :: JSX
   }
 
 paper :: Props -> JSX
-paper { question: q, markOf, locked, onPick, after } = R.article
+paper { question: q, markOf, locked, onPick, beside, after } = R.article
   { key: q.id
   , className: "question"
   , children:
@@ -73,6 +74,7 @@ paper { question: q, markOf, locked, onPick, after } = R.article
                 Just figure | text == "" -> figureOf "option-figure" figure
                 Just figure -> R.span { className: "option-body", children: [ R.span_ (lined text), figureOf "option-figure" figure ] }
                 Nothing -> R.span_ (lined text)
+            , beside letter
             ]
         }
 

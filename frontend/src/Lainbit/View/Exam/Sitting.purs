@@ -187,7 +187,7 @@ taking { timer, now, questions, revise, ask, setAsk, hand, leave } = R.div
         [ R.div
             { className: "sitting-paper"
             , children:
-                [ maybe empty (\q -> paper { question: q, markOf: markOf q, locked: false, onPick: pick q, after: moves q }) current
+                [ maybe empty (\q -> paper { question: q, markOf: markOf q, locked: false, onPick: pick q, beside: const empty, after: moves q }) current
                 ]
             }
         , R.aside
@@ -338,7 +338,7 @@ result mock items questions shown setShown = R.div
   review = R.section_
     [ R.h2_ [ R.text "Correção" ]
     , R.ol { className: "answer-sheet is-graded", children: Array.mapWithIndex cell questions }
-    , maybe empty (\q -> paper { question: q, markOf: markOf q, locked: true, onPick: const (pure unit), after: after q }) current
+    , maybe empty (\q -> paper { question: q, markOf: markOf q, locked: true, onPick: const (pure unit), beside: const empty, after: after q }) current
     ]
 
   cell index q = R.li

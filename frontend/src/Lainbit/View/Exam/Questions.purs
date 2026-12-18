@@ -294,7 +294,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
       _ | not isReady -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
       Nothing -> R.p_ [ R.text "Ainda não temos questões desse jeito. Tente outro assunto ou outro ano." ]
-      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, after: verdict q }
+      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: verdict q }
 
     markOf q letter
       | picked == Nothing = Open

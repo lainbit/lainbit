@@ -247,7 +247,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       _ | not (isJust questions) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
       Nothing -> R.p_ [ R.text "Ainda não temos questões dessa disciplina. Tente outra." ]
-      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, after: verdict q }
+      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: verdict q }
 
     markOf q letter
       | picked == Nothing = Open
