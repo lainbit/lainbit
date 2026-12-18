@@ -44,6 +44,7 @@ import Lainbit.Mobile.Writing (outline)
 import Lainbit.Notes (Page (..))
 import Lainbit.Progress qualified as Progress
 import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
+import Native.Runtime (Window (..))
 import Native.View
 
 journal :: Model -> View Msg
@@ -403,7 +404,12 @@ dayPanel model = do
 calendar :: Model -> [Day] -> View Msg
 calendar model written =
   column
-    [keyed "calendar", width 360, margin 0 0 44 20, corner radius.sheet, fill raised]
+    [ keyed "calendar"
+    , width (min 360 (model.window.across - 2 * gutter))
+    , margin 0 0 44 20
+    , corner radius.sheet
+    , fill raised
+    ]
     [ stack
         [keyed "head", wide, height 124]
         [ image
