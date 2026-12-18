@@ -46,6 +46,7 @@ import Lainbit.Together.Session as Together
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Roadmap, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
+import Lainbit.View.Career (mkCareer)
 import Lainbit.View.Careers (mkCareers)
 import Lainbit.View.Drills (mkDrills)
 import Lainbit.View.Later (later)
@@ -112,6 +113,7 @@ mkApp loaders = do
   examGroup <- mkGroup
   focusSwitch <- mkFocusSwitch
   areas <- mkAreas
+  career <- mkCareer
   careers <- mkCareers
   drills <- mkDrills
   together <- mkTogether
@@ -484,7 +486,7 @@ mkApp loaders = do
       frame = case route of
         Room _ -> "room"
         Trail _ -> "trail"
-        Careers _ -> "trail"
+        Careers _ -> "careers"
         Path -> "path"
         Projects -> "projects"
         Together _ -> "together"
@@ -520,8 +522,8 @@ mkApp loaders = do
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
-        Trail track -> trail { course: Computing, track, plan, teachers, prefer, update: updateTopic, classroom, questionsFor: const 0 }
-        Careers track -> trail { course: CivilService, track, plan, teachers, prefer, update: updateTopic, classroom, questionsFor: \slug -> Bank.countFor slug shelves }
+        Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
+        Careers track -> career { track, plan, teachers, prefer, questionsFor: \slug -> Bank.countFor slug shelves }
         Drills slug -> drills { topic: slug, catalog: plan.topics, today: Days.toIso examDay, onError, onSaved: refreshPages, touch }
         Path -> path { plan, visits, today, pace: Settings.pace settings, setPace: \hours -> changeSettings (Settings.withPace hours settings) }
         Projects -> projects plan
