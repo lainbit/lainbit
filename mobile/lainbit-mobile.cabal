@@ -30,6 +30,11 @@ library
                       Lainbit.Mobile.Notebook
                       Lainbit.Mobile.Pieces
                       Lainbit.Mobile.Rich
+                      Lainbit.Mobile.Screen.Customize
+                      Lainbit.Mobile.Screen.Drawer
+                      Lainbit.Mobile.Screen.Finder
+                      Lainbit.Mobile.Screen.Journal
+                      Lainbit.Mobile.Screen.Library
                       Lainbit.Mobile.Screen.Note
                       Lainbit.Mobile.Session
                       Lainbit.Mobile.Settings
