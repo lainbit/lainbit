@@ -261,6 +261,78 @@
 <path d="M166 40h48M166 56h30" stroke="#fff8ea" stroke-width="5"/>
 </g>
 </symbol>
+<symbol id="CivilService" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(70 188) rotate(0)"/>
+<path d="M132 40h70l22 22v126h-92z" fill="#fff8ea"/>
+<path d="M202 40v22h22"/>
+<path d="M148 78h44M148 96h56M148 114h40" stroke-width="5"/>
+<circle cx="190" cy="152" r="24" fill="var(--tone)"/>
+<path d="M179 152l8 8 14-15" stroke-width="6"/>
+</g>
+</symbol>
+<symbol id="Core" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(70 188) rotate(0)"/>
+<rect x="124" y="156" width="104" height="32" rx="6" fill="var(--outline)"/>
+<rect x="132" y="124" width="92" height="32" rx="6" fill="#fff8ea"/>
+<path d="M146 140h64" stroke-width="5"/>
+<rect x="128" y="92" width="96" height="32" rx="6" fill="var(--tone)"/>
+<circle cx="190" cy="52" r="26" fill="#fff8ea"/>
+<path d="M178 52l9 9 16-18" stroke-width="7"/>
+</g>
+</symbol>
+<symbol id="Courts" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(62 188) rotate(0)"/>
+<path d="M172 44v128" stroke-width="7"/>
+<path d="M140 188l8-16h48l8 16z" fill="var(--outline)"/>
+<path d="M130 64h84" stroke-width="7"/>
+<circle cx="172" cy="40" r="9" fill="var(--tone)"/>
+<path d="M130 64l-18 48M130 64l18 48M214 64l-18 48M214 64l18 48" stroke-width="4"/>
+<path d="M108 112h44q-4 22-22 22t-22-22z" fill="#fff8ea"/>
+<path d="M192 112h44q-4 22-22 22t-22-22z" fill="var(--tone)"/>
+</g>
+</symbol>
+<symbol id="Police" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(70 188) rotate(0)"/>
+<path d="M174 40l52 18v40q0 52-52 84-52-32-52-84V58z" fill="var(--outline)"/>
+<path d="M174 60l36 12v28q0 36-36 60-36-24-36-60V72z" fill="#fff8ea"/>
+<path d="M174 82l8 17 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="var(--tone)" stroke-width="4"/>
+</g>
+</symbol>
+<symbol id="Revenue" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#think" transform="translate(70 188) rotate(0)"/>
+<rect x="128" y="40" width="92" height="148" rx="16" fill="var(--outline)"/>
+<rect x="142" y="54" width="64" height="30" rx="6" fill="var(--tone)"/>
+<circle cx="152" cy="108" r="8" fill="#fff8ea"/><circle cx="174" cy="108" r="8" fill="#fff8ea"/><circle cx="196" cy="108" r="8" fill="#fff8ea"/>
+<circle cx="152" cy="134" r="8" fill="#fff8ea"/><circle cx="174" cy="134" r="8" fill="#fff8ea"/><circle cx="196" cy="134" r="8" fill="#fff8ea"/>
+<circle cx="152" cy="160" r="8" fill="#fff8ea"/><circle cx="174" cy="160" r="8" fill="#fff8ea"/><circle cx="196" cy="160" r="8" fill="var(--tone)"/>
+</g>
+</symbol>
+<symbol id="Banking" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#joy" transform="translate(70 188) rotate(0)"/>
+<path d="M128 150v22q0 12 36 12t36-12v-22" fill="var(--outline)"/>
+<ellipse cx="164" cy="150" rx="36" ry="12" fill="var(--tone)"/>
+<path d="M128 126v22q0 12 36 12t36-12v-22" fill="var(--outline)"/>
+<ellipse cx="164" cy="126" rx="36" ry="12" fill="var(--tone)"/>
+<path d="M128 102v22q0 12 36 12t36-12v-22" fill="var(--outline)"/>
+<ellipse cx="164" cy="102" rx="36" ry="12" fill="var(--tone)"/>
+<circle cx="206" cy="56" r="26" fill="#fff8ea"/>
+<circle cx="206" cy="56" r="13" stroke-width="5"/>
+</g>
+</symbol>
+<symbol id="SocialSecurity" viewBox="0 0 240 200">
+<g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#bear" transform="translate(72 188) rotate(0)"/>
+<path d="M172 98v70q0 14-12 14t-12-10" stroke-width="7"/>
+<path d="M114 98q4-62 58-64 54 2 58 64-10-10-19-10t-20 10q-9-10-19-10t-19 10q-10-10-20-10t-19 10z" fill="var(--tone)"/>
+<path d="M172 34v-10" stroke-width="7"/>
+</g>
+</symbol>
 <symbol id="journal" viewBox="0 0 240 200">
 <g fill="none" stroke="var(--outline)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
 <use href="#bear" transform="translate(82 188) rotate(0)"/>
