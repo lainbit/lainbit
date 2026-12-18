@@ -52,7 +52,7 @@ import Effect.Ref as Ref
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Exam.Careers (careerName)
+import Lainbit.Exam.Careers (careerName, fgvPaper)
 import Lainbit.Fetch as Fetch
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
@@ -330,15 +330,13 @@ bancaOf exam year
   | exam == "bnb" && year >= 2024 = Just "Cesgranrio"
   | exam == "banese" && year >= 2025 = Just "Cesgranrio"
   | exam == "tjdft" && year >= 2022 = Just "FGV"
+  | fgvPaper exam year = Just "FGV"
   | exam == "tjsp" = Just "Vunesp"
   | Array.elem exam cesgranrioExams = Just "Cesgranrio"
-  | Array.elem exam fgvExams = Just "FGV"
   | otherwise = Just "Cebraspe"
 
 cesgranrioExams :: Array String
 cesgranrioExams = [ "bb", "caixa", "basa", "banrisul", "cnu", "cnubloco4", "cnubloco8", "cnubloco8lp" ]
-fgvExams :: Array String
-fgvExams = [ "receita", "trt13", "trt16", "csjt", "sefazes", "pcam" ]
 
 isJudgement :: Question -> Boolean
 isJudgement question = question.options == [ "Certo", "Errado" ]
