@@ -13,15 +13,18 @@ module Lainbit.Store
   , saveProgress
   , loadExam
   , saveExam
+  , loadAnswers
+  , saveAnswers
   ) where
 
 import Control.Concurrent.MVar (MVar, newMVar, withMVar)
 import Control.Monad (when)
-import Data.Aeson (eitherDecodeStrict, encode)
+import Data.Aeson (FromJSON, eitherDecodeStrict, encode)
 import Data.ByteString qualified as BS
 import Data.ByteString.Lazy qualified as LBS
 import Data.Char (chr, digitToInt, isAlphaNum, isHexDigit, ord)
 import Data.List (find, sortOn)
+import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe)
 import Data.Text qualified as T
 import Data.Text.Encoding (decodeUtf8With, encodeUtf8)
@@ -32,6 +35,7 @@ import Lainbit.Exam (Plan, blank)
 import Lainbit.Notes (Page (..), PageName, isJournal, nameKey, sameName)
 import Lainbit.Outline (Block, parse, render)
 import Lainbit.Progress (Progress, emptyProgress)
+import Lainbit.Questions (Answers)
 import Numeric (showHex)
 import System.Directory (createDirectoryIfMissing, doesFileExist, listDirectory, renameFile)
 import System.FilePath (dropExtension, takeExtension, takeFileName, (<.>), (</>))
@@ -136,18 +140,28 @@ saveProgress store progress = do
   writeAtomically (progressPath store) (LBS.toStrict (encode progress))
 
 loadExam :: Store -> IO Plan
-loadExam store = do
-  exists <- doesFileExist path
-  if exists
-    then
-      either (const (blank <$ renameFile path (path <> ".unread"))) pure . eitherDecodeStrict
-        =<< BS.readFile path
-    else pure blank
-  where
-    path = examPath store
+loadExam = salvaged blank . examPath
 
 saveExam :: Store -> Plan -> IO ()
 saveExam store = writeAtomically (examPath store) . LBS.toStrict . encode
+
+loadAnswers :: Store -> IO Answers
+loadAnswers = salvaged Map.empty . answersPath
+
+saveAnswers :: Store -> Answers -> IO ()
+saveAnswers store = writeAtomically (answersPath store) . LBS.toStrict . encode
+
+answersPath :: Store -> FilePath
+answersPath store = store.root </> "answers.json"
+
+salvaged :: FromJSON a => a -> FilePath -> IO a
+salvaged usual path = do
+  exists <- doesFileExist path
+  if exists
+    then
+      either (const (usual <$ renameFile path (path <> ".unread"))) pure . eitherDecodeStrict
+        =<< BS.readFile path
+    else pure usual
 
 examPath :: Store -> FilePath
 examPath store = store.root </> "exam.json"
