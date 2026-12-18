@@ -502,52 +502,60 @@ body.landing {
 .landing-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  margin-top: 32px;
+  gap: 12px;
+  margin-top: 28px;
 
   & li {
     display: grid;
-    grid-template-rows: auto 1fr;
-    overflow: hidden;
+    grid-template-columns: 64px 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 18px;
     border: 1px solid var(--line);
-    border-radius: 22px;
+    border-radius: 18px;
     background: var(--panel);
   }
 
   & figure {
     display: grid;
-    place-items: end center;
-    height: 168px;
+    place-items: center;
+    width: 64px;
+    height: 64px;
     overflow: hidden;
-    background: var(--tone) var(--thumb) center / cover;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--tone) 30%, var(--bg));
   }
 
   & figure img {
-    width: 168px;
-    margin-bottom: -14px;
+    width: 78px;
+    max-width: none;
+    margin-top: 6px;
   }
 
   & li > div {
     display: grid;
-    align-content: start;
-    gap: 6px;
-    padding: 20px 22px 24px;
+    gap: 2px;
+    min-width: 0;
   }
 
   & span {
     color: var(--tone);
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
   }
 
   & h3 {
-    font-size: 23px;
+    font-size: 18px;
   }
 
   & p {
+    display: -webkit-box;
+    overflow: hidden;
     color: var(--muted);
-    font-size: 15px;
-    line-height: 1.5;
+    font-size: 14px;
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
   }
 
   @media (max-width: 960px) {
