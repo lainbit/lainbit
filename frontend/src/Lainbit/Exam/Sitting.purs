@@ -15,7 +15,7 @@ import Prelude
 
 import Data.Array as Array
 import Data.Foldable (sum)
-import Data.Maybe (Maybe(..), fromMaybe, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isNothing, maybe)
 import Data.String (joinWith)
 import Effect (Effect)
 import Foreign.Object (Object)
@@ -44,7 +44,7 @@ type Choice = { label :: String, hint :: String, areas :: Array String, minutes 
 choices :: Array Shelf -> String -> Int -> Array Choice
 choices shelves exam year = days <> whole <> singles
   where
-  here = Array.filter (\shelf -> shelf.exam == exam && shelf.year == year) shelves
+  here = Array.filter (\shelf -> shelf.exam == exam && shelf.year == year && isNothing shelf.edition) shelves
   present = Array.filter (\area -> Array.any (\shelf -> shelf.area == area) here) (map _.id areas)
   countIn wanted = sum (map (\shelf -> min 45 shelf.count) (Array.filter (\shelf -> Array.elem shelf.area wanted) here))
   paced wanted = (countIn wanted * 10 / 3 + 4) / 5 * 5

@@ -45,7 +45,7 @@ derive instance Eq Ask
 questionsFor :: { exam :: String, year :: Int, areas :: Array String, language :: Maybe String } -> Aff (Array Question)
 questionsFor wanted = do
   shelves <- Bank.shelves
-  let here = Array.filter (\shelf -> shelf.exam == wanted.exam && shelf.year == wanted.year && Array.elem shelf.area wanted.areas) shelves
+  let here = Array.filter (\shelf -> shelf.exam == wanted.exam && isNothing shelf.edition && shelf.year == wanted.year && Array.elem shelf.area wanted.areas) shelves
   found <- Array.concat <$> traverse Bank.questionsIn here
   pure (Sitting.ordered { areas: wanted.areas, language: wanted.language } found)
 

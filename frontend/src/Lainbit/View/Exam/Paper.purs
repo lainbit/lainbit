@@ -38,7 +38,7 @@ paper { question: q, markOf, locked, onPick, after } = R.article
   { key: q.id
   , className: "question"
   , children:
-      [ R.p { className: "question-origin", children: [ R.text (Bank.examName q.exam <> " " <> show q.year <> ", questão " <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
+      [ R.p { className: "question-origin", children: [ R.text (Bank.sourceName q <> " " <> show q.year <> ", questão " <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
       , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.support) }
       , R.p { className: "question-statement", children: lined q.statement }
       , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.below) }

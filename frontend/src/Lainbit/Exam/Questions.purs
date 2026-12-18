@@ -23,6 +23,7 @@ module Lainbit.Exam.Questions
   , saveLanguage
   , hasFigureOptions
   , examName
+  , sourceName
   , keyOwner
   , paperName
   , fetchJson
@@ -66,6 +67,7 @@ type Figure = { image :: String, alt :: String, width :: Int, height :: Int }
 type Question =
   { id :: String
   , exam :: String
+  , edition :: Maybe String
   , year :: Int
   , day :: Int
   , booklet :: String
@@ -83,7 +85,7 @@ type Question =
   , key :: String
   }
 
-type Shelf = { exam :: String, year :: Int, area :: String, file :: String, count :: Int, topics :: Object Int }
+type Shelf = { exam :: String, edition :: Maybe String, year :: Int, area :: String, file :: String, count :: Int, topics :: Object Int }
 
 type Answer = { chosen :: String, right :: Boolean, day :: String, area :: String, topics :: Array String, times :: Int, carded :: Boolean }
 
@@ -166,7 +168,7 @@ cardOf question =
   option index text = { indent: 1, text: (if letterAt index == question.answer then "DONE " else "TODO ") <> text }
 
 originOf :: Question -> String
-originOf question = "[" <> examName question.exam <> " " <> show question.year <> ", questão " <> show question.number <> "](" <> question.source <> ")"
+originOf question = "[" <> sourceName question <> " " <> show question.year <> ", questão " <> show question.number <> "](" <> question.source <> ")"
 
 isCarded :: Question -> Array Block -> Boolean
 isCarded question = Array.any (\block -> String.contains (Pattern (originOf question)) block.text)
@@ -187,6 +189,9 @@ examName = case _ of
   "unicamp" -> "Unicamp"
   "unesp" -> "Unesp"
   other -> String.toUpper other
+
+sourceName :: Question -> String
+sourceName question = examName question.exam <> maybe "" (\edition -> " " <> String.toUpper edition) question.edition
 
 keyOwner :: String -> String
 keyOwner = case _ of
