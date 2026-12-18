@@ -122,20 +122,6 @@
 .note-card:active > .art {
   transform: scale(0.98);
 }
-.cover .choice {
-  background: var(--paper);
-  color: var(--ink);
-
-  &:hover {
-    background: #fff;
-    color: var(--ink);
-  }
-
-  &.is-active {
-    background: var(--tone);
-  }
-}
-
 .choice {
   padding: 8px 14px;
   border-radius: 12px;

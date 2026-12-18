@@ -22,6 +22,14 @@
     content: "";
   }
 
+  &:not(.sky, .is-bare) {
+    background: var(--air);
+  }
+
+  &:not(.sky)::before {
+    opacity: 0.7;
+  }
+
   & > .art {
     position: absolute;
     right: var(--spot);
@@ -51,25 +59,6 @@
       max-width: none;
       font-size: clamp(28px, 9.4vw, 37px);
     }
-  }
-
-  &:not(.is-bare) > :is(h1, p, .banner-title) {
-    width: fit-content;
-    background: var(--paper);
-    color: var(--ink);
-  }
-
-  &:not(.is-bare) > :is(h1, .banner-title) {
-    padding: 10px 20px 13px;
-    border-radius: min(20px, var(--radius));
-  }
-
-  &:not(.is-bare) > p {
-    margin: 6px 0 0;
-    padding: 8px 16px 9px;
-    border-radius: min(14px, var(--radius));
-    font-weight: 500;
-    text-wrap: pretty;
   }
 
   & > a {
@@ -125,7 +114,9 @@
   & p {
     margin-top: 10px;
     font-size: 18px;
+    font-weight: 500;
     line-height: 1.45;
+    text-wrap: pretty;
 
     @media (max-width: 760px) {
       font-size: 16px;
@@ -149,13 +140,13 @@
 
   & .actions :is(button, .button).primary {
     padding: 11px 20px;
-    background: var(--ink);
+    background: var(--front);
     color: var(--paper);
     font-size: 16px;
   }
 
   & .actions :is(button, .button).primary:hover {
-    background: #342d44;
+    background: color-mix(in srgb, var(--front) 86%, #fff);
   }
 
   & > .greeting {

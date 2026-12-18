@@ -4,7 +4,7 @@
   --thumb: url(scenery/blue-thumb.webp);
   --ground: #234a88;
   --air: #95cdf8;
-  --front: var(--ink);
+  --front: #0b2a55;
 
   @media (max-width: 520px) {
     --land: url(scenery/blue-small.webp);
@@ -17,7 +17,7 @@
   --thumb: url(scenery/yellow-thumb.webp);
   --ground: #8a4a22;
   --air: #ffd479;
-  --front: var(--ink);
+  --front: #4a2600;
 
   @media (max-width: 520px) {
     --land: url(scenery/yellow-small.webp);
@@ -34,7 +34,7 @@
   --thumb: url(scenery/coral-thumb.webp);
   --ground: #6e2a5a;
   --air: #ffa78b;
-  --front: var(--ink);
+  --front: #560f22;
 
   @media (max-width: 520px) {
     --land: url(scenery/coral-small.webp);
@@ -47,7 +47,7 @@
   --thumb: url(scenery/green-thumb.webp);
   --ground: #185248;
   --air: #92dcbd;
-  --front: var(--ink);
+  --front: #063d33;
 
   @media (max-width: 520px) {
     --land: url(scenery/green-small.webp);
@@ -60,7 +60,7 @@
   --thumb: url(scenery/orange-thumb.webp);
   --ground: #7a2d3a;
   --air: #ffb771;
-  --front: var(--ink);
+  --front: #55220a;
 
   @media (max-width: 520px) {
     --land: url(scenery/orange-small.webp);
@@ -73,7 +73,7 @@
   --thumb: url(scenery/pink-thumb.webp);
   --ground: #6d2b64;
   --air: #ffb0cf;
-  --front: var(--ink);
+  --front: #5c1240;
 
   @media (max-width: 520px) {
     --land: url(scenery/pink-small.webp);
@@ -86,7 +86,7 @@
   --thumb: url(scenery/lime-thumb.webp);
   --ground: #265a36;
   --air: #cbe883;
-  --front: var(--ink);
+  --front: #27400a;
 
   @media (max-width: 520px) {
     --land: url(scenery/lime-small.webp);
@@ -99,7 +99,7 @@
   --thumb: url(scenery/sand-thumb.webp);
   --ground: #60402f;
   --air: #ecd09a;
-  --front: var(--ink);
+  --front: #44300f;
 
   @media (max-width: 520px) {
     --land: url(scenery/sand-small.webp);

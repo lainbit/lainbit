@@ -80,12 +80,13 @@
 
   & p {
     max-width: 480px;
-    margin-top: 6px;
+    margin-top: 18px;
+    line-height: 1.6;
   }
 
   & .actions {
-    gap: 6px;
-    margin-top: 14px;
+    gap: 4px 24px;
+    margin-top: 32px;
   }
 
   & .actions .primary {
@@ -94,9 +95,19 @@
   }
 
   & .actions button.quiet {
-    padding: 14px 20px;
+    padding: 14px 0;
+    background: none;
+    color: var(--front);
     font-size: 16px;
     font-weight: 600;
+    backdrop-filter: none;
+
+    &:hover {
+      background: none;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
   }
 
   @media (min-width: 761px) {
@@ -114,10 +125,11 @@
 
     & p {
       max-width: none;
+      margin-top: 14px;
     }
 
     & .actions {
-      margin-top: 12px;
+      margin-top: 24px;
     }
   }
 }

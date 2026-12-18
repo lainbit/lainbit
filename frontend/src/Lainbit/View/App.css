@@ -326,10 +326,8 @@
     }
   }
 
-  main:has(.cover, .banner:not(.is-bare)) > & {
-    padding: 2px 8px 3px;
-    border-radius: min(12px, var(--radius));
-    background: var(--paper);
+  main:has(.cover.tone-purple, .tone-purple > :is(.cover, .banner)) > & {
+    color: var(--paper);
   }
 
   main:has(.banner.is-bare) > & {

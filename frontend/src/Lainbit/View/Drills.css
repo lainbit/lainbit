@@ -335,11 +335,7 @@
   display: inline-flex;
   gap: 2px;
   align-items: center;
-  margin: 0 0 6px;
-  padding: 5px 14px 6px;
-  border-radius: min(12px, var(--radius));
-  background: var(--paper);
-  color: var(--ink);
+  margin: 0 0 10px;
   font-size: 15px;
   text-decoration: none;
 
