@@ -59,7 +59,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
               , kicker
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
-              , if course == Computing && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (words.topic.lectures (Array.length topic.lessons) <> lectureTime [ topic ] <> courseTeacher) ] } else empty
+              , if course /= Enem && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (words.topic.lectures (Array.length topic.lessons) <> lectureTime [ topic ] <> courseTeacher) ] } else empty
               , R.div { className: "actions", children: actions }
               , if topic.status == Learned then returning topic else empty
               , look.art
@@ -93,27 +93,35 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
 
   kicker
     | course == Enem = R.a { href: href (Exam Subjects), children: [ R.text (courseName course) ] }
+    | course == CivilService = R.div
+        { className: "topic-kicker"
+        , children:
+            [ R.a { href: href (Careers ""), children: [ R.text (courseName course) ] }
+            , R.a { href: href (Careers topic.track), children: [ R.text trackName ] }
+            ]
+        }
     | otherwise = R.div
         { className: "topic-kicker"
         , children:
             [ case topic.stage of
                 Just number -> R.a { href: href Path, children: [ R.text (words.path.semester number) ] }
                 Nothing -> R.span_ [ R.text words.topic.elective ]
-            , R.a { href: href (Trail topic.track), children: [ R.text (maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)) ] }
+            , R.a { href: href (Trail topic.track), children: [ R.text trackName ] }
             ]
         }
 
+  trackName = maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)
   course = maybe Computing _.course (Array.find (\t -> t.track == topic.track) plan.tracks)
   learn = Stage.shower *> mark (Just "Done")
   mark value = update topic.slug { mark: value, doneGoals: goalsDone topic }
 
   practice
-    | questions == 0 || course /= Enem = empty
+    | questions == 0 || course == Computing = empty
     | otherwise = R.section_
         [ R.h2_ [ R.text words.topic.practice ]
         , R.p_
             [ R.a
-                { href: href (Exam (Questions topic.slug))
+                { href: href (if course == CivilService then Drills topic.slug else Exam (Questions topic.slug))
                 , children: [ R.text (words.topic.answer questions) ]
                 }
             ]

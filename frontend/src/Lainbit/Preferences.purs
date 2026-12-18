@@ -21,6 +21,7 @@ import Lainbit.Types (Course(..))
 loadCourse :: Effect (Maybe Course)
 loadCourse = Storage.readText courseKey <#> case _ of
   Just "computacao" -> Just Computing
+  Just "concursos" -> Just CivilService
   Just _ -> Just Enem
   Nothing -> Nothing
 
@@ -28,6 +29,7 @@ keepCourse :: Course -> Effect Unit
 keepCourse course = Storage.writeText courseKey case course of
   Computing -> "computacao"
   Enem -> "enem"
+  CivilService -> "concursos"
 
 loadSidebarHidden :: Effect Boolean
 loadSidebarHidden = eq (Just "escondida") <$> Storage.readText sidebarKey

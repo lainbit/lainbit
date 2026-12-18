@@ -1,4 +1,4 @@
-module Lainbit.View.Exam.Questions (mkQuestions) where
+module Lainbit.View.Exam.Questions (mkQuestions, addCard) where
 
 import Prelude
 
@@ -145,7 +145,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
     pure (pure unit)
 
   let
-    scores = Bank.scores answers
+    scores = Bank.scores (Object.filter (\a -> a.area /= "careers") answers)
     total = Array.length (Object.values answers)
     rights = Array.length (Array.filter _.right (Object.values answers))
     weak = Array.take 3 (Array.filter (\s -> s.total >= 2 && s.right * 10 < s.total * 7) scores)

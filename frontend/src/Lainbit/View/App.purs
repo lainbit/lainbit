@@ -44,6 +44,8 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
+import Lainbit.View.Careers (mkCareers)
+import Lainbit.View.Drills (mkDrills)
 import Lainbit.View.Later (later)
 import Lainbit.View.Folder (folderNote, folderSection, isSaving, useFolders)
 import Lainbit.View.Copies (copies, copyRow)
@@ -104,6 +106,8 @@ mkApp loaders = do
   examGroup <- mkGroup
   focusSwitch <- mkFocusSwitch
   areas <- mkAreas
+  careers <- mkCareers
+  drills <- mkDrills
   savedExam <- ExamStore.load
   savedRecent <- Preferences.loadRecent
   savedHidden <- Preferences.loadSidebarHidden
@@ -283,6 +287,8 @@ mkApp loaders = do
       setFinishedTopic Nothing
       case route of
         Trail _ -> keepCourse Computing
+        Careers _ -> keepCourse CivilService
+        Drills _ -> keepCourse CivilService
         Path -> keepCourse Computing
         Projects -> keepCourse Computing
         Exam _ -> keepCourse Enem
@@ -408,12 +414,15 @@ mkApp loaders = do
           }
 
       longtimeComputing = savedCourse == Just Computing
-      newcomerFocus = if longtimeComputing then Focus.Both else Focus.Only Enem
-      focus = if isBrazilian then fromMaybe newcomerFocus (Settings.focus settings) else Focus.Only Computing
+      newcomerFocus = case savedCourse of
+        Just CivilService -> Focus.only CivilService
+        _ | longtimeComputing -> Focus.toggle Computing (Focus.only Enem)
+        _ -> Focus.only Enem
+      focus = if isBrazilian then fromMaybe newcomerFocus (Settings.focus settings) else Focus.only Computing
       studies = Focus.studies focus
-      studied = case focus of
-        Focus.Only only -> only
-        Focus.Both -> course
+      studied = case Focus.courses focus of
+        [ only ] -> only
+        _ -> course
       setFocus chosen = changeSettings (Settings.withFocus chosen settings)
 
       inExam = case route of
@@ -423,6 +432,8 @@ mkApp loaders = do
       shownCourse = case route of
         Exam _ -> Just Enem
         Trail _ -> Just Computing
+        Careers _ -> Just CivilService
+        Drills _ -> Just CivilService
         Path -> Just Computing
         Projects -> Just Computing
         Topic slug -> courseOf (\t -> t.slug == slug)
@@ -436,9 +447,20 @@ mkApp loaders = do
       frame = case route of
         Room _ -> "room"
         Trail _ -> "trail"
+        Careers _ -> "trail"
         Path -> "path"
         Projects -> "projects"
         _ -> Route.href route
+
+      isDrill = case route of
+        Drills _ -> true
+        _ -> false
+
+      careerTrack = case route of
+        Careers track -> track
+        Topic slug -> maybe "" _.track (Array.find (\t -> t.slug == slug) plan.topics)
+        Room { slug } -> maybe "" _.track (Array.find (\t -> t.slug == slug) plan.topics)
+        _ -> ""
 
       computingCorner = case route of
         Path -> Just OnPath
@@ -460,7 +482,9 @@ mkApp loaders = do
         Welcome -> start { focus, setFocus, ready: examPlan.ready }
         Library -> library { pages, topics: plan.topics, asGraph: false, onNew: create Nothing }
         Graph -> library { pages, topics: plan.topics, asGraph: true, onNew: create Nothing }
-        Trail track -> trail { track, plan, teachers, prefer, update: updateTopic, classroom }
+        Trail track -> trail { course: Computing, track, plan, teachers, prefer, update: updateTopic, classroom }
+        Careers track -> trail { course: CivilService, track, plan, teachers, prefer, update: updateTopic, classroom }
+        Drills slug -> drills { topic: slug, catalog: plan.topics, today: Days.toIso examDay, onError, onSaved: refreshPages, touch }
         Path -> path { plan, visits, today, pace: Settings.pace settings, setPace: \hours -> changeSettings (Settings.withPace hours settings) }
         Projects -> projects plan
         Room lesson -> lessonRoom lesson
@@ -529,6 +553,7 @@ mkApp loaders = do
                   [ if isBrazilian then focusSwitch { focus, choose: setFocus } else empty
                   , places { route, stats: waiting, facts: factsLeft }
                   , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
+                  , if studies CivilService then careers { here: careerTrack, drilling: isDrill, inside: shownCourse == Just CivilService, tracks: plan.tracks } else empty
                   , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]
               , foot: if Device.active then copyRow (folderNote folders) ownCopies else empty
@@ -617,6 +642,11 @@ topBar { route, shownCourse, studies, stats, hidden, onSidebar, onSearch, custom
                   , href: Route.href Path
                   , children: [ R.text words.computing ]
                   }
+              , if not (studies CivilService) then empty else R.a
+                  { className: if shownCourse == Just CivilService then "tab is-active" else "tab"
+                  , href: Route.href (Careers "")
+                  , children: [ R.text "Concursos" ]
+                  }
               ]
           }
       , R.button { className: "search-button", type: "button", title: words.search <> " (Ctrl+K)", onClick: handler_ onSearch, children: [ Icon.search ] }
@@ -654,7 +684,10 @@ breadcrumbs pages course = case _ of
     | isJust (journalDay name) -> trailTo [ { label: words.journal, target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> trailTo [ if course == Enem then { label: "Matérias", target: Exam Subjects } else { label: words.computing, target: Path } ] (if course == Enem then "Assunto" else words.course)
+  Topic _ -> case course of
+    Enem -> trailTo [ { label: "Matérias", target: Exam Subjects } ] "Assunto"
+    CivilService -> trailTo [ { label: "Concursos", target: Careers "" } ] "Disciplina"
+    Computing -> trailTo [ { label: words.computing, target: Path } ] words.course
   _ -> empty
   where
   library = { label: words.pages, target: Library }

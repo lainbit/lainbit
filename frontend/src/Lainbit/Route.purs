@@ -37,6 +37,8 @@ data Route
   | Graph
   | Path
   | Trail String
+  | Careers String
+  | Drills String
   | Projects
   | Topic String
   | Room { slug :: String, video :: String }
@@ -100,6 +102,10 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "computacao", "projetos" ] -> Projects
   [ "#", "trilha" ] -> Trail ""
   [ "#", "trilha", track ] -> Trail track
+  [ "#", "concursos" ] -> Careers ""
+  [ "#", "concursos", "questoes" ] -> Drills ""
+  [ "#", "concursos", "questoes", slug ] -> Drills (decodeSegment slug)
+  [ "#", "concursos", track ] -> Careers track
   [ "#", "assunto", slug ] -> Topic (decodeSegment slug)
   [ "#", "aula", video ] -> Room { slug: "", video: decodeSegment video }
   [ "#", "aula", slug, video ] -> Room { slug: decodeSegment slug, video: decodeSegment video }
@@ -134,6 +140,10 @@ href = case _ of
   Projects -> "#/computacao/projetos"
   Trail "" -> "#/trilha"
   Trail track -> "#/trilha/" <> track
+  Careers "" -> "#/concursos"
+  Drills "" -> "#/concursos/questoes"
+  Drills slug -> "#/concursos/questoes/" <> encodeSegment slug
+  Careers track -> "#/concursos/" <> track
   Topic slug -> "#/assunto/" <> encodeSegment slug
   Room { slug: "", video } -> "#/aula/" <> encodeSegment video
   Room { slug, video } -> "#/aula/" <> encodeSegment slug <> "/" <> encodeSegment video

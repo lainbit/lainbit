@@ -98,6 +98,7 @@ view seen stats = R.div
       , calendar stats.heatmap
       , courseTracks Enem
       , courseTracks Computing
+      , courseTracks CivilService
       ]
   }
   where
@@ -370,7 +371,7 @@ weakTopics :: Seen -> Array Weak
 weakTopics { exam, answers } = Array.take 3 (Array.sortBy weaker (Array.filter (\s -> s.total >= 2 && s.right < s.total) merged))
   where
   paper = Array.filter (\d -> d.origin == Paper) exam.drills
-  merged = map (\(Tuple slug s) -> { slug, right: s.right, total: s.total }) (Object.toUnfoldable (foldl addPaper (Object.fromFoldable (map (\s -> Tuple s.slug { right: s.right, total: s.total }) (scores answers))) paper))
+  merged = map (\(Tuple slug s) -> { slug, right: s.right, total: s.total }) (Object.toUnfoldable (foldl addPaper (Object.fromFoldable (map (\s -> Tuple s.slug { right: s.right, total: s.total }) (scores (Object.filter (\a -> a.area /= "careers") answers)))) paper))
   addPaper found d = if d.topic == "" then found else Object.alter (\old -> Just (maybe { right: d.right, total: d.done } (\o -> { right: o.right + d.right, total: o.total + d.done }) old)) d.topic found
   weaker a b = compare (a.right * b.total) (b.right * a.total) <> compare b.total a.total
 
@@ -504,7 +505,10 @@ trackRow :: Course -> Track -> JSX
 trackRow course t = R.a
   { key: t.track
   , className: "track-row " <> (Look.track t.track).tone
-  , href: href (if course == Enem then Exam Subjects else Trail t.track)
+  , href: href case course of
+      Enem -> Exam Subjects
+      CivilService -> Careers t.track
+      Computing -> Trail t.track
   , children:
       [ R.span { className: "track-name", children: [ R.text t.name ] }
       , R.span

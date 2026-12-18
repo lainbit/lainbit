@@ -5,7 +5,7 @@ import Prelude
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Art (art, edge)
-import Lainbit.Focus (Focus(..), studies, toggle)
+import Lainbit.Focus (Focus, courses, studies, toggle)
 import Lainbit.Route (Corner(..), Route(..), navigate)
 import Lainbit.Types (Course(..))
 import Lainbit.View.Icon as Icon
@@ -34,7 +34,7 @@ start { focus, setFocus, ready } = R.div
           , children:
               [ R.section_
                   [ R.h2_ [ R.text "O que você está estudando?" ]
-                  , R.p { className: "setup-note", children: [ R.text "Pode marcar os dois. Dá pra mudar depois." ] }
+                  , R.p { className: "setup-note", children: [ R.text "Pode marcar mais de um. Dá pra mudar depois." ] }
                   , R.div { className: "welcome-choices", children: map area focusOptions }
                   ]
               , R.div
@@ -65,10 +65,12 @@ start { focus, setFocus, ready } = R.div
 
   paint Enem = { tone: "tone-orange", art: "flame", hint: "Enem, Fuvest e outras provas, com um pouquinho por dia" }
   paint Computing = { tone: "tone-purple", art: "Algorithms", hint: "Tudo de uma faculdade de computação, em cursos gratuitos" }
+  paint CivilService = { tone: "tone-blue", art: "CivilService", hint: "As básicas de todo edital e as disciplinas de cada carreira, em cursos gratuitos" }
 
   go = do
     setFocus focus
-    navigate case focus of
-      Only Computing -> Path
+    navigate case courses focus of
+      [ Computing ] -> Path
+      [ CivilService ] -> Careers ""
       _ | not ready -> Exam Setup
       _ -> Journal

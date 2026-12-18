@@ -53,7 +53,7 @@ type Words =
   , guides :: String
   , dock :: String
   , focus :: String
-  , focusChoices :: { exam :: String, computing :: String, both :: String }
+  , focusChoices :: { exam :: String, computing :: String, both :: String, civilService :: String }
   , start :: String
   , startChoices :: { journal :: String, pages :: String, computing :: String, exam :: String }
   , week :: String
@@ -129,7 +129,7 @@ pt =
   , guides: "Linhas de nível"
   , dock: "Barra fixa de escrita"
   , focus: "O que você estuda"
-  , focusChoices: { exam: "Vestibular", computing: "Computação", both: "Os dois" }
+  , focusChoices: { exam: "Vestibular", computing: "Computação", both: "Vestibular e Computação", civilService: "Concursos" }
   , start: "Abrir o app em"
   , startChoices: { journal: "Diário", pages: "Páginas", computing: "Computação", exam: "Vestibular" }
   , week: "Semana"
@@ -202,7 +202,7 @@ en =
   , guides: "Indent guides"
   , dock: "Pinned writing bar"
   , focus: "What you study"
-  , focusChoices: { exam: "Entrance exam", computing: "Computing", both: "Both" }
+  , focusChoices: { exam: "Entrance exam", computing: "Computing", both: "Entrance exam and Computing", civilService: "Civil service exams" }
   , start: "Open the app on"
   , startChoices: { journal: "Journal", pages: "Pages", computing: "Computing", exam: "Entrance exam" }
   , week: "Week"

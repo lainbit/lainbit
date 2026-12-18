@@ -28,7 +28,8 @@ import React.Basic.Hooks as React
 import Lainbit.Words.Study (words)
 
 type Props =
-  { track :: String
+  { course :: Course
+  , track :: String
   , plan :: Roadmap
   , teachers :: Teachers
   , prefer :: String -> Maybe String -> Effect Unit
@@ -50,16 +51,16 @@ unfoldedId :: String
 unfoldedId = "unfolded-topic"
 
 trail :: Props -> String -> (String -> Effect Unit) -> JSX
-trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
+trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
   { className: "trail"
   , children:
       [ R.header
-          { className: "cover tone-green"
+          { className: "cover " <> cover.tone
           , children:
               [ edge
-              , art "Foundations"
-              , R.h1_ [ R.text words.trail.areas ]
-              , R.p_ [ R.text (words.trail.lead (Array.length own)) ]
+              , art cover.art
+              , R.h1_ [ R.text cover.title ]
+              , R.p_ [ R.text cover.lead ]
               , maybe empty begin next
               ]
           }
@@ -68,7 +69,12 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
       ]
   }
   where
-  own = Array.filter (\t -> t.course == Computing) tracks
+  own = Array.filter (\t -> t.course == course) tracks
+  careers = course == CivilService
+  cover
+    | careers = { tone: "tone-blue", art: "CivilService", title: "Concursos públicos", lead: "Comece pelas básicas, que caem em quase todo edital. Depois escolha a carreira e siga as disciplinas dela, cada uma com um curso gratuito completo." }
+    | otherwise = { tone: "tone-green", art: "Foundations", title: words.trail.areas, lead: words.trail.lead (Array.length own) }
+  areaRoute = if careers then Careers else Trail
   ours = own >>= \t -> Array.filter (\topic -> topic.track == t.track) topics
   inOrder = Array.sortWith (fromMaybe top <<< _.step) ours
   next = Array.find (\t -> t.status == Learning) inOrder <|> Array.find (\t -> t.status == Available) inOrder
@@ -80,7 +86,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
   tile track = R.a
     { key: track.track
     , className: "area-tile " <> look.tone <> (if track.track == chosen then " is-chosen" else "")
-    , href: href (Trail track.track)
+    , href: href (areaRoute track.track)
     , _aria: if track.track == chosen then Object.singleton "current" "page" else Object.empty
     , children:
         [ R.span { className: "area-tile-art", children: [ look.art ] }
@@ -114,7 +120,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
             , children:
                 [ R.header_
                     [ R.h2_ [ R.text track.name ]
-                    , R.p_ [ R.text (if track.learned == 0 then counted inTrack else words.trail.learned track.learned track.total) ]
+                    , R.p_ [ R.text (if track.learned == 0 then counted careers inTrack else words.trail.learned track.learned track.total) ]
                     , teacherChoice track (Teachers.available inTrack)
                     ]
                 , R.div
@@ -173,7 +179,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
 
   numbered step = R.span { className: "stop-step", children: [ R.text (show step) ] }
 
-  optional topic = if isNothing topic.step then R.small_ [ R.text words.trail.elective ] else empty
+  optional topic = if isNothing topic.step && not careers then R.small_ [ R.text words.trail.elective ] else empty
 
   badge = case _ of
     Learned -> R.span { className: "stop-check", children: [ Icon.check ] }
@@ -206,8 +212,8 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
 
   teacherOption name = { value: name, label: name, hint: "" }
 
-counted :: Array Topic -> String
-counted topics = words.trail.subjects { total: Array.length topics, optional: Array.length (Array.filter (isNothing <<< _.step) topics) }
+counted :: Boolean -> Array Topic -> String
+counted careers topics = words.trail.subjects { total: Array.length topics, optional: if careers then 0 else Array.length (Array.filter (isNothing <<< _.step) topics) }
 
 areaId :: String -> String
 areaId track = "area-" <> track

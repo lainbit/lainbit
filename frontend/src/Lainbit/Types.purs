@@ -10,7 +10,7 @@ import Lainbit.Named (decodeNamed)
 import Lainbit.Properties (Properties)
 import Lainbit.Words.Study (words)
 
-data Course = Computing | Enem
+data Course = Computing | Enem | CivilService
 
 derive instance Eq Course
 derive instance Generic Course _
@@ -19,12 +19,13 @@ instance Show Course where
   show = genericShow
 
 instance DecodeJson Course where
-  decodeJson = decodeNamed [ Computing, Enem ] show
+  decodeJson = decodeNamed [ Computing, Enem, CivilService ] show
 
 courseName :: Course -> String
 courseName = case _ of
   Computing -> words.computing
   Enem -> "ENEM"
+  CivilService -> "Concursos"
 
 data Status = Locked | Available | Learning | Learned
 

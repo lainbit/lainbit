@@ -3,8 +3,8 @@ module Lainbit.View.Places (focusOptions, focusMarks, mkFocusSwitch, places) whe
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..), fromMaybe)
-import Lainbit.Focus (Focus(..), studies, toggle)
+import Data.Maybe (Maybe(..))
+import Lainbit.Focus (Focus, courses, studies, toggle)
 import Lainbit.Types (Course(..), Stats)
 import Lainbit.View.Icon as Icon
 import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
@@ -62,11 +62,15 @@ focusOptions :: Array Option
 focusOptions =
   [ { course: Enem, title: "Vestibular", hint: "Enem, Fuvest e outras", marks: [ "is-flame" ] }
   , { course: Computing, title: "Computação", hint: "Curso de faculdade", marks: [ "is-laptop" ] }
+  , { course: CivilService, title: "Concursos", hint: "Básicas e carreiras públicas", marks: [ "is-scroll" ] }
   ]
 
 focusMarks :: Array String -> JSX
 focusMarks marks = R.span
-  { className: "focus-marks" <> if Array.length marks > 1 then " is-pair" else ""
+  { className: "focus-marks" <> case Array.length marks of
+      1 -> ""
+      2 -> " is-pair"
+      _ -> " is-pair is-trio"
   , children: map (\mark -> R.span { key: mark, className: "focus-mark " <> mark, children: [] }) marks
   }
 
@@ -86,11 +90,13 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
     else pure (pure unit)
 
   let
-    current = fromMaybe { course: Enem, title: "Vestibular e Computação", hint: "", marks: [ "is-flame", "is-laptop" ] } (Array.find (\o -> focus == Only o.course) focusOptions)
+    chosen = Array.filter (\o -> studies focus o.course) focusOptions
+
+    current = { title: titled (map _.title chosen), marks: Array.concatMap _.marks chosen }
 
     isOn o = studies focus o.course
 
-    isLast o = focus == Only o.course
+    isLast o = courses focus == [ o.course ]
 
     option o = R.li
       { key: o.title
@@ -132,7 +138,7 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
         , if isOpen then R.div
             { className: "focus-options"
             , children:
-                [ R.p { className: "focus-hint", children: [ R.text "Pode marcar as duas." ] }
+                [ R.p { className: "focus-hint", children: [ R.text "Pode marcar mais de uma." ] }
                 , R.ul { role: "menu", children: map option focusOptions }
                 , R.button { type: "button", className: "focus-done", onClick: handler_ (setOpen false), children: [ R.text "Pronto" ] }
                 ]
@@ -140,3 +146,8 @@ mkFocusSwitch = component "FocusSwitch" \{ focus, choose } -> React.do
           else empty
         ]
     }
+
+titled :: Array String -> String
+titled names = case Array.unsnoc names of
+  Just { init, last } | not (Array.null init) -> Array.intercalate ", " init <> " e " <> last
+  _ -> Array.intercalate "" names

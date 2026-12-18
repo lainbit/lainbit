@@ -38,7 +38,7 @@ paper { question: q, markOf, locked, onPick, after } = R.article
   { key: q.id
   , className: "question"
   , children:
-      [ R.p { className: "question-origin", children: [ R.text (Bank.sourceName q <> " " <> show q.year <> ", questão " <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
+      [ R.p { className: "question-origin", children: [ R.text (Bank.sourceName q <> " " <> show q.year <> (if Bank.isJudgement q then ", item " else ", questão ") <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
       , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.support) }
       , R.p { className: "question-statement", children: lined q.statement }
       , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.below) }
@@ -68,7 +68,7 @@ paper { question: q, markOf, locked, onPick, after } = R.article
         , _aria: Object.singleton "pressed" (if markOf letter == Picked then "true" else "false")
         , onClick: handler_ (onPick letter)
         , children:
-            [ R.span { className: "option-letter", children: [ R.text letter ] }
+            [ R.span { className: "option-letter", children: [ R.text (Bank.shownLetter q letter) ] }
             , case imageOf index of
                 Just figure | text == "" -> figureOf "option-figure" figure
                 Just figure -> R.span { className: "option-body", children: [ R.span_ (lined text), figureOf "option-figure" figure ] }

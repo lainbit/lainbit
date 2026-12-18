@@ -1,0 +1,37 @@
+.careers .exam-mark {
+  &.is-Core {
+    background-image: url(art/Core.webp);
+    background-position: -14.6px -3.8px;
+    background-size: 37.6px auto;
+  }
+
+  &.is-Courts {
+    background-image: url(art/Courts.webp);
+    background-position: -14.8px -4.7px;
+    background-size: 38.8px auto;
+  }
+
+  &.is-Police {
+    background-image: url(art/Police.webp);
+    background-position: -18.0px -6.8px;
+    background-size: 42.7px auto;
+  }
+
+  &.is-Revenue {
+    background-image: url(art/Revenue.webp);
+    background-position: -16.8px -6.5px;
+    background-size: 41.1px auto;
+  }
+
+  &.is-Banking {
+    background-image: url(art/Banking.webp);
+    background-position: -16.6px -4.6px;
+    background-size: 39.5px auto;
+  }
+
+  &.is-SocialSecurity {
+    background-image: url(art/SocialSecurity.webp);
+    background-position: -14.6px -3.5px;
+    background-size: 38.5px auto;
+  }
+}

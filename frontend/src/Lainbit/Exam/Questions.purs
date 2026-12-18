@@ -24,6 +24,10 @@ module Lainbit.Exam.Questions
   , hasFigureOptions
   , examName
   , sourceName
+  , bancaOf
+  , isJudgement
+  , shownLetter
+  , answerLabel
   , keyOwner
   , paperName
   , fetchJson
@@ -157,7 +161,7 @@ cardOf :: Question -> Array Block
 cardOf question =
   [ { indent: 0, text: joinWith "\n\n" ([ originOf question ] <> context <> figureNote <> [ question.statement ] <> after) <> " #card" } ]
     <> Array.mapWithIndex option question.options
-    <> [ { indent: 1, text: "Gabarito oficial " <> keyOwner question.exam <> ": " <> question.answer } ]
+    <> [ { indent: 1, text: "Gabarito oficial " <> keyOwner question.exam <> ": " <> answerLabel question } ]
   where
   textsOf pieces = Array.mapMaybe _.text (Array.filter (\piece -> piece.kind /= Just "source") pieces)
   texts = textsOf (fromMaybe [] question.support)
@@ -168,7 +172,7 @@ cardOf question =
   option index text = { indent: 1, text: (if letterAt index == question.answer then "DONE " else "TODO ") <> text }
 
 originOf :: Question -> String
-originOf question = "[" <> sourceName question <> " " <> show question.year <> ", questão " <> show question.number <> "](" <> question.source <> ")"
+originOf question = "[" <> sourceName question <> " " <> show question.year <> (if isJudgement question then ", item " else ", questão ") <> show question.number <> "](" <> question.source <> ")"
 
 isCarded :: Question -> Array Block -> Boolean
 isCarded question = Array.any (\block -> String.contains (Pattern (originOf question)) block.text)
@@ -188,6 +192,10 @@ examName = case _ of
   "fuvest" -> "Fuvest"
   "unicamp" -> "Unicamp"
   "unesp" -> "Unesp"
+  "caixa" -> "Caixa"
+  "receita" -> "Receita Federal"
+  "tjsp" -> "TJ-SP"
+  "trt8" -> "TRT-8"
   other -> String.toUpper other
 
 sourceName :: Question -> String
@@ -199,7 +207,37 @@ keyOwner = case _ of
   "fuvest" -> "da Fuvest"
   "unicamp" -> "da Comvest"
   "unesp" -> "da Vunesp"
-  other -> "da " <> examName other
+  other -> case bancaOf other of
+    Just "Cebraspe" -> "do Cebraspe"
+    Just banca -> "da " <> banca
+    Nothing -> "da " <> examName other
+
+bancaOf :: String -> Maybe String
+bancaOf = case _ of
+  "pf" -> Just "Cebraspe"
+  "prf" -> Just "Cebraspe"
+  "inss" -> Just "Cebraspe"
+  "bb" -> Just "Cesgranrio"
+  "caixa" -> Just "Cesgranrio"
+  "tjsp" -> Just "Vunesp"
+  "trt8" -> Just "Cebraspe"
+  "receita" -> Just "FGV"
+  other
+    | String.take 3 other == "trt" -> Just "FCC"
+    | otherwise -> Nothing
+
+isJudgement :: Question -> Boolean
+isJudgement question = question.options == [ "Certo", "Errado" ]
+
+shownLetter :: Question -> String -> String
+shownLetter question letter
+  | isJudgement question = if letter == "A" then "C" else "E"
+  | otherwise = letter
+
+answerLabel :: Question -> String
+answerLabel question
+  | isJudgement question = if question.answer == "A" then "Certo" else "Errado"
+  | otherwise = question.answer
 
 paperName :: Question -> String
 paperName question = case question.exam of

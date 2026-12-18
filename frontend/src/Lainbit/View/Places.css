@@ -108,6 +108,25 @@
     right: 2px;
     bottom: 3px;
   }
+
+  &.is-trio > .focus-mark {
+    scale: 0.8;
+  }
+
+  &.is-trio > .focus-mark:first-child {
+    top: 0;
+    left: 0;
+  }
+
+  &.is-trio > .focus-mark:nth-child(2) {
+    top: 0;
+    right: 0;
+  }
+
+  &.is-trio > .focus-mark:last-child {
+    right: 7px;
+    bottom: 0;
+  }
 }
 
 .focus-mark {
@@ -126,6 +145,17 @@
     background-image: url(art/Algorithms.webp);
     background-position: -1.3px 0.4px;
     background-size: 33.4px auto;
+  }
+
+  &.is-scroll {
+    background-image: url(art/CivilService.webp);
+    background-position: -18.8px -7px;
+    background-size: 44.2px auto;
+  }
+
+  .is-pair > &.is-scroll {
+    background-position: -16.1px -6px;
+    background-size: 37.9px auto;
   }
 
   .is-pair > &.is-flame {
