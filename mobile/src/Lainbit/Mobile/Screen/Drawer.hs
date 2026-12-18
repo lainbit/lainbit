@@ -105,12 +105,21 @@ drawer model =
         , spot "exam-week" "Semana" (here == Just (Vestibular Week)) (Tab (Vestibular Week)) []
         , spot "exam-subjects" "Matérias" (here == Just (Vestibular Subjects)) (Tab (Vestibular Subjects)) []
         , spot
+            "exam-essays"
+            "Redação"
+            (here == Just (Vestibular Essays) || isComposing here)
+            (Tab (Vestibular Essays))
+            []
+        , spot
             "exam-questions"
             "Questões"
             (here == Just (Vestibular Questions))
             (Tab (Vestibular Questions))
             []
         ]
+    isComposing = \case
+      Just (Vestibular (Composing _)) -> True
+      _ -> False
     remaining = length (Exam.pending model.today model.progress model.exam)
     countdown = case Exam.daysUntil model.today model.exam of
       Nothing -> Nothing

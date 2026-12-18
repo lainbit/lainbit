@@ -20,9 +20,12 @@ import Data.Text (Text)
 import Data.Time.Calendar (Day)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Editor qualified as Editor
+import Lainbit.Essay (Skill, Theme)
 import Lainbit.Exam (Board)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Atlas (Chart, chart)
+import Lainbit.Mobile.Clock (Clock)
+import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice (Practice, Training, idle)
@@ -51,8 +54,8 @@ data Screen
   | Vestibular Corner
   deriving stock (Show, Eq)
 
-data Corner = Today | Week | Subjects | Questions | Setup
-  deriving stock (Show, Eq)
+data Corner = Today | Week | Subjects | Essays | Composing Int | Questions | Setup
+  deriving stock (Show, Read, Eq)
 
 data Watch = Watched | Skipped | Unhelpful
   deriving stock (Show, Read, Eq, Enum, Bounded)
@@ -78,6 +81,7 @@ data ExamChoice
   | MonthOf Board Day
   | YearOf Board Day
   | AboutTopic
+  | Grading Int Skill
   deriving stock (Show, Eq)
 
 data Section = Colors | Lettering | Paging | Diary
@@ -113,6 +117,8 @@ data Model = Model
   , charted :: Chart
   , exam :: Exam.Plan
   , practice :: Practice
+  , drafting :: Drafting
+  , clock :: Maybe (Clock Corner)
   }
 
 data Msg
@@ -128,6 +134,17 @@ data Msg
   | Know Topic
   | Train Training
   | Practise Training
+  | Propose Text
+  | BeginEssay Theme
+  | Edit Int Edit
+  | TurnTo Int
+  | CopyEssay Int
+  | AskRemoval
+  | DiscardEssay Int
+  | StartClock Text Corner Int
+  | ToggleClock
+  | StopClock
+  | Beat
   | Back
   | Toggle Topic Text
   | MarkAs Mark Topic
@@ -193,6 +210,8 @@ open window store today progress =
     , charted = chart 0 []
     , exam = Exam.blank
     , practice = idle
+    , drafting = undrafted
+    , clock = Nothing
     }
 
 propertiesOf :: Model -> PageName -> Properties.Properties

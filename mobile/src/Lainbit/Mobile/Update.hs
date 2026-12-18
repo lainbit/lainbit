@@ -4,21 +4,28 @@ module Lainbit.Mobile.Update
   ) where
 
 import Control.Monad (foldM)
+import Data.List (find)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe, mapMaybe, maybeToList)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
+import Data.Time.Clock (getCurrentTime)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Editor qualified as Editor
+import Lainbit.Essay (Essay (..), Theme (..))
+import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Atlas (chart)
+import Lainbit.Mobile.Clock qualified as Clock
+import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
+import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Lessons (trackKey)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
-import Lainbit.Mobile.Practice (Practice (..), Training (..), following, trained)
+import Lainbit.Mobile.Practice (Practice (..), Training (Carding, Following), following, trained)
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Session
 import Lainbit.Notes
@@ -41,7 +48,7 @@ import Lainbit.Roadmap (Status (..), Topic (..))
 import Lainbit.Store (exclusively, loadPages, trashPage, validName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
-import Native.Runtime (Device (browse), Window (..))
+import Native.Runtime (Device (browse, copy, play), Window (..))
 
 retreating :: Model -> Maybe Msg
 retreating model
@@ -91,7 +98,7 @@ update device msg model = case msg of
   Practise training ->
     again (Go (Vestibular Questions)) model {practice = trained training model.practice}
   Train Following -> pure model {practice = following model.practice}
-  Train (Reply index) -> case Practice.facing model.practice of
+  Train (Practice.Reply index) -> case Practice.facing model.practice of
     Just question | isNothing model.practice.picked -> do
       (today, _) <- moment
       answered <-
@@ -113,6 +120,55 @@ update device msg model = case msg of
         (Questions.carded question)
         saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
     _ -> pure model
+  Propose content
+    | "\n" `T.isInfixOf` content
+    , Just theme <- Essay.ownTheme [] proposal ->
+        again (BeginEssay theme) model
+    | otherwise -> pure model {drafting = model.drafting {proposal}}
+    where
+      proposal = T.filter (/= '\n') content
+  BeginEssay theme -> do
+    (today, _) <- moment
+    let boards = map (.board) model.exam.exams
+        chosen = if isNothing theme.source then fromMaybe theme (Essay.ownTheme boards theme.title) else theme
+        essay = Essay.begun today chosen model.exam.essays
+    replanning (\plan -> plan {Exam.essays = plan.essays <> [essay]}) model
+      >>= again (Go (Vestibular (Composing essay.number)))
+  Edit wanted edit -> do
+    (today, _) <- moment
+    let written = find ((== wanted) . (.number)) model.exam.essays
+        change essay = if essay.number == wanted then Drafting.edited today edit essay else essay
+    revised <-
+      replanning
+        (\plan -> plan {Exam.essays = map change plan.essays})
+        model
+          { drafting = maybe id (Drafting.following edit) written model.drafting
+          , choosing = Nothing
+          }
+    if edit == Drafting.Finish then revise revised (Progress.recordNote today) else pure revised
+  TurnTo stop -> pure model {drafting = model.drafting {stop = Just stop}}
+  CopyEssay wanted -> do
+    mapM_
+      (\essay -> device.copy (essay.theme.title <> "\n\n" <> essay.text))
+      (find ((== wanted) . (.number)) model.exam.essays)
+    pure model {drafting = model.drafting {isCopied = True}}
+  AskRemoval -> pure model {drafting = model.drafting {isRemoving = True}}
+  DiscardEssay wanted ->
+    replanning (\plan -> plan {Exam.essays = filter ((/= wanted) . (.number)) plan.essays}) model
+      >>= again (Tab (Vestibular Essays))
+  StartClock name place minutes -> do
+    now <- getCurrentTime
+    keepClock (Just (Clock.set name place minutes now)) model
+  ToggleClock -> do
+    now <- getCurrentTime
+    keepClock (Clock.toggled now <$> model.clock) model
+  StopClock -> keepClock Nothing model
+  Beat -> do
+    now <- getCurrentTime
+    let clock = Clock.ticked now <$> model.clock
+    if maybe False Clock.isOver clock
+      then device.play "chime.wav" *> keepClock clock model
+      else pure model {clock}
   Train training ->
     keepLanguage model {practice = trained training model.practice, choosing = Nothing}
       >>= practising device
@@ -285,6 +341,7 @@ update device msg model = case msg of
           , notice = Nothing
           , query = ""
           , notebook = Notebook.rest named.notebook
+          , drafting = undrafted
           }
     reviseWith now topic change = do
       (today, _) <- moment

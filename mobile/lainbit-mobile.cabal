@@ -21,6 +21,8 @@ library
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Mobile.Atlas
                       Lainbit.Mobile.Choices
+                      Lainbit.Mobile.Clock
+                      Lainbit.Mobile.Drafting
                       Lainbit.Mobile.Dress
                       Lainbit.Mobile.Finder
                       Lainbit.Mobile.Footsteps
@@ -39,9 +41,12 @@ library
                       Lainbit.Mobile.Screen.Drawer
                       Lainbit.Mobile.Screen.Exam
                       Lainbit.Mobile.Screen.Exam.Desk
+                      Lainbit.Mobile.Screen.Exam.Essay
+                      Lainbit.Mobile.Screen.Exam.Essays
                       Lainbit.Mobile.Screen.Exam.Questions
                       Lainbit.Mobile.Screen.Exam.Setup
                       Lainbit.Mobile.Screen.Exam.Subjects
+                      Lainbit.Mobile.Screen.Exam.Timer
                       Lainbit.Mobile.Screen.Exam.Today
                       Lainbit.Mobile.Screen.Exam.Week
                       Lainbit.Mobile.Screen.Finder

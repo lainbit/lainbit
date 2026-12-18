@@ -3,6 +3,7 @@ module Lainbit.Mobile.Screen.Exam.Desk
   , errandOf
   , opening
   , strip
+  , sliding
   , logo
   , hourChoice
   , examMenu
@@ -75,8 +76,8 @@ errandOf model item = case item.task of
       , title = "Redação da semana"
       , kind = "Redação"
       , notes = ["Um tema, uma hora, sem parar."]
-      , target = Go (Discipline "redacao-dissertacao")
-      , act = "Rever a estrutura"
+      , target = Go (Vestibular Essays)
+      , act = "Escolher o tema"
       }
   Rehearse ->
     Errand
@@ -139,9 +140,20 @@ opening hue picture greeting title text buttons =
 
 strip :: Corner -> View Msg
 strip here =
-  row
-    [keyed "strip", margin 0 12 18 12, gap 2]
-    (map link [(Today, "Hoje"), (Week, "Semana"), (Subjects, "Matérias"), (Questions, "Questões")])
+  slide
+    [keyed "strip", wide, margin 0 0 18 0]
+    ( row
+        [keyed "inside", hug, gap 2, padding 0 12 0 12]
+        ( map
+            link
+            [ (Today, "Hoje")
+            , (Week, "Semana")
+            , (Subjects, "Matérias")
+            , (Essays, "Redação")
+            , (Questions, "Questões")
+            ]
+        )
+    )
   where
     link (corner', name) =
       label
@@ -151,10 +163,13 @@ strip here =
           , ink (if corner' == here then foreground else muted)
           , onTap (Tab (Vestibular corner'))
           ]
-            <> [fill raised | corner' == here]
+            <> (if corner' == here then [fill raised, reveal] else [])
             <> body 600 14.5
         )
         name
+
+sliding :: Text -> [View Msg] -> View Msg
+sliding name = slide [keyed name, wide] . row [keyed "inside", hug, gap 8, padding 0 20 0 20]
 
 logo :: Board -> Double -> Double -> View msg
 logo board across down =
@@ -236,6 +251,7 @@ examMenu model choice at = menu model End 220 at $ case choice of
         | n <- sort ([year | year `notElem` [thisYear .. thisYear + 3]] <> [thisYear .. thisYear + 3])
         ]
   AboutTopic -> []
+  Grading _ _ -> []
   where
     entry key name chosen change = Entry {key, name, count = Nothing, chosen, msg = Replan change}
 

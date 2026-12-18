@@ -148,9 +148,6 @@ filters model (board, area) =
     years = sortOn Ord.Down (nub [shelf.year | shelf <- practice.shelves, shelf.exam == board])
     tongues = [(English, "Inglês"), (Spanish, "Espanhol")]
 
-sliding :: Text -> [View Msg] -> View Msg
-sliding name = slide [keyed name, wide] . row [keyed "inside", hug, gap 8, padding 0 20 0 20]
-
 chipLook :: Tone -> Bool -> [Attr Msg]
 chipLook hue active =
   [corner 14, fill (if active then hue.tone else panel), ink (if active then darkInk else foreground)]

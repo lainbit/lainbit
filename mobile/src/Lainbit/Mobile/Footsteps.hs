@@ -9,6 +9,7 @@ module Lainbit.Mobile.Footsteps
   , practising
   , keepAnswers
   , keepLanguage
+  , keepClock
   ) where
 
 import Control.Exception (IOException, try)
@@ -26,6 +27,7 @@ import Data.Time.Calendar (Day)
 import Data.Time.LocalTime (LocalTime (..), TimeOfDay (..), getZonedTime, zonedTimeToLocalTime)
 import Lainbit.Calendar (nameOf)
 import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
@@ -61,6 +63,7 @@ load device = do
   exam <- loadExam store
   answers <- loadAnswers store
   shelves <- fromMaybe [] <$> bundled device "questions/index.json"
+  clock <- recalled Nothing (ticking folder)
   language <- recalled idle.language (tongue folder)
   Saved pace teachers watches <- recalled fresh (saved folder)
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
@@ -71,6 +74,7 @@ load device = do
       { recent
       , exam
       , practice = idle {shelves, answers, language}
+      , clock
       , opened = Set.fromList opened
       , folded
       , settings
@@ -111,6 +115,11 @@ keepAnswers change model = do
   where
     answers = change model.practice.answers
 
+keepClock :: Maybe (Clock Corner) -> Model -> IO Model
+keepClock clock model = do
+  when (isJust model.store) (stored (ticking model.folder) clock)
+  pure model {clock}
+
 keepLanguage :: Model -> IO Model
 keepLanguage model = do
   when (isJust model.store) (stored (tongue model.folder) model.practice.language)
@@ -146,11 +155,12 @@ freshen model = do
 fresh :: Saved
 fresh = Saved 5 [] []
 
-saved, footsteps, preferences, tongue :: FilePath -> FilePath
+saved, footsteps, preferences, tongue, ticking :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
 preferences folder = folder <> "/settings.txt"
 tongue folder = folder <> "/language.txt"
+ticking folder = folder <> "/clock.txt"
 
 remember :: Model -> IO Model
 remember model = do

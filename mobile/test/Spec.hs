@@ -12,12 +12,17 @@ import Data.Maybe (fromMaybe, isJust, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (fromGregorian)
+import Data.Time.Clock (UTCTime (..), addUTCTime)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Editor (Field (cursor))
 import Lainbit.Editor qualified as Editor
+import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
+import Lainbit.Exam (Board (Inep))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeight)
+import Lainbit.Mobile.Clock qualified as Clock
+import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
@@ -33,11 +38,18 @@ import Lainbit.Mobile.Model
   , propertiesOf
   )
 import Lainbit.Mobile.Notebook qualified as Notebook
-import Lainbit.Mobile.Practice (Practice (..), Training (..), here, idle, pool)
+import Lainbit.Mobile.Practice
+  ( Practice (..)
+  , Training (Carding, Following, OnArea, OnTopic, OnYear, OnlyWrong, Speaking)
+  , here
+  , idle
+  , pool
+  )
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rich (Touch (..), touched)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings
+import Lainbit.Mobile.Settings qualified as Settings
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
@@ -476,7 +488,7 @@ main = hspec $ do
     it "offers to go back only when something changed" $ do
       same <- steps [Choose (Customization Colors)]
       texts (app.view same) `shouldNotContain` ["Voltar tudo ao padrão"]
-      changed <- steps [Choose (Customization Colors), Adjust standard {theme = Ocean}]
+      changed <- steps [Choose (Customization Colors), Adjust standard {Settings.theme = Ocean}]
       texts (app.view changed) `shouldContain` ["Voltar tudo ao padrão"]
 
     it "survives being written down and read back" $ do
@@ -733,7 +745,10 @@ main = hspec $ do
     it "marks the answer once and goes on to another question" $ do
       model <- onBank [Tab (Vestibular Questions)]
       replied <-
-        foldl (\now msg -> now >>= app.update msg) (pure model) [Train (Reply 0), Train (Reply 1)]
+        foldl
+          (\now msg -> now >>= app.update msg)
+          (pure model)
+          [Train (Practice.Reply 0), Train (Practice.Reply 1)]
       fmap (.chosen) (Map.elems replied.practice.answers) `shouldBe` [0]
       length replied.exam.drills `shouldBe` 1
       keysIn (app.view replied) `shouldContain` ["verdict"]
@@ -748,7 +763,7 @@ main = hspec $ do
         foldl
           (\now msg -> now >>= app.update msg)
           (pure model)
-          [Train (Reply wrong), Train Carding, Train Carding]
+          [Train (Practice.Reply wrong), Train Carding, Train Carding]
       length (allCards done.pages) `shouldBe` 1
       map (.carded) (Map.elems done.practice.answers) `shouldBe` [True]
     it "follows the filters and drops a topic the other exam lacks" $ do
@@ -769,6 +784,69 @@ main = hspec $ do
       let spoken = mapMaybe (.language) (pool model.practice)
       spoken `shouldSatisfy` (not . null)
       spoken `shouldSatisfy` all (== Spanish)
+  describe "essays" $ do
+    let theme = Theme Inep Nothing "Tema"
+        onEssay msgs = steps ([Tab (Vestibular Essays), BeginEssay theme] <> msgs)
+        essayOf model = take 1 model.exam.essays
+        edits = map (Edit 1)
+    it "opens the new essay at the first question and goes back to the list" $ do
+      model <- onEssay []
+      model.screens `shouldBe` [Vestibular (Composing 1), Vestibular Essays]
+      keysIn (app.view model) `shouldContain` ["exam-essay"]
+      length (filter (== "answer") (keysIn (app.view model))) `shouldBe` 1
+    it "begins an essay of one's own on enter" $ do
+      typed <- steps [Tab (Vestibular Essays), Propose "Meu tema"]
+      typed.drafting.proposal `shouldBe` "Meu tema"
+      typed.exam.essays `shouldBe` []
+      begun <- app.update (Propose "Meu tema\n") typed
+      map (.theme) (essayOf begun) `shouldBe` [Theme Inep Nothing "Meu tema"]
+      empty' <- steps [Tab (Vestibular Essays), Propose "\n"]
+      (empty'.drafting.proposal, length empty'.exam.essays) `shouldBe` ("", 0)
+    it "keeps the same question open while it is being answered" $ do
+      model <- onEssay (edits [Reply 0 "a", Reply 0 "ab"])
+      model.drafting.stop `shouldBe` Just 0
+      map (take 1 . (.answers)) (essayOf model) `shouldBe` [["ab"]]
+      keysIn (app.view model) `shouldContain` ["next"]
+    it "leaves the questions closed while the text is being written" $ do
+      model <- onEssay (edits [Rewrite "Um texto"])
+      keysIn (app.view model) `shouldNotContain` ["answer"]
+      keysIn (app.view model) `shouldContain` ["copy"]
+    it "asks for the five marks after it is finished" $ do
+      written <- onEssay (edits [Rewrite "Um texto"])
+      keysIn (app.view written) `shouldNotContain` ["marking"]
+      done <- onEssay (edits (Finish : [Grade skill 160 | skill <- [minBound ..]]))
+      keysIn (app.view done) `shouldContain` ["marking"]
+      map gradeOf (essayOf done) `shouldBe` [Just 800]
+      reopened <- app.update (Edit 1 Reopen) done
+      keysIn (app.view reopened) `shouldNotContain` ["marking"]
+    it "asks before throwing an essay away" $ do
+      asked <- onEssay [AskRemoval]
+      asked.drafting.isRemoving `shouldBe` True
+      length asked.exam.essays `shouldBe` 1
+      gone <- app.update (DiscardEssay 1) asked
+      gone.exam.essays `shouldBe` []
+      gone.screens `shouldBe` [Vestibular Essays]
+      gone.drafting `shouldBe` undrafted
+  describe "clock" $ do
+    let noon = UTCTime (fromGregorian 2026 1 1) 43200
+        later seconds = addUTCTime seconds noon
+        hour = Clock.set "Redação" Essays 60 noon
+    it "counts down by the time of day, whatever the beats" $ do
+      Clock.remaining hour `shouldBe` "60:00"
+      Clock.remaining (Clock.ticked (later 55.2) hour) `shouldBe` "59:05"
+    it "stands still while paused" $ do
+      let paused = Clock.toggled (later 60) hour
+      Clock.isRunning paused `shouldBe` False
+      Clock.remaining (Clock.ticked (later 600) paused) `shouldBe` "59:00"
+      Clock.remaining (Clock.ticked (later 660) (Clock.toggled (later 600) paused)) `shouldBe` "58:00"
+    it "stops at the end" $ do
+      let over = Clock.ticked (later 4000) hour
+      (Clock.isOver over, Clock.isRunning over) `shouldBe` (True, False)
+    it "beats only while it runs" $ do
+      running <- steps [StartClock "Redação" Essays 60]
+      paused <- app.update ToggleClock running
+      still <- steps []
+      map (isJust . app.beat) [running, paused, still] `shouldBe` [True, False, False]
   describe "render" $
     it "shows the root patched building it" $ do
       let (_, ops, next) = render 0 (list ["a", "b"])
