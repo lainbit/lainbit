@@ -16,7 +16,6 @@ module Lainbit.Exam
   , blank
   , boardName
   , examName
-  , papersOf
   , rhythms
   , subjects
   , topicsIn
@@ -53,7 +52,7 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Time.Calendar (Day, addDays, dayOfWeek, diffDays, fromGregorian)
 import GHC.Generics (Generic)
-import Lainbit.Board (Board (..), boardName, examName, papersOf)
+import Lainbit.Board (Board (..), boardName, examName)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Essay (Essay (..))
 import Lainbit.Mock (Mock (..), Sitting, weakArea)

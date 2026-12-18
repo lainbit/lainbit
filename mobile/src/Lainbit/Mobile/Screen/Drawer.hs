@@ -110,6 +110,7 @@ drawer model =
             (here == Just (Vestibular Essays) || isComposing here)
             (Tab (Vestibular Essays))
             []
+        , spot "exam-mocks" "Simulados" (isRehearsing here) (Tab (Vestibular Mocks)) []
         , spot
             "exam-questions"
             "Questões"
@@ -119,6 +120,11 @@ drawer model =
         ]
     isComposing = \case
       Just (Vestibular (Composing _)) -> True
+      _ -> False
+    isRehearsing = \case
+      Just (Vestibular Mocks) -> True
+      Just (Vestibular Taking) -> True
+      Just (Vestibular (Result _)) -> True
       _ -> False
     remaining = length (Exam.pending model.today model.progress model.exam)
     countdown = case Exam.daysUntil model.today model.exam of

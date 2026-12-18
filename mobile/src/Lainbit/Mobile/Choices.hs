@@ -11,7 +11,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Tokens
 import Native.View
 
-data Mark = Untried | Correct | Mistaken | Dimmed
+data Mark = Untried | Marked | Correct | Mistaken | Dimmed
   deriving stock (Show, Eq)
 
 choiceRow :: Text -> Mark -> Maybe msg -> View msg -> View msg -> View msg
@@ -39,10 +39,11 @@ choiceRow key mark pick badge content =
     ground = case mark of
       Correct -> green.tone
       Mistaken -> danger
+      Marked -> blue.tone
       _ -> panel
 
 isBold :: Mark -> Bool
-isBold = (`elem` [Correct, Mistaken])
+isBold = (`elem` [Marked, Correct, Mistaken])
 
 choiceInk :: Mark -> Color
 choiceInk = \case

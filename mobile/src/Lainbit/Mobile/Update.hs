@@ -20,6 +20,7 @@ import Lainbit.Mobile.Atlas (chart)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
 import Lainbit.Mobile.Drafting qualified as Drafting
+import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Lessons (trackKey)
 import Lainbit.Mobile.Model
@@ -27,6 +28,7 @@ import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice (Practice (..), Training (Carding, Following), following, trained)
 import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
 import Lainbit.Notes
   ( Card (..)
@@ -156,6 +158,14 @@ update device msg model = case msg of
   DiscardEssay wanted ->
     replanning (\plan -> plan {Exam.essays = filter ((/= wanted) . (.number)) plan.essays}) model
       >>= again (Tab (Vestibular Essays))
+  Mocking step -> do
+    (stepped, corner) <- rehearse step model
+    (today, _) <- moment
+    studied <-
+      if length stepped.exam.mocks > length model.exam.mocks
+        then revise stepped (Progress.recordNote today)
+        else pure stepped
+    maybe (pure studied) (\place -> again (Go (Vestibular place)) studied) corner
   StartClock name place minutes -> do
     now <- getCurrentTime
     keepClock (Just (Clock.set name place minutes now)) model
@@ -174,7 +184,7 @@ update device msg model = case msg of
       >>= practising device
   Back ->
     leave model >>= \left ->
-      pure . charting $
+      preparing device . charting $
         left {screens = if length left.screens > 1 then drop 1 left.screens else left.screens}
   Toggle topic goal ->
     let changed = Study.toggled goal topic model.progress
@@ -315,7 +325,7 @@ update device msg model = case msg of
     again = update device
     entering now = case now.screens of
       Vestibular Questions : _ -> practising device now
-      _ -> pure now
+      _ -> preparing device now
     charting now
       | take 1 now.screens == [Atlas] =
           now {charted = chart (max 290 (now.window.across - 40)) (map pageInfo now.pages)}
@@ -342,6 +352,7 @@ update device msg model = case msg of
           , query = ""
           , notebook = Notebook.rest named.notebook
           , drafting = undrafted
+          , rehearsal = rested named.rehearsal
           }
     reviseWith now topic change = do
       (today, _) <- moment

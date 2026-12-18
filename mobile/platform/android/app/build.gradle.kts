@@ -33,7 +33,6 @@ val siteAssets by tasks.registering(Sync::class) {
     from(bank) {
         into("questions")
         include(boards.map { "vestibular/$it/**" })
-        exclude("**/items.json")
     }
     into(shelf)
     inputs.file(bank.resolve("index.json"))

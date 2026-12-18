@@ -6,6 +6,7 @@ module Lainbit.Mobile.Footsteps
   , keepStudy
   , keepSettings
   , replanning
+  , bundled
   , practising
   , keepAnswers
   , keepLanguage

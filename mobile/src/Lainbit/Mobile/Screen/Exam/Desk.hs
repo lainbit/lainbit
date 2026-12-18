@@ -7,6 +7,9 @@ module Lainbit.Mobile.Screen.Exam.Desk
   , filterChip
   , boardChip
   , areaTone
+  , wrapped
+  , tool
+  , fading
   , logo
   , hourChoice
   , examMenu
@@ -18,7 +21,6 @@ module Lainbit.Mobile.Screen.Exam.Desk
 
 import Data.List (sort)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (listToMaybe)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -27,7 +29,6 @@ import Lainbit.Calendar (monthName)
 import Lainbit.Exam
   ( Board (..)
   , Change (..)
-  , Chosen (..)
   , Item (..)
   , Kept (..)
   , Plan (..)
@@ -89,8 +90,8 @@ errandOf model item = case item.task of
       , picture = drawing "flame"
       , title = "Uma prova antiga"
       , kind = "Simulado"
-      , notes = ["Com tempo marcado e sem consulta."]
-      , target = oldPapers
+      , notes = ["Com tempo marcado e sem consulta. Depois anote os acertos."]
+      , target = Go (Vestibular Mocks)
       , act = "Escolher a prova"
       }
   Practice track ->
@@ -103,7 +104,6 @@ errandOf model item = case item.task of
       }
   where
     titleOf slug = maybe slug (.title) (Study.topicAt slug)
-    oldPapers = Visit (Exam.papersOf (maybe Inep (.board) (listToMaybe model.exam.exams)))
     toned track =
       Errand
         { hue = toneOf track
@@ -154,6 +154,7 @@ strip here =
             , (Week, "Semana")
             , (Subjects, "Matérias")
             , (Essays, "Redação")
+            , (Mocks, "Simulados")
             , (Questions, "Questões")
             ]
         )
@@ -174,6 +175,23 @@ strip here =
 
 sliding :: Text -> [View Msg] -> View Msg
 sliding name = slide [keyed name, wide] . row [keyed "inside", hug, gap 8, padding 0 20 0 20]
+
+wrapped :: Text -> Double -> [View msg] -> View msg
+wrapped name between = flow [keyed name, gap between, margin 0 (-between) (-between) 0]
+
+tool :: Text -> Bool -> Text -> Msg -> View Msg
+tool key isMain content msg =
+  button
+    ( [keyed key, hug, corner radius.card, onTap msg]
+        <> ( if isMain
+               then [padding 11 20 11 20, fill accent, ink darkInk] <> actionText
+               else [padding 11 10 11 10, ink muted] <> body 500 15
+           )
+    )
+    content
+
+fading :: Bool -> View msg -> View msg
+fading isReady view = view {props = view.props <> [Alpha (if isReady then 1 else 0.5)]}
 
 filterChip :: Text -> Tone -> Bool -> Msg -> View Msg
 filterChip name hue active msg =

@@ -29,6 +29,7 @@ import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice (Practice, Training, idle)
+import Lainbit.Mobile.Rehearsal (Rehearsal, Step, unrehearsed)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
@@ -54,7 +55,17 @@ data Screen
   | Vestibular Corner
   deriving stock (Show, Eq)
 
-data Corner = Today | Week | Subjects | Essays | Composing Int | Questions | Setup
+data Corner
+  = Today
+  | Week
+  | Subjects
+  | Essays
+  | Composing Int
+  | Mocks
+  | Taking
+  | Result Int
+  | Questions
+  | Setup
   deriving stock (Show, Read, Eq)
 
 data Watch = Watched | Skipped | Unhelpful
@@ -118,6 +129,7 @@ data Model = Model
   , exam :: Exam.Plan
   , practice :: Practice
   , drafting :: Drafting
+  , rehearsal :: Rehearsal
   , clock :: Maybe (Clock Corner)
   }
 
@@ -141,6 +153,7 @@ data Msg
   | CopyEssay Int
   | AskRemoval
   | DiscardEssay Int
+  | Mocking Step
   | StartClock Text Corner Int
   | ToggleClock
   | StopClock
@@ -211,6 +224,7 @@ open window store today progress =
     , exam = Exam.blank
     , practice = idle
     , drafting = undrafted
+    , rehearsal = unrehearsed
     , clock = Nothing
     }
 

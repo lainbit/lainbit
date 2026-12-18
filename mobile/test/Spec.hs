@@ -1,5 +1,6 @@
 module Main (main) where
 
+import Control.Exception (IOException, try)
 import Control.Monad (forM_)
 import Data.Aeson qualified as Aeson
 import Data.Aeson.KeyMap qualified as KeyMap
@@ -8,7 +9,8 @@ import Data.ByteString qualified as BS
 import Data.List (permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isJust, mapMaybe)
+import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
+import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (fromGregorian)
@@ -46,18 +48,43 @@ import Lainbit.Mobile.Practice
   , pool
   )
 import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Rehearsal
+  ( Ask (..)
+  , Rehearsal (sheet)
+  , Sheet (questions)
+  , Step
+    ( Aiming
+    , Asking
+    , Beginning
+    , Erasing
+    , Essaying
+    , Facing
+    , Flagging
+    , HandIn
+    , Hitting
+    , Keeping
+    , Leave
+    , Noting
+    , Picking
+    , Starting
+    , Titling
+    )
+  )
+import Lainbit.Mobile.Rehearsal qualified as Rehearsal
 import Lainbit.Mobile.Rich (Touch (..), touched)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
+import Lainbit.Mock (Mock (..), Sitting (..), Taken (..), averageOf, hitsOf)
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Topic (..), Track (..))
+import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
@@ -124,7 +151,10 @@ list items = column [gap 8] [label [keyed i] i | i <- items]
 
 creates :: [Op] -> Int
 bank :: Text -> IO ByteString
-bank path = BS.readFile ("../frontend/public/" <> T.unpack path)
+bank path = either missing id <$> try (BS.readFile ("../frontend/public/" <> T.unpack path))
+  where
+    missing :: IOException -> ByteString
+    missing = const BS.empty
 
 shelved :: IO [Shelf]
 shelved = do
@@ -159,6 +189,14 @@ main = hspec $ do
         foldl
           (\model msg -> model >>= app.update msg)
           (pure (open window Nothing (fromGregorian 2026 1 1) emptyProgress))
+      onBank =
+        foldl
+          (\model msg -> model >>= app.update msg)
+          ( do
+              found <- shelved
+              let blank' = open window Nothing (fromGregorian 2026 1 1) emptyProgress
+              pure blank' {practice = idle {shelves = found}}
+          )
   describe "areas" $ do
     let onAreas = Go (Areas (Just Foundations))
         panelOf = "unfolded-primeiro-programa"
@@ -719,15 +757,7 @@ main = hspec $ do
       finished forgotten `shouldBe` False
       forgotten.exam.kept `shouldSatisfy` null
   describe "questions" $ do
-    let onBank =
-          foldl
-            (\model msg -> model >>= app.update msg)
-            ( do
-                found <- shelved
-                let blank' = open window Nothing (fromGregorian 2026 1 1) emptyProgress
-                pure blank' {practice = idle {shelves = found}}
-            )
-        asking model = Practice.facing model.practice
+    let asking model = Practice.facing model.practice
         codeOf model = fmap (.code) (asking model)
     it "finds every paper and every topic in the curriculum" $ do
       found <- shelved
@@ -827,6 +857,86 @@ main = hspec $ do
       gone.exam.essays `shouldBe` []
       gone.screens `shouldBe` [Vestibular Essays]
       gone.drafting `shouldBe` undrafted
+  describe "mocks" $ do
+    let onMocks msgs = steps (Tab (Vestibular Mocks) : map Mocking msgs)
+        continue msgs model = foldl (\now msg -> now >>= app.update msg) (pure model) msgs
+        counts = [Hitting 0 30, Hitting 1 28, Hitting 2 12, Hitting 3 25]
+        offer year wanted = do
+          found <- shelved
+          pure (take 1 [one | one <- offersOf Inep year found, one.label == wanted])
+        sat year wanted = do
+          model <- onBank [Tab (Vestibular Mocks), Mocking Starting, Mocking (Rehearsal.OnYear year)]
+          offers <- offer year wanted
+          continue (map (Mocking . Beginning) offers) model
+        questionsOf model = foldMap (.questions) model.rehearsal.sheet
+    it "keeps a mock only when its numbers make sense" $ do
+      blankOne <- onMocks [Noting, Keeping]
+      length blankOne.exam.mocks `shouldBe` 0
+      keysIn (app.view blankOne) `shouldContain` ["form"]
+      kept <- onMocks (Noting : Titling "Da escola" : Essaying 1200 : counts <> [Keeping])
+      [(one.name, hitsOf one, one.essay) | one <- kept.exam.mocks]
+        `shouldBe` [("Da escola", 95, Just 1000)]
+      keysIn (app.view kept) `shouldContain` ["mock-1"]
+      keysIn (app.view kept) `shouldNotContain` ["form"]
+    it "draws a chart from the second mock on" $ do
+      let noting = Noting : counts <> [Keeping]
+      one <- onMocks noting
+      keysIn (app.view one) `shouldNotContain` ["climb"]
+      two <- onMocks (noting <> noting <> [Aiming 500])
+      keysIn (app.view two) `shouldContain` ["climb"]
+      Map.elems two.exam.goals `shouldBe` [500]
+      erased <- continue [Mocking (Erasing 1)] two
+      map (.number) erased.exam.mocks `shouldBe` [2]
+    it "gives the manual mock a score per area once the bank is there" $ do
+      model <- onBank [Tab (Vestibular Mocks)]
+      kept <- continue (map Mocking (Noting : counts <> [Keeping])) model
+      map (Map.size . (.scores)) kept.exam.mocks `shouldBe` [4]
+      map averageOf kept.exam.mocks `shouldSatisfy` all isJust
+    it "sits an old exam with the clock running" $ do
+      model <- sat 2024 "2º dia"
+      model.screens `shouldBe` [Vestibular Taking, Vestibular Mocks]
+      length (questionsOf model) `shouldBe` 89
+      fmap (.left) model.clock `shouldBe` Just (300 * 60)
+      keysIn (app.view model) `shouldContain` ["exam-taking"]
+      keysIn (app.view model) `shouldContain` ["side"]
+    it "keeps the answers, the flags and the place" $ do
+      model <- sat 2024 "Matemática"
+      let code = maybe "" (.code) (listToMaybe (questionsOf model))
+      picked <- continue (map Mocking [Picking code 2, Flagging code, Facing 3]) model
+      fmap (Map.toList . (.paper.chosen)) picked.exam.sitting `shouldBe` Just [(code, 2)]
+      fmap (.at) picked.exam.sitting `shouldBe` Just 3
+      fmap (Set.toList . (.flagged)) picked.exam.sitting `shouldBe` Just [code]
+      back <- continue [Back] picked
+      back.screens `shouldBe` [Vestibular Mocks]
+      keysIn (app.view back) `shouldContain` ["going"]
+    it "grades what was handed in and shows the correction" $ do
+      model <- sat 2024 "Matemática"
+      let asked = questionsOf model
+          replies = [Picking question.code question.answer | question <- take 20 asked]
+      handed <- continue (map Mocking (replies <> [Asking (Just Handing), HandIn])) model
+      handed.screens `shouldBe` [Vestibular (Result 1), Vestibular Mocks]
+      handed.exam.sitting `shouldSatisfy` null
+      handed.clock `shouldSatisfy` null
+      map hitsOf handed.exam.mocks `shouldBe` [20]
+      map (Map.keys . (.scores)) handed.exam.mocks `shouldBe` [[Numeracy]]
+      sum (map (.done) handed.exam.drills)
+        `shouldBe` length (filter (any (isJust . Study.topicAt) . (.topics)) (take 20 asked))
+      Map.size handed.practice.answers `shouldBe` 20
+      keysIn (app.view handed) `shouldContain` ["review"]
+      keysIn (app.view handed) `shouldContain` ["verdict"]
+    it "shows only the hits in a year without parameters" $ do
+      model <- sat 2026 "Humanas"
+      handed <- continue [Mocking HandIn] model
+      map (Map.size . (.scores)) handed.exam.mocks `shouldBe` [0]
+      keysIn (app.view handed) `shouldContain` ["areas"]
+    it "throws the answers away only when the user leaves" $ do
+      model <- sat 2024 "Matemática"
+      asked <- continue [Mocking (Asking (Just Leaving))] model
+      asked.exam.sitting `shouldSatisfy` isJust
+      gone <- continue [Mocking Leave] asked
+      gone.exam.sitting `shouldSatisfy` null
+      gone.screens `shouldBe` [Vestibular Mocks]
+      gone.exam.mocks `shouldBe` []
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200
         later seconds = addUTCTime seconds noon
