@@ -1,0 +1,5 @@
+packages: ../../../core
+          ../../../storage
+
+package *
+    ghc-options: -fPIC
