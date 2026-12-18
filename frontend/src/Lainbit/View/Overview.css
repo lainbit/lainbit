@@ -8,13 +8,13 @@
   margin-top: 16px;
   overflow: hidden;
   border-radius: 4px;
-  background: color-mix(in srgb, currentColor 16%, transparent);
+  background: var(--paper);
 
   & span {
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: currentColor;
+    background: var(--ink);
   }
 }
 

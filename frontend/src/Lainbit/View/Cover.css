@@ -53,6 +53,25 @@
     }
   }
 
+  &:not(.is-bare) > :is(h1, p, .banner-title) {
+    width: fit-content;
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  &:not(.is-bare) > :is(h1, .banner-title) {
+    padding: 10px 20px 13px;
+    border-radius: min(20px, var(--radius));
+  }
+
+  &:not(.is-bare) > p {
+    margin: 6px 0 0;
+    padding: 8px 16px 9px;
+    border-radius: min(14px, var(--radius));
+    font-weight: 500;
+    text-wrap: pretty;
+  }
+
   & > a {
     color: var(--front);
     font-size: 16px;
@@ -76,7 +95,7 @@
     --zoom: 0.72;
     min-height: 230px;
     margin-bottom: 26px;
-    padding: 30px 20px 92px;
+    padding: 30px 20px 142px;
     --spot: 10px;
   }
 }
@@ -118,49 +137,42 @@
   }
 
   & .actions :is(button, .button) {
-    padding: 9px 16px;
-    background: var(--ink);
-    color: var(--paper);
+    padding: 10px 16px;
+    background: var(--paper);
+    color: var(--ink);
     font-size: 15px;
   }
 
   & .actions :is(button, .button):hover {
-    background: #342d44;
+    background: #fff;
   }
 
   & .actions :is(button, .button).primary {
     padding: 11px 20px;
-    background: var(--paper);
-    color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
     font-size: 16px;
-    box-shadow: 0 6px 18px rgb(0 0 0 / 0.16);
   }
 
   & .actions :is(button, .button).primary:hover {
-    background: #fff;
+    background: #342d44;
   }
 
-  & .actions button.quiet {
-    background: color-mix(in srgb, var(--paper) 38%, transparent);
-    color: var(--ink);
-    backdrop-filter: blur(4px);
-  }
-
-  & .actions button.quiet:hover {
-    background: color-mix(in srgb, var(--paper) 62%, transparent);
-  }
-
-  & .greeting {
-    margin: 0 0 8px;
+  & > .greeting {
+    margin: 0 0 6px;
     font-size: 17px;
     font-weight: 600;
     line-height: 1.2;
   }
 }
 
-:is(.cover.tone-purple, .tone-purple > .cover) .actions :is(button, .button) {
-  background: var(--paper);
+:is(.cover.tone-purple, .tone-purple > .cover) .actions :is(button, .button).primary {
+  background: var(--tone);
   color: var(--ink);
+
+  &:hover {
+    background: color-mix(in srgb, var(--tone) 82%, #fff);
+  }
 }
 
 :is(.library, .trail) .cover {
@@ -209,11 +221,13 @@
   }
 
   & textarea {
+    width: 0;
+    min-width: 100%;
     padding: 0;
     overflow: hidden;
     border: 0;
     background: none;
-    color: var(--front);
+    color: inherit;
     font: inherit;
     letter-spacing: inherit;
     outline: none;
@@ -221,7 +235,7 @@
   }
 
   & textarea::placeholder {
-    color: var(--front);
+    color: inherit;
     opacity: 0.5;
   }
 }
@@ -535,7 +549,7 @@
   }
 }
 
-.cover p, .banner > a {
+.banner > a {
   @media (max-width: 760px) {
     max-width: calc(100% - 128px);
   }

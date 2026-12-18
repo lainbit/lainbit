@@ -259,7 +259,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
 
     origins = R.p
       { className: if total == 0 then "is-waiting" else ""
-      , children: [ R.text ("Tiradas de " <> thousands (Array.length shelves) <> " provas, todas com gabarito oficial.") ]
+      , children: [ R.text (thousands (Array.length shelves) <> " provas com gabarito oficial") ]
       }
 
     latest = Array.head <<< _.topics =<< Array.last (Array.sortWith _.day mine)
