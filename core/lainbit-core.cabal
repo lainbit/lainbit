@@ -43,6 +43,7 @@ library
                       Lainbit.Parts
                       Lainbit.Progress
                       Lainbit.Properties
+                      Lainbit.Rich
                       Lainbit.Roadmap
                       Lainbit.Search
                       Lainbit.Srs

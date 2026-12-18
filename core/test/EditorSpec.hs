@@ -23,6 +23,7 @@ import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
 import Lainbit.Numbered (shownAt)
 import Lainbit.Outline (Block (Block), normalize)
+import Lainbit.Rich qualified as Rich
 import Lainbit.Search (finds)
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
@@ -134,6 +135,38 @@ spec = do
     it "splits bold, math and links" $
       tokenize "a **b** $x^2$ [[Álgebra]]"
         `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
+
+  describe "Rich" $ do
+    it "nests marks and remembers where each piece starts" $
+      Rich.pieces "a **b *c*** d"
+        `shouldBe` [ Rich.Piece 0 "a " []
+                   , Rich.Piece 4 "b " [Rich.Bold]
+                   , Rich.Piece 7 "c" [Rich.Bold, Rich.Italic]
+                   , Rich.Piece 11 " d" []
+                   ]
+
+    it "reads highlights, strikes, blanks and links" $
+      map
+        (\piece -> (piece.content, piece.marks))
+        (Rich.pieces "==m== ~~r~~ {{l}} [s](https://a.b) https://c.d")
+        `shouldBe` [ ("m", [Rich.Highlight])
+                   , (" ", [])
+                   , ("r", [Rich.Strike])
+                   , (" ", [])
+                   , ("l", [Rich.Blank])
+                   , (" ", [])
+                   , ("s", [Rich.Web "https://a.b"])
+                   , (" ", [])
+                   , ("https://c.d", [Rich.Web "https://c.d"])
+                   ]
+
+    it "leaves loose marks alone" $
+      forM_ ["2 * 3 * 4", "custa $5 e $6 reais", "a == b", "snake~~", "[x](y)"] $ \source ->
+        Rich.pieces source `shouldBe` [Rich.Piece 0 source []]
+
+    prop "keeps every piece where it was written" $ \letters ->
+      let source = T.pack (map (\index -> "a *~=$`[]{}" !! (index `mod` 11)) letters)
+       in all (\piece -> piece.content `T.isPrefixOf` T.drop piece.at source) (Rich.pieces source)
 
   describe "Format" $ do
     it "reads each kind of block and gives its text back" $
