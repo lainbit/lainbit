@@ -48,7 +48,7 @@ type Props =
 area :: String
 area = "careers"
 
-filtersKey :: Key { banca :: String, since :: Int }
+filtersKey :: Key { banca :: String, since :: Int, exam :: Maybe String }
 filtersKey = Storage.key "lainbit.drills.filters"
 
 papersAtOnce :: Int
@@ -64,7 +64,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
   waiting /\ setWaiting <- useState' ([] :: Array Shelf)
   answers /\ setAnswers <- useState' (Object.empty :: Answers)
   onlyWrong /\ setOnlyWrong <- useState' (place == "erradas")
-  chosenExam /\ setChosenExam <- useState' ""
+  wantedExam /\ setWantedExam <- useState' ""
   chosenBanca /\ setChosenBanca <- useState' ""
   since /\ setSince <- useState' 0
   order /\ setOrder <- useState' ([] :: Array String)
@@ -80,9 +80,11 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
 
   useEffectOnce do
     Bank.loadAnswers >>= setAnswers
-    kept <- fromMaybe { banca: "", since: 0 } <$> Storage.read filtersKey
-    setChosenBanca kept.banca
-    setSince (if Array.elem kept.since [ thisYear - 1, thisYear - 4 ] then kept.since else 0)
+    unless retrying do
+      kept <- fromMaybe { banca: "", since: 0, exam: Nothing } <$> Storage.read filtersKey
+      setChosenBanca kept.banca
+      setSince (if Array.elem kept.since [ thisYear - 1, thisYear - 4 ] then kept.since else 0)
+      setWantedExam (fromMaybe "" kept.exam)
     Api.run onError Bank.shelves \all -> do
       setShelves (Array.filter (\shelf -> shelf.area == area) all)
     pure (pure unit)
@@ -100,8 +102,12 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     let counts = Object.fromFoldableWith (+) (map (\shelf -> shelf.exam /\ countIn topic shelf) narrowed)
     Array.sortWith _.label (map (\(id /\ count) -> { value: id, label: Bank.examName id, hint: thousands count }) (Object.toUnfoldable counts))
 
-  topicCounts <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since) \_ ->
-    foldl (\found shelf -> Object.unionWith (+) found shelf.topics) Object.empty narrowed
+  hasWanted <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since /\ wantedExam) \_ ->
+    Array.any (\shelf -> shelf.exam == wantedExam) narrowed
+
+  topicCounts <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since /\ wantedExam) \_ ->
+    foldl (\found shelf -> Object.unionWith (+) found shelf.topics) Object.empty
+      (if hasWanted then Array.filter (\shelf -> shelf.exam == wantedExam) narrowed else narrowed)
 
   bancaOptions <- useMemo (Array.length shelves /\ topic /\ since) \_ -> do
     let
@@ -111,6 +117,16 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       (Array.sortWith (\(_ /\ count) -> negate count) $ Array.filter (\(banca /\ _) -> banca /= "") (Object.toUnfoldable (Object.union found none)))
 
   let
+    chosenExam = if hasWanted then wantedExam else ""
+    isMissing = wantedExam /= "" && not hasWanted && not (Array.null shelves)
+
+    prefer exam banca year = do
+      setWantedExam exam
+      setChosenBanca banca
+      setSince year
+      unless retrying (Storage.write filtersKey { banca, since: year, exam: if exam == "" then Nothing else Just exam })
+      reset
+
     topicOf slug = Array.find (\t -> t.slug == slug) catalog
     titleOf slug = maybe slug _.title (topicOf slug)
 
@@ -157,12 +173,8 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     ahead = Array.length order - 1 - fromMaybe (-1) (question >>= \q -> Array.elemIndex q.id order)
 
     clear = do
-      setChosenExam ""
-      setChosenBanca ""
-      setSince 0
-      Storage.write filtersKey { banca: "", since: 0 }
       setOnlyWrong retrying
-      reset
+      prefer "" "" 0
 
     isFiltered = chosenExam /= "" || chosenBanca /= "" || since > 0 || (onlyWrong && not retrying)
 
@@ -276,11 +288,22 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     chooser = R.section
       { className: "drill-chooser"
       , children:
-          [ R.div { className: "drill-choose", children: [ R.h2_ [ R.text "Escolha a disciplina" ], R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, clearButton ] } ] }
+          [ R.div
+              { className: "drill-choose"
+              , children:
+                  [ R.h2_ [ R.text "Escolha a disciplina" ]
+                  , R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, examChoice, clearButton ] }
+                  ]
+              }
+          , missingNote
           , if Array.null shelves then R.p { className: "muted", children: [ R.text "Carregando as disciplinas…" ] }
             else R.div { className: "drill-groups", children: map groupView groups }
           ]
       }
+
+    missingNote =
+      if isMissing then R.p { className: "muted drill-missing", children: [ R.text (Bank.examName wantedExam <> " não tem questões daqui com esses filtros. Mostrando as outras provas.") ] }
+      else empty
 
     groupView group = case Array.filter (\slug -> countOf slug > 0) group.slugs of
       [] -> empty
@@ -302,7 +325,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
         , align: Start
         , value: chosenExam
         , options: [ { value: "", label: "Todas", hint: "" } ] <> examOptions
-        , onChange: \id -> setChosenExam id *> reset
+        , onChange: \id -> prefer id chosenBanca since
         }
       else empty
 
@@ -313,11 +336,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       , align: Start
       , value: chosenBanca
       , options: [ { value: "", label: "Todas", hint: "" } ] <> bancaOptions
-      , onChange: \banca -> do
-          setChosenExam ""
-          setChosenBanca banca
-          Storage.write filtersKey { banca, since }
-          reset
+      , onChange: \banca -> prefer "" banca since
       }
 
     sinceChoice = field "Ano" (since > 0) $ select
@@ -331,12 +350,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
           , { value: show (thisYear - 1), label: "Últimos 2 anos", hint: "" }
           , { value: show (thisYear - 4), label: "Últimos 5 anos", hint: "" }
           ]
-      , onChange: \text -> do
-          let year = fromMaybe 0 (Int.fromString text)
-          setChosenExam ""
-          setSince year
-          Storage.write filtersKey { banca: chosenBanca, since: year }
-          reset
+      , onChange: \text -> prefer wantedExam chosenBanca (fromMaybe 0 (Int.fromString text))
       }
 
     wrongChoice =
@@ -360,7 +374,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       }
 
     clearButton =
-      if chosenExam == "" && chosenBanca == "" && since == 0 then empty
+      if wantedExam == "" && chosenBanca == "" && since == 0 then empty
       else R.button { type: "button", className: "drill-clear", onClick: handler_ clear, children: [ R.text "Limpar" ] }
 
     filters = R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, examChoice, wrongChoice, clearButton ] }
@@ -373,7 +387,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       | Array.null shelves = "Carregando…"
       | onlyWrong = if done > 0 then counted done "questão" "questões" <> " para refazer" else "Nada para refazer"
       | done > 0 = thousands done <> " de " <> counted inScopeCount "questão respondida" "questões respondidas"
-      | otherwise = counted inScopeCount "questão" "questões" <> ", provas recentes primeiro"
+      | otherwise = counted inScopeCount "questão" "questões" <> (if chosenExam == "" then ", provas recentes primeiro" else ", na ordem da prova")
 
     body = case question of
       _ | isNothing questions || (isNothing question && not (Array.null waiting)) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
@@ -506,6 +520,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
                   ]
               }
           , R.div { className: "drill-tools", children: [ filters, goalBar today mine ] }
+          , missingNote
           , R.div { id: "drill-question", className: "drill-stage", children: [ body ] }
           ]
       }

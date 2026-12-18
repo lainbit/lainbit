@@ -276,11 +276,16 @@
 
 }
 
+.drill-missing {
+  margin-block: 14px;
+  font-size: 14px;
+}
+
 .drill-choose {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 16px;
-  align-items: center;
+  gap: 16px;
+  align-items: flex-end;
   justify-content: space-between;
   margin-bottom: 24px;
 
