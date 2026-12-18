@@ -6,7 +6,7 @@ import Control.Alt ((<|>))
 import Control.Parallel (parTraverse)
 import Data.Array as Array
 import Data.Char (toCharCode)
-import Data.Foldable (foldMap, foldl, intercalate, sum)
+import Data.Foldable (foldl, intercalate, sum)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.String as String
@@ -16,9 +16,7 @@ import Effect.Ref as Ref
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge, prop)
-import Lainbit.Dom (onWindowKey)
-import Lainbit.Dom.Element as Element
-import Lainbit.Exam.Questions (Answers, Question, Shelf)
+import Lainbit.Exam.Questions (Answers, Shelf)
 import Lainbit.Exam.Questions as Bank
 import Lainbit.Route (Route(..), href)
 import Lainbit.Stage as Stage
@@ -26,9 +24,9 @@ import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Types (Topic)
 import Lainbit.View.Drills.Subjects (Look, counted, goal, goalBar, lookOf, mixedTile, subjectTile, thousands)
-import Lainbit.View.Exam.Paper (Mark(..), choices, lined, passages)
 import Lainbit.View.Exam.Questions (addCard)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Practice (answerKeys, backToQuestion, field, missedChoice, nothingHere, questionSheet, stage)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -190,9 +188,7 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
       setCurrent following
       setPicked Nothing
       when (following == Nothing) (setOrder queue)
-      Element.withId "drill-question" \top -> do
-        edges <- Element.box top
-        when (edges.top < 0.0) (Element.scrollTo "start" top)
+      backToQuestion
 
     choose q letter = when (picked == Nothing) do
       setPicked (Just letter)
@@ -235,11 +231,7 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
     pure (Ref.write false live)
 
   useEffect (map _.id question /\ picked) do
-    onWindowKey \key -> question >>= \q -> case picked of
-      Nothing | key == "ArrowRight" -> Just next
-      Nothing -> choose q <$> letterFor q (String.toUpper key)
-      Just _ | key == "Enter" || key == "ArrowRight" -> Just next
-      _ -> Nothing
+    answerKeys { question, picked, onPick: choose, onNext: next }
 
   let
     mine = Array.filter (\a -> a.area == area) (Object.values answers)
@@ -357,24 +349,8 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
       }
 
     wrongChoice =
-      if retrying || (missed == 0 && not onlyWrong) then empty
-      else R.div
-        { className: "drill-field"
-        , role: "group"
-        , _aria: Object.singleton "label" "Mostrar"
-        , children:
-            [ R.span { className: "drill-label", children: [ R.text "Mostrar" ] }
-            , R.div { className: "drill-modes", children: [ mode false "Todas", mode true ("Que errei (" <> show missed <> ")") ] }
-            ]
-        }
-
-    mode wrong label = R.button
-      { type: "button"
-      , className: if onlyWrong == wrong then "is-active" else ""
-      , _aria: Object.singleton "pressed" (if onlyWrong == wrong then "true" else "false")
-      , onClick: handler_ (unless (onlyWrong == wrong) (setOnlyWrong wrong *> reset))
-      , children: [ R.text label ]
-      }
+      if retrying then empty
+      else missedChoice { missed, onlyWrong, onChange: \wrong -> setOnlyWrong wrong *> reset }
 
     clearButton =
       if wantedExam == "" && chosenBanca == "" && since == 0 then empty
@@ -394,89 +370,24 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
 
     body = case question of
       _ | isNothing questions || (isNothing question && not (Array.null waiting)) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
-      Nothing | onlyWrong -> nothingHere "Nenhuma errada por aqui. Boa!"
-      Nothing -> nothingHere "Nenhuma questão com esses filtros."
-      Just q -> R.article
-        { key: q.id
-        , className: "drill-question" <> (if Bank.isJudgement q then " is-judgement" else "")
-        , children:
-            [ R.div { className: "drill-reading", children: [ headingOf q, passages q.support ] <> (if isLong q then [] else asking q) }
-            , R.div
-                { className: "drill-answer"
-                , children:
-                    (if isLong q then asking q else [])
-                      <> [ choices { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: empty }, verdict q ]
-                }
-            ]
+      Nothing | onlyWrong -> nothingHere "Nenhuma errada por aqui. Boa!" clearing
+      Nothing -> nothingHere "Nenhuma questão com esses filtros." clearing
+      Just q -> questionSheet
+        { question: q
+        , title: if topic == "" then titleOf (fromMaybe "" (Array.head q.topics)) else ""
+        , origin: originOf q
+        , picked
+        , owner: topicOf =<< Array.head q.topics
+        , carded: maybe false _.carded (Object.lookup q.id answers)
+        , saving
+        , onPick: choose q
+        , onNext: next
+        , onCard: toCard q
         }
 
-    asking q = [ R.p { className: "question-statement", children: lined q.statement }, passages q.below ]
+    clearing = if isFiltered then Just clear else Nothing
 
-    isLong q = Array.any (isJust <<< _.image) support || sum (map (maybe 0 String.length <<< _.text) support) > 420
-      where
-      support = fromMaybe [] q.support
-
-    nothingHere line = R.div
-      { className: "drill-nothing"
-      , children:
-          [ R.p_ [ R.text line ]
-          , if isFiltered then R.button { type: "button", onClick: handler_ clear, children: [ R.text "Limpar filtros" ] } else empty
-          ]
-      }
-
-    headingOf q =
-      let
-        slug = fromMaybe "" (Array.head q.topics)
-        banca = maybe "" (_ <> ", ") (Bank.bancaOf q.exam q.year)
-        origin = Bank.sourceName q <> " " <> show q.year <> ", " <> banca <> (if Bank.isJudgement q then "item " else "questão ") <> show q.number
-      in
-        R.header
-          { className: "drill-words"
-          , title: Bank.paperName q
-          , children: [ if topic == "" then R.strong_ [ R.text (titleOf slug) ] else empty, R.span_ [ R.text origin ] ]
-          }
-
-    markOf q letter
-      | picked == Nothing = Open
-      | letter == q.answer = Right
-      | picked == Just letter = Wrong
-      | otherwise = Faded
-
-    verdict q = case picked of
-      Nothing -> R.div
-        { className: "drill-skip"
-        , children:
-            [ R.button { type: "button", className: "quiet", onClick: handler_ next, children: [ R.text "Pular" ] }
-            , R.span { className: "muted drill-keys", children: [ R.text (if Bank.isJudgement q then "Responda no teclado com C ou E" else "Responda no teclado com a letra") ] }
-            ]
-        }
-      Just letter -> R.div
-        { className: "drill-verdict" <> (if letter == q.answer then " is-right" else " is-wrong")
-        , children:
-            [ art "bit"
-            , R.p
-                { className: "drill-words"
-                , children:
-                    [ R.strong_ [ R.text (if letter == q.answer then "Acertou!" else "Não foi dessa vez") ]
-                    , R.span_ [ R.text ("Gabarito oficial " <> Bank.answerLabel q) ]
-                    ]
-                }
-            , R.div
-                { className: "question-actions"
-                , children:
-                    [ cardButton q letter
-                    , foldMap (\owner -> R.a { className: "question-link", href: href (Topic owner.slug), children: [ R.text "Estudar" ] }) (topicOf =<< Array.head q.topics)
-                    , foldMap (\source -> R.a { className: "question-link", href: source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }) q.source
-                    ]
-                }
-            , R.button { type: "button", className: "primary", onClick: handler_ next, children: [ R.text "Próxima" ] }
-            ]
-        }
-
-    cardButton q letter
-      | letter == q.answer = empty
-      | maybe false _.carded (Object.lookup q.id answers) = R.span { className: "muted", children: [ R.text "Já virou cartão" ] }
-      | otherwise = R.button { type: "button", className: "quiet", disabled: saving, onClick: handler_ (toCard q), children: [ R.text "Virar cartão" ] }
+    originOf q = Bank.sourceName q <> " " <> show q.year <> ", " <> maybe "" (_ <> ", ") (Bank.bancaOf q.exam q.year) <> (if Bank.isJudgement q then "item " else "questão ") <> show q.number
 
     bancas = Array.nub (Array.mapMaybe (\{ banca } -> if banca == "" then Nothing else Just banca) covering)
 
@@ -524,17 +435,11 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
               }
           , R.div { className: "drill-tools", children: [ filters, goalBar today mine ] }
           , missingNote
-          , R.div { id: "drill-question", className: "drill-stage", children: [ body ] }
+          , stage body
           ]
       }
 
   pure (if training then trainingView else choosingView)
-
-field :: String -> Boolean -> JSX -> JSX
-field label isSet control = R.div
-  { className: "drill-field" <> (if isSet then " is-set" else "")
-  , children: [ R.span { className: "drill-label", children: [ R.text label ] }, control ]
-  }
 
 courthouse :: JSX
 courthouse = R.div
@@ -581,6 +486,3 @@ listed :: Array String -> String
 listed names = case Array.unsnoc names of
   Just { init, last } | not (Array.null init) -> intercalate ", " init <> " e " <> last
   _ -> intercalate "" names
-
-letterFor :: Question -> String -> Maybe String
-letterFor q key = Array.find (\letter -> Bank.shownLetter q letter == key) (Array.mapWithIndex (\index _ -> Bank.letterAt index) q.options)
