@@ -5,27 +5,35 @@ import Prelude
 import Control.Alt ((<|>))
 import Control.Parallel (parTraverse)
 import Data.Array as Array
-import Data.Foldable (foldMap, intercalate, sum)
+import Data.Char (toCharCode)
+import Data.Foldable (foldMap, foldl, intercalate, sum)
+import Data.Int as Int
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.String as String
+import Data.String.CodeUnits (toCharArray)
 import Effect (Effect)
 import Effect.Ref as Ref
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (onWindowKey)
+import Lainbit.Dom.Element as Element
 import Lainbit.Exam.Questions (Answers, Question, Shelf)
 import Lainbit.Exam.Questions as Bank
-import Lainbit.Route (Route(..), href, navigate)
+import Lainbit.Route (Route(..), href)
 import Lainbit.Stage as Stage
+import Lainbit.Storage (Key)
+import Lainbit.Storage as Storage
 import Lainbit.Types (Topic)
-import Lainbit.View.Exam.Paper (Mark(..), paper)
+import Lainbit.View.Drills.Subjects (bears, counted, goal, lookOf, sticker, subjectRow, thousands)
+import Lainbit.View.Exam.Paper (Mark(..), paperUnder)
 import Lainbit.View.Exam.Questions (addCard)
+import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
-import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useState', (/\))
+import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useMemo, useState', (/\))
 import React.Basic.Hooks as React
 
 type Props =
@@ -40,6 +48,9 @@ type Props =
 area :: String
 area = "careers"
 
+filtersKey :: Key { banca :: String, since :: Int }
+filtersKey = Storage.key "lainbit.drills.filters"
+
 papersAtOnce :: Int
 papersAtOnce = 8
 
@@ -47,31 +58,64 @@ questionsAhead :: Int
 questionsAhead = 10
 
 mkDrills :: Component Props
-mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch } -> React.do
+mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved, touch } -> React.do
   shelves /\ setShelves <- useState' ([] :: Array Shelf)
   questions /\ setQuestions <- useState' Nothing
   waiting /\ setWaiting <- useState' ([] :: Array Shelf)
   answers /\ setAnswers <- useState' (Object.empty :: Answers)
-  onlyWrong /\ setOnlyWrong <- useState' false
+  onlyWrong /\ setOnlyWrong <- useState' (place == "erradas")
   chosenExam /\ setChosenExam <- useState' ""
+  chosenBanca /\ setChosenBanca <- useState' ""
+  since /\ setSince <- useState' 0
   order /\ setOrder <- useState' ([] :: Array String)
   current /\ setCurrent <- useState' Nothing
   picked /\ setPicked <- useState' Nothing
   saving /\ setSaving <- useState' false
 
+  let
+    thisYear = fromMaybe 0 (Int.fromString (String.take 4 today))
+    training = place /= ""
+    retrying = place == "erradas"
+    topic = if retrying || place == "todas" then "" else place
+
   useEffectOnce do
     Bank.loadAnswers >>= setAnswers
+    kept <- fromMaybe { banca: "", since: 0 } <$> Storage.read filtersKey
+    setChosenBanca kept.banca
+    setSince (if Array.elem kept.since [ thisYear - 1, thisYear - 4 ] then kept.since else 0)
     Api.run onError Bank.shelves \all -> do
       setShelves (Array.filter (\shelf -> shelf.area == area) all)
     pure (pure unit)
+
+  stamped <- useMemo (Array.length shelves) \_ ->
+    map (\shelf -> { shelf, banca: fromMaybe "" (Bank.bancaOf shelf.exam shelf.year) }) shelves
+
+  covering <- useMemo (Array.length shelves /\ topic) \_ ->
+    Array.filter (\{ shelf } -> topic == "" || Object.member topic shelf.topics) stamped
+
+  narrowed <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since) \_ ->
+    map _.shelf (Array.filter (\{ shelf, banca } -> (chosenBanca == "" || banca == chosenBanca) && shelf.year >= since) covering)
+
+  examOptions <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since) \_ -> do
+    let counts = Object.fromFoldableWith (+) (map (\shelf -> shelf.exam /\ countIn topic shelf) narrowed)
+    Array.sortWith _.label (map (\(id /\ count) -> { value: id, label: Bank.examName id, hint: thousands count }) (Object.toUnfoldable counts))
+
+  topicCounts <- useMemo (Array.length shelves /\ topic /\ chosenBanca /\ since) \_ ->
+    foldl (\found shelf -> Object.unionWith (+) found shelf.topics) Object.empty narrowed
+
+  bancaOptions <- useMemo (Array.length shelves /\ topic /\ since) \_ -> do
+    let
+      none = Object.fromFoldable (map (\{ banca } -> banca /\ 0) stamped)
+      found = Object.fromFoldableWith (+) (map (\{ shelf, banca } -> banca /\ countIn topic shelf) (Array.filter (\{ shelf } -> shelf.year >= since) covering))
+    map (\(banca /\ count) -> { value: banca, label: banca, hint: thousands count })
+      (Array.sortWith (\(_ /\ count) -> negate count) $ Array.filter (\(banca /\ _) -> banca /= "") (Object.toUnfoldable (Object.union found none)))
 
   let
     topicOf slug = Array.find (\t -> t.slug == slug) catalog
     titleOf slug = maybe slug _.title (topicOf slug)
 
-    covering = Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves
-    inScope = Array.filter (\shelf -> chosenExam == "" || shelf.exam == chosenExam) covering
-    shelfCount shelf = if topic == "" then shelf.count else fromMaybe 0 (Object.lookup topic shelf.topics)
+    inScope = if chosenExam == "" then narrowed else Array.filter (\shelf -> shelf.exam == chosenExam) narrowed
+    shelfCount = countIn topic
     shelfKey shelf = shelf.exam <> "-" <> show shelf.year
     paperKey id = maybe id (\at -> String.take at id) (String.lastIndexOf (String.Pattern "-") id)
     scopeKeys = Object.fromFoldable (map (\shelf -> shelfKey shelf /\ unit) inScope)
@@ -85,16 +129,21 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
     answeredByPaper = Object.fromFoldableWith (+) (map (\(id /\ _) -> paperKey id /\ 1) answeredHere)
     answeredIn shelf = fromMaybe 0 (Object.lookup (shelfKey shelf) answeredByPaper)
 
-    reading
+    reading _
       | onlyWrong = Array.filter (\shelf -> answeredIn shelf > 0) inScope
-      | otherwise = papers.yes <> papers.no
+      | otherwise = mixed papers.yes <> papers.no
           where
           papers = Array.partition (\shelf -> answeredIn shelf < shelfCount shelf) inScope
 
-    examIds = Array.nub (map _.exam covering)
+    mixed = Array.sortWith \shelf -> { old: shelf.year < thisYear - 2, spot: scattered today (shelfKey shelf) }
+
+    dealt = if chosenExam == "" then Array.sortWith (scattered today <<< _.id) else Array.sortWith _.number
+
     loaded = fromMaybe [] questions
 
     fits q = (topic == "" || Array.elem topic q.topics)
+      && q.year >= since
+      && (chosenBanca == "" || Bank.bancaOf q.exam q.year == Just chosenBanca)
       && (chosenExam == "" || q.exam == chosenExam)
       && (not onlyWrong || maybe false (not <<< _.right) (Object.lookup q.id answers))
 
@@ -107,6 +156,16 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
 
     ahead = Array.length order - 1 - fromMaybe (-1) (question >>= \q -> Array.elemIndex q.id order)
 
+    clear = do
+      setChosenExam ""
+      setChosenBanca ""
+      setSince 0
+      Storage.write filtersKey { banca: "", since: 0 }
+      setOnlyWrong retrying
+      reset
+
+    isFiltered = chosenExam /= "" || chosenBanca /= "" || since > 0 || (onlyWrong && not retrying)
+
     reset = setCurrent Nothing *> setPicked Nothing
 
     next = do
@@ -116,6 +175,9 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       setCurrent following
       setPicked Nothing
       when (following == Nothing) (setOrder queue)
+      Element.withId "drill-question" \top -> do
+        edges <- Element.box top
+        when (edges.top < 0.0) (Element.scrollTo "start" top)
 
     choose q letter = when (picked == Nothing) do
       setPicked (Just letter)
@@ -133,23 +195,24 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
           onSaved
           touch
 
-  useEffect (Array.length shelves /\ topic /\ onlyWrong /\ chosenExam) do
+  useEffect (Array.length shelves /\ topic /\ onlyWrong /\ chosenExam /\ chosenBanca /\ since) do
+    let papers = if training then reading unit else []
     setQuestions Nothing
     setOrder []
     setCurrent Nothing
     setPicked Nothing
-    setWaiting reading
-    when (Array.null reading && not (Array.null shelves)) (setQuestions (Just []))
+    setWaiting papers
+    when (Array.null papers && not (Array.null shelves)) (setQuestions (Just []))
     pure (pure unit)
 
-  useEffect (topic /\ onlyWrong /\ chosenExam /\ map shelfKey waiting /\ map _.id question) do
+  useEffect (topic /\ onlyWrong /\ chosenExam /\ chosenBanca /\ since /\ map shelfKey waiting /\ map _.id question) do
     live <- Ref.new true
-    unless (Array.null waiting || (isJust questions && ahead >= questionsAhead)) do
+    unless (not training || Array.null waiting || (isJust questions && ahead >= questionsAhead)) do
       Api.run onError (Array.concat <$> parTraverse Bank.questionsIn (Array.take papersAtOnce waiting)) \batch -> do
         isLive <- Ref.read live
         when isLive do
           let
-            arrived = Array.filter fits batch
+            arrived = dealt (Array.filter fits batch)
             known = Array.partition (\q -> Object.member q.id answers) arrived
           setQuestions (Just (loaded <> arrived))
           setOrder (order <> map _.id (known.no <> known.yes))
@@ -158,96 +221,168 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
 
   useEffect (map _.id question /\ picked) do
     onWindowKey \key -> question >>= \q -> case picked of
+      Nothing | key == "ArrowRight" -> Just next
       Nothing -> choose q <$> letterFor q (String.toUpper key)
       Just _ | key == "Enter" || key == "ArrowRight" -> Just next
       _ -> Nothing
 
   let
-    mine =Array.filter (\a -> a.area == area) (Object.values answers)
-    rights = Array.length (Array.filter _.right mine)
+    mine = Array.filter (\a -> a.area == area) (Object.values answers)
+    missed = Array.length (Array.filter (\a -> not a.right && (topic == "" || Array.elem topic a.topics)) mine)
+    scores = Bank.scores (Object.filter (\a -> a.area == area) answers)
+    scoreOf slug = Array.find (\s -> s.slug == slug) scores
 
-    summary =
-      if Array.null mine then "Questões de provas de verdade, com o gabarito oficial da banca. Errou? Vira cartão com um toque."
-      else "Você já respondeu " <> counted (Array.length mine) "questão" "questões" <> " de concursos e acertou " <> show rights <> "."
+    total = sum (map _.count shelves)
 
-    weak = Array.take 3 (Array.filter (\s -> s.total >= 2 && s.right * 10 < s.total * 7) (Bank.scores (Object.filter (\a -> a.area == area) answers)))
-
-    weakSection =
-      if Array.null weak then empty
-      else R.section_
-        [ R.h2_ [ R.text "Onde você mais erra" ]
-        , R.ul { className: "question-weak", children: map weakRow weak }
-        ]
-
-    weakRow s = R.li
-      { key: s.slug
+    totalView = R.p
+      { className: "drill-total"
       , children:
-          [ R.a { href: href (Drills s.slug), children: [ R.text (titleOf s.slug) ] }
-          , R.span { className: "muted", children: [ R.text ("acertou " <> show s.right <> " de " <> show s.total) ] }
+          if total == 0 then [ R.strong_ [ R.text "\x00a0" ] ]
+          else
+            [ R.strong_ [ R.text (thousands total) ]
+            , R.span_ [ R.text ("questões de " <> thousands (Array.length shelves) <> " provas, todas com gabarito oficial") ]
+            ]
+      }
+
+    latest = Array.head <<< _.topics =<< Array.last (Array.sortWith _.day mine)
+    weakest = _.slug <$> Array.find (\s -> Just s.slug /= latest && s.total >= 2 && s.right * 10 < s.total * 7) scores
+
+    hitsOf slug = maybe "" (\s -> "Acertou " <> show s.right <> " de " <> show s.total) (scoreOf slug)
+
+    onward = Array.catMaybes
+      [ latest <#> \slug -> (subject slug) { title = "Continuar " <> titleOf slug, fact = hitsOf slug }
+      , if missed == 0 then Nothing
+        else Just { slug: "erradas", scene: "pencil", tone: "tone-coral", title: "Refazer erradas", fact: counted missed "questão" "questões" <> " para acertar" }
+      , weakest <#> \slug -> (subject slug) { title = "Reforçar " <> titleOf slug, fact = hitsOf slug }
+      , Just { slug: "todas", scene: "cards", tone: "tone-lime", title: "Tudo misturado", fact: "Questões de todas as disciplinas" }
+      ]
+
+    subject slug =
+      let
+        dressed = lookOf slug
+      in
+        { slug, scene: dressed.scene, tone: dressed.tone, title: titleOf slug, fact: counted (countOf slug) "questão" "questões" }
+
+    countOf slug = fromMaybe 0 (Object.lookup slug topicCounts)
+
+    onwardSection = R.section_
+      [ R.h2_ [ R.text (if Array.null mine then "Sem escolher" else "Para você agora") ]
+      , R.ul { className: "drill-subjects", children: map subjectRow onward }
+      ]
+
+    chooser = R.section
+      { className: "drill-chooser"
+      , children:
+          [ R.div { className: "drill-choose", children: [ R.h2_ [ R.text "Escolha a disciplina" ], R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice ] } ] }
+          , if Array.null shelves then R.p { className: "muted", children: [ R.text "Carregando as disciplinas…" ] }
+            else R.div { className: "drill-groups", children: map groupView groups }
           ]
       }
 
-    examCounts = Object.fromFoldableWith (+) (map (\shelf -> shelf.exam /\ shelfCount shelf) covering)
-    examCount id = fromMaybe 0 (Object.lookup id examCounts)
+    groupView group = case Array.filter (\slug -> countOf slug > 0) group.slugs of
+      [] -> empty
+      slugs -> R.div
+        { key: group.name
+        , children:
+            [ R.h3_ [ R.text group.name ]
+            , R.ul { className: "drill-subjects", children: map (subjectRow <<< noted <<< subject) (Array.sortWith (negate <<< countOf) slugs) }
+            ]
+        }
+
+    noted row = row { fact = row.fact <> maybe "" (\s -> ", acertou " <> show s.right <> " de " <> show s.total) (scoreOf row.slug) }
 
     examChoice =
-      if Array.length examIds > 1 then select
+      if Array.length examOptions > 1 || chosenExam /= "" then select
         { id: "drill-exam"
         , className: "question-exam"
         , label: "Prova"
         , align: Start
         , value: chosenExam
-        , options:
-            [ { value: "", label: "Todas as provas", hint: show (sum (map shelfCount covering)) } ]
-              <> map (\id -> { value: id, label: Bank.examName id, hint: show (examCount id) }) (Array.sortWith Bank.examName examIds)
+        , options: [ { value: "", label: "Todas as provas", hint: "" } ] <> examOptions
         , onChange: \id -> setChosenExam id *> reset
         }
       else empty
 
-    topicSlugs = Array.nub (shelves >>= \shelf -> Object.keys shelf.topics)
-    countOf slug = Bank.countFor slug shelves
-
-    topicChoice = select
-      { id: "drill-topic"
-      , className: "question-topic"
-      , label: "Disciplina"
+    bancaChoice = select
+      { id: "drill-banca"
+      , className: "question-exam"
+      , label: "Banca"
       , align: Start
-      , value: topic
+      , value: chosenBanca
+      , options: [ { value: "", label: "Todas as bancas", hint: "" } ] <> bancaOptions
+      , onChange: \banca -> do
+          setChosenExam ""
+          setChosenBanca banca
+          Storage.write filtersKey { banca, since }
+          reset
+      }
+
+    sinceChoice = select
+      { id: "drill-since"
+      , className: "question-exam"
+      , label: "Ano"
+      , align: Start
+      , value: show since
       , options:
-          [ { value: "", label: "Todas as disciplinas", hint: show (sum (map _.count shelves)) } ]
-            <> map (\slug -> { value: slug, label: titleOf slug, hint: show (countOf slug) }) (Array.sortWith titleOf topicSlugs)
-      , onChange: \slug -> setChosenExam "" *> reset *> navigate (Drills slug)
+          [ { value: "0", label: "Qualquer ano", hint: "" }
+          , { value: show (thisYear - 1), label: "Últimos 2 anos", hint: "" }
+          , { value: show (thisYear - 4), label: "Últimos 5 anos", hint: "" }
+          ]
+      , onChange: \text -> do
+          let year = fromMaybe 0 (Int.fromString text)
+          setChosenExam ""
+          setSince year
+          Storage.write filtersKey { banca: chosenBanca, since: year }
+          reset
       }
 
-    wrongToggle = R.button
-      { type: "button"
-      , className: "exam-chip" <> (if onlyWrong then " is-active" else "")
-      , _aria: Object.singleton "pressed" (if onlyWrong then "true" else "false")
-      , onClick: handler_ (setOnlyWrong (not onlyWrong) *> reset)
-      , children: [ R.text "Só as que errei" ]
-      }
+    wrongToggle =
+      if retrying || (missed == 0 && not onlyWrong) then empty
+      else R.button
+        { type: "button"
+        , className: "exam-chip" <> (if onlyWrong then " is-active" else "")
+        , _aria: Object.singleton "pressed" (if onlyWrong then "true" else "false")
+        , onClick: handler_ (setOnlyWrong (not onlyWrong) *> reset)
+        , children: [ R.text ("Só erradas (" <> show missed <> ")") ]
+        }
 
-    filters = R.div
-      { className: "question-filters"
-      , children: [ R.div { className: "question-more", children: [ topicChoice, examChoice, wrongToggle ] } ]
-      }
+    filters = R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, examChoice, wrongToggle ] }
 
     done = Array.length answeredHere
 
-    progress
-      | not onlyWrong = show done <> " de " <> counted (sum (map shelfCount inScope)) "questão respondida" "questões respondidas" <> " aqui."
-      | done > 0 = counted done "questão" "questões" <> " para refazer."
-      | otherwise = ""
+    inScopeCount = sum (map shelfCount inScope)
 
-    progressLine =
-      if isNothing questions || progress == "" then empty
-      else R.p { className: "muted", children: [ R.text progress ] }
+    progress
+      | Array.null shelves = "Carregando…"
+      | onlyWrong = if done > 0 then counted done "questão" "questões" <> " para refazer" else "Nada para refazer"
+      | done > 0 = thousands done <> " de " <> counted inScopeCount "questão respondida" "questões respondidas"
+      | otherwise = counted inScopeCount "questão" "questões" <> ", provas recentes primeiro"
 
     body = case question of
-      _ | not (isJust questions) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
-      Nothing | onlyWrong -> R.p_ [ R.text "Nenhuma errada por aqui. Boa!" ]
-      Nothing -> R.p_ [ R.text "Ainda não temos questões dessa disciplina. Tente outra." ]
-      Just q -> paper { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: verdict q }
+      _ | isNothing questions || (isNothing question && not (Array.null waiting)) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
+      Nothing | onlyWrong -> nothingHere "Nenhuma errada por aqui. Boa!"
+      Nothing -> nothingHere "Nenhuma questão com esses filtros."
+      Just q -> paperUnder (headingOf q) { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: verdict q }
+
+    nothingHere line = R.div
+      { className: "drill-nothing"
+      , children:
+          [ R.p_ [ R.text line ]
+          , if isFiltered then R.button { type: "button", onClick: handler_ clear, children: [ R.text "Limpar filtros" ] } else empty
+          ]
+      }
+
+    headingOf q =
+      let
+        slug = fromMaybe "" (Array.head q.topics)
+        banca = maybe "" (_ <> ", ") (Bank.bancaOf q.exam q.year)
+        origin = Bank.sourceName q <> " " <> show q.year <> ", " <> banca <> (if Bank.isJudgement q then "item " else "questão ") <> show q.number
+      in
+        R.header
+          { className: "drill-words"
+          , title: Bank.paperName q
+          , children: [ if topic == "" then R.strong_ [ R.text (titleOf slug) ] else empty, R.span_ [ R.text origin ] ]
+          }
 
     markOf q letter
       | picked == Nothing = Open
@@ -256,22 +391,32 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       | otherwise = Faded
 
     verdict q = case picked of
-      Nothing -> empty
+      Nothing -> R.div
+        { className: "drill-skip"
+        , children:
+            [ R.button { type: "button", className: "quiet", onClick: handler_ next, children: [ R.text "Pular" ] }
+            , R.span { className: "muted drill-keys", children: [ R.text (if Bank.isJudgement q then "Responda no teclado com C ou E" else "Responda no teclado com a letra") ] }
+            ]
+        }
       Just letter -> R.div
         { className: "question-verdict"
         , children:
-            [ R.p_
-                [ R.strong_ [ R.text (if letter == q.answer then "Acertou!" else "Não foi dessa vez.") ]
-                , R.text (" O gabarito oficial é " <> Bank.answerLabel q <> ".")
-                ]
+            [ R.p
+                { className: "drill-words"
+                , children:
+                    [ R.strong_ [ R.text (if letter == q.answer then "Acertou!" else "Não foi dessa vez") ]
+                    , R.span_ [ R.text ("Gabarito oficial " <> Bank.answerLabel q) ]
+                    ]
+                }
             , R.div
                 { className: "question-actions"
                 , children:
-                    [ R.button { type: "button", className: "primary", onClick: handler_ next, children: [ R.text "Próxima" ] }
-                    , cardButton q letter
+                    [ cardButton q letter
+                    , foldMap (\owner -> R.a { className: "question-link", href: href (Topic owner.slug), children: [ R.text "Estudar" ] }) (topicOf =<< Array.head q.topics)
                     , foldMap (\source -> R.a { className: "question-link", href: source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }) q.source
                     ]
                 }
+            , R.button { type: "button", className: "primary", onClick: handler_ next, children: [ R.text "Próxima" ] }
             ]
         }
 
@@ -280,37 +425,70 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       | maybe false _.carded (Object.lookup q.id answers) = R.span { className: "muted", children: [ R.text "Já virou cartão" ] }
       | otherwise = R.button { type: "button", className: "quiet", disabled: saving, onClick: handler_ (toCard q), children: [ R.text "Virar cartão" ] }
 
-    bancas = Array.nub (Array.mapMaybe (\shelf -> Bank.bancaOf shelf.exam shelf.year) covering)
+    bancas = Array.nub (Array.mapMaybe (\{ banca } -> if banca == "" then Nothing else Just banca) covering)
 
     credit =
       if Array.null bancas then empty
       else R.p { className: "muted question-credit", children: [ R.text ("Provas e gabaritos oficiais de " <> listed bancas <> ".") ] }
 
-  pure $ R.div
-    { className: "exam"
-    , children:
-        [ R.header
-            { className: "cover tone-blue"
-            , children:
-                [ edge
-                , art "CivilService"
-                , R.h1_ [ R.text (if topic == "" then "Questões de concursos" else titleOf topic) ]
-                , R.p_ [ R.text summary ]
-                ]
-            }
-        , R.div
-            { className: "sheet questions tone-blue"
-            , children:
-                [ weakSection
-                , R.section_ [ filters, progressLine, body ]
-                , credit
-                ]
-            }
-        ]
-    }
+    look
+      | retrying = { scene: "pencil", tone: "tone-coral" }
+      | topic == "" = { scene: "cards", tone: "tone-lime" }
+      | otherwise = lookOf topic
 
-counted :: Int -> String -> String -> String
-counted n one many = show n <> " " <> (if n == 1 then one else many)
+    name
+      | retrying = "Refazer erradas"
+      | topic == "" = "Tudo misturado"
+      | otherwise = titleOf topic
+
+    choosingView = R.div
+      { className: "exam"
+      , children:
+          [ R.header
+              { className: "cover tone-blue"
+              , children: [ edge, art "CivilService", R.h1_ [ R.text "Questões de concursos" ], totalView ]
+              }
+          , R.div { className: "sheet drills tone-blue", children: [ goal today mine ] <> (if Array.null mine then [ chooser, onwardSection ] else [ onwardSection, chooser ]) <> [ credit ] }
+          ]
+      }
+
+    trainingView = R.div
+      { className: "exam drill-training " <> look.tone
+      , children:
+          [ R.a { className: "drill-back", href: href (Drills ""), children: [ Icon.chevron, R.text "Disciplinas" ] }
+          , R.header
+              { className: "drill-top"
+              , children:
+                  [ sticker look.scene
+                  , R.div { className: "drill-words", children: [ R.h1_ [ R.text name ], R.span_ [ R.text progress ] ] }
+                  , bears today mine
+                  ]
+              }
+          , filters
+          , R.div { id: "drill-question", className: "drills", children: [ body ] }
+          ]
+      }
+
+  pure (if training then trainingView else choosingView)
+
+groups :: Array { name :: String, slugs :: Array String }
+groups =
+  [ { name: "Caem em quase todo concurso"
+    , slugs: [ "portugues-concursos", "raciocinio-logico", "matematica-concursos", "informatica-concursos", "direito-constitucional", "direito-administrativo", "administracao-publica" ]
+    }
+  , { name: "Direito"
+    , slugs: [ "direito-civil", "processo-civil", "direito-penal", "processo-penal", "legislacao-penal-especial", "direitos-humanos", "direito-tributario", "direito-do-trabalho", "processo-do-trabalho", "direito-previdenciario" ]
+    }
+  , { name: "Contas e bancos"
+    , slugs: [ "contabilidade-geral", "estatistica-concursos", "matematica-financeira", "conhecimentos-bancarios", "vendas-negociacao" ]
+    }
+  ]
+
+countIn :: String -> Shelf -> Int
+countIn topic shelf = if topic == "" then shelf.count else fromMaybe 0 (Object.lookup topic shelf.topics)
+
+scattered :: String -> String -> Int
+scattered seed name = foldl (\total char -> (total * 31 + toCharCode char) `mod` 999983) 7 (toCharArray (name <> seed))
 
 listed :: Array String -> String
 listed names = case Array.unsnoc names of
