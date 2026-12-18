@@ -206,6 +206,19 @@ examName = case _ of
   "sefazal" -> "Sefaz-AL"
   "sefazdf" -> "SEEC-DF"
   "sefazrs" -> "Sefaz-RS"
+  "sefazes" -> "Sefaz-ES"
+  "sefazse" -> "Sefaz-SE (manhã)"
+  "sefazse2" -> "Sefaz-SE (tarde)"
+  "pcam" -> "PC-AM"
+  "pcdf" -> "PC-DF"
+  "pcpb" -> "PC-PB"
+  "tjce" -> "TJ-CE"
+  "trf1" -> "TRF-1"
+  "trt7" -> "TRT-7"
+  "trt10" -> "TRT-10"
+  "trt8analista" -> "TRT-8 (Analista)"
+  "tcerj" -> "TCE-RJ"
+  "banrisul" -> "Banrisul"
   other -> String.toUpper other
 
 sourceName :: Question -> String
@@ -233,12 +246,16 @@ bancaOf = case _ of
   "trt8" -> Just "Cebraspe"
   "receita" -> Just "FGV"
   "basa" -> Just "Cesgranrio"
+  "banrisul" -> Just "Cesgranrio"
+  "sefazes" -> Just "FGV"
+  "pcam" -> Just "FGV"
+  "tjdft" -> Just "FGV"
   other
     | Array.elem other cebraspe -> Just "Cebraspe"
     | String.take 3 other == "trt" -> Just "FCC"
     | otherwise -> Nothing
   where
-  cebraspe = [ "pfdelegado", "inssanalista", "anm", "bnb", "pcal", "pcro", "pcse", "stj", "tjam", "tjpa", "sefazal", "sefazdf", "sefazrs" ]
+  cebraspe = [ "pfdelegado", "inssanalista", "anm", "bnb", "pcal", "pcro", "pcse", "stj", "tjam", "tjpa", "sefazal", "sefazdf", "sefazrs", "sefazse", "sefazse2", "pcdf", "pcpb", "depen", "stm", "trf1", "tjce", "trt7", "trt10", "trt8analista", "tcu", "tcerj" ]
 
 isJudgement :: Question -> Boolean
 isJudgement question = question.options == [ "Certo", "Errado" ]
