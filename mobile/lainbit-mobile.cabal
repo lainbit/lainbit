@@ -22,6 +22,20 @@ library
     exposed-modules:  Native.Diff
                       Native.Runtime
                       Native.View
+    if os(android)
+        exposed-modules: Native.Jni
+                         Native.Java
+                         Native.Android
+                         Native.Android.Attributes
+                         Native.Android.Constants
+                         Native.Android.Layout
+                         Native.Android.Lettering
+                         Native.Android.Motion
+                         Native.Android.Nodes
+                         Native.Android.Paint
+                         Native.Android.Picture
+                         Native.Android.State
+        build-depends:   bytestring
     build-depends:    base >=4.18 && <5
                     , containers
                     , text >=2.0 && <2.2

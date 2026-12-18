@@ -1,0 +1,100 @@
+module Native.Android.Constants
+  ( vertical
+  , horizontal
+  , matchParent
+  , wrapContent
+  , noGravity
+  , gravityLeading
+  , gravityTrailing
+  , gravityTop
+  , gravityBottom
+  , centerHorizontal
+  , centerVertical
+  , center
+  , topLeading
+  , simpleBreaks
+  , balancedBreaks
+  , wrapping
+  , stretching
+  , unitDip
+  , unitSp
+  , platformTextSize
+  , underlined
+  , struckThrough
+  , ownFocusFirst
+  , boldStyle
+  , italicStyle
+  , proseInput
+  , exclusive
+  , playOnce
+  , playForever
+  , restarting
+  , reversing
+  , oval
+  , sweepGradient
+  ) where
+
+import Data.Int (Int32)
+
+vertical, horizontal :: Int32
+vertical = 1
+horizontal = 0
+
+matchParent, wrapContent :: Int32
+matchParent = -1
+wrapContent = -2
+
+noGravity, gravityLeading, gravityTrailing, gravityTop, gravityBottom :: Int32
+noGravity = -1
+gravityLeading = 0x800003
+gravityTrailing = 0x800005
+gravityTop = 48
+gravityBottom = 80
+
+centerHorizontal, centerVertical, center, topLeading :: Int32
+centerHorizontal = 1
+centerVertical = 16
+center = 17
+topLeading = 0x800033
+
+simpleBreaks, balancedBreaks :: Int32
+simpleBreaks = 0
+balancedBreaks = 2
+
+wrapping, stretching :: Int32
+wrapping = 1
+stretching = 4
+
+unitDip, unitSp :: Int32
+unitDip = 1
+unitSp = 2
+
+platformTextSize :: Float
+platformTextSize = 14
+
+underlined, struckThrough :: Int32
+underlined = 8
+struckThrough = 16
+
+ownFocusFirst :: Int32
+ownFocusFirst = 0x20000
+
+boldStyle, italicStyle :: Int32
+boldStyle = 1
+italicStyle = 2
+
+proseInput :: Int32
+proseInput = 0x0002c001
+
+exclusive :: Int32
+exclusive = 33
+
+playOnce, playForever, restarting, reversing :: Int32
+playOnce = 0
+playForever = -1
+restarting = 1
+reversing = 2
+
+oval, sweepGradient :: Int32
+oval = 1
+sweepGradient = 2

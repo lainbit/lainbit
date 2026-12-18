@@ -1,0 +1,146 @@
+module Native.Android.Picture
+  ( display
+  , hide
+  , bounded
+  , fitting
+  , frameImage
+  , resized
+  , download
+  , drain
+  ) where
+
+import Control.Concurrent.Chan (readChan, writeChan)
+import Control.Monad (forever, unless, void, when)
+import Control.Monad.IO.Class (MonadIO (..))
+import Data.Foldable (for_)
+import Data.IORef (atomicModifyIORef', modifyIORef', readIORef)
+import Data.Int (Int32)
+import Data.Map.Strict qualified as Map
+import Data.Set qualified as Set
+import Data.Text (Text)
+import Data.Text qualified as T
+import Native.Android.State
+import Native.Diff (NodeId)
+import Native.Java
+import Native.Jni
+  ( Constant
+  , Jni
+  , Machine
+  , Ref
+  , attached
+  , call
+  , constant
+  , framed
+  , global
+  , isNil
+  , new
+  , nil
+  , runJni
+  , static
+  , upcast
+  )
+import Native.View (Framing (..))
+
+display :: Stage -> Text -> Live -> Jni ()
+display stage source live
+  | "http" `T.isPrefixOf` source = do
+      waiting <- update stage live (\l -> l {wanted = Just source})
+      known <- liftIO (readIORef stage.pictures)
+      case Map.lookup source known of
+        Just bitmap -> wear stage waiting bitmap
+        Nothing -> do
+          call (imageView live) setImageDrawable nil
+          request stage source
+  | otherwise = do
+      settled <- update stage live (\l -> l {wanted = Nothing})
+      asset stage source >>= wear stage settled
+
+wear :: Stage -> Live -> Ref Bitmap -> Jni ()
+wear stage live bitmap = do
+  call (imageView live) setImageBitmap bitmap
+  update stage live (\l -> l {bitmap}) >>= frameImage stage
+
+hide :: Stage -> Live -> Jni ()
+hide stage live = do
+  void (update stage live (\l -> l {wanted = Nothing}))
+  call (imageView live) setImageDrawable nil
+
+bounded :: Ref View -> Jni ()
+bounded view = do
+  constant boundsOutline >>= call view setOutlineProvider
+  call view setClipToOutline True
+
+fitting :: Ref ImageView -> Constant ScaleType ScaleType -> Jni ()
+fitting view mode = constant mode >>= call view setScaleType
+
+frameImage :: Stage -> Live -> Jni ()
+frameImage stage live = for_ live.crop $ \framing ->
+  unless (isNil live.bitmap || width <= 0) $ do
+    drawn <- call (imageView live) getDrawable
+    imageWidth <- fromIntegral <$> call drawn getIntrinsicWidth
+    imageHeight <- fromIntegral <$> call drawn getIntrinsicHeight
+    let (factor, across, down) = case framing of
+          Grounded least overhang ->
+            let reach = width + px overhang
+                scale = maximum [px least / imageHeight, height / imageHeight, reach / imageWidth]
+             in (scale, reach - imageWidth * scale, height - imageHeight * scale)
+          Covering sideways upright ->
+            let scale = max (width / imageWidth) (height / imageHeight)
+             in (scale, (width - imageWidth * scale) * sideways, (height - imageHeight * scale) * upright)
+    transform <- new matrix
+    call transform setScale (realToFrac factor) (realToFrac factor)
+    void (call transform postTranslate (realToFrac across) (realToFrac down))
+    call (imageView live) setImageMatrix transform
+  where
+    width, height :: Double
+    width = fromIntegral (fst live.extent)
+    height = fromIntegral (snd live.extent)
+    px = fromIntegral . pixels stage
+
+resized :: Stage -> NodeId -> (Int32, Int32) -> Jni ()
+resized stage node extent = withLive stage node $ \live ->
+  unless (live.extent == extent) $
+    update stage live (\l -> l {extent}) >>= frameImage stage
+
+asset :: Stage -> Text -> Jni (Ref Bitmap)
+asset stage path = do
+  known <- liftIO (readIORef stage.pictures)
+  maybe load pure (Map.lookup path known)
+  where
+    load = do
+      assets <- call stage.activity getAssets
+      bitmap <- call assets openAsset path >>= decoded
+      unless (isNil bitmap) $ liftIO (modifyIORef' stage.pictures (Map.insert path bitmap))
+      pure bitmap
+
+decoded :: Ref InputStream -> Jni (Ref Bitmap)
+decoded stream
+  | isNil stream = pure nil
+  | otherwise = do
+      bitmap <- static decodeStream stream
+      call stream closeStream
+      if isNil bitmap then pure nil else global bitmap
+
+request :: Stage -> Text -> Jni ()
+request stage address = liftIO $ do
+  isNew <- atomicModifyIORef' stage.requested $ \asked ->
+    (Set.insert address asked, Set.notMember address asked)
+  when isNew $ writeChan stage.downloads address
+
+download :: Stage -> Machine -> IO ()
+download stage vm = attached vm $ \env -> forever $ do
+  address <- readChan stage.downloads
+  runJni stage.cache env . framed $ do
+    link <- new url address
+    bitmap <- if isNil link then pure nil else call link openStream >>= decoded
+    unless (isNil bitmap) $ do
+      liftIO (atomicModifyIORef' stage.arrived (\waiting -> ((address, bitmap) : waiting, ())))
+      call stage.activity runOnUiThread (upcast stage.activity)
+
+drain :: Stage -> Jni ()
+drain stage = do
+  arrivals <- liftIO (atomicModifyIORef' stage.arrived ([],))
+  for_ arrivals $ \(address, bitmap) -> do
+    liftIO (modifyIORef' stage.pictures (Map.insert address bitmap))
+    known <- liftIO (readIORef stage.lives)
+    for_ known $ \live -> when (live.wanted == Just address) $ wear stage live bitmap
