@@ -118,6 +118,7 @@ gridOf across between down cells = column [keyed "grid", gap down] (zipWith grid
             <> [ column
                    [ keyed ("space-" <> number slot)
                    , grow
+                   , tall
                    ]
                    []
                | slot <- [length shown + 1 .. across]
