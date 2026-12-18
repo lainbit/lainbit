@@ -79,7 +79,13 @@ note model name =
 banner :: Model -> PageName -> [PageInfo] -> View Model.Msg
 banner model name above
   | hasCover model name =
-      cover hue picture (if isJust emoji then 50 else 54) 92 [trailOf hue.front] (coverWords hue.front 37)
+      cover
+        hue
+        picture
+        (if isJust emoji then 50 else 54)
+        142
+        [trailOf hue.front]
+        (coverWords hue.front 37)
   | otherwise =
       stack
         [keyed "cover", wide, margin 0 0 20 0]

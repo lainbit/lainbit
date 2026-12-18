@@ -127,7 +127,7 @@ opening hue picture greeting title text buttons =
     hue
     (Just picture)
     30
-    92
+    142
     []
     ( [ label ([keyed "greeting", ink hue.front, margin 0 0 8 0] <> body 600 17 <> [leading 20.4]) hello
       | Just hello <- [greeting]

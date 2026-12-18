@@ -9,6 +9,7 @@ module Lainbit.Mobile.Look
   , blue
   , coral
   , green
+  , lime
   , orange
   , pink
   , purple
@@ -29,7 +30,7 @@ import Data.Maybe (fromMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Word (Word32)
-import Lainbit.Mobile.Tokens (darkInk, paper)
+import Lainbit.Mobile.Tokens (paper)
 import Lainbit.Notes (PageName, isJournal)
 import Lainbit.Properties (Properties)
 import Lainbit.Roadmap (Topic (..), Track (..))
@@ -77,8 +78,8 @@ toneOf = \case
   SocialSecurity -> coral
 
 blue, yellow, purple, coral, green, orange, pink, lime, sand :: Tone
-blue = light 0x8cc8ff 0x95cdf8 0x234a88 "blue"
-yellow = light 0xffd04f 0xffd479 0x8a4a22 "yellow"
+blue = light 0x8cc8ff 0x95cdf8 0x0b2a55 0x234a88 "blue"
+yellow = light 0xffd04f 0xffd479 0x4a2600 0x8a4a22 "yellow"
 purple =
   Tone
     { tone = rgb 0xbba4ff
@@ -88,12 +89,12 @@ purple =
     , scene = "purple"
     , dark = True
     }
-coral = light 0xff8468 0xffa78b 0x6e2a5a "coral"
-green = light 0x84dfb8 0x92dcbd 0x185248 "green"
-orange = light 0xffa653 0xffb771 0x7a2d3a "orange"
-pink = light 0xffa6d3 0xffb0cf 0x6d2b64 "pink"
-lime = light 0xcfe96b 0xcbe883 0x265a36 "lime"
-sand = light 0xead3a4 0xecd09a 0x60402f "sand"
+coral = light 0xff8468 0xffa78b 0x560f22 0x6e2a5a "coral"
+green = light 0x84dfb8 0x92dcbd 0x063d33 0x185248 "green"
+orange = light 0xffa653 0xffb771 0x55220a 0x7a2d3a "orange"
+pink = light 0xffa6d3 0xffb0cf 0x5c1240 0x6d2b64 "pink"
+lime = light 0xcfe96b 0xcbe883 0x27400a 0x265a36 "lime"
+sand = light 0xead3a4 0xecd09a 0x44300f 0x60402f "sand"
 
 pageLook :: PageName -> Properties -> (Tone, Maybe Text)
 pageLook name properties = (fromMaybe natural painted, picture)
@@ -164,9 +165,16 @@ scenes =
   , ("sleep", "Dormindo")
   ]
 
-light :: Word32 -> Word32 -> Word32 -> Text -> Tone
-light hue sky soil name =
-  Tone {tone = rgb hue, air = rgb sky, front = darkInk, ground = rgb soil, scene = name, dark = False}
+light :: Word32 -> Word32 -> Word32 -> Word32 -> Text -> Tone
+light hue sky deep soil name =
+  Tone
+    { tone = rgb hue
+    , air = rgb sky
+    , front = rgb deep
+    , ground = rgb soil
+    , scene = name
+    , dark = False
+    }
 
 art :: Track -> Text
 art = drawing . T.pack . show

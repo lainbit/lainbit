@@ -37,7 +37,7 @@ discipline model topic =
         hue
         (Just (art topic.track))
         50
-        92
+        142
         [ if forExam
             then crumbs hue.front [("Matérias", Tab (Vestibular Subjects))] "Assunto"
             else crumbs hue.front [("Computação", Tab Course)] "Disciplina"
@@ -133,6 +133,7 @@ discipline model topic =
     watch = case nextLesson model topic of
       Just (_, lesson) ->
         [ primary
+            hue
             "watch"
             True
             "Assistir"
@@ -141,8 +142,8 @@ discipline model topic =
         ]
       Nothing -> []
     main' content msg
-      | null watch = primary content False content Nothing msg
-      | otherwise = plain hue content msg
+      | null watch = primary hue content False content Nothing msg
+      | otherwise = plain content msg
     buttons =
       watch
         <> case status of

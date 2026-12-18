@@ -47,7 +47,7 @@ areas model wanted =
     start = case nextOnPath model of
       Nothing -> []
       Just topic ->
-        [resume model topic]
+        [resume green model topic]
     chip track =
       let hue = toneOf track
           topics = Study.topicsOf track

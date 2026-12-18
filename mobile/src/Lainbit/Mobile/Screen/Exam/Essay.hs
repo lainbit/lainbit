@@ -48,7 +48,7 @@ heading essay =
     coral
     (Just (drawing "Writing"))
     30
-    (if isDone then 128 else 92)
+    142
     []
     ( [ label ([keyed "source", ink coral.front, margin 0 0 8 0] <> body 600 17 <> [leading 20.4]) source
       | source <- maybeToList essay.theme.source
@@ -59,6 +59,7 @@ heading essay =
            ]
         <> [ actions
                [ primary
+                   coral
                    "hour"
                    False
                    "Marcar 1 hora"

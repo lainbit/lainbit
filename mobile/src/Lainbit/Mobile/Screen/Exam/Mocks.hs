@@ -36,7 +36,7 @@ mocking model =
         "Faça uma prova antiga aqui, com tempo e correção, ou anote uma que fez no papel."
         ( if isNothing rehearsal.draft && isNothing plan.sitting
             then
-              [ primary "start" False "Fazer uma prova aqui" Nothing (Mocking Starting)
+              [ primary blue "start" False "Fazer uma prova aqui" Nothing (Mocking Starting)
               , quiet blue "Anotar um simulado" (Mocking Noting)
               ]
             else []

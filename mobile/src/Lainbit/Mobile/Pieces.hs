@@ -47,6 +47,7 @@ cover hue picture top bottom over content =
           , wide
           , tall
           , land 302.4 112.4
+          , alpha 0.7
           ]
           ("scenery/" <> hue.scene <> "-small.webp")
       , column [keyed "words", wide, padding top 20 bottom 20] content
@@ -147,40 +148,43 @@ lead hue =
     ( [ keyed "lead"
       , hug
       , ink hue.front
-      , limit 244
       , margin 10 0 0 0
       ]
-        <> copyText
+        <> body 500 16
         <> [leading 23.2]
     )
 
 actions :: [View Msg] -> View Msg
 actions = flow [keyed "actions", margin 18 (-8) (-8) 0, gap 8]
 
-primary :: Text -> Bool -> Text -> Maybe Text -> Msg -> View Msg
-primary name play content extra msg =
+primary :: Tone -> Text -> Bool -> Text -> Maybe Text -> Msg -> View Msg
+primary hue name play content extra msg =
   row
-    [keyed name, padding 11 20 11 20, corner radius.card, fill paper, gap 8, onTap msg]
-    ( [icon "play" 20 darkInk [keyed "play"] | play]
-        <> [label ([keyed "text", ink darkInk] <> actionText) content]
-        <> [label ([keyed "extra", ink darkInk] <> body 600 13.33 <> [leading 20.67]) e | Just e <- [extra]]
+    [keyed name, padding 11 20 11 20, corner radius.card, fill ground, gap 8, onTap msg]
+    ( [icon "play" 20 letters [keyed "play"] | play]
+        <> [label ([keyed "text", ink letters] <> actionText) content]
+        <> [label ([keyed "extra", ink letters] <> body 600 13.33 <> [leading 20.67]) e | Just e <- [extra]]
     )
+  where
+    (ground, letters)
+      | hue.dark = (hue.tone, darkInk)
+      | otherwise = (hue.front, paper)
 
-resume :: Model -> Topic -> View Msg
-resume model topic =
+resume :: Tone -> Model -> Topic -> View Msg
+resume hue model topic =
   primary
+    hue
     "start"
     False
     ((if statusOf model topic == Learning then "Continuar " else "Começar por ") <> topic.title)
     Nothing
     (Go (Discipline topic.slug))
 
-plain :: Tone -> Text -> Msg -> View Msg
-plain hue content msg =
+plain :: Text -> Msg -> View Msg
+plain content msg =
   button
-    ( [keyed content, padding 9 16 9 16, corner radius.card, onTap msg]
+    ( [keyed content, padding 10 16 10 16, corner radius.card, fill paper, ink darkInk, onTap msg]
         <> controlText
-        <> if hue.dark then [fill paper, ink darkInk] else [fill darkInk, ink paper]
     )
     content
 

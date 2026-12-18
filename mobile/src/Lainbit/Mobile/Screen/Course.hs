@@ -26,7 +26,7 @@ course model =
         green
         (Just "art/Algorithms.webp")
         30
-        92
+        142
         []
         [ headline green "Computação"
         , lead green welcome
@@ -73,15 +73,16 @@ course model =
       Just topic -> case nextLesson model topic of
         Just (n, lesson) ->
           [ primary
+              green
               "watch"
               True
               ("Assistir a aula " <> number n <> " de " <> topic.title)
               Nothing
               (Visit lesson.url)
-          , plain green "Ver a disciplina" (Go (Discipline topic.slug))
+          , plain "Ver a disciplina" (Go (Discipline topic.slug))
           ]
         Nothing ->
-          [resume model topic]
+          [resume green model topic]
     electives = length [t | t <- concatMap Study.topicsOf computing, isNothing (stepOf t.slug)]
     soft = [ink muted] <> copyText
     strongLink msg = [ink foreground, onTap msg] <> actionText

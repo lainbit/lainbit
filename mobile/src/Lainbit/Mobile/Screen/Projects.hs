@@ -19,7 +19,7 @@ projects :: Model -> View Msg
 projects model =
   column
     [keyed "projects", padding 0 0 120 0]
-    ( [cover sand (Just "art/Software.webp") 30 92 [] [headline sand "Projetos", lead sand summary]]
+    ( [cover sand (Just "art/Software.webp") 30 142 [] [headline sand "Projetos", lead sand summary]]
         <> group "Dá para fazer agora" "As disciplinas que você está cursando ou que já estão liberadas." ready
         <> group "Feitos" "Cada um destes já pode ir para o seu portfólio." done
         <> [later | not (null locked)]
