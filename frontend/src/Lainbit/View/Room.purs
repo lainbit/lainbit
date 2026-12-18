@@ -18,7 +18,7 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Types (Course(..), Lesson, Status(..), Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, duration, markButtons, roomOf)
-import Lainbit.View.Parts (Update, goalList, goalsDone, looseLessons, slices)
+import Lainbit.View.Parts (ItemNote, Update, goalList, goalsDone, looseLessons, slices)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (EventHandler, handler_)
@@ -35,6 +35,8 @@ type Props =
   , prefer :: Maybe String -> Effect Unit
   , jot :: { title :: String, video :: String, seconds :: Int } -> Effect Unit
   , notes :: JSX
+  , speak :: Effect Unit
+  , noteOf :: String -> ItemNote
   }
 
 mkRoom :: Component Props
@@ -86,7 +88,7 @@ mkRoom = component "Room" \props@{ topic, lesson, classroom } -> React.do
 type Screen = { seconds :: Int, playing :: Boolean, ended :: Boolean, failed :: Maybe Boolean, stamp :: Effect Unit, retry :: Effect Unit }
 
 room :: Props -> Screen -> JSX
-room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, playing, ended, failed, stamp, retry } = R.article
+room { topic, lesson, classroom, update, favourite, prefer, notes, speak, noteOf } { seconds, playing, ended, failed, stamp, retry } = R.article
   { className: "room " <> (Look.track topic.track).tone
   , children:
       [ R.a { className: "room-back", href: href (Topic topic.slug), children: [ Icon.chevron, R.text topic.title ] }
@@ -124,6 +126,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
                   [ R.h2_ [ R.text words.room.notes ]
                   , tool words.room.back Icon.back (Player.skip (-10))
                   , tool (if playing then words.room.pause else words.room.play) (if playing then Icon.pause else Icon.play) Player.toggle
+                  , tool words.topic.speak Icon.microphone (when playing Player.toggle *> speak)
                   , R.button
                       { type: "button"
                       , className: "room-stamp"
@@ -180,7 +183,7 @@ room { topic, lesson, classroom, update, favourite, prefer, notes } { seconds, p
 
   covered slice = R.section
     { className: "room-goals"
-    , children: [ R.h2_ [ R.text slice.name ], goalList update topic slice.goals ]
+    , children: [ R.h2_ [ R.text slice.name ], goalList { update, noteOf: Just noteOf } topic slice.goals ]
     }
 
   queued other = R.li

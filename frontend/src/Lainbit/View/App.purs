@@ -14,7 +14,8 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Global (copyText)
 import Lainbit.Preferences as Preferences
-import Lainbit.Dom (hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle)
+import Lainbit.Dom.Day (fullDate)
+import Lainbit.Dom (awaitWriting, hour, isNarrow, journalDay, onAltShortcut, onShortcut, pageTitle, startWriting)
 import Lainbit.Copy.Bring (bring)
 import Lainbit.Copy.Reminder as Reminder
 import Lainbit.Copy.Save as Copy
@@ -43,7 +44,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Together.Session as Together
 import Lainbit.Tree as Tree
-import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
+import Lainbit.Types (Course(..), PageInfo, Roadmap, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
 import Lainbit.View.Careers (mkCareers)
 import Lainbit.View.Drills (mkDrills)
@@ -60,10 +61,12 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Journal (mkJournal)
 import Lainbit.View.Library (mkLibrary)
 import Lainbit.View.Outliner (mkOutliner)
+import Lainbit.View.Outliner.Paste (snap, speak)
+import Lainbit.Editor.Rows (continued)
 import Lainbit.View.Places (mkFocusSwitch, places)
-import Lainbit.View.Page (beside, page, roomNotes, topicNotes)
+import Lainbit.View.Page (beside, page, roomNotes, itemNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
-import Lainbit.View.Parts (goalsDone)
+import Lainbit.View.Parts (goalsDone, itemPage, notePages)
 import Lainbit.View.Overview (mkOverview)
 import Lainbit.View.Start (start)
 import Lainbit.View.Review (mkReview)
@@ -116,6 +119,7 @@ mkApp loaders = do
   savedRecent <- Preferences.loadRecent
   savedHidden <- Preferences.loadSidebarHidden
   savedOpen <- Preferences.loadOpen
+  savedTipHidden <- Preferences.loadTipHidden
   narrow <- isNarrow
   savedSettings <- Settings.load
   savedTeachers <- Teachers.load
@@ -183,6 +187,8 @@ mkApp loaders = do
     recent /\ setRecent <- useState savedRecent
     open /\ setOpen <- useState savedOpen
     hidden /\ setHidden <- useState (narrow || savedHidden)
+    openItems /\ setOpenItems <- useState []
+    tipHidden /\ setTipHidden <- useState savedTipHidden
     live <- useRef Object.empty
     folders <- useFolders Device.active onError
 
@@ -220,6 +226,10 @@ mkApp loaders = do
         Api.savePage name (Outline.toBlocks (edit (Outline.fromBlocks found.blocks)))
 
       toggleSidebar = Stage.fold (setHidden not)
+
+      hideTip = do
+        Preferences.hideTip
+        setTipHidden (const true)
 
       search = do
         setCustomizing \_ -> false
@@ -329,6 +339,27 @@ mkApp loaders = do
         opened <- readRef live
         maybe otherwise whenOpen (Object.lookup name opened)
 
+      speakIn topic caption = onNote topic.title (\note -> speak caption note.insert) (pure unit)
+
+      speakToday insert = Route.todayIso >>= \day -> speak (words.spokenOn (fullDate day)) insert
+
+      topicJotting topic = { write: startWriting "topic-notes", snap: snap insert, speak: speakToday insert, paper: topicNotes workspace topic }
+        where
+        insert step = onNote topic.title (\note -> note.insert step) (pure unit)
+
+      noteIn topic item =
+        { isOpen: Array.elem name openItems
+        , hasNote: Array.any (\p -> p.name == name && p.preview /= "") pages
+        , toggle: setOpenItems \names -> if Array.elem name names then Array.delete name names else Array.snoc names name
+        , jotting: { write, snap: snap insert, speak: speakToday insert, paper: itemNotes workspace topic item }
+        }
+        where
+        name = itemPage topic item
+        insert step = onNote name (\note -> note.insert step) (startWith \doc -> (step Nothing doc).doc)
+        write = onNote name (\note -> note.insert (const continued)) (awaitWriting name *> startWith identity)
+        startWith change = Api.run onError (home *> rewrite { name, edit: Outline.setProperty Properties.Parent (Just (Tree.inside topic.title)) <<< change }) \_ -> refreshPages
+        home = unless (Array.any (\p -> p.name == topic.title) pages) (void (rewrite { name: topic.title, edit: identity }))
+
       setProperty name key value = do
         let edit = Outline.setProperty key value
         onNote name (\note -> note.edit edit) (Api.run onError (rewrite { name, edit }) \_ -> refreshPages)
@@ -419,6 +450,8 @@ mkApp loaders = do
           , prefer: prefer topic.track
           , jot: \moment -> onNote topic.title (\note -> note.insert (Moment.jot moment)) (pure unit)
           , notes: roomNotes workspace topic
+          , speak: speakIn topic lesson.title
+          , noteOf: noteIn topic
           }
 
       longtimeComputing = savedCourse == Just Computing
@@ -507,12 +540,12 @@ mkApp loaders = do
       topicNamed name = Array.find (\t -> t.title == name) plan.topics
 
       topicScreen topic = topicPage
-        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, notes: topicNotes workspace topic, questions: Bank.countFor topic.slug shelves }
+        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, noteOf: noteIn topic, jots: topicJotting topic, tipHidden, hideTip, questions: Bank.countFor topic.slug shelves }
         topic
 
       isOpen name = case route of
-        Topic slug -> map _.slug (topicNamed name) == Just slug
-        Room { video } -> Array.any (\t -> t.title == name && Array.any (\l -> Lessons.videoOf l == video) t.lessons) plan.topics
+        Topic slug -> maybe false (\topic -> Array.elem name (notePages topic)) (Array.find (\t -> t.slug == slug) plan.topics)
+        Room { video } -> Array.any (\t -> Array.elem name (notePages t) && Array.any (\l -> Lessons.videoOf l == video) t.lessons) plan.topics
         Journal -> Array.any (\p -> p.name == name && p.journal) pages
         Page current -> current == name
         _ -> false
@@ -569,7 +602,7 @@ mkApp loaders = do
               , foot: if Device.active then copyRow (folderNote folders) ownCopies else empty
               }
           , if hidden || welcoming then empty else R.div { className: "drawer-veil", onClick: handler_ toggleSidebar }
-          , keyed frame (R.main_ [ breadcrumbs pages (fromMaybe studied shownCourse) route, screen ])
+          , keyed frame (R.main_ [ breadcrumbs pages plan (fromMaybe studied shownCourse) route, screen ])
           , sidePage
           , customize
               { settings
@@ -688,21 +721,26 @@ due = case _ of
   Just s | s.dueCards > 0 -> R.span { className: "due", children: [ R.text (show s.dueCards) ] }
   _ -> empty
 
-breadcrumbs :: Array PageInfo -> Course -> Route -> JSX
-breadcrumbs pages course = case _ of
+breadcrumbs :: Array PageInfo -> Roadmap -> Course -> Route -> JSX
+breadcrumbs pages plan course = case _ of
   Page name
     | isJust (journalDay name) -> trailTo [ { label: words.journal, target: Journal } ] (pageTitle name)
     | otherwise -> trailTo ([ library ] <> map ancestor (Tree.ancestors pages name)) (pageTitle name)
   Exam (EssayOn _) -> trailTo [ { label: "Redação", target: Exam Essays } ] "Texto"
-  Topic _ -> case course of
-    Enem -> trailTo [ { label: "Matérias", target: Exam Subjects } ] "Assunto"
-    CivilService -> trailTo [ { label: "Concursos", target: Careers "" } ] "Disciplina"
-    Computing -> trailTo [ { label: words.computing, target: Path } ] words.course
+  Topic slug -> crumbs case course of
+    Enem -> [ { label: "Matérias", target: Exam Subjects } ]
+    CivilService -> [ { label: "Concursos", target: Careers "" } ] <> trackOf slug Careers
+    Computing -> [ { label: words.computing, target: Path } ] <> trackOf slug Trail
   _ -> empty
   where
   library = { label: words.pages, target: Library }
   ancestor p = { label: pageTitle p.name, target: Page p.name }
+  trackOf slug target = Array.fromFoldable do
+    topic <- Array.find (\t -> t.slug == slug) plan.topics
+    track <- Array.find (\t -> t.track == topic.track) plan.tracks
+    pure { label: track.name, target: target track.track }
   trailTo path here = R.nav { className: "breadcrumbs", children: map crumb path <> [ R.span_ [ R.text here ] ] }
+  crumbs path = R.nav { className: "breadcrumbs", children: map crumb path }
   crumb { label, target } = R.a { key: label, href: Route.href target, children: [ R.text label ] }
 
 needsShelves :: Route -> Boolean

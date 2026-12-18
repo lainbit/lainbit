@@ -327,34 +327,6 @@
   }
 }
 
-.topic-kicker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 14px;
-  align-items: baseline;
-  color: var(--front);
-  font-size: 16px;
-  font-weight: 600;
-
-  & a {
-    color: var(--front);
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
-  }
-
-  @media (max-width: 760px) {
-    margin-top: 14px;
-  }
-}
-
-.topic-course {
-  margin-top: 6px;
-  font-size: 15px;
-  font-weight: 600;
-  opacity: 0.85;
-}
-
 .pace {
   max-width: 720px;
   margin-bottom: 40px;

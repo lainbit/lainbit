@@ -6,6 +6,7 @@ import Lainbit.Language (pick)
 
 type Words =
   { journal :: String
+  , spokenOn :: String -> String
   , pages :: String
   , review :: String
   , overview :: String
@@ -15,7 +16,6 @@ type Words =
   , search :: String
   , customize :: String
   , dismiss :: String
-  , course :: String
   , copyOf :: String -> String
   , httpError :: Int -> String
   , commands ::
@@ -72,6 +72,7 @@ words = pick { pt, en }
 pt :: Words
 pt =
   { journal: "Diário"
+  , spokenOn: \day -> "Explicação de " <> day
   , pages: "Páginas"
   , review: "Revisar"
   , overview: "Panorama"
@@ -81,7 +82,6 @@ pt =
   , search: "Buscar"
   , customize: "Personalizar"
   , dismiss: "Fechar"
-  , course: "Disciplina"
   , copyOf: \name -> name <> " (cópia)"
   , httpError: \status -> "Erro HTTP " <> show status
   , commands:
@@ -135,6 +135,7 @@ pt =
 en :: Words
 en =
   { journal: "Journal"
+  , spokenOn: \day -> "Explanation from " <> day
   , pages: "Pages"
   , review: "Review"
   , overview: "Overview"
@@ -144,7 +145,6 @@ en =
   , search: "Search"
   , customize: "Customize"
   , dismiss: "Dismiss"
-  , course: "Course"
   , copyOf: \name -> name <> " (copy)"
   , httpError: \status -> "HTTP error " <> show status
   , commands:

@@ -36,9 +36,9 @@
   }
 
   & .goals {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2px 26px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
   }
 
   main > &.is-lost {

@@ -2,6 +2,7 @@ module Lainbit.View.Page
   ( Workspace
   , page
   , topicNotes
+  , itemNotes
   , roomNotes
   , beside
   ) where
@@ -21,6 +22,7 @@ import Lainbit.Tree as Tree
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Outliner as Outliner
 import Lainbit.View.PageMark (pageMark)
+import Lainbit.View.Parts (itemPage, notePages)
 import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic (fragment) as React
@@ -72,22 +74,31 @@ isSubpage plan pages name = case Array.find (\found -> found.name == name) pages
   Nothing -> false
 
 topicNotes :: Workspace -> Topic -> JSX
-topicNotes workspace@{ pages, plan, create } topic = embedded workspace topic (context plan pages create topic.title)
+topicNotes workspace@{ pages, plan, create } topic = embedded workspace topic true topic.title (context plan (Array.filter (\other -> not (Array.elem other.name items)) pages) create topic.title)
+  where
+  items = Array.delete topic.title (notePages topic)
+
+itemNotes :: Workspace -> Topic -> String -> JSX
+itemNotes workspace topic item =
+  if not (Array.any (\other -> other.name == name) workspace.pages) then empty
+  else embedded workspace topic false name (const empty)
+  where
+  name = itemPage topic item
 
 roomNotes :: Workspace -> Topic -> JSX
-roomNotes workspace topic = embedded workspace topic (const empty)
+roomNotes workspace topic = embedded workspace topic true topic.title (const empty)
 
-embedded :: Workspace -> Topic -> (Array Backlink -> JSX) -> JSX
-embedded { outliner, pages, onError, onSaved, onRenamed, onRemoved, newPageIn, live } topic footer = keyed topic.slug $ outliner
-  { name: topic.title
+embedded :: Workspace -> Topic -> Boolean -> String -> (Array Backlink -> JSX) -> JSX
+embedded { outliner, pages, onError, onSaved, onRenamed, onRemoved, newPageIn, live } topic tools name footer = keyed (topic.slug <> name) $ outliner
+  { name
   , pages: map _.name pages
   , onError
   , onSaved
   , onRenamed
   , onRemoved
-  , onNewPage: newPageIn topic.title
+  , onNewPage: newPageIn name
   , live
-  , tools: true
+  , tools
   , eager: false
   , tone: const ""
   , header: const empty

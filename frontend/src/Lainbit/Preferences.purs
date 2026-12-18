@@ -3,6 +3,8 @@ module Lainbit.Preferences
   , keepCourse
   , loadSidebarHidden
   , keepSidebarHidden
+  , loadTipHidden
+  , hideTip
   , loadOpen
   , keepOpen
   , loadRecent
@@ -37,6 +39,12 @@ loadSidebarHidden = eq (Just "escondida") <$> Storage.readText sidebarKey
 keepSidebarHidden :: Boolean -> Effect Unit
 keepSidebarHidden hidden = Storage.writeText sidebarKey (if hidden then "escondida" else "aberta")
 
+loadTipHidden :: Effect Boolean
+loadTipHidden = eq (Just "hidden") <$> Storage.readText tipKey
+
+hideTip :: Effect Unit
+hideTip = Storage.writeText tipKey "hidden"
+
 loadOpen :: Effect (Array String)
 loadOpen = loadNames openKey
 
@@ -60,6 +68,9 @@ openKey = "lainbit.open"
 
 recentKey :: String
 recentKey = "lainbit.recent"
+
+tipKey :: String
+tipKey = "lainbit.jotTip"
 
 sidebarKey :: String
 sidebarKey = "lainbit.sidebar"

@@ -35,14 +35,16 @@ type Words =
       , semester :: Int -> String
       }
   , topic ::
-      { lectures :: Int -> String
-      , with :: String -> String
-      , notes :: String
-      , notebook :: String
+      { notes :: String
+      , write :: String
+      , noteOn :: String -> String
+      , photo :: String
+      , tip :: String
+      , hideTip :: String
+      , speak :: String
       , project :: String
       , before :: String
       , after :: String
-      , elective :: String
       , practice :: String
       , answer :: Int -> String
       , books :: String
@@ -51,7 +53,6 @@ type Words =
       , free :: String
       , watch :: String
       , resume :: String
-      , jot :: String
       , studyAgain :: String
       , markLearned :: String
       , restart :: String
@@ -208,14 +209,16 @@ pt =
       , semester: \number -> show number <> "º semestre"
       }
   , topic:
-      { lectures: \amount -> show amount <> " aulas"
-      , with: \teacher -> " com " <> teacher
-      , notes: "Suas notas"
-      , notebook: "Prefere o caderno? Digite /foto e anexe a folha. Ela aparece para você reler quando este assunto voltar na revisão."
+      { notes: "Suas notas"
+      , write: "Escrever"
+      , noteOn: \item -> "Anotar em " <> item
+      , photo: "Foto do caderno"
+      , tip: "Toque no lápis de um item para escrever, tirar foto ou gravar um áudio sobre ele."
+      , hideTip: "Esconder aviso"
+      , speak: "Gravar áudio"
       , project: "Projeto"
       , before: "Antes deste"
       , after: "Depois deste"
-      , elective: "Optativa"
       , practice: "Questões deste tópico"
       , answer: \amount -> if amount == 1 then "Responder 1 questão de prova anterior" else "Responder " <> show amount <> " questões de provas anteriores"
       , books: "Livros"
@@ -224,7 +227,6 @@ pt =
       , free: "Ler grátis"
       , watch: "Assistir"
       , resume: "Continuar a aula"
-      , jot: "Anotar"
       , studyAgain: "Voltar a estudar"
       , markLearned: "Marcar como aprendido"
       , restart: "Recomeçar"
@@ -396,14 +398,16 @@ en =
       , semester: \number -> "Semester " <> show number
       }
   , topic:
-      { lectures: \amount -> count amount "lecture" "lectures"
-      , with: \teacher -> " with " <> teacher
-      , notes: "Your notes"
-      , notebook: "Rather write on paper? Type /photo and attach the page. It shows up for you to reread when this topic comes back in review."
+      { notes: "Your notes"
+      , write: "Write"
+      , noteOn: \item -> "Notes on " <> item
+      , photo: "Notebook photo"
+      , tip: "Tap the pencil on an item to write, take a photo or record audio about it."
+      , hideTip: "Hide this tip"
+      , speak: "Record audio"
       , project: "Project"
       , before: "Before this one"
       , after: "After this one"
-      , elective: "Elective"
       , practice: "Questions on this topic"
       , answer: \amount -> if amount == 1 then "Answer 1 past exam question" else "Answer " <> show amount <> " past exam questions"
       , books: "Books"
@@ -412,7 +416,6 @@ en =
       , free: "Read for free"
       , watch: "Watch"
       , resume: "Resume lecture"
-      , jot: "Take notes"
       , studyAgain: "Study again"
       , markLearned: "Mark as learned"
       , restart: "Start over"

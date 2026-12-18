@@ -8,8 +8,8 @@ import Prelude
 
 import Data.Array as Array
 import Data.Maybe (Maybe(..), maybe)
-import Lainbit.Art (edge)
-import Lainbit.Dom (startWriting)
+import Effect (Effect)
+import Lainbit.Art (art, edge)
 import Lainbit.Lessons as Lessons
 import Lainbit.Look as Look
 import Lainbit.Route (Corner(..), Route(..), href)
@@ -18,8 +18,8 @@ import Lainbit.Teachers (Teachers)
 import Lainbit.Teachers as Teachers
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, roomOf)
-import Lainbit.View.Parts (Update, goalsDone, partList, slices, looseLessons)
-import Lainbit.Types (Book, Course(..), Resource, Roadmap, Status(..), Topic, courseName)
+import Lainbit.View.Parts (ItemNote, Jotting, Update, goalsDone, jotTools, partList, slices, looseLessons)
+import Lainbit.Types (Book, Course(..), Resource, Roadmap, Status(..), Topic)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -44,22 +44,23 @@ type Props =
   , teachers :: Teachers
   , classroom :: Classroom
   , returning :: Topic -> JSX
-  , notes :: JSX
+  , noteOf :: String -> ItemNote
+  , jots :: Jotting
+  , tipHidden :: Boolean
+  , hideTip :: Effect Unit
   , questions :: Int
   }
 
 topicPage :: Props -> Topic -> JSX
-topicPage { plan, update, teachers, classroom, returning, notes, questions } topic = R.article
+topicPage { plan, update, teachers, classroom, returning, noteOf, jots, tipHidden, hideTip, questions } topic = R.article
   { className: "topic " <> look.tone
   , children:
       [ R.header
           { className: "cover"
           , children:
               [ edge
-              , kicker
               , R.h1_ [ R.text topic.title ]
               , R.p_ [ R.text topic.summary ]
-              , if course /= Enem && Array.length topic.lessons >= 5 then R.p { className: "topic-course", children: [ R.text (words.topic.lectures (Array.length topic.lessons) <> lectureTime [ topic ] <> courseTeacher) ] } else empty
               , R.div { className: "actions", children: actions }
               , if topic.status == Learned then returning topic else empty
               , look.art
@@ -68,8 +69,9 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
       , R.div
           { className: "topic-body"
           , children:
-              [ partList { update, favourite, classroom } topic
-              , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text words.topic.notes ], R.p { className: "topic-notebook", children: [ R.text words.topic.notebook ] }, notes ] }
+              [ if tipHidden then empty else tip
+              , partList { noteOf: Just noteOf, update, favourite, classroom } topic
+              , R.section { id: notesId, className: "topic-notes", children: [ R.header_ [ R.h2_ [ R.text words.topic.notes ], jotTools jots ], jots.paper ] }
               , practice
               , R.section
                   { className: "panel"
@@ -80,6 +82,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
                   }
               , neighbours words.topic.before (Array.filter (\t -> Array.elem t.slug topic.prereqs) plan.topics)
               , neighbours words.topic.after (Array.filter (\t -> Array.elem topic.slug t.prereqs) plan.topics)
+              , restart
               ]
           }
       ]
@@ -87,30 +90,6 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
   where
   look = Look.track topic.track
 
-  courseTeacher = case Array.head topic.lessons of
-    Just first | Array.all (\l -> l.teacher == first.teacher) topic.lessons -> words.topic.with first.teacher
-    _ -> ""
-
-  kicker
-    | course == Enem = R.a { href: href (Exam Subjects), children: [ R.text (courseName course) ] }
-    | course == CivilService = R.div
-        { className: "topic-kicker"
-        , children:
-            [ R.a { href: href (Careers ""), children: [ R.text (courseName course) ] }
-            , R.a { href: href (Careers topic.track), children: [ R.text trackName ] }
-            ]
-        }
-    | otherwise = R.div
-        { className: "topic-kicker"
-        , children:
-            [ case topic.stage of
-                Just number -> R.a { href: href Path, children: [ R.text (words.path.semester number) ] }
-                Nothing -> R.span_ [ R.text words.topic.elective ]
-            , R.a { href: href (Trail topic.track), children: [ R.text trackName ] }
-            ]
-        }
-
-  trackName = maybe (courseName course) _.name (Array.find (\t -> t.track == topic.track) plan.tracks)
   course = maybe Computing _.course (Array.find (\t -> t.track == topic.track) plan.tracks)
   learn = Stage.shower *> mark (Just "Done")
   mark value = update topic.slug { mark: value, doneGoals: goalsDone topic }
@@ -193,25 +172,29 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
     }
 
   actions = case Lessons.upcoming classroom.visits ordered of
-    Just lesson -> [ watch lesson ] <> map (choice "") statusActions <> [ jot ]
-    Nothing -> map (choice "primary") statusActions <> [ jot ]
+    Just lesson -> [ watch lesson, settled "quiet" ]
+    Nothing | topic.status == Learned || topic.status == Learning -> [ settled "primary" ]
+    Nothing -> [ button words.topic.start "primary" (mark (Just "Studying")), settled "quiet" ]
 
-  choice strong { label, isMain, effect } = button label (if isMain then strong else "quiet") effect
+  settled kind = case topic.status of
+    Learned -> button words.topic.studyAgain kind (mark (Just "Studying"))
+    Learning -> button words.topic.markLearned kind learn
+    _ -> button words.topic.known kind learn
 
-  jot = button words.topic.jot "quiet" (startWriting notesId)
+  restart
+    | topic.status == Learning = button words.topic.restart "topic-restart" (update topic.slug { mark: Nothing, doneGoals: [] })
+    | otherwise = empty
+
+  tip = R.p
+    { className: "jot-tip"
+    , children:
+        [ art "bit"
+        , R.span_ [ R.text words.topic.tip ]
+        , R.button { type: "button", title: words.topic.hideTip, onClick: handler_ hideTip, children: [ Icon.close ] }
+        ]
+    }
 
   notesId = "topic-notes"
-
-  statusActions = case topic.status of
-    Learned -> [ { label: words.topic.studyAgain, isMain: true, effect: mark (Just "Studying") } ]
-    Learning ->
-      [ { label: words.topic.markLearned, isMain: true, effect: learn }
-      , { label: words.topic.restart, isMain: false, effect: update topic.slug { mark: Nothing, doneGoals: [] } }
-      ]
-    _ ->
-      [ { label: words.topic.start, isMain: true, effect: mark (Just "Studying") }
-      , { label: words.topic.known, isMain: false, effect: learn }
-      ]
 
   button label kind effect = R.button
     { className: kind, type: "button", onClick: handler_ effect, children: [ R.text label ] }

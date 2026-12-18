@@ -1,13 +1,15 @@
-module Lainbit.View.Parts (Update, Slice, partList, goalList, slices, looseLessons, goalsDone) where
+module Lainbit.View.Parts (Update, Slice, Jotting, ItemNote, partList, itemPage, notePages, jotTools, goalList, slices, looseLessons, goalsDone) where
 
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..))
+import Data.Maybe (Maybe(..), maybe)
 import Effect (Effect)
+import Foreign.Object as Object
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Types (Goal, Lesson, Status(..), Topic, TopicUpdate)
+import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, lectureList)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
@@ -18,8 +20,26 @@ type Update = String -> TopicUpdate -> Effect Unit
 
 type Slice = { name :: String, goals :: Array Goal, lessons :: Array Lesson }
 
-partList :: { update :: Update, favourite :: Maybe String, classroom :: Classroom } -> Topic -> JSX
-partList { update, favourite, classroom } topic = R.div { className: "parts", children: map slice (slices topic) <> [ loose ] }
+type Jotting = { write :: Effect Unit, snap :: Effect Unit, speak :: Effect Unit, paper :: JSX }
+
+type ItemNote = { isOpen :: Boolean, hasNote :: Boolean, toggle :: Effect Unit, jotting :: Jotting }
+
+itemPage :: Topic -> String -> String
+itemPage topic item = topic.title <> ", " <> item
+
+notePages :: Topic -> Array String
+notePages topic = Array.cons topic.title (map (itemPage topic <<< _.text) topic.goals)
+
+jotTools :: Jotting -> JSX
+jotTools { write, snap, speak } = R.div
+  { className: "jot-tools"
+  , children: [ tool words.topic.write Icon.pencil write, tool words.topic.photo Icon.camera snap, tool words.topic.speak Icon.microphone speak ]
+  }
+  where
+  tool title icon effect = R.button { type: "button", title, onClick: handler_ effect, children: [ icon, R.span_ [ R.text title ] ] }
+
+partList :: { noteOf :: Maybe (String -> ItemNote), update :: Update, favourite :: Maybe String, classroom :: Classroom } -> Topic -> JSX
+partList { noteOf, update, favourite, classroom } topic = R.div { className: "parts", children: map slice (slices topic) <> [ loose ] }
   where
   slice :: Slice -> JSX
   slice { name, goals, lessons } = R.section
@@ -27,7 +47,7 @@ partList { update, favourite, classroom } topic = R.div { className: "parts", ch
     , className: if Array.all _.done goals then "part is-whole" else "part"
     , children:
         [ R.h3_ [ R.text name, R.span_ [ R.text (show (Array.length (Array.filter _.done goals)) <> "/" <> show (Array.length goals)) ] ]
-        , goalList update topic goals
+        , goalList { update, noteOf } topic goals
         , lectures lessons
         ]
     }
@@ -44,19 +64,38 @@ partList { update, favourite, classroom } topic = R.div { className: "parts", ch
     | Array.null lessons = empty
     | otherwise = lectureList classroom topic (Teachers.arranged favourite lessons)
 
-goalList :: Update -> Topic -> Array Goal -> JSX
-goalList update topic goals = R.ul { className: "goals", children: map goal goals }
+goalList :: { update :: Update, noteOf :: Maybe (String -> ItemNote) } -> Topic -> Array Goal -> JSX
+goalList { update, noteOf } topic goals = R.ul { className: "goals", children: map goal goals }
   where
   goal g = R.li
     { key: g.text
+    , className: if maybe false _.isOpen note then "goal is-open" else "goal"
     , children:
-        [ R.label
-            { className: if g.done then "is-done" else ""
-            , children:
-                [ R.input { type: "checkbox", checked: g.done, onChange: handler_ (toggle g *> unless g.done (if isLast g then Stage.shower else Stage.petalsFrom)) }
-                , R.span_ [ R.text g.text ]
-                ]
-            }
+        [ R.div { className: "goal-line", children: [ box g, maybe empty (noteButton g.text) note ] }
+        , maybe empty panel note
+        ]
+    }
+    where
+    note = noteOf <#> (_ $ g.text)
+
+  noteButton name { isOpen, hasNote, toggle: open } = R.button
+    { type: "button"
+    , className: if hasNote then "goal-note has-note" else "goal-note"
+    , title: words.topic.noteOn name
+    , _aria: Object.singleton "expanded" (if isOpen then "true" else "false")
+    , onClick: handler_ open
+    , children: [ Icon.pencil ]
+    }
+
+  panel { isOpen, jotting }
+    | isOpen = R.div { className: "goal-jot", children: [ jotTools jotting, jotting.paper ] }
+    | otherwise = empty
+
+  box g = R.label
+    { className: if g.done then "is-done" else ""
+    , children:
+        [ R.input { type: "checkbox", checked: g.done, onChange: handler_ (toggle g *> unless g.done (if isLast g then Stage.shower else Stage.petalsFrom)) }
+        , R.span_ [ R.text g.text ]
         ]
     }
 

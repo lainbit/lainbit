@@ -159,7 +159,7 @@ trail { course, track: wanted, plan: { topics, tracks }, teachers, prefer, updat
             , R.p_ [ R.text topic.summary ]
             , before topic
             ]
-        , partList { update, favourite: Teachers.preferred teachers topic.track, classroom } topic
+        , partList { noteOf: Nothing, update, favourite: Teachers.preferred teachers topic.track, classroom } topic
         ]
     }
 
