@@ -145,9 +145,9 @@ portuguese facts =
         , lead: show facts.topics <> " assuntos com o que cai na prova. Marque o que você já sabe e o plano pula."
         , cards: facts.subjects
         }
-      , { title: "Concursos, carreira por carreira"
+      , { title: grouped "pt-BR" facts.careerQuestions <> " questões de concursos públicos"
         , prop: "/props/CivilService.webp"
-        , lead: show facts.careerTopics <> " disciplinas com " <> grouped "pt-BR" facts.careerLessons <> " aulas gratuitas. Comece pelas básicas e siga para a sua carreira."
+        , lead: "Todas com gabarito oficial, mais " <> show facts.careerTopics <> " disciplinas com " <> grouped "pt-BR" facts.careerLessons <> " aulas gratuitas. Comece pelas básicas e siga para a sua carreira."
         , cards: facts.careers
         }
       ]
