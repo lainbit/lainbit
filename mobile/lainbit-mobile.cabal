@@ -19,7 +19,16 @@ common shared
 library
     import:           shared
     hs-source-dirs:   src
-    exposed-modules:  Native.Diff
+    exposed-modules:  Lainbit.Mobile.Atlas
+                      Lainbit.Mobile.Finder
+                      Lainbit.Mobile.Footsteps
+                      Lainbit.Mobile.Lessons
+                      Lainbit.Mobile.Model
+                      Lainbit.Mobile.Notebook
+                      Lainbit.Mobile.Session
+                      Lainbit.Mobile.Settings
+                      Lainbit.Mobile.Update
+                      Native.Diff
                       Native.Runtime
                       Native.View
     if os(android)
@@ -38,5 +47,8 @@ library
         build-depends:   bytestring
     build-depends:    base >=4.18 && <5
                     , containers
+                    , lainbit-core
+                    , lainbit-storage
                     , text >=2.0 && <2.2
+                    , time
                     , transformers

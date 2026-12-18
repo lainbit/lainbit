@@ -1,0 +1,193 @@
+module Lainbit.Mobile.Model
+  ( Model (..)
+  , Msg (..)
+  , Screen (..)
+  , Watch (..)
+  , Choice (..)
+  , Section (..)
+  , Corner (..)
+  , ExamChoice (..)
+  , open
+  , propertiesOf
+  ) where
+
+import Data.List (find)
+import Data.Map.Strict (Map)
+import Data.Map.Strict qualified as Map
+import Data.Set (Set)
+import Data.Set qualified as Set
+import Data.Text (Text)
+import Data.Time.Calendar (Day)
+import Lainbit.Calendar (nameOf)
+import Lainbit.Editor qualified as Editor
+import Lainbit.Exam (Board)
+import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Atlas (Chart, chart)
+import Lainbit.Mobile.Notebook (Notebook (..))
+import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Session
+import Lainbit.Mobile.Settings (Settings (..), standard)
+import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
+import Lainbit.Progress (Mark (..), Progress (..))
+import Lainbit.Properties qualified as Properties
+import Lainbit.Roadmap (Slug, Topic (..), Track (..))
+import Lainbit.Srs (Grade)
+import Lainbit.Store (Store)
+import Lainbit.Tree qualified as Tree
+import Native.Runtime (Window (..))
+import Native.View (Contact)
+
+data Screen
+  = Journal
+  | Library
+  | Atlas
+  | Note PageName
+  | Course
+  | Areas (Maybe Track)
+  | Discipline Slug
+  | Projects
+  | Review
+  | Vestibular Corner
+  deriving stock (Show, Eq)
+
+data Corner = Today | Week | Subjects | Setup
+  deriving stock (Show, Eq)
+
+data Watch = Watched | Skipped | Unhelpful
+  deriving stock (Show, Read, Eq, Enum, Bounded)
+
+data Choice
+  = PaceChoice
+  | TeacherChoice Track
+  | Customizing
+  | Removing
+  | Menu
+  | PageOptions PageName Contact
+  | PageRemoval PageName Contact
+  | Searching
+  | Customization Section
+  | DeckChoice Contact
+  | ExamMenu ExamChoice Contact
+  deriving stock (Show, Eq)
+
+data ExamChoice
+  = Hours Int
+  | Importance Track
+  | DayOf Board Day
+  | MonthOf Board Day
+  | YearOf Board Day
+  deriving stock (Show, Eq)
+
+data Section = Colors | Lettering | Paging | Diary
+  deriving stock (Show, Eq, Enum, Bounded)
+
+data Model = Model
+  { store :: Maybe Store
+  , folder :: FilePath
+  , progress :: Progress
+  , screens :: [Screen]
+  , pace :: Int
+  , choosing :: Maybe Choice
+  , unfolded :: Maybe Slug
+  , later :: Bool
+  , teachers :: Map Text Text
+  , watches :: Map Text Watch
+  , today :: Day
+  , pages :: [Page]
+  , session :: Session
+  , hour :: Int
+  , notebook :: Notebook
+  , monthsBack :: Int
+  , earlier :: Int
+  , gusts :: Int
+  , naming :: Maybe (PageName, Text)
+  , query :: Text
+  , recent :: [PageName]
+  , opened :: Set PageName
+  , folded :: Bool
+  , settings :: Settings
+  , notice :: Maybe Text
+  , window :: Window
+  , charted :: Chart
+  , exam :: Exam.Plan
+  }
+
+data Msg
+  = Go Screen
+  | Tab Screen
+  | ShowAnswer
+  | Pick Int
+  | Answer Grade
+  | Undo
+  | LearnMore
+  | Focus (Maybe Subject)
+  | Replan Exam.Change
+  | Know Topic
+  | Back
+  | Toggle Topic Text
+  | MarkAs Mark Topic
+  | Restart Topic
+  | Visit Text
+  | Choose Choice
+  | Unfold Slug
+  | ToggleLater
+  | Close
+  | Pace Int
+  | Prefer Track (Maybe Text)
+  | Watch Topic Text Watch
+  | Write PageName [Editor.Msg]
+  | Typing PageName Text Int
+  | Picked Int Int
+  | Rest
+  | TurnMonth Int
+  | ShowEarlier
+  | Resize Window
+  | Shake
+  | Open PageName
+  | NewPage (Maybe PageName)
+  | Naming PageName Text
+  | CreateNamed Text
+  | Search Text
+  | Fold PageName
+  | FoldCourses
+  | Adjust Settings
+  | Pin PageName
+  | Duplicate PageName
+  | Move PageName Tree.Target
+  | Remove PageName
+
+open :: Window -> Maybe Store -> Day -> Progress -> Model
+open window store today progress =
+  Model
+    { store
+    , folder = "."
+    , progress
+    , screens = [Journal]
+    , pace = 5
+    , choosing = Nothing
+    , unfolded = Nothing
+    , later = False
+    , teachers = Map.empty
+    , watches = Map.empty
+    , today
+    , pages = []
+    , session = begin []
+    , hour = 12
+    , notebook = Notebook.empty (nameOf today)
+    , monthsBack = 0
+    , earlier = 5
+    , gusts = 0
+    , naming = Nothing
+    , query = ""
+    , recent = []
+    , opened = Set.empty
+    , folded = False
+    , settings = standard
+    , notice = Nothing
+    , window
+    , charted = chart 0 []
+    , exam = Exam.blank
+    }
+
+propertiesOf :: Model -> PageName -> Properties.Properties
+propertiesOf model name = maybe Map.empty (.properties) (find (sameName name . (.name)) (map pageInfo model.pages))

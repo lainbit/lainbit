@@ -1,0 +1,340 @@
+module Lainbit.Mobile.Update
+  ( update
+  , retreating
+  ) where
+
+import Control.Monad (foldM)
+import Data.Map.Strict qualified as Map
+import Data.Maybe (fromMaybe, isJust, listToMaybe, maybeToList)
+import Data.Set qualified as Set
+import Data.Text (Text)
+import Data.Text qualified as T
+import Lainbit.Calendar (nameOf)
+import Lainbit.Editor qualified as Editor
+import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Atlas (chart)
+import Lainbit.Mobile.Footsteps
+import Lainbit.Mobile.Lessons (trackKey)
+import Lainbit.Mobile.Model
+import Lainbit.Mobile.Notebook (Notebook (..))
+import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Session
+import Lainbit.Notes
+  ( Card (..)
+  , Page (..)
+  , PageInfo (..)
+  , PageName
+  , isJournal
+  , pageInfo
+  , relink
+  , sameName
+  )
+import Lainbit.Outline (Block (..))
+import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
+import Lainbit.Progress qualified as Progress
+import Lainbit.Properties qualified as Properties
+import Lainbit.Records (renameNote, reviseProgress, saveNote)
+import Lainbit.Roadmap (Status (..), Topic (..))
+import Lainbit.Store (exclusively, loadPages, trashPage, validName)
+import Lainbit.Study qualified as Study
+import Lainbit.Tree qualified as Tree
+import Native.Runtime (Window (..))
+
+retreating :: Model -> Maybe Msg
+retreating model
+  | isJust model.notebook.front || isJust model.naming = Just Rest
+  | isJust model.choosing = Just Close
+  | Just slug <- model.unfolded = Just (Unfold slug)
+  | length model.screens > 1 = Just Back
+  | otherwise = Nothing
+
+update :: (Text -> IO ()) -> Msg -> Model -> IO Model
+update visit msg model = case msg of
+  Go screen -> leave model >>= remember . charting . visiting screen
+  Tab screen -> leave model >>= \left -> charting <$> freshen left {screens = [screen]}
+  ShowAnswer -> pure model {session = revealing model.session}
+  Pick index -> pure model {session = choosing index model.session}
+  Answer grade -> case facing model.session of
+    Nothing -> pure model
+    Just card -> do
+      (today, _) <- moment
+      let answered = graded today grade (Map.lookup card.cardId model.progress.cards) model.session
+      revise model {session = answered} (Progress.recordReview today card.cardId grade)
+  Undo -> case undone model.session of
+    Nothing -> pure model
+    Just (answer, session) -> revise model {session} (Progress.undoReview answer.day answer.card.cardId answer.before)
+  LearnMore -> do
+    (today, _) <- moment
+    revise model (Study.learnMore today) >>= freshen
+  Focus deck -> pure model {session = narrowed deck model.session, choosing = Nothing}
+  Know topic -> reviseWith model topic (Exam.known topic model.progress)
+  Replan change -> do
+    (today, _) <- moment
+    let item = case change of
+          Exam.Tick index -> listToMaybe (drop index (Exam.itemsOf model.exam))
+          _ -> Nothing
+        isNew one = not (Exam.isDone today model.progress model.exam one)
+        answers = case change of
+          Exam.Forget _ -> True
+          _ -> maybe False isNew item
+    replanned <-
+      replanning (Exam.revised today model.progress change) model {choosing = Nothing}
+    case item >>= \one -> Exam.studied today one model.exam model.progress of
+      Just (topic, reached) -> reviseWith replanned topic reached
+      Nothing
+        | answers -> revise replanned (Progress.recordNote today)
+        | Exam.Begin <- change -> pure replanned {screens = [Vestibular Today]}
+        | otherwise -> pure replanned
+  Back ->
+    leave model >>= \left ->
+      pure . charting $
+        left {screens = if length left.screens > 1 then drop 1 left.screens else left.screens}
+  Toggle topic goal ->
+    let changed = Study.toggled goal topic model.progress
+        finished = Set.fromList topic.goals `Set.isSubsetOf` changed.doneGoals
+     in reviseWith model topic (if finished then changed {mark = Just Done} else changed)
+  MarkAs mark topic -> reviseWith model topic (Study.marked mark topic model.progress)
+  Restart topic -> reviseWith model topic Study.restarted
+  Visit address -> model <$ visit address
+  Choose choice -> do
+    named <- settled model
+    pure
+      named
+        { choosing = if model.choosing == Just choice then Nothing else Just choice
+        , query = ""
+        , notebook = if choice `elem` [Menu, Searching] then Notebook.rest named.notebook else named.notebook
+        , opened = if choice == Menu then Set.union (above named) named.opened else named.opened
+        }
+  Unfold slug ->
+    pure
+      model {unfolded = if model.unfolded == Just slug then Nothing else Just slug, choosing = Nothing}
+  ToggleLater -> pure model {later = not model.later}
+  Close -> settled model {choosing = Nothing}
+  Pace hours -> keepStudy model {pace = hours, choosing = Nothing}
+  Prefer track teacher ->
+    keepStudy
+      model {teachers = Map.alter (const teacher) (trackKey track) model.teachers, choosing = Nothing}
+  Watch topic address watch -> do
+    let watches
+          | Map.lookup address model.watches == Just watch = Map.delete address model.watches
+          | otherwise = Map.insert address watch model.watches
+    kept <- keepStudy model {watches}
+    if Study.statusIn kept.progress topic `elem` [Learning, Learned]
+      then pure kept
+      else reviseWith kept topic (Study.marked Studying topic kept.progress)
+  Write name msgs
+    | isJust model.naming -> do
+        named <- settled model
+        write (nameAfter name model named) msgs named
+    | otherwise -> write name msgs model
+  Typing name content at -> write name (Notebook.typing (Notebook.sheet name model.notebook) content at) model
+  Picked start end -> pure model {notebook = Notebook.picked start end model.notebook}
+  Rest -> do
+    named <- settled model
+    pure
+      named
+        { notebook = Notebook.rest named.notebook
+        , session = begin (Study.planFor named.today named.progress named.pages).queue
+        }
+  TurnMonth back -> pure model {monthsBack = max 0 back}
+  ShowEarlier -> pure model {earlier = model.earlier + 10}
+  Resize window -> pure (charting model {window})
+  Shake -> pure model {gusts = model.gusts + 1}
+  Open name
+    | name == nameOf model.today -> again (Tab Journal) model
+    | Just topic <- Study.topicNamed name -> again (Go (Discipline topic.slug)) model
+    | otherwise -> again (Go (Note name)) model
+  NewPage parent -> do
+    left <- leave model
+    let name = Tree.untitled (map pageInfo left.pages)
+        properties =
+          [ Block 0 (Properties.toText (Map.singleton "dentro" (Tree.inside holder)))
+          | holder <- maybeToList parent
+          ]
+    created <- record left name properties
+    unfolding <-
+      remember (visiting (Note name) created) {opened = maybe id Set.insert parent created.opened}
+    pure unfolding {naming = Just (name, "")}
+  Naming name draft
+    | "\n" `T.isInfixOf` draft -> do
+        let finished = model {naming = Just (name, T.filter (/= '\n') draft)}
+        named <- settled finished
+        if model.choosing == Just Menu
+          then pure named
+          else write (nameAfter name finished named) [Editor.WriteAtEnd] named
+    | otherwise ->
+        pure model {naming = Just (name, draft), notice = Nothing, choosing = Menu <$ model.choosing}
+  CreateNamed typed
+    | not (validName name) || isJournal name -> pure model {notice = Just badName}
+    | any (sameName name . (.name)) model.pages -> again (Open name) model
+    | otherwise -> record model name [] >>= again (Open name)
+    where
+      name = T.strip typed
+  Search query -> pure model {query, notice = Nothing}
+  Fold name ->
+    remember
+      model
+        { opened =
+            if name `Set.member` model.opened
+              then Set.delete name model.opened
+              else Set.insert name model.opened
+        }
+  FoldCourses -> remember model {folded = not model.folded}
+  Adjust settings -> keepSettings model {settings}
+  Pin name ->
+    write
+      name
+      [ Editor.SetProperty
+          "fixada"
+          (if Map.member "fixada" (propertiesOf model name) then Nothing else Just "sim")
+      ]
+      model {choosing = Just Menu}
+  Duplicate name -> do
+    let copy = Tree.fresh (name <> " (cópia)") (map pageInfo model.pages)
+        blocks = concat [page.blocks | page <- model.pages, page.name == name]
+    copied <- record model copy blocks
+    bare <-
+      write
+        copy
+        [ Editor.SetProperty "fixada" Nothing
+        , Editor.SetProperty "ordem" Nothing
+        ]
+        copied
+    again (Open copy) bare
+  Move name target -> case Tree.place (map pageInfo model.pages) name target of
+    Nothing -> pure model
+    Just placement -> do
+      let set key value page now
+            | Map.lookup key (propertiesOf now page) == value = pure now
+            | otherwise = write page [Editor.SetProperty key value] now
+          opening = model {opened = maybe id Set.insert placement.parent model.opened}
+      nested <- set "dentro" (Tree.inside <$> placement.parent) name opening
+      foldM
+        (\now (index, sibling) -> set "ordem" (Just (T.pack (show index))) sibling now)
+        nested
+        (zip [0 :: Int ..] placement.siblings)
+  Remove name -> do
+    left <- leave model
+    mapM_ (\store -> exclusively store (trashPage store name)) left.store
+    let staying = filter (/= Note name) left.screens
+        pages = filter (not . sameName name . (.name)) left.pages
+    pure
+      left
+        { pages
+        , notebook = Notebook.gather (nameOf left.today) pages
+        , screens = if null staying then [Library] else staying
+        }
+  where
+    again = update visit
+    charting now
+      | take 1 now.screens == [Atlas] =
+          now {charted = chart (max 290 (now.window.across - 40)) (map pageInfo now.pages)}
+      | otherwise = now
+    visiting screen left =
+      left
+        { screens = screen : left.screens
+        , recent = case screen of
+            Note name -> take 30 (name : filter (/= name) left.recent)
+            _ -> left.recent
+        }
+    above now =
+      Set.fromList
+        [ info.name | name <- maybeToList (current now), info <- Tree.ancestors (map pageInfo now.pages) name
+        ]
+    leave now = do
+      named <- settled now
+      pure
+        named
+          { choosing = Nothing
+          , unfolded = Nothing
+          , later = False
+          , notice = Nothing
+          , query = ""
+          , notebook = Notebook.rest named.notebook
+          }
+    reviseWith now topic change = do
+      (today, _) <- moment
+      revised <- revise now (Study.changeTopic today topic change)
+      replanning (Exam.wake today revised.progress) revised
+    revise now change = case now.store of
+      Nothing -> pure now {progress = change now.progress}
+      Just store -> do
+        progress <- exclusively store (reviseProgress store change)
+        pure now {progress}
+
+current :: Model -> Maybe PageName
+current model = case model.screens of
+  Note name : _ -> Just name
+  _ -> Nothing
+
+settled :: Model -> IO Model
+settled model = case model.naming of
+  Just (old, draft)
+    | new <- T.strip draft, not (T.null new), new /= old -> rename old new calm
+  _ -> pure calm
+  where
+    calm = model {naming = Nothing}
+
+nameAfter :: PageName -> Model -> Model -> PageName
+nameAfter name before after = case before.naming of
+  Just (old, draft) | old == name, not (any ((== name) . (.name)) after.pages) -> T.strip draft
+  _ -> name
+
+badName :: Text
+badName = "Escolha outro nome para a página."
+
+rename :: PageName -> PageName -> Model -> IO Model
+rename old new model
+  | not (validName new) || isJournal new = pure model {notice = Just badName}
+  | any (sameName new) (filter (not . sameName old) (map (.name) model.pages)) =
+      pure model {notice = Just "Já existe uma nota com esse nome."}
+  | otherwise = do
+      (pages, progress) <- case model.store of
+        Nothing -> pure (map (relink old new . moved) model.pages, model.progress)
+        Just store -> exclusively store $ do
+          progress <- fromMaybe model.progress <$> renameNote store old new
+          pages <- loadPages store
+          pure (pages, progress)
+      remember
+        model
+          { pages
+          , progress
+          , notebook = Notebook.gather (nameOf model.today) pages
+          , screens = [if screen == Note old then Note new else screen | screen <- model.screens]
+          , recent = map follow model.recent
+          , opened = Set.map follow model.opened
+          }
+  where
+    follow name = if name == old then new else name
+    moved page
+      | page.name == old = Page {name = new, blocks = page.blocks}
+      | otherwise = page
+
+write :: PageName -> [Editor.Msg] -> Model -> IO Model
+write name msgs model = foldM perform model {notebook} (settling effects)
+  where
+    (notebook, effects) = Notebook.tell name msgs model.notebook
+    settling done =
+      take 1 [effect | effect@(Editor.Save _) <- reverse done]
+        <> [effect | effect@Editor.CreatePage <- done]
+    perform now = \case
+      Editor.Save blocks -> record now name blocks
+      Editor.CopyText _ -> pure now
+      Editor.CreatePage -> do
+        let created = Tree.untitled (map pageInfo now.pages)
+        record now created [] >>= write name [Editor.LinkCreatedPage created]
+
+record :: Model -> PageName -> [Block] -> IO Model
+record model name blocks = case model.store of
+  Nothing -> pure (holding Page {name, blocks} model)
+  Just store -> do
+    (today, _) <- moment
+    (page, progress) <- exclusively store (saveNote store today name blocks)
+    pure (holding page model {progress})
+  where
+    holding page now
+      | any (sameName page.name . (.name)) now.pages = now {pages = replacing page now.pages}
+      | otherwise =
+          let pages = page : now.pages
+           in now {pages, notebook = Notebook.knowing pages now.notebook}
+    replacing page = map (\other -> if sameName other.name page.name then page else other)
