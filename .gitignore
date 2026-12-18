@@ -58,5 +58,6 @@ Thumbs.db
 /tmp/
 /frontend/src/**/*.js
 /frontend/public/chunks/
+/frontend/public/questions/vestibular.json
 /frontend/public/sw.js
 /frontend/output-es/

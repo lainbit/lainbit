@@ -38,6 +38,12 @@ const assets = (): void => {
   }
 };
 
+const entrance = (): void => {
+  const shelves = JSON.parse(text("public/questions/index.json")) as { file: string }[];
+  const own = shelves.filter(({ file }) => file.startsWith("vestibular/"));
+  writeFileSync("public/questions/vestibular.json", JSON.stringify(own));
+};
+
 const styles = (): Promise<unknown> =>
   esbuild.build({
     entryPoints: ["src/Main.css"],
@@ -125,6 +131,7 @@ const shell = [
   "roadmap.json",
   "roadmap.en.json",
   "questions/index.json",
+  "questions/vestibular.json",
   "bear.svg",
   "box.svg",
   "box-done.svg",
@@ -230,6 +237,7 @@ const site = async (): Promise<void> => {
 
 const build = async (): Promise<void> => {
   assets();
+  entrance();
   await styles();
   await ffi();
   await app();

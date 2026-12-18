@@ -62,7 +62,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
   useEffectOnce do
     Sitting.load >>= setActive
     Bank.loadLanguage >>= setLanguage
-    Api.run desk.onError Bank.shelves \found -> do
+    Api.run desk.onError Bank.entranceShelves \found -> do
       setShelves found
       newestItems (setItems <<< Just) (Array.reverse (Array.sort (Array.nub (map _.year (Array.filter (\shelf -> shelf.exam == "enem") found)))))
     pure (pure unit)

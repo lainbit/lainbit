@@ -7,6 +7,7 @@ module Lainbit.Exam.Questions
   , Answers
   , Score
   , shelves
+  , entranceShelves
   , questionsIn
   , loadAnswers
   , reviseAnswers
@@ -115,6 +116,9 @@ fetchJson path = do
 
 shelves :: Aff (Array Shelf)
 shelves = fetchJson "questions/index.json"
+
+entranceShelves :: Aff (Array Shelf)
+entranceShelves = fetchJson "questions/vestibular.json"
 
 questionsIn :: Shelf -> Aff (Array Question)
 questionsIn shelf = fetchJson ("questions/" <> shelf.file)

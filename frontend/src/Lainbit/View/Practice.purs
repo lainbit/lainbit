@@ -4,6 +4,7 @@ module Lainbit.View.Practice
   , answerKeys
   , backToQuestion
   , stage
+  , waitingSheet
   , nothingHere
   , field
   , missedChoice
@@ -38,6 +39,7 @@ type Sheet =
   , carded :: Boolean
   , saving :: Boolean
   , onPick :: String -> Effect Unit
+  , onBack :: Maybe (Effect Unit)
   , onNext :: Effect Unit
   , onCard :: Effect Unit
   }
@@ -75,11 +77,12 @@ questionSheet props@{ question: q, picked } = R.article
     | otherwise = Faded
 
 verdict :: Sheet -> JSX
-verdict { question: q, picked, owner, carded, saving, onNext, onCard } = case picked of
+verdict { question: q, picked, owner, carded, saving, onBack, onNext, onCard } = case picked of
   Nothing -> R.div
     { className: "drill-skip"
     , children:
-        [ R.button { type: "button", className: "quiet", onClick: handler_ onNext, children: [ R.text "Pular" ] }
+        [ foldMap (\effect -> R.button { type: "button", className: "quiet", onClick: handler_ effect, children: [ R.text "Voltar" ] }) onBack
+        , R.button { type: "button", className: "quiet", onClick: handler_ onNext, children: [ R.text "Pular" ] }
         , R.span { className: "muted drill-keys", children: [ R.text (if Bank.isJudgement q then "Responda no teclado com C ou E" else "Responda no teclado com a letra") ] }
         ]
     }
@@ -132,6 +135,19 @@ backToQuestion :: Effect Unit
 backToQuestion = Element.withId stageId \top -> do
   edges <- Element.box top
   when (edges.top < 0.0) (Element.scrollTo "start" top)
+
+waitingSheet :: JSX
+waitingSheet = R.div
+  { className: "drill-question drill-waiting"
+  , role: "status"
+  , _aria: Object.singleton "label" "Carregando as questões"
+  , children:
+      [ R.div { className: "drill-reading", children: lines [ "38%", "100%", "94%", "98%", "61%" ] }
+      , R.div { className: "drill-answer", children: lines (Array.replicate 5 "100%") }
+      ]
+  }
+  where
+  lines = Array.mapWithIndex \index width -> R.span { key: show index, style: R.css { width } }
 
 nothingHere :: String -> Maybe (Effect Unit) -> JSX
 nothingHere line clear = R.div

@@ -381,6 +381,7 @@ mkDrills = component "Drills" \{ topic: place, found: preloaded, catalog, today,
         , carded: maybe false _.carded (Object.lookup q.id answers)
         , saving
         , onPick: choose q
+        , onBack: Nothing
         , onNext: next
         , onCard: toCard q
         }
