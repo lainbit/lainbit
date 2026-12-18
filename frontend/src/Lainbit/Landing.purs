@@ -224,7 +224,8 @@ hero words =
         , R.div
             { className: "landing-hero-text"
             , children:
-                [ R.h1_ (marked words.hero.title words.hero.mark)
+                [ R.a { className: "landing-badge", href: source, children: [ R.span_ [], R.text words.hero.badge ] }
+                , R.h1_ (marked words.hero.title words.hero.mark)
                 , R.p { className: "landing-lead", children: [ R.text words.hero.lead ] }
                 , R.div
                     { className: "landing-actions"
