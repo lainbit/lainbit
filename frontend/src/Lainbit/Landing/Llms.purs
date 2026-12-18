@@ -7,17 +7,19 @@ import Data.Foldable (foldMap, sum)
 import Data.Int as Int
 import Data.Maybe (fromMaybe)
 import Data.String (joinWith)
-import Lainbit.Landing.Facts (Exam, examName, Found, Roadmap, Topic)
+import Lainbit.Landing.Facts (Exam, entrance, examName, Found, Roadmap, Topic)
 
 lines :: Array String -> String
 lines = joinWith "\n"
 
 summary :: Found -> String
 summary { facts } =
-  "> lainbit is a free and open source study app with two courses. One is a computer science degree built from "
+  "> lainbit is a free and open source study app with three courses. One is a computer science degree built from "
     <> show facts.en.courses
-    <> " complete university lecture series. The other is a daily study plan for ENEM and the Brazilian university entrance exams, with "
-    <> show facts.questions
+    <> " complete university lecture series. Another is a daily study plan for ENEM and the Brazilian university entrance exams, with "
+    <> show facts.entranceQuestions
+    <> " past exam questions. The third prepares for Brazilian civil service exams (concursos), with "
+    <> show facts.careerQuestions
     <> " past exam questions. There is no account, and notes stay in the browser and export as Markdown."
 
 exams :: Array Exam -> String
@@ -53,7 +55,12 @@ llms site known@{ facts } = lines
   , "- " <> show facts.topics <> " topics across " <> joinWith ", " (facts.subjects <#> _.name)
   , "- [Sisu 2026 cutoff scores](" <> site <> "/sisu), " <> show facts.offers <> " course offers with their cutoff scores and weights, one page per course and per institution, from the open data of the Ministry of Education"
   , ""
-  , exams known.exams
+  , exams (Array.filter entrance known.exams)
+  , ""
+  , "## Concursos"
+  , ""
+  , "- " <> show facts.careerTopics <> " disciplines with " <> show facts.careerLessons <> " free lectures across " <> joinWith ", " (facts.careers <#> _.name)
+  , "- " <> show facts.careerQuestions <> " questions from past civil service exams with the official answers"
   , ""
   , "## Data"
   , ""

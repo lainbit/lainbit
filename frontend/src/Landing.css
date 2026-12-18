@@ -220,7 +220,7 @@ body.landing {
   & .is-clock { --x: 1%; --y: 600px; --size: 96px; --turn: -8deg; --time: 5.5s; --wait: -2s; }
   & .is-flask { --x: 21%; --y: 690px; --size: 70px; --turn: 10deg; --time: 4.6s; --wait: -4s; }
   & .is-globe { --x: 86%; --y: 150px; --size: 112px; --turn: 10deg; --time: 5.2s; --wait: -2s; }
-  & .is-cards { --x: 80%; --y: 420px; --size: 98px; --turn: 14deg; --time: 6.2s; --wait: -1s; }
+  & .is-cards { --x: 84%; --y: 440px; --size: 98px; --turn: 14deg; --time: 6.2s; --wait: -1s; }
   & .is-plant { --x: 91%; --y: 610px; --size: 92px; --turn: -6deg; --time: 5.8s; --wait: -5s; }
   & .is-flame { --x: 73%; --y: 690px; --size: 66px; --turn: -14deg; --time: 4.4s; --wait: -3s; }
 

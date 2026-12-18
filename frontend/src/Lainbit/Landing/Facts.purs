@@ -1,4 +1,4 @@
-module Lainbit.Landing.Facts (Sources, College, Offer, Sisu, examName, Source, Topic, Track, Roadmap, Exam, Found, found) where
+module Lainbit.Landing.Facts (Sources, College, Offer, Sisu, examName, Source, Topic, Track, Roadmap, Exam, Found, entrance, found) where
 
 import Prelude
 
@@ -9,6 +9,7 @@ import Data.Foldable (sum)
 import Data.Int as Int
 import Control.Alt ((<|>))
 import Data.Maybe (Maybe, fromMaybe)
+import Data.String as String
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Effect.Exception (throw)
@@ -58,11 +59,6 @@ decoded name text = case parseJson text >>= decodeJson of
   Right value -> pure value
   Left problem -> throw (name <> ", " <> printJsonDecodeError problem)
 
-computing :: Roadmap -> Array Topic
-computing roadmap = Array.filter (\topic -> Array.elem topic.track tracks) roadmap.topics
-  where
-  tracks = Array.filter (\track -> track.course == "Computing") roadmap.tracks <#> _.track
-
 course :: (Int -> String) -> Roadmap -> Course
 course semester roadmap =
   { courses: Array.length taught
@@ -73,7 +69,7 @@ course semester roadmap =
   , stages: Array.mapWithIndex stage (Array.zip roadmap.stages pictured)
   }
   where
-  taught = computing roadmap
+  taught = taughtIn "Computing" roadmap
   lessons = Array.concatMap (fromMaybe [] <<< _.lessons) taught
   tracksOf slugs = Array.mapMaybe (\slug -> _.track <$> Array.find (\topic -> topic.slug == slug) taught) slugs
   pictured = Array.foldl pick [] (roadmap.stages <#> \each -> tracksOf each.slugs)
@@ -85,16 +81,24 @@ course semester roadmap =
     , track
     }
 
-subjects :: Roadmap -> Array Card
-subjects roadmap = Array.filter (\track -> track.course == "Enem") roadmap.tracks <#> \track ->
+subjects :: String -> String -> Roadmap -> Array Card
+subjects chosen unit roadmap = Array.filter (\track -> track.course == chosen) roadmap.tracks <#> \track ->
   let
     topics = Array.filter (\topic -> topic.track == track.track) roadmap.topics <#> _.title
   in
     { name: track.name
-    , note: show (Array.length topics) <> " assuntos"
+    , note: show (Array.length topics) <> " " <> (if Array.length topics == 1 then String.take (String.length unit - 1) unit else unit)
     , summary: Array.intercalate ", " (Array.take 3 topics)
     , track: track.track
     }
+
+entrance :: Exam -> Boolean
+entrance { exam } = Array.elem exam [ "enem", "fuvest", "unicamp", "unesp" ]
+
+taughtIn :: String -> Roadmap -> Array Topic
+taughtIn chosen roadmap = Array.filter (\topic -> Array.elem topic.track tracks) roadmap.topics
+  where
+  tracks = Array.filter (\track -> track.course == chosen) roadmap.tracks <#> _.track
 
 examName :: String -> String
 examName = case _ of
@@ -118,12 +122,17 @@ found sources = do
     , facts:
         { pt: course (\number -> show number <> "º semestre") roadmap
         , en: course (\number -> "Semester " <> show number) translated
-        , subjects: subjects roadmap
-        , topics: sum (subjects roadmap <#> \subject -> Array.length (Array.filter (\topic -> topic.track == subject.track) roadmap.topics))
+        , subjects: subjects "Enem" "assuntos" roadmap
+        , careers: subjects "CivilService" "disciplinas" roadmap
+        , careerTopics: Array.length (taughtIn "CivilService" roadmap)
+        , careerLessons: sum (taughtIn "CivilService" roadmap <#> \topic -> Array.length (fromMaybe [] topic.lessons))
+        , topics: Array.length (taughtIn "Enem" roadmap)
         , questions: sum (exams <#> _.count)
+        , entranceQuestions: sum (Array.filter entrance exams <#> _.count)
+        , careerQuestions: sum (Array.filter (not entrance) exams <#> _.count)
         , enemYears: Array.length (Array.nub (Array.filter (\exam -> exam.exam == "enem") exams <#> _.year))
         , offers: Array.length sisu.offers
-        , banks: Array.nub (exams <#> _.exam) <#> \name ->
+        , banks: Array.nub (Array.filter entrance exams <#> _.exam) <#> \name ->
             let
               years = Array.filter (\exam -> exam.exam == name) exams
               sorted = Array.sort (years <#> _.year)

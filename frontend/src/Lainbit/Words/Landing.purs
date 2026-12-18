@@ -23,8 +23,13 @@ type Facts =
   { pt :: Course
   , en :: Course
   , subjects :: Array Card
+  , careers :: Array Card
+  , careerTopics :: Int
+  , careerLessons :: Int
   , topics :: Int
   , questions :: Int
+  , entranceQuestions :: Int
+  , careerQuestions :: Int
   , enemYears :: Int
   , offers :: Int
   , banks :: Array Bank
@@ -54,7 +59,7 @@ type Words =
   , shot :: { file :: String, alt :: String }
   , notes :: { next :: String, finish :: String }
   , trail :: { title :: String, prop :: String, lead :: String, stops :: Array Stop }
-  , course :: { title :: String, prop :: String, lead :: String, cards :: Array Card }
+  , courses :: Array { title :: String, prop :: String, lead :: String, cards :: Array Card }
   , questions :: { title :: String, list :: Array Answer }
   , closing :: { title :: String, text :: String, start :: String }
   , footer :: { made :: String, source :: String, links :: Array { name :: String, address :: String } }
@@ -62,6 +67,9 @@ type Words =
 
 grouped :: String -> Int -> String
 grouped tag amount = Intl.number tag (Int.toNumber amount)
+
+over :: Int -> String
+over amount = "mais de " <> show (amount / 50000 * 50) <> " mil"
 
 bank :: Bank -> String
 bank { name, questions, first, last } =
@@ -76,16 +84,16 @@ portuguese :: Facts -> Words
 portuguese facts =
   { tag: "pt-BR"
   , address: "/"
-  , title: "lainbit, cronograma de estudos grátis para ENEM e vestibulares"
-  , description: "Cronograma de estudos grátis para o ENEM e vestibulares, com " <> grouped "pt-BR" facts.questions <> " questões com gabarito oficial, simulados, redação e notas de corte do Sisu. Sem cadastro."
+  , title: "lainbit, estudo grátis para ENEM, vestibulares e concursos"
+  , description: "Estude grátis para o ENEM, vestibulares e concursos com " <> over facts.questions <> " questões de provas reais, aulas, cronograma, simulados e revisão. Sem cadastro."
   , social: { image: "/social/pt.jpg", alt: "lainbit, seu plano de estudos para o ENEM, de graça", locale: "pt_BR" }
   , other: { name: "English", address: "/en", tag: "en" }
   , open: "Abrir o app"
   , hero:
-      { title: "Seu plano de estudos para o ENEM, de graça"
+      { title: "Estude para o ENEM e concursos, de graça"
       , mark: "de graça"
-      , lead: "Diga quanto tempo você tem por dia e o lainbit monta seu cronograma, com questões de provas de verdade, redação, simulados e revisão. Grátis, sem cadastro e de código aberto."
-      , start: "Montar meu plano"
+      , lead: "Treine com " <> over facts.questions <> " questões de provas reais, sem cadastro e com código aberto. Para o vestibular, o lainbit monta seu cronograma. Para concursos, reúne " <> grouped "pt-BR" facts.careerLessons <> " aulas gratuitas."
+      , start: "Começar a estudar"
       , source: "Ver o código-fonte"
       , logos: true
       }
@@ -101,14 +109,14 @@ portuguese facts =
       , stops:
           [ { tone: "blue"
             , art: "/art/journal.webp"
-            , title: "Monte o plano em um minuto"
+            , title: "Monte o plano do vestibular"
             , text: "Escolha a prova, a data e quanto tempo tem em cada dia. O lainbit distribui os " <> show facts.topics <> " assuntos até a prova e mostra quando você termina tudo."
             , shot: Just { file: "/shots/week.webp", alt: "Semana com os assuntos de cada dia e a data em que tudo termina" }
             }
           , { tone: "yellow"
             , art: "/art/sheet.webp"
             , title: "Resolva questões de verdade"
-            , text: grouped "pt-BR" facts.questions <> " questões do ENEM, da Fuvest e da Unicamp, com o gabarito oficial. Filtre por ano, área e assunto."
+            , text: "São " <> grouped "pt-BR" facts.careerQuestions <> " questões de concursos e " <> grouped "pt-BR" facts.entranceQuestions <> " do ENEM, da Fuvest e da Unicamp, todas com o gabarito oficial."
             , shot: Just { file: "/shots/questions.webp", alt: "Questões do ENEM filtradas por área e ano" }
             }
           , { tone: "coral"
@@ -131,12 +139,18 @@ portuguese facts =
             }
           ]
       }
-  , course:
-      { title: "Todas as matérias do ENEM"
-      , prop: "/props/globe.webp"
-      , lead: show facts.topics <> " assuntos com o que cai na prova. Marque o que você já sabe e o plano pula."
-      , cards: facts.subjects
-      }
+  , courses:
+      [ { title: "Todas as matérias do ENEM"
+        , prop: "/props/globe.webp"
+        , lead: show facts.topics <> " assuntos com o que cai na prova. Marque o que você já sabe e o plano pula."
+        , cards: facts.subjects
+        }
+      , { title: "Concursos, carreira por carreira"
+        , prop: "/props/CivilService.webp"
+        , lead: show facts.careerTopics <> " disciplinas com " <> grouped "pt-BR" facts.careerLessons <> " aulas gratuitas. Comece pelas básicas e siga para a sua carreira."
+        , cards: facts.careers
+        }
+      ]
   , questions:
       { title: "Perguntas frequentes"
       , list:
@@ -148,6 +162,9 @@ portuguese facts =
             }
           , { question: "Tem questões do ENEM com gabarito?"
             , answer: "Tem " <> listed (facts.banks <#> bank) <> ", todas com o gabarito oficial. Dá para filtrar por ano, área e assunto, e o que você errar vira cartão de revisão."
+            }
+          , { question: "Serve para concurso público?"
+            , answer: "Sim. São " <> show facts.careerTopics <> " disciplinas, das básicas às de tribunais, polícia, área fiscal, bancos e INSS, com aulas gratuitas e " <> grouped "pt-BR" facts.careerQuestions <> " questões de provas com o gabarito oficial. O cronograma automático, por enquanto, é só para vestibulares."
             }
           , { question: "Como saber se minha nota passa no Sisu?"
             , answer: "Faça um simulado no app ou digite suas notas. O lainbit compara com a nota de corte de " <> grouped "pt-BR" facts.offers <> " cursos da chamada regular do Sisu 2026, já com os pesos de cada curso."
@@ -162,8 +179,8 @@ portuguese facts =
       }
   , closing:
       { title: "Comece a estudar hoje"
-      , text: "Montar seu plano leva menos de um minuto."
-      , start: "Montar meu plano"
+      , text: "Escolha o ENEM, um vestibular ou um concurso e comece agora, sem criar conta."
+      , start: "Começar a estudar"
       }
   , footer: { made: "Feito com provas e aulas gratuitas.", source: "Código no GitHub", links: [ { name: "Notas de corte do Sisu", address: "/sisu" } ] }
   }
@@ -221,12 +238,13 @@ english facts =
             }
           ]
       }
-  , course:
-      { title: "From your first program to distributed systems"
-      , prop: "/props/Functional.webp"
-      , lead: "Full lecture series from MIT, Harvard, UC Berkeley, Carnegie Mellon, ETH Zurich and more, free to watch."
-      , cards: facts.en.stages
-      }
+  , courses:
+      [ { title: "From your first program to distributed systems"
+        , prop: "/props/Functional.webp"
+        , lead: "Full lecture series from MIT, Harvard, UC Berkeley, Carnegie Mellon, ETH Zurich and more, free to watch."
+        , cards: facts.en.stages
+        }
+      ]
   , questions:
       { title: "Questions"
       , list:

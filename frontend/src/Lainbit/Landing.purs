@@ -187,7 +187,7 @@ body words =
       [ hero words
       , showcase words
       , trail words
-      , course words
+      , R.div_ (words.courses <#> course)
       , questions words
       , closing words
       ]
@@ -358,16 +358,16 @@ stop index { tone, art, title, text, shot } =
         ]
     }
 
-course :: Words -> JSX
-course words =
+course :: { title :: String, prop :: String, lead :: String, cards :: Array Card } -> JSX
+course { title, prop, lead, cards } =
   R.section
     { className: "landing-section landing-course"
     , children:
-        [ titled words.course.title words.course.prop
-        , R.p { className: "landing-lead", children: [ R.text words.course.lead ] }
+        [ titled title prop
+        , R.p { className: "landing-lead", children: [ R.text lead ] }
         , R.ol
             { className: "landing-cards"
-            , children: words.course.cards <#> card
+            , children: cards <#> card
             }
         ]
     }
