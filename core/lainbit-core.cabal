@@ -38,6 +38,7 @@ library
                       Lainbit.Lessons
                       Lainbit.Markup
                       Lainbit.Notes
+                      Lainbit.Numbered
                       Lainbit.Outline
                       Lainbit.Parts
                       Lainbit.Progress

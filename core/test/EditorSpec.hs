@@ -21,6 +21,7 @@ import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Kind (..), Style (Bold), body, kindOf, prefix)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
+import Lainbit.Numbered (shownAt)
 import Lainbit.Outline (Block (Block), normalize)
 import Lainbit.Search (finds)
 import Test.Hspec
@@ -130,6 +131,26 @@ spec = do
     it "keeps years and prices as plain text" $
       map kindOf ["2026. fim", "1.5", ". a"] `shouldBe` [Paragraph, Paragraph, Paragraph]
 
+  describe "Numbered" $ do
+    it "renumbers the items after a removed one" $
+      contents (run [Select 1, Erase] [Block 0 "1. a", Block 0 "2. b", Block 0 "3. c"])
+        `shouldBe` [Block 0 "1. a", Block 0 "2. c"]
+
+    it "respects a list numbered by hand" $
+      contents (run [Select 1, Erase] [Block 0 "1. a", Block 0 "5. b", Block 0 "9. c"])
+        `shouldBe` [Block 0 "1. a", Block 0 "9. c"]
+
+    it "counts how deep an item is inside items of its own kind" $
+      map
+        (.nest)
+        (Editor.screen (run [] [Block 0 "- a", Block 1 "x", Block 2 "- b", Block 0 "1. c"])).body
+        `shouldBe` [0, 0, 1, 0]
+
+    it "opens an empty toggle by writing inside it" $
+      contents (run [ToggleFold 0] [Block 0 "+ a"]) `shouldBe` [Block 0 "+ a", Block 1 ""]
+
+    it "shows letters and roman numerals by depth" $
+      zipWith shownAt [0, 1, 2, 3] ["4", "4", "4", "4"] `shouldBe` ["4.", "d.", "iv.", "4."]
 
   describe "Search" $
     it "ignores accents and case" $

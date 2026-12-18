@@ -15,6 +15,7 @@ import Lainbit.Entry (Entry (..), Motion (At))
 import Lainbit.Entry qualified as Entry
 import Lainbit.Format (Kind (..))
 import Lainbit.Notes (PageName)
+import Lainbit.Numbered (shownAt)
 import Lainbit.Wrap (Piece (..), Row (..))
 import Lainbit.Wrap qualified as Wrap
 import Look (Tone (..))
@@ -132,7 +133,10 @@ blockView width tone line writing = do
       Bullet -> 20
       Task -> 30
       Done -> 30
+      Number _ -> 30
+      Toggle -> 22
       Quote -> 18
+      Callout -> 18
       _ -> 0
     left = fromIntegral line.level * indentStep + gutter
     textLeft = left + markWidth
@@ -262,13 +266,34 @@ blockView width tone line writing = do
     kindMark :: V2 -> Float -> Float -> CanvasM ()
     kindMark (V2 markX markY) h y = case line.kind of
       Bullet -> drawCircle (V2 (markX + 6) markY) 3.5 tone
-      Quote -> drawRoundedRect (Rect markX (y + 4) 4 (h - 8)) 2 tone
+      Number digits ->
+        drawTextWith
+          (Prose.inkOf Paragraph).font
+          (V2 markX markY)
+          AlignStart
+          AlignMiddle
+          (shownAt line.nest digits)
+          Look.text
+      Toggle -> arrow (V2 (markX + 6) markY) (line.fold == Expanded)
+      Quote -> stripe
+      Callout -> stripe
       Task -> drawStrokeRoundedRect (Rect markX (markY - 10) 20 20) 7 2 Look.muted
       Done -> do
         drawRoundedRect (Rect markX (markY - 10) 20 20) 7 tone
         drawStrokeAA (V2 (markX + 5) markY) (V2 (markX + 9) (markY + 4)) 2.5 Look.ink
         drawStrokeAA (V2 (markX + 9) (markY + 4)) (V2 (markX + 15) (markY - 4)) 2.5 Look.ink
       _ -> pure ()
+      where
+        stripe = drawRoundedRect (Rect markX (y + 4) 4 (h - 8)) 2 tone
+
+    arrow :: V2 -> Bool -> CanvasM ()
+    arrow (V2 cx cy) isOpen
+      | isOpen = do
+          drawStrokeAA (V2 (cx - 5) (cy - 2)) (V2 cx (cy + 3)) 2 tone
+          drawStrokeAA (V2 cx (cy + 3)) (V2 (cx + 5) (cy - 2)) 2 tone
+      | otherwise = do
+          drawStrokeAA (V2 (cx - 2) (cy - 5)) (V2 (cx + 3) cy) 2 tone
+          drawStrokeAA (V2 (cx + 3) cy) (V2 (cx - 2) (cy + 5)) 2 tone
 
 nth :: Int -> [a] -> Maybe a
 nth index found

@@ -24,7 +24,7 @@ module Lainbit.Editor
   , screen
   ) where
 
-import Data.List (find)
+import Data.List (find, mapAccumL)
 import Data.Maybe (fromMaybe, isJust, listToMaybe)
 import Data.Set (Set)
 import Data.Set qualified as Set
@@ -35,11 +35,12 @@ import Lainbit.Completion qualified as Completion
 import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
 import Lainbit.Document qualified as Document
 import Lainbit.Flashcard (Flashcard, flashcardsAt)
-import Lainbit.Format (Continuation (..), Frame (..), Kind, Style)
+import Lainbit.Format (Continuation (..), Frame (..), Kind (Toggle), Style)
 import Lainbit.Format qualified as Format
 import Lainbit.History (History (..))
 import Lainbit.History qualified as History
 import Lainbit.Markup (Token, tokenize)
+import Lainbit.Numbered qualified as Numbered
 import Lainbit.Outline (Block (..))
 import Lainbit.Properties (Properties)
 
@@ -201,7 +202,9 @@ update msg model = case msg of
   InsertCode language -> insertCode (Format.codeBlock language)
   TurnInto key kind -> retext key (Format.turnInto kind)
   ToggleTask key -> retext key Format.flipTask
-  ToggleFold key -> still (model {folded = toggled key model.folded})
+  ToggleFold key
+    | isHollow key -> apply (Document.addChild key doc) model
+    | otherwise -> still (model {folded = toggled key model.folded})
   Highlight index -> still (highlight index model)
   Choose index -> choose index
   CloseMenu -> still (model {menu = Nothing})
@@ -234,6 +237,11 @@ update msg model = case msg of
     doc = document model
     shownRows = (visible model).rows
     lastRow = listToMaybe (reverse doc.rows)
+
+    isHollow :: Int -> Bool
+    isHollow key =
+      fmap (Format.kindOf . (.text)) (Document.rowAt key doc) == Just Toggle
+        && not (Document.hasChildren key doc)
 
     onFocused :: (Row -> Step) -> Step
     onFocused act = maybe (still model) act (focusedRow model)
@@ -403,8 +411,14 @@ save = Save . Document.toBlocks
 
 change :: Doc -> Model -> Step
 change new model
-  | new == document model = still model
-  | otherwise = (model {history = History.record new model.history, typingIn = Nothing}, [save new])
+  | new == old = still model
+  | otherwise = (model {history = History.record tidy model.history, typingIn = Nothing}, [save tidy])
+  where
+    old = document model
+    tidy = renumbered old new
+
+renumbered :: Doc -> Doc -> Doc
+renumbered old new = new {rows = Numbered.renumber old.rows new.rows}
 
 apply :: Edit -> Model -> Step
 apply (Edit new at) model =
@@ -441,6 +455,7 @@ data Screen = Screen
 data Line = Line
   { key :: Int
   , level :: Int
+  , nest :: Int
   , kind :: Kind
   , tint :: Maybe Text
   , source :: Text
@@ -472,19 +487,22 @@ screen :: Model -> Screen
 screen model =
   Screen
     { heading = doc.properties
-    , body = map line (visible model).rows
+    , body = zipWith line nests shownRows
     , suggestions = choices model
     , suggested = maybe 0 (.highlighted) model.menu
     }
   where
     doc = document model
+    shownRows = (visible model).rows
+    nests = nestsOf [(r.indent, Format.kindOf r.text) | r <- shownRows]
     chosen = Set.fromList (maybe [] (map (.rowId) . (`Document.spanRows` doc)) (selectedSpan model))
 
-    line :: Row -> Line
-    line r =
+    line :: Int -> Row -> Line
+    line nest r =
       Line
         { key = r.rowId
         , level = r.indent
+        , nest
         , kind = Format.kindOf r.text
         , tint = r.color
         , source = (Format.frame r.text).value
@@ -511,6 +529,13 @@ screen model =
       | not (Document.hasChildren r.rowId doc) = Leaf
       | r.rowId `Set.member` model.folded = Collapsed
       | otherwise = Expanded
+
+nestsOf :: [(Int, Kind)] -> [Int]
+nestsOf = snd . mapAccumL step []
+  where
+    step parents (indent, kind) =
+      let above = dropWhile ((>= indent) . fst) parents
+       in ((indent, kind) : above, length (filter (Format.isSameKind kind . snd) above))
 
 fieldOf :: Model -> Row -> Caret -> Field
 fieldOf model r at = Field shape.value (max 0 (min (T.length shape.value) inside)) model.moves
