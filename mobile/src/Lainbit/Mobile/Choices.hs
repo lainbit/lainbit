@@ -2,6 +2,7 @@ module Lainbit.Mobile.Choices
   ( Mark (..)
   , choiceRow
   , choiceInk
+  , isBold
   ) where
 
 import Data.Maybe (maybeToList)
@@ -29,7 +30,7 @@ choiceRow key mark pick badge content =
         , width 36
         , height 36
         , corner radius.control
-        , fill (if mark `elem` [Correct, Mistaken] then darkInk else raised)
+        , fill (if isBold mark then darkInk else raised)
         ]
         [badge]
     , content
@@ -39,6 +40,9 @@ choiceRow key mark pick badge content =
       Correct -> green.tone
       Mistaken -> danger
       _ -> panel
+
+isBold :: Mark -> Bool
+isBold = (`elem` [Correct, Mistaken])
 
 choiceInk :: Mark -> Color
 choiceInk = \case

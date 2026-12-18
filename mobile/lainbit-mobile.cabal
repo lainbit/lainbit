@@ -45,6 +45,7 @@ library
                       Lainbit.Mobile.Screen.Exam.Essays
                       Lainbit.Mobile.Screen.Exam.Questions
                       Lainbit.Mobile.Screen.Exam.Setup
+                      Lainbit.Mobile.Screen.Exam.Sheet
                       Lainbit.Mobile.Screen.Exam.Subjects
                       Lainbit.Mobile.Screen.Exam.Timer
                       Lainbit.Mobile.Screen.Exam.Today

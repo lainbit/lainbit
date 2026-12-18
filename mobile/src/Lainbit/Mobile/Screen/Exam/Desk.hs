@@ -4,6 +4,9 @@ module Lainbit.Mobile.Screen.Exam.Desk
   , opening
   , strip
   , sliding
+  , filterChip
+  , boardChip
+  , areaTone
   , logo
   , hourChoice
   , examMenu
@@ -38,6 +41,7 @@ import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Practice (Training (..))
 import Lainbit.Mobile.Tokens
+import Lainbit.Paper (Area (..))
 import Lainbit.Roadmap (Slug, Topic (..), trackName)
 import Lainbit.Study qualified as Study
 import Native.View
@@ -170,6 +174,38 @@ strip here =
 
 sliding :: Text -> [View Msg] -> View Msg
 sliding name = slide [keyed name, wide] . row [keyed "inside", hug, gap 8, padding 0 20 0 20]
+
+filterChip :: Text -> Tone -> Bool -> Msg -> View Msg
+filterChip name hue active msg =
+  label
+    ( [keyed name, hug, single, padding 8 14 8 14, onTap msg]
+        <> chipLook hue active
+        <> body 600 15
+    )
+    name
+
+boardChip :: Text -> Board -> Bool -> Msg -> View Msg
+boardChip name board active msg =
+  row
+    ( [keyed name, hug, gap 12, padding 7 18 7 7, onTap msg]
+        <> chipLook green active
+    )
+    [ logo board 58 36
+    , label
+        ([keyed "name", single, ink (if active then darkInk else foreground)] <> actionText)
+        name
+    ]
+
+chipLook :: Tone -> Bool -> [Attr Msg]
+chipLook hue active =
+  [corner 14, fill (if active then hue.tone else panel), ink (if active then darkInk else foreground)]
+
+areaTone :: Area -> Tone
+areaTone = \case
+  Letters -> yellow
+  Humanities -> orange
+  Nature -> green
+  Numeracy -> blue
 
 logo :: Board -> Double -> Double -> View msg
 logo board across down =
