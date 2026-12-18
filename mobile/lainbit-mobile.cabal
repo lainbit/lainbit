@@ -35,6 +35,12 @@ library
                       Lainbit.Mobile.Screen.Customize
                       Lainbit.Mobile.Screen.Discipline
                       Lainbit.Mobile.Screen.Drawer
+                      Lainbit.Mobile.Screen.Exam
+                      Lainbit.Mobile.Screen.Exam.Desk
+                      Lainbit.Mobile.Screen.Exam.Setup
+                      Lainbit.Mobile.Screen.Exam.Subjects
+                      Lainbit.Mobile.Screen.Exam.Today
+                      Lainbit.Mobile.Screen.Exam.Week
                       Lainbit.Mobile.Screen.Finder
                       Lainbit.Mobile.Screen.Journal
                       Lainbit.Mobile.Screen.Library

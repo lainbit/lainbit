@@ -1,0 +1,258 @@
+module Lainbit.Mobile.Screen.Exam.Desk
+  ( Errand (..)
+  , errandOf
+  , opening
+  , strip
+  , logo
+  , hourChoice
+  , examMenu
+  , counted
+  , andList
+  , waitOf
+  , spentOn
+  ) where
+
+import Data.List (sort)
+import Data.Map.Strict qualified as Map
+import Data.Maybe (listToMaybe)
+import Data.Set qualified as Set
+import Data.Text (Text)
+import Data.Text qualified as T
+import Data.Time.Calendar (Day, fromGregorian, gregorianMonthLength, toGregorian)
+import Lainbit.Calendar (monthName)
+import Lainbit.Exam
+  ( Board (..)
+  , Change (..)
+  , Chosen (..)
+  , Item (..)
+  , Kept (..)
+  , Plan (..)
+  , Task (..)
+  , Weight (..)
+  )
+import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Look
+import Lainbit.Mobile.Menu
+import Lainbit.Mobile.Model
+import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Tokens
+import Lainbit.Roadmap (Slug, Topic (..), trackName)
+import Lainbit.Study qualified as Study
+import Native.View
+
+data Errand = Errand
+  { hue :: Tone
+  , picture :: Text
+  , title :: Text
+  , kind :: Text
+  , notes :: [Text]
+  , target :: Msg
+  , act :: Text
+  }
+
+errandOf :: Model -> Item -> Errand
+errandOf model item = case item.task of
+  Study track slug goals ->
+    (toned track)
+      { title = titleOf slug
+      , kind = trackName track
+      , notes = goals
+      , target = Go (Discipline slug)
+      }
+  Recall track slug _ ->
+    (toned track)
+      { title = titleOf slug
+      , kind = "Revisão"
+      , notes = [recallNote (maybe 0 (.times) (Map.lookup slug model.exam.kept))]
+      , target = Go (Discipline slug)
+      , act = "Revisar"
+      }
+  Compose ->
+    Errand
+      { hue = coral
+      , picture = drawing "Writing"
+      , title = "Redação da semana"
+      , kind = "Redação"
+      , notes = ["Um tema, uma hora, sem parar."]
+      , target = Go (Discipline "redacao-dissertacao")
+      , act = "Rever a estrutura"
+      }
+  Rehearse ->
+    Errand
+      { hue = orange
+      , picture = drawing "flame"
+      , title = "Uma prova antiga"
+      , kind = "Simulado"
+      , notes = ["Com tempo marcado e sem consulta."]
+      , target = oldPapers
+      , act = "Escolher a prova"
+      }
+  Practice track ->
+    (toned track)
+      { title = "Questões de " <> trackName track
+      , kind = "Treino"
+      , notes = ["De provas antigas, refazendo as que errar."]
+      , target = oldPapers
+      , act = "Achar questões"
+      }
+  where
+    titleOf slug = maybe slug (.title) (Study.topicAt slug)
+    oldPapers = Visit (Exam.papersOf (maybe Inep (.board) (listToMaybe model.exam.exams)))
+    toned track =
+      Errand
+        { hue = toneOf track
+        , picture = art track
+        , title = ""
+        , kind = ""
+        , notes = []
+        , target = Close
+        , act = "Começar"
+        }
+
+recallNote :: Int -> Text
+recallNote = \case
+  0 -> "Conte o que lembra sem olhar e faça 5 questões fáceis."
+  1 -> "Explique em voz alta e faça 5 questões de prova."
+  _ -> "Faça 5 questões de prova, misturadas com outro assunto."
+
+opening :: Tone -> Text -> Maybe Text -> Text -> Text -> [View Msg] -> View Msg
+opening hue picture greeting title text buttons =
+  cover
+    hue
+    (Just picture)
+    30
+    92
+    []
+    ( [ label ([keyed "greeting", ink hue.front, margin 0 0 8 0] <> body 600 17 <> [leading 20.4]) hello
+      | Just hello <- [greeting]
+      ]
+        <> [ label
+               ( [keyed "headline", balance, ink hue.front, leading 33, tracking (-0.025)]
+                   <> display 800 33
+               )
+               title
+           ]
+        <> [lead hue text | not (T.null text)]
+        <> [actions buttons | not (null buttons)]
+    )
+
+strip :: Corner -> View Msg
+strip here =
+  row
+    [keyed "strip", margin 0 12 18 12, gap 2]
+    (map link [(Today, "Hoje"), (Week, "Semana"), (Subjects, "Matérias")])
+  where
+    link (corner', name) =
+      label
+        ( [ keyed name
+          , padding 9 10 9 10
+          , corner radius.control
+          , ink (if corner' == here then foreground else muted)
+          , onTap (Tab (Vestibular corner'))
+          ]
+            <> [fill raised | corner' == here]
+            <> body 600 14.5
+        )
+        name
+
+logo :: Board -> Double -> Double -> View msg
+logo board across down =
+  stack
+    [ keyed "logo"
+    , width across
+    , height down
+    , corner 9
+    , fill (if board == Other then faded foreground 0.12 else rgb 0xffffff)
+    ]
+    [ case fileOf board of
+        Just file -> image [keyed "mark", wide, tall, contain, padding 5 8 5 8] ("exams/" <> file <> ".png")
+        Nothing ->
+          row
+            [keyed "bubbles", hug, place Middle Middle, gap 6]
+            [ column
+                ([keyed (number index), if index == 1 then fill foreground else stroke 2 foreground] <> circle 11)
+                []
+            | index <- [0 :: Int .. 2]
+            ]
+    ]
+
+fileOf :: Board -> Maybe Text
+fileOf = \case
+  Inep -> Just "enem"
+  Fuvest -> Just "fuvest"
+  Unicamp -> Just "unicamp"
+  Unesp -> Just "unesp"
+  Other -> Nothing
+
+hourChoice :: Model -> Int -> View Msg
+hourChoice model weekday =
+  trigger
+    "hours"
+    muted
+    [margin 0 (-8) 0 0]
+    (spentOn (minutesAt model weekday))
+    (Choose . ExamMenu (Hours weekday))
+
+minutesAt :: Model -> Int -> Int
+minutesAt model weekday = sum (take 1 (drop weekday model.exam.week))
+
+spentOn :: Int -> Text
+spentOn = \case
+  0 -> "Folga"
+  minutes -> Study.duration minutes
+
+examMenu :: Model -> ExamChoice -> Contact -> [View Msg]
+examMenu model choice at = menu model End 220 at $ case choice of
+  Hours weekday ->
+    let now = minutesAt model weekday
+     in [ entry (number minutes) (spentOn minutes) (minutes == now) (Spend weekday minutes)
+        | minutes <-
+            Set.toList
+              (Set.insert now (Set.fromList [0, 15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480]))
+        ]
+  Importance track ->
+    [ entry name name (Exam.weightOf model.exam track == weight) (Weigh track weight)
+    | (weight, name) <- [(Priority, "Priorizar"), (Normal, "Normal"), (Excluded, "Fora do plano")]
+    ]
+  DayOf board day ->
+    let (year, month, date) = toGregorian day
+     in [ entry (number n) (number n) (n == date) (Schedule board (Just (fromGregorian year month n)))
+        | n <- [1 .. gregorianMonthLength year month]
+        ]
+  MonthOf board day ->
+    let (year, month, date) = toGregorian day
+     in [ entry (number n) (monthName n) (n == month) (Schedule board (Just (fromGregorian year n date)))
+        | n <- [1 .. 12]
+        ]
+  YearOf board day ->
+    let (year, month, date) = toGregorian day
+        (thisYear, _, _) = toGregorian model.today
+     in [ entry
+            (T.pack (show n))
+            (T.pack (show n))
+            (n == year)
+            (Schedule board (Just (fromGregorian n month date)))
+        | n <- sort ([year | year `notElem` [thisYear .. thisYear + 3]] <> [thisYear .. thisYear + 3])
+        ]
+  where
+    entry key name chosen change = Entry {key, name, count = Nothing, chosen, msg = Replan change}
+
+counted :: Int -> Text -> Text -> Text
+counted amount one many
+  | amount == 1 = "1 " <> one
+  | otherwise = number amount <> " " <> many
+
+andList :: [Text] -> Text
+andList = \case
+  [] -> ""
+  [only] -> only
+  names -> T.intercalate ", " (init names) <> " e " <> last names
+
+waitOf :: Day -> Slug -> Plan -> Maybe Text
+waitOf today slug plan = said <$> Exam.waitFor today slug plan
+  where
+    said days
+      | days <= 0 = "volta hoje"
+      | days == 1 = "volta amanhã"
+      | days < 31 = "volta em " <> number days <> " dias"
+      | otherwise = "volta em " <> counted (round (fromIntegral days / 30.4 :: Double)) "mês" "meses"

@@ -1,0 +1,21 @@
+module Lainbit.Mobile.Screen.Exam
+  ( exam
+  ) where
+
+import Data.Maybe (isJust)
+import Lainbit.Exam (Plan (..))
+import Lainbit.Mobile.Model
+import Lainbit.Mobile.Screen.Exam.Setup (setup)
+import Lainbit.Mobile.Screen.Exam.Subjects (subjectList)
+import Lainbit.Mobile.Screen.Exam.Today (todayPlan)
+import Lainbit.Mobile.Screen.Exam.Week (weekPlan)
+import Native.View
+
+exam :: Model -> Corner -> View Msg
+exam model = \case
+  Subjects -> subjectList model
+  Today | isPlanned -> todayPlan model
+  Week | isPlanned -> weekPlan model
+  _ -> setup model
+  where
+    isPlanned = isJust model.exam.started
