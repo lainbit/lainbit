@@ -52,9 +52,14 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
   useEffectOnce do
     Bank.loadAnswers >>= setAnswers
     Api.run onError Bank.shelves \all -> do
-      let ours = Array.filter (\shelf -> shelf.area == area) all
-      setShelves ours
-      Api.run onError (Array.concat <$> traverse Bank.questionsIn ours) (setQuestions <<< Just)
+      setShelves (Array.filter (\shelf -> shelf.area == area) all)
+    pure (pure unit)
+
+  useEffect (topic /\ Array.length shelves) do
+    let needed = Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves
+    unless (Array.null needed) do
+      setQuestions Nothing
+      Api.run onError (Array.concat <$> traverse Bank.questionsIn needed) (setQuestions <<< Just)
     pure (pure unit)
 
   let
