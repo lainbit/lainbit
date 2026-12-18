@@ -1,5 +1,6 @@
 packages: core
           storage
           backend
+          mobile
 
 tests: True
