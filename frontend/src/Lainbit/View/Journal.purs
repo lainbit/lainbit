@@ -110,7 +110,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
     withStatus status = Array.find (\t -> t.status == status) topics
     next = if course == Computing then nextOnPath plan else withStatus Learning <|> withStatus Available
     lecture = if course == Computing then nextLesson visits plan else Nothing
-    unplanned = course /= Computing && not ready
+    unplanned = course == Enem && not ready
     setUp = { target: Exam Setup, label: words.day.setUp, hint: words.day.setUpHint }
     action
       | due > 0 = Just { target: Review, label: words.day.reviewCards due }
@@ -139,7 +139,7 @@ mkJournal = component "Journal" \{ today, sky, course, stats, workspace, visits,
                     { className: "today"
                     , children:
                         [ calendar
-                        , if course == Computing then maybe (maybe empty topicPanel next) lecturePanel lecture
+                        , if course /= Enem then maybe (maybe empty topicPanel next) lecturePanel lecture
                           else if unplanned then setUpPanel setUp
                           else planPanel desk
                         ]

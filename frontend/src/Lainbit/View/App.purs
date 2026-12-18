@@ -459,9 +459,7 @@ mkApp loaders = do
       newcomerFocus = if longtimeComputing then Focus.toggle Computing (Focus.only Enem) else Focus.only Enem
       focus = if isBrazilian then fromMaybe newcomerFocus (Settings.focus settings) else Focus.only Computing
       studies = Focus.studies focus
-      studied = case Focus.courses focus of
-        [ only ] -> only
-        _ -> course
+      studied = if studies course then course else fromMaybe course (Array.head (Focus.courses focus))
       setFocus chosen = changeSettings (Settings.withFocus chosen settings)
 
       inExam = case route of
