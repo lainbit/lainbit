@@ -52,7 +52,7 @@ import Effect.Ref as Ref
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
-import Lainbit.Exam.Careers (careerName, fgvPaper)
+import Lainbit.Exam.Careers (careerName, paperBanca)
 import Lainbit.Fetch as Fetch
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
@@ -320,8 +320,9 @@ keyOwner exam year = case exam of
   "unicamp" -> "da Comvest"
   "unesp" -> "da Vunesp"
   other -> case bancaOf other year of
-    Just "Cebraspe" -> "do Cebraspe"
-    Just banca -> "da " <> banca
+    Just banca
+      | Array.elem banca [ "Cebraspe", "IBADE", "Igeduc", "Selecon" ] -> "do " <> banca
+      | otherwise -> "da " <> banca
     Nothing -> "da " <> examName other
 
 bancaOf :: String -> Int -> Maybe String
@@ -330,10 +331,9 @@ bancaOf exam year
   | exam == "bnb" && year >= 2024 = Just "Cesgranrio"
   | exam == "banese" && year >= 2025 = Just "Cesgranrio"
   | exam == "tjdft" && year >= 2022 = Just "FGV"
-  | fgvPaper exam year = Just "FGV"
   | exam == "tjsp" = Just "Vunesp"
   | Array.elem exam cesgranrioExams = Just "Cesgranrio"
-  | otherwise = Just "Cebraspe"
+  | otherwise = Just (fromMaybe "Cebraspe" (paperBanca exam year))
 
 cesgranrioExams :: Array String
 cesgranrioExams = [ "bb", "caixa", "basa", "banrisul", "cnu", "cnubloco4", "cnubloco8", "cnubloco8lp" ]

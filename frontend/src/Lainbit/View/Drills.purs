@@ -3,12 +3,13 @@ module Lainbit.View.Drills (mkDrills) where
 import Prelude
 
 import Control.Alt ((<|>))
+import Control.Parallel (parTraverse)
 import Data.Array as Array
 import Data.Foldable (intercalate, sum)
-import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.String as String
-import Data.Traversable (traverse)
 import Effect (Effect)
+import Effect.Ref as Ref
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
@@ -39,10 +40,17 @@ type Props =
 area :: String
 area = "careers"
 
+papersAtOnce :: Int
+papersAtOnce = 8
+
+questionsAhead :: Int
+questionsAhead = 10
+
 mkDrills :: Component Props
 mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch } -> React.do
   shelves /\ setShelves <- useState' ([] :: Array Shelf)
   questions /\ setQuestions <- useState' Nothing
+  waiting /\ setWaiting <- useState' ([] :: Array Shelf)
   answers /\ setAnswers <- useState' (Object.empty :: Answers)
   onlyWrong /\ setOnlyWrong <- useState' false
   chosenExam /\ setChosenExam <- useState' ""
@@ -57,18 +65,32 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       setShelves (Array.filter (\shelf -> shelf.area == area) all)
     pure (pure unit)
 
-  useEffect (topic /\ Array.length shelves) do
-    let needed = Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves
-    unless (Array.null needed) do
-      setQuestions Nothing
-      Api.run onError (Array.concat <$> traverse Bank.questionsIn needed) (setQuestions <<< Just)
-    pure (pure unit)
-
   let
     topicOf slug = Array.find (\t -> t.slug == slug) catalog
     titleOf slug = maybe slug _.title (topicOf slug)
 
     covering = Array.filter (\shelf -> topic == "" || Object.member topic shelf.topics) shelves
+    inScope = Array.filter (\shelf -> chosenExam == "" || shelf.exam == chosenExam) covering
+    shelfCount shelf = if topic == "" then shelf.count else fromMaybe 0 (Object.lookup topic shelf.topics)
+    shelfKey shelf = shelf.exam <> "-" <> show shelf.year
+    paperKey id = maybe id (\at -> String.take at id) (String.lastIndexOf (String.Pattern "-") id)
+    scopeKeys = Object.fromFoldable (map (\shelf -> shelfKey shelf /\ unit) inScope)
+
+    answeredHere = Array.filter counts (Object.toUnfoldable answers)
+    counts (id /\ answer) = answer.area == area
+      && (topic == "" || Array.elem topic answer.topics)
+      && (not onlyWrong || not answer.right)
+      && Object.member (paperKey id) scopeKeys
+
+    answeredByPaper = Object.fromFoldableWith (+) (map (\(id /\ _) -> paperKey id /\ 1) answeredHere)
+    answeredIn shelf = fromMaybe 0 (Object.lookup (shelfKey shelf) answeredByPaper)
+
+    reading
+      | onlyWrong = Array.filter (\shelf -> answeredIn shelf > 0) inScope
+      | otherwise = papers.yes <> papers.no
+          where
+          papers = Array.partition (\shelf -> answeredIn shelf < shelfCount shelf) inScope
+
     examIds = Array.nub (map _.exam covering)
     loaded = fromMaybe [] questions
 
@@ -80,7 +102,10 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
     fresh = Array.filter (\q -> not (Object.member q.id answers)) pool
     queue = map _.id (fresh <> Array.filter (\q -> Object.member q.id answers) pool)
 
-    question = (current >>= \id -> Array.find (\q -> q.id == id) pool) <|> (Array.head order >>= \id -> Array.find (\q -> q.id == id) pool)
+    byId id = Array.find (\q -> q.id == id) loaded
+    question = (current >>= byId) <|> (Array.head order >>= byId)
+
+    ahead = Array.length order - 1 - fromMaybe (-1) (question >>= \q -> Array.elemIndex q.id order)
 
     reset = setCurrent Nothing *> setPicked Nothing
 
@@ -108,11 +133,28 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
           onSaved
           touch
 
-  useEffect (isJust questions /\ topic /\ onlyWrong /\ chosenExam) do
-    setOrder queue
-    setCurrent (Array.head queue)
+  useEffect (Array.length shelves /\ topic /\ onlyWrong /\ chosenExam) do
+    setQuestions Nothing
+    setOrder []
+    setCurrent Nothing
     setPicked Nothing
+    setWaiting reading
+    when (Array.null reading && not (Array.null shelves)) (setQuestions (Just []))
     pure (pure unit)
+
+  useEffect (topic /\ onlyWrong /\ chosenExam /\ map shelfKey waiting /\ map _.id question) do
+    live <- Ref.new true
+    unless (Array.null waiting || (isJust questions && ahead >= questionsAhead)) do
+      Api.run onError (Array.concat <$> parTraverse Bank.questionsIn (Array.take papersAtOnce waiting)) \batch -> do
+        isLive <- Ref.read live
+        when isLive do
+          let
+            arrived = Array.filter fits batch
+            known = Array.partition (\q -> Object.member q.id answers) arrived
+          setQuestions (Just (loaded <> arrived))
+          setOrder (order <> map _.id (known.no <> known.yes))
+          setWaiting (Array.drop papersAtOnce waiting)
+    pure (Ref.write false live)
 
   useEffect (map _.id question /\ picked) do
     onWindowKey \key -> question >>= \q -> case picked of
@@ -145,8 +187,8 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
           ]
       }
 
-    shelfCount shelf = if topic == "" then shelf.count else fromMaybe 0 (Object.lookup topic shelf.topics)
-    examCount id = sum (map shelfCount (Array.filter (\shelf -> shelf.exam == id) covering))
+    examCounts = Object.fromFoldableWith (+) (map (\shelf -> shelf.exam /\ shelfCount shelf) covering)
+    examCount id = fromMaybe 0 (Object.lookup id examCounts)
 
     examChoice =
       if Array.length examIds > 1 then select
@@ -172,7 +214,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       , align: Start
       , value: topic
       , options:
-          [ { value: "", label: "Todas as disciplinas", hint: if isJust questions then show (Array.length loaded) else "" } ]
+          [ { value: "", label: "Todas as disciplinas", hint: show (sum (map _.count shelves)) } ]
             <> map (\slug -> { value: slug, label: titleOf slug, hint: show (countOf slug) }) (Array.sortWith titleOf topicSlugs)
       , onChange: \slug -> setChosenExam "" *> reset *> navigate (Drills slug)
       }
@@ -190,17 +232,16 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       , children: [ R.div { className: "question-more", children: [ topicChoice, examChoice, wrongToggle ] } ]
       }
 
-    progressLine = if not (isJust questions) then empty else R.p
-      { className: "muted"
-      , children:
-          [ R.text
-              ( show (Array.length (Array.filter (\q -> Object.member q.id answers) pool))
-                  <> " de "
-                  <> counted (Array.length pool) "questão respondida" "questões respondidas"
-                  <> " aqui."
-              )
-          ]
-      }
+    done = Array.length answeredHere
+
+    progress
+      | not onlyWrong = show done <> " de " <> counted (sum (map shelfCount inScope)) "questão respondida" "questões respondidas" <> " aqui."
+      | done > 0 = counted done "questão" "questões" <> " para refazer."
+      | otherwise = ""
+
+    progressLine =
+      if isNothing questions || progress == "" then empty
+      else R.p { className: "muted", children: [ R.text progress ] }
 
     body = case question of
       _ | not (isJust questions) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
