@@ -128,7 +128,19 @@ loadProgress store = do
     corrupted e = ioError (userError (path <> " não pôde ser lido: " <> e))
 
 saveProgress :: Store -> Progress -> IO ()
-saveProgress store = writeAtomically (progressPath store) . LBS.toStrict . encode
+saveProgress store progress = do
+  keepEaseProgress store
+  writeAtomically (progressPath store) (LBS.toStrict (encode progress))
+
+keepEaseProgress :: Store -> IO ()
+keepEaseProgress store = do
+  exists <- doesFileExist path
+  when exists $ do
+    saved <- BS.readFile path
+    when ("\"ease\"" `BS.isInfixOf` saved) $
+      BS.writeFile (store.root </> "progress-before-fsrs.json") saved
+  where
+    path = progressPath store
 
 progressPath :: Store -> FilePath
 progressPath store = store.root </> "progress.json"

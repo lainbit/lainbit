@@ -1,16 +1,18 @@
 module Main (main) where
 
+import Data.Aeson (eitherDecode, encode)
+import Data.List (sort)
 import Data.Map.Strict qualified as Map
 import Data.Set qualified as Set
 import Data.Text qualified as T
-import Data.Time.Calendar (Day, addDays, fromGregorian)
+import Data.Time.Calendar (Day, addDays, diffDays, fromGregorian)
 import EditorSpec qualified
 import Lainbit.Curriculum (curriculum, essentials, stepOf)
 import Lainbit.Notes (Backlink (..), Page (..), backlinks)
 import Lainbit.Outline
 import Lainbit.Progress
 import Lainbit.Roadmap (Status (..), Topic (..), statusOf, suggestions, validate)
-import Lainbit.Srs (CardState (..), Grade (..), newCard, review)
+import Lainbit.Srs (CardState (..), Grade (..), review)
 import StudySpec qualified
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
@@ -107,15 +109,40 @@ main = hspec $ do
       map (statusOf Set.empty Set.empty) next `shouldSatisfy` all (== Available)
 
   describe "Srs" $ do
-    prop "a correct answer always grows the interval" $
-      forAll (elements [Hard, Good, Easy]) $ \grade ->
-        forAll (listOf (elements [minBound .. maxBound])) $ \history ->
-          let card = foldl (flip (review today)) (newCard today) (take 10 history)
-              reviewed = review today grade card
-           in reviewed.interval > card.interval || reviewed.interval == 3650
+    prop "an easier answer never comes back sooner" $
+      forAll (listOf ((,) <$> elements [minBound .. maxBound] <*> choose (0, 60))) $ \history ->
+        let answer (day, card) (grade, wait) = (addDays wait day, Just (review day grade card))
+            (later, studied) = foldl answer (today, Nothing) (take 10 history)
+            dues = [(review later grade studied).due | grade <- [minBound .. maxBound]]
+         in dues === sort dues
+
+    it "schedules a new card as the web does" $
+      [diffDays (review today grade Nothing).due today | grade <- [minBound .. maxBound]]
+        `shouldBe` [0, 1, 3, 16]
+
+    it "counts a lapse only for a card seen before today" $ do
+      let first = review today Good Nothing
+      (review today Again (Just first)).lapses `shouldBe` 0
+      (review (addDays 3 today) Again (Just first)).lapses `shouldBe` 1
+
+    it "reads cards saved with an ease" $
+      eitherDecode "{\"ease\":2.5,\"interval\":6,\"streak\":2,\"due\":\"2026-12-20\"}"
+        `shouldBe` Right
+          CardState
+            { stability = 6
+            , difficulty = 5
+            , lapses = 0
+            , seen = Just (fromGregorian 2026 12 14)
+            , due = fromGregorian 2026 12 20
+            , born = Just (fromGregorian 2026 12 14)
+            }
+
+    prop "reads back what it saves" $
+      forAll (elements [minBound .. maxBound]) $ \grade ->
+        let card = review today grade Nothing in eitherDecode (encode card) === Right card
 
     it "a wrong answer brings the card back today" $
-      (review today Again (newCard today)).due `shouldBe` today
+      (review today Again Nothing).due `shouldBe` today
 
   describe "Progress" $ do
     it "toggling a goal does not farm XP" $ do

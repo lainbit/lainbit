@@ -62,6 +62,7 @@ test-suite spec
                       StudySpec
                       TextSpec
     build-depends:    base
+                    , aeson
                     , containers
                     , hspec >=2.10 && <2.12
                     , lainbit-core

@@ -7,6 +7,7 @@ module Lainbit.Progress
   , topicsInProgress
   , updateTopic
   , recordReview
+  , undoReview
   , recordNote
   , renameCards
   , xp
@@ -25,7 +26,7 @@ import Data.Text qualified as T
 import Data.Time.Calendar (Day, addDays)
 import GHC.Generics (Generic)
 import Lainbit.Roadmap (Slug)
-import Lainbit.Srs (CardState, Grade, newCard)
+import Lainbit.Srs (CardState, Grade)
 import Lainbit.Srs qualified as Srs
 
 data Mark = Studying | Done
@@ -62,11 +63,9 @@ topicsInProgress p = Map.keysSet (Map.filter started p.topics)
 
 updateTopic :: Day -> Slug -> TopicProgress -> Progress -> Progress
 updateTopic today slug new p =
-  Progress
+  p
     { topics = Map.insert slug new p.topics
-    , cards = p.cards
     , activity = if gained > 0 then Map.insertWith (+) today gained p.activity else p.activity
-    , reviews = p.reviews
     }
   where
     old = Map.findWithDefault (TopicProgress Nothing Set.empty) slug p.topics
@@ -75,32 +74,27 @@ updateTopic today slug new p =
 
 recordReview :: Day -> Text -> Grade -> Progress -> Progress
 recordReview today card grade p =
-  Progress
-    { topics = p.topics
-    , cards = Map.insert card (Srs.review today grade state) p.cards
+  p
+    { cards = Map.insert card (Srs.review today grade (Map.lookup card p.cards)) p.cards
     , activity = Map.insertWith (+) today 1 p.activity
     , reviews = p.reviews + 1
     }
-  where
-    state = Map.findWithDefault (newCard today) card p.cards
+
+undoReview :: Day -> Text -> Maybe CardState -> Progress -> Progress
+undoReview day card before p =
+  p
+    { cards = Map.alter (const before) card p.cards
+    , activity = Map.update (\count -> if count > 1 then Just (count - 1) else Nothing) day p.activity
+    , reviews = max 0 (p.reviews - 1)
+    }
 
 recordNote :: Day -> Progress -> Progress
-recordNote today p =
-  Progress
-    { topics = p.topics
-    , cards = p.cards
-    , activity = Map.insertWith max today 1 p.activity
-    , reviews = p.reviews
-    }
+recordNote today p = p {activity = Map.insertWith max today 1 p.activity}
+
 
 renameCards :: Text -> Text -> Progress -> Progress
 renameCards old new p =
-  Progress
-    { topics = p.topics
-    , cards = Map.mapKeys (\key -> maybe key (new <>) (T.stripPrefix old key)) p.cards
-    , activity = p.activity
-    , reviews = p.reviews
-    }
+  p {cards = Map.mapKeys (\key -> maybe key (new <>) (T.stripPrefix old key)) p.cards}
 
 xp :: Progress -> Int
 xp p = 100 * Set.size (learnedTopics p) + 10 * goalsDone + 2 * p.reviews

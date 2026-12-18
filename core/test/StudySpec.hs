@@ -9,7 +9,14 @@ import Data.Time.Calendar (Day, DayOfWeek (Monday), dayOfWeek, fromGregorian)
 import Lainbit.Calendar (Sky (..), lastDays, nameOf, shortWeekdayOf, skyAt, titleOf)
 import Lainbit.Notes (Card (..), Page (Page), PageInfo (..), isJournal)
 import Lainbit.Outline (Block (Block))
-import Lainbit.Progress (Mark (..), Progress, TopicProgress (..), emptyProgress, recordReview)
+import Lainbit.Progress
+  ( Mark (..)
+  , Progress (..)
+  , TopicProgress (..)
+  , emptyProgress
+  , recordReview
+  , undoReview
+  )
 import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
@@ -129,6 +136,12 @@ spec = do
               emptyProgress
               (Study.dueOn today emptyProgress pages)
       map (.front) (Study.dueOn today reviewed pages) `shouldBe` []
+
+    it "undoes a review as if it never happened" $ do
+      let once = recordReview today "p::a" Good emptyProgress
+          twice = recordReview today "p::a" Again once
+      undoReview today "p::a" Nothing once `shouldBe` emptyProgress
+      undoReview today "p::a" (Map.lookup "p::a" once.cards) twice `shouldBe` once
 
     it "starts the heatmap on a Monday and ends it today" $ do
       let days = Study.heatmapDays today

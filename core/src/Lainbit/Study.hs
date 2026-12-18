@@ -27,6 +27,7 @@ import Data.List (nub, partition, sortOn)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, listToMaybe)
+import Data.Ord (Down (..))
 import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
@@ -123,8 +124,15 @@ changeTopic today topic new = Progress.updateTopic today topic.slug valid
         }
 
 dueOn :: Day -> Progress -> [Page] -> [Card]
-dueOn today progress pages = [card | (card, Just _) <- due] <> [card | (card, Nothing) <- due]
+dueOn today progress pages = returning <> new
   where
+    (returning, new) = dueAndNew today progress pages
+
+dueAndNew :: Day -> Progress -> [Page] -> ([Card], [Card])
+dueAndNew today progress pages =
+  (map fst (sortOn (Down . Srs.overdue today . snd) known), [card | (card, Nothing) <- due])
+  where
+    known = [(card, state) | (card, Just state) <- due]
     due =
       [ (card, state)
       | card <- allCards pages
