@@ -26,6 +26,7 @@ import Lainbit.Numbered (shownAt)
 import Lainbit.Outline (Block (Block), normalize)
 import Lainbit.Rich qualified as Rich
 import Lainbit.Search (finds)
+import Lainbit.Table qualified as Table
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
 import Test.QuickCheck
@@ -187,6 +188,14 @@ spec = do
 
     it "keeps years and prices as plain text" $
       map kindOf ["2026. fim", "1.5", ". a"] `shouldBe` [Paragraph, Paragraph, Paragraph]
+
+  describe "Table" $ do
+    it "reads the heading, fills short rows and keeps escaped bars" $
+      Table.fromText "| a | b |\n| --- | :-- |\n| 1 \\| 2 |\n| x | y |"
+        `shouldBe` Just (Table.Table ["a", "b"] [["1 | 2", ""], ["x", "y"]])
+
+    it "needs the line of dashes" $
+      map Table.fromText ["| a |", "| a |\n| b |", "texto"] `shouldBe` [Nothing, Nothing, Nothing]
 
   describe "Numbered" $ do
     it "renumbers the items after a removed one" $

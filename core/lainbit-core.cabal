@@ -49,6 +49,7 @@ library
                       Lainbit.Search
                       Lainbit.Srs
                       Lainbit.Study
+                      Lainbit.Table
                       Lainbit.Tree
                       Lainbit.Wrap
     build-depends:    base >=4.18 && <5
