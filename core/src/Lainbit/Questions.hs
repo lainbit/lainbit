@@ -26,7 +26,8 @@ module Lainbit.Questions
   , hasDrawnOptions
   ) where
 
-import Data.Aeson (FromJSON (..), ToJSON, Value, withObject, withText, (.!=), (.:), (.:?))
+import Control.Applicative ((<|>))
+import Data.Aeson (FromJSON (..), ToJSON, Value, withObject, (.!=), (.:), (.:?))
 import Data.Aeson.Types (Parser)
 import Data.Char (chr, ord)
 import Data.List (elemIndex, find, sortBy)
@@ -38,47 +39,14 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (Day)
 import GHC.Generics (Generic)
+import Lainbit.Board (examName)
 import Lainbit.Curriculum (curriculum)
-import Lainbit.Exam (Board (..), Drill (..), Plan, boardName, weakTracks)
+import Lainbit.Exam (Board (..), Drill (..), Plan (..), boardName, weakTracks)
 import Lainbit.Format (Kind (Done, Task), prefix, tagged)
+import Lainbit.Mock (weakArea)
 import Lainbit.Outline (Block (..))
-import Lainbit.Roadmap (Slug, Topic (..), Track (..))
-
-data Area = Letters | Humanities | Nature | Numeracy
-  deriving stock (Show, Eq, Ord, Enum, Bounded)
-
-instance FromJSON Area where
-  parseJSON =
-    oneOf
-      [ ("languages", Letters)
-      , ("humanities", Humanities)
-      , ("sciences", Nature)
-      , ("math", Numeracy)
-      ]
-
-areaName :: Area -> Text
-areaName = \case
-  Letters -> "Linguagens"
-  Humanities -> "Humanas"
-  Nature -> "Natureza"
-  Numeracy -> "Matemática"
-
-tracksOf :: Area -> [Track]
-tracksOf = \case
-  Letters -> [Portuguese]
-  Humanities -> [History, Geography, Society]
-  Nature -> [Physics, Chemistry, Biology]
-  Numeracy -> [SchoolMath]
-
-data Language = English | Spanish
-  deriving stock (Show, Read, Eq, Enum, Bounded)
-
-instance FromJSON Language where
-  parseJSON = oneOf [("en", English), ("es", Spanish)]
-
-oneOf :: [(Text, a)] -> Value -> Parser a
-oneOf names = withText "name" $ \name ->
-  maybe (fail ("unknown name " <> T.unpack name)) pure (lookup name names)
+import Lainbit.Paper
+import Lainbit.Roadmap (Slug, Topic (..))
 
 boardOf :: Value -> Parser Board
 boardOf = oneOf [("enem", Inep), ("fuvest", Fuvest), ("unicamp", Unicamp), ("unesp", Unesp)]
@@ -86,8 +54,10 @@ boardOf = oneOf [("enem", Inep), ("fuvest", Fuvest), ("unicamp", Unicamp), ("une
 data Shelf = Shelf
   { exam :: Board
   , year :: Int
+  , edition :: Maybe Text
   , area :: Area
   , file :: Text
+  , count :: Int
   , topics :: Map Slug Int
   }
   deriving stock (Show, Eq)
@@ -97,8 +67,10 @@ instance FromJSON Shelf where
     Shelf
       <$> (shelf .: "exam" >>= boardOf)
       <*> shelf .: "year"
+      <*> shelf .:? "edition"
       <*> shelf .: "area"
       <*> shelf .: "file"
+      <*> shelf .: "count"
       <*> shelf .: "topics"
 
 data Figure = Figure
@@ -141,6 +113,7 @@ data Question = Question
   , year :: Int
   , booklet :: Text
   , number :: Int
+  , area :: Area
   , topics :: [Slug]
   , language :: Maybe Language
   , support :: [Piece]
@@ -169,6 +142,7 @@ instance FromJSON Question where
       <*> question .: "year"
       <*> question .: "booklet"
       <*> question .: "number"
+      <*> question .: "area"
       <*> question .: "topics"
       <*> question .:? "language"
       <*> question .:? "support" .!= []
@@ -247,15 +221,15 @@ scores answers =
     weaker one other = compare (one.right * other.total) (other.right * one.total)
 
 weakest :: Plan -> Maybe Area
-weakest plan = do
-  track <- listToMaybe (weakTracks plan)
-  find ((track `elem`) . tracksOf) [minBound .. maxBound]
+weakest plan = weakArea plan.mocks <|> (listToMaybe (weakTracks plan) >>= areaOf)
+  where
+    areaOf track = find ((track `elem`) . tracksOf) [minBound .. maxBound]
 
 topicsOn :: [Shelf] -> Map Slug Int
 topicsOn = Map.unionsWith (+) . map (.topics)
 
 sourceName :: Question -> Text
-sourceName question = boardName question.exam <> maybe "" ((" " <>) . T.toUpper) question.edition
+sourceName question = examName question.exam <> maybe "" ((" " <>) . T.toUpper) question.edition
 
 creditOf :: Board -> Text
 creditOf = \case

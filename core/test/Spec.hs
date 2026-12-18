@@ -16,6 +16,7 @@ import Lainbit.Outline
 import Lainbit.Progress
 import Lainbit.Roadmap (Status (..), Topic (..), statusOf, suggestions, validate)
 import Lainbit.Srs (CardState (..), Grade (..), review)
+import MockSpec qualified
 import QuestionsSpec qualified
 import StudySpec qualified
 import Test.Hspec
@@ -39,6 +40,7 @@ main = hspec $ do
   EditorSpec.spec
   EssaySpec.spec
   ExamSpec.spec
+  MockSpec.spec
   QuestionsSpec.spec
   StudySpec.spec
   TextSpec.spec

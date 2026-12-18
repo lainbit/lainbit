@@ -24,6 +24,7 @@ question =
     , year = 2023
     , booklet = "azul"
     , number = 7
+    , area = Nature
     , topics = ["cinematica", "leis-newton"]
     , language = Nothing
     , support = [Passage "Um carro anda.", Credit "INEP"]
@@ -68,7 +69,7 @@ spec = describe "Questions" $ do
       [card] -> do
         map (.right) (concat card.options) `shouldBe` [False, True]
         card.front
-          `shouldBe` ("[ENEM PPL 2023, questão 7](https://a.b/p.pdf)\n\nUm carro anda.\n\nQual a velocidade?" :: Text)
+          `shouldBe` ("[Enem PPL 2023, questão 7](https://a.b/p.pdf)\n\nUm carro anda.\n\nQual a velocidade?" :: Text)
       cards -> expectationFailure (show cards)
 
   it "adds up the answers of a day and finds the weak track" $ do

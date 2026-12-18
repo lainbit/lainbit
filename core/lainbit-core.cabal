@@ -41,16 +41,20 @@ library
                       Lainbit.Keymap
                       Lainbit.Lessons
                       Lainbit.Markup
+                      Lainbit.Mock
                       Lainbit.Notes
                       Lainbit.Numbered
                       Lainbit.Outline
+                      Lainbit.Paper
                       Lainbit.Parts
                       Lainbit.Progress
                       Lainbit.Properties
                       Lainbit.Questions
                       Lainbit.Rich
                       Lainbit.Roadmap
+                      Lainbit.Scale
                       Lainbit.Search
+                      Lainbit.Sitting
                       Lainbit.Srs
                       Lainbit.Study
                       Lainbit.Table
@@ -70,6 +74,7 @@ test-suite spec
     other-modules:    EditorSpec
                       EssaySpec
                       ExamSpec
+                      MockSpec
                       QuestionsSpec
                       StudySpec
                       TextSpec

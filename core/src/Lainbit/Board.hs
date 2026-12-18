@@ -1,16 +1,17 @@
 module Lainbit.Board
   ( Board (..)
   , boardName
+  , examName
   , papersOf
   ) where
 
-import Data.Aeson (FromJSON, ToJSON)
+import Data.Aeson (FromJSON, FromJSONKey, ToJSON, ToJSONKey)
 import Data.Text (Text)
 import GHC.Generics (Generic)
 
 data Board = Inep | Fuvest | Unicamp | Unesp | Other
   deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
-  deriving anyclass (ToJSON, FromJSON)
+  deriving anyclass (ToJSON, FromJSON, ToJSONKey, FromJSONKey)
 
 boardName :: Board -> Text
 boardName = \case
@@ -19,6 +20,11 @@ boardName = \case
   Unicamp -> "Unicamp"
   Unesp -> "Unesp"
   Other -> "Outra"
+
+examName :: Board -> Text
+examName = \case
+  Inep -> "Enem"
+  board -> boardName board
 
 papersOf :: Board -> Text
 papersOf = \case

@@ -10,10 +10,12 @@ module Lainbit.Exam
   , Change (..)
   , Drill (..)
   , drilled
+  , weakAll
   , weakTracks
   , Ending (..)
   , blank
   , boardName
+  , examName
   , papersOf
   , rhythms
   , subjects
@@ -51,9 +53,11 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Time.Calendar (Day, addDays, dayOfWeek, diffDays, fromGregorian)
 import GHC.Generics (Generic)
-import Lainbit.Board (Board (..), boardName, papersOf)
+import Lainbit.Board (Board (..), boardName, examName, papersOf)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Essay (Essay (..))
+import Lainbit.Mock (Mock (..), Sitting, weakArea)
+import Lainbit.Paper (tracksOf)
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Roadmap (Course (Enem), Slug, Topic (..), Track (Writing), trackCourse)
 import Lainbit.Srs (CardState, Grade (..))
@@ -125,6 +129,9 @@ data Plan = Plan
   , rehearsed :: Set Day
   , drills :: [Drill]
   , essays :: [Essay]
+  , mocks :: [Mock]
+  , goals :: Map Board Int
+  , sitting :: Maybe Sitting
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)
@@ -149,10 +156,16 @@ blank =
     , rehearsed = Set.empty
     , drills = []
     , essays = []
+    , mocks = []
+    , goals = Map.empty
+    , sitting = Nothing
     }
 
 writingDays :: Plan -> Set Day
 writingDays plan = plan.written <> Set.fromList (mapMaybe (.finished) plan.essays)
+
+rehearsalDays :: Plan -> Set Day
+rehearsalDays plan = plan.rehearsed <> Set.fromList (map (.day) plan.mocks)
 
 rhythms :: [(Text, [Int])]
 rhythms =
@@ -318,6 +331,9 @@ weakTracks plan =
       tally.hits * 10 < tally.tries * 6
         || (length measured >= 2 && tally.hits * whole.tries * 100 < whole.hits * tally.tries * 85)
 
+weakAll :: Plan -> [Track]
+weakAll plan = nub (foldMap tracksOf (weakArea plan.mocks) <> weakTracks plan)
+
 recentDrills, recentQuestions :: Int
 recentDrills = 400
 recentQuestions = 60
@@ -325,7 +341,7 @@ recentQuestions = 60
 pullOf :: Plan -> Track -> Double
 pullOf plan track =
   (if weightOf plan track == Priority then 2 else 1)
-    * (if track `elem` weakTracks plan then 1.5 else 1)
+    * (if track `elem` weakAll plan then 1.5 else 1)
 
 data Work = Work
   { spent :: Int
@@ -367,7 +383,7 @@ agendaAfter work today progress plan
       | otherwise = []
     since = maybe 0 (`daysFrom` today)
     isRehearsalDay =
-      isLongest && case Set.lookupMax plan.rehearsed of
+      isLongest && case Set.lookupMax (rehearsalDays plan) of
         Nothing -> since plan.started >= 21
         latest -> since latest >= 25
     isWritingDay = case Set.lookupMax (writingDays plan) of
@@ -499,7 +515,7 @@ isDone today progress plan one = case one.task of
     (Map.lookup slug plan.kept >>= (.state.seen)) == Just today
       || maybe True (not . isFinished progress) (Study.topicAt slug)
   Compose -> today `Set.member` writingDays plan
-  Rehearse -> today `Set.member` plan.rehearsed
+  Rehearse -> today `Set.member` rehearsalDays plan
   Practice _ -> one.ticked
   where
     reached goals topic =
