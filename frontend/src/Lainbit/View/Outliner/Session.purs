@@ -25,6 +25,7 @@ import Effect (Effect)
 import Lainbit.Autosave (SaveState)
 import Lainbit.Completion as Completion
 import Lainbit.Dom (Range, landOn, reveal, selectAt, selectionIn)
+import Lainbit.Dom.Element (focusQuietly, withId)
 import Lainbit.Editor.Block (Content(..), contentOf)
 import Lainbit.Editor.Focus (Focus, Landing(..))
 import Lainbit.Editor.Focus as Focus
@@ -328,6 +329,10 @@ useSession { name, onError, onSaved, onSpot } = coerceHook React.do
         spotArea = area spotted.id
       case spot of
         Stay -> pure unit
+        Quietly -> do
+          writeRef resting (Just { id: spotted.id, offset: 0 })
+          withId spotArea focusQuietly
+          onSpot { id: spotted.id, value: Rich.shown source, caret: 0 }
         Shown start end -> do
           writeRef resting Nothing
           selectAt spotArea start end

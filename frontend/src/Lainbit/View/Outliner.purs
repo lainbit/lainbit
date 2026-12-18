@@ -11,6 +11,7 @@ import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Autosave (SaveState(..))
 import Lainbit.Dom (focusAt, foldsOf, isAwaited, isNarrow, keepFolds, onBlockKey, onBlockPaste, onLooseHistory, onPageHide, onPressOutside, pageTitle, placeMenu, reveal)
+import Lainbit.Editor.Focus (Landing(..))
 import Lainbit.Editor.Focus as Focus
 import Lainbit.Editor.Notebook (useNotebook)
 import Lainbit.Editor.Rows (isFolded, opening, wordCount)
@@ -117,7 +118,7 @@ mkOutliner = do
         awaited <- isAwaited name
         if awaited then editing.apply (opening initial)
         else when (tools && eager && not small && Outline.isBlank initial) do
-            for_ (Array.head initial.rows) \row -> cursor.moveTo { id: row.id, offset: 0 }
+            for_ (Array.head initial.rows) \row -> cursor.land Quietly { id: row.id, offset: 0 }
       stopListening <- onPageHide page.flush
       pure do
         stopListening

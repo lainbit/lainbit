@@ -32,7 +32,7 @@ type Focus =
   , moves :: Int
   }
 
-data Landing = Stay | At Int Int | Shown Int Int | OnFirstLine | OnLastLine
+data Landing = Stay | Quietly | At Int Int | Shown Int Int | OnFirstLine | OnLastLine
 
 none :: Focus
 none = { caret: Nothing, selection: Nothing, menu: Nothing, moves: 0 }
