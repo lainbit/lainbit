@@ -6,13 +6,13 @@ import Data.Array as Array
 import Data.Foldable (for_)
 import Data.Int as Int
 import Data.Maybe (Maybe(..), isJust, maybe)
-import Data.String (take)
 import Foreign.Object as Object
 import Lainbit.Art (art, edge)
 import Lainbit.Exam (Chosen, Step(..), Upcoming, alerts, stageName, steps, upcoming, whenLeft)
-import Lainbit.Exam.Days (Day, fromParts, monthLength, monthName, parts, toIso, weekdayName, weekdayOf)
+import Lainbit.Exam.Days (toIso, weekdayName, weekdayOf)
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..), Route(..), href)
+import Lainbit.View.Exam.Calendar (calendar, leaf)
 import Lainbit.View.Exam.Desk (Desk, strip)
 import Lainbit.View.Exam.Logo (logo)
 import Lainbit.View.Icon as Icon
@@ -28,7 +28,6 @@ type Row = { key :: String, exam :: Chosen, step :: Step, found :: Maybe Upcomin
 mkDates :: Component Desk
 mkDates = component "ExamDates" \desk -> React.do
   opened /\ setOpened <- useState' ""
-  month /\ setMonth <- useState' desk.day
   warn /\ setWarn <- useState' 7
 
   let
@@ -40,7 +39,6 @@ mkDates = component "ExamDates" \desk -> React.do
     close = setOpened ""
 
     open row = do
-      setMonth (maybe desk.day _.day row.found)
       setWarn (maybe 7 _.deadline.warn row.found)
       setOpened row.key
 
@@ -75,46 +73,6 @@ mkDates = component "ExamDates" \desk -> React.do
       blankRow = emptyRow exam step
       dated = map (\one -> { key: one.deadline.id, exam, step, found: Just one })
         (Array.filter (\one -> one.deadline.exam == exam.id && one.deadline.step == step) all)
-
-    calendar row = R.div
-      { className: "milestone-calendar"
-      , children:
-          [ R.div
-              { className: "milestone-calendar-head"
-              , children:
-                  [ turn "is-back" "Mês anterior" (first - 1)
-                  , R.strong { _aria: Object.singleton "live" "polite", children: [ R.text (monthName shown.month <> " de " <> show shown.year) ] }
-                  , turn "is-next" "Próximo mês" (first + length)
-                  ]
-              }
-          , R.div
-              { className: "milestone-calendar-days"
-              , children: map weekday [ 6, 0, 1, 2, 3, 4, 5 ] <> Array.mapWithIndex dayButton (Array.range first (first + length - 1))
-              }
-          ]
-      }
-      where
-      shown = parts month
-      first = fromParts shown { date = 1 }
-      length = monthLength shown.year shown.month
-      turn side title day = R.button
-        { type: "button", className: "milestone-calendar-turn " <> side, title, onClick: handler_ (setMonth day), children: [ Icon.chevron ] }
-      weekday index = R.span { key: "weekday-" <> show index, className: "milestone-calendar-weekday", children: [ R.text (take 3 (weekdayName index)) ] }
-      dayButton index day = R.button
-        { key: show day
-        , type: "button"
-        , className: "milestone-calendar-day"
-            <> (if day < desk.day then " is-past" else "")
-            <> (if day == desk.day then " is-today" else "")
-            <> (if map _.day row.found == Just day then " is-chosen" else "")
-        , style: if index == 0 then R.css { gridColumnStart: (weekdayOf first + 1) `mod` 7 + 1 } else R.css {}
-        , _aria: Object.fromHomogeneous
-            { label: show (index + 1) <> " de " <> monthName shown.month <> " de " <> show shown.year
-            , pressed: if map _.day row.found == Just day then "true" else "false"
-            }
-        , onClick: handler_ (choose row day)
-        , children: [ R.text (show (index + 1)) ]
-        }
 
     options row =
       [ if isExamDay row then empty
@@ -158,7 +116,7 @@ mkDates = component "ExamDates" \desk -> React.do
                   , R.span { className: "milestone-act", children: [ R.text (if isOpen then "Fechar" else if isJust row.found then "Mudar" else "Escolher o dia") ] }
                   ]
               }
-          , if isOpen then R.div { className: "milestone-panel", children: [ calendar row, R.div { className: "milestone-options", children: options row } ] } else empty
+          , if isOpen then R.div { className: "milestone-panel", children: [ calendar { today: desk.day, chosen: _.day <$> row.found, start: maybe desk.day _.day row.found, choose: choose row }, R.div { className: "milestone-options", children: options row } ] } else empty
           ]
       }
       where
@@ -245,14 +203,6 @@ alertList desk = case alerts desk.day desk.plan of
     0 -> "É hoje"
     1 -> "É amanhã"
     left -> "Daqui a " <> show left <> " dias"
-
-leaf :: Day -> JSX
-leaf day = R.span
-  { className: "deadline-leaf"
-  , children: [ R.span_ [ R.text (take 3 (monthName month)) ], R.strong_ [ R.text (show date) ] ]
-  }
-  where
-  { month, date } = parts day
 
 warns :: Array Int
 warns = [ 0, 1, 3, 7, 14, 30 ]

@@ -1,85 +1,207 @@
-.setup-dates, .setup-hours {
-  display: grid;
+.setup-exams, .setup-week {
+  border-radius: min(18px, var(--radius));
+  background: var(--panel);
 
-  & li {
+  & > li + li {
+    border-top: 1px solid var(--line);
+  }
+}
+
+.setup-exam {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  min-height: 72px;
+  padding-right: 14px;
+
+  & > label {
     display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
+    flex: 1;
+    gap: 16px;
     align-items: center;
-    justify-content: space-between;
-    min-height: 50px;
-  }
-}
-
-.setup-hours {
-  max-width: 380px;
-  margin-top: 18px;
-
-  & li {
-    min-height: 44px;
-  }
-}
-
-.exam-choices {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
-  gap: 10px;
-  max-width: 720px;
-}
-
-.exam-choice {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
-  justify-items: center;
-  padding: 8px 8px 10px;
-
-  & .exam-logo {
-    width: 100%;
-    height: 68px;
-    padding: 10px 14px;
-  }
-}
-
-.setup-dates {
-  & li {
-    padding-block: 5px;
+    align-self: stretch;
+    min-width: 0;
+    padding: 10px 0 10px 18px;
+    cursor: pointer;
   }
 
   & strong {
-    font-size: 18px;
+    font-size: 17px;
   }
 
-  & li > button {
-    padding: 9px 16px;
-    background: var(--panel);
-    font-size: 15px;
+  li:not(.is-chosen) > & strong {
+    color: var(--muted);
+    font-weight: 500;
   }
 
-  & li > button:hover {
+  & > label:hover strong {
+    color: var(--text);
+  }
+
+  &:has(> input) > label {
+    flex: none;
+  }
+
+  .exam & > input {
+    flex: 1;
+    min-width: 0;
     background: var(--raised);
   }
-}
 
-.date-pick {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  @media (max-width: 760px) {
+    gap: 8px;
+    padding-right: 10px;
 
-  .exam & .select-trigger {
-    color: var(--text);
-    font-size: 16px;
-    font-weight: 600;
+    & > label {
+      gap: 10px;
+      padding-left: 12px;
+    }
+
+    & .exam-logo {
+      width: 54px;
+      height: 36px;
+    }
+
+    &:has(> input) {
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+    }
+
+    .exam & > input {
+      flex-basis: 190px;
+    }
+
+    &:has(> input) > .setup-when {
+      margin-left: auto;
+    }
   }
 }
 
-.setup {
-  & .essay-tools > .primary, & .essay-tools > a.primary {
+.setup-when {
+  flex: none;
+  min-height: 44px;
+  padding-inline: 14px;
+
+  @media (max-width: 760px) {
+    padding-inline: 12px;
+    font-size: 14px;
+
+    & .icon {
+      display: none;
+    }
+  }
+}
+
+.setup-calendar {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  padding: 4px 14px 18px;
+
+  & .exam-calendar {
+    width: 100%;
+  }
+}
+
+.setup-stuck {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.setup-rhythms {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+
+  @media (max-width: 760px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.setup-rhythm {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  justify-content: start;
+  justify-items: start;
+  padding: 14px 16px;
+  border-radius: min(18px, var(--radius));
+  background: var(--panel);
+  text-align: left;
+
+  &:hover {
+    background: var(--raised);
+  }
+
+  &.is-active, &.is-active:hover {
+    background: var(--tone);
+    color: var(--ink);
+  }
+
+  & strong {
+    font: 700 18px/1.25 var(--display);
+  }
+
+  & small {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  &.is-active small {
+    color: inherit;
+  }
+}
+
+.setup-week {
+  margin-top: 10px;
+
+  & li {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    min-height: 60px;
+    padding: 8px 14px 8px 18px;
+  }
+
+  & span {
+    flex: 1;
+  }
+
+  & strong {
+    width: 84px;
+    text-align: center;
+  }
+
+  & .is-off {
+    color: var(--muted);
+  }
+
+  & button {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    font-size: 22px;
+    line-height: 1;
+  }
+}
+
+.setup-finish {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+
+  & .primary {
     padding: 14px 26px;
     border-radius: min(18px, var(--radius));
     background: var(--accent);
     color: var(--ink);
     font-size: 17px;
+  }
+
+  & p {
+    color: var(--muted);
   }
 }
 

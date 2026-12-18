@@ -56,7 +56,7 @@
   }
 }
 
-.hour-choice, .focus-choice, .date-choice {
+.hour-choice, .focus-choice {
   flex: none;
 
   &, & > .select-trigger {

@@ -3,107 +3,139 @@ module Lainbit.View.Exam.Setup (mkSetup) where
 import Prelude
 
 import Data.Array as Array
-import Data.Int as Int
-import Data.Foldable (for_)
-import Data.Maybe (Maybe(..), fromMaybe, isJust)
+import Data.Foldable (for_, sum)
+import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
+import Foreign.Object as Object
 import Lainbit.Art (art, edge)
 import Lainbit.Dom (onEdit)
-import Lainbit.Exam (Chosen, blank, reshape, roster, wake)
-import Lainbit.Exam.Days (fromIso, fromParts, monthLength, monthNames, parts, toIso, weekdayName)
+import Lainbit.Exam (Chosen, blank, duration, reshape, roster, wake)
+import Lainbit.Exam.Days (Day, fromIso, fromParts, parts, spoken, toIso, weekdayName)
 import Lainbit.Route (Corner(..), Route(..), href, navigate)
-import Lainbit.View.Exam.Desk (Desk, hourChoice)
+import Lainbit.View.Exam.Calendar (calendar)
+import Lainbit.View.Exam.Desk (Desk)
 import Lainbit.View.Exam.Logo (logo)
-import Lainbit.View.Select (Align(..), select)
+import Lainbit.View.Icon as Icon
 import React.Basic (empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
-import React.Basic.Hooks (Component, component)
+import React.Basic.Hooks (Component, component, useState', (/\))
+import React.Basic.Hooks as React
 
 mkSetup :: Component Desk
 mkSetup = component "ExamSetup" \desk -> React.do
+  opened /\ setOpened <- useState' ""
+  isCustom /\ setCustom <- useState' (not (Array.any (\one -> one.minutes == desk.plan.minutes) rhythms))
+  isStuck /\ setStuck <- useState' false
+
   let
     { plan } = desk
 
     isChosen id = Array.any (\exam -> exam.id == id) plan.exams
 
-    choose one = desk.revise \now ->
-      let
-        without = Array.filter (\exam -> exam.id /= one.id) now.exams
-      in
-        now
-          { exams =
-              if Array.length without == Array.length now.exams then Array.snoc now.exams { id: one.id, name: if one.id == "other" then "Minha prova" else one.name, date: Nothing }
-              else if Array.null without then now.exams
-              else without
-          }
-
-    chip one = R.button
-      { key: one.id
-      , type: "button"
-      , className: "exam-chip exam-choice" <> if isChosen one.id then " is-active" else ""
-      , onClick: handler_ (choose one)
-      , children: [ logo one.id, R.text one.name ]
-      }
+    choose one
+      | not (isChosen one.id) = do
+          setStuck false
+          desk.revise \now -> now { exams = Array.snoc now.exams { id: one.id, name: if one.id == "other" then "Minha prova" else one.name, date: Nothing } }
+      | Array.length plan.exams < 2 = setStuck true
+      | otherwise = desk.revise \now -> now { exams = Array.filter (\exam -> exam.id /= one.id) now.exams }
 
     change id edit = desk.revise \now -> now { exams = map (\exam -> if exam.id == id then edit exam else exam) now.exams }
 
     thisYear = (parts desk.day).year
+    likely = fromParts { year: if (parts desk.day).month >= 11 then thisYear + 1 else thisYear, month: 11, date: 1 }
 
-    dateRow :: Chosen -> _
-    dateRow exam =
-      let
-        known = parts <$> (exam.date >>= fromIso)
-        next = { year: if (parts desk.day).month >= 11 then thisYear + 1 else thisYear, month: 11, date: 1 }
-        set wanted = change exam.id _ { date = Just (toIso (fromParts (wanted { date = min wanted.date (monthLength wanted.year wanted.month) }))) }
-        piece label value options apply = select
-          { id: "", className: "date-choice", label: label <> " da prova, " <> exam.name, align: End, value: show value, options, onChange: \chosen -> for_ (Int.fromString chosen) apply }
-        numbers = map (\n -> { value: show n, label: show n, hint: "" })
-      in
-        R.li
-          { key: exam.id
-          , children:
-              [ R.div
-                  { className: "exam-name"
-                  , children:
-                      [ logo exam.id
-                      , if exam.id == "other" then R.input { type: "text", value: exam.name, title: "Nome da prova", onChange: onEdit \edit -> change "other" _ { name = edit.value } }
-                        else R.strong_ [ R.text exam.name ]
+    setDate id date = do
+      change id _ { date = date }
+      setOpened ""
+
+    examRow one = R.li
+      { key: one.id
+      , className: if isJust found then "is-chosen" else ""
+      , children:
+          [ R.div
+              { className: "setup-exam"
+              , children:
+                  [ R.label_
+                      [ R.input { type: "checkbox", checked: isJust found, title: one.name, onChange: handler_ (choose one) }
+                      , logo one.id
+                      , if isNamed then empty else R.strong_ [ R.text (if one.id == "other" then "Outra prova" else one.name) ]
                       ]
-                  }
-              , case known of
-                  Nothing -> R.button { type: "button", onClick: handler_ (set next), children: [ R.text "Escolher o dia" ] }
-                  Just now -> R.div
-                    { className: "date-pick"
-                    , children:
-                        [ piece "Dia" now.date (numbers (Array.range 1 (monthLength now.year now.month))) \date -> set (now { date = date })
-                        , piece "Mês" now.month (Array.mapWithIndex (\index name -> { value: show (index + 1), label: name, hint: "" }) monthNames) \month -> set (now { month = month })
-                        , piece "Ano" now.year (numbers (Array.sort (Array.nub (Array.cons now.year (Array.range thisYear (thisYear + 3)))))) \year -> set (now { year = year })
-                        , R.button { type: "button", className: "quiet", onClick: handler_ (change exam.id _ { date = Nothing }), children: [ R.text "Ainda não sei" ] }
-                        ]
-                    }
-              ]
-          }
+                  , case found of
+                      Just exam | isNamed -> R.input { type: "text", value: exam.name, title: "Nome da prova", onChange: onEdit \edit -> change "other" _ { name = edit.value } }
+                      _ -> empty
+                  , maybe empty dateButton found
+                  ]
+              }
+          , case found of
+              Just exam | opened == one.id -> R.div
+                { className: "setup-calendar"
+                , children:
+                    [ calendar { today: desk.day, chosen: dayOf exam, start: fromMaybe likely (dayOf exam), choose: setDate exam.id <<< Just <<< toIso }
+                    , if dayOf exam == Nothing then empty
+                      else R.button { type: "button", className: "quiet", onClick: handler_ (setDate exam.id Nothing), children: [ R.text "Tirar a data" ] }
+                    ]
+                }
+              _ -> empty
+          ]
+      }
+      where
+      found = Array.find (\exam -> exam.id == one.id) plan.exams
+      isNamed = one.id == "other" && isJust found
 
-    rhythm { label, minutes } = R.button
+    dayOf :: Chosen -> Maybe Day
+    dayOf exam = exam.date >>= fromIso
+
+    dateButton exam = R.button
+      { type: "button"
+      , className: "setup-when" <> if isOpen then " is-open" else ""
+      , onClick: handler_ (setOpened (if isOpen then "" else exam.id))
+      , _aria: Object.fromHomogeneous { expanded: if isOpen then "true" else "false", label: maybe "Escolher o dia" spoken (dayOf exam) <> ", " <> exam.name }
+      , children: [ Icon.day, R.text (if isOpen then "Fechar" else maybe "Escolher o dia" spoken (dayOf exam)) ]
+      }
+      where
+      isOpen = opened == exam.id
+
+    rhythm { label, minutes } = option
+      { label
+      , line: duration (fromMaybe 0 (Array.head minutes)) <> " por dia"
+      , isActive: not isCustom && plan.minutes == minutes
+      , act: setCustom false *> hours minutes
+      }
+
+    option { label, line, isActive, act } = R.button
       { key: label
       , type: "button"
-      , className: "exam-chip" <> if plan.minutes == minutes then " is-active" else ""
-      , onClick: handler_ (hours minutes)
-      , children: [ R.text label ]
+      , className: "setup-rhythm" <> if isActive then " is-active" else ""
+      , onClick: handler_ act
+      , _aria: Object.singleton "pressed" (if isActive then "true" else "false")
+      , children: [ R.strong_ [ R.text label ], R.small_ [ R.text line ] ]
       }
 
     hours minutes = desk.revise \now -> if minutes == now.minutes then now else reshape desk.day desk.topics (now { minutes = minutes })
 
-    hourRow index = R.li
+    dayRow index = R.li
       { key: show index
       , children:
           [ R.span_ [ R.text (weekdayName index) ]
-          , hourChoice desk index \value -> hours (fromMaybe plan.minutes (Array.updateAt index value plan.minutes))
+          , step "−" "Menos tempo" (Array.last (Array.filter (_ < minutes) levels))
+          , R.strong { className: if minutes == 0 then "is-off" else "", _aria: Object.singleton "live" "polite", children: [ R.text (if minutes == 0 then "Folga" else duration minutes) ] }
+          , step "+" "Mais tempo" (Array.find (_ > minutes) levels)
           ]
       }
+      where
+      minutes = fromMaybe 0 (Array.index plan.minutes index)
+      step sign title next = R.button
+        { type: "button"
+        , title: title <> ", " <> weekdayName index
+        , disabled: next == Nothing
+        , onClick: handler_ (for_ next \value -> hours (fromMaybe plan.minutes (Array.updateAt index value plan.minutes)))
+        , children: [ R.text sign ]
+        }
 
-    begin edit = do
-      desk.revise \now -> wake desk.day desk.topics desk.topics (edit now) { ready = true, started = toIso desk.day }
+    total = sum plan.minutes
+
+    begin = do
+      desk.revise \now -> wake desk.day desk.topics desk.topics now { ready = true, started = toIso desk.day }
       navigate (Exam Today)
 
   pure $ R.div
@@ -115,37 +147,44 @@ mkSetup = component "ExamSetup" \desk -> React.do
                 [ edge
                 , art "bit"
                 , R.h1_ [ R.text (if plan.ready then "Seu plano" else "Vamos montar seu plano") ]
-                , R.p_ [ R.text (if plan.ready then "Mude quando quiser. O que você já estudou continua valendo." else "Diz quanto tempo você tem e pronto. Aí é só abrir, ver o que caiu pra hoje (nunca é muita coisa) e ir riscando. Faltou um dia? Acontece.") ]
+                , R.p_ [ R.text (if plan.ready then "Tudo é salvo na hora, e o que você já estudou continua valendo." else "Diga a prova e o tempo que você tem. Todo dia aparece aqui o que estudar.") ]
                 ]
             }
         , R.div
             { className: "sheet setup tone-green"
             , children:
-                [ R.section_ [ R.h2_ [ R.text "Qual prova?" ], R.div { className: "exam-choices", children: map chip roster } ]
-                , R.section_ [ R.h2_ [ R.text "Quando é?" ], R.ul { className: "setup-dates", children: map dateRow plan.exams } ]
+                [ R.section_
+                    [ R.h2_ [ R.text "Quais provas você vai fazer?" ]
+                    , R.ul { className: "setup-exams", children: map examRow roster }
+                    , if isStuck && Array.length plan.exams < 2 then R.p { className: "setup-stuck", role: "status", children: [ R.text "Marque outra prova antes de tirar esta." ] } else empty
+                    ]
                 , R.section_
-                    [ R.h2_ [ R.text "Quanto tempo por dia?" ]
+                    [ R.h2_ [ R.text "Quanto tempo você tem por dia?" ]
                     , R.div
-                        { className: "exam-chips"
-                        , children: map rhythm
-                            [ { label: "Pouco", minutes: [ 30, 30, 30, 30, 30, 60, 0 ] }
-                            , { label: "Médio", minutes: blank.minutes }
-                            , { label: "Bastante", minutes: [ 180, 180, 180, 180, 180, 240, 60 ] }
-                            ]
+                        { className: "setup-rhythms"
+                        , children: map rhythm rhythms <> [ option { label: "Do meu jeito", line: "Escolher dia por dia", isActive: isCustom, act: setCustom true } ]
                         }
-                    , R.ul { className: "setup-hours", children: map hourRow (Array.range 0 6) }
+                    , if isCustom then R.ul { className: "setup-week", children: map dayRow (Array.range 0 6) } else empty
                     ]
                 , R.div
-                    { className: "essay-tools"
+                    { className: "setup-finish"
                     , children:
-                        if plan.ready then [ R.a { className: "button primary", href: href (Exam Today), children: [ R.text "Pronto" ] } ]
-                        else
-                          [ R.button { type: "button", className: "primary", onClick: handler_ (begin identity), children: [ R.text "Montar meu plano" ] }
-                          , if isJust (Array.find (isJust <<< _.date) plan.exams) || plan.minutes /= blank.minutes then empty
-                            else R.button { type: "button", className: "quiet", onClick: handler_ (begin identity), children: [ R.text "Pular" ] }
-                          ]
+                        [ if plan.ready then R.a { className: "button primary", href: href (Exam Today), children: [ R.text "Ver o que estudar hoje" ] }
+                          else R.button { type: "button", className: "primary", onClick: handler_ begin, children: [ R.text "Montar meu plano" ] }
+                        , R.p_ [ R.text (if total == 0 then "Nenhum tempo de estudo na semana" else duration total <> " de estudo por semana") ]
+                        ]
                     }
                 ]
             }
         ]
     }
+
+rhythms :: Array { label :: String, minutes :: Array Int }
+rhythms =
+  [ { label: "Pouco", minutes: [ 30, 30, 30, 30, 30, 60, 0 ] }
+  , { label: "Médio", minutes: blank.minutes }
+  , { label: "Bastante", minutes: [ 180, 180, 180, 180, 180, 240, 60 ] }
+  ]
+
+levels :: Array Int
+levels = [ 0, 15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 480 ]

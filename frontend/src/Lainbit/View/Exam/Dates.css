@@ -98,76 +98,6 @@
   }
 }
 
-.milestone-calendar {
-  max-width: 380px;
-}
-
-.milestone-calendar-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 6px;
-
-  & strong {
-    flex: 1;
-    text-align: center;
-  }
-}
-
-.milestone-calendar-turn {
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  background: none;
-
-  &:hover {
-    background: var(--raised);
-  }
-
-  &.is-back .icon {
-    transform: rotate(180deg);
-  }
-}
-
-.milestone-calendar-days {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 2px;
-}
-
-.milestone-calendar-weekday {
-  padding: 4px 0;
-  color: var(--muted);
-  font-size: 13px;
-  text-align: center;
-  text-transform: lowercase;
-}
-
-.milestone-calendar-day {
-  height: 44px;
-  padding: 0;
-  border-radius: min(12px, var(--radius));
-  background: none;
-
-  &:hover {
-    background: var(--raised);
-  }
-
-  &.is-past {
-    color: var(--muted);
-    font-weight: 400;
-  }
-
-  &.is-today {
-    box-shadow: inset 0 0 0 2px var(--line);
-  }
-
-  &.is-chosen, &.is-chosen:hover {
-    background: var(--tone);
-    color: var(--ink);
-  }
-}
-
 .milestone-options {
   display: flex;
   flex-wrap: wrap;
@@ -178,58 +108,6 @@
 .milestone-setup {
   justify-self: start;
   font-weight: 600;
-}
-
-.deadline-leaf {
-  position: relative;
-  display: grid;
-  flex: none;
-  justify-items: center;
-  width: 46px;
-  border-radius: 9px;
-  color: var(--ink);
-  text-align: center;
-  box-shadow:
-    0 4px 0 -1px color-mix(in srgb, var(--paper) 72%, var(--muted)),
-    0 8px 0 -3px color-mix(in srgb, var(--paper) 45%, var(--muted));
-
-  &::before,
-  &::after {
-    position: absolute;
-    top: -4px;
-    width: 4px;
-    height: 9px;
-    border-radius: 2px;
-    background: color-mix(in srgb, var(--text) 55%, var(--bg));
-    content: "";
-  }
-
-  &::before {
-    left: 29%;
-  }
-
-  &::after {
-    right: 29%;
-  }
-
-  & span {
-    width: 100%;
-    padding: 7px 0 2px;
-    border-radius: 9px 9px 0 0;
-    background: var(--tone);
-    color: var(--ink);
-    font-size: 11px;
-    font-weight: 700;
-    line-height: 1.2;
-  }
-
-  & strong {
-    width: 100%;
-    padding: 5px 0 6px;
-    border-radius: 0 0 9px 9px;
-    background: var(--paper);
-    font: 800 19px/1 var(--display);
-  }
 }
 
 .deadline-alerts {
