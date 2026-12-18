@@ -23,6 +23,7 @@ module Lainbit.Together.Room
   , next
   , paces
   , part
+  , isFilming
   , pickOf
   , restart
   , present
@@ -59,7 +60,7 @@ type Stamp = { count :: Int, by :: String }
 
 type Pick = { question :: String, letter :: String }
 
-type Live = { voice :: Boolean, screen :: Boolean, recording :: Boolean }
+type Live = { voice :: Boolean, screen :: Boolean, recording :: Boolean, camera :: Maybe Boolean }
 
 type Card = { name :: String, tone :: String, doing :: String, pick :: Maybe Pick, live :: Live }
 
@@ -111,7 +112,7 @@ fresh { self, name, tone, since } =
   }
 
 silent :: Live
-silent = { voice: false, screen: false, recording: false }
+silent = { voice: false, screen: false, recording: false, camera: Nothing }
 
 paces :: Array Pace
 paces = [ { focus: 25, rest: 5 }, { focus: 50, rest: 10 } ]
@@ -264,6 +265,9 @@ presenter :: Room -> Maybe { id :: String, card :: Card }
 presenter room
   | room.me.live.screen = Just { id: room.self, card: room.me }
   | otherwise = Array.find _.card.live.screen (Array.sortWith _.id (map (\{ id, card } -> { id, card }) (present room)))
+
+isFilming :: Card -> Boolean
+isFilming card = card.live.camera == Just true
 
 recorders :: Room -> Array Card
 recorders room = Array.filter _.live.recording (map _.card (present room))

@@ -51,7 +51,7 @@ enter code { name, tone } = do
     since <- now
     pulse <- setInterval 1000 tick
     unhook <- onWindow "pagehide" (const leave)
-    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, pictures: Map.empty, speaking: Set.empty, isVoiceDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, heard: Map.empty, tape: Nothing, isAsking: false }) live
+    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, isAsking: false }) live
     tell
     pure self
   mesh <- Mesh.join { code, self } (handlers self)

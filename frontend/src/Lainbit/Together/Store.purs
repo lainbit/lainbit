@@ -42,8 +42,10 @@ type Session =
   , room :: Room
   , inReach :: Boolean
   , pictures :: Map String Stream
+  , faces :: Map String Stream
   , speaking :: Set String
   , isVoiceDenied :: Boolean
+  , isCameraDenied :: Boolean
   }
 
 type Heard = { incoming :: Incoming, hush :: Effect Unit }
@@ -58,6 +60,7 @@ type Live =
   , voice :: Maybe Stream
   , hushVoice :: Effect Unit
   , screen :: Maybe Stream
+  , camera :: Maybe Stream
   , heard :: Map String Heard
   , tape :: Maybe Tape
   , isAsking :: Boolean

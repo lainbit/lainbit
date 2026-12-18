@@ -1,10 +1,11 @@
-module Lainbit.View.Together.Scene (Scene, mkDoing, scene, sceneId) where
+module Lainbit.View.Together.Scene (Mode(..), Scene, mkDoing, modeOf, scene, sceneId) where
 
 import Prelude
 
 import Data.Array as Array
-import Data.Foldable (any, foldMap)
+import Data.Foldable (any, fold, foldMap)
 import Data.Int (toNumber)
+import Data.Map as Map
 import Data.Maybe (Maybe(..), isJust, maybe)
 import Data.Set as Set
 import Data.String (trim)
@@ -14,6 +15,7 @@ import Lainbit.Dom (onEdit)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Exam.Clock (face)
 import Lainbit.Route (encodeSegment)
+import Lainbit.Together.Media (Stream)
 import Lainbit.Together.Media as Media
 import Lainbit.Together.Mesh (capacity)
 import Lainbit.Together.Room (Card, Pace, Phase(..), Room)
@@ -22,6 +24,7 @@ import Lainbit.Together.Session as Session
 import Lainbit.Together.Stage as Stage
 import Lainbit.Together.Store (Session)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Together.Film (Film)
 import Lainbit.View.Together.Grove (Grove, bloomed, painted, seat)
 import Lainbit.View.Together.Head (headOf, peeking)
 import Lainbit.Words.Together (words)
@@ -30,6 +33,18 @@ import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useState', (/\))
 import React.Basic.Hooks as React
+
+data Mode = Island | Faces | Screen
+
+derive instance Eq Mode
+
+modeOf :: Session -> Mode
+modeOf { room, pictures, faces } =
+  if maybe false (\{ id } -> Map.member id pictures) (Room.presenter room) then Screen
+  else if isFilmed room.self room.me || any (\{ id, card } -> isFilmed id card) (Room.present room) then Faces
+  else Island
+  where
+  isFilmed id card = Room.isFilming card && Map.member id faces
 
 sceneId :: String
 sceneId = "together-scene"
@@ -42,20 +57,22 @@ type Scene =
   , link :: String
   , quit :: Effect Unit
   , grove :: Grove -> JSX
+  , film :: Film -> JSX
   , question :: Maybe { isWaiting :: Boolean, open :: Effect Unit }
   , doing :: JSX
   , shown :: Maybe JSX
   }
 
 scene :: Scene -> JSX
-scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, copied, link, quit, grove, question, doing, shown } = R.header
+scene { session: session@{ room, inReach, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, shown } = R.header
   { id: sceneId
-  , className: "together-scene" <> if isJust shown then " is-focused" else ""
+  , className: "together-scene" <> if mode == Island then "" else " is-focused"
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
       , recordingNote room
-    ] <> maybe island focused shown <>
+    ] <> (if mode == Island then island else focused) <>
       [ if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
+      , if isCameraDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.cameraDenied ] } else empty
       , hint
       ]
   }
@@ -90,8 +107,9 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
       else empty
     ]
 
-  focused picture =
-    [ picture
+  focused =
+    [ if mode == Faces then R.ul { className: "together-faces is-" <> show (Array.length everyone), children: map tile everyone }
+      else R.div { className: "together-show", children: [ fold shown, if Array.null filmed then empty else R.ul { className: "together-side", children: map tile filmed } ] }
     , R.div
         { className: "together-bar"
         , children:
@@ -104,10 +122,29 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
                     ]
                 }
             , tools
-            , R.ul { className: "together-crowd", children: [ member { id: room.self, name: words.you, card: room.me } ] <> map (\{ id, card } -> member { id, name: card.name, card }) others }
+            , if mode == Faces then R.button { type: "button", className: "together-plain", onClick: handler_ invite, children: [ R.text (if copied then words.invited else words.copy) ] }
+              else R.ul { className: "together-crowd", children: map member everyone }
             ]
         }
     ]
+
+  mode = modeOf session
+  everyone = Array.cons { id: room.self, name: words.you, card: room.me } (map (\{ id, card } -> { id, name: card.name, card }) others)
+  filmed = Array.filter (isJust <<< filmOf) everyone
+
+  filmOf :: { id :: String, name :: String, card :: Card } -> Maybe Stream
+  filmOf { id, card } = if Room.isFilming card then Map.lookup id faces else Nothing
+
+  tile one@{ id, name, card } = R.li
+    { key: id
+    , className: "together-face tone-" <> card.tone <> if Set.member id speaking then " is-speaking" else ""
+    , children:
+        [ case filmOf one of
+            Just stream -> film { stream, isMine: id == room.self }
+            Nothing -> R.span { className: "together-film", children: [ R.img { src: "friends/" <> card.tone <> "-" <> mood <> ".webp", alt: "", width: "300", height: "260", draggable: false } ] }
+        , R.strong_ [ if card.live.voice then Icon.microphone else empty, R.text name ]
+        ]
+    }
 
   tree = grove { bloom: bloomed (if isFocusing then share else 1.0 - share), isFalling: not isFocusing && isRunning }
 
@@ -152,6 +189,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
     { className: "together-tools"
     , children:
         [ tool { isOn: live.voice, kind: "is-voice", icon: Icon.microphone, label: if live.voice then words.mute else words.speak, act: Stage.toggleVoice }
+        , tool { isOn: Room.isFilming room.me, kind: "is-camera", icon: Icon.camera, label: words.camera, act: Stage.toggleCamera }
         , if not Media.canCapture || isWatching then empty
           else tool { isOn: live.screen, kind: "is-screen", icon: Icon.screen, label: if live.screen then words.hideScreen else words.showScreen, act: Stage.toggleScreen }
         , if not Media.canRecord then empty
@@ -166,6 +204,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
   tool { isOn, kind, icon, label, act } = R.button
     { type: "button"
     , className: kind <> if isOn then " is-on" else ""
+    , _aria: Object.singleton "pressed" (if isOn then "true" else "false")
     , onClick: handler_ act
     , children: [ R.span_ [ icon ], R.text label ]
     }

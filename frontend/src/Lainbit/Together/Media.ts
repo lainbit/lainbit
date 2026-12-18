@@ -1,4 +1,8 @@
-export type Outgoing = { voice: MediaStream | null; screen: MediaStream | null };
+export type Outgoing = {
+  voice: MediaStream | null;
+  screen: MediaStream | null;
+  camera: MediaStream | null;
+};
 
 type Recorder = {
   recorder: MediaRecorder;
@@ -26,6 +30,23 @@ export const askVoiceImpl = (): Promise<MediaStream> =>
   navigator.mediaDevices.getUserMedia({
     audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
   });
+
+export const askCameraImpl = async (): Promise<MediaStream> => {
+  const stream = await navigator.mediaDevices.getUserMedia({
+    video: {
+      facingMode: "user",
+      width: { ideal: 640 },
+      height: { ideal: 480 },
+      frameRate: { max: 20 },
+    },
+  });
+
+  for (const track of stream.getVideoTracks()) {
+    track.contentHint = "motion";
+  }
+
+  return stream;
+};
 
 export const askScreenImpl = async (): Promise<MediaStream> => {
   const options = {

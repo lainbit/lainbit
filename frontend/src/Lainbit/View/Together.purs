@@ -19,11 +19,12 @@ import Lainbit.Together.Store (Outcome(..))
 import Lainbit.Together.Store as Store
 import Lainbit.Types (Topic)
 import Lainbit.View.Together.Dock (mkDock)
+import Lainbit.View.Together.Film (mkFilm)
 import Lainbit.View.Together.Grove (mkGrove)
 import Lainbit.View.Together.Lobby (mkLobby)
 import Lainbit.View.Together.Modal (mkModal)
 import Lainbit.View.Together.Question (mkQuestion)
-import Lainbit.View.Together.Scene (mkDoing, scene, sceneId)
+import Lainbit.View.Together.Scene (Mode(..), mkDoing, modeOf, scene, sceneId)
 import Lainbit.View.Together.Screen (mkScreen)
 import Lainbit.Words.Together (words)
 import React.Basic (empty, keyed)
@@ -42,10 +43,10 @@ look = do
   isAway <- byId sceneId >>= maybe (pure false) (map (\{ bottom } -> bottom < 160.0) <<< box)
   pure { outcome, moment, isAway }
 
-isFocused :: View -> Boolean
-isFocused { outcome } = case outcome of
-  Inside { room, pictures } -> maybe false (\{ id } -> Map.member id pictures) (Room.presenter room)
-  _ -> false
+modeIn :: View -> Mode
+modeIn { outcome } = case outcome of
+  Inside session -> modeOf session
+  _ -> Island
 
 mkTogether :: Component Props
 mkTogether = do
@@ -56,6 +57,7 @@ mkTogether = do
   doing <- mkDoing
   screen <- mkScreen
   grove <- mkGrove
+  film <- mkFilm
   component "Together" \{ code, topics, today, touch } -> React.do
     view /\ setView <- useState' Nothing
     copied /\ setCopied <- useState' false
@@ -65,17 +67,17 @@ mkTogether = do
     useEffectOnce do
       start <- look
       setView (Just start)
-      wasFocused <- Ref.new (isFocused start)
+      lastMode <- Ref.new (modeIn start)
       isMoving <- Ref.new false
       let
         show' seen = do
-          Ref.write (isFocused seen) wasFocused
+          Ref.write (modeIn seen) lastMode
           setView (Just seen)
 
         refresh = do
           seen <- look
-          before <- Ref.read wasFocused
-          if isFocused seen == before then show' seen
+          before <- Ref.read lastMode
+          if modeIn seen == before then show' seen
           else do
             Ref.write true isMoving
             Stage.present do
@@ -119,6 +121,7 @@ mkTogether = do
                     , link
                     , quit
                     , grove
+                    , film
                     , question: if canAsk then Just { isWaiting, open: ask } else Nothing
                     , doing: keyed room.me.doing (doing { saved: room.me.doing })
                     , shown: case Room.presenter room of

@@ -63,6 +63,9 @@ type Words =
   , send :: String
   , speak :: String
   , mute :: String
+  , camera :: String
+  , closeCamera :: String
+  , cameraDenied :: String
   , showScreen :: String
   , hideScreen :: String
   , record :: String
@@ -139,6 +142,9 @@ pt =
   , send: "Enviar"
   , speak: "Falar"
   , mute: "Silenciar"
+  , camera: "Câmera"
+  , closeCamera: "Fechar câmera"
+  , cameraDenied: "Não consegui abrir a câmera. Libere no cadeado ao lado do endereço, feche outros programas que estejam usando ela e tente de novo."
   , showScreen: "Mostrar tela"
   , hideScreen: "Parar tela"
   , record: "Gravar"
@@ -212,6 +218,9 @@ en =
   , send: "Send"
   , speak: "Talk"
   , mute: "Mute"
+  , camera: "Camera"
+  , closeCamera: "Close camera"
+  , cameraDenied: "The camera did not open. Allow it from the lock next to the address, close other programs using it and try again."
   , showScreen: "Share screen"
   , hideScreen: "Stop sharing"
   , record: "Record"

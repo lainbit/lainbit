@@ -3,6 +3,7 @@ module Lainbit.Together.Media
   , Recorder
   , Outgoing
   , Incoming
+  , askCamera
   , askScreen
   , askVoice
   , attach
@@ -32,15 +33,17 @@ foreign import data Stream :: Type
 
 foreign import data Recorder :: Type
 
-type Outgoing = { voice :: Nullable Stream, screen :: Nullable Stream }
+type Outgoing = { voice :: Nullable Stream, screen :: Nullable Stream, camera :: Nullable Stream }
 
-type Incoming = { voice :: Stream, sound :: Stream, picture :: Stream }
+type Incoming = { voice :: Stream, sound :: Stream, picture :: Stream, camera :: Stream }
 
 foreign import canCapture :: Boolean
 
 foreign import canRecord :: Boolean
 
 foreign import askVoiceImpl :: Effect (Promise Stream)
+
+foreign import askCameraImpl :: Effect (Promise Stream)
 
 foreign import askScreenImpl :: Effect (Promise Stream)
 
@@ -66,6 +69,9 @@ foreign import finishImpl :: Recorder -> Effect (Promise Blob)
 
 askVoice :: Aff Stream
 askVoice = toAffE askVoiceImpl
+
+askCamera :: Aff Stream
+askCamera = toAffE askCameraImpl
 
 askScreen :: Aff Stream
 askScreen = toAffE askScreenImpl

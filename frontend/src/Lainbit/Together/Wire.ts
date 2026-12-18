@@ -8,7 +8,12 @@ type Wire = {
   isCaller: boolean;
 };
 
-type Incoming = { voice: MediaStream; sound: MediaStream; picture: MediaStream };
+type Incoming = {
+  voice: MediaStream;
+  sound: MediaStream;
+  picture: MediaStream;
+  camera: MediaStream;
+};
 
 type Handlers = {
   onOpen: () => void;
@@ -49,14 +54,21 @@ const gathered = (connection: RTCPeerConnection): Promise<string> =>
     }
   });
 
-const tallest = 900;
+type Quality = { tallest: number; maxBitrate: number; maxFramerate: number };
 
-const tune = async ({ sender }: RTCRtpTransceiver): Promise<void> => {
+const sharp: Quality = { tallest: 900, maxBitrate: 1_200_000, maxFramerate: 8 };
+
+const smooth: Quality = { tallest: 360, maxBitrate: 300_000, maxFramerate: 20 };
+
+const tune = async (
+  { sender }: RTCRtpTransceiver,
+  { tallest, maxBitrate, maxFramerate }: Quality,
+): Promise<void> => {
   const settings = sender.getParameters();
 
   for (const encoding of settings.encodings) {
-    encoding.maxBitrate = 1_200_000;
-    encoding.maxFramerate = 8;
+    encoding.maxBitrate = maxBitrate;
+    encoding.maxFramerate = maxFramerate;
     encoding.scaleResolutionDownBy = Math.max(
       1,
       (sender.track?.getSettings().height ?? tallest) / tallest,
@@ -67,19 +79,24 @@ const tune = async ({ sender }: RTCRtpTransceiver): Promise<void> => {
 };
 
 const load = async ({ lanes, outgoing }: Wire): Promise<void> => {
-  const { voice, screen } = outgoing;
+  const { voice, screen, camera } = outgoing;
   const tracks = [
     voice?.getAudioTracks()[0],
     screen?.getVideoTracks()[0],
     screen?.getAudioTracks()[0],
+    camera?.getVideoTracks()[0],
   ];
 
   await Promise.all(lanes.map(({ sender }, index) => sender.replaceTrack(tracks[index] ?? null)));
 
-  const picture = lanes[1];
+  const [, picture, , face] = lanes;
 
   if (screen && picture) {
-    await tune(picture);
+    await tune(picture, sharp);
+  }
+
+  if (camera && face) {
+    await tune(face, smooth);
   }
 };
 
@@ -92,7 +109,7 @@ const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void
   };
 
   const ready = (lanes: RTCRtpTransceiver[]) => {
-    const [voice, picture, sound] = lanes;
+    const [voice, picture, sound, face] = lanes;
 
     if (voice && picture && sound) {
       wire.lanes = lanes;
@@ -101,12 +118,13 @@ const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void
         voice: new MediaStream([voice.receiver.track]),
         picture: new MediaStream([picture.receiver.track]),
         sound: new MediaStream([sound.receiver.track]),
+        camera: new MediaStream(face ? [face.receiver.track] : []),
       })();
     }
   };
 
   const call = async () => {
-    for (const kind of ["audio", "video", "audio"]) {
+    for (const kind of ["audio", "video", "audio", "video"]) {
       connection.addTransceiver(kind, { direction: "sendrecv" });
     }
 
@@ -151,7 +169,7 @@ export const create = (servers: string[]) => (handlers: Handlers) => (): Wire =>
     connection,
     channel,
     lanes: [],
-    outgoing: { voice: null, screen: null },
+    outgoing: { voice: null, screen: null, camera: null },
     isCaller: false,
   };
 

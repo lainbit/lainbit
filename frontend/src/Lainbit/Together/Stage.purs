@@ -1,4 +1,4 @@
-module Lainbit.Together.Stage (close, deafen, hear, spread, toggleRecording, toggleScreen, toggleVoice) where
+module Lainbit.Together.Stage (close, deafen, hear, spread, toggleCamera, toggleRecording, toggleScreen, toggleVoice) where
 
 import Prelude
 
@@ -26,7 +26,7 @@ import Web.File.Blob as Blob
 
 spread :: Effect Unit
 spread = do
-  withLive \{ mesh, voice, screen } -> for_ mesh \found -> found.feed { voice: toNullable voice, screen: toNullable screen }
+  withLive \{ mesh, voice, screen, camera } -> for_ mesh \found -> found.feed { voice: toNullable voice, screen: toNullable screen, camera: toNullable camera }
   remix
 
 remix :: Effect Unit
@@ -90,21 +90,42 @@ hear peer incoming = do
   unwatch <- Media.watch incoming.voice (mark peer)
   edit \found -> found { heard = Map.insert peer { incoming, hush: hushVoice *> hushSound *> unwatch } found.heard }
   remix
-  revise \session -> session { pictures = Map.insert peer incoming.picture session.pictures }
+  revise \session -> session { pictures = Map.insert peer incoming.picture session.pictures, faces = Map.insert peer incoming.camera session.faces }
 
 deafen :: String -> Effect Unit
 deafen peer = do
   withLive \{ heard } -> for_ (Map.lookup peer heard) _.hush
   edit \found -> found { heard = Map.delete peer found.heard }
-  revise \session -> session { pictures = Map.delete peer session.pictures, speaking = Set.delete peer session.speaking }
+  revise \session -> session { pictures = Map.delete peer session.pictures, faces = Map.delete peer session.faces, speaking = Set.delete peer session.speaking }
 
 close :: Live -> Effect Unit
-close { voice, hushVoice, screen, heard, tape } = do
+close { voice, hushVoice, screen, camera, heard, tape } = do
   traverse_ save tape
   hushVoice
   traverse_ Media.stop voice
   traverse_ Media.stop screen
+  traverse_ Media.stop camera
   traverse_ _.hush heard
+
+toggleCamera :: Effect Unit
+toggleCamera = withLive \{ camera } -> case camera of
+  Just _ -> closeCamera
+  Nothing -> ask Media.askCamera (deny true) \stream -> do
+    edit _ { camera = Just stream }
+    withLive \{ session: { room } } -> revise \session -> session { faces = Map.insert room.self stream session.faces, isCameraDenied = false }
+    Media.onEnded stream closeCamera
+    spread
+    setLive _ { camera = Just true }
+  where
+  deny isCameraDenied = revise _ { isCameraDenied = isCameraDenied }
+
+closeCamera :: Effect Unit
+closeCamera = withLive \{ session: { room }, camera } -> for_ camera \stream -> do
+  Media.stop stream
+  edit _ { camera = Nothing }
+  spread
+  setLive _ { camera = Just false }
+  revise \session -> session { faces = Map.delete room.self session.faces }
 
 toggleScreen :: Effect Unit
 toggleScreen = withLive \{ screen } -> case screen of

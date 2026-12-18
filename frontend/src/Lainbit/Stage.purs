@@ -283,7 +283,7 @@ present update = do
   scenery = do
     page <- wholePage
     moon <- first ".together-stage:not(.is-mini) .grove-moon" page >>= traverse box
-    screen <- first ".together-screen" page >>= traverse box
+    screen <- first ":is(.together-screen, .together-faces)" page >>= traverse box
     pure { moon, screen }
 
   move before = do

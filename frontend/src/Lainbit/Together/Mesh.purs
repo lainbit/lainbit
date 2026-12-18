@@ -77,7 +77,7 @@ join { code, self } handlers = do
     waiting <- Ref.new Map.empty
     links <- Ref.new Map.empty
     lines <- Ref.new Map.empty
-    outgoing <- Ref.new { voice: null, screen: null }
+    outgoing <- Ref.new { voice: null, screen: null, camera: null }
     let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines, outgoing }
     for_ trackers \tracker -> dial net tracker 0
     pure
