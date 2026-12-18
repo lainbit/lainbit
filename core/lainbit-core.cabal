@@ -19,6 +19,7 @@ library
     import:           shared
     hs-source-dirs:   src
     exposed-modules:  Lainbit.Books
+                      Lainbit.Board
                       Lainbit.Calendar
                       Lainbit.CivilService
                       Lainbit.Completion

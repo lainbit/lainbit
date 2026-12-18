@@ -51,32 +51,13 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Time.Calendar (Day, addDays, dayOfWeek, diffDays, fromGregorian)
 import GHC.Generics (Generic)
+import Lainbit.Board (Board (..), boardName, papersOf)
 import Lainbit.Curriculum (curriculum)
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Roadmap (Course (Enem), Slug, Topic (..), Track (Writing), trackCourse)
 import Lainbit.Srs (CardState, Grade (..))
 import Lainbit.Srs qualified as Srs
 import Lainbit.Study qualified as Study
-
-data Board = Inep | Fuvest | Unicamp | Unesp | Other
-  deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
-  deriving anyclass (ToJSON, FromJSON)
-
-boardName :: Board -> Text
-boardName = \case
-  Inep -> "ENEM"
-  Fuvest -> "Fuvest"
-  Unicamp -> "Unicamp"
-  Unesp -> "Unesp"
-  Other -> "Outra"
-
-papersOf :: Board -> Text
-papersOf = \case
-  Fuvest -> "https://www.fuvest.br/"
-  Unicamp -> "https://www.comvest.unicamp.br/vestibulares-anteriores/"
-  Unesp -> "https://vestibular.unesp.br/"
-  _ ->
-    "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
 
 data Chosen = Chosen
   { board :: Board
