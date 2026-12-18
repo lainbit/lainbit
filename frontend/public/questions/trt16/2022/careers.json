@@ -1,0 +1,1714 @@
+[
+ {
+  "id": "trt16-2022-1",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Abaixo estão cinco silogismos. Assinale a opção que mostra uma estruturação válida.",
+  "options": [
+   "Todos os brasileiros gostam de Copacabana / Pedro é brasileiro / Pedro gosta de Copacabana.",
+   "Todos os brasileiros gostam de Copacabana / Pedro não gosta de Copacabana / Pedro não é brasileiro.",
+   "Se você é brasileiro, gosta de Copacabana / Você é brasileiro / Você gosta de Copacabana.",
+   "Ou você não é brasileiro ou você gosta de Copacabana / Você não é brasileiro / Você gosta de Copacabana.",
+   "Ou você não é brasileiro ou você gosta de Copacabana / Você é brasileiro / Você não gosta de Copacabana."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-2",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Observe o seguinte raciocínio: A gramática portuguesa é de difícil aprendizagem, por isso acho conveniente a contratação de novos professores."
+   }
+  ],
+  "statement": "Nesse caso, a premissa inicial do raciocínio corresponde a",
+  "options": [
+   "um fato comprovado.",
+   "uma opinião do enunciador.",
+   "um testemunho de autoridade.",
+   "uma dúvida sobre um fato.",
+   "uma certeza comprovada."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-3",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a opção que mostra uma premissa antes de uma conclusão.",
+  "options": [
+   "A passadeira não deve ter vindo / Minhas camisas estão amarrotadas.",
+   "É possível que o Vasco seja promovido para a série A /O Vasco tem ganho vários jogos.",
+   "O governo deve lançar novo plano contra a inflação / A inflação é uma das preocupações do governo.",
+   "As ruas amanheceram inundadas / Choveu durante a noite.",
+   "Pedro é mau professor / Muitos alunos de Pedro pediram transferência de turma."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-4",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Observe o seguinte texto: “’Há muita gente atrapalhando a vida do governador, inclusive o próprio governador’, costuma dizer um deputado muito conhecido. Trata-se de um comentário muito comum na Assembleia Legislativa”."
+   }
+  ],
+  "statement": "A introdução utilizada nesse texto pode ser identificada como",
+  "options": [
+   "uma alusão histórica.",
+   "uma interrogação.",
+   "uma citação.",
+   "uma definição.",
+   "uma divisão de temas."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-5",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para que um texto progrida de forma organizada, é preciso que a informação nele contida seja apresentada de forma conveniente. Veja, por exemplo, o texto a seguir:"
+   },
+   {
+    "text": "“A Corte Suprema dos Estados Unidos, cuja composição 1983-1984 terminou há pouco, parece ter mostrado uma direção mais conservadora que a anterior, notadamente no que concerne aos direitos dos indivíduos diante do Estado. Ela decretou que os prisioneiros não tinham nenhum direito sobre sua vida privada e que os juízes, e não os jurados, devem decidir sobre a pena de morte. Ela também apoiou a posição do governo de Ronald Reagan em vários casos que envolviam liberdades civis ou de discriminação”."
+   }
+  ],
+  "statement": "A organização da informação nesse texto pode ser identificada do seguinte modo:",
+  "options": [
+   "cada frase parte de um mesmo elemento, dado como conhecido desde o primeiro momento, a que se acrescentam novas informações.",
+   "cada frase parte do tema explorado na frase precedente, tornando-se ela mesma um novo tema, completado por uma nova informação.",
+   "o tema da primeira frase é decomposto em múltiplos elementos, tomados como temas sucessivos das frases seguintes.",
+   "dois temas são apresentados em sequência e analisados de forma paralela, com informações contrastantes.",
+   "dois temas são apresentados inicialmente e informações comuns aos dois são dadas progressivamente."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-6",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "De cada uma das pequenas notícias abaixo, foi feita uma inferência, ou seja, algo que pode ser deduzido do que se leu."
+   }
+  ],
+  "statement": "Assinale a opção em que a inferência é adequada.",
+  "options": [
+   "Mulheres já podem entrar para a Polícia / o número de mulheres na população está aumentando.",
+   "A soja brasileira é muito bem aceita no mercado internacional / o agronegócio está prosperando.",
+   "O Sampaio Correia vai comprar um craque internacional / O Sampaio Correia vai demitir outros jogadores.",
+   "Haverá uma feira internacional de tecnologia em São Luís / O trânsito na capital vai ficar menos congestionado.",
+   "Calor no Rio chega a 42º / Muitos turistas vão deixar de vir ao Rio."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-7",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em todas as opções abaixo mostram-se duas frases independentes, com termos repetidos; para evitar a repetição, elas foram unidas por meio de um pronome relativo."
+   }
+  ],
+  "statement": "Assinale a frase em que essa modificação foi feita de forma adequada.",
+  "options": [
+   "Li o novo livro de Eduardo Gianetti / Comprei o novo livro de Eduardo Gianetti na nova livraria do bairro --- Li o novo livro de Eduardo Gianetti, cujo foi comprado na nova livraria do bairro.",
+   "Estudei durante dois anos em Madrid / Em Madrid aprendi bastante --- Estudei durante dois anos em Madrid, aonde aprendi bastante.",
+   "Comprei um carro novo na agência Oxford / O preço do carro foi baixo --- Comprei, na agência Oxford, um carro novo cujo preço foi baixo.",
+   "Gostei muito da salada / Os legumes da salada são frescos ---Gostei muito de salada onde os legumes são frescos.",
+   "Encontrei Maria e João / Maria é minha amiga --- Encontrei Maria e João, que é minha amiga."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-8",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Numa reunião de departamento, um professor mostrou os péssimos resultados de seus alunos no primeiro semestre para demonstrar a falência do ensino universitário."
+   }
+  ],
+  "statement": "Essa argumentação do professor mostra um problema, que é",
+  "options": [
+   "um círculo vicioso, pois a primeira e a segunda parte do raciocínio mostram o mesmo significado.",
+   "uma falsa relação de causa e efeito, pois a primeira parte indica uma causa não verdadeira para a conclusão.",
+   "um estereótipo, pois hoje se consideram os alunos universitários como símbolos da incompetência.",
+   "uma falsa analogia, já que os elementos comparados são diferentes em um ponto essencial.",
+   "uma generalização excessiva, pois fez uma dedução para um todo (o ensino universitário), que pode ser injusta."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-10",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Observe o parágrafo a seguir:"
+   },
+   {
+    "text": "“A imprensa brasileira está sendo criticada por todos os partidos políticos em função de seu partidarismo, de suas coberturas deficientes e de sua má redação dos textos”."
+   }
+  ],
+  "statement": "Indique a opção em que seu desenvolvimento foi adequadamente identificado.",
+  "options": [
+   "pergunta e resposta.",
+   "paralelo e contraste.",
+   "enumeração de detalhes.",
+   "exemplificação e ilustração.",
+   "apresentação de razões."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-11",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Cinco pessoas formam uma fila. Essa fila será modificada com a seguinte sequência de trocas de posição: o 2º com o 4º, o 1º com o 3º, o 2º com o 5º e o 1º com o 4º."
+   }
+  ],
+  "statement": "A pessoa que estava no 3º lugar na fila inicial estará, na fila final, no",
+  "options": [
+   "1º lugar.",
+   "2º lugar.",
+   "3º lugar.",
+   "4º lugar.",
+   "5º lugar."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-13",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Considere verdadeira a afirmação:"
+   },
+   {
+    "text": "“Todos os corredores são magros”."
+   },
+   {
+    "text": "Observe, a seguir, três conclusões da afirmação dada:"
+   },
+   {
+    "text": "1. Se João é magro então é corredor."
+   },
+   {
+    "text": "2. Se João não é corredor, então não é magro."
+   },
+   {
+    "text": "3. Se João não é magro então não é corredor."
+   }
+  ],
+  "statement": "Denotando por V uma conclusão verdadeira e por F uma conclusão falsa, para as três conclusões dadas, temos, respectivamente,",
+  "options": [
+   "V, V, V.",
+   "F, V, V.",
+   "F, F, V.",
+   "V, V, F.",
+   "V, F, F."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-14",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um terreno de 1280 m² foi dividido em 3 partes, proporcionais aos números: 2, 5/2 e 7/2."
+   }
+  ],
+  "statement": "A área da maior parte, em m², é",
+  "options": [
+   "400.",
+   "440.",
+   "480.",
+   "520.",
+   "560."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-15",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Alberto deverá fazer um tratamento contínuo de fisioterapia durante longo tempo. Para isso, deverá fixar 2 dias na semana (de 7 dias) para realizar as atividades do tratamento, mas esses dias não podem ser seguidos."
+   }
+  ],
+  "statement": "O número de maneiras diferentes em que esses 2 dias podem ser fixados é igual a",
+  "options": [
+   "12.",
+   "14.",
+   "15.",
+   "18.",
+   "20."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-16",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Em um grupo de P pessoas, 54% são mulheres e as demais pessoas são homens. Trinta mulheres deixam o grupo e trinta novos homens passam a fazer parte do mesmo. Nesse novo grupo, os homens representam 61%."
+   }
+  ],
+  "statement": "O valor de P é",
+  "options": [
+   "200.",
+   "220.",
+   "240.",
+   "250.",
+   "260."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-17",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Michael coleciona moedas brasileiras, americanas e francesas. Para cada 3 moedas americanas Michael tem 7 moedas brasileiras e para cada 5 moedas brasileiras, ele tem 2 francesas."
+   }
+  ],
+  "statement": "Com relação às moedas de Michael, a razão entre a quantidade de moedas brasileiras e a quantidade de moedas não brasileiras é igual a",
+  "options": [
+   "7/5.",
+   "12/7.",
+   "25/19.",
+   "30/23.",
+   "35/29."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-18",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "No Brasil, o Dia das Mães é comemorado no segundo domingo de maio. Em um determinado ano bissexto, o dia 1º de janeiro ocorreu em uma terça-feira."
+   }
+  ],
+  "statement": "Lembrando que, em ano bissexto, fevereiro tem 29 dias, concluímos que, nesse ano, o Dia das Mães foi comemorado no dia",
+  "options": [
+   "9 de maio.",
+   "10 de maio.",
+   "11 de maio.",
+   "12 de maio.",
+   "13 de maio."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-19",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Horácio tem 5 filhos. Cada um desses 5 filhos, também tem 5 filhos ou não tem filho algum. Horácio não tem bisnetos."
+   },
+   {
+    "text": "Ao todo, somando filhos e netos, Horácio tem 20 descendentes."
+   }
+  ],
+  "statement": "O número de descendentes de Horácio que não têm filhos é igual a",
+  "options": [
+   "3.",
+   "6.",
+   "9.",
+   "15.",
+   "17."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-20",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Em uma caixa há 18 bolas. A bola mais leve pesa 20 gramas e a mais pesada, 24 gramas. O peso de cada bola é um número inteiro de gramas."
+   }
+  ],
+  "statement": "É correto concluir que:",
+  "options": [
+   "pelo menos uma bola pesa 22 gramas.",
+   "nenhuma bola pesa 22 gramas.",
+   "a média dos pesos de todas as bolas é 22 gramas.",
+   "pelo menos 4 bolas têm o mesmo peso.",
+   "a soma dos pesos de todas as bolas é maior do que 396 gramas."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-31",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Determinado órgão da Administração Pública, ao identificar a necessidade de ser realizada a contratação de serviços de engenharia, concluiu que a melhor opção, entre aquelas oferecidas pela Lei nº 14.133/2021, era a contratação semi-integrada."
+   }
+  ],
+  "statement": "Nesse caso, além de serem atendidos os demais requisitos estabelecidos pela ordem jurídica, é correto afirmar que o contratado deve",
+  "options": [
+   "a partir do projeto básico, elaborar e desenvolver o projeto executivo, executar o serviço e praticar as demais operações necessárias e suficientes à sua entrega final.",
+   "prestar os serviços contratados em sua integralidade, de modo que o contratante possa fruir os respectivos benefícios sem qualquer atividade complementar.",
+   "praticar todos os atos de individualização do objeto do ajuste, executar o serviço e praticar as demais operações necessárias e suficientes à entrega final do objeto.",
+   "prestar os serviços necessários para pequenos trabalhos por preço certo, com ou sem o fornecimento de materiais.",
+   "fornecer o serviço contratado e responsabilizar-se pela sua manutenção durante tempo determinado."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-32",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Inês, estudiosa do direito administrativo, questionou sua professora a respeito da possibilidade, ou não, de uma pessoa jurídica ser considerada sujeito ativo do ato de improbidade administrativa."
+   }
+  ],
+  "statement": "À luz dos balizamentos estabelecidos na Lei nº 8.429/1992, Inês foi corretamente esclarecida no sentido de que a pessoa jurídica",
+  "options": [
+   "somente pode figurar como terceiro caso tenha concorrido ou se beneficiado do ato, não como sujeito ativo.",
+   "somente pode figurar como sujeito ativo, em caráter sequencial, caso um dos seus dirigentes seja previamente condenado pela prática do ato.",
+   "pode figurar como sujeito ativo, desde que solicitada e deferida a desconsideração inversa da personalidade jurídica, considerando o ato praticado pelo seu sujeito ativo.",
+   "pode figurar como sujeito ativo se recebeu recursos de origem pública, ao celebrar, com a administração pública, convênio, contrato de repasse, contrato de gestão ou ajuste equivalente.",
+   "sempre figurará como sujeito ativo do ato quando tiver celebrado contrato administrativo com a administração pública ou mesmo ajuste que caracterize convergência de interesses entre ambos."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-33",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Júlio, servidor público federal ocupante de cargo de provimento efetivo, decidiu requerer a sua remoção, no âmbito do mesmo quadro, para a atuação em outra estrutura orgânica, com mudança de sede."
+   }
+  ],
+  "statement": "À luz do regime jurídico dos servidores públicos civis da União, é correto afirmar que a remoção referida por Júlio é",
+  "options": [
+   "incompatível com o referido regime, pois somente é admitida a remoção de ofício, não a pedido.",
+   "incompatível com o referido regime, pois somente é admitida a remoção caso não haja mudança de sede.",
+   "compatível com o referido regime, mas somente se dá no interesse da Administração, qualquer que seja o motivo invocado pelo servidor.",
+   "compatível com o referido regime, sendo possível que, em certas circunstâncias, deva ser promovida independentemente do interesse da Administração.",
+   "compatível com o referido regime, mas somente se dá a critério da Administração, o que significa dizer que está sujeita a um juízo de conveniência e oportunidade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-35",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O Supremo Tribunal Federal (STF), em sede de controle concentrado de constitucionalidade, reconheceu a conformidade constitucional da Lei estadual nº XX, rejeitando o argumento de que o respectivo Estado seria incompetente para legislar sobre a matéria. Poucos anos depois, foi editada a Lei estadual nº YY, que conferiu nova disciplina à matéria versada na Lei estadual nº XX, revogando-a."
+   },
+   {
+    "text": "A exemplo do que ocorrera com a Lei estadual nº XX, diversos entes privados e inúmeras estruturas estatais de poder estavam se negando a cumprir a Lei estadual nº YY, sob o argumento de que o Estado não tinha competência para legislar sobre a matéria."
+   }
+  ],
+  "statement": "Ao solicitar que a Procuradoria-Geral do Estado ingressasse com a ação declaratória de constitucionalidade (ADC), foi corretamente informado ao Chefe do Poder Executivo que",
+  "options": [
+   "não há interesse processual para o ajuizamento da ADC, pois o STF já se manifestou quanto à competência do Estado para legislar sobre a matéria.",
+   "não é possível o ajuizamento da ADC para que seja reconhecida a conformidade constitucional da Lei estadual nº YY, por estarem ausentes os requisitos exigidos.",
+   "como a legitimidade para o ajuizamento da ADC é do Governador, não do Estado enquanto ente federativo, a Procuradoria-Geral do Estado não pode ajuizar, de modo isolado, a referida ação.",
+   "a ADC, a ser ajuizada perante o STF, deve observar o princípio da subsidiariedade, o que significa dizer que somente será cabível caso não se obtenha êxito em ação similar perante o Tribunal de Justiça local.",
+   "é cabível, em razão de permissivo constitucional expresso, o ajuizamento de reclamação, perante o STF, em razão das inobservância dos motivos prevalecentes adotados na decisão que reconheceu a constitucionalidade da Lei estadual nº XX."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-36",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "No curso de relação processual no âmbito da Justiça do Trabalho, foram acolhidos, em sentença transitada em julgado, os pedidos formulados pelo reclamante, com a consequente condenação do antigo empregador ao pagamento dos valores almejados. Ressalte-se que a condenação decorreu do não pagamento de horas extraordinárias, sendo que, durante toda a relação de emprego, as contribuições previdenciárias incidentes sobre o salário normal foram pontualmente recolhidas pelo empregador."
+   }
+  ],
+  "statement": "Nesse caso, as contribuições previdenciárias concernentes ao objeto da referida condenação devem ser objeto de execução no âmbito da Justiça",
+  "options": [
+   "do Trabalho, devendo ser iniciada de ofício.",
+   "do Trabalho, a partir de iniciativa privativa do Instituto Nacional de Previdência Social.",
+   "comum, por iniciativa da Fazenda Pública, após a devida inscrição do débito em dívida ativa.",
+   "do Trabalho, a partir de iniciativa do reclamante ou do Instituto Nacional de Previdência Social.",
+   "comum, por iniciativa da Fazenda Pública, independente de prévia inscrição do débito em dívida ativa."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-37",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João, estudante de direito, questionou o seu professor a respeito da possibilidade de a arguição de descumprimento de preceito fundamental ser direcionada à impugnação de atos de caráter não normativo do Poder Público."
+   }
+  ],
+  "statement": "O professor respondeu corretamente que o referido instrumento, preenchidos os requisitos exigidos,",
+  "options": [
+   "a exemplo dos demais instrumentos utilizados para o controle concentrado de constitucionalidade, somente pode ser utilizado para impugnar atos normativos, qualquer que seja a sua natureza, excluídos os pré-constitucionais.",
+   "a exemplo dos demais instrumentos utilizados para o controle concentrado de constitucionalidade, somente pode ser utilizado para impugnar atos normativos, qualquer que seja a sua natureza, incluídos os pré-constitucionais.",
+   "somente pode ser utilizado para impugnar atos não normativos do Poder Público quando não for possível a utilização dos denominados remédios constitucionais pelo titular do direito.",
+   "pode ser utilizado tanto para impugnar os atos normativos como os atos administrativos do Poder Público, excluídos os atos jurisdicionais, isto em razão do princípio da subsidiariedade.",
+   "pode ser utilizado tanto para impugnar atos normativos como outros atos do Poder Público, incluindo atos jurisdicionais e a interpretação que dispensem ao texto normativo."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-38",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A Editora XX, em evento muito divulgado pelos meios de comunicação social, lançou detalhada biografia de YY, famoso compositor, nacional do País Alfa, mas que residia há alguns anos no território brasileiro. Para surpresa de todos, YY compareceu ao evento e, aos gritos, disse que iria processar a Editora e o autor da biografia, pois ele não tinha autorizado a sua publicação."
+   }
+  ],
+  "statement": "Considerando os termos dessa narrativa, é correto afirmar que",
+  "options": [
+   "como YY é nacional de outro País, não se lhe aplicam as normas constitucionais de proteção dos direitos fundamentais.",
+   "a Editora XX e o autor da biografia praticaram ato ilícito, pois texto dessa natureza penetra na intimidade alheia, o que tornava indispensável a prévia autorização de YY.",
+   "a Editora XX e o autor da biografia não praticaram qualquer ilícito caso a existência do texto tenha sido previamente informada a YY, permitindo-lhe fazer o contraponto argumentativo.",
+   "a publicação da biografia de YY não dependia de sua prévia autorização, devendo prevalecer as liberdades de pensamento e de expressão, que não se coadunam com a censura prévia.",
+   "a licitude, ou não, da publicação da biografia sem a prévia autorização de YY só pode ser aferida à luz das peculiaridades do caso concreto, conforme prepondere, nas informações apresentadas ao leitor, o interesse público ou a privacidade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-39",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "A Câmara do Município Alfa decidiu formular consulta à população local a respeito da conveniência de se alterar os nomes das principais ruas do Município, sendo que os nomes atualmente adotados configuram homenagem a personagens de grande importância histórica. O Poder Legislativo ainda decidiu que a consulta popular teria maiores chances de êxito se fosse realizada por intermédio da Justiça Eleitoral, de modo concomitante com as eleições para cargos eletivos federais e estaduais a serem realizadas quatro meses depois."
+   }
+  ],
+  "statement": "À luz dessa narrativa, é correto afirmar que",
+  "options": [
+   "a Justiça Eleitoral deve realizar a consulta popular alvitrada, desde que os termos da consulta lhe sejam encaminhados até 90 dias antes da data da referida eleição, observados os limites operacionais quanto ao número de quesitos.",
+   "a Justiça Eleitoral tem plena liberdade valorativa para decidir se deve, ou não, realizar a consulta popular pretendida, podendo celebrar convênio com o Município com esse objetivo.",
+   "a consulta não pode ser realizada pela Justiça Eleitoral, que somente tem a incumbência constitucional de realizar as eleições, não de promover consultas populares de interesse local.",
+   "a consulta popular alvitrada pela Câmara Municipal não pode ser realizada na referida eleição, ainda que os seus termos sejam encaminhados até 90 dias antes da sua realização.",
+   "a Justiça Eleitoral somente está obrigada a realizar a consulta popular alvitrada caso seja editada lei da União estabelecendo a obrigatoriedade."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-40",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O Município Delta, situado na região costeira do território nacional, é um importante polo turístico, o que é influenciado pela exuberância de suas praias. Apesar disso, esse potencial, ao ver das autoridades municipais, estava sendo afetado pelo movimento de embarcações no porto marítimo existente no local, o que agitava o mar e comprometia o uso das praias pelos turistas. Por tal razão, foi editada a Lei municipal nº XX, que determinava, à sociedade empresária administradora do porto, que somente permitisse o acesso de navios cujo peso e dimensão não ultrapassasse o padrão estabelecido nesse diploma normativo, bem como limitava ao período diurno, apenas durante os dias da semana, a circulação de navios."
+   }
+  ],
+  "statement": "À luz da divisão de competências legislativas estabelecida na Constituição da República, a Lei municipal nº XX é",
+  "options": [
+   "constitucional, pois a matéria é de competência legislativa concorrente entre a União e os Estados, podendo ser suplementada pelos Municípios.",
+   "parcialmente constitucional, apenas na parte em que estabelece os dias e os horários nos quais os navios podem circular.",
+   "parcialmente constitucional, apenas na parte em que limitou o acesso de navios, conforme o respectivo peso e dimensão.",
+   "constitucional, pois compete aos Municípios legislar sobre matérias de interesse local.",
+   "inconstitucional, pois compete privativamente à União legislar sobre a matéria."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-41",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João se inscreveu em concurso público no qual seriam selecionados os ocupantes de cargos de provimento efetivo no âmbito do Estado Alfa. Para a sua surpresa, a prova foi designada para o dia XX, único dia do ano no qual sua religião apregoava a necessidade de amplo e irrestrito “retiro espiritual”, exigindo do fiel o total isolamento de outras pessoas."
+   }
+  ],
+  "statement": "Nesse caso, à luz da interpretação que deve ser dispensada à ordem constitucional, é correto afirmar que:",
+  "options": [
+   "não é possível que João faça a prova em data distinta, o que acarretaria o descumprimento do edital, no qual foi definida a data da prova.",
+   "João tem o direito subjetivo de realizar a prova em outra data, que será indicada pela Administração Pública, considerando a proteção constitucional à liberdade de crença.",
+   "a Administração deve decidir de maneira fundamentada sobre a realização da prova em outra data, observando os referenciais de razoabilidade, isonomia entre os candidatos e ausência de ônus desproporcional para o erário.",
+   "só é possível que João faça a prova em data diversa caso seja instaurado processo administrativo regular, com a manifestação dos demais candidatos, que devem se pronunciar sobre a possível quebra de isonomia.",
+   "em razão da ponderação entre o interesse individual de João e o interesse coletivo na regular realização do concurso público, a data da prova não pode ser alterada, salvo se houver previsão editalícia específica."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-42",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Conforme fora amplamente divulgado pelos meios de comunicações social, em determinada legislatura, já sob a égide da Constituição da República de 1988, o Presidente da República, desacompanhado do Vice-Presidente, decidiu realizar uma viagem ao continente europeu, com a duração de vinte dias, durante a qual seria negociada a celebração de diversos tratados de interesse para o País."
+   }
+  ],
+  "statement": "À luz da sistemática constitucional, a referida viagem do Presidente da República",
+  "options": [
+   "não dependia de prévia autorização do Congresso Nacional, já que o Vice-Presidente da República permaneceu no território brasileiro.",
+   "dependia de prévia autorização, de competência exclusiva do Congresso Nacional, o que significa dizer que não precisava ser veiculada em lei.",
+   "somente dependeria de autorização prévia do Congresso Nacional caso o Presidente da República se ausentasse do território nacional por lapso superior a trinta dias.",
+   "deveria apenas resultar na apresentação de relatório, a posteriori, ao Congresso Nacional, não se exigindo autorização prévia para a viagem, o que afrontaria a separação dos poderes.",
+   "dependia de prévia autorização do Congresso Nacional, pois o Presidente da República, ainda que desacompanhado do Vice-Presidente, sempre necessita de autorização para se ausentar do território brasileiro."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-43",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "João, Prefeito do Município Alfa, questionou sua assessoria a respeito da possibilidade de os servidores públicos municipais incorporarem à remuneração do cargo efetivo os valores decorrentes do exercício de função de confiança."
+   }
+  ],
+  "statement": "A assessoria respondeu corretamente que, à luz da sistemática constitucional, é",
+  "options": [
+   "expressamente vedada a incorporação pretendida.",
+   "permitida a incorporação pretendida, desde que prevista na lei orgânica municipal.",
+   "permitida a incorporação pretendida, desde que prevista na lei que disciplina o regime jurídico dos servidores públicos municipais.",
+   "permitida a incorporação pretendida, desde que prevista em lei municipal e haja razoabilidade em relação ao tempo exigido de exercício da função de confiança;",
+   "somente é permitida em relação ao cargo em comissão, não quanto à função de confiança, que somente pode ser desempenhada pelos servidores ocupantes de cargo efetivo."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-44",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "O Tribunal de Contas do Estado Alfa, ao tomar ciência da admissão de pessoal pelo Poder Executivo do Município Beta, constatou a ilegalidade de determinado ato."
+   }
+  ],
+  "statement": "Considerando os termos da narrativa, é correto afirmar, à luz da ordem constitucional, que o Tribunal de Contas",
+  "options": [
+   "não deve ratificar o ato de admissão de pessoal, que somente passa a produzir efeitos após a decisão favorável do Tribunal de Contas.",
+   "somente deve examinar a admissão para o provimento de cargo de provimento efetivo e, uma vez constatada a ilegalidade, deve anulá-la de imediato.",
+   "deve examinar qualquer ato de admissão de pessoal, para o provimento de cargo de provimento efetivo ou em comissão, e, uma vez constatada a ilegalidade, deve anulá-lo de imediato.",
+   "deve examinar qualquer ato de admissão de pessoal e, uma vez constatada a ilegalidade, deve assinar prazo para que o ente de origem adote as medidas necessárias ao exato cumprimento da lei.",
+   "somente deve examinar a admissão para o provimento de cargo de provimento efetivo e, uma vez constatada a ilegalidade, deve assinar prazo para que o ente de origem adote as medidas necessárias ao exato cumprimento da lei."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-45",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Após briga com seu vizinho, João foi atingido por três disparos de arma de fogo feitos por Leonardo e foi levado ao hospital público do Estado Alfa. João foi operado e, no dia seguinte, Leonardo entrou no hospital, passou pela recepção, na qual não havia qualquer funcionário ou vigilante, se dirigiu ao quarto onde João se recuperava da cirurgia e efetuou mais dois disparos, fugindo em seguida. Não havia qualquer médico no hospital naquele momento, e João morreu após grave hemorragia. Os filhos de João ajuizaram ação indenizatória em face do Estado Alfa, alegando e comprovando inexistência de vigilância, cuidados mínimos de segurança e médico de plantão por parte do hospital."
+   }
+  ],
+  "statement": "No caso em tela, de acordo com a jurisprudência atual do Superior Tribunal de Justiça, a pretensão indenizatória dos filhos de João",
+  "options": [
+   "não merece prosperar, diante da falta de nexo causal, por se tratar de caso fortuito.",
+   "não merece prosperar, diante da falta de nexo causal, por se tratar de fato exclusivo de terceiro.",
+   "não merece prosperar, diante da falta de nexo causal, por se tratar de fato imprevisível.",
+   "merece prosperar, diante da responsabilidade civil objetiva do Estado Alfa.",
+   "merece prosperar, diante da responsabilidade civil subjetiva do Estado Alfa."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-46",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O Ministério Público Federal (MPF) instaurou inquérito civil para apurar a prática de ato de improbidade administrativa doloso, que teria sido cometido pelo agente público João, ocorrido em agosto de 2022, que causou prejuízo ao erário da União em decorrência de superfaturamento em licitação na ordem de trezentos mil reais. Ao final das investigações, o advogado de João propôs ao MPF a celebração de um acordo de não persecução civil (ANPC), para evitar o ajuizamento de ação de improbidade com possibilidade de condenação de seu cliente a sanções mais gravosas."
+   }
+  ],
+  "statement": "Preenchidos os requisitos legais, em tese, é possível a celebração do acordo de não persecução civil e, de acordo com a atual redação da Lei nº 8.429/92,",
+  "options": [
+   "deve ocorrer a reversão ao MPF da vantagem indevida obtida com o superfaturamento, no prazo de até 60 (sessenta) dias após a homologação do acordo, permitido o parcelamento.",
+   "não deve ocorrer homologação judicial, porque se trata de acordo celebrado antes do ajuizamento da ação de improbidade administrativa.",
+   "não é possível a celebração do ANPC antes do ajuizamento da ação de improbidade, pois o acordo somente pode ser celebrado no curso da ação de improbidade.",
+   "deve ocorrer homologação judicial do acordo e não há necessidade de aprovação do ANPC pelo órgão do Ministério Público competente para apreciar as promoções de arquivamento de inquéritos civis.",
+   "deve ser realizada a oitiva do Tribunal de Contas competente, para fins de apuração do valor do dano a ser ressarcido, e a Corte de Contas se manifestará, com indicação dos parâmetros utilizados, no prazo de 90 (noventa) dias."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-47",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A associação de moradores do Bairro Alfa obteve consentimento do Município Beta para utilização especial de bem público consistente no fechamento da Rua Gama, no primeiro sábado de junho, das 18h às 23h, para realização de um evento festivo. Sabe-se que o mencionado consentimento ocorreu de forma precária, sem prévia licitação, e atendendo ao interesse daquela coletividade, sem prejuízo ao interesse público."
+   }
+  ],
+  "statement": "De acordo com a doutrina de Direito Administrativo, o ato praticado pelo poder público municipal consiste em",
+  "options": [
+   "concessão de uso.",
+   "permissão de uso.",
+   "autorização de uso.",
+   "concessão de direito real de uso.",
+   "concessão de uso especial transitória."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-48",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em meados de 2022, o Tribunal Regional do Trabalho da Yª Região, após regular procedimento licitatório, contratou a sociedade empresária Gama para realizar determinadas obras. De acordo com a regra geral do texto da Lei nº 14.133/2021, o recebimento provisório do objeto do contrato será feito",
+  "options": [
+   "por servidor designado pela autoridade competente, mediante termo técnico que comprove o atendimento das exigências do edital de licitação e do contrato.",
+   "pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, quando verificado o cumprimento das exigências de caráter técnico.",
+   "pelo responsável por seu acompanhamento e fiscalização, de forma sumária, com verificação posterior da conformidade do material com as exigências contratuais.",
+   "por comissão, composta por três servidores, designada pela autoridade competente mediante termo detalhado que comprove o atendimento das exigências contratuais.",
+   "por comissão, composta por cinco servidores, designada pela autoridade competente mediante termo técnico que comprove o atendimento das exigências do edital do certame e do contrato."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-49",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Fernando, servidor público federal ocupante do cargo de Analista Judiciário do Tribunal Regional do Trabalho da Yª Região, praticou incontinência pública e conduta escandalosa na repartição. Após regular processo administrativo disciplinar, de acordo com a Lei nº 8.112/1990, Fernando está sujeito à sanção de",
+  "options": [
+   "demissão, a ser aplicada pelo Presidente do TRT da Yª Região.",
+   "demissão, a ser aplicada pelo Presidente da República.",
+   "suspensão de até 90 (noventa), a ser aplicada pelo Presidente da República.",
+   "suspensão de até 90 (noventa), a ser aplicada pelo Presidente do TRT da Yª Região.",
+   "advertência, a ser aplicada pelo Corregedor-Geral do TRT da Yª Região."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-50",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Município Alfa, para fins de instalação de poste para viabilizar o serviço de iluminação pública, utilizou, com base no poder de polícia, uma parcela do terreno privado de propriedade de Marcelo. No caso em tela, o poder público municipal fez uso da intervenção do Estado na propriedade denominada",
+  "options": [
+   "requisição administrativa.",
+   "servidão administrativa.",
+   "limitação administrativa.",
+   "desapropriação indireta.",
+   "tombamento."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-51",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 11.107/2005 dispõe sobre normas gerais de contratação de consórcios públicos. De acordo com o citado diploma legal, o consórcio público",
+  "options": [
+   "constituirá associação pública ou pessoa jurídica de direito privado.",
+   "será constituído por contrato cuja celebração independerá da prévia subscrição de protocolo de intenções.",
+   "não poderá ser contratado pela administração direta ou indireta dos entes da Federação consorciados, dispensada a licitação.",
+   "não poderá firmar convênios, contratos, acordos de qualquer natureza, receber auxílios, contribuições e subvenções sociais ou econômicas de outras entidades e órgãos do governo, mas poderá fazê-lo com a iniciativa privada.",
+   "não poderá, em qualquer caso, promover desapropriações e instituir servidões nos termos de declaração de utilidade ou necessidade pública, ou interesse social, realizada pelo Poder Público."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-52",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 9.784/1999, que trata do processo administrativo federal, a motivação deve ser explícita, clara e congruente,",
+  "options": [
+   "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato, configurando o que a doutrina denomina de motivação aliunde.",
+   "não podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, para se evitar, segundo a doutrina, denominada reformatio in pejus.",
+   "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, contudo, não serão parte integrante do ato, configurando o que a doutrina denomina de motivação per relationem.",
+   "não podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, para se evitar, segundo a doutrina, o chamado efeito ex nunc.",
+   "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato, configurando o que a doutrina denomina de teoria dos motivos determinantes."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-54",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em matéria de princípios da licitação, na aplicação da Lei nº 14.133/2021, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade e também alguns outros, como",
+  "options": [
+   "da competitividade, da economicidade, do desenvolvimento nacional sustentável e do julgamento subjetivo.",
+   "da não vinculação, ao edital, do julgamento objetivo, da segurança jurídica e da competitividade.",
+   "do planejamento, da eficácia, da segregação de funções e da motivação.",
+   "da vedação de segregação de funções, do julgamento objetivo, da economicidade e da competitividade.",
+   "da segurança jurídica, da competitividade, da celeridade, do julgamento subjetivo, da economicidade e do desenvolvimento nacional sustentável."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-55",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A sociedade empresária Rio Festivo, em razão de fatos extraordinários e imprevisíveis, sofreu com a interrupção de suas atividades comerciais, impactando negativamente o patrimônio da sociedade. Em que pese todo o esforço para adimplir as obrigações previamente assumidas, a sociedade Rio Festivo não teve capacidade financeira para pagar um dos seus fornecedores, que ingressou com ação judicial a fim de satisfazer o seu crédito. No curso da ação, restou evidenciado que a sociedade Rio Festivo não possuía patrimônio suficiente, porém Carlos, sócio majoritário, possuía confortável situação financeira."
+   }
+  ],
+  "statement": "Ante o fato hipoteticamente narrado, é correto afirmar que o fornecedor-credor deverá requerer",
+  "options": [
+   "a instauração do incidente de desconsideração da personalidade jurídica, o qual será deferido em razão de Carlos possuir condições financeiras para efetuar o pagamento devido.",
+   "a instauração do incidente de desconsideração da personalidade jurídica, o qual será deferido, posto que o inadimplemento configura o desvio de finalidade.",
+   "a instauração do incidente de desconsideração da personalidade jurídica, o qual será indeferido em razão de não restar configurada a confusão patrimonial ou o desvio de finalidade.",
+   "a instauração do incidente de desconsideração inversa da personalidade jurídica, a fim de satisfazer o seu crédito.",
+   "a instauração do incidente de desconsideração da personalidade jurídica, o qual será indeferido em razão de o crédito do fornecedor não ser preferencial."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-56",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Daniel e Pedro, irmãos gêmeos e filhos de Tereza, com o intuito de celebrar os seus aniversários de 13 anos, resolveram realizar uma espécie de gincana na garagem do condomínio edilício no qual residem com a mãe. A gincana era composta por vários desafios, envolvendo corrida de obstáculos, caça ao tesouro e o desafio final era uma disputa de pênaltis."
+   },
+   {
+    "text": "Para tanto, estabeleceram como gol o espaço entre dois veículos estacionados na garagem, o de Tereza e o veículo de propriedade do vizinho do apartamento 901. Justamente no último chute ao gol, Daniel acerta uma luminária que despenca em cima do teto do carro do vizinho, ocasionando avarias na pintura, além de um pequeno amassado. Diante do fato, devidamente constatado nas câmeras de segurança e confirmado pelos irmãos, o vizinho procura Tereza, requerendo a reparação pelos danos sofridos."
+   }
+  ],
+  "statement": "Ante o fato hipoteticamente narrado, é correto afirmar que",
+  "options": [
+   "Tereza responde objetivamente pelos danos causados por seus filhos menores.",
+   "Tereza poderá ser responsabilizada pelos danos causados por seus filhos menores se o vizinho demonstrar a culpa in vigilando.",
+   "Tereza, em que pese ser civilmente responsável pelos atos dos seus filhos menores, não será obrigada a indenizar se demonstrar que não teve culpa pelos atos praticados por seus filhos.",
+   "Tereza, em que pese ser civilmente responsável pelos atos dos seus filhos menores, não será obrigada a indenizar, pois o ato praticado por seus filhos resultou em mero aborrecimento para o vizinho.",
+   "Tereza, em que pese ser civilmente responsável pelos atos dos seus filhos menores, não será obrigada a indenizar, pois não há nexo de causalidade entre o ato praticado por um dos seus filhos e o dano, já que este derivou da queda da luminária."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-57",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "Antônio, empresário do setor de alimentos, em razão da necessidade de uma viagem, resolve celebrar um contrato de mandato com Maria, sua afilhada, de 17 anos de idade, a fim de que ela o represente em certas atividades negociais. O contrato de mandato é celebrado nos termos da legislação vigente, com a outorga de poderes gerais devidamente formalizada."
+   },
+   {
+    "text": "Após a viagem de Antônio, Maria se apresenta, como mandatária de Antônio, em importante reunião com Túlio para a formalização da venda de quotas da sociedade empresária de Antônio. Túlio, não obstante a comprovação da sua qualidade de mandatária e da apresentação da outorga de poderes gerais, se recusa a negociar com ela."
+   }
+  ],
+  "statement": "Ante a situação hipotética narrada, é correto afirmar que",
+  "options": [
+   "Túlio agiu corretamente, pois nos termos da legislação vigente, Maria só poderia ser mandatária e representar Antônio se fosse emancipada.",
+   "Túlio agiu corretamente, pois nos termos da legislação vigente, Maria só poderia ser mandatária e representar Antônio se fosse devidamente assistida por seu representante legal.",
+   "Túlio agiu corretamente, pois nos termos da legislação vigente, em razão da sua menoridade, Maria só poderia ser mandatária e representar Antônio para a realização de atos de administração.",
+   "Túlio agiu corretamente, pois nos termos da legislação vigente, em razão da outorga de poderes gerais, Maria só poderia ser mandatária e representar Antônio para a realização de atos de administração.",
+   "Túlio agiu corretamente, pois nos termos da legislação vigente, Maria só poderia ser mandatária e representar Antônio para a realização do ato em questão, se tivesse poderes específicos e fosse emancipada."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-59",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "João da Silva celebrou contrato de vida com cobertura por morte junto à Seguradora Viva Feliz. Durante a vigência do contrato, João da Silva veio a óbito. Carmen, com quem João da Silva mantinha relacionamento afetivo há muitos anos, e Tereza, com quem João da Silva ainda mantinha o vínculo conjugal, não obstante a separação de fato há mais de duas décadas, pleitearam, junto à Seguradora, o recebimento do benefício do seguro de vida."
+   },
+   {
+    "text": "A Seguradora Viva Feliz, após as diligências habituais, constatou que João da Silva não havia indicado os beneficiários do seguro de vida, restando, portanto, a dúvida, de quem seria o credor do benefício."
+   }
+  ],
+  "statement": "Ante a situação hipoteticamente narrada e considerando o melhor interesse da Seguradora Viva Feliz em pagar ao credor de direito, é correto afirmar que",
+  "options": [
+   "a Seguradora Viva Feliz se exonerará da sua obrigação pagando a qualquer das duas requerentes, pois são credoras solidárias.",
+   "a Seguradora Viva Feliz, diante da dúvida sobre a quem deve pagar, deve proceder a consignação do pagamento.",
+   "a Seguradora Viva Feliz, diante da dúvida sobre a quem deve pagar, deve repartir o valor do capital estipulado e pagar a ambas as requerentes em proporções iguais, pois restaria configurada hipótese de obrigação divisível.",
+   "a Seguradora Viva Feliz não pode valer-se da consignação em pagamento, pois o caso narrado não configura hipótese para sua incidência.",
+   "a Seguradora Viva Feliz, diante da dúvida sobre a quem deve pagar e, não sendo hipótese de consignação em pagamento, deve reter o pagamento até a finalização do inventário."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-60",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com o entendimento do Superior Tribunal de Justiça e do Código de Processo Civil, sobre o cumprimento de sentença, é correto afirmar que",
+  "options": [
+   "é possível penhorar único imóvel residencial de pessoa solteira, já que esta condição não se enquadra na definição de bem de família da Lei nº 8.009/90.",
+   "para o reconhecimento da fraude à execução é indispensável que seja apresentada a averbação da penhora ou da execução pelo credor.",
+   "o termo inicial da prescrição intercorrente será contado a partir da ciência da primeira tentativa infrutífera de localização do devedor ou de bens penhoráveis e será suspensa, por uma única vez, pelo prazo máximo de um ano.",
+   "a suspensão do processo poderá ser determinada em virtude da não localização do executado ou de bens penhoráveis apenas no processo de execução de quantia certa, por ser procedimento incompatível com o cumprimento de sentença da mesma obrigação.",
+   "a decisão judicial que reconhece a exigibilidade de obrigação de pagar submetida ao cumprimento provisório, poderá ser levada a protesto depois de transcorrido o prazo de quinze dias, diante da ausência de pagamento voluntário."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-61",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Determinado condomínio propôs ação para a cobrança de cotas condominiais quando, na fase de cumprimento da sentença, descobriu que a ré já era falecida quando a ação foi proposta."
+   }
+  ],
+  "statement": "Diante dessa situação",
+  "options": [
+   "poderá ser solicitada a sucessão processual do réu pelo seu espólio ainda que na fase de cumprimento de sentença, pois o autor tomou conhecimento do falecimento da parte apenas nesta fase",
+   "não há como ocorrer a sucessão processual pelo espólio na fase de cumprimento frente à ausência de citação válida do réu a autorizar o prosseguimento do feito na fase de conhecimento.",
+   "o espólio poderá suceder o réu na fase de cumprimento de sentença, mas as decisões proferidas no processo não podem ser consideradas válidas, impondo-se a anulação de todo o processado.",
+   "o tomar conhecimento da morte do réu no processo, o juiz poderá ordenar a inclusão do espólio ou herdeiros em sucessão de ofício em razão do princípio da eficiência processual.",
+   "a ação de habilitação é indispensável para a tramitação do processo em caso de morte da parte autora, e sem a comprovação de que foi proposta o juiz deverá extinguir o processo sem julgamento do mérito."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-62",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "De acordo com o Código de Processo Civil, sobre a liquidação e cumprimento de sentença, é correto afirmar que",
+  "options": [
+   "a sentença arbitral constitui título executivo judicial.",
+   "todas as decisões interlocutórias proferidas no processo de execução podem ser impugnadas de imediato, através de agravo de instrumento, observadas as limitações impostas pelo Código de Processo Civil.",
+   "a decisão que resolve a fase de liquidação tem natureza jurídica de sentença.",
+   "a liquidação para apurar valor em sentença que condena ao pagamento de quantia ilíquida depende do trânsito em julgado da decisão para sua instauração.",
+   "a existência de um título executivo extrajudicial impede que seja instaurado processo de conhecimento para a obtenção de título executivo judicial."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-63",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Em determinada ação ajuizada com procedimento de tutela antecipada antecedente contra a Fazenda Pública, foi concedida a medida liminar requerida em favor do autor."
+   }
+  ],
+  "statement": "Nessa situação,",
+  "options": [
+   "a Fazenda Pública se submete ao regime da estabilização da tutela antecipada antecedente, sendo necessário interpor agravo de instrumento contra a decisão que a conceder, por não se tratar de decisão sujeita a remessa necessária.",
+   "a Fazenda Pública não se submete ao regime da estabilização da tutela antecipada antecedente em razão do regime de remessa necessária.",
+   "a remessa necessária é capaz de obstaculizar a estabilização da tutela antecipada antecedente concedida, com a consequente extinção do processo.",
+   "a tutela da evidência, por ser uma tutela provisória, também poderá ser concedida em caráter antecedente ou incidental.",
+   "a decisão que concede a tutela antecipada antecedente fará coisa julgada, estabilizando-se os seus efeitos se a Fazenda Pública não agravar de instrumento da decisão."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-64",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Analise as proposições a seguir:"
+   },
+   {
+    "text": "I. Os embargos de terceiros podem ser interpostos por quem sofre penhora de seus bens por força de desconsideração da personalidade jurídica da qual não fez parte."
+   },
+   {
+    "text": "II. O amicus curiae poderá recorrer da decisão que indefere o seu pedido de ingresso no processo."
+   },
+   {
+    "text": "III. O incidente de desconsideração da personalidade jurídica poderá ser instaurado na fase recursal e da decisão do relator, caberá agravo de instrumento."
+   },
+   {
+    "text": "IV. O autor poderá requerer o cumprimento da sentença contra o devedor e o denunciado, nos limites da condenação deste em eventual ação regressiva."
+   }
+  ],
+  "statement": "Está correto apenas o que se afirma em",
+  "options": [
+   "I, II, IV.",
+   "I, III, IV.",
+   "III e IV.",
+   "I e IV.",
+   "I e II."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-65",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "O sindicato dos trabalhadores em escritórios e afins de São José do Ribamar/MA acertou, em convenção coletiva entabulada com o sindicato dos empregadores, a redução da jornada de trabalho e, proporcionalmente, do salário, por 5 meses no ano de 2022, como modo de enfrentar os reflexos da pandemia."
+   }
+  ],
+  "statement": "Sobre a convenção coletiva em referência, assinale a afirmativa correta.",
+  "options": [
+   "Não há necessidade de contrapartida específica em favor dos trabalhadores, pois feita após a reforma trabalhista.",
+   "Precisa ser estipulada a contrapartida de proteção dos empregados contra dispensa imotivada pelo prazo de 5 meses.",
+   "A cláusula será nulificada pelo Poder Judiciário porque a redução salarial tal qual feita viola norma constitucional.",
+   "É necessário, conforme a CLT, haver como contrapartida a concessão de ticket refeição em valor não inferior a 30% do salário-base por mês.",
+   "A cláusula pode ser estipulada desde que haja autorização prévia da Justiça do Trabalho, feita perante a Vara da localidade."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-66",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Maria, que trabalha numa empresa em Açailândia/MA, engravidou, teve o seu bebê, e saiu em licença maternidade em junho de 2022. Após 120 dias, retornou à empresa."
+   }
+  ],
+  "statement": "Considerando a situação apresentada, assinale a opção que contempla o intervalo especial para amamentação a que Maria terá direito e o seu tempo de duração.",
+  "options": [
+   "Durante 1 ano Maria terá direito a um intervalo de 1 hora corrida para amamentação.",
+   "Para amamentar seu bebê, Maria terá um intervalo diário de 30 minutos até 6 meses após o seu retorno à empresa.",
+   "Uma vez que a licença maternidade foi aproveitada após a reforma trabalhista, no retorno não haverá direito a qualquer intervalo especial, salvo previsão em norma coletiva.",
+   "Maria terá direito a quantos intervalos forem necessários para manter o bem-estar de seu bebê, não havendo na Lei um limite.",
+   "Maria terá direito a dois intervalos especiais de meia hora cada um até 6 meses de idade do filho."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-67",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Regina é uma teletrabalhadora, sendo empregada em uma empresa situada em Timon/MA. Regina recebeu do empregador todo o equipamento de informática, devidamente instalado num quarto de sua residência que é utilizado como escritório. Em determinado dia de 2022, durante a realização de suas atividades normais, Regina recebeu um violento choque no computador que manuseava. Uma vez que a empregada em questão possui um marca-passo, além do enorme susto sofrido, precisou se afastar do serviço por alguns dias para se recuperar, pois o marca-passo sofreu uma pequena avaria."
+   }
+  ],
+  "statement": "Diante da situação retratada, assinale a afirmativa correta.",
+  "options": [
+   "O evento não é um acidente do trabalho porque se trata de uma teletrabalhadora, que não cumpre suas atividades na sede da empresa.",
+   "O sinistro será considerado acidente do trabalho se a recuperação da empregada exceder 15 dias.",
+   "Ocorreu um acidente do trabalho e a empresa deverá emitir a Comunicação de Acidente do Trabalho (CAT).",
+   "O evento será acidente do trabalho se essa situação estiver prevista, por escrito, no contrato da empregada.",
+   "O fato não caracteriza acidente do trabalho porque o empregador não teve culpa, sendo responsabilizada a empresa que fornece a energia elétrica."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-68",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Em determinada reclamação trabalhista, ajuizada em 2021, e que tramita na 20ª VT/São Luís, o pedido foi julgado procedente, sendo condenado o ex-empregador ao pagamento de R$ 40.000,00 para o trabalhador e R$ 4.000,00 de honorários advocatícios de sucumbência. No título executivo consta ainda a responsabilidade do Estado do Maranhão, que está no polo passivo porque houve terceirização dos serviços. Não tendo sido pago o débito pelo ex-empregador e não se logrando êxito na constrição do seu patrimônio, a execução foi direcionada contra o Estado do Maranhão."
+   }
+  ],
+  "statement": "Sobre a forma de pagamento do ente público no caso concreto, assinale a afirmativa correta.",
+  "options": [
+   "O crédito do trabalhador e os honorários advocatícios serão pagos mediante precatório.",
+   "O crédito do trabalhador e os honorários advocatícios serão pagos mediante RPV.",
+   "Os honorários advocatícios serão pagos por RPV e o crédito do trabalhador, por precatório.",
+   "É o juiz que determinará se a forma de pagamento será RPV ou precatório de acordo com a condição financeira e social do credor.",
+   "O crédito do trabalhador será pago por RPV e dos honorários, por precatório."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-69",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Nilton joga no maior clube de futebol do Maranhão, recebendo elevado salário. Entendendo que estava sendo lesado pelo clube em vários direitos, Nilton ajuizou reclamação trabalhista contra o clube, perseguindo a reparação dessas lesões e da multa contratualmente fixada, atribuindo à causa o valor de R$ 1.800.000,00 (um milhão e oitocentos mil reais), que foi o somatório dos direitos que reivindicou. A ação foi contestada e instruída, sobrevindo a sentença de improcedência total dos pedidos formulados."
+   }
+  ],
+  "statement": "De acordo com a CLT, e considerando que não houve requerimento de gratuidade de justiça, assinale a opção correta em relação às custas que deverão ser recolhidas por Nilton caso ele queira recorrer.",
+  "options": [
+   "Nilton deve recolher R$ 36.000,00.",
+   "Nilton deve recolher R$ 18.000,00.",
+   "Não haverá necessidade de recolhimento de custas quando é o trabalhador quem recorre.",
+   "Sendo o pedido julgado totalmente improcedente, o juiz terá liberdade de fixar as custas por equidade.",
+   "Nilton deve recolher quatro vezes o limite dos benefícios do Regime Geral de Previdência Social."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-70",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Uma empresa de construção civil localizada em Balsas/MA é executada numa reclamação trabalhista pelo valor de R$ 50.000,00, tendo sido citada por oficial de justiça para pagar a dívida em 48 horas. A empresa em questão está com os seus ativos concentrados em 2 projetos de engenharia, daí porque não deseja se descapitalizar neste momento, e deseja uma alternativa para garantir o juízo e discutir os cálculos, pois tem absoluta certeza que o valor homologado judicialmente é superior ao devido."
+   }
+  ],
+  "statement": "Diante da situação retratada e do que dispõe a CLT, assinale a afirmativa correta.",
+  "options": [
+   "A empresa poderá apresentar seguro-garantia judicial no valor de R$ 65.000,00 para garantir o juízo.",
+   "O seguro-garantia judicial é possível apenas em relação à parcela incontroversa, pois a controversa deverá ser depositada em espécie.",
+   "A executada poderá apresentar seguro-garantia judicial no valor de R$ 50.000,00 para garantir o juízo.",
+   "A empresa deverá depositar o valor do débito ou apresentar bens à penhora, pois na seara trabalhista não é possível o uso de seguro-garantia judicial.",
+   "A empresa devedora poderá apresentar seguro-garantia judicial, mas no valor do dobro da dívida exequenda."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-75",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Um dos princípios constitucionais da Seguridade Social é o caráter democrático e descentralizado da gestão administrativa."
+   }
+  ],
+  "statement": "Neste sentido, tem-se que o CNPS (Conselho Nacional de Previdência Social)",
+  "options": [
+   "é quinquipartite, tendo representantes dos trabalhadores, dos empregadores, dos aposentados, do Ministério Público e do governo nos órgãos colegiados.",
+   "tem apenas representantes do Governo.",
+   "é bipartite, tendo a participação dos trabalhadores e do governo nos órgãos colegiados.",
+   "é quadripartite, tendo a participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.",
+   "é tripartite, tendo a participação dos trabalhadores, dos empregadores e dos aposentados nos órgãos colegiados."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-76",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Pedro estava em seu horário de almoço e alimentava-se no refeitório da empresa. Ao levantar e se dirigir ao balcão para deixar sua bandeja, Pedro escorregou, porque o chão estava molhado, e teve violenta queda, machucando-se e quebrando o prato e a bandeja que conduzia."
+   }
+  ],
+  "statement": "Diante dos fatos narrados e da Lei previdenciária, assinale a afirmativa correta.",
+  "options": [
+   "O evento não foi acidente do trabalho porque Pedro não estava trabalhando, e sim no horário de refeição.",
+   "O acidente do trabalho somente ficará caracterizado se Pedro não se recuperar em 15 dias consecutivos.",
+   "Houve acidente do trabalho e a empresa deverá emitir CAT até o 1º dia útil seguinte ao evento, sob pena de multa.",
+   "Uma vez que a desatenção foi de Pedro, não se caracteriza acidente do Trabalho e o empregado deverá arcar com o prejuízo material que causou à empresa.",
+   "Em 24 horas a empresa terá de emitir a CAT e a autoridade policial deverá ser convocada para instaurar inquérito."
+  ],
+  "answer": "C",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-77",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Insatisfeito com sua remuneração e carga horária de trabalho como empregado da “empresa X”, Bernardo convence seus colegas de trabalho a iniciarem uma greve regular."
+   }
+  ],
+  "statement": "Na hipótese, ao ser questionado se é correto afirmar que Bernardo cometeu crime(s) de atentado contra a liberdade de trabalho, previsto(s) no art. 197, do CP, você deve responder, corretamente, que",
+  "options": [
+   "não, Bernardo não cometeu crime de atentado contra a liberdade de trabalho, previsto no art. 197, do CP, uma vez que o tipo penal exige, para sua caracterização, o emprego de violência ou grave ameaça para forçar alguém a aderir ao movimento.",
+   "sim, Bernardo cometeu crime de atentado contra a liberdade de trabalho, previsto no art. 197, do CP, visto que, ao convencer seus pares, Bernardo violou a liberdade de trabalho de seus colegas.",
+   "não, Bernardo agiu em estado de necessidade, que é uma excludente da ilicitude, prevista no art. 23, I c/c art. 24, do CP.",
+   "não, Bernardo não cometeu crime de atentado contra a liberdade de trabalho, previsto no art. 197, do CP, uma vez que não logrou êxito em convencer seus pares a aderirem ao movimento de greve.",
+   "sim, Bernardo cometeu crimes de atentado contra a liberdade de trabalho, em concurso formal, nos termos do art. 197, na forma do art. 70, ambos do CP."
+  ],
+  "answer": "A",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-78",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Em 05 de junho de 2022, Mariana entrou em um restaurante estilo “self-service” e apoiou sua bolsa em uma cadeira. Enquanto conversava distraidamente com seu marido, José, Mariana esqueceu sua bolsa aberta. Diogo, outro cliente que estava no estabelecimento, terminou o almoço, levantou-se de onde estava sentado e foi em direção ao caixa para efetuar o pagamento da conta. Nesse momento, Diogo percebeu a bolsa de Mariana aberta e, sorrateiramente, pegou o aparelho celular dela."
+   },
+   {
+    "text": "Logo em seguida, Mariana e José deram falta do aparelho e iniciaram a procura no local, tendo José visto Diogo na fila do caixa com o celular de Mariana. Imediatamente, José interpelou Diogo e restou comprovado que se tratava realmente do celular de Mariana."
+   }
+  ],
+  "statement": "De acordo com jurisprudência consolidada dos Tribunais Superiores, em relação à conduta de Diogo, pode-se afirmar que",
+  "options": [
+   "praticou o crime de roubo consumado, previsto no art. 157, caput, do CP.",
+   "praticou o crime de furto, na sua forma tentada, previsto no art. 155, caput, c/c art. 14, II, ambos do CP.",
+   "praticou o crime de roubo, na sua forma tentada, previsto no art. 157, caput c/c art. 14, II, ambos do CP.",
+   "praticou o crime de furto consumado, previsto no art. 155, caput, do CP.",
+   "praticou o crime de apropriação indébita, previsto no art. 168, caput, do CP."
+  ],
+  "answer": "D",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-79",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Durante regular manifestação, os empregados Daniel e Júlio participavam de um ato de greve com mais 10 pessoas, todos trabalhadores da “empresa X”."
+   },
+   {
+    "text": "Em um dado momento, policiais que estavam no local para garantir a segurança do ato, abordaram Daniel e Júlio, e constataram que este último portava um canivete no bolso. Conduzidos à Delegacia, Daniel e Júlio foram indiciados pelo crime de paralização de trabalho, seguida de violência ou perturbação da ordem, em concurso de pessoas, na forma do art. 200 c/c art. 29, caput, ambos do CP."
+   }
+  ],
+  "statement": "Sobre essa situação, assinale a afirmativa correta.",
+  "options": [
+   "Daniel e Júlio praticaram o crime de paralização de trabalho, seguida de violência ou perturbação da ordem, em concurso de pessoas, nos moldes do art. 200 c/c art. 29, caput, ambos do CP, visto que estavam juntos e em conluio no ato de greve, portando um deles arma branca, com flagrante intenção de perturbação da ordem.",
+   "Daniel não cometeu crime. Entretanto, Júlio praticou o crime de paralização de trabalho, seguida de violência ou perturbação da ordem, nos moldes do art. 200, do CP, visto que estava em ato de greve, portando arma branca, com flagrante intenção de perturbação da ordem.",
+   "Todos os 10 empregados, Daniel e Júlio cometeram o crime de paralização de trabalho, seguida de violência ou perturbação da ordem, previsto no art. 200, do CP. O concurso de, pelo menos, três empregados é elementar do tipo penal previsto no art. 200, do CP, não incidindo portanto a figura do art. 29, caput do CP.",
+   "Daniel e Júlio cometeram o crime de paralização de trabalho, seguida de violência ou perturbação da ordem, previsto no art. 200, do CP, sem a incidência da figura do art. 29, caput do CP. Isso porque o concurso de, pelo menos, três empregados é elementar do tipo penal previsto no art. 200, do CP, não incidindo portanto a figura do art. 29, caput do CP.",
+   "Não houve crime de paralização de trabalho, seguida de violência ou perturbação da ordem, tendo em vista que o simples porte de arma branca no bolso durante a manifestação de greve não configura a violência prevista no Art. 200, do CP."
+  ],
+  "answer": "E",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ },
+ {
+  "id": "trt16-2022-80",
+  "exam": "trt16",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Judiciário",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Renato foi ao supermercado fazer compras para abastecer sua residência. Enquanto colocava as sacolas com os produtos adquiridos na mala de seu automóvel, foi surpreendido por José que, apontando-lhe uma arma de fogo, exigiu que Renato lhe entregasse o relógio. Surpreso e sem saber se a arma era de fato verdadeira, Renato acabou por entregar seu relógio a José. De posse do bem, José foi embora caminhando normalmente, certo de que Renato nada faria por conta da arma que empunhava. Ocorre que Renato, exímio lutador de artes marciais, seguiu José, conseguindo detê-lo logo na saída do estabelecimento, logrando êxito em recuperar seu relógio, bem como desarmar o audacioso elemento. Registrada a ocorrência em sede policial, a arma restou periciada e comprovada a sua potencialidade lesiva."
+   }
+  ],
+  "statement": "Acerca da hipótese, é correto afirmar que José responderá por",
+  "options": [
+   "furto por arrebatamento, na forma do art. 155, caput, do CP.",
+   "roubo com aumento de pena pelo emprego de arma de fogo, na forma do art. 157, §2º-A, I, do CP.",
+   "roubo simples, na forma do art. 157, caput, do CP.",
+   "roubo com aumento de pena pelo emprego de arma de fogo, na forma tentada, nos termos do art. 157, §2º-A, I c/c art. 14, II, ambos do CP.",
+   "furto, na forma do art. 155, caput do CP."
+  ],
+  "answer": "B",
+  "source": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_judiciario_area_judiciaria_-_graduacao_em_direitocnsm001_tipo_1.pdf",
+  "key": "https://conhecimento.fgv.br/sites/default/files/concursos/trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf"
+ }
+]
