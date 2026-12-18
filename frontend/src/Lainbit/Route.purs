@@ -3,6 +3,7 @@ module Lainbit.Route
   , Corner(..)
   , parse
   , href
+  , addressOf
   , opening
   , navigate
   , setHash
@@ -167,6 +168,13 @@ href = case _ of
     Questions "" -> "/questoes"
     Questions slug -> "/questoes/" <> encodeSegment slug
     Setup -> "/ajustes"
+
+addressOf :: Route -> Effect String
+addressOf route = do
+  location <- window >>= Window.location
+  origin <- Location.origin location
+  path <- Location.pathname location
+  pure (origin <> path <> href route)
 
 current :: Effect Route
 current = reachable <<< parse <$> currentHash

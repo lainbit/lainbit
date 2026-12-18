@@ -11,10 +11,8 @@ import Effect (Effect)
 import Effect.Aff (Aff, error, throwError)
 import Effect.Class (liftEffect)
 import Lainbit.Dom.Bytes as Bytes
+import Lainbit.Route (Route(..), addressOf)
 import Lainbit.Types (Block)
-import Web.HTML (window)
-import Web.HTML.Location as Location
-import Web.HTML.Window as Window
 
 type Shared = { name :: String, blocks :: Array Block }
 
@@ -32,8 +30,4 @@ unpack code = do
   either (throwError <<< error <<< printJsonDecodeError) pure (parseJson text >>= decodeJson)
 
 linkTo :: String -> Effect String
-linkTo code = do
-  location <- window >>= Window.location
-  origin <- Location.origin location
-  path <- Location.pathname location
-  pure (origin <> path <> "#/compartilhada/" <> code)
+linkTo = addressOf <<< Shared
