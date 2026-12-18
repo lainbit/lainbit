@@ -115,7 +115,7 @@ portuguese facts =
             , picture: Screen { file: "/shots/questions.webp", alt: "Questões do ENEM filtradas por área e ano" }
             }
           , { title: "Redação toda semana"
-            , text: "Temas de verdade do ENEM e da Fuvest, um roteiro para montar a tese e a proposta de intervenção, e o relógio de uma hora."
+            , text: "Escreva sobre temas que já caíram no ENEM e na Fuvest, com uma hora no relógio. Antes de começar, o app ajuda você a montar a tese e a proposta de intervenção."
             , picture: Sticker { art: "/art/Writing.webp", tone: "coral" }
             }
           , { title: "Veja onde sua nota passa"
