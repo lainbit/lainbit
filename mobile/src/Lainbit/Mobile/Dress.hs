@@ -31,6 +31,7 @@ dress settings = go
       Fill color -> Fill (dyed color)
       Tint color -> Tint (dyed color)
       Stroke thickness color -> Stroke thickness (dyed color)
+      Dashed thickness color -> Dashed thickness (dyed color)
       Sweep done rest share -> Sweep (dyed done) (dyed rest) share
       Fade from to -> Fade (dyed from) (dyed to)
       Runs runs -> Runs (map dyedRun runs)

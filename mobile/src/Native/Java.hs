@@ -549,6 +549,9 @@ setSize = Method "setSize"
 setStroke :: Method GradientDrawable (Int32 -> Int32 -> Jni ())
 setStroke = Method "setStroke"
 
+setDashes :: Method GradientDrawable (Int32 -> Int32 -> Float -> Float -> Jni ())
+setDashes = Method "setStroke"
+
 matrix :: New Matrix (Jni (Ref Matrix))
 matrix = New
 

@@ -77,8 +77,9 @@ assign stage prop live = case prop of
   Fill color -> change (\l -> l {fill = channels color}) >>= paint stage
   Corner points -> change (\l -> l {corner = points}) >>= paint stage
   Stroke thickness color ->
-    change (\l -> l {stroke = if thickness > 0 then Just (thickness, color) else Nothing})
+    change (\l -> l {stroke = if thickness > 0 then Just (Edge thickness color False) else Nothing})
       >>= paint stage
+  Dashed thickness color -> change (\l -> l {stroke = Just (Edge thickness color True)}) >>= paint stage
   Sweep done rest fraction -> change (\l -> l {sweep = Just (done, rest, fraction)}) >>= paint stage
   Fade from to -> change (\l -> l {fade = Just (from, to)}) >>= paint stage
   Pad above right below left -> change (\l -> l {padding = Edges above right below left}) >>= inset stage

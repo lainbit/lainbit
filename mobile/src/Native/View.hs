@@ -55,6 +55,7 @@ module Native.View
   , wide
   , tall
   , stroke
+  , dashed
   , place
   , margin
   , leading
@@ -228,6 +229,7 @@ data Prop
   | Width Extent
   | Height Extent
   | Stroke Double Color
+  | Dashed Double Color
   | Place Spot Spot
   | Margin Double Double Double Double
   | Leading Double
@@ -321,6 +323,7 @@ propKey = \case
   Width _ -> KWidth
   Height _ -> KHeight
   Stroke _ _ -> KStroke
+  Dashed _ _ -> KStroke
   Place _ _ -> KPlace
   Margin {} -> KMargin
   Leading _ -> KLeading
@@ -461,8 +464,9 @@ ink, fill :: Color -> Attr msg
 ink = AProp . Ink
 fill = AProp . Fill
 
-stroke :: Double -> Color -> Attr msg
+stroke, dashed :: Double -> Color -> Attr msg
 stroke w c = AProp (Stroke w c)
+dashed w c = AProp (Dashed w c)
 
 place :: Spot -> Spot -> Attr msg
 place across down = AProp (Place across down)

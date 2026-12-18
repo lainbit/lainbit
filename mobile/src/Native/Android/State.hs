@@ -1,6 +1,7 @@
 module Native.Android.State
   ( Stage (..)
   , Edges (..)
+  , Edge (..)
   , Live (..)
   , fresh
   , withLive
@@ -46,6 +47,12 @@ data Stage = Stage
   , expected :: IORef (Maybe Double)
   }
 
+data Edge = Edge
+  { thickness :: Double
+  , color :: Color
+  , isDashed :: Bool
+  }
+
 data Edges a = Edges
   { above :: a
   , right :: a
@@ -63,7 +70,7 @@ data Live = Live
   , grow :: Double
   , fill :: Int32
   , corner :: Double
-  , stroke :: Maybe (Double, Color)
+  , stroke :: Maybe Edge
   , wide :: Maybe Extent
   , high :: Maybe Extent
   , spot :: Maybe (Spot, Spot)

@@ -24,12 +24,18 @@ paint stage live
       drawable <- new gradient
       call drawable setColor live.fill
       call drawable setCornerRadius (fromIntegral (pixels stage live.corner))
-      for_ live.stroke $ \(thickness, color) ->
-        call drawable setStroke (pixels stage thickness) (channels color)
+      for_ live.stroke (outline drawable)
       wear drawable
       call live.view setClipToOutline (live.corner > 0)
   where
     wear drawable = call live.view setBackground (upcast drawable)
+    outline drawable edge
+      | edge.isDashed =
+          call drawable setDashes thickness color (3 * fromIntegral thickness) (2 * fromIntegral thickness)
+      | otherwise = call drawable setStroke thickness color
+      where
+        thickness = pixels stage edge.thickness
+        color = channels edge.color
 
 ring :: Color -> Color -> Double -> Jni (Ref GradientDrawable)
 ring done rest fraction = do
