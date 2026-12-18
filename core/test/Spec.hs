@@ -7,6 +7,7 @@ import Data.Set qualified as Set
 import Data.Text qualified as T
 import Data.Time.Calendar (Day, addDays, diffDays, fromGregorian)
 import EditorSpec qualified
+import EssaySpec qualified
 import ExamSpec qualified
 import Lainbit.Curriculum (curriculum, essentials, stepOf)
 import Lainbit.Flashcard
@@ -36,6 +37,7 @@ today = fromGregorian 2026 12 13
 main :: IO ()
 main = hspec $ do
   EditorSpec.spec
+  EssaySpec.spec
   ExamSpec.spec
   QuestionsSpec.spec
   StudySpec.spec

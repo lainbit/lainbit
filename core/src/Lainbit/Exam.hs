@@ -53,6 +53,7 @@ import Data.Time.Calendar (Day, addDays, dayOfWeek, diffDays, fromGregorian)
 import GHC.Generics (Generic)
 import Lainbit.Board (Board (..), boardName, papersOf)
 import Lainbit.Curriculum (curriculum)
+import Lainbit.Essay (Essay (..))
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Roadmap (Course (Enem), Slug, Topic (..), Track (Writing), trackCourse)
 import Lainbit.Srs (CardState, Grade (..))
@@ -123,6 +124,7 @@ data Plan = Plan
   , written :: Set Day
   , rehearsed :: Set Day
   , drills :: [Drill]
+  , essays :: [Essay]
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)
@@ -146,7 +148,11 @@ blank =
     , written = Set.empty
     , rehearsed = Set.empty
     , drills = []
+    , essays = []
     }
+
+writingDays :: Plan -> Set Day
+writingDays plan = plan.written <> Set.fromList (mapMaybe (.finished) plan.essays)
 
 rhythms :: [(Text, [Int])]
 rhythms =
@@ -364,7 +370,7 @@ agendaAfter work today progress plan
       isLongest && case Set.lookupMax plan.rehearsed of
         Nothing -> since plan.started >= 21
         latest -> since latest >= 25
-    isWritingDay = case Set.lookupMax plan.written of
+    isWritingDay = case Set.lookupMax (writingDays plan) of
       Nothing -> isLongest || since plan.started > 7
       latest -> since latest > 7 || (since latest >= 4 && isLongest)
     left = afterRecalls - total special
@@ -492,7 +498,7 @@ isDone today progress plan one = case one.task of
   Recall _ slug _ ->
     (Map.lookup slug plan.kept >>= (.state.seen)) == Just today
       || maybe True (not . isFinished progress) (Study.topicAt slug)
-  Compose -> today `Set.member` plan.written
+  Compose -> today `Set.member` writingDays plan
   Rehearse -> today `Set.member` plan.rehearsed
   Practice _ -> one.ticked
   where

@@ -32,6 +32,7 @@ library
                       Lainbit.English.Parts
                       Lainbit.Enem
                       Lainbit.Entry
+                      Lainbit.Essay
                       Lainbit.Exam
                       Lainbit.Flashcard
                       Lainbit.Format
@@ -67,6 +68,7 @@ test-suite spec
     hs-source-dirs:   test
     main-is:          Spec.hs
     other-modules:    EditorSpec
+                      EssaySpec
                       ExamSpec
                       QuestionsSpec
                       StudySpec

@@ -5,6 +5,7 @@ module Lainbit.Calendar
   , weekdayOf
   , shortWeekdayOf
   , dateOf
+  , briefDateOf
   , shortMonthOf
   , monthYearOf
   , monthName
@@ -49,6 +50,9 @@ weekdayOf day = case dayOfWeek day of
 
 shortWeekdayOf :: Day -> Text
 shortWeekdayOf = T.toLower . T.take 3 . weekdayOf
+
+briefDateOf :: Day -> Text
+briefDateOf day = T.pack (show (numberOf day)) <> " " <> shortMonthOf day
 
 dateOf :: Day -> Text
 dateOf day = T.pack (show (numberOf day)) <> " de " <> monthOf day
