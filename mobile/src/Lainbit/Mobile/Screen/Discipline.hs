@@ -2,6 +2,7 @@ module Lainbit.Mobile.Screen.Discipline
   ( discipline
   ) where
 
+import Data.Map.Strict qualified as Map
 import Data.Set qualified as Set
 import Data.Text qualified as T
 import Lainbit.Curriculum (stageOf)
@@ -11,9 +12,11 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Practice (Practice (..), Training (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
 import Lainbit.Progress (Mark (..))
+import Lainbit.Questions (topicsOn)
 import Lainbit.Roadmap
   ( Course (Enem)
   , Lesson (..)
@@ -61,6 +64,23 @@ discipline model topic =
                        topic.project
                    ]
                | not (T.null topic.project)
+               ]
+            <> [ section
+                   "Questões deste tópico"
+                   [ label
+                       ( [ keyed "practice"
+                         , ink (legible hue.tone)
+                         , padding 4 0 4 0
+                         , onTap (Practise (OnTopic (Just topic.slug)))
+                         ]
+                           <> actionText
+                       )
+                       ( if count == 1
+                           then "Responder 1 questão de prova anterior"
+                           else "Responder " <> number count <> " questões de provas anteriores"
+                       )
+                   ]
+               | Just count <- [Map.lookup topic.slug (topicsOn model.practice.shelves)]
                ]
             <> [section "Para ler" (map reading topic.resources) | not (null topic.resources)]
             <> [section "Antes deste" (map neighbour (Study.before topic)) | not (null (Study.before topic))]

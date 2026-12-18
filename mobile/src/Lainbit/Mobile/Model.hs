@@ -25,6 +25,7 @@ import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Practice (Practice, Training, idle)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), standard)
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
@@ -50,7 +51,7 @@ data Screen
   | Vestibular Corner
   deriving stock (Show, Eq)
 
-data Corner = Today | Week | Subjects | Setup
+data Corner = Today | Week | Subjects | Questions | Setup
   deriving stock (Show, Eq)
 
 data Watch = Watched | Skipped | Unhelpful
@@ -76,6 +77,7 @@ data ExamChoice
   | DayOf Board Day
   | MonthOf Board Day
   | YearOf Board Day
+  | AboutTopic
   deriving stock (Show, Eq)
 
 data Section = Colors | Lettering | Paging | Diary
@@ -110,6 +112,7 @@ data Model = Model
   , window :: Window
   , charted :: Chart
   , exam :: Exam.Plan
+  , practice :: Practice
   }
 
 data Msg
@@ -123,6 +126,8 @@ data Msg
   | Focus (Maybe Subject)
   | Replan Exam.Change
   | Know Topic
+  | Train Training
+  | Practise Training
   | Back
   | Toggle Topic Text
   | MarkAs Mark Topic
@@ -187,6 +192,7 @@ open window store today progress =
     , window
     , charted = chart 0 []
     , exam = Exam.blank
+    , practice = idle
     }
 
 propertiesOf :: Model -> PageName -> Properties.Properties

@@ -5,6 +5,7 @@ module Lainbit.Mobile.Screen.Exam
 import Data.Maybe (isJust)
 import Lainbit.Exam (Plan (..))
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Screen.Exam.Questions (questions)
 import Lainbit.Mobile.Screen.Exam.Setup (setup)
 import Lainbit.Mobile.Screen.Exam.Subjects (subjectList)
 import Lainbit.Mobile.Screen.Exam.Today (todayPlan)
@@ -14,6 +15,7 @@ import Native.View
 exam :: Model -> Corner -> View Msg
 exam model = \case
   Subjects -> subjectList model
+  Questions -> questions model
   Today | isPlanned -> todayPlan model
   Week | isPlanned -> weekPlan model
   _ -> setup model

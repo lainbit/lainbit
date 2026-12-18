@@ -5,7 +5,7 @@ module Lainbit.Mobile.Update
 
 import Control.Monad (foldM)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isJust, listToMaybe, maybeToList)
+import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe, mapMaybe, maybeToList)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -18,6 +18,8 @@ import Lainbit.Mobile.Lessons (trackKey)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Practice (Practice (..), Training (..), following, trained)
+import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Session
 import Lainbit.Notes
   ( Card (..)
@@ -33,6 +35,7 @@ import Lainbit.Outline (Block (..))
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Progress qualified as Progress
 import Lainbit.Properties qualified as Properties
+import Lainbit.Questions qualified as Questions
 import Lainbit.Records (renameNote, reviseProgress, saveNote)
 import Lainbit.Roadmap (Status (..), Topic (..))
 import Lainbit.Store (exclusively, loadPages, trashPage, validName)
@@ -50,8 +53,8 @@ retreating model
 
 update :: Device -> Msg -> Model -> IO Model
 update device msg model = case msg of
-  Go screen -> leave model >>= remember . charting . visiting screen
-  Tab screen -> leave model >>= \left -> charting <$> freshen left {screens = [screen]}
+  Go screen -> leave model >>= remember . charting . visiting screen >>= entering
+  Tab screen -> leave model >>= \left -> freshen left {screens = [screen]} >>= entering . charting
   ShowAnswer -> pure model {session = revealing model.session}
   Pick index -> pure model {session = choosing index model.session}
   Answer grade -> case facing model.session of
@@ -85,6 +88,34 @@ update device msg model = case msg of
         | answers -> revise replanned (Progress.recordNote today)
         | Exam.Begin <- change -> pure replanned {screens = [Vestibular Today]}
         | otherwise -> pure replanned
+  Practise training ->
+    again (Go (Vestibular Questions)) model {practice = trained training model.practice}
+  Train Following -> pure model {practice = following model.practice}
+  Train (Reply index) -> case Practice.facing model.practice of
+    Just question | isNothing model.practice.picked -> do
+      (today, _) <- moment
+      answered <-
+        keepAnswers
+          (Questions.answered today question index)
+          model {practice = model.practice {picked = Just index}}
+      drilled <- replanning (maybe id Exam.drilled (Questions.drillOf today question index)) answered
+      revise drilled (Progress.recordNote today)
+    _ -> pure model
+  Train Carding -> case Practice.facing model.practice of
+    Just question | Just topic <- listToMaybe (mapMaybe Study.topicAt question.topics) -> do
+      let blocks = concat [page.blocks | page <- model.pages, sameName page.name topic.title]
+          written = filter (not . T.null . (.text)) blocks
+      saved <-
+        if Questions.isCarded question blocks
+          then pure model
+          else record model topic.title ((if null written then [] else blocks) <> Questions.cardOf question)
+      keepAnswers
+        (Questions.carded question)
+        saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
+    _ -> pure model
+  Train training ->
+    keepLanguage model {practice = trained training model.practice, choosing = Nothing}
+      >>= practising device
   Back ->
     leave model >>= \left ->
       pure . charting $
@@ -226,6 +257,9 @@ update device msg model = case msg of
         }
   where
     again = update device
+    entering now = case now.screens of
+      Vestibular Questions : _ -> practising device now
+      _ -> pure now
     charting now
       | take 1 now.screens == [Atlas] =
           now {charted = chart (max 290 (now.window.across - 40)) (map pageInfo now.pages)}

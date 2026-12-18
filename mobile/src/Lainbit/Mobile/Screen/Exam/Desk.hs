@@ -35,6 +35,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Menu
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Practice (Training (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Roadmap (Slug, Topic (..), trackName)
 import Lainbit.Study qualified as Study
@@ -92,7 +93,7 @@ errandOf model item = case item.task of
       { title = "Questões de " <> trackName track
       , kind = "Treino"
       , notes = ["De provas antigas, refazendo as que errar."]
-      , target = oldPapers
+      , target = Practise (OnTrack track)
       , act = "Achar questões"
       }
   where
@@ -140,7 +141,7 @@ strip :: Corner -> View Msg
 strip here =
   row
     [keyed "strip", margin 0 12 18 12, gap 2]
-    (map link [(Today, "Hoje"), (Week, "Semana"), (Subjects, "Matérias")])
+    (map link [(Today, "Hoje"), (Week, "Semana"), (Subjects, "Matérias"), (Questions, "Questões")])
   where
     link (corner', name) =
       label
@@ -234,6 +235,7 @@ examMenu model choice at = menu model End 220 at $ case choice of
             (Schedule board (Just (fromGregorian n month date)))
         | n <- sort ([year | year `notElem` [thisYear .. thisYear + 3]] <> [thisYear .. thisYear + 3])
         ]
+  AboutTopic -> []
   where
     entry key name chosen change = Entry {key, name, count = Nothing, chosen, msg = Replan change}
 

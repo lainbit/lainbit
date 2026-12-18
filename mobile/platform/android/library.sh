@@ -18,7 +18,7 @@ ENV=$(ls -t .ghc.environment.* | head -1)
 mkdir -p $WORK/objects $OUT
 cd /src/mobile
 $GHC -package-env /src/mobile/platform/android/$ENV \
-    -package base -package bytestring -package containers -package text -package time -package transformers \
+    -package base -package aeson -package bytestring -package containers -package text -package time -package transformers \
     -package lainbit-core -package lainbit-storage \
     -XGHC2021 -XDeriveAnyClass -XDerivingStrategies -XDuplicateRecordFields -XLambdaCase \
     -XNoFieldSelectors -XOverloadedRecordDot -XOverloadedStrings \

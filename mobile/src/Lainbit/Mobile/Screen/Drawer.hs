@@ -104,6 +104,12 @@ drawer model =
             [tally remaining | remaining > 0]
         , spot "exam-week" "Semana" (here == Just (Vestibular Week)) (Tab (Vestibular Week)) []
         , spot "exam-subjects" "Matérias" (here == Just (Vestibular Subjects)) (Tab (Vestibular Subjects)) []
+        , spot
+            "exam-questions"
+            "Questões"
+            (here == Just (Vestibular Questions))
+            (Tab (Vestibular Questions))
+            []
         ]
     remaining = length (Exam.pending model.today model.progress model.exam)
     countdown = case Exam.daysUntil model.today model.exam of

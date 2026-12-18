@@ -6,12 +6,18 @@ module Lainbit.Mobile.Footsteps
   , keepStudy
   , keepSettings
   , replanning
+  , practising
+  , keepAnswers
+  , keepLanguage
   ) where
 
 import Control.Exception (IOException, try)
 import Control.Monad (void, when)
+import Data.Aeson (FromJSON, decodeStrict)
+import Data.List (sortOn)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isJust)
+import Data.Maybe (catMaybes, fromMaybe, isJust)
+import Data.Ord (Down (..))
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -22,10 +28,22 @@ import Lainbit.Calendar (nameOf)
 import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
 import Lainbit.Notes (PageName)
-import Lainbit.Store (exclusively, loadExam, loadPages, loadProgress, openStore, saveExam)
+import Lainbit.Questions (Answers)
+import Lainbit.Questions qualified as Questions
+import Lainbit.Store
+  ( exclusively
+  , loadAnswers
+  , loadExam
+  , loadPages
+  , loadProgress
+  , openStore
+  , saveAnswers
+  , saveExam
+  )
 import Lainbit.Study qualified as Study
 import Native.Runtime (Device (..))
 import Text.Read (readMaybe)
@@ -41,6 +59,9 @@ load device = do
   store <- openStore folder
   progress <- loadProgress store
   exam <- loadExam store
+  answers <- loadAnswers store
+  shelves <- fromMaybe [] <$> bundled device "questions/index.json"
+  language <- recalled idle.language (tongue folder)
   Saved pace teachers watches <- recalled fresh (saved folder)
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
@@ -49,6 +70,7 @@ load device = do
     (open device.window (Just store) today progress)
       { recent
       , exam
+      , practice = idle {shelves, answers, language}
       , opened = Set.fromList opened
       , folded
       , settings
@@ -66,6 +88,33 @@ beginning = \case
   OnJournal -> Journal
   OnPages -> Library
   OnCourse -> Course
+
+bundled :: FromJSON a => Device -> Text -> IO (Maybe a)
+bundled device path = decodeStrict <$> device.asset path
+
+practising :: Device -> Model -> IO Model
+practising device model
+  | fmap fst model.practice.loaded == Just place = pure (dealing model)
+  | otherwise = do
+      found <-
+        traverse (bundled device . ("questions/" <>) . (.file)) (shelvesHere model.exam model.practice)
+      let newest = sortOn (\question -> (Down question.year, question.number)) (concat (catMaybes found))
+      pure (dealing model {practice = stocked place newest model.practice})
+  where
+    place = here model.exam model.practice
+    dealing now = now {practice = dealt now.practice}
+
+keepAnswers :: (Answers -> Answers) -> Model -> IO Model
+keepAnswers change model = do
+  mapM_ (\store -> exclusively store (saveAnswers store answers)) model.store
+  pure model {practice = model.practice {answers}}
+  where
+    answers = change model.practice.answers
+
+keepLanguage :: Model -> IO Model
+keepLanguage model = do
+  when (isJust model.store) (stored (tongue model.folder) model.practice.language)
+  pure model
 
 recalled :: Read a => a -> FilePath -> IO a
 recalled usual path = do
@@ -97,10 +146,11 @@ freshen model = do
 fresh :: Saved
 fresh = Saved 5 [] []
 
-saved, footsteps, preferences :: FilePath -> FilePath
+saved, footsteps, preferences, tongue :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
 preferences folder = folder <> "/settings.txt"
+tongue folder = folder <> "/language.txt"
 
 remember :: Model -> IO Model
 remember model = do

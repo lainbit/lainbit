@@ -1,10 +1,14 @@
 module Main (main) where
 
 import Control.Monad (forM_)
+import Data.Aeson qualified as Aeson
+import Data.Aeson.KeyMap qualified as KeyMap
+import Data.ByteString (ByteString)
+import Data.ByteString qualified as BS
 import Data.List (permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust)
+import Data.Maybe (fromMaybe, isJust, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Time.Calendar (fromGregorian)
@@ -29,6 +33,8 @@ import Lainbit.Mobile.Model
   , propertiesOf
   )
 import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Practice (Practice (..), Training (..), here, idle, pool)
+import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rich (Touch (..), touched)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings
@@ -37,8 +43,11 @@ import Lainbit.Mobile.Trail (trail)
 import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
 import Lainbit.Outline (Block (..))
 import Lainbit.Progress (emptyProgress)
+import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
+import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Topic (..), Track (..))
 import Lainbit.Srs (Grade (..))
+import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
 import Native.Runtime (App (..), Device (..), Window (..))
@@ -102,6 +111,20 @@ list :: [Text] -> View ()
 list items = column [gap 8] [label [keyed i] i | i <- items]
 
 creates :: [Op] -> Int
+bank :: Text -> IO ByteString
+bank path = BS.readFile ("../frontend/public/" <> T.unpack path)
+
+shelved :: IO [Shelf]
+shelved = do
+  index <- bank "questions/index.json"
+  let entries = fromMaybe [] (Aeson.decodeStrict index) :: [Aeson.Value]
+      ours = filter isOurs entries
+  either fail pure (Aeson.eitherDecode (Aeson.encode ours))
+  where
+    isOurs = \case
+      Aeson.Object entry -> KeyMap.lookup "exam" entry `elem` map Just ["enem", "fuvest", "unicamp", "unesp"]
+      _ -> False
+
 creates ops = length [() | Create {} <- ops]
 
 keysIn :: View msg -> [Text]
@@ -110,7 +133,7 @@ keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
 main :: IO ()
 main = hspec $ do
   let window = Window {across = 412, down = 915}
-      app = trail Device {window, folder = ".", browse = const (pure ()), asset = const (pure mempty)}
+      app = trail Device {window, folder = ".", browse = const (pure ()), asset = bank}
       steps =
         foldl
           (\model msg -> model >>= app.update msg)
@@ -674,6 +697,69 @@ main = hspec $ do
       forgotten <- app.update (Know topic) learned
       finished forgotten `shouldBe` False
       forgotten.exam.kept `shouldSatisfy` null
+  describe "questions" $ do
+    let onBank =
+          foldl
+            (\model msg -> model >>= app.update msg)
+            ( do
+                found <- shelved
+                let blank' = open window Nothing (fromGregorian 2026 1 1) emptyProgress
+                pure blank' {practice = idle {shelves = found}}
+            )
+        asking model = Practice.facing model.practice
+        codeOf model = fmap (.code) (asking model)
+    it "finds every paper and every topic in the curriculum" $ do
+      found <- shelved
+      length found `shouldSatisfy` (> 100)
+      [slug | slug <- Map.keys (topicsOn found), null (Study.topicAt slug)] `shouldBe` []
+      forM_ found $ \shelf -> do
+        paper <-
+          Aeson.eitherDecodeStrict <$> bank ("questions/" <> shelf.file) :: IO (Either String [Question])
+        fmap (not . null) paper `shouldBe` Right True
+    it "opens with one question and waits for an answer" $ do
+      model <- onBank [Tab (Vestibular Questions)]
+      keysIn (app.view model) `shouldContain` ["exam-questions"]
+      keysIn (app.view model) `shouldContain` ["options"]
+      keysIn (app.view model) `shouldNotContain` ["verdict"]
+    it "marks the answer once and goes on to another question" $ do
+      model <- onBank [Tab (Vestibular Questions)]
+      replied <-
+        foldl (\now msg -> now >>= app.update msg) (pure model) [Train (Reply 0), Train (Reply 1)]
+      fmap (.chosen) (Map.elems replied.practice.answers) `shouldBe` [0]
+      length replied.exam.drills `shouldBe` 1
+      keysIn (app.view replied) `shouldContain` ["verdict"]
+      next' <- app.update (Train Following) replied
+      codeOf next' `shouldNotBe` codeOf model
+      codeOf next' `shouldSatisfy` isJust
+      next'.practice.picked `shouldBe` Nothing
+    it "turns a wrong answer into a card only once" $ do
+      model <- onBank [Tab (Vestibular Questions), Train (OnTopic (Just "seres-vivos"))]
+      let wrong = maybe 0 (\question -> if question.answer == 0 then 1 else 0) (asking model)
+      done <-
+        foldl
+          (\now msg -> now >>= app.update msg)
+          (pure model)
+          [Train (Reply wrong), Train Carding, Train Carding]
+      length (allCards done.pages) `shouldBe` 1
+      map (.carded) (Map.elems done.practice.answers) `shouldBe` [True]
+    it "follows the filters and drops a topic the other exam lacks" $ do
+      topic <- onBank [Practise (OnTopic (Just "seres-vivos"))]
+      take 1 topic.screens `shouldBe` [Vestibular Questions]
+      snd (here topic.exam topic.practice) `shouldBe` Nature
+      fmap (elem "seres-vivos" . (.topics)) (asking topic) `shouldBe` Just True
+      math <- app.update (Train (OnArea Numeracy)) topic
+      math.practice.topic `shouldBe` Nothing
+      snd (here math.exam math.practice) `shouldBe` Numeracy
+      year <- app.update (Train (OnYear (Just 2023))) math
+      fmap (.year) (asking year) `shouldBe` Just 2023
+      wrong <- app.update (Train OnlyWrong) year
+      asking wrong `shouldBe` Nothing
+      keysIn (app.view wrong) `shouldContain` ["nothing"]
+    it "asks in one foreign language at a time" $ do
+      model <- onBank [Tab (Vestibular Questions), Train (OnArea Letters), Train (Speaking Spanish)]
+      let spoken = mapMaybe (.language) (pool model.practice)
+      spoken `shouldSatisfy` (not . null)
+      spoken `shouldSatisfy` all (== Spanish)
   describe "render" $
     it "shows the root patched building it" $ do
       let (_, ops, next) = render 0 (list ["a", "b"])
