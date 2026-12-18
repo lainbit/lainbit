@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "sefazse2-2022-1",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Na raiz do diretório sergipe de um computador com o sistema operacional Linux, existem dois arquivos de nomes pirambu.jpg e atalaia.jpg e um subdiretório de nome aracaju. O subdiretório aracaju está vazio."
+   },
+   {
+    "text": "Tendo como referência as informações precedentes, julgue os itens a seguir, que apresentam procedimentos realizados por meio do prompt de comandos do Linux, depois de se acessar o diretório sergipe."
+   },
+   {
+    "text": "I Ao digitar o comando mv atalaia.jpg /aracaju e teclar Enter, o arquivo atalaia.jpg será movido para o subdiretório aracaju, que fica dentro do diretório sergipe."
+   },
+   {
+    "text": "II Ao digitar o comando mv pirambu.jpg aruana.jpg e teclar Enter, o arquivo pirambu.jpg será renomeado para aruana.jpg."
+   },
+   {
+    "text": "III Ao digitar o comando cd aracaju e teclar Enter, todos os arquivos que estiverem na raiz do diretório sergipe serão copiados para o subdiretório aracaju."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III está certo.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-2",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "O STJ detectou no dia 3/11/2020 um ataque hacker durante o período da tarde, quando ocorriam sessões de julgamento. O STJ esclarece que o ataque bloqueou, temporariamente, com o uso de criptografia, o acesso aos dados, os quais, todavia, estão preservados nos sistemas de becape do tribunal. Permanecem íntegras as informações referentes aos processos judiciais, contas de emails e contratos administrativos, mantendo-se inalterados os compromissos financeiros do tribunal, inclusive quanto a sua folha de pagamento."
+   },
+   {
+    "text": "Notícia divulgada pelo Superior Tribunal de Justiça em 5/11/2020.",
+    "kind": "source"
+   }
+  ],
+  "statement": "A partir das informações precedentes e considerando que, hipoteticamente, tenha havido pedido de resgaste para o restabelecimento de acesso aos dados criptografados, é correto afirmar que o referido ataque foi do tipo",
+  "options": [
+   "ransomware.",
+   "engenharia social.",
+   "cavalo de troia (trojan).",
+   "backdoor.",
+   "spyware."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-4",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "support": [
+   {
+    "text": "Durante a fiscalização de uma empresa, um auditor fiscal constatou algumas irregularidades e passou a fazer contato com o responsável, exigindo determinada quantia em dinheiro para deixar de autuar a empresa pelas infrações e pela falta de recolhimento de ICMS."
+   }
+  ],
+  "statement": "Nessa situação hipotética, configurou-se a prática",
+  "options": [
+   "da infração penal de tráfico de influência.",
+   "de crime funcional contra a ordem tributária.",
+   "do tipo penal de corrupção ativa.",
+   "do crime de corrupção passiva.",
+   "da conduta de excesso de exação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-5",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em relação aos crimes contra a fé pública e a administração pública, assinale a opção correta.",
+  "options": [
+   "A conduta de falsificar cartão de crédito ou de débito configura, por equiparação, a infração penal de falsificação de moeda.",
+   "O pagamento de vantagem indevida que tenha sido oferecida ou solicitada é requisito necessário para a consumação dos crimes de corrupção ativa e passiva.",
+   "O crime de supressão de documento e o crime de extravio, sonegação ou inutilização de livro serão punidos na forma tentada se não ocorrer prejuízo nem a destruição total do objeto.",
+   "A inexistência do dolo específico, como a finalidade de alterar a verdade sobre fato juridicamente relevante, por exemplo, acarreta a atipicidade do crime de falsidade ideológica.",
+   "A conduta do empresário que, dolosamente, altera informações dos livros mercantis relativas ao seu estabelecimento comercial configura falsificação de documento particular."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-6",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Considerando aspectos diversos do direito penal, assinale a opção correta.",
+  "options": [
+   "A inimputabilidade penal devidamente comprovada resultará em redução da pena, independentemente do crime praticado.",
+   "O coautor que quis participar de crime menos grave terá sua punição limitada às penas deste, independentemente da previsibilidade do resultado do delito que foi de fato praticado pelos demais autores.",
+   "Age em estado de necessidade quem repele injusta agressão, atual ou iminente, a direito seu ou de outrem, usando moderadamente dos meios necessários.",
+   "O agente que com suas ações praticar vários crimes da mesma espécie e que, pelas condições de tempo, lugar e modo de execução, forem havidos como continuação um do outro terá suas penas somadas.",
+   "A inexigibilidade de conduta diversa exclui a culpabilidade, pois haverá um fato típico e ilícito, mas que não merece ser punido, por não ser exigível do autor, naquelas circunstâncias, outro comportamento."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-9",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Proposição P: Se o auditor for diligente e a auditoria bem planejada, a fraude será encontrada e o responsável será punido."
+   }
+  ],
+  "statement": "O número de linhas da tabela verdade associada à proposição P, mencionada no texto CG2A4-I, é igual a",
+  "options": [
+   "2.",
+   "4.",
+   "8.",
+   "16.",
+   "32."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-10",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Proposição P: Se o auditor for diligente e a auditoria bem planejada, a fraude será encontrada e o responsável será punido."
+   }
+  ],
+  "statement": "Considerando a proposição P, mencionada no texto CG2A4-I, que é constituída de várias proposições lógicas simples, assinale a opção em que é apresentado o número mínimo dessas proposições lógicas simples que, tendo seus valores lógicos determinados, garantirá que a proposição P seja verdadeira, independentemente dos valores lógicos atribuídos às demais proposições lógicas simples.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_CG2_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_CG2_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-11",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação aos agentes públicos, assinale a opção correta.",
+  "options": [
+   "Empregados temporários são os que mantêm relação funcional de caráter estatutário com o Estado, sendo titulares de cargos públicos de provimento efetivo ou em comissão.",
+   "Empregados públicos são os que mantêm relação funcional de caráter contratual trabalhista com o Estado, sendo regidos basicamente pela Consolidação das Leis do Trabalho (CLT).",
+   "Agentes delegados são cidadãos requisitados ou designados, em função da sua honra e de sua condição cívica, a colaborarem transitoriamente com o Estado.",
+   "Agentes honoríficos são os que recebem da administração a incumbência de representá-la em determinado ato ou de praticar certa atividade.",
+   "Agentes credenciados são particulares que, por delegação do Estado, executam atividade ou serviço público, em nome próprio, por conta e risco, mas sempre sob a fiscalização da administração."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-12",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que indica a denominação dada ao cargo cujo provimento é feito em caráter definitivo, precedido ou não de concurso público em alguns casos, e que oferece maiores garantias aos seus ocupantes.",
+  "options": [
+   "cargo em comissão",
+   "cargo com estabilidade definitiva",
+   "cargo efetivo",
+   "cargo vitalício",
+   "cargo de confiança"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-13",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com relação ao processo administrativo disciplinar (PAD), assinale a opção correta.",
+  "options": [
+   "A omissão do dever de comunicar o impedimento constitui falta leve, para efeitos disciplinares.",
+   "O PAD deve ser utilizado para apuração de ilícitos que ensejem penalidade de suspensão por até trinta dias.",
+   "O PAD deverá ser desenvolvido nas seguintes três fases: inaugural, com apresentação do relatório fático descritivo dos acontecimentos; inquirição de testemunhas; e, por fim, julgamento.",
+   "É vedada a acumulação de sanções civis, penais e administrativas, embora se trate de instâncias independentes entre si.",
+   "Após a apuração, a sindicância poderá resultar em arquivamento do processo, ou aplicação de penalidade de advertência ou suspensão de até trinta dias, ou instauração de processo disciplinar."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-14",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta, referente ao sistema remuneratório dos servidores públicos.",
+  "options": [
+   "Os vencimentos correspondem aos estipêndios compostos de parcelas variáveis dentro de determinada carreira, aos quais podem ser somadas parcelas que variem de um servidor para outro.",
+   "O servidor deverá receber ajuda de diárias por deslocamento para serviços eventuais e transitórios, ainda que isso constitua exigência permanente do cargo.",
+   "As verbas de natureza indenizatória podem ser pagas adicionalmente aos subsídios.",
+   "Dos serviços remunerados por subsídios excluem-se o serviço extraordinário, o adicional noturno, um terço de férias e o décimo terceiro salário.",
+   "Em caso de pagamento de parcela securitária, a família de servidor falecido em nova sede fará jus a uma ajuda de custo por falecimento."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-15",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta, acerca dos atos administrativos.",
+  "options": [
+   "Atos administrativos gozam da presunção de legitimidade e, por isso, só podem ser anulados em caso de comprovada má-fé.",
+   "Em caso de anulação de atos unilaterais ampliativos, os efeitos retroagem, ainda que comprovada a boa-fé dos beneficiados.",
+   "A convalidação sanatória por meio de ato convalidatório comporta, em si, insegurança jurídica aos jurisdicionados, uma vez que é ato que poderá ser vinculado ou discricionário.",
+   "O ato anulatório é secundário, vinculado e constitutivo.",
+   "As três espécies de convalidação são a conversão, a ratificação e o saneamento."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-16",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Na administração pública, o poder hierárquico",
+  "options": [
+   "é a relação que permite a apuração de infrações e a aplicação de penalidades a servidores públicos e outras pessoas sujeitas à disciplina interna administrativa.",
+   "manifesta-se na relação hierárquica entre a administração direta e as entidades descentralizadas da administração indireta.",
+   "permite a emanação de atos com efeitos amplos, abstratos e coercitivos.",
+   "obriga a administração a estar amparada em parecer técnico-profissional para a solução de questões que exijam conhecimento especializado.",
+   "é acessório, podendo haver distribuição de competências dentro da organização administrativa sem que haja relação hierárquica sobre determinadas atividades."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-17",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que diz respeito à responsabilidade do Estado, assinale a opção correta.",
+  "options": [
+   "Dano anormal é aquele que alcança destinatários determinados, ou seja, que atinge um indivíduo ou uma classe delimitada de indivíduos.",
+   "Dano específico é aquele que ultrapassa os inconvenientes naturais e esperados da vida em sociedade.",
+   "Dano antijurídico exige a presença do dano anormal e do dano específico.",
+   "As concausas afastam a culpa concorrente.",
+   "Caso fortuito exclui a responsabilidade estatal."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-18",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito da ação regressiva, assinale a opção correta.",
+  "options": [
+   "Tal ação é cabível na hipótese de ação culposa do agente, ainda que a administração tenha sido absolvida em ação improcedente.",
+   "O prazo prescricional para ação regressiva contra concessionário ou permissionário é de três anos, contados do trânsito em julgado da decisão condenatória.",
+   "A ação de regresso é baseada na doutrina da teoria objetiva.",
+   "Na hipótese de condenação de ressarcimento ao erário, o servidor terá o prazo de trinta dias para liquidar a dívida com a administração, com parcelamento em até 24 meses.",
+   "A responsabilidade do concessionário é primária e subjetiva, uma vez que depende da comprovação de culpa ou dolo."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-22",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada indústria produz um conjunto para jardim constituído de uma mesa e quatro cadeiras. As peças do conjunto não são vendidas separadamente. A empresa utiliza, para fins fiscais e societários, o sistema de custeio por absorção. Os custos estimados para o próximo período foram:"
+   },
+   {
+    "text": "matérias-primas de uso direto R$ 950 mil;"
+   },
+   {
+    "text": "mão de obra direta R$ 160 mil;"
+   },
+   {
+    "text": "supervisão e apoio à produção R$ 40 mil;"
+   },
+   {
+    "text": "depreciação de equipamentos fabris R$ 120 mil;"
+   },
+   {
+    "text": "materiais de consumo industrial R$ 60 mil;"
+   },
+   {
+    "text": "consumo de água e luz na área industrial R$ 20 mil;"
+   },
+   {
+    "text": "depreciação das instalações industriais R$ 24 mil;"
+   },
+   {
+    "text": "custo do almoxarifado de produtos acabados R$ 18 mil;"
+   },
+   {
+    "text": "comissão sobre vendas de produtos acabados R$ 45 mil;"
+   },
+   {
+    "text": "gastos gerais administrativos R$ 16 mil;"
+   },
+   {
+    "text": "salários e honorários da administração geral R$ 80 mil;"
+   },
+   {
+    "text": "materiais e consumo administrativos R$ 5 mil."
+   },
+   {
+    "text": "OBS.: (i) o tempo improdutivo da mão de obra direta é alocado como despesa; (ii) a depreciação é calculada pelo método linear."
+   },
+   {
+    "text": "A partir da situação hipotética 2A3-I, julgue os itens a seguir."
+   },
+   {
+    "text": "I As matérias-primas destinadas à produção ingressam na entidade como um investimento, depois são transformadas em custo de produção e, finalmente, em um tipo de despesa."
+   },
+   {
+    "text": "II O custo de mão de obra direta, quando produtivo, é um custo que pode ser estocado."
+   },
+   {
+    "text": "III O custo com o almoxarifado de produtos acabados é um custo indireto de produção."
+   },
+   {
+    "text": "IV A departamentalização, quando aplicada a um sistema de custeio por absorção, permite que os gastos administrativos empregados na aquisição de insumos para a produção sejam alocados ao custo dos produtos."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-23",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada indústria produz um conjunto para jardim constituído de uma mesa e quatro cadeiras. As peças do conjunto não são vendidas separadamente. A empresa utiliza, para fins fiscais e societários, o sistema de custeio por absorção. Os custos estimados para o próximo período foram:"
+   },
+   {
+    "text": "matérias-primas de uso direto R$ 950 mil;"
+   },
+   {
+    "text": "mão de obra direta R$ 160 mil;"
+   },
+   {
+    "text": "supervisão e apoio à produção R$ 40 mil;"
+   },
+   {
+    "text": "depreciação de equipamentos fabris R$ 120 mil;"
+   },
+   {
+    "text": "materiais de consumo industrial R$ 60 mil;"
+   },
+   {
+    "text": "consumo de água e luz na área industrial R$ 20 mil;"
+   },
+   {
+    "text": "depreciação das instalações industriais R$ 24 mil;"
+   },
+   {
+    "text": "custo do almoxarifado de produtos acabados R$ 18 mil;"
+   },
+   {
+    "text": "comissão sobre vendas de produtos acabados R$ 45 mil;"
+   },
+   {
+    "text": "gastos gerais administrativos R$ 16 mil;"
+   },
+   {
+    "text": "salários e honorários da administração geral R$ 80 mil;"
+   },
+   {
+    "text": "materiais e consumo administrativos R$ 5 mil."
+   },
+   {
+    "text": "OBS.: (i) o tempo improdutivo da mão de obra direta é alocado como despesa; (ii) a depreciação é calculada pelo método linear."
+   }
+  ],
+  "statement": "Caso a empresa produza 10 mil conjuntos para jardim, realizando de forma produtiva todo o custo previsto, o custo unitário de cada conjunto produzido será um valor",
+  "options": [
+   "menor que R$ 110.",
+   "maior que R$ 110 e menor que R$ 120.",
+   "maior que R$ 140.",
+   "maior que R$ 120 e menor que R$ 130.",
+   "maior que R$ 130 e menor que R$ 140."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-24",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Determinada empresa utiliza taxas predeterminadas para alocar custos indiretos de produção às ordens de produção que realiza. Para o bimestre recém-encerrado, utilizou a taxa de R$ 117 por hora de uso de máquina. Essa taxa foi baseada em uma estimativa de uso de 11 mil horas-máquina bimestrais, e um custo indireto de produção total de R$ 1,287 milhão. O custo indireto de produção efetivamente incorrido foi de R$ 1,245 milhão, para um total de 10,8 mil horas de uso de máquina."
+   }
+  ],
+  "statement": "Considerando-se essa situação hipotética e as condições apresentadas, é correto afirmar que o montante de custos indiretos de produção sub ou superaplicados à produção do período foi um valor",
+  "options": [
+   "menor que R$ 20 mil.",
+   "maior que R$ 20 mil e menor que R$ 25 mil.",
+   "maior que R$ 25 mil e menor que R$ 30 mil.",
+   "maior que R$ 30 mil.",
+   "maior que R$ 30 mil e menor que R$ 35 mil."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-25",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação aos tipos de produção dentro de um sistema de custeio por absorção, julgue os itens a seguir."
+   },
+   {
+    "text": "I Para que o sistema de produção contínua possa ser utilizado, é necessário que o processo produtivo gere produtos customizados ou, ao menos, uma grande variedade de produtos distintos durante um longo período de tempo."
+   },
+   {
+    "text": "II O sistema de custeio por ordens de serviço é adequado quando diferentes tipos de produtos ou serviços são gerados dentro do mesmo período, como é o caso de escritórios de advocacia, contabilidade ou auditoria."
+   },
+   {
+    "text": "III No processamento de produtos agrícolas, como soja e milho, são gerados, basicamente a partir dos mesmos processamentos, diversos tipos de produtos, como o farelo, o óleo e outros, caracterizando uma produção conjunta."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-27",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao consumo de custos gerais variáveis de produção no processo industrial de uma empresa que utiliza o sistema de custo padrão, verificaram-se os seguintes dados."
+   },
+   {
+    "text": "taxa padrão: R$ 15 por hora de mão de obra direta"
+   },
+   {
+    "text": "hora padrão: 2,5 horas por peça"
+   },
+   {
+    "text": "taxa realizada: R$ 14,25"
+   },
+   {
+    "text": "hora realizada: 2,7 horas por peça"
+   },
+   {
+    "text": "a produção do período foi de 2 mil peças"
+   }
+  ],
+  "statement": "Considerando-se essa situação hipotética, é correto afirmar que, nessas condições, as variações de gastos gerais variáveis e a variação de eficiência no uso desses recursos foram, respectivamente, de",
+  "options": [
+   "R$ 6.000 desfavorável e R$ 4.050 desfavorável.",
+   "R$ 4.050 favorável e R$ 6.000 desfavorável.",
+   "R$ 6.000 desfavorável e R$ 4.050 favorável.",
+   "R$ 4050 desfavorável e R$ 6.000 favorável.",
+   "R$ 6.000 favorável e R$ 4,050 desfavorável."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-28",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa que fabrica um único produto tem margem de contribuição unitária igual a R$ 15 e custos e despesas fixas de R$ 275 mil. Em dado momento, foi obtido um lucro operacional líquido de R$ 10 mil. Se o índice de margem de contribuição da empresa é de 40%, então seus custos e despesas variáveis, nesse momento, totalizam um montante",
+  "options": [
+   "inferior a R$ 350 mil.",
+   "entre R$ 350 mil e R$ 380 mil.",
+   "superior a R$ 440 mil.",
+   "entre R$ 380 mil e R$ 410 mil.",
+   "entre R$ 410 mil e R$ 440 mil."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-30",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa possui margem de contribuição unitária de R$ 10, equivalente a um terço do seu preço de venda. Em dado período, foram vendidas 15 mil unidades de seu único produto, auferindo-se um lucro operacional líquido igual ao montante de custos fixos. Nessas condições, a margem de segurança no momento analisado é de",
+  "options": [
+   "1.500 unidades.",
+   "3.000 unidades.",
+   "4.500 unidades.",
+   "6.000 unidades.",
+   "7.500 unidades."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-42",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando que o Brasil, desde a redemocratização e com a promulgação da Constituição de 1988, é um país em que se busca compatibilizar valores e direitos individuais com valores e direitos coletivos, em que a ordem econômica deve observar como princípios, entre outros, a propriedade privada e a sua função social, a livre concorrência, a redução das desigualdades regionais e sociais e, ainda, a defesa do consumidor e do meio ambiente, assinale a opção correta.",
+  "options": [
+   "Há, na Constituição Federal, um compromisso ético-social de assegurar a todos existência digna.",
+   "O desenvolvimento do País deve ser considerado exclusivamente a partir de uma perspectiva econômica.",
+   "Existe, no Brasil, uma hipertrofia da livre iniciativa frente a deveres e valores sociais.",
+   "A defesa do consumidor é valor que está acima da ordem econômica brasileira.",
+   "A redução das desigualdades regionais é um valor supremo constitucionalmente previsto."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-43",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Estão subordinados ao regime da Lei n.º 12.527/2011 (Lei de Acesso à Informação) os órgãos públicos integrantes",
+  "options": [
+   "da administração direta, apenas.",
+   "da administração pública direta e indireta, além das entidades privadas sem fins lucrativos quanto à parcela dos recursos públicos recebidos para a realização de ações de interesse público.",
+   "dos Poderes Executivo, Judiciário e Legislativo, excetuados os tribunais de contas e o Ministério Público.",
+   "da administração indireta, apenas.",
+   "da administração indireta, e dos Poderes Executivo e Legislativo, do Ministério Público, excetuados os tribunais de contas e o Poder Judiciário."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-44",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base nas previsões da Lei Estadual n.º 5.889/2006 (Código de Ética dos Servidores da SEFAZ/SE), assinale a opção em que é indicada corretamente a quantidade de membros que compõem o Conselho de Ética Profissional da Administração Fazendária (CONETAF).",
+  "options": [
+   "três",
+   "quatro",
+   "nove",
+   "cinco",
+   "sete"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-45",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Constitui princípio expressamente previsto na Lei Estadual n.º 5.889/2006 (Código de Ética dos Servidores da SEFAZ/SE)"
+   },
+   {
+    "text": "I interesse público."
+   },
+   {
+    "text": "II invulnerabilidade."
+   },
+   {
+    "text": "III razoabilidade."
+   },
+   {
+    "text": "IV eficiência."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens I e IV estão certos.",
+   "Apenas os itens II, III e IV estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-46",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "De acordo com o ciclo PDCA (plan, do, check and act), as fases em que ocorrem a definição de objetivos e a mensuração dos resultados são, respectivamente,",
+  "options": [
+   "check e act.",
+   "do e check.",
+   "plan e act.",
+   "plan e check.",
+   "do e act."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-47",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na gerência de projetos, é importante dimensionar o software que será construído, e a abordagem que utiliza componentes genéricos já existentes consiste no dimensionamento por",
+  "options": [
+   "componentes-padrão.",
+   "similaridade.",
+   "lógica nebulosa.",
+   "pontos de função.",
+   "alteração."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-48",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Segundo o COBIT 2019, a seleção de implementações desalinhadas com a estratégia corporativa é um exemplo de risco de",
+  "options": [
+   "gerenciamento de ciclo de vida de programas e projetos.",
+   "arquitetura de TI da corporação.",
+   "problema de adoção e(ou) uso de software.",
+   "custo e supervisão de TI.",
+   "tomada de decisão de investimento em TI."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-49",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "De acordo com a metodologia Scrum, a reunião em que são apresentados os pontos positivos e negativos da sprint é a",
+  "options": [
+   "sprint planning.",
+   "retrospective.",
+   "daily.",
+   "backlog refinement.",
+   "sprint review."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-50",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na disciplina de criptografia, a proteção das informações trafegadas está relacionada ao conceito de",
+  "options": [
+   "autenticação.",
+   "confidencialidade dos dados.",
+   "integridade dos dados.",
+   "controle de acesso.",
+   "irretratabilidade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-51",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao se desenvolver um sistema em UML, o diagrama de classes é construído na fase de",
+  "options": [
+   "levantamento de requisitos.",
+   "design ou projeto.",
+   "programação.",
+   "análise.",
+   "testes."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-52",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "select C.CPF as CPF, C.NOME as NOME"
+   },
+   {
+    "text": "from CONTRIBUINTE as C, PARCELAMENTO as P"
+   },
+   {
+    "text": "where C.CPF=P.CPF"
+   },
+   {
+    "text": "and P.TIPO=’IPVA’"
+   },
+   {
+    "text": "and P.DATAADESAO between ‘01/01/2021’ and ‘31/12/2021’"
+   },
+   {
+    "text": "and P.STATUS=’ADIMPLENTE’;"
+   }
+  ],
+  "statement": "A respeito do código SQL (Structured Query Language) anteriormente apresentado, assinale a opção correta.",
+  "options": [
+   "Há um erro de sintaxe em and P.DATAADESAO between ‘01/01/2021’ and ‘31/12/2021’, pois não é permitida a utilização do operador and mais de uma vez na mesma linha.",
+   "Há uma junção (JOIN) nesse código, a qual é especificada no trecho from CONTRIBUINTE as C, PARCELAMENTO as P.",
+   "O objetivo do código é mostrar o CPF e o nome de todos os contribuintes que não aderiram ao programa de parcelamento do IPVA no ano de 2021.",
+   "A palavra reservada between foi inserida no código equivocadamente, pois somente deveria ser usada nos comandos de update e delete.",
+   "A finalidade do código é mostrar o CPF e o nome de todos os contribuintes que aderiram ao parcelamento do IPVA no ano de 2021 e que estão com o seu parcelamento em dia."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-53",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "As técnicas de controle de concorrência são usadas para garantir a propriedade de não interferência ou isolamento das transações executadas simultaneamente. Algumas das principais técnicas usadas para controlar a execução concorrente de transações são baseadas no conceito de bloqueio de itens de dados. Considerando os tipos de bloqueios, assinale a opção que contém o esquema de bloqueio que possui dois estados — bloqueado e desbloqueado — e que é considerado muito restritivo para itens de banco de dados, porque no máximo uma transação pode manter um bloqueio em determinado item.",
+  "options": [
+   "bloqueios compartilhados",
+   "bloqueios binários",
+   "bloqueios exclusivos",
+   "bloqueio em duas fases conservador",
+   "bloqueio em duas fases básico"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-54",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Com relação a noções de big data, julgue os itens que se seguem."
+   },
+   {
+    "text": "I Como qualquer tecnologia, soluções de big data também apresentam algumas restrições. Por exemplo, elas não podem ser utilizadas na área da saúde para determinar a causa de uma doença, porque esse é um procedimento complexo que somente pode ser executado por pessoas devidamente capacitadas — nesse caso, os médicos."
+   },
+   {
+    "text": "II Big data é qualquer tipo de fonte de dados que possui, no mínimo, as seguintes três características: volume de dados extremamente grande; velocidade de dados extremamente alta; e variedade de dados extremamente ampla."
+   },
+   {
+    "text": "III Para que as organizações obtenham os conhecimentos corretos, a tecnologia big data não permite que elas executem as operações de armazenar e administrar as grandes quantidades de dados de si próprias."
+   },
+   {
+    "text": "IV Big data é uma combinação de tecnologias de gestão de dados que evoluíram ao longo dos anos, razão por que não é considerado um mercado único."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e III.",
+   "I e IV.",
+   "II e IV.",
+   "II e V.",
+   "III e V."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-55",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No aprendizado de máquina, o algoritmo de classificação considerado mais rudimentar e simples, que cria o modelo simplesmente baseado na moda da classe, ou seja, classifica todas as instâncias de acordo com a classe dominante, é conhecido como",
+  "options": [
+   "ZeroR.",
+   "validação cruzada.",
+   "K-means.",
+   "DBSCAN.",
+   "florestas aleatórias."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-56",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na mineração de texto, o processo utilizado para remover os prefixos e sufixos de palavras, de modo a permanecer somente a raiz delas, com a finalidade de melhorar o armazenamento, é conhecido como",
+  "options": [
+   "stemming.",
+   "análise léxica.",
+   "remoção de stop-words.",
+   "criação de tesauros.",
+   "determinação de pesos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-57",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na ferramenta avançada de análise e apresentação de dados Oracle BI Enterprise Edition (Oracle BIEE), a área que permite automatizar os processos comerciais, podendo ser empregada para fornecer alertas orientados a eventos, publicação programada de conteúdo e execução de ação condicional orientada a evento, é denominada",
+  "options": [
+   "condições.",
+   "análises.",
+   "painéis.",
+   "agentes.",
+   "scorecards."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-58",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Conforme a ABNT NBR ISO/IEC 27002:2013, o objetivo de segurança da informação caracterizado pelo uso de técnicas criptográficas para validar usuários e outras camadas sistêmicas que requeiram acessos para transações com usuários de sistemas, entidades e recursos é",
+  "options": [
+   "a confidencialidade.",
+   "a autenticação.",
+   "a integridade.",
+   "a autenticidade.",
+   "o não repúdio."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-59",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "De acordo com a ABNT NBR ISO/IEC 27005:2019, na opção de tratamento modificação de risco, o fato de que controles de acesso complexos podem estimular os usuários a buscarem método de acesso alternativo não autorizado está relacionado a restrições para a modificação do risco denominado",
+  "options": [
+   "técnicas.",
+   "temporais.",
+   "facilidades de uso.",
+   "operacionais.",
+   "éticas."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ },
+ {
+  "id": "sefazse2-2022-60",
+  "exam": "sefazse2",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Conforme a ABNT NBR ISO 22301:2020, a necessidade de a organização possuir procedimentos documentados para restaurar e retornar as atividades de negócios a partir das medidas temporárias adotadas durante e após uma disrupção está diretamente relacionada",
+  "options": [
+   "à avaliação da capacidade.",
+   "a exercícios de eficiência.",
+   "à identificação de estratégias.",
+   "à recuperação.",
+   "à estrutura de resposta."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/667_SEFAZ_SE_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_21_AUDITOR/arquivos/GAB_DEFINITIVO_667_SEFAZ_SE_002_01.PDF"
+ }
+]

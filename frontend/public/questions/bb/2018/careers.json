@@ -1,0 +1,894 @@
+[
+ {
+  "id": "bb-2018-5",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "De acordo com a norma-padrão da língua portuguesa, a pontuação está corretamente empregada em:",
+  "options": [
+   "O conjunto de preocupações e ações efetivas, quando atendem, de forma voluntária, aos funcionários e à comunidade em geral, pode ser definido como responsabilidade social.",
+   "As empresas que optam por encampar a prática da responsabilidade social, beneficiam-se de conseguir uma melhor imagem no mercado.",
+   "A noção de responsabilidade social foi muito utilizada em campanhas publicitárias: por isso, as empresas precisam relacionar-se melhor, com a sociedade.",
+   "A responsabilidade social explora um leque abrangente de beneficiários, envolvendo assim: a qualidade de vida o bem-estar dos trabalhadores, a redução de impactos negativos, no meio ambiente.",
+   "Alguns críticos da responsabilidade social defendem a ideia de que: o objetivo das empresas é o lucro e a geração de empregos não a preocupação com a sociedade como um todo."
+  ],
+  "answer": "A",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-12",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O dono de uma loja deu um desconto de 20% sobre o preço de venda (preço original) de um de seus produtos e, ainda assim, obteve um lucro de 4% sobre o preço de custo desse produto.\nSe vendesse pelo preço original, qual seria o lucro obtido sobre o preço de custo?",
+  "options": [
+   "40%",
+   "30%",
+   "10%",
+   "20%",
+   "25%"
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-13",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Sabe-se que g é uma função par e está definida em todo domínio da função f, e a função f pode ser expressa por f(x) = x² + k . x . g(x).\nSe f(1) = 7, qual o valor de f(−1)?",
+  "options": [
+   "7",
+   "5",
+   "−7",
+   "−6",
+   "−5"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-14",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere o conjunto A cujos 5 elementos são números inteiros, e o conjunto B formado por todos os possíveis produtos de três elementos de A.\nSe B = {−30, −20, −12, 0, 30}, qual o valor da soma de todos os elementos de A?",
+  "options": [
+   "5",
+   "3",
+   "12",
+   "8",
+   "−12"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-16",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Desde janeiro de 2018, os novos contratos de empréstimos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinados a financiar os investimentos das empresas brasileiras, passaram a ser corrigidos pela",
+  "options": [
+   "taxa de juros neutra",
+   "London Interbank Offered Rate (LIBOR)",
+   "taxa de longo prazo (TLP)",
+   "taxa de juros de longo prazo (TJLP)",
+   "taxa de juros básica de curto prazo (Selic)"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-17",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "O bom desempenho dos grandes bancos em meio à pior recessão da história brasileira comprovou a solidez do sistema financeiro do país, porém colocou sob os holofotes o poder de mercado dessas instituições – que não era desconhecido, mas se mostrou maior do que se podia imaginar. Se na crise de 2008, os bancos americanos e europeus viram seus resultados despencarem, as cinco maiores instituições do país absorveram mais de R$360 bilhões em calotes no crédito desde 2014, sem que sua rentabilidade, sempre entre as maiores do setor em comparações internacionais, fosse substancialmente afetada. Mesmo após a perda com inadimplência e todos os outros custos, inclusive tributários, o lucro somado desse grupo de bancos atingiu R$244 bilhões entre 2014 e 2017 (...). “Aqui, os bancos têm domínio da oferta de crédito. Com isso, não há competição forte”, diz Alberto Borges Matias, professor aposentado da USP e presidente do Instituto de Ensino e Pesquisa em Administração (Inepad)."
+   },
+   {
+    "text": "MOREIRA, T; TORRES, F. Crise coloca sob holofotes poder de mercado dos bancos. Valor Econômico, 21 mar. 2018, p.C4. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, a despeito da grave recessão ocorrida no período 2015-2016 e das perdas com inadimplência, o principal fator que explica a elevada rentabilidade dos principais bancos que atuam no Brasil, no período recente, foi a(o)",
+  "options": [
+   "ausência de regulação do sistema bancário brasileiro",
+   "elevada concentração bancária",
+   "elevada taxa de juros incidente sobre os recursos captados pelos bancos",
+   "elevado percentual dos depósitos compulsórios exigidos pelo Banco Central",
+   "elevado custo de tributação bancária"
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-18",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "No final de março de 2018, as autoridades monetárias brasileiras anunciaram que as alíquotas dos depósitos compulsórios incidentes sobre depósitos à vista seriam reduzidas de 40% para 25%.\nTendo em vista a dinâmica do mercado financeiro, essa medida objetiva, principalmente,",
+  "options": [
+   "reduzir o nível de inadimplência observado no sistema bancário brasileiro.",
+   "aumentar a regulação do sistema bancário brasileiro.",
+   "estimular os encaixes voluntários do sistema bancário brasileiro.",
+   "aumentar a oferta de crédito para empresas e consumidores no Brasil.",
+   "igualar as taxas de juros médias cobradas pelos bancos às taxas de juros básicas determinadas pelo Banco Central do Brasil."
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-19",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Com o objetivo de evitar crises financeiras, o Banco Central do Brasil tem adotado, nas últimas décadas, diversos mecanismos visando a compatibilizar as normas do Sistema Financeiro Nacional com os requisitos emanados dos chamados Acordos de Capital da Basileia, que estabelecem regras do Banco de Compensações Internacionais (BIS, na sigla em inglês) para assegurar a estabilidade financeira internacional. Desde o final da década de 1980, foram emitidos os Acordos da Basileia I (1988), Basileia II (2004) e Basileia III (2010).\nNo caso do Acordo da Basileia III, concebido após a crise financeira global de 2008, as normas introduzidas e já implementadas pelo Banco Central do Brasil foram ainda mais rígidas, porque",
+  "options": [
+   "impuseram proibições aos bancos de transacionarem nos mercados de derivativos, altamente vulneráveis a especulações financeiras.",
+   "estabeleceram mecanismos de supervisão bancária prudencial e disciplina do mercado bancário.",
+   "fixaram exigências de capital para riscos de crédito e de mercado, bem como para risco operacional.",
+   "adotaram maiores exigências adicionais de capital principal, incluindo procedimentos para o cálculo da parcela dos ativos ponderados pelo risco referente às exposições ao risco de crédito.",
+   "estabeleceram mecanismos de supervisão do processo de avaliação da adequação de capital dos bancos."
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-20",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Os agentes econômicos bem informados, sejam empresas ou consumidores, estão sempre atentos às decisões do Comitê de Política Monetária (Copom) do Banco Central do Brasil, com respeito à fixação da taxa de juros básica de curto prazo (a taxa Selic), porque esta influencia as demais taxas de juros da economia como um todo. De agosto de 2016 a março de 2018, a taxa Selic foi reduzida de 14,25% a.a. para 6,50% a.a., o que, descontada a inflação anual, significou maior convergência entre as taxas de juros reais brasileiras e internacionais.\nTendo em vista a determinação das taxas de juros básicas de curto prazo num país que adota um regime de metas de inflação, como o Brasil, os dois fatores que justificam a contínua e significativa redução da taxa Selic no país, desde agosto de 2016, foram a(o)",
+  "options": [
+   "queda da inflação ao consumidor (IPCA) e o baixo nível de desemprego no Brasil",
+   "enorme volatilidade do Ibovespa e o ambiente de incerteza nos mercados globais",
+   "rápida recuperação em curso da economia brasileira e o cenário econômico externo favorável",
+   "significativo crescimento econômico doméstico e a recuperação dos preços das commodities exportadas pelo Brasil",
+   "convergência das expectativas de inflação para as metas de inflação anuais e os níveis elevados de capacidade ociosa da economia brasileira"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-21",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A Tabela a seguir mostra a distribuição de pontos obtidos por um cliente em um programa de fidelidade oferecido por uma empresa.\nPontos | 0 | 2 | 3 | 4 | 6 | 8 | 9\nFrequência | 1 | 2 | 4 | 1 | 1 | 5 | 1\nA mediana da pontuação desse cliente é o valor mínimo para que ele pertença à classe de clientes “especiais”.\nQual a redução máxima que o valor da maior pontuação desse cliente pode sofrer sem que ele perca a classificação de cliente “especial”, se todas as demais pontuações forem mantidas?",
+  "options": [
+   "cinco unidades",
+   "quatro unidades",
+   "uma unidade",
+   "duas unidades",
+   "três unidades"
+  ],
+  "answer": "A",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-22",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os jogadores X e Y lançam um dado honesto, com seis faces numeradas de 1 a 6, e observa-se a face superior do dado. O jogador X lança o dado 50 vezes, e o jogador Y, 51 vezes.\nA probabilidade de que o jogador Y obtenha mais faces com números ímpares do que o jogador X, é:",
+  "options": [
+   "1",
+   "3/4",
+   "1/4",
+   "1/2",
+   "1/6"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-24",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma instituição financeira pretende lançar no mercado um aplicativo para celular. Para isso, deseja relacionar o grau de conhecimento dos clientes com as variáveis: nível de escolaridade e idade.\nUma amostra aleatória de 46 clientes foi selecionada e, posteriormente, aplicou-se o modelo de regressão linear, sendo a variável dependente o grau de conhecimento, em uma escala crescente, e as variáveis independentes (i) o nível de escolaridade, em anos de estudo com aprovação, e (ii) a idade, em anos completos.\nOs resultados obtidos para os coeficientes foram:\n | Coeficientes | Erro padrão | Estatística t | valor-P\nInterseção | 50,7 | 4,1 | 12,4 | 8,5E−16\nNível de escolaridade (anos de estudo com aprovação) | 4,0 | 0,3 | 12,4 | 9,1E−16\nIdade (anos completos) | −0,6 | 0,1 | −8,4 | 1,2E−10\nO grau de conhecimento esperado de um cliente com 10 anos de estudos com aprovação e com 30 anos de idade completos é",
+  "options": [
+   "108,7",
+   "94,1",
+   "54,1",
+   "72,7",
+   "86,1"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-25",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma empresa cria uma campanha que consiste no sorteio de cupons premiados. O sorteio será realizado em duas etapas. Primeiramente, o cliente lança uma moeda honesta: se o resultado for “cara”, o cliente seleciona, aleatoriamente, um cupom da urna 1; se o resultado for “coroa”, o cliente seleciona, aleatoriamente, um cupom da urna 2.\nSabe-se que 30% dos cupons da urna 1 são premiados, e que 40% de todos os cupons são premiados.\nAntes de começar o sorteio, a proporção de cupons premiados na urna 2 é de",
+  "options": [
+   "50%",
+   "25%",
+   "5%",
+   "10%",
+   "15%"
+  ],
+  "answer": "A",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-26",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Há dez anos a média das idades, em anos completos, de um grupo de 526 pessoas era de 30 anos, com desvio padrão de 8 anos.\nConsiderando-se que todas as pessoas desse grupo estão vivas, o quociente entre o desvio padrão e a média das idades, em anos completos, hoje, é",
+  "options": [
+   "0,45",
+   "0,42",
+   "0,20",
+   "0,27",
+   "0,34"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-27",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Para obter uma amostra de tamanho 1.000 dentre uma população de tamanho 20.000, organizada em um cadastro em que cada elemento está numerado sequencialmente de 1 a 20.000, um pesquisador utilizou o seguinte procedimento:\nI - calculou um intervalo de seleção da amostra, dividindo o total da população pelo tamanho da amostra: 20.000/1.000 = 20;\nII - sorteou aleatoriamente um número inteiro, do intervalo [1, 20]. O número sorteado foi 15; desse modo, o primeiro elemento selecionado é o 15º;\nIII - a partir desse ponto, aplica-se o intervalo de seleção da amostra: o segundo elemento selecionado é o 35º (15+20), o terceiro é o 55º (15+40), o quarto é o 75º (15+60), e assim sucessivamente.\nO último elemento selecionado nessa amostra é o",
+  "options": [
+   "19.997º",
+   "19.995º",
+   "19.965º",
+   "19.975º",
+   "19.980º"
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-29",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Três caixas eletrônicos, X, Y e Z, atendem a uma demanda de 50%, 30% e 20%, respectivamente, das operações efetuadas em uma determinada agência bancária. Dados históricos registraram defeitos em 5% das operações realizadas no caixa X, em 3% das realizadas no caixa Y e em 2% das realizadas no caixa Z.\nCom vistas à melhoria no atendimento aos clientes, esses caixas eletrônicos passaram por uma revisão completa que:\nI - reduziu em 25% a ocorrência de defeito;\nII - igualou as proporções de defeitos nos caixas Y e Z; e\nIII - regulou a proporção de defeitos no caixa X que ficou reduzida à metade da nova proporção de defeitos do caixa Y.\nConsiderando-se que após a conclusão do procedimento de revisão, sobreveio um defeito, a probabilidade de que ele tenha ocorrido no caixa Y é",
+  "options": [
+   "40%",
+   "35%",
+   "20%",
+   "25%",
+   "30%"
+  ],
+  "answer": "A",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-30",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dentre as atribuições de um certo gerente, encontra-se o oferecimento do produto A, de forma presencial e individualizada, aos seus clientes. A probabilidade de o gerente efetuar a venda do produto A em cada reunião com um cliente é 0,40. Em 20% dos dias de trabalho, esse gerente não se reúne com nenhum cliente; em 30% dos dias de trabalho, ele se reúne com apenas 1 cliente; e em 50% dos dias de trabalho, ele se reúne, separadamente, com exatos 2 clientes.\nEm um determinado dia de trabalho, a probabilidade de esse gerente efetuar pelo menos uma venda presencial do produto A é",
+  "options": [
+   "0,54",
+   "0,46",
+   "0,20",
+   "0,26",
+   "0,44"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-31",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os analistas de uma seguradora estimam corretamente que a probabilidade de um concorrente entrar no mercado de seguro de fiança locatícia é de 30%. É certo que se, de fato, o concorrente entrar no mercado, precisará aumentar seu quadro de funcionários. Sabe-se que, caso o concorrente não pretenda entrar no mercado desse segmento, existem 50% de probabilidade de que ele aumente o quadro de funcionários.\nSe o concorrente aumentou o quadro de funcionários, a probabilidade de que ele entre no mercado de seguro de fiança locatícia é de:",
+  "options": [
+   "13/20",
+   "7/13",
+   "3/10",
+   "7/20",
+   "6/13"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-35",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma professora do jardim da infância entregou um mesmo desenho para cada um de seus 10 alunos e distribuiu vários lápis de cor entre eles. A tarefa era pintar o desenho, que possuía diversas regiões. Cada uma dessas regiões apresentava a cor com a qual deveria ser pintada. Todos os alunos receberam a mesma quantidade de lápis de cor, mas nenhum aluno recebeu todas as cores necessárias para pintar todo o desenho e, portanto, eles precisavam se agrupar para conseguir completar a tarefa.\nFormando qualquer grupo de 6 alunos, uma região não poderia ser pintada, mas qualquer grupo de 7 alunos conseguiria completar a tarefa. Todas as regiões deveriam receber cores diferentes, e a professora distribuiu o menor número de lápis de cor para cada aluno.\nQuantos lápis de cor cada aluno recebeu?",
+  "options": [
+   "42",
+   "63",
+   "210",
+   "105",
+   "84"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-39",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um jogo, os jogadores escolhem três números inteiros diferentes, de 1 a 10. Dois números são sorteados e se ambos estiverem entre os três números escolhidos por um jogador, então ele ganha um prêmio. O sorteio é feito utilizando-se uma urna com 10 bolas numeradas, de 1 até 10, e consiste na retirada de duas bolas da urna, de uma só vez, seguida da leitura em voz alta dos números nelas presentes.\nQual é a probabilidade de um jogador ganhar um prêmio no sorteio do jogo?",
+  "options": [
+   "1/90",
+   "1/30",
+   "1/5",
+   "1/15",
+   "1/20"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-40",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um professor elaborou 10 questões diferentes para uma prova, das quais 2 são fáceis, 5 são de dificuldade média, e 3 são difíceis. No momento, o professor está na fase de montagem da prova. A montagem da prova é a ordem segundo a qual as 10 questões serão apresentadas. O professor estabeleceu o seguinte critério de distribuição das dificuldades das questões, para ser seguido na montagem da prova:\nQuestão | Dificuldade\n1 | Fácil\n2 | Fácil\n3 | Média\n4 | Média\n5 | Média\n6 | Média\n7 | Média\n8 | Difícil\n9 | Difícil\n10 | Difícil\nDe quantas formas diferentes o professor pode montar a prova seguindo o critério estabelecido?",
+  "options": [
+   "2520",
+   "128",
+   "6",
+   "1440",
+   "252"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-41",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em virtude das peculiaridades das atividades agropecuárias, a maior parte dos países disponibiliza um adequado sistema de financiamento aos produtores, abarcando linhas de crédito ao investimento, à produção e à comercialização dos produtos do setor. O Banco do Brasil, particularmente, oferece diversas linhas de crédito adequadas às necessidades dos produtores rurais.\nAssocie as linhas de financiamento disponibilizadas pelo Banco do Brasil aos seus objetivos e características principais, apresentados a seguir.\nI - Custeio agropecuário\nII - Pronamp Investimento\nIII - Financiamento de Garantia de Preços ao Produtor (FGPP)\nIV - BB Agronegócio Giro\nP - Crédito destinado à aquisição de produtos agropecuários diretamente de produtores rurais, suas associações ou cooperativas de produção agropecuária.\nQ - Crédito para financiamento de inovações tecnológicas nas propriedades rurais.\nR - Crédito destinado à cobertura das despesas do dia a dia da produção das atividades agrícolas e pecuárias.\nS - Crédito rotativo destinado à compra de insumos e matérias-primas relacionadas à produção agropecuária.\nT - Crédito para financiamento das despesas de investimento, destinado ao médio produtor rural.\nAs associações corretas são:",
+  "options": [
+   "I – P ; II – T ; III – R ; IV – S",
+   "I – R ; II – T ; III – S ; IV – P",
+   "I – S ; II – T ; III – P ; IV – R",
+   "I – R ; II – T ; III – P ; IV – S",
+   "I – R ; II – Q ; III – P ; IV – S"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-42",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "No Brasil, a fixação das diretrizes e normas concernentes às políticas monetária, creditícia e cambial, é da competência do",
+  "options": [
+   "Ministério do Planejamento, Orçamento e Gestão",
+   "Ministério da Fazenda",
+   "Conselho Monetário Nacional",
+   "Banco Central do Brasil",
+   "Banco do Brasil"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-43",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A reação dos mercados de câmbio ontem deu uma boa sinalização de qual pode ser o caminho caso Washington intensifique o tom em relação às relações comerciais dos Estados Unidos com o restante do mundo. As moedas emergentes recuaram a mínimas em dez dias, segundo dados do Deutsche Bank, sob peso da queda de divisas correlacionadas às matérias-primas – como o rand sul-africano e o real brasileiro (...). No Brasil, o dólar fechou em alta de 0,90%, para R$3,290, no maior nível desde o último 9 de fevereiro. Na máxima, a cotação beirou os R$3,30 ao tocar R$3,2966."
+   },
+   {
+    "text": "CASTRO, J. Dólar deve subir no curto prazo, dizem analistas. Valor Econômico, 15 mar. 2018, p.C2. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em países que adotam o regime de câmbio flutuante, as mudanças diárias observadas nas taxas de câmbio estão relacionadas a diversos fatores.\nConsiderando-se, no entanto, exclusivamente, a matéria jornalística, o principal fator que explica a desvalorização do real brasileiro no movimento diário do mercado de câmbio descrito no texto foi a(o)",
+  "options": [
+   "aumento da oferta de divisas no mercado de câmbio",
+   "forte intervenção do Banco Central do Brasil no mercado de câmbio",
+   "situação política corrente no Brasil",
+   "piora das condições macroeconômicas no Brasil",
+   "incerteza futura e maior percepção de risco por parte dos investidores"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-44",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Para um investidor interessado em aplicar seus recursos financeiros no mercado de ações, sua rentabilidade será positivamente afetada pela tendência de valorização das ações na bolsa de valores. O Ibovespa, índice que acompanha a variação média das cotações das ações negociadas na BM&F Bovespa é um dos mais importantes indicadores do comportamento do mercado acionário brasileiro, sendo utilizado como indicador do comportamento médio do mercado.\nConsiderando-se que o Ibovespa venha mostrando tendência média de alta nos últimos meses, o evento que, supondo tudo o mais constante, poderia representar uma reversão abrupta dessa tendência e desencadear resultados negativos no índice nos movimentos seguintes é a(o)",
+  "options": [
+   "aumento da lucratividade média das companhias brasileiras de capital aberto",
+   "aumento das taxas de juros nos Estados Unidos, para níveis superiores aos esperados pelo mercado",
+   "continuidade do processo de recuperação econômica brasileira",
+   "redução das taxas de desemprego no Brasil",
+   "redução das taxas de juros reais no Brasil"
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-45",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Admita que um fundo de pensão norte-americano, em determinado momento t0, pretenda investir o equivalente a US$100 milhões em títulos públicos brasileiros, expressos em reais e aplicados por um ano à taxa fixa de 6,5% a.a.\nAdmita, adicionalmente, que a taxa de câmbio no mercado à vista no momento t0 seja cotada a R$ 3,25/US$, e a taxa de câmbio no mercado a termo para 360 dias seja cotada a R$ 3,20/US$.\nConsiderando-se que os títulos sejam resgatados na data de vencimento (após um ano) e que a taxa de câmbio no mercado à vista coincida, na data de resgate, com a negociada no mercado a termo, a rentabilidade do investidor, em dólares (cupom cambial) será, aproximadamente, de",
+  "options": [
+   "8,5% a.a.",
+   "8,2% a.a.",
+   "1,7% a.a.",
+   "4,9% a.a.",
+   "6,5% a.a."
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-47",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na versão 1.4.6 do Sqoop, é função do argumento",
+  "options": [
+   "--warehouse-dir especificar o diretório padrão onde os dados serão exportados do HDFS para o destino.",
+   "--staging-table criar uma tabela integradora ETL no processo de exportação para uma tabela relacional.",
+   "--incremental permitir, no modo append, a atualização das linhas de dados da tabela de origem.",
+   "--meta-connect especificar a string de conexão ao metastore configurado com a ferramenta sqoop-metastore.",
+   "--password solicitar a senha mediante o console a cada execução do Sqoop, desde que o arquivo de configuração esteja setado para chmod 400."
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-48",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No âmbito de bancos de dados relacionais, uma tabela que esteja na",
+  "options": [
+   "segunda forma normal pode conter dependências funcionais parciais.",
+   "segunda forma normal não pode conter dependências funcionais transitivas.",
+   "terceira forma normal não pode conter dependências funcionais parciais.",
+   "terceira forma normal pode conter dependências funcionais transitivas.",
+   "segunda forma normal não pode conter chave primária composta."
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-50",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Pig Latin é uma linguagem de programação orientada a workflows, onde cada operação realizada gera um novo conjunto de dados.\nDentre suas diversas características, NÃO se identifica a seguinte:",
+  "options": [
+   "poder definir um elemento de dados como nulo (null), cuja semântica é de valor desconhecido; qualquer operação aritmética que o envolva retornará null.",
+   "possuir natureza declarativa: os usuários especificam o que desejam sem se preocupar com a forma como isso é feito.",
+   "combinar os operadores cogroup e foreach de forma equivalente a uma operação de junção (join), com a segunda utilizando o modificador flatten sem nulos nas chaves.",
+   "possuir, além dos tipos básicos de dados, três tipos complexos: maps, tuples e bags, sendo que um tipo complexo pode conter dados de quaisquer outros tipos.",
+   "especificar expressões condicionais com o operador bincond (?), na seguinte forma:\n<teste> ? <retorno 1> : <retorno 2>\nSe <teste> for null, bincod retorna null."
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-56",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um desenvolvedor Web precisa transformar em JSON a seguinte variável, em um programa JavaScript:\nvar d1 = { \"nome\":\"Ana Anacleto\", \"idade\":31 };\nQual fragmento de código faz isso corretamente?",
+  "options": [
+   "var d2 = d1.stringfy(d1)",
+   "var d2 = d1.parse()",
+   "var d2 = JSON.stringify(d1);",
+   "var d2 = JSON.parse(dados);",
+   "var d2 = d1.toJSON();"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-58",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "HiveQL é uma linguagem de consulta, semelhante ao SQL, para Hive. Uma das suas características interessantes é ter uma extensão que permite distribuir consultas entre reducers em um script do tipo map-reduce.\nSe for necessário simultaneamente distribuir as consultas e garantir a ordenação ou o agrupamento das chaves distribuídas, deve-se usar a extensão",
+  "options": [
+   "REDUCE BY",
+   "USING",
+   "CLUSTER BY",
+   "GROUP BY",
+   "DISTRIBUTE BY"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-59",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um desenvolvedor precisava construir um modelo estrela para produzir um data warehouse sobre as transferências eletrônicas disponíveis (TED) feitas pelos correntistas do banco.\nQue tabelas seriam adequadas para representar as dimensões desse modelo?",
+  "options": [
+   "data, correntista, valor, banco destino",
+   "data, correntista, valor, cpf destino",
+   "correntista, valor, banco destino, cpf destino",
+   "data, valor, banco destino, cpf destino",
+   "data, correntista, banco destino, cpf destino"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-60",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "As tabelas a seguir compõem um banco de dados simplificado de um banco comercial, onde o campo sublinhado indica a chave primária. É possível que uma conta tenha vários clientes, e que um cliente tenha várias contas.\nCliente(idCliente,nomeCliente)\nConta(idConta,ultimoSaldo)\nContaCliente(idConta,idCliente)\nQue comando SQL lista todos os nomes de clientes com mais de R$ 2.000,00 na conta?",
+  "options": [
+   "SELECT nomeCliente FROM Cliente, ContaCliente, Conta WHERE idCliente=idCliente AND idConta=idConta AND ultimoSaldo > 2000;",
+   "SELECT nomeCliente FROM TABLES Cliente c, ContaCliente cc, Conta cs WHERE c.idCliente=cc.idCliente AND cc.idConta=cs.idConta AND cs.ultimoSaldo > 2000;",
+   "SELECT nomeCliente FROM Cliente c, ContaCliente cc, Conta cs WHERE c.idCliente=cc.idCliente AND cc.idConta=cs.idConta AND cs.ultimoSaldo > 2000;",
+   "SELECT nomeCliente FROM Cliente c, ContaCliente cc, Conta cs INNER JOIN c.idCliente=cc.idCliente AND cc.idConta=cs.idConta AND cs.ultimoSaldo > 2000;",
+   "SELECT nomeCliente FROM Cliente c INNER JOIN ContaCliente cc INNER JOIN Conta cs AS c.idCliente=cc.idCliente AND cc.idConta=cs.idConta AND cs.ultimoSaldo > 2000;"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-62",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "AngularJS segue um modelo MVC. Qual a diretiva correta em AngularJS para ligar um elemento de entrada de dados da visão, como um campo input do tipo texto, a um elemento do modelo, como uma variável do tipo string?",
+  "options": [
+   "ngView",
+   "ngValue",
+   "ngBind",
+   "ngModel",
+   "ngLink"
+  ],
+  "answer": "D",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-63",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um modelo teórico do MapReduce pode ser resumido em duas funções, map e reduce. Essas funções são representadas na literatura, genericamente, com uma notação na forma:\nEntrada genérica -> Saída genérica A proposta original de MapReduce considerava que a função reduce teria o modelo:\nreduce(k2,list(v2)) -> list(v3)\nEnquanto implementações de terceiros usam o modelo:\nreduce(k2,list(v2)) -> list(k3,v3)\nO modelo para a função map, porém, é sempre o mesmo.\nQual é esse modelo?",
+  "options": [
+   "map(v1) -> list(k2,v2)",
+   "map(v1) -> k2,list(v2)",
+   "map(k1,v1) -> k2,list(v2)",
+   "map(k1,v1) -> k2,v2",
+   "map(k1,v1) -> list(k2,v2)"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-64",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um desenvolvedor de uma instituição bancária foi designado para tentar usar técnicas de aprendizado de máquina para, dado o saldo diário durante um ano de um cliente, classificá-lo como BOM ou MAU candidato a receber um cartão de crédito VIP. Para isso, a única informação que pode usar — e que ele recebeu — é um conjunto de treinamento com 50.000 clientes pré-classificados pelos seus gerentes, contendo 365 campos com os saldos diários e um campo com o número 1, caso o cliente fosse um BOM candidato, ou o número 0 (zero), caso fosse um MAU candidato. Essas respostas são consideradas corretas.\nConsiderando as práticas tradicionais de aprendizado de máquina, o desenvolvedor deve escolher um algoritmo",
+  "options": [
+   "supervisionado, porque humanos precisarão verificar a execução do algoritmo.",
+   "supervisionado, porque o conjunto de treinamento possui dados e rótulo, sendo necessário aprender a função que prediz o rótulo correto.",
+   "não supervisionado, porque humanos não precisarão verificar a execução do algoritmo.",
+   "não supervisionado, porque o conjunto de treinamento possui dados e rótulo, sendo necessário aprender a função que prediz o rótulo correto.",
+   "não supervisionado, porque, no futuro, os rótulos não estarão disponíveis."
+  ],
+  "answer": "B",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-65",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O seguinte item apresenta uma estrutura em formato JSON válido:",
+  "options": [
+   "{\nnomeCompleto: {\nnome: Fulano,\nsobrenome: de Tal},\nidade: 26,\nemail: {\nfulano@aqui.com.br,\nfulano@ali.com.br,\nfulano@la.com.br\n},\nendereco: {},\npreferencias: null\n}",
+   "{\nnomeCompleto: {\nnome: Fulano,\nsobrenome: de Tal},\nidade: 26,\nemail: [\nfulano@aqui.com.br,\nfulano@ali.com.br,\nfulano@la.com.br\n],\nendereco: {},\npreferencias: null\n}",
+   "{\n\"nomeCompleto\": {\n\"nome\": \"Fulano\",\n\"sobrenome\": \"de Tal\"},\n\"idade\": 26,\n\"email\": [\n\"fulano@aqui.com.br\",\n\"fulano@ali.com.br\",\n\"fulano@la.com.br\"\n],\n\"endereco\": {},\n\"preferencias\": null\n}",
+   "{\n\"nomeCompleto\": {\n\"nome\": \"Fulano\",\n\"sobrenome\": \"de Tal\"},\n\"idade\": 26,\n\"email\": {\n\"fulano@aqui.com.br\",\n\"fulano@ali.com.br\",\n\"fulano@la.com.br\"\n},\n\"endereco\": {},\n\"preferencias\": null\n}",
+   "{\n\"nomeCompleto\": {\n\"nome\": Fulano,\n\"sobrenome\": de Tal},\n\"idade\": 26,\n\"email\": {\nfulano@aqui.com.br,\nfulano@ali.com.br,\nfulano@la.com.br\n},\n\"endereco\": {},\n\"preferencias\": null\n}"
+  ],
+  "answer": "C",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ },
+ {
+  "id": "bb-2018-66",
+  "exam": "bb",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Escriturário",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considere o código Node.js apresentado a seguir:\nvar http = require('http');\nvar url = require('url');\nhttp.createServer(function (req, res) {\nres.setHeader(\"charset\", \"UTF-8\");\nres.writeHead(200, {'Content-Type': 'text/html'});\nres.write(\"<html><head><title>Query String</title></head><body>\");\nvar querystring = url.parse(req.url, true).query\nfor(var i in querystring){\nres.write(\"<p>\" + i + \": \" + querystring[i] + \"</p>\");\n}\nres.end(\"</body>\");\n}).listen(8080);\nConsidere, ainda, que a aplicação foi endereçada com a seguinte url (considere a url correta):\nhttp://example.com:8080/a.b?c=d&e=f&g\nO resultado obtido será:",
+  "options": [
+   "site: example.com\nport: 8080\nc: d\ne: f\ng:",
+   "example.com: 8080\nc: d\ne: f\ng:",
+   "example.com: 8080\nc: d\ne: f",
+   "c: d\ne: f",
+   "c: d\ne: f\ng:"
+  ],
+  "answer": "E",
+  "source": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/ESCRITUR%C3%81RIO%20-%20GABARITO%201.pdf",
+  "key": "https://inscricao.cesgranrio.com.br/storage.ashx?file=pdf/bb0118/bb0118_gab_alterado.pdf"
+ }
+]
