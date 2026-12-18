@@ -17,6 +17,7 @@ type Scope = {
 
 declare const LAINBIT_VERSION: string;
 declare const LAINBIT_FILES: string[];
+declare const LAINBIT_HOME: string;
 
 const scope = self as unknown as Scope;
 const prefix = "lainbit-offline-";
@@ -106,7 +107,7 @@ scope.addEventListener("fetch", (event) => {
   }
 
   if (request.mode === "navigate") {
-    event.respondWith(fresh(request, "./"));
+    event.respondWith(fresh(request, LAINBIT_HOME));
   } else if (address.pathname.startsWith("/chunks/")) {
     event.respondWith(settled(request));
   } else if (isFresh(address.pathname)) {

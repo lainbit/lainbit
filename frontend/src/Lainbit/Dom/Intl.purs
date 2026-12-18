@@ -1,4 +1,4 @@
-module Lainbit.Dom.Intl (number, decimal, list, longDay, longMonth, shortWeekday, fullDate, fullDay) where
+module Lainbit.Dom.Intl (number, decimal, fixed, list, longDay, longMonth, shortWeekday, fullDate, fullDay) where
 
 
 import Data.JSDate (JSDate)
@@ -17,6 +17,9 @@ number tag = Numbers.format (unsafePerformEffect (Numbers.new_ [ localeOf tag ])
 
 decimal :: String -> Number -> String
 decimal tag = Numbers.format (unsafePerformEffect (Numbers.new [ localeOf tag ] { maximumFractionDigits: 1 }))
+
+fixed :: String -> Number -> String
+fixed tag = Numbers.format (unsafePerformEffect (Numbers.new [ localeOf tag ] { minimumFractionDigits: 2, maximumFractionDigits: 2 }))
 
 list :: String -> Array String -> String
 list tag = Lists.format (unsafePerformEffect (Lists.new [ localeOf tag ] { style: "long", type: "conjunction" }))

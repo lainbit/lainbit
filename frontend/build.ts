@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { dirname } from "node:path";
 import { createHash } from "node:crypto";
 import {
   cpSync,
@@ -13,9 +14,6 @@ import {
 import * as esbuild from "esbuild";
 
 const workers = ["JavaScript", "Python", "Sql", "Lua", "Haskell", "Rust"];
-
-const english =
-  "A free study notebook for computer science: block notes, a path of whole courses, and spaced review.";
 
 const run = (command: string, ...args: string[]): void => {
   execFileSync(command, args, { stdio: "inherit" });
@@ -113,7 +111,6 @@ const worker = (name: string): Promise<unknown> =>
   });
 
 const shell = [
-  "./",
   "app.js",
   "style.css",
   "manifest.json",
@@ -131,15 +128,15 @@ const shell = [
   "box-done.svg",
 ];
 
-const offline = (): Promise<unknown> => {
-  const fonts = readdirSync("public/fonts").map((font) => `fonts/${font}/index.css`);
-  const chunks = readdirSync("public/chunks").map((chunk) => `chunks/${chunk}`);
-  const art = readdirSync("public/art").map((picture) => `art/${picture}`);
-  const files = [...shell, ...fonts, ...chunks, ...art];
+const offline = (folder: string, home: string, page: string): Promise<unknown> => {
+  const fonts = readdirSync(`${folder}/fonts`).map((font) => `fonts/${font}/index.css`);
+  const chunks = readdirSync(`${folder}/chunks`).map((chunk) => `chunks/${chunk}`);
+  const art = readdirSync(`${folder}/art`).map((picture) => `art/${picture}`);
+  const files = [home, ...shell, ...fonts, ...chunks, ...art];
   const hash = createHash("sha256");
 
-  for (const file of [...files.filter((file) => file !== "./"), "index.html"]) {
-    hash.update(readFileSync(`public/${file}`));
+  for (const file of [...shell, ...fonts, ...chunks, ...art, page]) {
+    hash.update(readFileSync(`${folder}/${file}`));
   }
 
   return esbuild.build({
@@ -150,27 +147,81 @@ const offline = (): Promise<unknown> => {
     define: {
       LAINBIT_VERSION: JSON.stringify(hash.digest("hex").slice(0, 12)),
       LAINBIT_FILES: JSON.stringify(files),
+      LAINBIT_HOME: JSON.stringify(home),
     },
-    outfile: "public/sw.js",
+    outfile: `${folder}/sw.js`,
     logLevel: "warning",
   });
 };
 
-const site = (): void => {
+type Landing = {
+  pages: (sources: {
+    roadmap: string;
+    translated: string;
+    questions: string;
+    sisu: string;
+  }) => () => { file: string; text: string }[];
+};
+
+const text = (file: string): string => readFileSync(file, "utf8");
+
+const door = (): Promise<unknown> =>
+  esbuild.build({
+    stdin: {
+      contents: `import { main } from "./output-es/Lainbit.Door/index.js"; main();`,
+      resolveDir: ".",
+    },
+    bundle: true,
+    minify: true,
+    format: "iife",
+    platform: "browser",
+    outfile: "site/door.js",
+    logLevel: "warning",
+  });
+
+const landing = async (): Promise<void> => {
+  const landing = (await import("./output-es/Lainbit.Landing/index.js")) as Landing;
+
+  const pages = landing.pages({
+    roadmap: text("public/roadmap.json"),
+    translated: text("public/roadmap.en.json"),
+    questions: text("public/questions/index.json"),
+    sisu: text("public/sisu/2026.json"),
+  })();
+
+  for (const { file, text } of pages) {
+    mkdirSync(dirname(`site/${file}`), { recursive: true });
+    writeFileSync(`site/${file}`, text);
+  }
+
+  await esbuild.build({
+    entryPoints: ["src/Landing.css"],
+    bundle: true,
+    minify: true,
+    target: ["chrome100", "firefox100", "safari15"],
+    external: ["*.webp", "*.svg"],
+    outfile: "site/landing.css",
+  });
+  await door();
+  mkdirSync("site/shots", { recursive: true });
+  for (const shot of globSync("../docs/*.webp")) {
+    copy(shot, `site/shots/${shot.split("/").pop()}`);
+  }
+};
+
+const site = async (): Promise<void> => {
   rmSync("site", { recursive: true, force: true });
   copy("public", "site");
-  const page = readFileSync("public/index.html", "utf8").replace(
-    "<title>",
-    '<meta name="storage" content="device" /><title>',
-  );
-  writeFileSync("site/index.html", page);
+  rmSync("site/index.html");
   writeFileSync(
-    "site/index.en.html",
-    page
-      .replace('lang="pt-BR"', 'lang="en"')
-      .replace("manifest.json", "manifest.en.json")
-      .replace(/name="description" content="[^"]*"/, `name="description" content="${english}"`),
+    "site/app.html",
+    readFileSync("public/index.html", "utf8").replace(
+      "<title>",
+      '<meta name="storage" content="device" /><meta name="robots" content="noindex" /><title>',
+    ),
   );
+  await landing();
+  await offline("site", "app", "app.html");
 };
 
 const build = async (): Promise<void> => {
@@ -179,7 +230,7 @@ const build = async (): Promise<void> => {
   await ffi();
   await app();
   await Promise.all(workers.map(worker));
-  await offline();
+  await offline("public", "./", "index.html");
 };
 
 if (process.argv.includes("check")) {
@@ -187,6 +238,6 @@ if (process.argv.includes("check")) {
 } else {
   await build();
   if (process.argv.includes("site")) {
-    site();
+    await site();
   }
 }

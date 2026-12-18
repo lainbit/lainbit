@@ -1,0 +1,410 @@
+module Lainbit.Landing (Page, pages) where
+
+import Prelude
+
+import Data.Argonaut.Core (Json, stringify)
+import Data.Argonaut.Encode (encodeJson)
+import Data.Array as Array
+import Data.Foldable (foldMap)
+import Data.Tuple (Tuple(..))
+import Effect (Effect)
+import Foreign.Object as Object
+import Lainbit.Landing.Facts (Sources, found)
+import Lainbit.Landing.Llms (llms, llmsFull)
+import Lainbit.Landing.Sisu (sisuPages)
+import Lainbit.Tone (trackTone)
+import Lainbit.Words.Landing (Card, Picture(..), Step, Words, english, portuguese)
+import React.Basic (JSX, empty)
+import React.Basic.DOM as R
+import React.Basic.DOM.SVG as SVG
+import React.Basic.DOM.Server (renderToStaticMarkup)
+
+type Page = { file :: String, text :: String }
+
+site :: String
+site = "https://lainbit.com"
+
+source :: String
+source = "https://github.com/lainbit/lainbit"
+
+pages :: Sources -> Effect (Array Page)
+pages sources = do
+  known <- found sources
+  let
+    sheets = sisuPages site known.sisu
+    addresses = [ "/", "/en" ] <> (sheets <#> _.address)
+  pure $
+    (sheets <#> \{ file, text } -> { file, text })
+      <>
+    [ { file: "index.html", text: render (portuguese known.facts) }
+    , { file: "en.html", text: render (english known.facts) }
+    , { file: "llms.txt", text: llms site known }
+    , { file: "llms-full.txt", text: llmsFull site known }
+    , { file: "robots.txt", text: robots }
+    , { file: "sitemap.xml", text: sitemap addresses }
+    ]
+
+robots :: String
+robots = "User-agent: *\nDisallow: /app\nSitemap: " <> site <> "/sitemap.xml\n"
+
+sitemap :: Array String -> String
+sitemap addresses =
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n"
+    <> foldMap entry addresses
+    <> "</urlset>\n"
+  where
+  entry address =
+    "  <url>\n    <loc>" <> site <> address <> "</loc>\n"
+      <> (if address == "/" || address == "/en" then alternate "pt-BR" "/" <> alternate "en" "/en" <> alternate "x-default" "/" else "")
+      <> "  </url>\n"
+  alternate tag address = "    <xhtml:link rel=\"alternate\" hreflang=\"" <> tag <> "\" href=\"" <> site <> address <> "\"/>\n"
+
+render :: Words -> String
+render words = "<!doctype html>" <> renderToStaticMarkup (document words)
+
+document :: Words -> JSX
+document words =
+  R.html
+    { lang: words.tag
+    , children:
+        [ R.head_ (heading words)
+        , R.body { className: "landing", children: body words }
+        ]
+    }
+
+heading :: Words -> Array JSX
+heading words =
+  [ R.meta { charSet: "utf-8" }
+  , R.meta { name: "viewport", content: "width=device-width, initial-scale=1" }
+  , R.title_ [ R.text words.title ]
+  , R.meta { name: "description", content: words.description }
+  , R.meta { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" }
+  , R.meta { name: "theme-color", content: "#14111a" }
+  , R.meta { name: "application-name", content: "lainbit" }
+  , R.link { rel: "canonical", href: site <> words.address }
+  , R.link { rel: "alternate", hrefLang: "pt-BR", href: site <> "/" }
+  , R.link { rel: "alternate", hrefLang: "en", href: site <> "/en" }
+  , R.link { rel: "alternate", hrefLang: "x-default", href: site <> "/" }
+  , R.link { rel: "alternate", type: "text/markdown", title: "llms.txt", href: site <> "/llms.txt" }
+  , R.link { rel: "icon", href: "/logo.svg", type: "image/svg+xml" }
+  , R.link { rel: "alternate icon", href: "/favicon.png" }
+  , R.link { rel: "apple-touch-icon", href: "/touch-icon.png" }
+  , R.meta { property: "og:type", content: "website" }
+  , R.meta { property: "og:site_name", content: "lainbit" }
+  , R.meta { property: "og:title", content: words.title }
+  , R.meta { property: "og:description", content: words.description }
+  , R.meta { property: "og:url", content: site <> words.address }
+  , R.meta { property: "og:image", content: site <> words.social.image }
+  , R.meta { property: "og:image:type", content: "image/jpeg" }
+  , R.meta { property: "og:image:width", content: "1200" }
+  , R.meta { property: "og:image:height", content: "630" }
+  , R.meta { property: "og:image:alt", content: words.social.alt }
+  , R.meta { property: "og:locale", content: words.social.locale }
+  , R.meta { property: "og:locale:alternate", content: if words.social.locale == "pt_BR" then "en_US" else "pt_BR" }
+  , R.meta { name: "twitter:card", content: "summary_large_image" }
+  , R.meta { name: "twitter:title", content: words.title }
+  , R.meta { name: "twitter:description", content: words.description }
+  , R.meta { name: "twitter:image", content: site <> words.social.image }
+  , R.meta { name: "twitter:image:alt", content: words.social.alt }
+  , R.link { rel: "stylesheet", href: "/fonts/gabarito/index.css" }
+  , R.link { rel: "stylesheet", href: "/fonts/onest/index.css" }
+  , R.link { rel: "stylesheet", href: "/landing.css" }
+  , R.script { src: "/door.js" }
+  , R.script { type: "application/ld+json", dangerouslySetInnerHTML: { __html: stringify (described words) } }
+  ]
+
+described :: Words -> Json
+described words =
+  encodeJson
+    { "@context": "https://schema.org"
+    , "@graph":
+        [ encodeJson
+            { "@type": "Organization"
+            , "@id": site <> "/#organization"
+            , name: "lainbit"
+            , url: site <> "/"
+            , logo: site <> "/icon-512.png"
+            , sameAs: [ source ]
+            }
+        , encodeJson
+            { "@type": "WebSite"
+            , "@id": site <> "/#website"
+            , name: "lainbit"
+            , url: site <> "/"
+            , inLanguage: [ "pt-BR", "en" ]
+            , publisher: reference "/#organization"
+            }
+        , encodeJson
+            { "@type": "WebPage"
+            , "@id": page <> "#page"
+            , url: page
+            , name: words.title
+            , description: words.description
+            , inLanguage: words.tag
+            , isPartOf: reference "/#website"
+            , primaryImageOfPage: { "@type": "ImageObject", url: site <> words.social.image, width: 1200, height: 630 }
+            , mainEntity: reference (words.address <> "#app")
+            }
+        , encodeJson
+            { "@type": "WebApplication"
+            , "@id": page <> "#app"
+            , name: "lainbit"
+            , url: site <> "/app"
+            , description: words.description
+            , inLanguage: words.tag
+            , applicationCategory: "EducationalApplication"
+            , operatingSystem: "Web"
+            , browserRequirements: "Requires JavaScript"
+            , isAccessibleForFree: true
+            , image: site <> words.shot.file
+            , screenshot: site <> words.shot.file
+            , featureList: words.steps.list <#> _.title
+            , publisher: reference "/#organization"
+            , offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" }
+            }
+        , encodeJson
+            { "@type": "FAQPage"
+            , "@id": page <> "#questions"
+            , inLanguage: words.tag
+            , mainEntity: words.questions.list <#> \{ question, answer } ->
+                { "@type": "Question"
+                , name: question
+                , acceptedAnswer: { "@type": "Answer", text: answer }
+                }
+            }
+        ]
+    }
+  where
+  page = site <> words.address
+  reference address = { "@id": site <> address }
+
+body :: Words -> Array JSX
+body words =
+  [ R.main_
+      [ hero words
+      , showcase words
+      , steps words
+      , course words
+      , extras words
+      , questions words
+      , closing words
+      ]
+  , colophon words
+  ]
+
+brand :: Words -> JSX
+brand words =
+  R.a
+    { className: "landing-brand"
+    , href: words.address
+    , children: [ R.img { src: "/logo.svg", alt: "", width: "34", height: "34" }, R.span_ [ R.text "lainbit" ] ]
+    }
+
+hero :: Words -> JSX
+hero words =
+  R.section
+    { className: "landing-hero"
+    , children:
+        [ R.header
+            { className: "landing-top"
+            , children:
+                [ brand words
+                , R.nav
+                    { className: "landing-nav"
+                    , children:
+                        [ R.a { href: words.other.address, hrefLang: words.other.tag, children: [ R.text words.other.name ] }
+                        , R.a { className: "landing-button is-small", href: "/app", children: [ R.text words.open ] }
+                        ]
+                    }
+                ]
+            }
+        , R.div
+            { className: "landing-hero-text"
+            , children:
+                [ R.h1_ [ R.text words.hero.title ]
+                , R.p { className: "landing-lead", children: [ R.text words.hero.lead ] }
+                , R.div
+                    { className: "landing-actions"
+                    , children:
+                        [ R.a { className: "landing-button", href: "/app", children: [ R.text words.hero.start ] }
+                        , R.a { className: "landing-button is-quiet", href: source, children: [ R.text words.hero.source ] }
+                        ]
+                    }
+                , if words.hero.logos then logos else empty
+                ]
+            }
+        , R.img { className: "landing-friend", src: "/scenery/night-friend.webp", alt: "", width: "340", height: "300" }
+        ]
+    }
+
+showcase :: Words -> JSX
+showcase words =
+  R.section
+    { className: "landing-showcase"
+    , children:
+        [ R.div
+            { className: "landing-showcase-stage"
+            , children:
+                [ R.p { className: "landing-note is-next", children: [ R.span_ [ R.text words.notes.next ], arrow ] }
+                , R.figure
+                    { className: "landing-shot"
+                    , children: [ R.img { src: words.shot.file, alt: words.shot.alt, width: "1456", height: "817" } ]
+                    }
+                , R.p { className: "landing-note is-finish", children: [ R.span_ [ R.text words.notes.finish ], arrow ] }
+                ]
+            }
+        , R.ul
+            { className: "landing-figures"
+            , children: words.figures <#> \figure ->
+                R.li_ [ R.strong_ [ R.text figure.value ], R.span_ [ R.text figure.label ] ]
+            }
+        ]
+    }
+
+arrow :: JSX
+arrow =
+  SVG.svg
+    { className: "landing-arrow"
+    , viewBox: "0 0 120 60"
+    , _aria: Object.singleton "hidden" "true"
+    , children:
+        [ SVG.path { d: "M6 10 C 30 44, 70 54, 108 40" }
+        , SVG.path { d: "M94 30 L 109 40 L 95 52" }
+        ]
+    }
+
+steps :: Words -> JSX
+steps words =
+  R.section
+    { className: "landing-section landing-steps"
+    , children:
+        [ R.h2_ [ R.text words.steps.title ]
+        , R.ol
+            { className: "landing-timeline"
+            , children: Array.mapWithIndex step words.steps.list
+            }
+        ]
+    }
+
+step :: Int -> Step -> JSX
+step index { title, text, picture } =
+  R.li_
+    [ R.span { className: "landing-dot", children: [ R.text (show (index + 1)) ] }
+    , R.div
+        { className: "landing-step-text"
+        , children: [ R.h3_ [ R.text title ], R.p_ [ R.text text ] ]
+        }
+    , pictured picture
+    ]
+
+pictured :: Picture -> JSX
+pictured = case _ of
+  Screen { file, alt } ->
+    R.figure
+      { className: "landing-step-shot"
+      , children: [ R.img { src: file, alt, width: "1440", height: "900", loading: "lazy" } ]
+      }
+  Sticker { art, tone } ->
+    R.figure
+      { className: "landing-sticker tone-" <> tone
+      , children: [ R.img { src: art, alt: "", width: "480", height: "400", loading: "lazy" } ]
+      }
+
+course :: Words -> JSX
+course words =
+  R.section
+    { className: "landing-section landing-course"
+    , children:
+        [ R.h2_ [ R.text words.course.title ]
+        , R.p { className: "landing-lead", children: [ R.text words.course.lead ] }
+        , R.ol
+            { className: "landing-cards"
+            , children: words.course.cards <#> card
+            }
+        ]
+    }
+
+card :: Card -> JSX
+card { name, note, summary, track } =
+  R.li
+    { className: "landing-card tone-" <> trackTone track
+    , children:
+        [ R.figure_ [ R.img { src: "/art/" <> track <> ".webp", alt: "", width: "480", height: "400", loading: "lazy" } ]
+        , R.div_
+            [ R.span_ [ R.text note ]
+            , R.h3_ [ R.text name ]
+            , R.p_ [ R.text summary ]
+            ]
+        ]
+    }
+
+logos :: JSX
+logos =
+  R.ul
+    { className: "landing-hero-logos"
+    , children: exams <#> \(Tuple file name) ->
+        R.li_ [ R.img { src: "/exams/" <> file, alt: name, height: "40" } ]
+    }
+  where
+  exams = [ Tuple "enem.svg" "ENEM", Tuple "fuvest.webp" "Fuvest", Tuple "unicamp.svg" "Unicamp" ]
+
+extras :: Words -> JSX
+extras words =
+  R.section
+    { className: "landing-section landing-extras"
+    , children: words.extras <#> \extra ->
+        R.article
+          { className: "landing-extra tone-" <> extra.tone
+          , children:
+              [ R.img { src: extra.art, alt: "", width: "480", height: "400", loading: "lazy" }
+              , R.h2_ [ R.text extra.title ]
+              , R.p_ [ R.text extra.text ]
+              ]
+          }
+    }
+
+questions :: Words -> JSX
+questions words =
+  R.section
+    { className: "landing-section landing-questions"
+    , id: "faq"
+    , children:
+        [ R.h2_ [ R.text words.questions.title ]
+        , R.div
+            { className: "landing-answers"
+            , children: words.questions.list <#> \{ question, answer } ->
+                R.details_
+                  [ R.summary_ [ R.h3_ [ R.text question ] ]
+                  , R.p_ [ R.text answer ]
+                  ]
+            }
+        ]
+    }
+
+closing :: Words -> JSX
+closing words =
+  R.section
+    { className: "landing-closing"
+    , children:
+        [ R.h2_ [ R.text words.closing.title ]
+        , R.p { className: "landing-lead", children: [ R.text words.closing.text ] }
+        , R.a { className: "landing-button", href: "/app", children: [ R.text words.closing.start ] }
+        ]
+    }
+
+colophon :: Words -> JSX
+colophon words =
+  R.footer
+    { className: "landing-bottom"
+    , children:
+        [ brand words
+        , R.p_ [ R.text words.footer.made ]
+        , R.nav_ $
+            (words.footer.links <#> \link -> R.a { href: link.address, children: [ R.text link.name ] })
+              <>
+            [ R.a { href: source, children: [ R.text words.footer.source ] }
+            , R.a { href: "/llms.txt", children: [ R.text "llms.txt" ] }
+            , R.a { href: words.other.address, hrefLang: words.other.tag, children: [ R.text words.other.name ] }
+            ]
+        ]
+    }
