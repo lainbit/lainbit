@@ -251,3 +251,9 @@
     animation: rise-in 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
   }
 }
+
+.places .exam-mark.is-sums {
+  background-image: url(art/Mathematics.webp);
+  background-position: -82px -13px;
+  background-size: 128px auto;
+}

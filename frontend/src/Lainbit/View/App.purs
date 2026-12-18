@@ -24,6 +24,7 @@ import Web.HTML (window)
 import Web.HTML.HTMLDocument as HTMLDocument
 import Web.HTML.Window as Window
 import Lainbit.Exam.Days as Days
+import Lainbit.Facts as Facts
 import Lainbit.Exam.Questions as Bank
 import Lainbit.Exam.Store as ExamStore
 import Lainbit.Language (isBrazilian)
@@ -63,6 +64,7 @@ import Lainbit.View.Parts (goalsDone)
 import Lainbit.View.Overview (mkOverview)
 import Lainbit.View.Start (start)
 import Lainbit.View.Review (mkReview)
+import Lainbit.View.Facts (mkFacts)
 import Lainbit.View.Room (lostRoom, mkRoom)
 import Lainbit.View.Shared (mkShared)
 import Lainbit.View.Sidebar (mkSidebar)
@@ -88,6 +90,7 @@ mkApp loaders = do
   journal <- mkJournal
   library <- mkLibrary
   review <- mkReview
+  facts <- mkFacts
   outliner <- mkOutliner
   overview <- mkOverview
   palette <- mkPalette
@@ -145,11 +148,15 @@ mkApp loaders = do
     copyReminder /\ setCopyReminder <- useState' savedReminder
     shelves /\ setShelves <- useState' []
     notice /\ setNotice <- useState' Nothing
+    factsLeft /\ setFactsLeft <- useState' 0
 
     let
       onError = setProblem <<< Just
       refreshPages = Api.run onError Api.pages setPages
       refreshStats = Api.run onError Api.stats (setStats <<< Just)
+      refreshFacts = do
+        day <- Route.todayIso
+        Facts.leftToday (fromMaybe 0 (Days.fromIso day)) >>= setFactsLeft
       updateTopic slug change = Api.run onError (Api.updateTopic slug change) \new -> do
         let finishedIn roadmap = Array.any (\t -> t.slug == slug && Exam.isFinished t) roadmap.topics
         setPlan new
@@ -271,6 +278,7 @@ mkApp loaders = do
 
     useEffect route do
       refreshStats
+      refreshFacts
       Lessons.load >>= setVisits
       setFinishedTopic Nothing
       case route of
@@ -458,6 +466,7 @@ mkApp loaders = do
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
+        Facts -> facts { onPracticed: refreshFacts }
         Overview -> keyed "overview" (overview { onError, studies, exam: examPlan, topics: plan.topics, examTopics, day: examDay })
         Page name -> maybe (page workspace name) topicScreen (topicNamed name)
         Shared code -> sharedPage { code, pages, onError, onKept: refreshPages }
@@ -518,7 +527,7 @@ mkApp loaders = do
               , onBeside: setSide <<< Just
               , fixed: fold
                   [ if isBrazilian then focusSwitch { focus, choose: setFocus } else empty
-                  , places { route, stats: waiting }
+                  , places { route, stats: waiting, facts: factsLeft }
                   , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
                   , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }
                   ]

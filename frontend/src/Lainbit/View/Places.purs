@@ -16,18 +16,20 @@ import Lainbit.Dom (onEscape)
 import Lainbit.Dom.Event (hits, onWindow)
 import Lainbit.Route (Route(..), href, onHashChange)
 import Lainbit.Words.App (words)
+import Lainbit.Words.Facts as FactWords
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
-type Props = { route :: Route, stats :: Maybe Stats }
+type Props = { route :: Route, stats :: Maybe Stats, facts :: Int }
 
 places :: Props -> JSX
-places { route, stats } = R.nav
+places { route, stats, facts } = R.nav
   { className: "exam-group places"
   , children:
       [ R.ul_
           [ place { label: words.journal, target: Journal, mark: "is-bear", isHere: route == Journal, extra: empty }
           , place { label: words.review, target: Review, mark: "is-cards", isHere: route == Review, extra: due }
+          , place { label: FactWords.words.place, target: Facts, mark: "is-sums", isHere: route == Facts, extra: if facts > 0 then R.span { className: "due", children: [ R.text (show facts) ] } else empty }
           , place { label: words.overview, target: Overview, mark: "is-map", isHere: route == Overview, extra: empty }
           ]
       ]
