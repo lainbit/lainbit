@@ -22,6 +22,7 @@
   padding-top: 56px;
 
   &.is-focused {
+    container: focus / inline-size;
     width: min(1280px, 100% - 40px);
   }
 

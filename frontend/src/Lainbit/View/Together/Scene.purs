@@ -64,7 +64,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
     [ R.div
       { className: "together-stage"
       , children:
-          [ grove { bloom: bloomed (if isFocusing then share else 1.0 - share), isFalling: not isFocusing && isRunning }
+          [ tree
           , R.div
               { className: "together-moon"
               , children:
@@ -98,9 +98,9 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
             [ R.div
                 { className: "together-clock"
                 , children:
-                    [ play
+                    [ R.div { className: "together-stage is-mini", children: [ tree ] }
                     , R.strong { role: "timer", children: [ R.text (face left) ] }
-                    , R.span_ [ R.text heading ]
+                    , R.div_ [ play, R.span_ [ R.text heading ] ]
                     ]
                 }
             , tools
@@ -109,13 +109,18 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
         }
     ]
 
+  tree = grove { bloom: bloomed (if isFocusing then share else 1.0 - share), isFalling: not isFocusing && isRunning }
+
   play = R.button { type: "button", className: "together-play", title: playing, _aria: Object.singleton "label" playing, onClick: handler_ Session.toggle, children: [ if isRunning then Icon.pause else Icon.play ] }
 
   member { id, name, card } = R.li
     { key: id
     , title: name
+    , style: named id
     , children: [ headOf card.tone, voice id card ]
     }
+
+  named id = R.css { "--bear": "bear-" <> id }
 
   voice id card = if card.live.voice then R.span { className: "together-voice" <> if Set.member id speaking then " is-speaking" else "", children: [ Icon.microphone ] } else empty
 
@@ -202,6 +207,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
   bear :: String -> Int -> Card -> JSX
   bear id waves card = R.span
     { className: "together-bear"
+    , style: named id
     , children:
         [ keyed (show waves) (R.img { className: if waves > 0 then "is-waving" else "", src: "friends/" <> card.tone <> "-" <> mood <> ".webp", alt: "", width: "300", height: "260", draggable: false })
         , if hasAnswered card then R.span { className: "together-check tone-" <> card.tone, title: words.answered, children: [ Icon.check ] } else empty

@@ -6,11 +6,13 @@ import Data.Array as Array
 import Data.Map as Map
 import Data.Maybe (Maybe(..), isJust, maybe)
 import Effect (Effect)
+import Effect.Ref as Ref
 import Effect.Timer (setTimeout)
 import Lainbit.Dom.Element (box, byId, scrollTo, withId)
 import Lainbit.Global (copyText)
 import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Route(..), addressOf, navigate)
+import Lainbit.Stage as Stage
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Session as Session
 import Lainbit.Together.Store (Outcome(..))
@@ -38,6 +40,11 @@ look = do
   isAway <- byId sceneId >>= maybe (pure false) (map (\{ bottom } -> bottom < 160.0) <<< box)
   pure { outcome, moment, isAway }
 
+isFocused :: View -> Boolean
+isFocused { outcome } = case outcome of
+  Inside { room, pictures } -> maybe false (\{ id } -> Map.member id pictures) (Room.presenter room)
+  _ -> false
+
 sheetOf :: View -> Maybe String
 sheetOf { outcome } = case outcome of
   Inside { room } -> _.question <$> room.sheet
@@ -58,8 +65,25 @@ mkTogether = do
     folded /\ setFolded <- useState' (Nothing :: Maybe Boolean)
 
     useEffectOnce do
-      look >>= setView <<< Just
-      Store.listen (look >>= setView <<< Just)
+      start <- look
+      setView (Just start)
+      wasFocused <- Ref.new (isFocused start)
+      isMoving <- Ref.new false
+      let
+        show' seen = do
+          Ref.write (isFocused seen) wasFocused
+          setView (Just seen)
+
+        refresh = do
+          seen <- look
+          before <- Ref.read wasFocused
+          if isFocused seen == before then show' seen
+          else do
+            Ref.write true isMoving
+            Stage.present do
+              Ref.write false isMoving
+              look >>= show'
+      Store.listen (Ref.read isMoving >>= flip unless refresh)
 
     useEffect code do
       addressOf (Together code) >>= setLink
