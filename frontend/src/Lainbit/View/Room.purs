@@ -127,15 +127,15 @@ room { topic, lesson, classroom, update, favourite, prefer, notes, speak, noteOf
                   , tool words.room.back Icon.back (Player.skip (-10))
                   , tool (if playing then words.room.pause else words.room.play) (if playing then Icon.pause else Icon.play) Player.toggle
                   , tool words.topic.speak Icon.microphone (when playing Player.toggle *> speak)
-                  , R.button
-                      { type: "button"
-                      , className: "room-stamp"
-                      , title: words.room.stampHint
-                      , onMouseDown: keepFocus
-                      , onClick: handler_ stamp
-                      , children: [ Icon.pencil, R.text (words.room.stamp (clock seconds)) ]
-                      }
                   ]
+              , R.button
+                  { type: "button"
+                  , className: "room-stamp"
+                  , title: words.room.stampHint
+                  , onMouseDown: keepFocus
+                  , onClick: handler_ stamp
+                  , children: [ Icon.pencil, R.span_ [ R.text words.room.stamp ], R.time_ [ R.text (clock seconds) ] ]
+                  }
               , R.div { className: "room-paper", children: [ notes ] }
               ]
           }

@@ -79,7 +79,7 @@ type Words =
       , pause :: String
       , play :: String
       , stampHint :: String
-      , stamp :: String -> String
+      , stamp :: String
       , lectures :: String -> String
       , next :: String
       , finish :: String
@@ -257,7 +257,7 @@ pt =
       , pause: "Pausar (Alt+K)"
       , play: "Tocar (Alt+K)"
       , stampHint: "Anotar neste minuto da aula (Alt+M)"
-      , stamp: \time -> "Anotar " <> time
+      , stamp: "Anotar neste minuto"
       , lectures: \title -> "Aulas de " <> title
       , next: "Próxima: "
       , finish: "Concluir "
@@ -447,7 +447,7 @@ en =
       , pause: "Pause (Alt+K)"
       , play: "Play (Alt+K)"
       , stampHint: "Note this moment of the lecture (Alt+M)"
-      , stamp: \time -> "Note at " <> time
+      , stamp: "Note this moment"
       , lectures: \title -> "Lectures in " <> title
       , next: "Next: "
       , finish: "Finish "

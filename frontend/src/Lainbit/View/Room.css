@@ -271,22 +271,36 @@
 }
 
 .room-stamp {
-  gap: 7px;
-  padding: 8px 13px 8px 10px;
-  border-radius: 13px;
-  background: color-mix(in srgb, var(--tone) 20%, var(--panel));
-  color: var(--tone);
-  font-size: 15px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+  gap: 10px;
+  justify-content: flex-start;
+  margin: 2px 14px 12px;
+  padding: 8px 8px 8px 16px;
+  border-radius: 999px;
+  background: var(--tone);
+  color: #17141f;
+  font-size: 16px;
+  font-weight: 650;
+  transition: background 140ms ease-out;
 
   &:hover {
-    background: color-mix(in srgb, var(--tone) 30%, var(--panel));
+    background: color-mix(in srgb, var(--tone) 82%, #fff);
+    color: #17141f;
   }
 
   & .icon {
-    width: 17px;
-    height: 17px;
+    width: 18px;
+    height: 18px;
+  }
+
+  & time {
+    margin-left: auto;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: #17141f;
+    color: #fbf7ef;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.4;
   }
 }
 
