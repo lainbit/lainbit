@@ -34,12 +34,13 @@ import Lainbit.Completion (Insertion (NewPage), Item (..), Match)
 import Lainbit.Completion qualified as Completion
 import Lainbit.Document (Caret (..), Doc (..), Edit (..), Place, Row (..), Span)
 import Lainbit.Document qualified as Document
+import Lainbit.Flashcard (Flashcard, flashcardsAt)
 import Lainbit.Format (Continuation (..), Frame (..), Kind, Style)
 import Lainbit.Format qualified as Format
 import Lainbit.History (History (..))
 import Lainbit.History qualified as History
 import Lainbit.Markup (Token, tokenize)
-import Lainbit.Outline (Block)
+import Lainbit.Outline (Block (..))
 import Lainbit.Properties (Properties)
 
 data Model = Model
@@ -447,6 +448,7 @@ data Line = Line
   , field :: Maybe Field
   , fold :: Fold
   , selected :: Bool
+  , cards :: [Flashcard]
   }
   deriving stock (Show, Eq)
 
@@ -490,7 +492,13 @@ screen model =
         , field = fieldOf model r <$> find ((== r.rowId) . (.row)) model.focus
         , fold = foldOf r
         , selected = r.rowId `Set.member` chosen
+        , cards = cardsOf (Document.spanRows (Document.single r.rowId) doc)
         }
+
+    cardsOf :: [Row] -> [Flashcard]
+    cardsOf rows = case [Block {indent = r.indent, text = r.text} | r <- rows] of
+      question : answer -> flashcardsAt question answer
+      [] -> []
 
     contentOf :: Text -> Content
     contentOf source

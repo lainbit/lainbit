@@ -12,6 +12,7 @@ module Lainbit.Notes
   , backlinks
   , Card (..)
   , allCards
+  , solution
   , cardPrefix
   , relink
   ) where
@@ -23,10 +24,10 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import GHC.Generics (Generic)
 import Lainbit.Calendar (dayOf)
+import Lainbit.Flashcard (Flashcard (..), Option (..), flashcards)
+import Lainbit.Format (Kind (Done, Task), prefix)
 import Lainbit.Outline
   ( Block (..)
-  , Flashcard (..)
-  , flashcards
   , pageLinks
   , pageProperties
   , renameLinks
@@ -103,9 +104,15 @@ data Card = Card
   , page :: PageName
   , front :: Text
   , back :: [Block]
+  , options :: Maybe [Option]
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)
+
+solution :: Card -> [Block]
+solution card = foldMap (map alternative) card.options <> card.back
+  where
+    alternative option = Block {indent = 0, text = prefix (if option.right then Done else Task) <> option.text}
 
 cardPrefix :: PageName -> Text
 cardPrefix name = nameKey name <> "::"
@@ -121,7 +128,9 @@ relink old new page =
 allCards :: [Page] -> [Card]
 allCards pages =
   Map.elems . Map.fromList $
-    [ (identifier, Card {cardId = identifier, page = p.name, front = f.front, back = f.back})
+    [ ( identifier
+      , Card {cardId = identifier, page = p.name, front = f.front, back = f.back, options = f.options}
+      )
     | p <- pages
     , f <- flashcards p.blocks
     , let identifier = cardPrefix p.name <> f.front

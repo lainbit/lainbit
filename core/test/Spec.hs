@@ -8,6 +8,7 @@ import Data.Text qualified as T
 import Data.Time.Calendar (Day, addDays, diffDays, fromGregorian)
 import EditorSpec qualified
 import Lainbit.Curriculum (curriculum, essentials, stepOf)
+import Lainbit.Flashcard
 import Lainbit.Notes (Backlink (..), Page (..), backlinks)
 import Lainbit.Outline
 import Lainbit.Progress
@@ -65,7 +66,27 @@ main = hspec $ do
 
     it "uses the children of a #card block as its answer" $
       flashcards [Block 0 "O que é um functor? #card", Block 1 "fmap", Block 2 "leis", Block 0 "fora"]
-        `shouldBe` [Flashcard "O que é um functor?" [Block 0 "fmap", Block 1 "leis"]]
+        `shouldBe` [Flashcard "O que é um functor?" [Block 0 "fmap", Block 1 "leis"] Nothing]
+
+    it "ignores a question without an answer" $
+      flashcards [Block 0 "pergunta #card", Block 1 " "] `shouldBe` []
+
+    it "makes one card for each blank" $
+      flashcards [Block 0 "{{DNA}} vira {{RNA}} #card", Block 1 "transcrição"]
+        `shouldBe` [ Flashcard "{{?}} vira RNA" [Block 0 "{{DNA}} vira RNA", Block 0 "transcrição"] Nothing
+                   , Flashcard "DNA vira {{?}}" [Block 0 "DNA vira {{RNA}}", Block 0 "transcrição"] Nothing
+                   ]
+
+    it "does not look for blanks inside code and formulas" $
+      flashcards [Block 0 "`{{a}}` e $x^{{2}}$ #card"] `shouldBe` []
+
+    it "asks with options when exactly one is right" $ do
+      let asked answers = flashcards (Block 0 "2 + 2? #card" : map (Block 1) answers)
+      asked ["TODO 3", "DONE 4", "conta"]
+        `shouldBe` [Flashcard "2 + 2?" [Block 0 "conta"] (Just [Option "3" False, Option "4" True])]
+      map (.options) (asked ["TODO 3", "TODO 4"]) `shouldBe` [Nothing]
+      map (.options) (asked ["DONE 3", "DONE 4"]) `shouldBe` [Nothing]
+      map (.options) (asked ["DONE 4"]) `shouldBe` [Nothing]
 
   describe "Notes" $
     it "backlinks ignore case and the page itself" $

@@ -6,12 +6,14 @@ import Blocks (outline)
 import Control.Monad (forM_, unless, void, when)
 import Data.Foldable (for_)
 import Data.Text (Text)
+import Data.Text qualified as T
 import Gallery (Picture (..))
 import Gallery qualified
 import Goals (space)
 import Lainbit.Calendar (titleOf)
+import Lainbit.Flashcard (hidden)
 import Lainbit.Markup (tokenize)
-import Lainbit.Notes (Card (..))
+import Lainbit.Notes (Card (..), solution)
 import Lainbit.Srs (Grade (..))
 import Lainbit.Wrap qualified as Wrap
 import Look (Look (..), Shades (..), Tone (..))
@@ -72,7 +74,7 @@ reviewView app state room shades look = do
       space 28
       front app room shades look (not (null rest)) card
       if state.exam.revealed
-        then back app room shades look card
+        then back app room look card
         else do
           space 16
           pressed <- buttonWide room.column (wideSkin Look.accent) Nothing "Mostrar resposta  (espaço)"
@@ -93,7 +95,11 @@ steps state width tone shades left = void $ canvas (fixedWH width 12) draw
 
 front :: App -> Room -> Shades -> Look -> Bool -> Card -> NanoUI ()
 front app room shades look hasMore card = do
-  rows <- Wrap.wrap Prose.measure inner (Prose.proseRuns Look.paper ink (tokenize card.front))
+  rows <-
+    Wrap.wrap
+      Prose.measure
+      inner
+      (Prose.proseRuns Look.paper ink (tokenize (T.replace hidden "_____" card.front)))
   let lettering = Prose.lineHeight ink * fromIntegral (length rows)
       height = max 420 (246 + 34 + lettering + 36)
   linked <- slab app room shades look hasMore height $ do
@@ -135,11 +141,11 @@ slab app room shades look hasMore height body = layersWith (fixedWH room.column 
   where
     spare = if hasMore then 28 else 0
 
-back :: App -> Room -> Shades -> Look -> Card -> NanoUI ()
-back app room shades look card = do
+back :: App -> Room -> Look -> Card -> NanoUI ()
+back app room look card = do
   space 16
   columnWith (fixedW room.column . fitH . gap 0 . tight) $ do
-    outline app room.column look.tone.color card.back
+    outline app room.column look.tone.color (solution card)
     space 28
     rowWith (gap 8 . tight) . forM_ grades $ \(grade, label, key, color) -> withKey label $ do
       pressed <-

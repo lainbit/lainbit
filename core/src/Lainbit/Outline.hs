@@ -7,8 +7,6 @@ module Lainbit.Outline
   , renameLinks
   , pageProperties
   , withoutProperties
-  , Flashcard (..)
-  , flashcards
   ) where
 
 import Data.Aeson (FromJSON, ToJSON)
@@ -138,23 +136,3 @@ pageProperties = \case
 
 withoutProperties :: Text -> Text
 withoutProperties = T.intercalate "\n" . filter (isNothing . Properties.property) . T.splitOn "\n"
-
-data Flashcard = Flashcard
-  { front :: Text
-  , back :: [Block]
-  }
-  deriving stock (Show, Eq)
-
-flashcards :: [Block] -> [Flashcard]
-flashcards [] = []
-flashcards (b : rest)
-  | isCard && not (null children) =
-      Flashcard {front = question, back = normalize children} : flashcards rest
-  | otherwise = flashcards rest
-  where
-    isCard = "#card" `elem` T.words b.text
-    question = T.strip (T.replace "#card" "" (withoutProperties b.text))
-    children =
-      [ Block {indent = c.indent - b.indent - 1, text = withoutProperties c.text}
-      | c <- takeWhile (\c -> c.indent > b.indent) rest
-      ]
