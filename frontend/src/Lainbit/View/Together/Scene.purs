@@ -42,7 +42,7 @@ type Scene =
   , link :: String
   , quit :: Effect Unit
   , grove :: Grove -> JSX
-  , question :: Maybe { isOpen :: Boolean, toggle :: Effect Unit }
+  , question :: Maybe { isWaiting :: Boolean, open :: Effect Unit }
   , doing :: JSX
   , shown :: Maybe JSX
   }
@@ -116,11 +116,8 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
   member { id, name, card } = R.li
     { key: id
     , title: name
-    , style: named id
     , children: [ headOf card.tone, voice id card ]
     }
-
-  named id = R.css { "--bear": "bear-" <> id }
 
   voice id card = if card.live.voice then R.span { className: "together-voice" <> if Set.member id speaking then " is-speaking" else "", children: [ Icon.microphone ] } else empty
 
@@ -159,7 +156,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
           else tool { isOn: live.screen, kind: "is-screen", icon: Icon.screen, label: if live.screen then words.hideScreen else words.showScreen, act: Stage.toggleScreen }
         , if not Media.canRecord then empty
           else tool { isOn: live.recording, kind: "is-record", icon: Icon.record, label: if live.recording then words.endRecord else words.record, act: Stage.toggleRecording }
-        , foldMap (\{ isOpen, toggle } -> tool { isOn: isOpen, kind: "is-question", icon: Icon.choices, label: words.question, act: toggle }) question
+        , foldMap (\{ isWaiting, open } -> tool { isOn: isWaiting, kind: "is-question", icon: Icon.choices, label: if isWaiting then words.answer else words.question, act: open }) question
         ]
     }
 
@@ -207,7 +204,6 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
   bear :: String -> Int -> Card -> JSX
   bear id waves card = R.span
     { className: "together-bear"
-    , style: named id
     , children:
         [ keyed (show waves) (R.img { className: if waves > 0 then "is-waving" else "", src: "friends/" <> card.tone <> "-" <> mood <> ".webp", alt: "", width: "300", height: "260", draggable: false })
         , if hasAnswered card then R.span { className: "together-check tone-" <> card.tone, title: words.answered, children: [ Icon.check ] } else empty

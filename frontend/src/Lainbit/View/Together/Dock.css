@@ -304,11 +304,43 @@
   }
 }
 
+.together-grip {
+  display: none;
+}
+
 @container (min-width: 960px) {
+  .together-grip {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -24px;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    outline: none;
+    cursor: col-resize;
+    touch-action: none;
+    user-select: none;
+
+    &::before {
+      width: 5px;
+      height: 56px;
+      border-radius: 3px;
+      background: #584f76;
+      transition: height 200ms cubic-bezier(0.3, 1.5, 0.5, 1), background-color 160ms;
+      content: "";
+    }
+
+    &:is(:hover, :focus-visible, .is-pulled)::before {
+      height: 96px;
+      background: var(--tone);
+    }
+  }
+
   .together:has(> .together-dock) {
     display: grid;
     grid-template-rows: auto 1fr;
-    grid-template-columns: minmax(0, 1fr) 340px;
+    grid-template-columns: minmax(0, 1fr) clamp(280px, var(--talk, 340px), 50%);
     gap: 0 24px;
     padding: 0 28px 0 0;
   }

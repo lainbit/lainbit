@@ -79,7 +79,7 @@
     }
   }
 
-  @container (min-width: 700px) {
+  @container (min-width: 660px) {
     position: absolute;
     top: 96px;
     right: 0;
@@ -312,34 +312,6 @@
     view-transition-name: grove;
   }
 
-  & :is(.together-time, .together-clock strong) {
-    view-transition-name: clock;
-  }
-
-  & .together-play {
-    view-transition-name: play;
-  }
-
-  & :is(.together-bear, .together-crowd li) {
-    view-transition-name: var(--bear);
-  }
-
-  & .together-tools .is-voice {
-    view-transition-name: tool-voice;
-  }
-
-  & .together-tools .is-screen {
-    view-transition-name: tool-screen;
-  }
-
-  & .together-tools .is-record {
-    view-transition-name: tool-record;
-  }
-
-  & .together-tools .is-question {
-    view-transition-name: tool-question;
-  }
-
   & .together-screen {
     view-transition-name: screen;
   }
@@ -348,52 +320,137 @@
     view-transition-name: dock;
   }
 
+  & .together-moon {
+    view-transition-name: clock;
+  }
+
+  & .together-friends {
+    view-transition-name: friends;
+  }
+
+  & .scattered {
+    view-transition-name: petals;
+  }
+
   & .grove-tuft {
     transition: none;
   }
 
   &::view-transition-group(*) {
-    animation-duration: 760ms;
-    animation-timing-function: cubic-bezier(0.4, 0.05, 0.1, 1);
+    animation-duration: 900ms;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.15, 1);
   }
 
-  &::view-transition-old(*), &::view-transition-new(*) {
-    height: 100%;
-    object-fit: contain;
+  &::view-transition-old(root) {
+    animation: vanish 180ms ease-out both;
   }
 
-  &::view-transition-old(root), &::view-transition-new(root) {
-    height: auto;
-    animation-duration: 380ms;
-  }
-
-  &::view-transition-group(root) {
-    z-index: -2;
+  &::view-transition-new(root) {
+    animation: appear 260ms 60ms ease-out both;
   }
 
   &::view-transition-group(screen) {
-    z-index: -1;
+    z-index: 1;
   }
 
-  &::view-transition-old(screen):only-child {
-    animation: together-sink 420ms cubic-bezier(0.5, 0, 0.8, 0.4) both;
+  &::view-transition-group(grove) {
+    z-index: 2;
+  }
+
+  &::view-transition-group(clock), &::view-transition-group(friends), &::view-transition-group(petals) {
+    z-index: 3;
+  }
+
+  &::view-transition-old(clock), &::view-transition-old(friends) {
+    animation: vanish 160ms ease-out both;
+  }
+
+  &::view-transition-new(clock) {
+    animation: appear 260ms 640ms ease-out both;
+  }
+
+  &::view-transition-new(friends) {
+    animation: together-pop 340ms 560ms cubic-bezier(0.25, 1.5, 0.45, 1) both;
+    transform-origin: 50% 100%;
+  }
+
+  &::view-transition-new(petals) {
+    animation: none;
+  }
+
+  &::view-transition-old(grove), &::view-transition-new(grove) {
+    height: 100%;
+  }
+
+  &::view-transition-image-pair(grove) {
+    animation: together-swing 900ms cubic-bezier(0.4, 0, 0.3, 1) both;
   }
 
   &::view-transition-new(screen):only-child {
-    animation: together-open 620ms 140ms cubic-bezier(0.2, 1.15, 0.35, 1) both;
+    animation: together-shine 820ms 80ms cubic-bezier(0.55, 0, 0.2, 1) both;
+  }
+
+  &::view-transition-old(screen):only-child {
+    animation: together-set 620ms cubic-bezier(0.6, 0, 0.3, 1) both;
+  }
+
+  &.is-back .together-bar :is(.together-clock strong, .together-clock > div:last-child, .together-tools button, .together-crowd li),
+  &.is-away .together-scene:not(.is-focused) .together-tools button {
+    animation: together-pop 440ms calc(420ms + var(--turn, 0) * 45ms) cubic-bezier(0.25, 1.5, 0.45, 1) backwards;
+  }
+
+  & :is(.together-tools button, .together-crowd li) {
+    &:nth-child(2) {
+      --turn: 1;
+    }
+
+    &:nth-child(3) {
+      --turn: 2;
+    }
+
+    &:nth-child(4) {
+      --turn: 3;
+    }
+
+    &:nth-child(n + 5) {
+      --turn: 4;
+    }
   }
 }
 
-@keyframes together-open {
+@keyframes together-shine {
+  from {
+    clip-path: circle(0 at var(--spread-x) var(--spread-y));
+  }
+
+  to {
+    clip-path: circle(var(--spread-reach) at var(--spread-x) var(--spread-y));
+  }
+}
+
+@keyframes together-set {
+  from {
+    clip-path: circle(var(--spread-reach) at var(--spread-x) var(--spread-y));
+  }
+
+  to {
+    clip-path: circle(0 at var(--spread-x) var(--spread-y));
+  }
+}
+
+@keyframes together-swing {
+  45% {
+    transform: translateY(-46px) rotate(-7deg);
+  }
+
+  80% {
+    transform: translateY(5px) rotate(2deg);
+  }
+}
+
+@keyframes together-pop {
   from {
     opacity: 0;
-    transform: translateY(40px) scale(0.86);
-  }
-}
-
-@keyframes together-sink {
-  to {
-    opacity: 0;
-    transform: translateY(40px) scale(0.86);
+    transform: translateY(16px) scale(0.6);
   }
 }

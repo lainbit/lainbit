@@ -276,7 +276,34 @@ fold update = do
     play [ "is-folding" ] (flushed update) (for_ cover unnaming)
 
 present :: Effect Unit -> Effect Unit
-present update = play [ "is-presenting" ] (flushed update) (pure unit)
+present update = do
+  before <- scenery
+  play [ "is-presenting", if isJust before.screen then "is-away" else "is-back" ] (move before) (pure unit)
+  where
+  scenery = do
+    page <- wholePage
+    moon <- first ".together-stage:not(.is-mini) .grove-moon" page >>= traverse box
+    screen <- first ".together-screen" page >>= traverse box
+    pure { moon, screen }
+
+  move before = do
+    flushed update
+    liftEffect do
+      after <- scenery
+      for_ (before.moon <|> after.moon) \moon -> do
+        for_ (before.screen <|> after.screen) (aim (middle moon))
+        when (isJust before.moon) (scatter (middle moon) 40 (moon.width * 0.75))
+
+  aim moon screen = do
+    everything <- root
+    let
+      x = moon.x - screen.left
+      y = moon.y - screen.top
+      across = max x (screen.width - x)
+      down = max y (screen.height - y)
+    style "--spread-x" (pixels x) everything
+    style "--spread-y" (pixels y) everything
+    style "--spread-reach" (pixels (sqrt (across * across + down * down))) everything
 
 deal :: Throw -> Effect Unit -> Effect Unit
 deal throw update = play [ "is-dealing", way ] (flushed update) (pure unit)

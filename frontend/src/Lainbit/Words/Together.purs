@@ -70,6 +70,9 @@ type Words =
   , voiceDenied :: String
   , showingMine :: String
   , question :: String
+  , answer :: String
+  , resizeTalk :: String
+  , close :: String
   , screenOf :: String -> String
   , enlarge :: String
   , recordedBy :: Array String -> String
@@ -143,6 +146,9 @@ pt =
   , voiceDenied: "O navegador bloqueou o microfone. Libere no cadeado ao lado do endereço e toque em Falar de novo."
   , showingMine: "Sua tela está aparecendo para a turma"
   , question: "Questão"
+  , answer: "Responder"
+  , resizeTalk: "Arraste para mudar a largura do chat"
+  , close: "Fechar"
   , screenOf: \name -> name <> " está mostrando a tela"
   , enlarge: "Tela cheia"
   , recordedBy: \names -> joinWith " e " names <> if Array.length names == 1 then " está gravando a sala" else " estão gravando a sala"
@@ -213,6 +219,9 @@ en =
   , voiceDenied: "The browser blocked the microphone. Allow it from the lock next to the address and press Talk again."
   , showingMine: "Your screen is showing to the group"
   , question: "Question"
+  , answer: "Answer"
+  , resizeTalk: "Drag to change the chat width"
+  , close: "Close"
   , screenOf: \name -> name <> " is sharing the screen"
   , enlarge: "Full screen"
   , recordedBy: \names -> joinWith " and " names <> if Array.length names == 1 then " is recording the room" else " are recording the room"

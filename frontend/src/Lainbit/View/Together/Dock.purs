@@ -3,9 +3,10 @@ module Lainbit.View.Together.Dock (mkDock) where
 import Prelude
 
 import Data.Array as Array
-import Data.Foldable (any)
+import Data.Foldable (any, foldMap)
 import Data.Maybe (Maybe(..))
 import Data.String (trim)
+import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Dom (onEdit)
 import Lainbit.Dom.Element (scrollTo, withId)
@@ -15,8 +16,8 @@ import Lainbit.Together.Room (Kind(..), Line, Room)
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Session as Session
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Together.Grip (mkGrip)
 import Lainbit.View.Together.Head (headOf, peeking)
-import Lainbit.View.Together.Question (questionId)
 import Lainbit.View.Together.Scene (sceneId)
 import Lainbit.View.Together.Sticker as Sticker
 import Lainbit.Words.Together (words)
@@ -27,11 +28,12 @@ import React.Basic.Hooks (Component, component, memo', reactComponent, useState'
 import React.Basic.Hooks as React
 import Unsafe.Reference (unsafeRefEq)
 
-mkDock :: Component { room :: Room, moment :: Number, isAway :: Boolean, hasQuestion :: Boolean }
+mkDock :: Component { room :: Room, moment :: Number, isAway :: Boolean, answer :: Maybe (Effect Unit) }
 mkDock = do
   history <- mkHistory
   stickers <- mkStickers
-  component "TogetherDock" \{ room, moment, isAway, hasQuestion } -> React.do
+  grip <- mkGrip
+  component "TogetherDock" \{ room, moment, isAway, answer } -> React.do
     draft /\ setDraft <- useState' ""
     isOpen /\ setOpen <- useState' false
 
@@ -49,7 +51,8 @@ mkDock = do
       { className: "together-dock tone-" <> room.me.tone
       , _aria: Object.singleton "label" words.talk
       , children:
-          [ R.h2_ [ R.text words.talk ]
+          [ grip {}
+          , R.h2_ [ R.text words.talk ]
           , R.div
               { className: "together-history" <> if isOpen then " is-open" else ""
               , children: [ history { self: room.self, tone: room.me.tone, talk: room.talk } ]
@@ -79,8 +82,7 @@ mkDock = do
                       , children: [ Icon.chevron ]
                       }
                   , if isAway then R.button { type: "button", className: "together-jump is-time", title: words.toTree, onClick: handler_ (withId sceneId (scrollTo "start")), children: [ R.text (face (Room.leftAt moment room.clock)) ] }
-                    else if not hasQuestion then empty
-                    else R.button { type: "button", className: "together-jump", onClick: handler_ (withId questionId (scrollTo "start")), children: [ R.text "Questão" ] }
+                    else foldMap (\act -> R.button { type: "button", className: "together-jump", onClick: handler_ act, children: [ R.text words.answer ] }) answer
                   ]
               }
           ]

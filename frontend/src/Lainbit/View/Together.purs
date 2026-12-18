@@ -4,11 +4,11 @@ import Prelude
 
 import Data.Array as Array
 import Data.Map as Map
-import Data.Maybe (Maybe(..), isJust, maybe)
+import Data.Maybe (Maybe(..), isJust, isNothing, maybe)
 import Effect (Effect)
 import Effect.Ref as Ref
 import Effect.Timer (setTimeout)
-import Lainbit.Dom.Element (box, byId, scrollTo, withId)
+import Lainbit.Dom.Element (box, byId)
 import Lainbit.Global (copyText)
 import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Route(..), addressOf, navigate)
@@ -21,9 +21,11 @@ import Lainbit.Types (Topic)
 import Lainbit.View.Together.Dock (mkDock)
 import Lainbit.View.Together.Grove (mkGrove)
 import Lainbit.View.Together.Lobby (mkLobby)
-import Lainbit.View.Together.Question (mkQuestion, questionId)
+import Lainbit.View.Together.Modal (mkModal)
+import Lainbit.View.Together.Question (mkQuestion)
 import Lainbit.View.Together.Scene (mkDoing, scene, sceneId)
 import Lainbit.View.Together.Screen (mkScreen)
+import Lainbit.Words.Together (words)
 import React.Basic (empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useState', (/\))
@@ -45,14 +47,10 @@ isFocused { outcome } = case outcome of
   Inside { room, pictures } -> maybe false (\{ id } -> Map.member id pictures) (Room.presenter room)
   _ -> false
 
-sheetOf :: View -> Maybe String
-sheetOf { outcome } = case outcome of
-  Inside { room } -> _.question <$> room.sheet
-  _ -> Nothing
-
 mkTogether :: Component Props
 mkTogether = do
   question <- mkQuestion
+  modal <- mkModal
   lobby <- mkLobby
   dock <- mkDock
   doing <- mkDoing
@@ -62,7 +60,7 @@ mkTogether = do
     view /\ setView <- useState' Nothing
     copied /\ setCopied <- useState' false
     link /\ setLink <- useState' ""
-    folded /\ setFolded <- useState' (Nothing :: Maybe Boolean)
+    isAsking /\ setAsking <- useState' false
 
     useEffectOnce do
       start <- look
@@ -93,10 +91,6 @@ mkTogether = do
         _ -> pure unit
       pure (pure unit)
 
-    useEffect (view >>= sheetOf) do
-      setFolded Nothing
-      pure (pure unit)
-
     let
       invite = do
         copyText link
@@ -111,11 +105,8 @@ mkTogether = do
         let
           { room } = session
           canAsk = isBrazilian && (isJust room.sheet || not (Array.null topics))
-          hasQuestion = canAsk && maybe (isJust room.sheet) not folded
-
-          toggleQuestion = do
-            setFolded (Just hasQuestion)
-            unless hasQuestion (void (setTimeout 60 (withId questionId (scrollTo "start"))))
+          isWaiting = canAsk && maybe false (\sheet -> not sheet.shown && isNothing (Room.pickOf sheet room.me)) room.sheet
+          ask = setAsking true
         in
           R.div
             { className: "together"
@@ -128,14 +119,14 @@ mkTogether = do
                     , link
                     , quit
                     , grove
-                    , question: if canAsk then Just { isOpen: hasQuestion, toggle: toggleQuestion } else Nothing
+                    , question: if canAsk then Just { isWaiting, open: ask } else Nothing
                     , doing: keyed room.me.doing (doing { saved: room.me.doing })
                     , shown: case Room.presenter room of
                         Just { id, card } -> (\stream -> screen { name: card.name, tone: card.tone, isMine: id == room.self, stream }) <$> Map.lookup id session.pictures
                         Nothing -> Nothing
                     }
-                , if hasQuestion then question { room, topics, today, touch } else empty
-                , dock { room, moment, isAway, hasQuestion }
+                , dock { room, moment, isAway, answer: if isWaiting then Just ask else Nothing }
+                , if canAsk && isAsking then modal { label: words.question, close: setAsking false, content: question { room, topics, today, touch } } else empty
                 ]
             }
 

@@ -1,4 +1,4 @@
-module Lainbit.View.Together.Question (mkQuestion, questionId) where
+module Lainbit.View.Together.Question (mkQuestion) where
 
 import Prelude
 
@@ -35,9 +35,6 @@ isSame old new =
     && old.today == new.today
     && unsafeRefEq old.topics new.topics
     && unsafeRefEq old.touch new.touch
-
-questionId :: String
-questionId = "together-question"
 
 mkQuestion :: Component Props
 mkQuestion = map element $ memo' isSame $ reactComponent "TogetherQuestion" \{ room, topics, today, touch } -> React.do
@@ -182,8 +179,7 @@ mkQuestion = map element $ memo' isSame $ reactComponent "TogetherQuestion" \{ r
       }
 
   pure $ R.section
-    { id: questionId
-    , className: "exam together-question tone-" <> room.me.tone
+    { className: "exam together-question tone-" <> room.me.tone
     , children:
         [ R.h2_ [ R.text (if isJust room.sheet then "Todo mundo na mesma questão" else "Que tal uma questão juntos?") ]
         , if Array.null shelves && problem == Nothing then R.p { className: "muted", role: "status", children: [ R.text "Carregando os assuntos…" ] }
