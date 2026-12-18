@@ -17,7 +17,7 @@ if ! command -v happy >/dev/null; then
 fi
 
 cd /work
-echo enable_exec_static_tramp=no > /work/config.site
+echo enable_exec_static_tramp=no >/work/config.site
 export CONFIG_SITE=/work/config.site
 if [ ! -d ghc-$VERSION ]; then
     curl -sSL https://downloads.haskell.org/ghc/$VERSION/ghc-$VERSION-src.tar.xz | tar xJ

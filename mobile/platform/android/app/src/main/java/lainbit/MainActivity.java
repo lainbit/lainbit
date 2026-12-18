@@ -18,7 +18,8 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.window.OnBackInvokedDispatcher;
 
-public final class MainActivity extends Activity implements View.OnClickListener, View.OnLayoutChangeListener, Runnable {
+public final class MainActivity
+        extends Activity implements View.OnClickListener, View.OnLayoutChangeListener, Runnable {
     static {
         System.loadLibrary("lainbit");
     }
@@ -60,13 +61,13 @@ public final class MainActivity extends Activity implements View.OnClickListener
         super.onCreate(state);
         session = start(getFilesDir().getAbsolutePath());
         getWindow().getDecorView().setOnApplyWindowInsetsListener((view, insets) -> {
-            Insets bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
+            Insets bars =
+                    insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
             inset(session, bars.left, bars.top, bars.right, bars.bottom);
             return view.onApplyWindowInsets(insets);
         });
         getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
-                OnBackInvokedDispatcher.PRIORITY_DEFAULT,
-                () -> {
+                OnBackInvokedDispatcher.PRIORITY_DEFAULT, () -> {
                     if (!back(session)) {
                         finish();
                     }
@@ -88,7 +89,8 @@ public final class MainActivity extends Activity implements View.OnClickListener
 
     @Override
     public void onClick(View view) {
-        tap(session, view.getId(), view instanceof TextView words ? touched(words) : 0, touchX, touchY);
+        tap(session, view.getId(), view instanceof TextView words ? touched(words) : 0, touchX,
+                touchY);
     }
 
     @Override
@@ -106,16 +108,18 @@ public final class MainActivity extends Activity implements View.OnClickListener
     }
 
     @Override
-    public void onLayoutChange(View view, int left, int top, int right, int bottom,
-            int oldLeft, int oldTop, int oldRight, int oldBottom) {
+    public void onLayoutChange(View view, int left, int top, int right, int bottom, int oldLeft,
+            int oldTop, int oldRight, int oldBottom) {
         laid(session, view.getId(), right - left, bottom - top);
     }
 
     void setDaylight(boolean on) {
         int dark = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
                 | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
-        getWindow().getDecorView().post(() ->
-                getWindow().getInsetsController().setSystemBarsAppearance(on ? dark : 0, dark));
+        getWindow().getDecorView().post(() -> {
+            WindowInsetsController controller = getWindow().getInsetsController();
+            controller.setSystemBarsAppearance(on ? dark : 0, dark);
+        });
     }
 
     private void settle() {
@@ -201,7 +205,8 @@ public final class MainActivity extends Activity implements View.OnClickListener
 
         @Override
         public void afterTextChanged(Editable text) {
-            activity.typed(activity.session, getId(), text.toString(), points(Math.max(0, getSelectionEnd())));
+            activity.typed(activity.session, getId(), text.toString(),
+                    points(Math.max(0, getSelectionEnd())));
         }
     }
 }
