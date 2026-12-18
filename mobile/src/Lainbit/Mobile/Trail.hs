@@ -1,0 +1,209 @@
+module Lainbit.Mobile.Trail
+  ( trail
+  ) where
+
+import Data.Maybe (fromMaybe, isJust, listToMaybe)
+import Data.Text (Text)
+import Data.Text qualified as T
+import Lainbit.Mobile.Dress (dress, isLight)
+import Lainbit.Mobile.Footsteps (load)
+import Lainbit.Mobile.Lessons
+import Lainbit.Mobile.Look
+import Lainbit.Mobile.Model
+import Lainbit.Mobile.Notebook (Notebook (..))
+import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Pieces (covering, tally)
+import Lainbit.Mobile.Screen.Areas (areas)
+import Lainbit.Mobile.Screen.Course (course)
+import Lainbit.Mobile.Screen.Customize (customize)
+import Lainbit.Mobile.Screen.Discipline (discipline)
+import Lainbit.Mobile.Screen.Drawer (drawer, pageOptions)
+import Lainbit.Mobile.Screen.Exam (exam)
+import Lainbit.Mobile.Screen.Exam.Desk (examMenu)
+import Lainbit.Mobile.Screen.Finder (finder)
+import Lainbit.Mobile.Screen.Journal (journal)
+import Lainbit.Mobile.Screen.Library (atlas, library)
+import Lainbit.Mobile.Screen.Note (customizer, note)
+import Lainbit.Mobile.Screen.Projects (projects)
+import Lainbit.Mobile.Screen.Review (review)
+import Lainbit.Mobile.Screen.Review.Deck (deckOptions)
+import Lainbit.Mobile.Session (Session (..))
+import Lainbit.Mobile.Settings (Settings (..))
+import Lainbit.Mobile.Tokens
+import Lainbit.Mobile.Update (retreating, update)
+import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
+import Lainbit.Roadmap (Course (Enem), Topic (..), trackCourse)
+import Lainbit.Study qualified as Study
+import Native.Runtime (App (..), Window (..))
+import Native.View
+
+trail :: Window -> FilePath -> (Text -> IO ()) -> App Model Msg
+trail window folder visit =
+  App {initial = load window folder, update = update visit, view, back = retreating, resized = Resize}
+
+view :: Model -> View Msg
+view model =
+  dress model.settings $
+    stack
+      ([keyed "app", fill bg] <> [daylight | isLight model.settings.theme])
+      ( column
+          [keyed "shell", wide, tall]
+          ( [topBar | not cramped]
+              <> [ stack
+                     [keyed "body", grow]
+                     ( scroll
+                         [ keyed (screenKey current)
+                         , wide
+                         , tall
+                         , margin 0 0 (if null writing then 0 else 70) 0
+                         ]
+                         (screenView current)
+                         : over
+                     )
+                 ]
+          )
+          : [ stack
+                [ keyed layer
+                , wide
+                , tall
+                , margin (-covering) 0 (-covering) 0
+                ]
+                shown
+            | (layer, shown) <- layers
+            ]
+      )
+  where
+    cramped = model.window.down < shortWindow && not (null writing)
+    layers = case model.choosing of
+      Just Menu -> [("menu", drawer model)]
+      Just (PageOptions name at) ->
+        [ ("menu", drawer model)
+        , ("page-options", pageOptions model name at False)
+        ]
+      Just (PageRemoval name at) ->
+        [ ("menu", drawer model)
+        , ("page-options", pageOptions model name at True)
+        ]
+      Just (Customization shown) -> [("customization", customize model shown)]
+      Just (DeckChoice at) -> [("deck", deckOptions model at)]
+      Just (ExamMenu choice at) -> [("exam-menu", examMenu model choice at)]
+      Just Searching -> [("search", finder model)]
+      _ -> []
+    current = fromMaybe Journal (listToMaybe model.screens)
+    over
+      | Note name <- current
+      , model.choosing
+          `elem` [ Just Customizing
+                 , Just Removing
+                 ] =
+          customizer model name
+      | not (null writing) = writing
+      | isJust model.naming = []
+      | otherwise = [tabs model current]
+    writing = case model.notebook.front of
+      Nothing -> []
+      Just name -> toolbar model.notebook name : suggestions (Notebook.sheet name model.notebook) name
+    screenView = \case
+      Journal -> journal model
+      Library -> library model
+      Atlas -> atlas model
+      Note name -> note model name
+      Course -> course model
+      Areas track -> areas model track
+      Discipline slug -> maybe (course model) (discipline model) (Study.topicAt slug)
+      Projects -> projects model
+      Review -> review model
+      Vestibular corner' -> exam model corner'
+    screenKey = \case
+      Journal -> "journal"
+      Library -> "library"
+      Atlas -> "atlas"
+      Note name -> "note-" <> name
+      Course -> "course"
+      Areas track -> "areas" <> maybe "" trackKey track
+      Discipline slug -> "topic-" <> slug
+      Projects -> "projects"
+      Review -> "review"
+      Vestibular corner' -> "exam-" <> T.pack (show corner')
+
+shortWindow :: Double
+shortWindow = 480
+
+topBar :: View Msg
+topBar =
+  row
+    [keyed "top", height 56, padding 0 10 0 10, gap 4]
+    [ image [keyed "logo", width 40, height 40, contain, onTap (Tab Journal)] "logo.png"
+    , stack
+        [ keyed "toggle"
+        , width 41
+        , height 41
+        , corner radius.control
+        , margin 0 0 0 6
+        , onTap (Choose Menu)
+        ]
+        [icon "panel" 23 muted [place Middle Middle]]
+    , column [keyed "space", grow] []
+    , stack
+        [ keyed "search"
+        , width 38
+        , height 38
+        , onTap (Choose Searching)
+        ]
+        [icon "search" 20 muted [place Middle Middle]]
+    , stack
+        [ keyed "sliders"
+        , width 38
+        , height 38
+        , onTap (Choose (Customization Colors))
+        ]
+        [icon "sliders" 20 muted [place Middle Middle]]
+    ]
+
+tabs :: Model -> Screen -> View Msg
+tabs model current =
+  row
+    [ keyed "tabs"
+    , place Middle End
+    , wide
+    , margin 0 12 12 12
+    , pad 6
+    , corner 22
+    , fill raised
+    , gap (if narrow then 2 else 4)
+    ]
+    [ tab "Diário" (current == Journal) 0 (Tab Journal)
+    , tab "Páginas" (onPages current) 0 (Tab Library)
+    , tab "Revisar" (current == Review) (length model.session.queue) (Tab Review)
+    , tab "Prova" onExam 0 (Tab (Vestibular Today))
+    , tab "Computação" onCourse 0 (Tab Course)
+    ]
+  where
+    narrow = model.window.across < 400
+    side = if narrow then 2 else 3
+    onExam = case current of
+      Vestibular _ -> True
+      Discipline slug -> fmap (trackCourse . (.track)) (Study.topicAt slug) == Just Enem
+      _ -> False
+    onCourse = not (onPages current) && not onExam && current `notElem` [Journal, Review]
+    onPages = \case
+      Library -> True
+      Atlas -> True
+      Note _ -> True
+      _ -> False
+    tab name active count msg =
+      stack
+        ([keyed name, grow, hug, corner radius.card, onTap msg] <> [fill accent | active])
+        [ row
+            [keyed "inside", place Middle Middle, padding 10 side 10 side, gap (side + 2)]
+            ( label
+                ( [ keyed "name"
+                  , single
+                  , ink (if active then darkInk else muted)
+                  ]
+                    <> (if narrow then body 600 12.8 else captionText)
+                )
+                name
+                : [tally count | count > 0]
+            )
+        ]
