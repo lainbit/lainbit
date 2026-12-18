@@ -1,5 +1,6 @@
 module Lainbit.Together.Store
-  ( Heard
+  ( Device(..)
+  , Heard
   , Live
   , Outcome(..)
   , Session
@@ -48,6 +49,12 @@ type Session =
   , isCameraDenied :: Boolean
   }
 
+data Device = Microphone | Camera | Display
+
+derive instance Eq Device
+
+derive instance Ord Device
+
 type Heard = { incoming :: Incoming, hush :: Effect Unit }
 
 type Tape = { recorder :: Recorder, own :: Maybe Stream }
@@ -63,7 +70,7 @@ type Live =
   , camera :: Maybe Stream
   , heard :: Map String Heard
   , tape :: Maybe Tape
-  , isAsking :: Boolean
+  , asking :: Set Device
   }
 
 data Outcome = Outside | Inside Session | Refused String

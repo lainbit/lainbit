@@ -21,7 +21,7 @@ import Lainbit.Dom.Files (download)
 import Lainbit.Together.Media (Incoming, Stream)
 import Lainbit.Together.Media as Media
 import Lainbit.Together.Room as Room
-import Lainbit.Together.Store (Live, Tape, edit, live, revise, share, withLive)
+import Lainbit.Together.Store (Device(..), Live, Tape, edit, live, revise, share, withLive)
 import Web.File.Blob as Blob
 
 spread :: Effect Unit
@@ -38,14 +38,14 @@ sounds { voice, screen, heard } = Array.catMaybes [ voice, screen ] <> Array.con
 setLive :: (Room.Live -> Room.Live) -> Effect Unit
 setLive next = share \room -> room { me = room.me { live = next room.me.live } }
 
-ask :: Aff Stream -> Effect Unit -> (Stream -> Effect Unit) -> Effect Unit
-ask request onRefused onGranted = withLive \{ session, isAsking } -> unless isAsking do
-  edit _ { isAsking = true }
+ask :: Device -> Aff Stream -> Effect Unit -> (Stream -> Effect Unit) -> Effect Unit
+ask device request onRefused onGranted = withLive \{ session, asking } -> unless (Set.member device asking) do
+  edit (\found -> found { asking = Set.insert device found.asking })
   launchAff_ do
     answer <- attempt request
     liftEffect do
       isHere <- maybe false (\found -> found.session.room.self == session.room.self) <$> Ref.read live
-      when isHere (edit _ { isAsking = false })
+      when isHere (edit (\found -> found { asking = Set.delete device found.asking }))
       case answer of
         Right stream | isHere -> onGranted stream
         Right stream -> Media.stop stream
@@ -54,7 +54,7 @@ ask request onRefused onGranted = withLive \{ session, isAsking } -> unless isAs
 toggleVoice :: Effect Unit
 toggleVoice = withLive \{ voice } -> case voice of
   Just _ -> closeVoice
-  Nothing -> ask Media.askVoice (deny true) \stream -> do
+  Nothing -> ask Microphone Media.askVoice (deny true) \stream -> do
     hushVoice <- withSelf stream
     edit _ { voice = Just stream, hushVoice = hushVoice }
     deny false
@@ -110,7 +110,7 @@ close { voice, hushVoice, screen, camera, heard, tape } = do
 toggleCamera :: Effect Unit
 toggleCamera = withLive \{ camera } -> case camera of
   Just _ -> closeCamera
-  Nothing -> ask Media.askCamera (deny true) \stream -> do
+  Nothing -> ask Camera Media.askCamera (deny true) \stream -> do
     edit _ { camera = Just stream }
     withLive \{ session: { room } } -> revise \session -> session { faces = Map.insert room.self stream session.faces, isCameraDenied = false }
     Media.onEnded stream closeCamera
@@ -130,7 +130,7 @@ closeCamera = withLive \{ session: { room }, camera } -> for_ camera \stream -> 
 toggleScreen :: Effect Unit
 toggleScreen = withLive \{ screen } -> case screen of
   Just _ -> hideScreen
-  Nothing -> ask Media.askScreen (pure unit) \stream -> do
+  Nothing -> ask Display Media.askScreen (pure unit) \stream -> do
     edit _ { screen = Just stream }
     withLive \{ session: { room } } -> revise \session -> session { pictures = Map.insert room.self (Media.pictureOf stream) session.pictures }
     Media.onEnded stream hideScreen
@@ -150,7 +150,7 @@ toggleRecording = withLive \found -> case found.tape, pictureIn found of
   Just _, _ -> endRecording
   Nothing, Just picture -> begin [ picture ] Nothing
   Nothing, Nothing
-    | Media.canCapture -> ask Media.askScreen (pure unit) \stream -> do
+    | Media.canCapture -> ask Display Media.askScreen (pure unit) \stream -> do
         Media.onEnded stream endRecording
         begin [ stream ] (Just stream)
     | otherwise -> begin [] Nothing
