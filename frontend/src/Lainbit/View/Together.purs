@@ -107,8 +107,8 @@ mkTogether = do
                     , question: if canAsk then Just { isOpen: hasQuestion, toggle: toggleQuestion } else Nothing
                     , doing: keyed room.me.doing (doing { saved: room.me.doing })
                     , shown: case Room.presenter room of
-                        Just { id, card } | id /= room.self -> maybe empty (\stream -> screen { name: card.name, tone: card.tone, stream }) (Map.lookup id session.pictures)
-                        _ -> empty
+                        Just { id, card } -> (\stream -> screen { name: card.name, tone: card.tone, isMine: id == room.self, stream }) <$> Map.lookup id session.pictures
+                        Nothing -> Nothing
                     }
                 , if hasQuestion then question { room, topics, today, touch } else empty
                 , dock { room, moment, isAway, hasQuestion }

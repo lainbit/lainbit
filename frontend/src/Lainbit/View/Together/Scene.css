@@ -21,6 +21,10 @@
   margin: 0 auto;
   padding-top: 56px;
 
+  &.is-focused {
+    width: min(1280px, 100% - 40px);
+  }
+
   &.is-lobby {
     align-content: center;
     min-height: min(820px, calc(100dvh - 20px));

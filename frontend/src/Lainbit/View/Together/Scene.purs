@@ -23,7 +23,7 @@ import Lainbit.Together.Stage as Stage
 import Lainbit.Together.Store (Session)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Together.Grove (Grove, bloomed, painted, seat)
-import Lainbit.View.Together.Head (peeking)
+import Lainbit.View.Together.Head (headOf, peeking)
 import Lainbit.Words.Together (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
@@ -44,51 +44,81 @@ type Scene =
   , grove :: Grove -> JSX
   , question :: Maybe { isOpen :: Boolean, toggle :: Effect Unit }
   , doing :: JSX
-  , shown :: JSX
+  , shown :: Maybe JSX
   }
 
 scene :: Scene -> JSX
 scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, copied, link, quit, grove, question, doing, shown } = R.header
   { id: sceneId
-  , className: "together-scene"
+  , className: "together-scene" <> if isJust shown then " is-focused" else ""
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
-      , sharingNote room
       , recordingNote room
-      , shown
-      , if isWatching then tools else empty
-      , R.div
-          { className: "together-stage"
-          , children:
-              [ grove { bloom: bloomed (if isFocusing then share else 1.0 - share), isFalling: not isFocusing && isRunning }
-              , R.div
-                  { className: "together-moon"
-                  , children:
-                      [ R.h1_ [ R.text heading ]
-                      , painted (face left)
-                      ]
-                  }
-              , R.ul { className: "together-friends", children: [ mine ] <> Array.mapWithIndex friend others <> [ vacant ] }
-              ]
-          }
-      , R.div
-          { className: "together-controls"
-          , children:
-              [ if isFresh && isFocusing then maybe empty swap (Array.find (_ /= clock.pace) Room.paces)
-                else R.button { type: "button", className: "together-plain", onClick: handler_ (Session.restart (if isFocusing then Resting else Focusing) clock.pace), children: [ R.text (if isFocusing then words.toRest else words.toFocus) ] }
-              , R.button { type: "button", className: "together-play", title: playing, _aria: Object.singleton "label" playing, onClick: handler_ Session.toggle, children: [ if isRunning then Icon.pause else Icon.play ] }
-              , R.button { type: "button", className: "together-plain", onClick: handler_ invite, children: [ R.text (if copied then words.invited else words.copy) ] }
-              ]
-          }
-      , if isWatching then empty else tools
-      , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
+    ] <> maybe island focused shown <>
+      [ if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
       , hint
-      , if not inReach then R.p { className: "together-hint", role: "status", children: [ R.text (if isAlone then words.looking else words.offline) ] }
-        else if isAlone then R.a { className: "together-whatsapp", href: "https://wa.me/?text=" <> encodeSegment (words.inviteText link), target: "_blank", rel: "noreferrer", children: [ peeking "green", R.span_ [ Icon.whatsApp, R.text words.whatsApp ] ] }
-        else empty
       ]
   }
   where
+  island =
+    [ R.div
+      { className: "together-stage"
+      , children:
+          [ grove { bloom: bloomed (if isFocusing then share else 1.0 - share), isFalling: not isFocusing && isRunning }
+          , R.div
+              { className: "together-moon"
+              , children:
+                  [ R.h1_ [ R.text heading ]
+                  , painted (face left)
+                  ]
+              }
+          , R.ul { className: "together-friends", children: [ mine ] <> Array.mapWithIndex friend others <> [ vacant ] }
+          ]
+      }
+    , R.div
+        { className: "together-controls"
+        , children:
+            [ if isFresh && isFocusing then maybe empty swap (Array.find (_ /= clock.pace) Room.paces)
+              else R.button { type: "button", className: "together-plain", onClick: handler_ (Session.restart (if isFocusing then Resting else Focusing) clock.pace), children: [ R.text (if isFocusing then words.toRest else words.toFocus) ] }
+            , play
+            , R.button { type: "button", className: "together-plain", onClick: handler_ invite, children: [ R.text (if copied then words.invited else words.copy) ] }
+            ]
+        }
+    , tools
+    , if not inReach then R.p { className: "together-hint", role: "status", children: [ R.text (if isAlone then words.looking else words.offline) ] }
+      else if isAlone then R.a { className: "together-whatsapp", href: "https://wa.me/?text=" <> encodeSegment (words.inviteText link), target: "_blank", rel: "noreferrer", children: [ peeking "green", R.span_ [ Icon.whatsApp, R.text words.whatsApp ] ] }
+      else empty
+    ]
+
+  focused picture =
+    [ picture
+    , R.div
+        { className: "together-bar"
+        , children:
+            [ R.div
+                { className: "together-clock"
+                , children:
+                    [ play
+                    , R.strong { role: "timer", children: [ R.text (face left) ] }
+                    , R.span_ [ R.text heading ]
+                    ]
+                }
+            , tools
+            , R.ul { className: "together-crowd", children: [ member { id: room.self, name: words.you, card: room.me } ] <> map (\{ id, card } -> member { id, name: card.name, card }) others }
+            ]
+        }
+    ]
+
+  play = R.button { type: "button", className: "together-play", title: playing, _aria: Object.singleton "label" playing, onClick: handler_ Session.toggle, children: [ if isRunning then Icon.pause else Icon.play ] }
+
+  member { id, name, card } = R.li
+    { key: id
+    , title: name
+    , children: [ headOf card.tone, voice id card ]
+    }
+
+  voice id card = if card.live.voice then R.span { className: "together-voice" <> if Set.member id speaking then " is-speaking" else "", children: [ Icon.microphone ] } else empty
+
   clock = room.clock
   others = Room.present room
   isAlone = Array.null others
@@ -119,7 +149,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
   tools = R.div
     { className: "together-tools"
     , children:
-        [ tool { isOn: live.voice, kind: "is-voice", icon: Icon.mic, label: if live.voice then words.mute else words.speak, act: Stage.toggleVoice }
+        [ tool { isOn: live.voice, kind: "is-voice", icon: Icon.microphone, label: if live.voice then words.mute else words.speak, act: Stage.toggleVoice }
         , if not Media.canCapture || isWatching then empty
           else tool { isOn: live.screen, kind: "is-screen", icon: Icon.screen, label: if live.screen then words.hideScreen else words.showScreen, act: Stage.toggleScreen }
         , if not Media.canRecord then empty
@@ -175,7 +205,7 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
     , children:
         [ keyed (show waves) (R.img { className: if waves > 0 then "is-waving" else "", src: "friends/" <> card.tone <> "-" <> mood <> ".webp", alt: "", width: "300", height: "260", draggable: false })
         , if hasAnswered card then R.span { className: "together-check tone-" <> card.tone, title: words.answered, children: [ Icon.check ] } else empty
-        , if card.live.voice then R.span { className: "together-voice" <> if Set.member id speaking then " is-speaking" else "", children: [ Icon.mic ] } else empty
+        , voice id card
         ]
     }
 
@@ -197,19 +227,6 @@ scene { session: { room, inReach, speaking, isVoiceDenied }, moment, invite, cop
               }
           ]
       }
-
-sharingNote :: Room -> JSX
-sharingNote room =
-  if not room.me.live.screen then empty
-  else R.div
-    { className: "together-sharing"
-    , role: "status"
-    , children:
-        [ Icon.screen
-        , R.strong_ [ R.text words.showingMine ]
-        , R.button { type: "button", onClick: handler_ Stage.toggleScreen, children: [ R.text words.hideScreen ] }
-        ]
-    }
 
 recordingNote :: Room -> JSX
 recordingNote room = case Room.recorders room of

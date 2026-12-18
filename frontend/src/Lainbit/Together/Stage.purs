@@ -111,14 +111,16 @@ toggleScreen = withLive \{ screen } -> case screen of
   Just _ -> hideScreen
   Nothing -> ask Media.askScreen (pure unit) \stream -> do
     edit _ { screen = Just stream }
+    withLive \{ session: { room } } -> revise \session -> session { pictures = Map.insert room.self (Media.pictureOf stream) session.pictures }
     Media.onEnded stream hideScreen
     spread
     setLive _ { screen = true }
 
 hideScreen :: Effect Unit
-hideScreen = withLive \{ screen } -> for_ screen \stream -> do
+hideScreen = withLive \{ session: { room }, screen } -> for_ screen \stream -> do
   Media.stop stream
   edit _ { screen = Nothing }
+  revise \session -> session { pictures = Map.delete room.self session.pictures }
   spread
   setLive _ { screen = false }
 
@@ -132,8 +134,7 @@ toggleRecording = withLive \found -> case found.tape, pictureIn found of
         begin [ stream ] (Just stream)
     | otherwise -> begin [] Nothing
   where
-  pictureIn { session, screen } = Room.presenter session.room >>= \{ id } ->
-    if id == session.room.self then Media.pictureOf <$> screen else Map.lookup id session.pictures
+  pictureIn { session } = Room.presenter session.room >>= \{ id } -> Map.lookup id session.pictures
 
   begin pictures own = do
     setLive _ { recording = true }

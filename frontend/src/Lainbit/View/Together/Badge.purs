@@ -63,7 +63,7 @@ mkTogetherBadge = do
                         ]
                     ]
                 }
-            , if room.me.live.voice then R.button { type: "button", onClick: handler_ Stage.toggleVoice, children: [ Icon.mic, R.text words.mute ] } else empty
+            , if room.me.live.voice then R.button { type: "button", onClick: handler_ Stage.toggleVoice, children: [ Icon.microphone, R.text words.mute ] } else empty
             , if room.me.live.screen then R.button { type: "button", className: "is-screen", onClick: handler_ Stage.toggleScreen, children: [ Icon.screen, R.text words.hideScreen ] } else empty
             ]
         }

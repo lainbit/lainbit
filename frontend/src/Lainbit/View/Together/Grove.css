@@ -2,7 +2,7 @@
   position: relative;
   container-type: inline-size;
   isolation: isolate;
-  width: min(100%, 500px, 46svh);
+  width: min(100%, 500px, 54svh);
   aspect-ratio: 1500 / 1545;
 }
 
