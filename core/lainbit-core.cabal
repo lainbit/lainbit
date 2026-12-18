@@ -45,6 +45,7 @@ library
                       Lainbit.Parts
                       Lainbit.Progress
                       Lainbit.Properties
+                      Lainbit.Questions
                       Lainbit.Rich
                       Lainbit.Roadmap
                       Lainbit.Search
@@ -66,6 +67,7 @@ test-suite spec
     main-is:          Spec.hs
     other-modules:    EditorSpec
                       ExamSpec
+                      QuestionsSpec
                       StudySpec
                       TextSpec
     build-depends:    base
