@@ -6,6 +6,7 @@ import Data.Map.Strict qualified as Map
 import Data.Set qualified as Set
 import Data.Text qualified as T
 import Data.Time.Calendar (Day, addDays, diffDays, fromGregorian)
+import DatesSpec qualified
 import EditorSpec qualified
 import EssaySpec qualified
 import ExamSpec qualified
@@ -38,6 +39,7 @@ today = fromGregorian 2026 12 13
 
 main :: IO ()
 main = hspec $ do
+  DatesSpec.spec
   EditorSpec.spec
   EssaySpec.spec
   ExamSpec.spec

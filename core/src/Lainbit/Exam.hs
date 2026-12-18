@@ -55,6 +55,7 @@ import Data.Time.Calendar (Day, addDays, dayOfWeek, diffDays, fromGregorian)
 import GHC.Generics (Generic)
 import Lainbit.Board (Board (..), boardName, examName)
 import Lainbit.Curriculum (curriculum)
+import Lainbit.Dates (Chosen (..), Deadline)
 import Lainbit.Essay (Essay (..))
 import Lainbit.Mock (Mock (..), Sitting, weakArea)
 import Lainbit.Paper (tracksOf)
@@ -64,14 +65,6 @@ import Lainbit.Sisu (Choices (..), latestScores, unchosen)
 import Lainbit.Srs (CardState, Grade (..))
 import Lainbit.Srs qualified as Srs
 import Lainbit.Study qualified as Study
-
-data Chosen = Chosen
-  { board :: Board
-  , label :: Text
-  , date :: Maybe Day
-  }
-  deriving stock (Show, Eq, Generic)
-  deriving anyclass (ToJSON, FromJSON)
 
 data Weight = Excluded | Normal | Priority
   deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
@@ -134,6 +127,7 @@ data Plan = Plan
   , goals :: Map Board Int
   , sitting :: Maybe Sitting
   , sisu :: Choices
+  , dates :: [Deadline]
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)
@@ -162,6 +156,7 @@ blank =
     , goals = Map.empty
     , sitting = Nothing
     , sisu = unchosen
+    , dates = []
     }
 
 scoresOf :: Plan -> [Int]

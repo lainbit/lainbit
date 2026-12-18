@@ -25,6 +25,7 @@ library
                       Lainbit.Completion
                       Lainbit.Curriculum
                       Lainbit.Document
+                      Lainbit.Dates
                       Lainbit.Editor
                       Lainbit.English.Books
                       Lainbit.English.Curriculum
@@ -72,7 +73,8 @@ test-suite spec
     type:             exitcode-stdio-1.0
     hs-source-dirs:   test
     main-is:          Spec.hs
-    other-modules:    EditorSpec
+    other-modules:    DatesSpec
+                      EditorSpec
                       EssaySpec
                       ExamSpec
                       MockSpec
