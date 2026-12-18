@@ -22,7 +22,7 @@ mkCareers :: Component Props
 mkCareers = do
   saved <- Storage.readText foldedKey
   component "Careers" \{ here, drilling, inside, tracks } -> React.do
-    folded /\ setFolded <- useState' (saved == Just "sim")
+    folded /\ setFolded <- useState' (saved == Just "folded")
 
     useEffect inside do
       when inside (setFolded false)
@@ -31,7 +31,7 @@ mkCareers = do
     let
       fold :: Effect Unit
       fold = do
-        Storage.writeText foldedKey (if folded then "nao" else "sim")
+        Storage.writeText foldedKey (if folded then "open" else "folded")
         setFolded (not folded)
 
       count track
