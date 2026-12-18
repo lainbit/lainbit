@@ -1,6 +1,9 @@
 module Lainbit.View.Icon
   ( check
   , whatsApp
+  , mic
+  , screen
+  , record
   , image
   , camera
   , microphone
@@ -317,6 +320,15 @@ caret = SVG.svg
       , SVG.path { className: "arrow", d: "M10.600 10.300l3.200 3.200-3.200 3.200" }
       ]
   }
+
+mic :: JSX
+mic = icon [ "M12 4a3 3 0 013 3v4.500a3 3 0 01-6 0V7a3 3 0 013-3z", "M5.500 11.500a6.500 6.500 0 0013 0", "M12 18v3" ]
+
+screen :: JSX
+screen = icon [ "M5.500 5h13A2 2 0 0120.500 7v7.500a2 2 0 01-2 2h-13a2 2 0 01-2-2V7a2 2 0 012-2z", "M9 20h6", "M9.500 11L12 8.500 14.500 11", "M12 8.700v4.500" ]
+
+record :: JSX
+record = icon [ "M12 4a8 8 0 100 16 8 8 0 000-16z", "M12 10.500a1.500 1.500 0 100 3 1.500 1.500 0 000-3z" ]
 
 whatsApp :: JSX
 whatsApp = SVG.svg
