@@ -33,6 +33,7 @@ library
                       Lainbit.Entry
                       Lainbit.Flashcard
                       Lainbit.Format
+                      Lainbit.Formula
                       Lainbit.History
                       Lainbit.Keymap
                       Lainbit.Lessons

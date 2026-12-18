@@ -19,6 +19,7 @@ import Lainbit.Editor
   )
 import Lainbit.Editor qualified as Editor
 import Lainbit.Format (Kind (..), Style (Blank, Bold), body, kindOf, prefix, style)
+import Lainbit.Formula (blockOf, readable)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
 import Lainbit.Numbered (shownAt)
@@ -167,6 +168,16 @@ spec = do
     prop "keeps every piece where it was written" $ \letters ->
       let source = T.pack (map (\index -> "a *~=$`[]{}" !! (index `mod` 11)) letters)
        in all (\piece -> piece.content `T.isPrefixOf` T.drop piece.at source) (Rich.pieces source)
+
+  describe "Formula" $ do
+    it "writes powers, fractions, roots and symbols as plain text" $
+      map
+        readable
+        ["2^{10}", "x_1^2", "\\frac{a+b}{2}", "\\sqrt{x}", "\\pi r^2 \\leq 3", "a^{q}", "10^{-3}"]
+        `shouldBe` ["2¹⁰", "x₁²", "(a+b)/2", "√x", "πr² ≤ 3", "a^q", "10⁻³"]
+
+    it "finds a formula that fills the block" $
+      map blockOf ["$$x$$", "a $$x$$", "$x$"] `shouldBe` [Just "x", Nothing, Nothing]
 
   describe "Format" $ do
     it "reads each kind of block and gives its text back" $
