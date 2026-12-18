@@ -414,10 +414,7 @@ mkApp loaders = do
           }
 
       longtimeComputing = savedCourse == Just Computing
-      newcomerFocus = case savedCourse of
-        Just CivilService -> Focus.only CivilService
-        _ | longtimeComputing -> Focus.toggle Computing (Focus.only Enem)
-        _ -> Focus.only Enem
+      newcomerFocus = if longtimeComputing then Focus.toggle Computing (Focus.only Enem) else Focus.only Enem
       focus = if isBrazilian then fromMaybe newcomerFocus (Settings.focus settings) else Focus.only Computing
       studies = Focus.studies focus
       studied = case Focus.courses focus of
