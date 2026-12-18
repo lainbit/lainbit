@@ -1,66 +1,60 @@
 .lectures {
   display: grid;
-  container-type: inline-size;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 226px), 1fr));
   gap: 14px;
   margin-top: 10px;
   padding: 0;
   list-style: none;
+
+  @media (max-width: 760px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
 }
 
 .lecture {
   --card: var(--panel);
-  --card-hover: color-mix(in srgb, var(--tone) 14%, var(--panel));
-  --card-button: color-mix(in srgb, var(--text) 8%, transparent);
-  --card-button-hover: color-mix(in srgb, var(--text) 14%, transparent);
+  --card-hover: var(--raised);
+  --card-button: color-mix(in srgb, var(--text) 9%, transparent);
+  --card-button-hover: color-mix(in srgb, var(--text) 16%, transparent);
   --card-detail: color-mix(in srgb, var(--text) 72%, var(--bg));
-  --card-edge: color-mix(in srgb, var(--text) 12%, var(--panel));
   position: relative;
   display: grid;
-  grid-template-columns: 176px minmax(0, 1fr) auto;
-  gap: 12px 22px;
-  align-items: center;
-  padding: 10px 20px 10px 10px;
+  grid-template-rows: auto 1fr auto;
+  gap: 12px;
+  padding: 10px 10px 12px;
   border-radius: min(24px, var(--radius));
   background: var(--card);
-  box-shadow: inset 0 0 0 1.5px var(--card-edge), 0 4px 0 var(--card-edge);
-  transition: background 160ms ease-out, transform 160ms ease-out, box-shadow 160ms ease-out;
+  transition: background 160ms ease-out;
 
   :is(:root:not([data-theme]), [data-theme="noite"]) & {
-    --card: #282240;
-    --card-hover: #332b52;
-    --card-button: #40376a;
-    --card-button-hover: #51468a;
-    --card-detail: #c9c1e6;
-    --card-edge: #40376a;
+    --card: #221d33;
+    --card-hover: #2d2644;
+    --card-button: #3a3159;
+    --card-button-hover: #4a3f72;
+    --card-detail: #c4bcdc;
+  }
+
+  .unfolded .lectures > & {
+    --card: var(--bg);
+    --card-hover: color-mix(in srgb, var(--tone) 16%, var(--bg));
+    --card-button: color-mix(in srgb, var(--tone) 18%, var(--bg));
+    --card-button-hover: color-mix(in srgb, var(--tone) 30%, var(--bg));
   }
 
   &:hover {
     background: var(--card-hover);
-    box-shadow: inset 0 0 0 1.5px var(--card-edge), 0 7px 0 var(--card-edge);
-    transform: translateY(-3px);
   }
 
-  &:active {
-    box-shadow: inset 0 0 0 1.5px var(--card-edge), 0 1px 0 var(--card-edge);
-    transform: translateY(3px);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    transition: none;
-
-    &:hover, &:active {
-      transform: none;
-    }
-  }
-
-  &:hover .play {
-    background: var(--tone);
+  &:hover .play, &:focus-within .play {
+    opacity: 1;
   }
 
   & .marks {
     position: relative;
     flex-wrap: nowrap;
-    gap: 6px;
+    gap: 2px;
+    justify-content: space-between;
   }
 
   & .mark {
@@ -68,7 +62,8 @@
   }
 
   & .mark.is-watched:not(.is-chosen) {
-    padding: 9px 16px 9px 12px;
+    margin-right: auto;
+    padding: 8px 15px 8px 11px;
     background: var(--card-button);
     color: var(--text);
 
@@ -78,7 +73,7 @@
   }
 
   & .mark:not(.is-chosen, .is-watched) {
-    padding: 10px;
+    padding: 9px;
     background: none;
     color: var(--card-detail);
 
@@ -93,24 +88,26 @@
   }
 
   &.is-marked .lecture-cover img {
-    opacity: 0.55;
+    opacity: 0.5;
   }
 
   &.is-marked .lecture-text a {
     color: var(--card-detail);
   }
 
-  @container (max-width: 560px) {
-    grid-template-columns: 132px minmax(0, 1fr);
-    gap: 12px 14px;
+  @media (max-width: 760px) {
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 144px minmax(0, 1fr);
+    gap: 4px 14px;
     padding: 10px;
 
-    & .marks {
-      grid-column: 1 / -1;
+    & .lecture-cover {
+      grid-row: 1 / 3;
+      align-self: center;
     }
 
-    & .lecture-text a {
-      font-size: 17px;
+    & .lecture-text {
+      padding: 2px 0 0;
     }
   }
 }
@@ -133,6 +130,19 @@
   }
 }
 
+.lecture-length {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgb(16 14 22 / 84%);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .lecture-progress {
   position: absolute;
   bottom: 0;
@@ -150,14 +160,16 @@
 
 .lecture-text {
   min-width: 0;
+  padding: 0 6px;
 
   & a {
     color: var(--text);
     font-family: var(--display);
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    line-height: 1.2;
+    font-size: 17px;
+    font-weight: 650;
+    letter-spacing: -0.005em;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
     text-wrap: pretty;
   }
 
@@ -181,36 +193,29 @@
   }
 
   & p {
-    margin: 7px 0 0;
+    margin: 4px 0 0;
     color: var(--card-detail);
-    font-size: 15px;
+    font-size: 14px;
   }
 }
 
 .play {
   position: relative;
   display: grid;
-  align-self: end;
-  justify-self: start;
-  width: 34px;
-  height: 34px;
-  margin: 8px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   background: #fff8ec;
   color: #17141f;
-  box-shadow: 0 3px 10px rgb(0 0 0 / 0.35);
+  opacity: 0;
   place-items: center;
-  transition: background 140ms ease-out;
+  transition: opacity 160ms ease-out;
 
   & .icon {
-    width: 12px;
-    height: 12px;
-    margin-left: 2px;
+    width: 16px;
+    height: 16px;
+    margin-left: 3px;
     fill: currentColor;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    transition: none;
   }
 }
 

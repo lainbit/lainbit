@@ -35,7 +35,7 @@ lectureList classroom topic lessons = R.ul { className: "lectures", children: ma
             { className: "lecture-text"
             , children:
                 [ R.a { href: href (roomOf topic lesson), children: [ R.text lesson.title ] }
-                , R.p_ [ R.text (lesson.teacher <> ", " <> duration lesson.minutes <> maybe "" (words.lectures.stoppedAt <<< clock) (resumeAt classroom.visits lesson)) ]
+                , R.p_ [ R.text (lesson.teacher <> maybe "" (words.lectures.stoppedAt <<< clock) (resumeAt classroom.visits lesson)) ]
                 ]
             }
         , markButtons classroom topic lesson
@@ -47,6 +47,7 @@ lectureList classroom topic lessons = R.ul { className: "lectures", children: ma
     , children:
         [ R.img { src: "https://i.ytimg.com/vi/" <> videoOf lesson <> "/mqdefault.jpg", alt: "", loading: "lazy", draggable: false }
         , R.span { className: "play", children: [ Icon.play ] }
+        , R.span { className: "lecture-length", children: [ R.text (duration lesson.minutes) ] }
         , maybe empty (progress lesson) (resumeAt classroom.visits lesson)
         ]
     }
