@@ -12,6 +12,7 @@ module Lainbit.Format
   , Continuation (..)
   , continuing
   , afterQuestion
+  , tagged
   , Style (..)
   , style
   , Frame (..)
@@ -142,13 +143,19 @@ afterQuestion source start end = case T.stripSuffix cardTag source of
 cardTag :: Text
 cardTag = " #card"
 
-data Style = Bold | Formula | PageLink | Checkbox | Card
+tagged :: Text -> Text
+tagged source
+  | "#card" `T.isInfixOf` source = source
+  | otherwise = T.stripEnd source <> cardTag
+
+data Style = Bold | Formula | PageLink | Checkbox | Card | Blank
   deriving stock (Show, Eq, Enum, Bounded)
 
 style :: Style -> Text -> Int -> Int -> (Text, Int)
 style chosen source start end = case chosen of
-  Bold -> wrap "**"
-  Formula -> wrap "$"
+  Bold -> wrap "**" "**"
+  Formula -> wrap "$" "$"
+  Blank -> let (text, caret) = wrap "{{" "}}" in (tagged text, caret)
   PageLink ->
     let opening = "[[" <> selected
      in (T.take start source <> opening <> T.drop end source, start + T.length opening)
@@ -161,9 +168,9 @@ style chosen source start end = case chosen of
   where
     selected = T.take (end - start) (T.drop start source)
 
-    wrap mark =
-      ( T.take start source <> mark <> selected <> mark <> T.drop end source
-      , if start == end then start + T.length mark else end + 2 * T.length mark
+    wrap before after =
+      ( T.take start source <> before <> selected <> after <> T.drop end source
+      , if start == end then start + T.length before else end + T.length before + T.length after
       )
 
 data Frame = Frame

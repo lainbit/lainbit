@@ -25,7 +25,7 @@ data Match = Match
   }
   deriving stock (Show, Eq)
 
-data Insertion = Insert Text Int | TurnInto Kind | NewPage
+data Insertion = Insert Text Int | TurnInto Kind | NewPage | Quiz
   deriving stock (Show, Eq)
 
 data Item = Item
@@ -68,7 +68,9 @@ commands today =
   , Item "Subtítulo" "## no começo" (TurnInto Subtitle)
   , Item "Tarefa" "caixa para marcar" (TurnInto Task)
   , Item "Lista" "- no começo" (TurnInto Bullet)
-  , Item "Cartão" "pergunta para revisar" (Insert " #card" 6)
+  , Item "Cartão" "pergunta e resposta" (Insert " #card" 6)
+  , Item "Lacuna" "selecione o que esconder" (Insert " #card" 6)
+  , Item "Questão" "com alternativas" Quiz
   , Item "Citação" "> no começo" (TurnInto Quote)
   , Item "Link" "ligar a outra página" (Insert "[[" 0)
   , Item "Fórmula" "LaTeX na linha" (Insert "$$" 1)
@@ -93,6 +95,7 @@ accept match insertion source = case insertion of
     let turned = turnInto kind (before <> after)
      in (turned, T.length turned - T.length after)
   NewPage -> (before <> after, match.from)
+  Quiz -> (before <> after, match.from)
   where
     before = T.take match.from source
     after = T.drop match.to source

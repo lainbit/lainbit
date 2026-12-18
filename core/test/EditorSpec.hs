@@ -18,7 +18,7 @@ import Lainbit.Editor
   , update
   )
 import Lainbit.Editor qualified as Editor
-import Lainbit.Format (Kind (..), Style (Bold), body, kindOf, prefix)
+import Lainbit.Format (Kind (..), Style (Blank, Bold), body, kindOf, prefix, style)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
 import Lainbit.Numbered (shownAt)
@@ -99,6 +99,19 @@ spec = do
 
     it "does not save when nothing changed" $
       snd (update (Nest 1) (run [Focus 0 0] [Block 0 "a"])) `shouldBe` []
+
+    it "turns a line into a question with options" $ do
+      let asked =
+            fst
+              ( update
+                  (Choose 0)
+                  (fst (update (Type "Capital? /questão" 17) (fst (update (Focus 0 0) (open "hoje" [] [])))))
+              )
+      map (\l -> (l.level, l.kind, l.source)) (Editor.screen asked).body
+        `shouldBe` ((0, Paragraph, "Capital? #card") : replicate 4 (1, Task, ""))
+
+    it "hides the selection of a card" $
+      style Blank "DNA vira RNA" 0 3 `shouldBe` ("{{DNA}} vira RNA #card", 7)
 
   describe "Keymap" $ do
     it "Backspace joins with the block above unless it is code" $ do

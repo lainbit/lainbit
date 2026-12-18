@@ -340,6 +340,8 @@ update msg model = case msg of
       r <- focusedRow model
       item <- listToMaybe (drop index (choices model))
       pure $ case item.insertion of
+        Completion.Quiz ->
+          edited (Document.quiz r.rowId (fst (Completion.accept shown.match item.insertion r.text)) doc) model
         NewPage -> (model {menu = Nothing, awaiting = Just (Awaiting r.rowId shown.match)}, [CreatePage])
         insertion -> accepted shown.match insertion r
 

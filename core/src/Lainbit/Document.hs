@@ -16,6 +16,7 @@ module Lainbit.Document
   , insertAfter
   , append
   , addChild
+  , quiz
   , indentRow
   , outdentRow
   , mergeUp
@@ -46,6 +47,8 @@ import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
+import Lainbit.Format (Kind (Task))
+import Lainbit.Format qualified as Format
 import Lainbit.Outline (Block (Block))
 import Lainbit.Properties (Properties)
 import Lainbit.Properties qualified as Properties
@@ -164,6 +167,20 @@ addChild key doc
   | otherwise = fromMaybe added (indentRow added.caret added.doc)
   where
     added = insertAfter key "" doc
+
+quiz :: Int -> Text -> Doc -> Maybe Edit
+quiz key source doc = do
+  (before, r, after) <- locate key doc
+  let question = T.strip source
+      alternatives = [Row (doc.nextId + n) (r.indent + 1) (Format.prefix Task) Nothing | n <- [0 .. 3]]
+  pure
+    ( Edit
+        doc
+          { rows = before <> (r {text = Format.tagged question} : alternatives) <> after
+          , nextId = doc.nextId + length alternatives
+          }
+        (Caret key (T.length question))
+    )
 
 indentRow :: Caret -> Doc -> Maybe Edit
 indentRow at doc = do
