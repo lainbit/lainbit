@@ -10,7 +10,8 @@
   gap: 8px;
   align-items: center;
 
-  & .question-topic {
+  & .question-topic,
+  & .question-exam {
     flex: 1 1 220px;
     max-width: 360px;
   }

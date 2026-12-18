@@ -4,7 +4,7 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
-import Data.Foldable (intercalate)
+import Data.Foldable (intercalate, sum)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Traversable (traverse)
 import Effect (Effect)
@@ -137,19 +137,20 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
           ]
       }
 
-    examChip id name = R.button
-      { key: if id == "" then "all" else id
-      , type: "button"
-      , className: "exam-chip" <> (if id == chosenExam then " is-active" else "")
-      , _aria: Object.singleton "pressed" (if id == chosenExam then "true" else "false")
-      , onClick: handler_ (setChosenExam id *> reset)
-      , children: [ R.text name ]
-      }
+    shelfCount shelf = if topic == "" then shelf.count else fromMaybe 0 (Object.lookup topic shelf.topics)
+    examCount id = sum (map shelfCount (Array.filter (\shelf -> shelf.exam == id) covering))
 
-    examChips =
-      if Array.length examIds > 1 then R.div
-        { className: "exam-chips question-exams"
-        , children: [ examChip "" "Todas as provas" ] <> map (\id -> examChip id (Bank.examName id)) examIds
+    examChoice =
+      if Array.length examIds > 1 then select
+        { id: "drill-exam"
+        , className: "question-exam"
+        , label: "Prova"
+        , align: Start
+        , value: chosenExam
+        , options:
+            [ { value: "", label: "Todas as provas", hint: show (sum (map shelfCount covering)) } ]
+              <> map (\id -> { value: id, label: Bank.examName id, hint: show (examCount id) }) (Array.sortWith Bank.examName examIds)
+        , onChange: \id -> setChosenExam id *> reset
         }
       else empty
 
@@ -165,7 +166,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
       , options:
           [ { value: "", label: "Todas as disciplinas", hint: if isJust questions then show (Array.length loaded) else "" } ]
             <> map (\slug -> { value: slug, label: titleOf slug, hint: show (countOf slug) }) (Array.sortWith titleOf topicSlugs)
-      , onChange: \slug -> reset *> navigate (Drills slug)
+      , onChange: \slug -> setChosenExam "" *> reset *> navigate (Drills slug)
       }
 
     wrongToggle = R.button
@@ -178,7 +179,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
 
     filters = R.div
       { className: "question-filters"
-      , children: [ examChips, R.div { className: "question-more", children: [ topicChoice, wrongToggle ] } ]
+      , children: [ R.div { className: "question-more", children: [ topicChoice, examChoice, wrongToggle ] } ]
       }
 
     progressLine = if not (isJust questions) then empty else R.p
