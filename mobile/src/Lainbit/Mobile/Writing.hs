@@ -1,0 +1,212 @@
+module Lainbit.Mobile.Writing
+  ( outline
+  ) where
+
+import Data.Maybe (isJust)
+import Data.Text qualified as T
+import Lainbit.Editor (Content (..), Field (..), Line (..), Msg (..), Screen (..))
+import Lainbit.Editor qualified as Editor
+import Lainbit.Format (Kind (..), isItem)
+import Lainbit.Formula (blockOf)
+import Lainbit.Mobile.Look
+import Lainbit.Mobile.Model (Model (..))
+import Lainbit.Mobile.Model qualified as Model
+import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Pieces (lookOf)
+import Lainbit.Mobile.Rich (Touch (..), formula, runs, touched)
+import Lainbit.Mobile.Settings (Settings (..), blockGap, textSize)
+import Lainbit.Mobile.Tokens hiding (line)
+import Lainbit.Mobile.Tokens qualified as Tokens
+import Lainbit.Mobile.Writing.Block
+import Lainbit.Mobile.Writing.CardTag (cardTag)
+import Lainbit.Mobile.Writing.Lettering
+import Lainbit.Mobile.Writing.Marks (marks)
+import Lainbit.Mobile.Writing.Table (table)
+import Lainbit.Notes (PageName, isJournal)
+import Lainbit.Table qualified as Table
+import Native.Runtime (Window (..))
+import Native.View
+
+outline :: Model -> PageName -> Maybe Double -> View Model.Msg
+outline model page room =
+  column
+    [keyed ("outline-" <> page)]
+    ( zipWith (\first -> framed . blockFor first) (True : repeat False) shown
+        <> [below free | Just free <- [room]]
+    )
+  where
+    shown = (Editor.screen (Notebook.sheet page model.notebook)).body
+    below free = column [keyed "write-here", height free, onTap (Model.Write page [WriteAtEnd])] []
+    links
+      | isJournal page = accent
+      | otherwise = (fst (lookOf model page)).tone
+    blockFor first line = Block {model, page, line, paint, tone, first, alone = length shown == 1}
+      where
+        paint = maybe Bare paintOf line.tint
+        tone = case paint of
+          Filled color -> color
+          Inked color -> color
+          Bare -> links
+
+framed :: Block -> View Model.Msg
+framed block
+  | guided =
+      row
+        [ identity
+        , margin above 0 0 0
+        , padding 0 gutter 0 (origin + 11)
+        ]
+        (map rail [1 .. line.level] <> [boxed [keyed "line", grow] 0 0 13])
+  | otherwise = boxed [identity] above gutter (origin + step * fromIntegral line.level)
+  where
+    line = block.line
+    settings = block.model.settings
+    marked = not (unmarked settings)
+    guided = marked && settings.guides && line.level > 0
+    origin = if marked then gutter - 7 else gutter
+    above = if block.first then 0 else spaceAbove settings line.kind
+    identity = keyed (if isJust line.field then "writing" else number line.key)
+    rail level =
+      column
+        [ keyed ("rail-" <> number level)
+        , width 2
+        , tall
+        , fill Tokens.line
+        , margin 0 0 0 (if level == 1 then 0 else step - 2)
+        ]
+        []
+    boxed attrs top right left
+      | line.kind == Callout =
+          row
+            ( attrs
+                <> [ margin (top + 6) right 6 left
+                   , padding 12 14 12 14
+                   , corner radius.block
+                   , fill callout
+                   ]
+            )
+            inside
+      | otherwise =
+          row
+            ( attrs
+                <> [ margin top 0 0 0
+                   , padding around right (around + slackBelow settings line.kind) left
+                   ]
+            )
+            inside
+    inside = marks block <> [content block [grow, place Start Start]]
+    around = if isItem line.kind then max 0 (blockGap settings - 1) else blockGap settings + 4
+    callout = mix block.tone bg (case block.paint of Filled _ -> wash; _ -> 0.13)
+
+content :: Block -> [Attr Model.Msg] -> View Model.Msg
+content block placing = case (line.content, line.field) of
+  (Prose _, _) | Just found <- Table.fromText line.source -> table (textSize settings) room block.tone found attrs
+  (_, Just writing) -> editing block writing (attrs <> dressed block)
+  (Code _ source, _) ->
+    label
+      ( attrs
+          <> [ padding 12 16 12 16
+             , corner radius.block
+             , fill ground
+             , ink foreground
+             , leading 24
+             , face "mono" 400
+             , size 15
+             , focusing block
+             ]
+      )
+      source
+  (Divider, _) ->
+    stack
+      (attrs <> [height (rowHeight settings), focusing block])
+      [ column
+          [ keyed "rule"
+          , wide
+          , height 2
+          , fill raised
+          , place Middle Middle
+          ]
+          []
+      ]
+  (Prose _, _) -> phrase block placing
+  where
+    attrs = keyed "text" : placing
+    line = block.line
+    settings = block.model.settings
+    room = block.model.window.across - 2 * gutter - step * fromIntegral line.level
+    ground = case block.paint of
+      Filled color -> mix color deep 0.16
+      _ -> deep
+
+phrase :: Block -> [Attr Model.Msg] -> View Model.Msg
+phrase block placing
+  | T.null source =
+      label
+        ( attrs
+            <> dressed block
+            <> [ ink (faded muted 0.7)
+               , focusing block
+               ]
+        )
+        (if block.alone then "Escreva aqui" else "")
+  | Just equation <- blockOf source =
+      rich
+        ( attrs
+            <> dressed block
+            <> [ centered
+               , leading (textSize settings * 2)
+               , padding 8 0 8 0
+               , focusing block
+               ]
+        )
+        (formula equation)
+  | Just question <- T.stripSuffix " #card" source =
+      flow
+        ([keyed "card", gap 4, focusing block] <> washed block <> placing)
+        [ sentence (keyed "text" : lettered settings block.paint line.kind) question
+        , cardTag block
+        ]
+  | otherwise = sentence (attrs <> dressed block) source
+  where
+    attrs = keyed "text" : placing
+    line = block.line
+    source = line.source
+    settings = block.model.settings
+    sentence dressing shown =
+      rich
+        (dressing <> [onTapAt (reach . touched shown . (.offset))])
+        (runs (letteringOf line.kind).family block.tone shown)
+    reach = \case
+      On page -> Model.Open page
+      Out address -> Model.Visit address
+      At offset -> write block [Focus line.key offset]
+
+focusing :: Block -> Attr Model.Msg
+focusing block = onTap (write block [Focus block.line.key (T.length block.line.source)])
+
+dressed :: Block -> [Attr msg]
+dressed block = lettered block.model.settings block.paint block.line.kind <> washed block
+
+washed :: Block -> [Attr msg]
+washed block = case block.paint of
+  Filled color
+    | block.line.kind /= Callout ->
+        [ margin 2 0 2 0
+        , padding 8 14 8 14
+        , corner radius.block
+        , fill (mix color bg wash)
+        ]
+  _ -> []
+
+editing :: Block -> Field -> [Attr Model.Msg] -> View Model.Msg
+editing block writing attrs =
+  field
+    ( attrs
+        <> [ caret writing.cursor writing.revision
+           , tint accent
+           , onType (Model.Typing block.page)
+           , onSelect Model.Picked
+           , onErase (write block [if block.line.kind == Paragraph then JoinAbove else Unstyle])
+           ]
+    )
+    writing.input

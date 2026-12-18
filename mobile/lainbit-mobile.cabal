@@ -30,10 +30,18 @@ library
                       Lainbit.Mobile.Notebook
                       Lainbit.Mobile.Pieces
                       Lainbit.Mobile.Rich
+                      Lainbit.Mobile.Screen.Note
                       Lainbit.Mobile.Session
                       Lainbit.Mobile.Settings
                       Lainbit.Mobile.Tokens
                       Lainbit.Mobile.Update
+                      Lainbit.Mobile.Writing
+                      Lainbit.Mobile.Writing.Block
+                      Lainbit.Mobile.Writing.CardTag
+                      Lainbit.Mobile.Writing.Lettering
+                      Lainbit.Mobile.Writing.Marks
+                      Lainbit.Mobile.Writing.Table
+                      Lainbit.Mobile.Writing.Toolbar
                       Native.Diff
                       Native.Runtime
                       Native.View
