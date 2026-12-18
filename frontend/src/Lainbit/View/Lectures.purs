@@ -77,10 +77,10 @@ markButtons { visits, mark } topic lesson = R.div
     { key: markName choice.mark
     , type: "button"
     , className: "mark is-" <> markName choice.mark <> (if isChosen then " is-chosen" else "")
-    , title: if isChosen then words.lectures.unmark else ""
+    , title: if isChosen then words.lectures.unmark else choice.label
     , _aria: Object.singleton "pressed" (if isChosen then "true" else "false")
     , onClick: handler_ (mark topic lesson (if isChosen then Nothing else Just choice.mark))
-    , children: [ choice.icon, R.text choice.label ]
+    , children: [ choice.icon, R.span_ [ R.text choice.label ] ]
     }
     where
     isChosen = current == Just choice.mark
