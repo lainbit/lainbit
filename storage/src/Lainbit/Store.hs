@@ -11,6 +11,8 @@ module Lainbit.Store
   , trashPage
   , loadProgress
   , saveProgress
+  , loadExam
+  , saveExam
   ) where
 
 import Control.Concurrent.MVar (MVar, newMVar, withMVar)
@@ -26,6 +28,7 @@ import Data.Text.Encoding (decodeUtf8With, encodeUtf8)
 import Data.Text.Encoding.Error (lenientDecode)
 import Data.Time.Clock (getCurrentTime)
 import Data.Time.Format (defaultTimeLocale, formatTime)
+import Lainbit.Exam (Plan, blank)
 import Lainbit.Notes (Page (..), PageName, isJournal, nameKey, sameName)
 import Lainbit.Outline (Block, parse, render)
 import Lainbit.Progress (Progress, emptyProgress)
@@ -131,6 +134,23 @@ saveProgress :: Store -> Progress -> IO ()
 saveProgress store progress = do
   keepEaseProgress store
   writeAtomically (progressPath store) (LBS.toStrict (encode progress))
+
+loadExam :: Store -> IO Plan
+loadExam store = do
+  exists <- doesFileExist path
+  if exists
+    then
+      either (const (blank <$ renameFile path (path <> ".unread"))) pure . eitherDecodeStrict
+        =<< BS.readFile path
+    else pure blank
+  where
+    path = examPath store
+
+saveExam :: Store -> Plan -> IO ()
+saveExam store = writeAtomically (examPath store) . LBS.toStrict . encode
+
+examPath :: Store -> FilePath
+examPath store = store.root </> "exam.json"
 
 keepEaseProgress :: Store -> IO ()
 keepEaseProgress store = do
