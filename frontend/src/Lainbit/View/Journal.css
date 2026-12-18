@@ -508,8 +508,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  justify-content: center;
-  padding: 12px 14px 14px;
+  padding: 12px 12px 14px;
 }
 
 .day-panel-caption {
