@@ -23,6 +23,7 @@ import Lainbit.Art (art)
 import Lainbit.Dom (journalDay)
 import Lainbit.Properties (Properties)
 import Lainbit.Properties as Properties
+import Lainbit.Tone (trackTone)
 import Lainbit.Types (Topic)
 import Lainbit.Words.Look (aliases, words)
 import React.Basic (JSX, empty)
@@ -30,31 +31,7 @@ import React.Basic (JSX, empty)
 type Look = { tone :: String, art :: JSX }
 
 track :: String -> Look
-track name = { tone: "tone-" <> tone, art: art name }
-  where
-  tone = case name of
-    "Foundations" -> "blue"
-    "Mathematics" -> "yellow"
-    "Interfaces" -> "purple"
-    "Algorithms" -> "coral"
-    "Systems" -> "green"
-    "Networks" -> "pink"
-    "Databases" -> "orange"
-    "Software" -> "sand"
-    "Intelligence" -> "lime"
-    "Languages" -> "orange"
-    "Theory" -> "pink"
-    "Functional" -> "purple"
-    "Career" -> "yellow"
-    "Writing" -> "coral"
-    "Portuguese" -> "yellow"
-    "SchoolMath" -> "blue"
-    "Physics" -> "purple"
-    "Chemistry" -> "green"
-    "Biology" -> "lime"
-    "History" -> "orange"
-    "Geography" -> "sand"
-    _ -> "pink"
+track name = { tone: "tone-" <> trackTone name, art: art name }
 
 page :: Maybe Topic -> String -> Properties -> Look
 page topic name properties =

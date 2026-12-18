@@ -1,0 +1,26 @@
+module Lainbit.Tone (trackTone) where
+
+trackTone :: String -> String
+trackTone = case _ of
+  "Foundations" -> "blue"
+  "Mathematics" -> "yellow"
+  "Interfaces" -> "purple"
+  "Algorithms" -> "coral"
+  "Systems" -> "green"
+  "Networks" -> "pink"
+  "Databases" -> "orange"
+  "Software" -> "sand"
+  "Intelligence" -> "lime"
+  "Languages" -> "orange"
+  "Theory" -> "pink"
+  "Functional" -> "purple"
+  "Career" -> "yellow"
+  "Writing" -> "coral"
+  "Portuguese" -> "yellow"
+  "SchoolMath" -> "blue"
+  "Physics" -> "purple"
+  "Chemistry" -> "green"
+  "Biology" -> "lime"
+  "History" -> "orange"
+  "Geography" -> "sand"
+  _ -> "pink"
