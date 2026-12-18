@@ -10,6 +10,7 @@ import Data.Int (toNumber)
 import Data.Map (Map)
 import Data.Map as Map
 import Data.Maybe (Maybe(..))
+import Data.Nullable (null)
 import Data.String as String
 import Effect (Effect)
 import Effect.Aff (Aff, Milliseconds(..), attempt, delay, launchAff_)
@@ -17,6 +18,7 @@ import Effect.Class (liftEffect)
 import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Lainbit.Together.Cipher as Cipher
+import Lainbit.Together.Media (Incoming, Outgoing)
 import Lainbit.Together.Socket (Socket)
 import Lainbit.Together.Socket as Socket
 import Lainbit.Together.Tracker (Heard(..), Place)
@@ -27,6 +29,7 @@ import Lainbit.Together.Wire as Wire
 type Mesh =
   { send :: String -> String -> Effect Unit
   , broadcast :: String -> Effect Unit
+  , feed :: Outgoing -> Effect Unit
   , leave :: Effect Unit
   }
 
@@ -34,6 +37,7 @@ type Handlers =
   { refusal :: String
   , onJoin :: String -> Effect Unit
   , onText :: String -> String -> Effect Unit
+  , onMedia :: String -> Incoming -> Effect Unit
   , onLeave :: String -> Effect Unit
   , onReach :: Boolean -> Effect Unit
   }
@@ -52,6 +56,7 @@ type Net =
   , waiting :: Ref (Map String Attempt)
   , links :: Ref (Map String Link)
   , lines :: Ref (Map String Line)
+  , outgoing :: Ref Outgoing
   }
 
 capacity :: Int
@@ -72,11 +77,15 @@ join { code, self } handlers = do
     waiting <- Ref.new Map.empty
     links <- Ref.new Map.empty
     lines <- Ref.new Map.empty
-    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines }
+    outgoing <- Ref.new { voice: null, screen: null }
+    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines, outgoing }
     for_ trackers \tracker -> dial net tracker 0
     pure
       { send: \peer text -> Ref.read links >>= Map.lookup peer >>> traverse_ (Wire.send text <<< _.wire)
       , broadcast: \text -> Ref.read links >>= traverse_ (Wire.send text <<< _.wire)
+      , feed: \streams -> do
+          Ref.write streams outgoing
+          Ref.read links >>= traverse_ (Wire.feed streams <<< _.wire)
       , leave: do
           Ref.write true isOver
           Ref.read lines >>= traverse_ (Socket.close <<< _.socket)
@@ -195,6 +204,9 @@ begin net id peer = do
     , onText: \text -> during net $ withBoth holder \_ from -> do
         isKnown <- Map.member from <$> Ref.read net.links
         when (isKnown || text == net.handlers.refusal) (net.handlers.onText from text)
+    , onMedia: \incoming -> during net $ withBoth holder \_ from -> do
+        current <- Map.lookup from <$> Ref.read net.links
+        when (map _.id current == Just id) (net.handlers.onMedia from incoming)
     , onClose: during net $ withBoth holder \wire from -> do
         Wire.close wire
         current <- Map.lookup from <$> Ref.read net.links
@@ -217,7 +229,7 @@ linked net peer link = do
     Just current
       | current.id < link.id -> Wire.close link.wire
       | otherwise -> do
-          Ref.write (Map.insert peer link links) net.links
+          keep links
           Wire.close current.wire
     Nothing
       | Map.size links >= capacity - 1 -> do
@@ -226,5 +238,9 @@ linked net peer link = do
             delay (Milliseconds 1000.0)
             liftEffect (Wire.close link.wire)
       | otherwise -> do
-          Ref.write (Map.insert peer link links) net.links
+          keep links
           net.handlers.onJoin peer
+  where
+  keep links = do
+    Ref.write (Map.insert peer link links) net.links
+    Ref.read net.outgoing >>= flip Wire.feed link.wire

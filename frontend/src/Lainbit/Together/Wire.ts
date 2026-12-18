@@ -1,8 +1,19 @@
-type Wire = { connection: RTCPeerConnection; channel: RTCDataChannel };
+import type { Outgoing } from "./Media.ts";
+
+type Wire = {
+  connection: RTCPeerConnection;
+  channel: RTCDataChannel;
+  lanes: RTCRtpTransceiver[];
+  outgoing: Outgoing;
+  isCaller: boolean;
+};
+
+type Incoming = { voice: MediaStream; sound: MediaStream; picture: MediaStream };
 
 type Handlers = {
   onOpen: () => void;
   onText: (text: string) => () => void;
+  onMedia: (incoming: Incoming) => () => void;
   onClose: () => void;
 };
 
@@ -28,11 +39,99 @@ const gathered = (connection: RTCPeerConnection): Promise<string> =>
     }
   });
 
+const tune = async (sender: RTCRtpSender): Promise<void> => {
+  const settings = sender.getParameters();
+
+  for (const encoding of settings.encodings) {
+    encoding.maxBitrate = 1_500_000;
+  }
+
+  await sender.setParameters(settings);
+};
+
+const load = async ({ lanes, outgoing }: Wire): Promise<void> => {
+  const { voice, screen } = outgoing;
+  const tracks = [
+    voice?.getAudioTracks()[0],
+    screen?.getVideoTracks()[0],
+    screen?.getAudioTracks()[0],
+  ];
+
+  await Promise.all(lanes.map(({ sender }, index) => sender.replaceTrack(tracks[index] ?? null)));
+};
+
+const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void => {
+  const { connection } = wire;
+
+  const tell = async () => {
+    await connection.setLocalDescription();
+    signal.send(JSON.stringify(connection.localDescription));
+  };
+
+  const ready = (lanes: RTCRtpTransceiver[]) => {
+    const [voice, picture, sound] = lanes;
+
+    if (voice && picture && sound) {
+      wire.lanes = lanes;
+      load(wire).catch(() => undefined);
+      tune(picture.sender).catch(() => undefined);
+      handlers.onMedia({
+        voice: new MediaStream([voice.receiver.track]),
+        picture: new MediaStream([picture.receiver.track]),
+        sound: new MediaStream([sound.receiver.track]),
+      })();
+    }
+  };
+
+  const call = async () => {
+    for (const kind of ["audio", "video", "audio"]) {
+      connection.addTransceiver(kind, { direction: "sendrecv" });
+    }
+
+    await tell();
+  };
+
+  const hear = async (description: RTCSessionDescriptionInit) => {
+    await connection.setRemoteDescription(description);
+
+    const lanes = connection.getTransceivers();
+
+    if (!wire.isCaller) {
+      for (const lane of lanes) {
+        lane.direction = "sendrecv";
+      }
+
+      await tell();
+    }
+
+    ready(lanes);
+  };
+
+  signal.addEventListener("open", () => {
+    if (wire.isCaller) {
+      call().catch(() => undefined);
+    }
+  });
+  signal.addEventListener("message", (event: MessageEvent) => {
+    if (typeof event.data === "string") {
+      hear(JSON.parse(event.data)).catch(() => undefined);
+    }
+  });
+};
+
 export const isSupported = typeof globalThis.RTCPeerConnection === "function";
 
 export const create = (servers: string[]) => (handlers: Handlers) => (): Wire => {
   const connection = new RTCPeerConnection({ iceServers: [{ urls: servers }] });
   const channel = connection.createDataChannel("lainbit", { negotiated: true, id: 0 });
+  const signal = connection.createDataChannel("lanes", { negotiated: true, id: 1 });
+  const wire: Wire = {
+    connection,
+    channel,
+    lanes: [],
+    outgoing: { voice: null, screen: null },
+    isCaller: false,
+  };
 
   channel.addEventListener("open", () => handlers.onOpen());
   channel.addEventListener("close", () => handlers.onClose());
@@ -47,15 +146,18 @@ export const create = (servers: string[]) => (handlers: Handlers) => (): Wire =>
     }
   });
 
-  return { connection, channel };
+  openLanes(wire, signal, handlers);
+
+  return wire;
 };
 
-export const offerImpl =
-  ({ connection }: Wire) =>
-  async (): Promise<string> => {
-    await connection.setLocalDescription(await connection.createOffer());
-    return gathered(connection);
-  };
+export const offerImpl = (wire: Wire) => async (): Promise<string> => {
+  const { connection } = wire;
+
+  wire.isCaller = true;
+  await connection.setLocalDescription(await connection.createOffer());
+  return gathered(connection);
+};
 
 export const answerImpl =
   (sdp: string) =>
@@ -80,6 +182,11 @@ export const send =
       channel.send(text);
     }
   };
+
+export const feed = (outgoing: Outgoing) => (wire: Wire) => (): void => {
+  wire.outgoing = outgoing;
+  load(wire).catch(() => undefined);
+};
 
 export const close =
   ({ connection }: Wire) =>

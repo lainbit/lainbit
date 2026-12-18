@@ -35,6 +35,9 @@ module Lainbit.Together.Room
   , tones
   , wave
   , lengthOf
+  , presenter
+  , recorders
+  , Live
   , Kind(..)
   ) where
 
@@ -56,7 +59,9 @@ type Stamp = { count :: Int, by :: String }
 
 type Pick = { question :: String, letter :: String }
 
-type Card = { name :: String, tone :: String, doing :: String, pick :: Maybe Pick }
+type Live = { voice :: Boolean, screen :: Boolean, recording :: Boolean }
+
+type Card = { name :: String, tone :: String, doing :: String, pick :: Maybe Pick, live :: Live }
 
 type Person = { id :: String, card :: Card, waves :: Int, since :: Number }
 
@@ -98,12 +103,15 @@ fresh { self, name, tone, since } =
   { self
   , since
   , waves: 0
-  , me: { name: tidy 24 name, tone, doing: "", pick: Nothing }
+  , me: { name: tidy 24 name, tone, doing: "", pick: Nothing, live: silent }
   , others: []
   , clock: { stamp: { count: 0, by: "" }, phase: Focusing, pace: { focus: 25, rest: 5 }, left: 25 * 60, until: Nothing, done: 0 }
   , sheet: Nothing
   , talk: []
   }
+
+silent :: Live
+silent = { voice: false, screen: false, recording: false }
 
 paces :: Array Pace
 paces = [ { focus: 25, rest: 5 }, { focus: 50, rest: 10 } ]
@@ -153,7 +161,7 @@ snapshot moment room = Present
 meet :: String -> Room -> Room
 meet id room
   | Array.any (\person -> person.id == id) room.others = room
-  | otherwise = room { others = Array.snoc room.others { id, card: { name: "", tone: "blue", doing: "", pick: Nothing }, waves: 0, since: 0.0 } }
+  | otherwise = room { others = Array.snoc room.others { id, card: { name: "", tone: "blue", doing: "", pick: Nothing, live: silent }, waves: 0, since: 0.0 } }
 
 part :: String -> Room -> Room
 part id room = room { others = Array.filter (\person -> person.id /= id) room.others }
@@ -165,7 +173,7 @@ adopt moment id state room = room
   , sheet = (state.sheet >>= \sheet -> maybe (Just sheet) (\mine -> newer mine sheet) room.sheet) <|> room.sheet
   }
   where
-  card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick }
+  card = { name: tidy 24 state.card.name, tone: if Array.elem state.card.tone tones then state.card.tone else "blue", doing: tidy 80 state.card.doing, pick: state.card.pick, live: state.card.live }
 
 newer :: forall r. { stamp :: Stamp | r } -> { stamp :: Stamp | r } -> Maybe { stamp :: Stamp | r }
 newer mine theirs
@@ -251,6 +259,14 @@ explainer room
   | otherwise = Array.index everyone (room.clock.done `mod` Array.length everyone)
       where
       everyone = Array.sortWith _.id (Array.cons { id: room.self, card: room.me } (map (\person -> { id: person.id, card: person.card }) (present room)))
+
+presenter :: Room -> Maybe { id :: String, card :: Card }
+presenter room
+  | room.me.live.screen = Just { id: room.self, card: room.me }
+  | otherwise = Array.find _.card.live.screen (Array.sortWith _.id (map (\{ id, card } -> { id, card }) (present room)))
+
+recorders :: Room -> Array Card
+recorders room = Array.filter _.live.recording (map _.card (present room))
 
 settle :: Room -> Room
 settle room = case room.sheet of
