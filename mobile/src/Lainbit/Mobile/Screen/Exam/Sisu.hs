@@ -408,7 +408,9 @@ credit table =
             <> (if table.cutoffKind == "official" then "" else ", pela menor nota aprovada")
             <> ". Os números vêm dos"
         )
-    , Words ([ink (legible accent), onTap (Visit table.source)] <> body 400 13) "dados abertos do MEC"
+    , Words
+        ([ink (legible purple.tone), onTap (Visit table.source)] <> body 400 13)
+        "dados abertos do MEC"
     , Words quietly ". O corte muda de um ano para o outro."
     ]
   where
