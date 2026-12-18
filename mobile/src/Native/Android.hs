@@ -12,20 +12,23 @@ module Native.Android
   , back
   , barsChanged
   , laidOut
-  , picturesArrived
+  , woken
   , configured
   ) where
 
 import Control.Concurrent (ThreadId, forkOS, killThread)
 import Control.Concurrent.Chan (newChan)
+import Control.Monad (void, when)
 import Control.Monad.IO.Class (MonadIO (..))
 import Data.Foldable (for_, traverse_)
 import Data.IORef (newIORef, readIORef, writeIORef)
 import Data.Int (Int32)
 import Data.Map.Strict qualified as Map
+import Data.Maybe (isNothing)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
+import GHC.Clock (getMonotonicTime)
 import Native.Android.Attributes
 import Native.Android.Motion
 import Native.Android.Nodes
@@ -34,10 +37,12 @@ import Native.Android.State
 import Native.Diff (Op (..))
 import Native.Java
 import Native.Jni
-  ( Env
+  ( Chars (..)
+  , Env
   , Jni
   , Raw
   , Ref (..)
+  , assume
   , call
   , forget
   , framed
@@ -48,14 +53,16 @@ import Native.Jni
   , newCache
   , runJni
   , static
+  , upcast
   )
 import Native.Runtime
   ( App
-  , Apply
   , Device (..)
+  , Platform (..)
   , Runtime
   , Window (..)
   , dispatch
+  , pulse
   , resize
   , retreat
   , start
@@ -90,8 +97,24 @@ open env this folder app = do
   requested <- newIORef Set.empty
   downloads <- newChan
   arrived <- newIORef []
+  player <- newIORef Nothing
+  expected <- newIORef Nothing
   let stage =
-        Stage {cache, activity, scale, lives, top, bars, faces, pictures, requested, downloads, arrived}
+        Stage
+          { cache
+          , activity
+          , scale
+          , lives
+          , top
+          , bars
+          , faces
+          , pictures
+          , requested
+          , downloads
+          , arrived
+          , player
+          , expected
+          }
   downloader <- forkOS (download stage vm)
   let device =
         Device
@@ -99,8 +122,10 @@ open env this folder app = do
           , folder = T.unpack path
           , browse = onStage stage env . visit stage
           , asset = onStage stage env . readAsset stage
+          , copy = onStage stage env . copied stage
+          , play = onStage stage env . played stage
           }
-  runtime <- start (app device) (perform stage env)
+  runtime <- start (app device) (platform stage env)
   pure Session {stage, runtime, downloader}
 
 close :: Env -> Session -> IO ()
@@ -112,6 +137,7 @@ close env session = do
     liftIO (readIORef stage.faces) >>= traverse_ forget
     liftIO (readIORef stage.pictures) >>= traverse_ forget
     liftIO (readIORef stage.arrived) >>= traverse_ (forget . snd)
+    silenced stage
     forget stage.activity
   where
     stage = session.stage
@@ -119,7 +145,10 @@ close env session = do
 onStage :: Stage -> Env -> Jni a -> IO a
 onStage stage env = runJni stage.cache env . framed
 
-perform :: Stage -> Env -> Apply
+platform :: Stage -> Env -> Platform
+platform stage env = Platform {apply = perform stage env, awaken = onStage stage env (expecting stage)}
+
+perform :: Stage -> Env -> [Op] -> IO ()
 perform stage env = traverse_ $ \op -> onStage stage env $ case op of
   Create node widget -> create stage node widget
   Set node prop -> withLive stage node (assign stage prop)
@@ -136,8 +165,44 @@ visit stage address = do
   uri <- static parse address
   new intent "android.intent.action.VIEW" uri >>= call stage.activity startActivity
 
+copied :: Stage -> Text -> Jni ()
+copied stage content = do
+  service <- call stage.activity getSystemService "clipboard"
+  clip <- static newPlainText (Chars "") (Chars content)
+  call (assume @_ @Clipboard service) setPrimaryClip clip
+
+played :: Stage -> Text -> Jni ()
+played stage path = do
+  silenced stage
+  assets <- call stage.activity getAssets
+  file <- call assets openFile path
+  player <- new mediaPlayer >>= global
+  call player setDataSource file
+  call file closeFile
+  call player prepare
+  call player startPlaying
+  liftIO (writeIORef stage.player (Just player))
+
+silenced :: Stage -> Jni ()
+silenced stage = do
+  liftIO (readIORef stage.player) >>= traverse_ (\player -> call player release *> forget player)
+  liftIO (writeIORef stage.player Nothing)
+
+expecting :: Stage -> Jni ()
+expecting stage = do
+  waiting <- liftIO (readIORef stage.expected)
+  top <- liftIO (readIORef stage.top)
+  when (isNothing waiting) . for_ top $ \node -> withLive stage node $ \live -> do
+    now <- liftIO getMonotonicTime
+    liftIO (writeIORef stage.expected (Just (now + period - slack)))
+    void (call live.view postDelayed (upcast stage.activity) (round (period * 1000)))
+
+period, slack :: Double
+period = 1
+slack = 0.05
+
 signal :: Env -> Session -> Int32 -> Signal -> IO ()
-signal env session viewId = dispatch session.runtime (perform session.stage env) (nodeOf viewId)
+signal env session viewId = dispatch session.runtime (platform session.stage env) (nodeOf viewId)
 
 tapped :: Env -> Session -> Int32 -> Int32 -> Float -> Float -> IO ()
 tapped env session viewId offset x y = do
@@ -159,7 +224,7 @@ erased :: Env -> Session -> Int32 -> IO ()
 erased env session viewId = signal env session viewId Erased
 
 back :: Env -> Session -> IO Bool
-back env session = retreat session.runtime (perform session.stage env)
+back env session = retreat session.runtime (platform session.stage env)
 
 barsChanged :: Env -> Session -> Int32 -> Int32 -> Int32 -> Int32 -> IO ()
 barsChanged env session left above right below = do
@@ -170,11 +235,19 @@ laidOut :: Env -> Session -> Int32 -> Int32 -> Int32 -> IO ()
 laidOut env session viewId width height =
   onStage session.stage env (resized session.stage (nodeOf viewId) (width, height))
 
-picturesArrived :: Env -> Session -> IO ()
-picturesArrived env session = onStage session.stage env (drain session.stage)
+woken :: Env -> Session -> IO ()
+woken env session = do
+  onStage stage env (drain stage)
+  now <- getMonotonicTime
+  expected <- readIORef stage.expected
+  when (maybe False (<= now) expected) $ do
+    writeIORef stage.expected Nothing
+    pulse session.runtime (platform stage env)
+  where
+    stage = session.stage
 
 configured :: Env -> Session -> IO ()
 configured env session = do
   (_, window) <-
     onStage session.stage env (respectBars session.stage *> measure session.stage.activity)
-  resize session.runtime (perform session.stage env) window
+  resize session.runtime (platform session.stage env) window

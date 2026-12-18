@@ -42,6 +42,8 @@ data Stage = Stage
   , requested :: IORef (Set Text)
   , downloads :: Chan Text
   , arrived :: IORef [(Text, Ref Bitmap)]
+  , player :: IORef (Maybe (Ref MediaPlayer))
+  , expected :: IORef (Maybe Double)
   }
 
 data Edges a = Edges

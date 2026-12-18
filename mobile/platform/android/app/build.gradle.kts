@@ -25,10 +25,13 @@ android {
 
 val boards = listOf("enem", "fuvest", "unicamp", "unesp")
 
-val questions by tasks.registering(Sync::class) {
-    val bank = rootDir.resolve("../../../frontend/public/questions")
-    val shelf = layout.buildDirectory.dir("bank/questions")
+val siteAssets by tasks.registering(Sync::class) {
+    val site = rootDir.resolve("../../../frontend/public")
+    val bank = site.resolve("questions")
+    val shelf = layout.buildDirectory.dir("site")
+    from(site.resolve("chime.wav"))
     from(bank) {
+        into("questions")
         include(boards.map { "vestibular/$it/**" })
         exclude("**/items.json")
     }
@@ -37,14 +40,14 @@ val questions by tasks.registering(Sync::class) {
     doLast {
         val index = JsonSlurper().parse(bank.resolve("index.json")) as List<*>
         val known = index.filter { (it as Map<*, *>)["exam"] in boards }
-        shelf.get().file("index.json").asFile.writeText(JsonOutput.toJson(known))
+        shelf.get().file("questions/index.json").asFile.writeText(JsonOutput.toJson(known))
     }
 }
 
-android.sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("bank").get().asFile)
+android.sourceSets["main"].assets.srcDir(layout.buildDirectory.dir("site").get().asFile)
 
 tasks.named("preBuild") {
-    dependsOn(questions)
+    dependsOn(siteAssets)
 }
 
 dependencies {

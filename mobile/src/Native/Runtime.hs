@@ -2,20 +2,22 @@ module Native.Runtime
   ( App (..)
   , Window (..)
   , Device (..)
-  , Apply
+  , Platform (..)
   , Runtime
   , start
   , dispatch
   , retreat
   , resize
+  , pulse
   ) where
 
 import Control.Exception (bracket_)
-import Control.Monad (unless)
+import Control.Monad (unless, when)
 import Data.ByteString (ByteString)
 import Data.IORef (IORef, newIORef, readIORef, writeIORef)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
+import Data.Maybe (isJust)
 import Data.Text (Text)
 import Native.Diff (Node (..), NodeId, Op, patch, render)
 import Native.View
@@ -37,6 +39,8 @@ data Device = Device
   , folder :: FilePath
   , browse :: Text -> IO ()
   , asset :: Text -> IO ByteString
+  , copy :: Text -> IO ()
+  , play :: Text -> IO ()
   }
 
 data App model msg = App
@@ -45,9 +49,13 @@ data App model msg = App
   , view :: model -> View msg
   , back :: model -> Maybe msg
   , resized :: Window -> msg
+  , beat :: model -> Maybe msg
   }
 
-type Apply = [Op] -> IO ()
+data Platform = Platform
+  { apply :: [Op] -> IO ()
+  , awaken :: IO ()
+  }
 
 data Live model msg = Live
   { model :: model
@@ -58,24 +66,25 @@ data Live model msg = Live
 
 data Runtime = forall model msg. Runtime (App model msg) (IORef (Live model msg)) (IORef Bool)
 
-start :: App model msg -> Apply -> IO Runtime
-start app apply = do
+start :: App model msg -> Platform -> IO Runtime
+start app platform = do
   model <- app.initial
   let shown = settle (app.view model)
       (node, ops, next) = render 0 shown
   live <- newIORef Live {model, node, handlers = handlersOf node shown, next}
   busy <- newIORef False
-  apply ops
+  platform.apply ops
+  when (isJust (app.beat model)) platform.awaken
   pure (Runtime app live busy)
 
-dispatch :: Runtime -> Apply -> NodeId -> Signal -> IO ()
-dispatch (Runtime app live busy) apply target signal = do
+dispatch :: Runtime -> Platform -> NodeId -> Signal -> IO ()
+dispatch (Runtime app live busy) platform target signal = do
   now <- readIORef live
   let shown = case signal of
         Typed content _ -> typed target content now.node
         _ -> now.node
   mapM_
-    (step app live busy apply now {node = shown})
+    (step app live busy platform now {node = shown})
     (Map.lookup (target, raisedBy signal) now.handlers >>= answering signal)
 
 answering :: Signal -> Handler msg -> Maybe msg
@@ -87,28 +96,34 @@ answering signal handler = case (signal, handler) of
   (Erased, OnErase msg) -> Just msg
   _ -> Nothing
 
-retreat :: Runtime -> Apply -> IO Bool
-retreat (Runtime app live busy) apply = do
+retreat :: Runtime -> Platform -> IO Bool
+retreat (Runtime app live busy) platform = do
   now <- readIORef live
   case app.back now.model of
     Nothing -> pure False
-    Just msg -> True <$ step app live busy apply now msg
+    Just msg -> True <$ step app live busy platform now msg
 
-resize :: Runtime -> Apply -> Window -> IO ()
-resize (Runtime app live busy) apply window = do
+resize :: Runtime -> Platform -> Window -> IO ()
+resize (Runtime app live busy) platform window = do
   now <- readIORef live
-  step app live busy apply now (app.resized window)
+  step app live busy platform now (app.resized window)
+
+pulse :: Runtime -> Platform -> IO ()
+pulse (Runtime app live busy) platform = do
+  now <- readIORef live
+  mapM_ (step app live busy platform now) (app.beat now.model)
 
 step
-  :: App model msg -> IORef (Live model msg) -> IORef Bool -> Apply -> Live model msg -> msg -> IO ()
-step app live busy apply now msg = do
+  :: App model msg -> IORef (Live model msg) -> IORef Bool -> Platform -> Live model msg -> msg -> IO ()
+step app live busy platform now msg = do
   changing <- readIORef busy
   unless changing . bracket_ (writeIORef busy True) (writeIORef busy False) $ do
     model <- app.update msg now.model
     let shown = settle (app.view model)
         (node, ops, next) = patch now.next now.node shown
     writeIORef live Live {model, node, handlers = handlersOf node shown, next}
-    apply ops
+    platform.apply ops
+    when (isJust (app.beat model)) platform.awaken
 
 handlersOf :: Node -> View msg -> Map (NodeId, Event) (Handler msg)
 handlersOf node view =

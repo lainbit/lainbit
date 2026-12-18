@@ -39,7 +39,14 @@ import Native.View
 
 trail :: Device -> App Model Msg
 trail device =
-  App {initial = load device, update = update device, view, back = retreating, resized = Resize}
+  App
+    { initial = load device
+    , update = update device
+    , view
+    , back = retreating
+    , resized = Resize
+    , beat = const Nothing
+    }
 
 view :: Model -> View Msg
 view model =

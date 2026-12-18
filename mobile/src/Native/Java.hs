@@ -15,6 +15,10 @@ data Resources
 data DisplayMetrics
 data AssetManager
 data InputStream
+data AssetFile
+data MediaPlayer
+data Clipboard
+data Clip
 data Uri
 data Intent
 data Url
@@ -74,6 +78,10 @@ instance Java Resources where className = "android/content/res/Resources"
 instance Java DisplayMetrics where className = "android/util/DisplayMetrics"
 instance Java AssetManager where className = "android/content/res/AssetManager"
 instance Java InputStream where className = "java/io/InputStream"
+instance Java AssetFile where className = "android/content/res/AssetFileDescriptor"
+instance Java MediaPlayer where className = "android/media/MediaPlayer"
+instance Java Clipboard where className = "android/content/ClipboardManager"
+instance Java Clip where className = "android/content/ClipData"
 instance Java Uri where className = "android/net/Uri"
 instance Java Intent where className = "android/content/Intent"
 instance Java Url where className = "java/net/URL"
@@ -202,6 +210,42 @@ edit = Method "edit"
 
 openAsset :: Method AssetManager (Text -> Jni (Ref InputStream))
 openAsset = Method "open"
+
+openFile :: Method AssetManager (Text -> Jni (Ref AssetFile))
+openFile = Method "openFd"
+
+closeFile :: Method AssetFile (Jni ())
+closeFile = Method "close"
+
+mediaPlayer :: New MediaPlayer (Jni (Ref MediaPlayer))
+mediaPlayer = New
+
+setDataSource :: Method MediaPlayer (Ref AssetFile -> Jni ())
+setDataSource = Method "setDataSource"
+
+prepare :: Method MediaPlayer (Jni ())
+prepare = Method "prepare"
+
+startPlaying :: Method MediaPlayer (Jni ())
+startPlaying = Method "start"
+
+release :: Method MediaPlayer (Jni ())
+release = Method "release"
+
+getSystemService :: Method Context (Text -> Jni (Ref Object))
+getSystemService = Method "getSystemService"
+
+newPlainText :: Static Clip (Chars -> Chars -> Jni (Ref Clip))
+newPlainText = Static "newPlainText"
+
+setPrimaryClip :: Method Clipboard (Ref Clip -> Jni ())
+setPrimaryClip = Method "setPrimaryClip"
+
+postDelayed :: Method View (Ref Runnable -> Int64 -> Jni Bool)
+postDelayed = Method "postDelayed"
+
+setMinimumHeight :: Method View (Int32 -> Jni ())
+setMinimumHeight = Method "setMinimumHeight"
 
 readAllBytes :: Method InputStream (Jni (Ref ByteArray))
 readAllBytes = Method "readAllBytes"

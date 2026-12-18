@@ -47,13 +47,13 @@ public final class MainActivity
 
     native void laid(long session, int view, int width, int height);
 
-    native void drain(long session);
+    native void wake(long session);
 
     native void resize(long session);
 
     @Override
     public void run() {
-        drain(session);
+        wake(session);
     }
 
     @Override

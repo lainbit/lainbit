@@ -78,6 +78,7 @@ module Native.View
   , atMost
   , hug
   , limit
+  , least
   , balance
   , reveal
   , caret
@@ -243,6 +244,7 @@ data Prop
   | Fade Color Color
   | Unclip
   | Lines Int
+  | Least Double
   | Limit Double
   | Balance
   | Reveal
@@ -287,6 +289,7 @@ data PropKey
   | KFade
   | KUnclip
   | KLines
+  | KLeast
   | KLimit
   | KBalance
   | KReveal
@@ -332,6 +335,7 @@ propKey = \case
   Fade _ _ -> KFade
   Unclip -> KUnclip
   Lines _ -> KLines
+  Least _ -> KLeast
   Limit _ -> KLimit
   Balance -> KBalance
   Reveal -> KReveal
@@ -487,8 +491,9 @@ easing = Curve 0.42 0 0.58 1
 hug :: Attr msg
 hug = AProp (Width Hugging)
 
-limit :: Double -> Attr msg
+limit, least :: Double -> Attr msg
 limit = AProp . Limit
+least = AProp . Least
 
 unclip, single :: Attr msg
 unclip = AProp Unclip
@@ -507,7 +512,7 @@ filledAt :: Double -> Double -> Attr msg
 filledAt across down = AProp (Crop (Covering across down))
 
 land :: Double -> Double -> Attr msg
-land least overhang = AProp (Crop (Grounded least overhang))
+land lowest overhang = AProp (Crop (Grounded lowest overhang))
 
 sweep :: Color -> Color -> Double -> Attr msg
 sweep done rest fraction = AProp (Sweep done rest fraction)

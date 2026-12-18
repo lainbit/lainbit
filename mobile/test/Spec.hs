@@ -133,7 +133,16 @@ keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
 main :: IO ()
 main = hspec $ do
   let window = Window {across = 412, down = 915}
-      app = trail Device {window, folder = ".", browse = const (pure ()), asset = bank}
+      app =
+        trail
+          Device
+            { window
+            , folder = "."
+            , browse = const (pure ())
+            , asset = bank
+            , copy = const (pure ())
+            , play = const (pure ())
+            }
       steps =
         foldl
           (\model msg -> model >>= app.update msg)

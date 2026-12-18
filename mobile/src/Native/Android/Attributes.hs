@@ -50,6 +50,9 @@ assign stage prop live = case prop of
   Lines most | isText live -> do
     call (label live) setMaxLines (fromIntegral most)
     constant ellipsisAtEnd >>= call (label live) setEllipsize
+  Least points -> do
+    call live.view setMinimumHeight (pixels stage points)
+    when (live.kind == Field) $ call (label live) textGravity topLeading
   Limit points | isText live -> call (label live) textMaxWidth (pixels stage points)
   Balance | isText live -> call (label live) setBreakStrategy balancedBreaks
   Trailing | isText live -> call (label live) textGravity topTrailing
@@ -116,6 +119,7 @@ unassign stage key live = case key of
   KLines | isText live -> do
     call (label live) setMaxLines maxBound
     call (label live) setEllipsize nil
+  KLeast -> call live.view setMinimumHeight 0
   KLimit | isText live -> call (label live) textMaxWidth maxBound
   KBalance | isText live -> call (label live) setBreakStrategy simpleBreaks
   KTrailing | isText live -> call (label live) textGravity topLeading
