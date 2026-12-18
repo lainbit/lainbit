@@ -92,7 +92,7 @@ subjects roadmap = Array.filter (\track -> track.course == "Enem") roadmap.track
   in
     { name: track.name
     , note: show (Array.length topics) <> " assuntos"
-    , summary: Array.intercalate ", " (Array.take 4 topics)
+    , summary: Array.intercalate ", " (Array.take 3 topics)
     , track: track.track
     }
 
