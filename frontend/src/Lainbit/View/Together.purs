@@ -5,6 +5,7 @@ import Prelude
 import Data.Array as Array
 import Data.Foldable (any, for_)
 import Data.Int (toNumber)
+import Data.Map as Map
 import Data.Maybe (Maybe(..), isJust, maybe)
 import Data.String (trim)
 import Effect (Effect)
@@ -19,6 +20,7 @@ import Lainbit.Global (copyText)
 import Lainbit.Language (isBrazilian)
 import Lainbit.Route (Route(..), addressOf, encodeSegment, href, navigate)
 import Lainbit.Together.Cipher (randomCode)
+import Lainbit.Together.Media as Media
 import Lainbit.Together.Mesh (capacity)
 import Lainbit.Together.Room (Card, Kind(..), Pace, Phase(..), Room)
 import Lainbit.Together.Room as Room
@@ -29,6 +31,7 @@ import Lainbit.Types (Topic)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Together.Grove (grove, painted, seat)
 import Lainbit.View.Together.Question (mkQuestion, questionId)
+import Lainbit.View.Together.Screen (mkScreen)
 import Lainbit.View.Together.Sticker as Sticker
 import Lainbit.Words.Together (words)
 import React.Basic (JSX, empty, keyed)
@@ -60,6 +63,7 @@ mkTogether = do
   lobby <- mkLobby
   dock <- mkDock
   doing <- mkDoing
+  screen <- mkScreen
   component "Together" \{ code, topics, today, touch } -> React.do
     view /\ setView <- useState' Nothing
     copied /\ setCopied <- useState' false
@@ -103,6 +107,9 @@ mkTogether = do
                     , link
                     , quit
                     , doing: keyed room.me.doing (doing { saved: room.me.doing })
+                    , shown: case Room.presenter room of
+                        Just { id, card } | id /= room.self -> maybe empty (\stream -> screen { name: card.name, tone: card.tone, stream }) (Map.lookup id session.pictures)
+                        _ -> empty
                     }
                 , if hasQuestion then question { room, topics, today, touch } else empty
                 , dock { room, moment, isAway, hasQuestion }
@@ -126,14 +133,18 @@ type Scene =
   , link :: String
   , quit :: Effect Unit
   , doing :: JSX
+  , shown :: JSX
   }
 
 scene :: Scene -> JSX
-scene { session: { room, inReach }, moment, invite, copied, link, quit, doing } = R.header
+scene { session: { room, inReach, isVoiceDenied }, moment, invite, copied, link, quit, doing, shown } = R.header
   { id: sceneId
   , className: "together-scene"
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
+      , recordingNote room
+      , shown
+      , if isWatching then tools else empty
       , R.div
           { className: "together-stage"
           , children:
@@ -157,6 +168,9 @@ scene { session: { room, inReach }, moment, invite, copied, link, quit, doing } 
               , R.button { type: "button", className: "together-plain", onClick: handler_ invite, children: [ R.text (if copied then words.invited else words.copy) ] }
               ]
           }
+      , if isWatching then empty else tools
+      , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
+      , if room.me.live.screen then R.p { className: "together-hint", role: "status", children: [ R.text words.showingMine ] } else empty
       , hint
       , if not inReach then R.p { className: "together-hint", role: "status", children: [ R.text (if isAlone then words.looking else words.offline) ] }
         else if isAlone then R.a { className: "together-whatsapp", href: "https://wa.me/?text=" <> encodeSegment (words.inviteText link), target: "_blank", rel: "noreferrer", children: [ peeking "green", R.span_ [ Icon.whatsApp, R.text words.whatsApp ] ] }
@@ -191,6 +205,27 @@ scene { session: { room, inReach }, moment, invite, copied, link, quit, doing } 
         { className: "together-hint"
         , children: [ R.text ((if isRunning then words.focusHint ((left + 59) / 60) else if isFresh then "" else words.pausedHint) <> if clock.done > 0 then (if isFresh then "" else " ") <> words.doneToday clock.done else "") ]
         }
+
+  tools = R.div
+    { className: "together-tools"
+    , children:
+        [ tool { isOn: live.voice, kind: "is-voice", icon: Icon.mic, label: if live.voice then words.mute else words.speak, act: Session.toggleVoice }
+        , if not Media.canCapture || isWatching then empty
+          else tool { isOn: live.screen, kind: "is-screen", icon: Icon.screen, label: if live.screen then words.hideScreen else words.showScreen, act: Session.toggleScreen }
+        , if not Media.canRecord then empty
+          else tool { isOn: live.recording, kind: "is-record", icon: Icon.record, label: if live.recording then words.endRecord else words.record, act: Session.toggleRecording }
+        ]
+    }
+
+  live = room.me.live
+  isWatching = any (\{ id } -> id /= room.self) (Room.presenter room)
+
+  tool { isOn, kind, icon, label, act } = R.button
+    { type: "button"
+    , className: kind <> if isOn then " is-on" else ""
+    , onClick: handler_ act
+    , children: [ R.span_ [ icon ], R.text label ]
+    }
 
   feynman = case Room.explainer room of
     Nothing -> words.feynmanAlone
@@ -229,6 +264,7 @@ scene { session: { room, inReach }, moment, invite, copied, link, quit, doing } 
     , children:
         [ keyed (show waves) (R.img { className: if waves > 0 then "is-waving" else "", src: "friends/" <> card.tone <> "-" <> mood <> ".webp", alt: "", width: "300", height: "260", draggable: false })
         , if hasAnswered card then R.span { className: "together-check tone-" <> card.tone, title: words.answered, children: [ Icon.check ] } else empty
+        , if card.live.voice then R.span { className: "together-voice tone-" <> card.tone, children: [ Icon.mic ] } else empty
         ]
     }
 
@@ -250,6 +286,11 @@ scene { session: { room, inReach }, moment, invite, copied, link, quit, doing } 
               }
           ]
       }
+
+recordingNote :: Room -> JSX
+recordingNote room = case Room.recorders room of
+  [] -> empty
+  cards -> R.p { className: "together-recording", role: "status", children: [ R.text (words.recordedBy (map _.name cards)) ] }
 
 mkDoing :: Component { saved :: String }
 mkDoing = component "TogetherDoing" \{ saved } -> React.do
@@ -497,6 +538,7 @@ mkTogetherBadge = do
                     [ R.strong_ [ R.text (timeOf room) ]
                     , R.span_
                         [ R.text case Array.last room.talk of
+                            _ | not (Array.null (Room.recorders room)) -> words.recordedBy (map _.name (Room.recorders room))
                             Just line | line.kind == Spoken && line.from /= room.self && moment - line.at < 15000.0 -> words.said line.name line.text
                             _ -> words.people (1 + Array.length (Room.present room))
                         ]

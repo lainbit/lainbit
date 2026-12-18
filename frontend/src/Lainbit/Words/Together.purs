@@ -2,6 +2,8 @@ module Lainbit.Words.Together (Words, words) where
 
 import Prelude
 
+import Data.Array as Array
+import Data.String (joinWith)
 import Lainbit.Language (pick)
 
 type Words =
@@ -60,6 +62,17 @@ type Words =
   , departed :: String -> String
   , said :: String -> String -> String
   , send :: String
+  , speak :: String
+  , mute :: String
+  , showScreen :: String
+  , hideScreen :: String
+  , record :: String
+  , endRecord :: String
+  , voiceDenied :: String
+  , showingMine :: String
+  , screenOf :: String -> String
+  , enlarge :: String
+  , recordedBy :: Array String -> String
   }
 
 words :: Words
@@ -122,6 +135,17 @@ pt =
   , departed: \name -> name <> " saiu"
   , said: \name text -> name <> " disse “" <> text <> "”"
   , send: "Enviar"
+  , speak: "Falar"
+  , mute: "Silenciar"
+  , showScreen: "Mostrar tela"
+  , hideScreen: "Parar tela"
+  , record: "Gravar"
+  , endRecord: "Salvar"
+  , voiceDenied: "O navegador bloqueou o microfone. Libere no cadeado ao lado do endereço e toque em Falar de novo."
+  , showingMine: "A turma está vendo sua tela"
+  , screenOf: \name -> "Tela de " <> name
+  , enlarge: "Tela cheia"
+  , recordedBy: \names -> joinWith " e " names <> if Array.length names == 1 then " está gravando a sala" else " estão gravando a sala"
   }
 
 en :: Words
@@ -181,6 +205,17 @@ en =
   , departed: \name -> name <> " left"
   , said: \name text -> name <> " said “" <> text <> "”"
   , send: "Send"
+  , speak: "Talk"
+  , mute: "Mute"
+  , showScreen: "Share screen"
+  , hideScreen: "Stop sharing"
+  , record: "Record"
+  , endRecord: "Save"
+  , voiceDenied: "The browser blocked the microphone. Allow it from the lock next to the address and press Talk again."
+  , showingMine: "Everyone can see your screen"
+  , screenOf: \name -> name <> "'s screen"
+  , enlarge: "Full screen"
+  , recordedBy: \names -> joinWith " and " names <> if Array.length names == 1 then " is recording the room" else " are recording the room"
   }
 
 subject :: String -> String
