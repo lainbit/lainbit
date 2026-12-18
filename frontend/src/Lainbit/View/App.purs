@@ -351,7 +351,7 @@ mkApp loaders = do
         { isOpen: Array.elem name openItems
         , hasNote: Array.any (\p -> p.name == name && p.preview /= "") pages
         , toggle: setOpenItems \names -> if Array.elem name names then Array.delete name names else Array.snoc names name
-        , jotting: { write, snap: snap insert, speak: speakToday insert, paper: itemNotes workspace topic item }
+        , jotting: { write, snap: snap insert, speak: speakToday insert, paper: itemNotes workspace topic item write }
         }
         where
         name = itemPage topic item

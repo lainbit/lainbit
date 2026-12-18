@@ -37,7 +37,8 @@ type Words =
   , topic ::
       { notes :: String
       , write :: String
-      , noteOn :: String -> String
+      , addNote :: String
+      , openNote :: String
       , photo :: String
       , tip :: String
       , hideTip :: String
@@ -211,9 +212,10 @@ pt =
   , topic:
       { notes: "Suas notas"
       , write: "Escrever"
-      , noteOn: \item -> "Anotar em " <> item
+      , addNote: "Anotar"
+      , openNote: "Ver nota"
       , photo: "Foto do caderno"
-      , tip: "Toque no lápis de um item para escrever, tirar foto ou gravar um áudio sobre ele."
+      , tip: "Toque em um item para anotar nele. Vale texto, foto do caderno ou áudio."
       , hideTip: "Esconder aviso"
       , speak: "Gravar áudio"
       , project: "Projeto"
@@ -400,9 +402,10 @@ en =
   , topic:
       { notes: "Your notes"
       , write: "Write"
-      , noteOn: \item -> "Notes on " <> item
+      , addNote: "Add note"
+      , openNote: "See note"
       , photo: "Notebook photo"
-      , tip: "Tap the pencil on an item to write, take a photo or record audio about it."
+      , tip: "Tap an item to take notes inside it. Text, a notebook photo or audio."
       , hideTip: "Hide this tip"
       , speak: "Record audio"
       , project: "Project"

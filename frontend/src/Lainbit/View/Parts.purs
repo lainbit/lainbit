@@ -31,9 +31,12 @@ notePages :: Topic -> Array String
 notePages topic = Array.cons topic.title (map (itemPage topic <<< _.text) topic.goals)
 
 jotTools :: Jotting -> JSX
-jotTools { write, snap, speak } = R.div
+jotTools = jotToolsWith true
+
+jotToolsWith :: Boolean -> Jotting -> JSX
+jotToolsWith writes { write, snap, speak } = R.div
   { className: "jot-tools"
-  , children: [ tool words.topic.write Icon.pencil write, tool words.topic.photo Icon.camera snap, tool words.topic.speak Icon.microphone speak ]
+  , children: (if writes then [ tool words.topic.write Icon.pencil write ] else []) <> [ tool words.topic.photo Icon.camera snap, tool words.topic.speak Icon.microphone speak ]
   }
   where
   tool title icon effect = R.button { type: "button", title, onClick: handler_ effect, children: [ icon, R.span_ [ R.text title ] ] }
@@ -71,32 +74,42 @@ goalList { update, noteOf } topic goals = R.ul { className: "goals", children: m
     { key: g.text
     , className: if maybe false _.isOpen note then "goal is-open" else "goal"
     , children:
-        [ R.div { className: "goal-line", children: [ box g, maybe empty (noteButton g.text) note ] }
+        [ maybe (R.label { className: look, children: [ box g, R.span_ [ R.text g.text ] ] }) row note
         , maybe empty panel note
         ]
     }
     where
     note = noteOf <#> (_ $ g.text)
+    look = if g.done then "is-done" else ""
 
-  noteButton name { isOpen, hasNote, toggle: open } = R.button
-    { type: "button"
-    , className: if hasNote then "goal-note has-note" else "goal-note"
-    , title: words.topic.noteOn name
-    , _aria: Object.singleton "expanded" (if isOpen then "true" else "false")
-    , onClick: handler_ open
-    , children: [ Icon.pencil ]
-    }
+    row { isOpen, hasNote, toggle: open } = R.div
+      { className: "goal-line " <> look
+      , children:
+          [ box g
+          , R.button
+              { type: "button"
+              , className: "goal-open"
+              , _aria: Object.singleton "expanded" (if isOpen then "true" else "false")
+              , onClick: handler_ open
+              , children: [ R.span { className: "goal-name", children: [ R.text g.text ] }, state isOpen hasNote, Icon.chevron ]
+              }
+          ]
+      }
 
-  panel { isOpen, jotting }
-    | isOpen = R.div { className: "goal-jot", children: [ jotTools jotting, jotting.paper ] }
+  state isOpen hasNote
+    | isOpen = empty
+    | hasNote = R.span { className: "goal-state has-note", children: [ Icon.page, R.text words.topic.openNote ] }
+    | otherwise = R.span { className: "goal-state", children: [ R.text words.topic.addNote ] }
+
+  panel { isOpen, hasNote, jotting }
+    | isOpen = R.div { className: "goal-jot", children: [ jotting.paper, jotToolsWith hasNote jotting ] }
     | otherwise = empty
 
-  box g = R.label
-    { className: if g.done then "is-done" else ""
-    , children:
-        [ R.input { type: "checkbox", checked: g.done, onChange: handler_ (toggle g *> unless g.done (if isLast g then Stage.shower else Stage.petalsFrom)) }
-        , R.span_ [ R.text g.text ]
-        ]
+  box g = R.input
+    { type: "checkbox"
+    , checked: g.done
+    , _aria: Object.singleton "label" g.text
+    , onChange: handler_ (toggle g *> unless g.done (if isLast g then Stage.shower else Stage.petalsFrom))
     }
 
   isLast g = Array.all (\other -> other.done || other.text == g.text) topic.goals

@@ -23,6 +23,7 @@ import Lainbit.View.Icon as Icon
 import Lainbit.View.Outliner as Outliner
 import Lainbit.View.PageMark (pageMark)
 import Lainbit.View.Parts (itemPage, notePages)
+import Lainbit.Words.Outliner (words) as Writing
 import Lainbit.Words.Pages (words)
 import React.Basic (JSX, empty, keyed)
 import React.Basic (fragment) as React
@@ -78,9 +79,9 @@ topicNotes workspace@{ pages, plan, create } topic = embedded workspace topic tr
   where
   items = Array.delete topic.title (notePages topic)
 
-itemNotes :: Workspace -> Topic -> String -> JSX
-itemNotes workspace topic item =
-  if not (Array.any (\other -> other.name == name) workspace.pages) then empty
+itemNotes :: Workspace -> Topic -> String -> Effect Unit -> JSX
+itemNotes workspace topic item write =
+  if not (Array.any (\other -> other.name == name) workspace.pages) then R.button { type: "button", className: "write-here", onClick: handler_ write, children: [ R.text Writing.words.writeHere ] }
   else embedded workspace topic false name (const empty)
   where
   name = itemPage topic item
