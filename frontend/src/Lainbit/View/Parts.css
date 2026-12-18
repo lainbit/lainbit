@@ -103,4 +103,10 @@
   & .write-here {
     min-height: 56px;
   }
+
+  & .topic-notebook {
+    margin: -4px 0 10px;
+    color: var(--muted);
+    font-size: 14px;
+  }
 }

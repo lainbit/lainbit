@@ -248,3 +248,35 @@
     color: var(--muted);
   }
 }
+
+.sheet .sheet-open {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.sheet-caption {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.sheet-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  overflow: auto;
+  background: rgb(0 0 0 / 0.86);
+  cursor: zoom-out;
+
+  & img {
+    max-width: 100%;
+    max-height: calc(100dvh - 32px);
+    border-radius: min(14px, var(--radius));
+    object-fit: contain;
+  }
+}

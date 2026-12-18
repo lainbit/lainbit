@@ -69,7 +69,7 @@ topicPage { plan, update, teachers, classroom, returning, notes, questions } top
           { className: "topic-body"
           , children:
               [ partList { update, favourite, classroom } topic
-              , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text words.topic.notes ], notes ] }
+              , R.section { id: notesId, className: "topic-notes", children: [ R.h2_ [ R.text words.topic.notes ], R.p { className: "topic-notebook", children: [ R.text words.topic.notebook ] }, notes ] }
               , practice
               , R.section
                   { className: "panel"

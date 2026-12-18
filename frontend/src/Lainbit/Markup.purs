@@ -23,6 +23,8 @@ import Lainbit.Dom.Event (containing, stopping)
 import Lainbit.Katex (math)
 import Lainbit.Format (Kind(..), body, isItem, kindOf)
 import Lainbit.Moment as Moment
+import Lainbit.Picture (Picture)
+import Lainbit.Picture as Picture
 import Lainbit.Player as Player
 import Lainbit.Rich (Mark(..), Node)
 import Lainbit.Rich as Rich
@@ -160,8 +162,8 @@ keepPress = containing (pure unit)
 keepClick :: EventHandler
 keepClick = stopping (pure unit)
 
-renderOutline :: Array Block -> JSX
-renderOutline blocks = R.div { className: "outline", children: map row blocks }
+renderOutline :: (Picture -> JSX) -> Array Block -> JSX
+renderOutline sheet blocks = R.div { className: "outline", children: map row blocks }
   where
   row block = R.div
     { className: "block " <> styleOf (kindOf block.text)
@@ -169,9 +171,10 @@ renderOutline blocks = R.div { className: "outline", children: map row blocks }
     , children:
         [ R.span { className: "handle", children: [ R.span { className: "bullet", children: [] } ] }
         , lead block.text
-        , case Table.fromText block.text of
-            Just table -> renderTable table
-            Nothing
+        , case Table.fromText block.text, Picture.fromText block.text of
+            Just table, _ -> renderTable table
+            Nothing, Just picture -> sheet picture
+            Nothing, Nothing
               | block.text == "---" -> R.hr {}
               | otherwise -> R.div { className: "block-text", children: render (body block.text) }
         ]

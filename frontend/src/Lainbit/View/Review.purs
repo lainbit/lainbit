@@ -27,6 +27,8 @@ import Lainbit.Stage as Stage
 import Lainbit.Types (Ahead, Card, Grade(..), Option, Roadmap, Topic)
 import Lainbit.View.Finish (Schedule)
 import Lainbit.View.Icon as Icon
+import Lainbit.View.Picture (mkSheet)
+import Lainbit.Picture (Picture)
 import Lainbit.View.Remind (remind)
 import Lainbit.View.Select (Align(..), select)
 import React.Basic (JSX, empty)
@@ -65,7 +67,7 @@ type Actions =
   }
 
 mkReview :: Component Props
-mkReview = component "Review" \{ onError, plan, onAnswered, recalls, schedule, touch } -> React.do
+mkReview = mkSheet >>= \sheetView -> component "Review" \{ onError, plan, onAnswered, recalls, schedule, touch } -> React.do
   loaded /\ setLoaded <- useState' Nothing
   ahead /\ setAhead <- useState' Nothing
 
@@ -168,7 +170,7 @@ mkReview = component "Review" \{ onError, plan, onAnswered, recalls, schedule, t
             setAhead Nothing
             onAnswered
         }
-      Just card -> cardView plan schedule session card (actionsFor session card)
+      Just card -> cardView sheetView plan schedule session card (actionsFor session card)
 
 selected :: Roadmap -> Session -> Array Card
 selected plan session
@@ -366,8 +368,8 @@ undoButton :: Effect Unit -> JSX
 undoButton undo = R.button
   { className: "quiet", type: "button", title: words.undoHint, onClick: handler_ undo, children: [ Icon.undo, R.text words.undo ] }
 
-cardView :: Roadmap -> Schedule -> Session -> Card -> Actions -> JSX
-cardView plan schedule session card actions = R.div
+cardView :: (Picture -> JSX) -> Roadmap -> Schedule -> Session -> Card -> Actions -> JSX
+cardView sheet plan schedule session card actions = R.div
   { className: "review " <> look.tone
   , children:
       [ progressBar answered (answered + left)
@@ -424,13 +426,16 @@ cardView plan schedule session card actions = R.div
     , R.ul { className: "recall-goals", children: map (\goal -> R.li { key: goal.text, children: [ R.text goal.text ] }) t.goals }
     ]
 
-  withoutNotes t = R.p
-    { className: "muted"
-    , children:
-        [ R.text words.noNotes
-        , R.a { href: href (Topic t.slug), children: [ R.text words.lectures ] }
-        ]
-    }
+  withoutNotes t = React.fragment
+    [ R.p
+        { className: "muted"
+        , children:
+            [ R.text words.noNotes
+            , R.a { href: href (Topic t.slug), children: [ R.text words.lectures ] }
+            ]
+        }
+    , R.p { className: "muted review-notebook", children: [ R.text words.notebook ] }
+    ]
 
   back = R.div
     { id: "card-back"
@@ -438,7 +443,7 @@ cardView plan schedule session card actions = R.div
     , children:
         [ if Array.null card.back then maybe empty withoutNotes topic
           else if Array.null answerLines then empty
-          else Markup.renderOutline answerLines
+          else Markup.renderOutline sheet answerLines
         , if lapses < 4 then empty else R.p { className: "stubborn", children: [ R.text (words.stubborn lapses) ] }
         , R.div { className: if missed then "grades is-single" else "grades", children: grades }
         ]

@@ -44,6 +44,7 @@ type Words =
   , space :: String
   , aloud :: String
   , noNotes :: String
+  , notebook :: String
   , lectures :: String
   , stubborn :: Int -> String
   , againSoon :: String
@@ -118,6 +119,7 @@ pt =
   , space: "espaço"
   , aloud: "Explique cada ponto em voz alta, sem olhar."
   , noNotes: "Você ainda não tem notas deste assunto. "
+  , notebook: "Escreveu no caderno? Anexe uma foto da folha nas notas do assunto com /foto e ela aparece aqui na próxima vez."
   , lectures: "Conferir nas aulas"
   , stubborn: \lapses -> "Você já esqueceu este " <> show lapses <> " vezes. Reescrever mais curto costuma resolver."
   , againSoon: "Ver de novo daqui a pouco"
@@ -189,6 +191,7 @@ en =
   , space: "space"
   , aloud: "Explain each point out loud, without looking."
   , noNotes: "You don't have notes on this topic yet. "
+  , notebook: "Wrote it on paper? Attach a photo of the page to the topic notes with /photo and it shows up here next time."
   , lectures: "Check the lectures"
   , stubborn: \lapses -> "You've forgotten this one " <> show lapses <> " times. Rewriting it shorter usually helps."
   , againSoon: "See it again in a bit"

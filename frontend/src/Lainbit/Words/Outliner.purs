@@ -59,6 +59,7 @@ type Words =
       , loading :: String
       , missing :: String
       , remove :: String
+      , enlarge :: String
       , map :: String
       , outline :: String
       }
@@ -123,6 +124,7 @@ pt =
       , loading: "Guardando a imagem..."
       , missing: "Esta imagem ficou em outro aparelho"
       , remove: "Tirar imagem"
+      , enlarge: "Ver em tela cheia"
       , map: "Ver como mapa"
       , outline: "Ver como lista"
       }
@@ -184,6 +186,7 @@ en =
       , loading: "Saving the image..."
       , missing: "This image stayed on another device"
       , remove: "Remove image"
+      , enlarge: "View full screen"
       , map: "Show as map"
       , outline: "Show as list"
       }

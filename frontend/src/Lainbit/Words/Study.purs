@@ -38,6 +38,7 @@ type Words =
       { lectures :: Int -> String
       , with :: String -> String
       , notes :: String
+      , notebook :: String
       , project :: String
       , before :: String
       , after :: String
@@ -210,6 +211,7 @@ pt =
       { lectures: \amount -> show amount <> " aulas"
       , with: \teacher -> " com " <> teacher
       , notes: "Suas notas"
+      , notebook: "Prefere o caderno? Digite /foto e anexe a folha. Ela aparece para você reler quando este assunto voltar na revisão."
       , project: "Projeto"
       , before: "Antes deste"
       , after: "Depois deste"
@@ -397,6 +399,7 @@ en =
       { lectures: \amount -> count amount "lecture" "lectures"
       , with: \teacher -> " with " <> teacher
       , notes: "Your notes"
+      , notebook: "Rather write on paper? Type /photo and attach the page. It shows up for you to reread when this topic comes back in review."
       , project: "Project"
       , before: "Before this one"
       , after: "After this one"
