@@ -63,7 +63,8 @@ type Words =
   , select ::
       { search :: String
       , searchIn :: String -> String
-      , nothingFound :: String
+      , clear :: String
+      , nothingFound :: String -> String
       }
   , swatches ::
       { color :: String
@@ -201,7 +202,8 @@ pt =
   , select:
       { search: "Buscar"
       , searchIn: \label -> "Buscar em " <> label
-      , nothingFound: "Nada encontrado"
+      , clear: "Limpar busca"
+      , nothingFound: \query -> "Nada com “" <> query <> "”"
       }
   , swatches:
       { color: "Cor"
@@ -342,7 +344,8 @@ en =
   , select:
       { search: "Search"
       , searchIn: \label -> "Search " <> label
-      , nothingFound: "Nothing found"
+      , clear: "Clear search"
+      , nothingFound: \query -> "Nothing matches “" <> query <> "”"
       }
   , swatches:
       { color: "Color"

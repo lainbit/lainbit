@@ -9,10 +9,12 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
+import Data.Array.NonEmpty as NonEmpty
 import Data.Foldable (for_)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.Nullable (Nullable, null)
-import Data.String (Pattern(..), contains, length, split, stripPrefix)
+import Data.String (Pattern(..), Replacement(..), contains, length, replaceAll, split, stripPrefix, trim)
+import Data.String.CodeUnits as CodeUnits
 import Effect (Effect)
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object as Object
@@ -82,6 +84,7 @@ mkSelect = component "Select" \props -> React.do
     count = Array.length props.options
     isSearchable = count > manyOptions
     current = fromMaybe 0 (Array.findIndex (\option -> option.value == props.value) props.options)
+    isTyping = state.query /= ""
     shown = matching state.query props.options
 
     listId = unique <> "list"
@@ -133,9 +136,10 @@ mkSelect = component "Select" \props -> React.do
           "ArrowUp" -> Just (move (state.active - 1))
           "PageDown" -> Just (move (state.active + 8))
           "PageUp" -> Just (move (state.active - 8))
-          "Home" -> Just (move 0)
-          "End" -> Just (move (Array.length shown - 1))
+          "Home" | not isTyping -> Just (move 0)
+          "End" | not isTyping -> Just (move (Array.length shown - 1))
           "Enter" -> Just pickActive
+          "Escape" | isTyping -> Just (search "")
           "Escape" -> Just dismiss
           "Tab" -> Just dismiss
           " " | not isSearchable -> Just spaced
@@ -154,7 +158,7 @@ mkSelect = component "Select" \props -> React.do
       , onMouseMove: onPoint (when (index /= state.active) (move index))
       , onClick: handler_ (pick option)
       , children:
-          [ R.span { className: "select-label", children: [ R.text option.label ] }
+          [ R.span { className: "select-label", children: emphasized state.query option.label }
           , hintView option
           , if option.value == props.value then Icon.check else empty
           ]
@@ -162,7 +166,7 @@ mkSelect = component "Select" \props -> React.do
 
     hintView option = if option.hint == "" then empty else R.span { className: "select-hint", children: [ R.text option.hint ] }
 
-    searchView = R.div
+    searchView = R.label
       { className: "select-search"
       , children:
           [ Icon.search
@@ -182,6 +186,16 @@ mkSelect = component "Select" \props -> React.do
                   , activedescendant: activeId
                   }
               }
+          , if isTyping then R.button
+              { className: "select-clear"
+              , type: "button"
+              , tabIndex: -1
+              , title: words.select.clear
+              , onClick: handler_ (search "")
+              , _aria: Object.singleton "label" words.select.clear
+              , children: [ Icon.close ]
+              }
+            else empty
           ]
       }
 
@@ -239,7 +253,7 @@ mkSelect = component "Select" \props -> React.do
                       , _aria: Object.fromHomogeneous { label: props.label, activedescendant: activeId }
                       , children: Array.mapWithIndex optionView shown
                       }
-                  , if Array.null shown then R.p { className: "select-nothing", children: [ R.text words.select.nothingFound ] } else empty
+                  , if Array.null shown then R.p { className: "select-nothing", role: "status", children: [ R.text (words.select.nothingFound (trim state.query)) ] } else empty
                   ]
             }
         ]
@@ -249,14 +263,34 @@ manyOptions :: Int
 manyOptions = 12
 
 matching :: String -> Array Option -> Array Option
-matching query options
-  | query == "" = options
-  | otherwise = found.yes <> found.no
-      where
-      asked = split (Pattern " ") (fold query)
-      found = Array.partition (isAtWordStart <<< fold <<< _.label) (Array.filter (hasAll <<< fold <<< _.label) options)
-      hasAll label = Array.all (\word -> contains (Pattern word) label) asked
-      isAtWordStart label = Array.all (\word -> contains (Pattern (" " <> word)) (" " <> label)) asked
+matching query options =
+  if Array.null asked then options
+  else if Array.null containing then Array.filter (contains (Pattern (tight query)) <<< tight <<< _.label) options
+  else found.yes <> found.no
+  where
+  asked = askedWords query
+  containing = Array.filter (hasAll <<< fold <<< _.label) options
+  found = Array.partition (isAtWordStart <<< fold <<< _.label) containing
+  hasAll label = Array.all (\word -> contains (Pattern word) label) asked
+  isAtWordStart label = Array.all (\word -> contains (Pattern (" " <> word)) (" " <> label)) asked
+  tight = replaceAll (Pattern " ") (Replacement "") <<< fold
+
+askedWords :: String -> Array String
+askedWords = Array.filter (_ /= "") <<< split (Pattern " ") <<< fold
+
+emphasized :: String -> String -> Array JSX
+emphasized query label =
+  if Array.null ranges || CodeUnits.length folded /= CodeUnits.length label then [ R.text label ]
+  else map piece (Array.groupBy (\one other -> one.isFound == other.isFound) letters)
+  where
+  folded = fold label
+  ranges = Array.mapMaybe rangeOf (askedWords query)
+  rangeOf word = (CodeUnits.indexOf (Pattern (" " <> word)) (" " <> folded) <|> CodeUnits.indexOf (Pattern word) folded)
+    <#> \from -> { from, to: from + CodeUnits.length word }
+  letters = Array.mapWithIndex (\index letter -> { letter, isFound: Array.any (\range -> index >= range.from && index < range.to) ranges }) (CodeUnits.toCharArray label)
+  piece run = if (NonEmpty.head run).isFound then R.mark { children: [ text ] } else R.span { children: [ text ] }
+    where
+    text = R.text (CodeUnits.fromCharArray (map _.letter (NonEmpty.toArray run)))
 
 startingWith :: String -> Int -> Array Option -> Maybe Int
 startingWith text from options = first startsLabel <|> first startsWord
