@@ -41,6 +41,7 @@ import Lainbit.Focus as Focus
 import Lainbit.Settings as Settings
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
+import Lainbit.Together.Session as Together
 import Lainbit.Tree as Tree
 import Lainbit.Types (Course(..), PageInfo, Stats, Status(..))
 import Lainbit.View.Areas (Corner(..), mkAreas)
@@ -70,6 +71,7 @@ import Lainbit.View.Facts (mkFacts)
 import Lainbit.View.Room (lostRoom, mkRoom)
 import Lainbit.View.Shared (mkShared)
 import Lainbit.View.Sidebar (mkSidebar)
+import Lainbit.View.Together (mkTogether, mkTogetherBadge)
 import Lainbit.View.Topic (courseTopics, topicPage)
 import Lainbit.View.Trail (mkTrail)
 import Lainbit.View.Path (nextOnPath, path)
@@ -108,6 +110,8 @@ mkApp loaders = do
   areas <- mkAreas
   careers <- mkCareers
   drills <- mkDrills
+  together <- mkTogether
+  togetherBadge <- mkTogetherBadge
   savedExam <- ExamStore.load
   savedRecent <- Preferences.loadRecent
   savedHidden <- Preferences.loadSidebarHidden
@@ -280,6 +284,8 @@ mkApp loaders = do
     useEffectOnce (Route.onShiftOpen (setSide <<< Just))
     useEffectOnce Stage.follow
 
+    let tellDoing slug = for_ (Array.find (\t -> t.slug == slug) plan.topics) (Together.setDoing <<< _.title)
+
     useEffect route do
       refreshStats
       refreshFacts
@@ -292,6 +298,8 @@ mkApp loaders = do
         Path -> keepCourse Computing
         Projects -> keepCourse Computing
         Exam _ -> keepCourse Enem
+        Topic slug -> tellDoing slug
+        Room { slug } -> tellDoing slug
         Page name -> do
           let names = Array.take 30 (Array.cons name (Array.delete name recent))
           setRecent \_ -> names
@@ -447,6 +455,7 @@ mkApp loaders = do
         Careers _ -> "trail"
         Path -> "path"
         Projects -> "projects"
+        Together _ -> "together"
         _ -> Route.href route
 
       isDrill = case route of
@@ -487,10 +496,13 @@ mkApp loaders = do
         Room lesson -> lessonRoom lesson
         Topic slug -> maybe empty topicScreen (Array.find (\t -> t.slug == slug) plan.topics)
         Review -> keyed (if Array.null plan.topics then "review" else "review-ready") (review { onError, plan, onAnswered: refreshStats, recalls, schedule, touch })
+        Together code -> together { code, topics: studyTopics, today: Days.toIso examDay, touch }
         Facts -> facts { onPracticed: refreshFacts }
         Overview -> keyed "overview" (overview { onError, studies, exam: examPlan, topics: plan.topics, examTopics, day: examDay })
         Page name -> maybe (page workspace name) topicScreen (topicNamed name)
         Shared code -> sharedPage { code, pages, onError, onKept: refreshPages }
+
+      studyTopics = Array.filter (\topic -> Array.any (\t -> t.track == topic.track && t.course /= Computing && studies t.course) plan.tracks) plan.topics
 
       topicNamed name = Array.find (\t -> t.title == name) plan.topics
 
@@ -549,6 +561,7 @@ mkApp loaders = do
               , fixed: fold
                   [ if isBrazilian then focusSwitch { focus, choose: setFocus } else empty
                   , places { route, stats: waiting, facts: factsLeft }
+                  , togetherBadge { route, title: if dueNow > 0 then "(" <> show dueNow <> ") lainbit" else "lainbit" }
                   , if studies Enem then examGroup { desk, route: if shownCourse == Just Enem && not inExam then Exam Subjects else route } else empty
                   , if studies CivilService || shownCourse == Just CivilService then careers { here: careerTrack, drilling: isDrill, inside: shownCourse == Just CivilService, tracks: plan.tracks } else empty
                   , if not (studies Computing) then empty else areas { here: computingCorner, learned: Array.length (Array.filter (\t -> isJust t.step && t.status == Learned) plan.topics), total: Array.length (Array.filter (isJust <<< _.step) plan.topics) }

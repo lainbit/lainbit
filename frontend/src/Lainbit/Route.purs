@@ -50,6 +50,7 @@ data Route
   | Shared String
   | Exam Corner
   | Facts
+  | Together String
 
 derive instance Eq Route
 
@@ -112,6 +113,8 @@ parse hash = case split (Pattern "/") hash of
   [ "#", "aula", slug, video ] -> Room { slug: decodeSegment slug, video: decodeSegment video }
   [ "#", "revisao" ] -> Review
   [ "#", "contas" ] -> Facts
+  [ "#", "grupo" ] -> Together ""
+  [ "#", "grupo", code ] -> Together (decodeSegment code)
   [ "#", "comecar" ] -> Welcome
   [ "#", "panorama" ] -> Overview
   [ "#", "progresso" ] -> Overview
@@ -150,6 +153,8 @@ href = case _ of
   Room { slug, video } -> "#/aula/" <> encodeSegment slug <> "/" <> encodeSegment video
   Review -> "#/revisao"
   Facts -> "#/contas"
+  Together "" -> "#/grupo"
+  Together code -> "#/grupo/" <> encodeSegment code
   Overview -> "#/panorama"
   Welcome -> "#/comecar"
   Page name -> "#/pagina/" <> encodeSegment name

@@ -17,6 +17,7 @@ import Lainbit.Dom.Event (hits, onWindow)
 import Lainbit.Route (Route(..), href, onHashChange)
 import Lainbit.Words.App (words)
 import Lainbit.Words.Facts as FactWords
+import Lainbit.Words.Together as TogetherWords
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 
@@ -31,10 +32,15 @@ places { route, stats, facts } = R.nav
           , place { label: words.review, target: Review, mark: "is-cards", isHere: route == Review, extra: due }
           , place { label: FactWords.words.place, target: Facts, mark: "is-sums", isHere: route == Facts, extra: if facts > 0 then R.span { className: "due", children: [ R.text (show facts) ] } else empty }
           , place { label: words.overview, target: Overview, mark: "is-map", isHere: route == Overview, extra: empty }
+          , place { label: TogetherWords.words.place, target: Together "", mark: "is-friends", isHere: isTogether, extra: empty }
           ]
       ]
   }
   where
+  isTogether = case route of
+    Together _ -> true
+    _ -> false
+
   due = case stats of
     Just { dueCards } | dueCards > 0 -> R.span { className: "due", children: [ R.text (show dueCards) ] }
     _ -> empty
