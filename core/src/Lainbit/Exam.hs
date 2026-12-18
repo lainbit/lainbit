@@ -8,6 +8,9 @@ module Lainbit.Exam
   , Item (..)
   , Task (..)
   , Change (..)
+  , Drill (..)
+  , drilled
+  , weakTracks
   , Ending (..)
   , blank
   , boardName
@@ -37,12 +40,12 @@ module Lainbit.Exam
   , known
   ) where
 
-import Data.Aeson (FromJSON, ToJSON)
-import Data.List (find, nub, partition, sortOn)
+import Data.Aeson (FromJSON (..), ToJSON (..), Value (..), defaultOptions, genericParseJSON)
+import Data.List (find, nub, partition, sortBy, sortOn)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
-import Data.Ord (clamp)
+import Data.Ord (Down (..), clamp)
 import Data.Set (Set)
 import Data.Set qualified as Set
 import Data.Text (Text)
@@ -119,6 +122,16 @@ data Agenda = Agenda
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
+data Drill = Drill
+  { day :: Day
+  , track :: Track
+  , topic :: Slug
+  , done :: Int
+  , right :: Int
+  }
+  deriving stock (Show, Eq, Generic)
+  deriving anyclass (ToJSON, FromJSON)
+
 data Plan = Plan
   { started :: Maybe Day
   , exams :: [Chosen]
@@ -128,9 +141,17 @@ data Plan = Plan
   , current :: Maybe Agenda
   , written :: Set Day
   , rehearsed :: Set Day
+  , drills :: [Drill]
   }
   deriving stock (Show, Eq, Generic)
-  deriving anyclass (ToJSON, FromJSON)
+  deriving anyclass (ToJSON)
+
+instance FromJSON Plan where
+  parseJSON = genericParseJSON defaultOptions . completed
+    where
+      completed = \case
+        Object saved | Object usual <- toJSON blank -> Object (saved <> usual)
+        other -> other
 
 blank :: Plan
 blank =
@@ -143,6 +164,7 @@ blank =
     , current = Nothing
     , written = Set.empty
     , rehearsed = Set.empty
+    , drills = []
     }
 
 rhythms :: [(Text, [Int])]
@@ -272,6 +294,52 @@ longestDay plan = fromMaybe 5 (find isLongest [5, 6, 4, 3, 2, 1, 0])
   where
     isLongest index = take 1 (drop index plan.week) == [maximum (0 : plan.week)]
 
+drilled :: Drill -> Plan -> Plan
+drilled fresh plan
+  | any isSame plan.drills =
+      plan {drills = map (\old -> if isSame old then added old else old) plan.drills}
+  | otherwise = plan {drills = plan.drills <> [fresh]}
+  where
+    isSame old = (old.day, old.track, old.topic) == (fresh.day, fresh.track, fresh.topic)
+    added old = old {done = old.done + fresh.done, right = old.right + fresh.right}
+
+data Tally = Tally
+  { hits :: Int
+  , tries :: Int
+  }
+
+weakTracks :: Plan -> [Track]
+weakTracks plan =
+  map
+    fst
+    (sortBy (\(_, one) (_, other) -> compare (one.hits * other.tries) (other.hits * one.tries)) weak)
+  where
+    latest = sortOn (Down . (.day)) (take recentDrills (reverse plan.drills))
+    measured =
+      [ (track, tally)
+      | track <- nub (map (.track) latest)
+      , let tally = recent (filter ((== track) . (.track)) latest)
+      , tally.tries >= 10
+      ]
+    recent = foldl counting (Tally 0 0)
+    counting tally drill
+      | tally.tries >= recentQuestions = tally
+      | otherwise = Tally {hits = tally.hits + drill.right, tries = tally.tries + drill.done}
+    whole = Tally {hits = sum (map ((.hits) . snd) measured), tries = sum (map ((.tries) . snd) measured)}
+    weak = filter (isWeak . snd) measured
+    isWeak tally =
+      tally.hits * 10 < tally.tries * 6
+        || (length measured >= 2 && tally.hits * whole.tries * 100 < whole.hits * tally.tries * 85)
+
+recentDrills, recentQuestions :: Int
+recentDrills = 400
+recentQuestions = 60
+
+pullOf :: Plan -> Track -> Double
+pullOf plan track =
+  (if weightOf plan track == Priority then 2 else 1)
+    * (if track `elem` weakTracks plan then 1.5 else 1)
+
 data Work = Work
   { spent :: Int
   , taken :: [Item]
@@ -346,7 +414,7 @@ agendaAfter work today progress plan
         (max 15 (minutes `div` 5 * 5))
         (Practice (wanted !! ((ordinal today + turn) `mod` length wanted)))
     planned = filter (\track -> isPlanned plan track && track /= Writing) (tracksIn plan)
-    wanted = planned <> filter ((== Priority) . weightOf plan) planned
+    wanted = planned <> filter ((> 1) . pullOf plan) planned
 
 item :: Int -> Task -> Item
 item minutes task = Item {task, minutes, ticked = False}
@@ -402,7 +470,12 @@ choose each sizes taken progress plan = go sizes (mapMaybe slugOf taken) [track 
     candidate track
       | null ready = Nothing
       | otherwise =
-          Just Candidate {subject = track, queue = begun <> untouched, score = covered / (goals * pull)}
+          Just
+            Candidate
+              { subject = track
+              , queue = begun <> untouched
+              , score = covered / (goals * pullOf plan track)
+              }
       where
         own = topicsIn plan track
         ready = filter (\topic -> not (isFinished progress topic) && isOpen progress plan topic) own
@@ -412,7 +485,6 @@ choose each sizes taken progress plan = go sizes (mapMaybe slugOf taken) [track 
         reached topic
           | isFinished progress topic = length topic.goals
           | otherwise = length (filter (`Set.member` Study.goalsDone progress topic) topic.goals)
-        pull = if weightOf plan track == Priority then 2 else 1
     go [] _ _ = []
     go (size : rest) used tracks = case mapMaybe open (unseen <> candidates) of
       [] -> []
