@@ -2166,5 +2166,132 @@
    "contagem-probabilidade": 2,
    "sequencias": 1
   }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2022,
+  "area": "languages",
+  "file": "unicamp/2022/languages.json",
+  "count": 17,
+  "topics": {
+   "literatura-brasileira": 6,
+   "interpretacao-textos": 2,
+   "variacao-linguistica": 1,
+   "artes-vanguardas": 1,
+   "generos-textuais": 1,
+   "lingua-estrangeira": 6
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2022,
+  "area": "humanities",
+  "file": "unicamp/2022/humanities.json",
+  "count": 15,
+  "topics": {
+   "cartografia-clima": 1,
+   "globalizacao": 3,
+   "urbanizacao": 1,
+   "cidadania-direitos": 2,
+   "relevo-solo": 1,
+   "antiguidade-media": 2,
+   "africa-indigenas": 1,
+   "revolucoes": 1,
+   "brasil-imperio": 1,
+   "brasil-republica": 1,
+   "mundo-contemporaneo": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2022,
+  "area": "sciences",
+  "file": "unicamp/2022/sciences.json",
+  "count": 15,
+  "topics": {
+   "misturas": 2,
+   "quimica-organica": 1,
+   "gases-maquinas": 1,
+   "estequiometria": 1,
+   "quimica-ambiental": 1,
+   "termologia": 1,
+   "corpo-saude": 3,
+   "plantas": 1,
+   "seres-vivos": 2,
+   "ecologia": 1,
+   "evolucao": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2022,
+  "area": "math",
+  "file": "unicamp/2022/math.json",
+  "count": 1,
+  "topics": {
+   "razao-porcentagem": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2021,
+  "area": "languages",
+  "file": "unicamp/2021/languages.json",
+  "count": 18,
+  "topics": {
+   "literatura-brasileira": 7,
+   "interpretacao-textos": 4,
+   "gramatica": 1,
+   "lingua-estrangeira": 6
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2021,
+  "area": "humanities",
+  "file": "unicamp/2021/humanities.json",
+  "count": 10,
+  "topics": {
+   "antiguidade-media": 1,
+   "brasil-colonia": 2,
+   "mundo-contemporaneo": 2,
+   "ditadura-militar": 1,
+   "cidadania-direitos": 1,
+   "globalizacao": 1,
+   "urbanizacao": 1,
+   "campo-ambiente": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2021,
+  "area": "sciences",
+  "file": "unicamp/2021/sciences.json",
+  "count": 15,
+  "topics": {
+   "plantas": 1,
+   "evolucao": 2,
+   "corpo-saude": 1,
+   "ecologia": 1,
+   "doencas": 2,
+   "genetica": 1,
+   "misturas": 2,
+   "solucoes-equilibrio": 1,
+   "gases-maquinas": 1,
+   "quimica-ambiental": 1,
+   "termoquimica": 1,
+   "gravitacao": 1
+  }
+ },
+ {
+  "exam": "unicamp",
+  "year": 2021,
+  "area": "math",
+  "file": "unicamp/2021/math.json",
+  "count": 2,
+  "topics": {
+   "razao-porcentagem": 1,
+   "contagem-probabilidade": 1
+  }
  }
 ]
