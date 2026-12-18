@@ -59,6 +59,7 @@ assign stage prop live = case prop of
   Centered
     | isText live -> call (label live) textGravity center
     | live.kind `elem` [Column, Row] -> call (linear live) linearGravity center
+  Numeric | live.kind == Field -> call (entryOf live) setInputType numberInput
   Caret offset revision | live.kind == Field && live.caretRevision /= Just revision -> do
     void (change (\l -> l {caretRevision = Just revision}))
     call (entryOf live) edit (fromIntegral offset)
@@ -123,6 +124,7 @@ unassign stage key live = case key of
   KLimit | isText live -> call (label live) textMaxWidth maxBound
   KBalance | isText live -> call (label live) setBreakStrategy simpleBreaks
   KTrailing | isText live -> call (label live) textGravity topLeading
+  KNumeric | live.kind == Field -> call (entryOf live) setInputType proseInput
   KCentered -> case live.kind of
     Button -> call (label live) textGravity center
     Row -> call (linear live) linearGravity centerVertical

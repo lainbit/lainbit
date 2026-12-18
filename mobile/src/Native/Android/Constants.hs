@@ -26,6 +26,7 @@ module Native.Android.Constants
   , boldStyle
   , italicStyle
   , proseInput
+  , numberInput
   , exclusive
   , playOnce
   , playForever
@@ -85,8 +86,9 @@ boldStyle, italicStyle :: Int32
 boldStyle = 1
 italicStyle = 2
 
-proseInput :: Int32
+proseInput, numberInput :: Int32
 proseInput = 0x0002c001
+numberInput = 0x00000002
 
 exclusive :: Int32
 exclusive = 33

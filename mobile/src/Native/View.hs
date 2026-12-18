@@ -63,6 +63,7 @@ module Native.View
   , turned
   , contain
   , centered
+  , numeric
   , rightward
   , underline
   , struck
@@ -235,6 +236,7 @@ data Prop
   | Turned Double
   | Contain
   | Centered
+  | Numeric
   | Trailing
   | Underline
   | Struck
@@ -280,6 +282,7 @@ data PropKey
   | KTurned
   | KContain
   | KCentered
+  | KNumeric
   | KTrailing
   | KUnderline
   | KStruck
@@ -326,6 +329,7 @@ propKey = \case
   Turned _ -> KTurned
   Contain -> KContain
   Centered -> KCentered
+  Numeric -> KNumeric
   Trailing -> KTrailing
   Underline -> KUnderline
   Struck -> KStruck
@@ -435,7 +439,7 @@ width, height :: Double -> Attr msg
 width = AProp . Width . Exactly
 height = AProp . Height . Exactly
 
-bold, grow, wide, tall, contain, centered, rightward, underline, struck :: Attr msg
+bold, grow, wide, tall, contain, centered, numeric, rightward, underline, struck :: Attr msg
 bold = AProp Bold
 grow = stretch 1
 
@@ -445,6 +449,7 @@ wide = AProp (Width Filling)
 tall = AProp (Height Filling)
 contain = AProp Contain
 centered = AProp Centered
+numeric = AProp Numeric
 rightward = AProp Trailing
 underline = AProp Underline
 struck = AProp Struck
