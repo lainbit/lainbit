@@ -52,7 +52,7 @@ type Words =
   , social :: { image :: String, alt :: String, locale :: String }
   , other :: { name :: String, address :: String, tag :: String }
   , open :: String
-  , hero :: { title :: String, lead :: String, start :: String, source :: String, logos :: Boolean }
+  , hero :: { title :: String, mark :: String, lead :: String, start :: String, source :: String, logos :: Boolean }
   , shot :: { file :: String, alt :: String }
   , notes :: { next :: String, finish :: String }
   , figures :: Array Figure
@@ -87,6 +87,7 @@ portuguese facts =
   , open: "Abrir o app"
   , hero:
       { title: "Seu plano de estudos para o ENEM, de graça"
+      , mark: "de graça"
       , lead: "Diga quanto tempo você tem por dia e o lainbit monta seu cronograma, com questões de provas de verdade, redação, simulados e revisão. Sem cadastro."
       , start: "Montar meu plano"
       , source: "Ver o código"
@@ -183,6 +184,7 @@ english facts =
   , open: "Open the app"
   , hero:
       { title: "A computer science degree, at your own pace"
+      , mark: "your own pace"
       , lead: "Complete free university courses, in the order a degree would teach them. No sign up and nothing to pay."
       , start: "Start studying"
       , source: "See the code"

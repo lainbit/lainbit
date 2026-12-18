@@ -474,8 +474,57 @@ body.landing {
 
 .landing-step-shot {
   overflow: hidden;
-  border: 1px solid var(--line);
+  border: 2px solid var(--deep);
   border-radius: 18px;
+  box-shadow: 14px 14px 0 var(--tone);
+}
+
+.landing-timeline > li:nth-child(even) .landing-step-shot {
+  box-shadow: -14px 14px 0 var(--tone);
+}
+
+.landing-mark {
+  position: relative;
+  white-space: nowrap;
+
+  & svg {
+    position: absolute;
+    left: -2%;
+    bottom: -0.16em;
+    width: 104%;
+    height: 0.32em;
+    overflow: visible;
+    fill: none;
+    stroke: var(--pink);
+    stroke-linecap: round;
+    stroke-width: 7;
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+.landing-questions-head {
+  display: grid;
+  justify-items: start;
+  gap: 24px;
+
+  @media (max-width: 860px) {
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.landing-questions-art {
+  width: 190px;
+  aspect-ratio: 1;
+  padding: 14px;
+  border-radius: 50%;
+  background: #8cc8ff;
+  object-fit: contain;
+
+  @media (max-width: 860px) {
+    width: 110px;
+  }
 }
 
 .landing-sticker {
@@ -514,6 +563,15 @@ body.landing {
     border-radius: 24px;
     background: var(--tone);
     color: var(--deep);
+    transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+
+  & li:nth-child(odd):hover {
+    transform: translateY(-4px) rotate(-1.2deg);
+  }
+
+  & li:nth-child(even):hover {
+    transform: translateY(-4px) rotate(1.2deg);
   }
 
   & span {

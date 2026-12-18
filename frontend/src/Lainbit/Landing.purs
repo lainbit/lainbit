@@ -6,6 +6,9 @@ import Data.Argonaut.Core (Json, stringify)
 import Data.Argonaut.Encode (encodeJson)
 import Data.Array as Array
 import Data.Foldable (foldMap)
+import Data.Maybe (Maybe(..))
+import Data.String (Pattern(..))
+import Data.String as String
 import Data.Tuple (Tuple(..))
 import Effect (Effect)
 import Foreign.Object as Object
@@ -221,7 +224,7 @@ hero words =
         , R.div
             { className: "landing-hero-text"
             , children:
-                [ R.h1_ [ R.text words.hero.title ]
+                [ R.h1_ (marked words.hero.title words.hero.mark)
                 , R.p { className: "landing-lead", children: [ R.text words.hero.lead ] }
                 , R.div
                     { className: "landing-actions"
@@ -260,6 +263,26 @@ showcase words =
             }
         ]
     }
+
+marked :: String -> String -> Array JSX
+marked title mark = case String.indexOf (Pattern mark) title of
+  Nothing -> [ R.text title ]
+  Just at ->
+    [ R.text (String.take at title)
+    , R.span
+        { className: "landing-mark"
+        , children:
+            [ R.text mark
+            , SVG.svg
+                { viewBox: "0 0 200 20"
+                , preserveAspectRatio: "none"
+                , _aria: Object.singleton "hidden" "true"
+                , children: [ SVG.path { d: "M4 13 C 50 5, 120 3, 196 10" } ]
+                }
+            ]
+        }
+    , R.text (String.drop (at + String.length mark) title)
+    ]
 
 arrow :: JSX
 arrow =
@@ -366,7 +389,13 @@ questions words =
     { className: "landing-section landing-questions"
     , id: "faq"
     , children:
-        [ R.h2_ [ R.text words.questions.title ]
+        [ R.div
+            { className: "landing-questions-head"
+            , children:
+                [ R.h2_ [ R.text words.questions.title ]
+                , R.img { className: "landing-questions-art", src: "/art/journal.webp", alt: "", width: "480", height: "400", loading: "lazy" }
+                ]
+            }
         , R.div
             { className: "landing-answers"
             , children: words.questions.list <#> \{ question, answer } ->
