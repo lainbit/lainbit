@@ -5,7 +5,7 @@ import Prelude
 import Control.Alt ((<|>))
 import Control.Parallel (parTraverse)
 import Data.Array as Array
-import Data.Foldable (intercalate, sum)
+import Data.Foldable (foldMap, intercalate, sum)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.String as String
 import Effect (Effect)
@@ -269,7 +269,7 @@ mkDrills = component "Drills" \{ topic, catalog, today, onError, onSaved, touch 
                 , children:
                     [ R.button { type: "button", className: "primary", onClick: handler_ next, children: [ R.text "Próxima" ] }
                     , cardButton q letter
-                    , R.a { className: "question-link", href: q.source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }
+                    , foldMap (\source -> R.a { className: "question-link", href: source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }) q.source
                     ]
                 }
             ]

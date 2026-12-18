@@ -4,7 +4,7 @@ import Prelude
 
 import Control.Alt ((<|>))
 import Data.Array as Array
-import Data.Foldable (intercalate)
+import Data.Foldable (foldMap, intercalate)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Traversable (traverse)
 import Effect.Aff (Aff)
@@ -316,7 +316,7 @@ mkQuestions = component "ExamQuestions" \{ desk, topic } -> React.do
                 , children:
                     [ R.button { type: "button", className: "primary", onClick: handler_ next, children: [ R.text "Próxima" ] }
                     , cardButton q letter
-                    , R.a { className: "question-link", href: q.source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }
+                    , foldMap (\source -> R.a { className: "question-link", href: source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }) q.source
                     ]
                 }
             ]

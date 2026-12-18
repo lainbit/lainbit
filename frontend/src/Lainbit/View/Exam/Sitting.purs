@@ -5,7 +5,7 @@ import Prelude
 import Data.Array as Array
 import Data.Either (hush)
 import Control.Alt ((<|>))
-import Data.Foldable (foldl, for_, sum)
+import Data.Foldable (foldMap, foldl, for_, sum)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, isNothing, maybe)
 import Data.Traversable (traverse)
 import Data.Tuple (Tuple(..))
@@ -370,7 +370,7 @@ result mock items questions shown setShown = R.div
             { className: "question-actions"
             , children:
                 [ if at + 1 < count then R.button { type: "button", className: "primary", onClick: handler_ (setShown (at + 1)), children: [ R.text "Próxima" ] } else empty
-                , R.a { className: "question-link", href: q.source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }
+                , foldMap (\source -> R.a { className: "question-link", href: source, target: "_blank", rel: "noreferrer", children: [ R.text "Ver na prova" ] }) q.source
                 ]
             }
         ]

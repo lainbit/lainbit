@@ -86,7 +86,7 @@ type Question =
   , options :: Array String
   , optionImages :: Maybe (Array (Maybe Figure))
   , answer :: String
-  , source :: String
+  , source :: Maybe String
   , key :: String
   }
 
@@ -173,7 +173,9 @@ cardOf question =
   option index text = { indent: 1, text: (if letterAt index == question.answer then "DONE " else "TODO ") <> text }
 
 originOf :: Question -> String
-originOf question = "[" <> sourceName question <> " " <> show question.year <> (if isJudgement question then ", item " else ", questão ") <> show question.number <> "](" <> question.source <> ")"
+originOf question = maybe place (\source -> "[" <> place <> "](" <> source <> ")") question.source
+  where
+  place = sourceName question <> " " <> show question.year <> (if isJudgement question then ", item " else ", questão ") <> show question.number
 
 isCarded :: Question -> Array Block -> Boolean
 isCarded question = Array.any (\block -> String.contains (Pattern (originOf question)) block.text)
