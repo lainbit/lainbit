@@ -30,7 +30,7 @@ import Lainbit.View.Exam.Paper (Mark(..), paperUnder)
 import Lainbit.View.Exam.Questions (addCard)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
-import React.Basic (empty)
+import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import React.Basic.Hooks (Component, component, useEffect, useEffectOnce, useMemo, useState', (/\))
@@ -234,14 +234,20 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
 
     total = sum (map _.count shelves)
 
-    totalView = R.p
-      { className: "drill-total"
+    headline = R.h1
+      { className: "drill-headline"
       , children:
-          if total == 0 then [ R.strong_ [ R.text "\x00a0" ] ]
-          else
-            [ R.strong_ [ R.text (thousands total) ]
-            , R.span_ [ R.text ("questões de " <> thousands (Array.length shelves) <> " provas, todas com gabarito oficial") ]
-            ]
+          [ R.strong
+              { className: if total == 0 then "is-waiting" else ""
+              , children: [ R.text (if total == 0 then "100.000" else thousands total) ]
+              }
+          , R.text " questões de concursos"
+          ]
+      }
+
+    origins = R.p
+      { className: if total == 0 then "is-waiting" else ""
+      , children: [ R.text ("Tiradas de " <> thousands (Array.length shelves) <> " provas, todas com gabarito oficial.") ]
       }
 
     latest = Array.head <<< _.topics =<< Array.last (Array.sortWith _.day mine)
@@ -442,8 +448,8 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       { className: "exam"
       , children:
           [ R.header
-              { className: "cover tone-blue"
-              , children: [ edge, art "CivilService", R.h1_ [ R.text "Questões de concursos" ], totalView ]
+              { className: "cover drill-cover tone-blue"
+              , children: [ edge, courthouse, headline, origins ]
               }
           , R.div { className: "sheet drills tone-blue", children: [ goal today mine ] <> [ onwardSection, chooser, credit ] }
           ]
@@ -467,6 +473,22 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       }
 
   pure (if training then trainingView else choosingView)
+
+courthouse :: JSX
+courthouse = R.div
+  { className: "drill-court"
+  , _aria: Object.singleton "hidden" "true"
+  , children:
+      [ sheet "is-far" "CivilService"
+      , sheet "is-high" "cards"
+      , R.span { className: "drill-temple", children: [ prop "History" ] }
+      , R.span { className: "drill-scales", children: [ prop "Courts" ] }
+      , R.span { className: "drill-bear-big", children: [ art "bit" ] }
+      , sheet "is-near" "CivilService"
+      ]
+  }
+  where
+  sheet place scene = R.span { className: "drill-sheet " <> place, children: [ prop scene ] }
 
 retryLook :: Look
 retryLook = { scene: "pencil", tone: "tone-coral" }

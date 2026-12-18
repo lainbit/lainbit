@@ -354,39 +354,171 @@ main > .drill-training {
   }
 }
 
-.cover > .drill-total {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  margin-top: 14px;
-
-  & strong {
-    font-family: var(--display);
-    font-size: 36px;
-    font-weight: 800;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    font-variant-numeric: tabular-nums;
+.drill-cover {
+  & p {
+    text-wrap: balance;
   }
 
-  & span {
-    max-width: 190px;
-    font-size: 15px;
-    font-weight: 500;
-    line-height: 1.3;
+  & .is-waiting {
+    opacity: 0;
+  }
+
+  @media (min-width: 761px) {
+    .exam & {
+      min-height: 350px;
+      padding-right: calc(var(--spot) + 400px);
+    }
   }
 
   @media (max-width: 760px) {
-    display: grid;
-    gap: 4px;
+    .exam & {
+      min-height: 340px;
+      padding-bottom: 176px;
+    }
+
+    & p {
+      max-width: none;
+    }
+  }
+}
+
+.exam .cover .drill-headline {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.05;
+
+  & strong {
+    display: block;
+    margin-left: -3px;
+    font-size: 92px;
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    font-variant-numeric: tabular-nums;
+    transition: opacity 200ms ease-out;
+  }
+
+  @media (max-width: 760px) {
+    font-size: 24px;
 
     & strong {
-      font-size: 28px;
+      font-size: 64px;
+    }
+  }
+}
+
+.drill-court {
+  position: absolute;
+  right: var(--spot);
+  bottom: 34px;
+  z-index: -1;
+  width: 390px;
+  height: 290px;
+  pointer-events: none;
+
+  & > span {
+    position: absolute;
+  }
+
+  & :is(.prop, .art) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  @media (max-width: 760px) {
+    right: 8px;
+    bottom: 18px;
+    transform: scale(0.62);
+    transform-origin: right bottom;
+  }
+}
+
+.drill-temple {
+  right: 84px;
+  bottom: 26px;
+  width: 196px;
+  height: 232px;
+}
+
+.drill-scales {
+  right: 0;
+  bottom: 8px;
+  width: 108px;
+  height: 132px;
+}
+
+.drill-bear-big {
+  bottom: 0;
+  left: 38px;
+  width: 122px;
+  height: 126px;
+}
+
+.drill-sheet {
+  rotate: var(--turn);
+  animation: drill-drift var(--time) ease-in-out infinite;
+
+  &.is-far {
+    --turn: 16deg;
+    --time: 7s;
+    top: 78px;
+    right: 12px;
+    width: 46px;
+    height: 58px;
+  }
+
+  &.is-high {
+    --turn: -14deg;
+    --time: 8s;
+    top: 34px;
+    left: 46px;
+    width: 58px;
+    height: 64px;
+    animation-delay: -3s;
+
+    @media (max-width: 760px) {
+      top: 66px;
+      left: 40px;
+    }
+  }
+
+  &.is-near {
+    --turn: -22deg;
+    --time: 6s;
+    top: 120px;
+    left: -26px;
+    width: 52px;
+    height: 70px;
+    animation-delay: -5s;
+  }
+}
+
+@container (width < 900px) {
+  @media (min-width: 761px) {
+    .exam .drill-cover {
+      padding-right: calc(var(--spot) + 300px);
     }
 
-    & span {
-      max-width: 180px;
-      font-size: 14px;
+    .drill-court {
+      transform: scale(0.78);
+      transform-origin: right bottom;
     }
+
+    .exam .cover .drill-headline {
+      font-size: 30px;
+
+      & strong {
+        font-size: 80px;
+      }
+    }
+  }
+}
+
+@keyframes drill-drift {
+  50% {
+    transform: translate(10px, -12px) rotate(7deg);
   }
 }
