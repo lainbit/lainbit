@@ -1,0 +1,186 @@
+[
+ {
+  "id": "ipmjpatuario-2018-21",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No que diz respeito aos diferentes tipos de variáveis aleatórias (v.a.'s) é correto afirmar que as do tipo:",
+  "options": [
+   "qualitativa incluem variáveis nominais e discretas. As do tipo quantitativa são compostas por variáveis ordinais e contínuas.",
+   "qualitativa incluem variáveis nominais e ordinais. As do tipo quantitativa são compostas por variáveis ordinais e contínuas.",
+   "qualitativa incluem variáveis denominadas nominais e discretas. As do tipo quantitativa são compostas por variáveis discretas e contínuas.",
+   "qualitativa incluem variáveis nominais e ordinais. As do tipo quantitativa são compostas por variáveis discretas e contínuas.",
+   "qualitativa incluem variáveis contínuas e discretas. As do tipo quantitativa são compostas por variáveis ordinais e nominais."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-23",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um matemático observando dois jovens jogando cartas notou que: de um baralho de 52 cartas, foram retiradas 4 cartas sem reposição. Desta amostra de 4 cartas, duas eram reis. O matemático, então, calculou a probabilidade deste experimento ter acontecido, utilizando a distribuição hipergeométrica e encontrou o seguinte resultado:",
+  "options": [
+   "0,032.",
+   "0,025.",
+   "0,350.",
+   "0,035.",
+   "0,250."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-30",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre as escalas de medidas, é correto afirmar que:",
+  "options": [
+   "pode fazer uso de operações aritméticas na escala nominal, sendo o quartil uma medida de posição apropriada.",
+   "na escala razão a estrutura desta é alterada por transformações da forma y = cx, onde c é uma constante.",
+   "a escala nominal pode ser usada para quantificar indivíduos de uma população.",
+   "na escala razão a estrutura desta não é alterada por transformações da forma y = cx, onde c é uma constante.",
+   "pode fazer uso de operações aritméticas na escala nominal, sendo a moda uma medida de posição apropriada."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-31",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Dados os valores a seguir, foi construído um gráfico de ramos-e-folhas, assim a alternativa que analisa corretamente tal gráfico é:\n20,1; 19,3; 19,4; 21,3; 22,5; 21,2; 21,57; 21,56; 21,29; 22,67; 22,9; 22,1; 25,18",
+  "options": [
+   "os valores se concentram razoavelmente entre os ramos 21 e 22.",
+   "há mais observações no ramo 19.",
+   "os valores se concentram razoavelmente entre os ramos 19 e 20.",
+   "a folha 21 tem mais ramos.",
+   "a folha 21 tem menos ramos."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-32",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre a mediana, é correto afirmar que:",
+  "options": [
+   "quando o número de observações for ímpar, deve ser usada como mediana a média aritmética das duas observações centrais.",
+   "a mediana é a realização que não ocupa a posição central.",
+   "a mediana é a realização que ocupa a posição central, assim a mediana do conjunto de valores: 3,4,7,8,8 será 8.",
+   "se foi observado o conjunto de valores: 3,4,7,8,8 então a mediana será 7.",
+   "a mediana é a realização que não ocupa a posição central, assim a mediana do conjunto de valores: 3,4,7,8,8 será 7."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-33",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Ao se tratar de medidas de dispersão, é correto afirmar que o(a):",
+  "options": [
+   "desvio médio e o desvio padrão indicam, em média, qual será o “erro” cometido ou desvio ao tentar substituir cada observação pela medida resumo do conjunto de dados.",
+   "média e a variância indicam, em média, qual será o “erro” cometido ou desvio ao tentar substituir cada observação pela medida resumo do conjunto de dados.",
+   "mediana e a média indicam, em média, qual será o “erro” cometido ou desvio ao tentar substituir cada observação pela medida resumo do conjunto de dados.",
+   "desvio padrão e a moda indicam, em média, qual será o “erro” cometido ou desvio ao tentar substituir cada observação pela medida resumo do conjunto de dados.",
+   "moda e a média indicam, em média, qual será o “erro” cometido ou desvio ao tentar substituir cada observação pela medida resumo do conjunto de dados."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-34",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um biólogo está fazendo um experimento com tigres abaixo do peso para identificar casos de agravo de doenças. Para isso, ele queria saber a dose exata de um comprimido a ser adotado para o tratamento. A dose deste comprimido está relacionada à idade que cada tigre tem. Ele usou então a ideia de mensurar através de quartis grupos de idade e doses a serem tomadas. Assim, para o conjunto de dados a seguir, assinale a alternativa que indica corretamente os valores do primeiro quartil (Q1), segundo quartil (Q2) e terceiro quartil (Q3), respectivamente.\n60; 63; 66; 67; 68; 68; 69; 70; 71; 72; 77",
+  "options": [
+   "Q1 = 76, Q2 = 78 e Q3 = 72.",
+   "Q1 = 37, Q2 = 49 e Q3 = 51.",
+   "Q1 = 66, Q2 = 68 e Q3 = 71.",
+   "Q1 = 63, Q2 = 68 e Q3 = 72.",
+   "Q1 = 45, Q2 = 59 e Q3 = 52."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpatuario-2018-37",
+  "exam": "ipmjpatuario",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atuário",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Todos os dias, várias pessoas vão fazer prova de nivelamento para entrar no curso de inglês. Uma instrutora do curso observou que, sendo de múltipla escolha as provas aplicadas, a probabilidade do candidato saber a resposta é 0,25. Havendo 5 escolhas, se ele sabe a resposta, responde corretamente com probabilidade 1; se não sabe, responde corretamente com probabilidade 1/5.\nQual a alternativa que indica a probabilidade de um candidato à vaga do curso de inglês saber a resposta, dado que a pergunta foi respondida corretamente?",
+  "options": [
+   "0,45",
+   "0,77",
+   "0,59",
+   "0,62",
+   "0,73"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S06T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ }
+]

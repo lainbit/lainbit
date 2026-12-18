@@ -1,0 +1,563 @@
+[
+ {
+  "id": "tapurahmtassistadmii-2025-1",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A fruta que ajuda a eliminar toxinas e reduz a inflamação nas vias aéreas"
+   },
+   {
+    "text": "Seu alto teor de vitamina C faz dessa fruta cítrica uma aliada natural contra o dano oxidativo e o enfraquecimento do sistema imunológico"
+   },
+   {
+    "text": "Diante do aumento de doenças respiratórias e da crescente exposição a poluentes ambientais, especialistas em saúde recomendam dar mais atenção ao cuidado com os pulmões. Uma opção simples, acessível e com respaldo científico é o consumo de laranjas. Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados."
+   },
+   {
+    "text": "As laranjas estão entre as frutas mais ricas em vitamina C, um micronutriente essencial para combater o estresse oxidativo, especialmente nos pulmões. A exposição constante a poluentes atmosféricos, fumaça de cigarro ou partículas em suspensão gera radicais livres, que danificam as células pulmonares e provocam inflamação crônica."
+   },
+   {
+    "text": "De acordo com pesquisas realizadas pela Universidade de Nottingham, a vitamina C atua como um agente antioxidante que neutraliza esses radicais livres. Seu consumo frequente ajuda a reduzir a inflamação nas vias respiratórias, o que melhora a função pulmonar e pode aliviar sintomas em pessoas com doenças respiratórias crônicas, como asma ou doença pulmonar obstrutiva crônica (DPOC)."
+   },
+   {
+    "text": "Além disso, o European Respiratory Journal publicou um estudo que associa uma dieta rica em frutas cítricas a uma redução de 30% no risco de desenvolver doenças pulmonares obstrutivas em adultos mais velhos."
+   },
+   {
+    "text": "Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes. De acordo com uma análise realizada pela Universidade de Helsinque, pessoas que incluem essa fruta regularmente na dieta apresentam uma duração menor dos sintomas associados a infecções respiratórias."
+   },
+   {
+    "text": "Recomenda-se consumir a fruta inteira, já que a polpa contém fibras e outros compostos que potencializam seus efeitos positivos."
+   },
+   {
+    "text": "Fonte: https://oglobo.globo.com/saude/noticia/2025/07/11/a-fruta-que-ajuda-a-eliminar-toxinas-e-reduz-a-inflamacao-nas-vias-aereas.ghtml. Acesso em 11/07/2025. Excerto",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, ao tratar do cuidado pulmonar, a principal justificativa para o consumo de laranja é:",
+  "options": [
+   "seu alto teor de fibras",
+   "sua capacidade de aumentar o ferro no sangue",
+   "a presença de potássio, que combate o envelhecimento celular",
+   "a presença de vitamina C, que reduz o estresse oxidativo do principal órgão do sistema respiratório"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-2",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A fruta que ajuda a eliminar toxinas e reduz a inflamação nas vias aéreas"
+   },
+   {
+    "text": "Seu alto teor de vitamina C faz dessa fruta cítrica uma aliada natural contra o dano oxidativo e o enfraquecimento do sistema imunológico"
+   },
+   {
+    "text": "Diante do aumento de doenças respiratórias e da crescente exposição a poluentes ambientais, especialistas em saúde recomendam dar mais atenção ao cuidado com os pulmões. Uma opção simples, acessível e com respaldo científico é o consumo de laranjas. Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados."
+   },
+   {
+    "text": "As laranjas estão entre as frutas mais ricas em vitamina C, um micronutriente essencial para combater o estresse oxidativo, especialmente nos pulmões. A exposição constante a poluentes atmosféricos, fumaça de cigarro ou partículas em suspensão gera radicais livres, que danificam as células pulmonares e provocam inflamação crônica."
+   },
+   {
+    "text": "De acordo com pesquisas realizadas pela Universidade de Nottingham, a vitamina C atua como um agente antioxidante que neutraliza esses radicais livres. Seu consumo frequente ajuda a reduzir a inflamação nas vias respiratórias, o que melhora a função pulmonar e pode aliviar sintomas em pessoas com doenças respiratórias crônicas, como asma ou doença pulmonar obstrutiva crônica (DPOC)."
+   },
+   {
+    "text": "Além disso, o European Respiratory Journal publicou um estudo que associa uma dieta rica em frutas cítricas a uma redução de 30% no risco de desenvolver doenças pulmonares obstrutivas em adultos mais velhos."
+   },
+   {
+    "text": "Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes. De acordo com uma análise realizada pela Universidade de Helsinque, pessoas que incluem essa fruta regularmente na dieta apresentam uma duração menor dos sintomas associados a infecções respiratórias."
+   },
+   {
+    "text": "Recomenda-se consumir a fruta inteira, já que a polpa contém fibras e outros compostos que potencializam seus efeitos positivos."
+   },
+   {
+    "text": "Fonte: https://oglobo.globo.com/saude/noticia/2025/07/11/a-fruta-que-ajuda-a-eliminar-toxinas-e-reduz-a-inflamacao-nas-vias-aereas.ghtml. Acesso em 11/07/2025. Excerto",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto, os dados estatísticos e os estudos citados cumprem a função de:",
+  "options": [
+   "imprimir um tom sensacionalista ao texto",
+   "ilustrar os benefícios da laranja de forma subjetiva",
+   "convencer o leitor com base em argumentos científicos",
+   "demonstrar que a laranja é a única fruta eficaz contra doenças pulmonares"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-3",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A fruta que ajuda a eliminar toxinas e reduz a inflamação nas vias aéreas"
+   },
+   {
+    "text": "Seu alto teor de vitamina C faz dessa fruta cítrica uma aliada natural contra o dano oxidativo e o enfraquecimento do sistema imunológico"
+   },
+   {
+    "text": "Diante do aumento de doenças respiratórias e da crescente exposição a poluentes ambientais, especialistas em saúde recomendam dar mais atenção ao cuidado com os pulmões. Uma opção simples, acessível e com respaldo científico é o consumo de laranjas. Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados."
+   },
+   {
+    "text": "As laranjas estão entre as frutas mais ricas em vitamina C, um micronutriente essencial para combater o estresse oxidativo, especialmente nos pulmões. A exposição constante a poluentes atmosféricos, fumaça de cigarro ou partículas em suspensão gera radicais livres, que danificam as células pulmonares e provocam inflamação crônica."
+   },
+   {
+    "text": "De acordo com pesquisas realizadas pela Universidade de Nottingham, a vitamina C atua como um agente antioxidante que neutraliza esses radicais livres. Seu consumo frequente ajuda a reduzir a inflamação nas vias respiratórias, o que melhora a função pulmonar e pode aliviar sintomas em pessoas com doenças respiratórias crônicas, como asma ou doença pulmonar obstrutiva crônica (DPOC)."
+   },
+   {
+    "text": "Além disso, o European Respiratory Journal publicou um estudo que associa uma dieta rica em frutas cítricas a uma redução de 30% no risco de desenvolver doenças pulmonares obstrutivas em adultos mais velhos."
+   },
+   {
+    "text": "Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes. De acordo com uma análise realizada pela Universidade de Helsinque, pessoas que incluem essa fruta regularmente na dieta apresentam uma duração menor dos sintomas associados a infecções respiratórias."
+   },
+   {
+    "text": "Recomenda-se consumir a fruta inteira, já que a polpa contém fibras e outros compostos que potencializam seus efeitos positivos."
+   },
+   {
+    "text": "Fonte: https://oglobo.globo.com/saude/noticia/2025/07/11/a-fruta-que-ajuda-a-eliminar-toxinas-e-reduz-a-inflamacao-nas-vias-aereas.ghtml. Acesso em 11/07/2025. Excerto",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto anterior apresenta alguns traços de argumentação, mas está focado principalmente na informação aos leitores, por meio da apresentação de dados científicos. Logo, esse texto é predominantemente:",
+  "options": [
+   "injuntivo",
+   "narrativo",
+   "descritivo",
+   "expositivo"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-6",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A fruta que ajuda a eliminar toxinas e reduz a inflamação nas vias aéreas"
+   },
+   {
+    "text": "Seu alto teor de vitamina C faz dessa fruta cítrica uma aliada natural contra o dano oxidativo e o enfraquecimento do sistema imunológico"
+   },
+   {
+    "text": "Diante do aumento de doenças respiratórias e da crescente exposição a poluentes ambientais, especialistas em saúde recomendam dar mais atenção ao cuidado com os pulmões. Uma opção simples, acessível e com respaldo científico é o consumo de laranjas. Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados."
+   },
+   {
+    "text": "As laranjas estão entre as frutas mais ricas em vitamina C, um micronutriente essencial para combater o estresse oxidativo, especialmente nos pulmões. A exposição constante a poluentes atmosféricos, fumaça de cigarro ou partículas em suspensão gera radicais livres, que danificam as células pulmonares e provocam inflamação crônica."
+   },
+   {
+    "text": "De acordo com pesquisas realizadas pela Universidade de Nottingham, a vitamina C atua como um agente antioxidante que neutraliza esses radicais livres. Seu consumo frequente ajuda a reduzir a inflamação nas vias respiratórias, o que melhora a função pulmonar e pode aliviar sintomas em pessoas com doenças respiratórias crônicas, como asma ou doença pulmonar obstrutiva crônica (DPOC)."
+   },
+   {
+    "text": "Além disso, o European Respiratory Journal publicou um estudo que associa uma dieta rica em frutas cítricas a uma redução de 30% no risco de desenvolver doenças pulmonares obstrutivas em adultos mais velhos."
+   },
+   {
+    "text": "Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes. De acordo com uma análise realizada pela Universidade de Helsinque, pessoas que incluem essa fruta regularmente na dieta apresentam uma duração menor dos sintomas associados a infecções respiratórias."
+   },
+   {
+    "text": "Recomenda-se consumir a fruta inteira, já que a polpa contém fibras e outros compostos que potencializam seus efeitos positivos."
+   },
+   {
+    "text": "Fonte: https://oglobo.globo.com/saude/noticia/2025/07/11/a-fruta-que-ajuda-a-eliminar-toxinas-e-reduz-a-inflamacao-nas-vias-aereas.ghtml. Acesso em 11/07/2025. Excerto",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados” (1º parágrafo). O par de conectivos “não só...como também” veicula sentido:",
+  "options": [
+   "aditivo",
+   "condicional",
+   "consecutivo",
+   "conformativo"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-10",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A fruta que ajuda a eliminar toxinas e reduz a inflamação nas vias aéreas"
+   },
+   {
+    "text": "Seu alto teor de vitamina C faz dessa fruta cítrica uma aliada natural contra o dano oxidativo e o enfraquecimento do sistema imunológico"
+   },
+   {
+    "text": "Diante do aumento de doenças respiratórias e da crescente exposição a poluentes ambientais, especialistas em saúde recomendam dar mais atenção ao cuidado com os pulmões. Uma opção simples, acessível e com respaldo científico é o consumo de laranjas. Diversos estudos indicam que essa fruta não só fortalece as defesas do organismo, como também contribui para a limpeza pulmonar, a redução da inflamação nas vias respiratórias e a reparação de tecidos danificados."
+   },
+   {
+    "text": "As laranjas estão entre as frutas mais ricas em vitamina C, um micronutriente essencial para combater o estresse oxidativo, especialmente nos pulmões. A exposição constante a poluentes atmosféricos, fumaça de cigarro ou partículas em suspensão gera radicais livres, que danificam as células pulmonares e provocam inflamação crônica."
+   },
+   {
+    "text": "De acordo com pesquisas realizadas pela Universidade de Nottingham, a vitamina C atua como um agente antioxidante que neutraliza esses radicais livres. Seu consumo frequente ajuda a reduzir a inflamação nas vias respiratórias, o que melhora a função pulmonar e pode aliviar sintomas em pessoas com doenças respiratórias crônicas, como asma ou doença pulmonar obstrutiva crônica (DPOC)."
+   },
+   {
+    "text": "Além disso, o European Respiratory Journal publicou um estudo que associa uma dieta rica em frutas cítricas a uma redução de 30% no risco de desenvolver doenças pulmonares obstrutivas em adultos mais velhos."
+   },
+   {
+    "text": "Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes. De acordo com uma análise realizada pela Universidade de Helsinque, pessoas que incluem essa fruta regularmente na dieta apresentam uma duração menor dos sintomas associados a infecções respiratórias."
+   },
+   {
+    "text": "Recomenda-se consumir a fruta inteira, já que a polpa contém fibras e outros compostos que potencializam seus efeitos positivos."
+   },
+   {
+    "text": "Fonte: https://oglobo.globo.com/saude/noticia/2025/07/11/a-fruta-que-ajuda-a-eliminar-toxinas-e-reduz-a-inflamacao-nas-vias-aereas.ghtml. Acesso em 11/07/2025. Excerto",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Cada laranja fornece mais de 90% do valor diário recomendado de vitamina C, o que favorece a produção de glóbulos brancos: responsáveis por combater infecções respiratórias como resfriados e gripes” (5º parágrafo). Nesse trecho, a função dos dois-pontos é:",
+  "options": [
+   "substituir a vírgula, funcionando como recurso de ênfase",
+   "indicar uma enumeração de elementos que vêm em seguida",
+   "introduzir uma explicação ou detalhamento sobre termo anterior",
+   "inserir uma conclusão que não guarda relação direta com a informação precedente"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-11",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário de um computador com MS Windows 11 Pro, utilizando um aplicativo desse sistema, o MS Word 2013, está editando um texto e precisa apagar um caractere de uma palavra que está à esquerda do cursor por meio de teclas de atalho. A(s) tecla(s) de atalho aplicada(s) para essa situação é(são):",
+  "options": [
+   "Delete",
+   "Backspace",
+   "Ctrl + Delete",
+   "Ctrl + Backspace"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-12",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma empresa pública configurou sua própria intranet e deseja acessar essa intranet, com bons níveis de segurança, via internet, de modo que seja possível estender a rede privada dessa empresa para além de sua alocação física. Uma solução, que pode ser aplicada a essa situação, é fazer o uso da tecnologia de:",
+  "options": [
+   "CMS",
+   "GPH",
+   "NAS",
+   "VPN"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-13",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário de um computador, com MS Windows 10 ligado à internet, está em uma reunião organizada por meio do Google Meet. Esse usuário utilizou as teclas de atalho SHIFT + C para acessar uma função do Google Meet. A função associada a essa tecla de atalho é a de:",
+  "options": [
+   "alterar layout",
+   "mostrar legendas",
+   "enviar uma reação",
+   "compartilhar uma tela"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-14",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário de computador, com sistema operacional MS Windows 10, está utilizando o MS Excel do Office 365. Ele criou uma planilha e inseriu na célula B2 a fórmula:\n=MED($B4:D$9)\nApós isso, ele executou a ação de copiar essa fórmula, colando-a na célula C5. Nesse caso, a fórmula aparecerá na célula C5 como:",
+  "options": [
+   "=MED($B4:E$9)",
+   "=MED($B4:F$9)",
+   "=MED($B7:E$9)",
+   "=MED($B9:D$9)"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-15",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma sociedade empresária instalou um método de segurança em sua rede, composto de uma espécie de “assinatura digital”, de modo que pudessem ser detectadas alterações ou corrupções em arquivos transmitidos na rede. Esse método possibilita saber se um arquivo transmitido foi ou não “hackeado”; sendo conhecido como:",
+  "options": [
+   "checksum",
+   "honeypots",
+   "tunnelings",
+   "webdownload"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-16",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Dada a sequência\n2; 6; 12; 20; 30; 42; 56; 72; ...\nO próximo número será igual a:",
+  "options": [
+   "90",
+   "84",
+   "94",
+   "124"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-17",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um bibliotecário muito organizado está arrumando sua coleção pessoal de livros em uma nova estante. Ele possui 10 livros distintos de Matemática, 8 livros distintos sobre Física e 5 livros distintos sobre Química.\nA nova estante tem espaço apenas para 3 livros, dispostos lado a lado. O bibliotecário, que adora misturar as áreas de conhecimento, decide que vai escolher 3 livros para colocar na estante de forma que:\n• Os 3 livros escolhidos sejam de áreas de conhecimento diferentes (ou seja, um de Matemática, um de Física e um de Química);\n• A ordem que os livros aparecem na estante não importa para ele, pois ele os consulta de qualquer maneira e a estética visual não é sua prioridade, apenas a seleção do trio.\nO número de maneiras que o bibliotecário poderá dispor os 3 livros na estante é:",
+  "options": [
+   "80",
+   "150",
+   "320",
+   "400"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-18",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Dois conjuntos A e B possuem a mesma quantidade de elementos. A interseção deles possui 859 elementos e a união deles tem 1979 elementos. Nessas condições, o número de elementos do conjunto B é:",
+  "options": [
+   "859",
+   "1120",
+   "1419",
+   "2838"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-19",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Certa construtora contratou 20 pessoas, com pagamento de diárias, para distribuir panfletos referentes ao seu mais novo lançamento. O valor total pago corresponde a 10% de 60% de R$ 60.000,00. Se cada pessoa recebeu o mesmo valor, então o valor da diária foi de:",
+  "options": [
+   "R$ 600,00",
+   "R$ 180,00",
+   "R$ 100,00",
+   "R$ 80,00"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-20",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma academia de judô, há 30 meninos e 36 meninas. Para um treino, o mestre quer formar grupos com todos os meninos e meninas. Os grupos deverão ter a mesma composição em relação ao número de meninos e meninas. O maior número de grupos nessas condições é:",
+  "options": [
+   "6",
+   "4",
+   "12",
+   "24"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-23",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Secretário municipal de Tapurah resolve editar uma portaria que foi devidamente publicada. Contudo, diante da pressão popular insatisfeita com a medida, no dia seguinte, resolve revogar o ato. Praticou o ato revogatório com base no princípio da:",
+  "options": [
+   "autotutela",
+   "indisponibilidade",
+   "eficiência",
+   "isonomia"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-26",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A servidora pública Juliana, lotada no setor de compras da prefeitura, decide firmar contrato com uma empresa de equipamentos sem licitação, justificando urgência e o bom relacionamento que tem com a empresa, mesmo sem previsão legal que autorize essa dispensa. A Controladoria-Geral da União (CGU), ao realizar auditoria, identifica a ausência de amparo normativo e recomenda responsabilização. Com base nos princípios que regem a Administração Pública, o princípio que foi violado de maneira mais evidente no caso apresentado foi o princípio da:",
+  "options": [
+   "eficiência, por contratar empresa inidônea",
+   "legalidade, por agir sem previsão normativa",
+   "moralidade, por beneficiar empresa conhecida",
+   "publicidade, por ausência de divulgação do contrato"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ },
+ {
+  "id": "tapurahmtassistadmii-2025-33",
+  "exam": "tapurahmtassistadmii",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Assistente Administrativo II",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Secretaria de Administração do município está promovendo uma reestruturação institucional visando a aumentar a eficiência operacional e a agilidade na tomada de decisões. Durante o diagnóstico organizacional, identificou-se que a estrutura funcional vigente, embora tecnicamente especializada, gerava excesso de burocracia e baixa interação entre setores. Diante disso, os consultores sugeriram adotar uma estrutura mais adaptável, voltada para resultados e baseada em projetos interdisciplinares. Com base nos conceitos de estrutura organizacional, o modelo mais adequado ao contexto descrito é o de estrutura:",
+  "options": [
+   "divisional, com base em localização geográfica",
+   "funcional, com autoridade técnica setorizada",
+   "linear, com decisões centralizadas",
+   "matricial, com foco em projetos e equipes integradas"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/4d5f22c1-9751-47a2-8b27-9a82cd391ce4.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/57/anexos/da4cadec-b2f5-4593-ae62-06a688390ad8.pdf"
+ }
+]

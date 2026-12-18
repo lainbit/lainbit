@@ -1,0 +1,462 @@
+[
+ {
+  "id": "alrsadministrador-2018-11",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Supondo que a sentença aberta: qualquer deputado estadual é advogado é verdadeira, deduzimos que também é verdadeira a sentença:",
+  "options": [
+   "Algum deputado estadual não é advogado.",
+   "Nenhum deputado estadual é advogado.",
+   "Algum deputado estadual é advogado.",
+   "Todos os deputados estaduais não são advogados.",
+   "Nem todos os deputados estaduais são advogados."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-12",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A alternativa que apresenta um domínio em que a sentença: Se algum número é maior que oito e pelo menos um número é par então existe um número maior que oito e par, tem valor-lógico falso é:",
+  "options": [
+   "{9,11,13,15,17}",
+   "{9,11,13,4,6,2}",
+   "{9,10,11,12,13,14}",
+   "{8,6,4,3,5,7}",
+   "{10,21,33,35,37}"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-13",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere o conjunto universo S = {x ∈ ℕ, x ≤ 16} em que escolhemos os seguintes subconjuntos:\nA = {2,3,4,5,6}\nB = {1,3,5,7,9}\nC = {3,4,5,6,7}\nO conjunto resultante de A − (B ∩ C) é:",
+  "options": [
+   "{2,4,6}",
+   "{3,5,7}",
+   "{2,4,6,7}",
+   "{7}",
+   "{ }"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-14",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um clube recreativo tem 3.600 associados. Todos praticam pelo menos um esporte nas dependências do clube. Sabe-se que 510 associados praticam natação e atletismo. Entretanto, 25% dos sócios praticam atletismo e judô, esse mesmo número de associados que praticam essas modalidades é a metade dos que praticam natação e judô. Além disso, 560 associados só praticam judô e 9% dos associados praticam essas 3 modalidades de esporte. O número de associados que pratica exatamente duas modalidades de esporte é:",
+  "options": [
+   "576.",
+   "1.476.",
+   "2.238.",
+   "2.886.",
+   "3.210."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-16",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da sentença: Paulo não protocolou o projeto de lei até o meio-dia ou Paulo está presente na sessão ordinária é:",
+  "options": [
+   "Paulo protocolou o projeto de lei até o meio-dia ou Paulo não está presente na sessão ordinária.",
+   "Paulo protocolou o projeto de lei até o meio-dia e Paulo não está presente na sessão ordinária.",
+   "Paulo protocolou o projeto de lei até o meio-dia e Paulo está presente na sessão ordinária.",
+   "Paulo não protocolou o projeto de lei até o meio-dia e Paulo não está presente na sessão ordinária.",
+   "Paulo protocolou o projeto de lei até o meio-dia ou Paulo está presente na sessão ordinária."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-18",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma progressão aritmética e uma progressão geométrica têm ambas o primeiro termo igual a 20. Além disso, seus respectivos terceiro termos são estritamente positivos e coincidem. Assim como o segundo termo da progressão aritmética excede o segundo termo da progressão geométrica em 10. Portanto, o terceiro termo das progressões é:",
+  "options": [
+   "100.",
+   "80.",
+   "50.",
+   "40.",
+   "30."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-21",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que diz respeito aos princípios fundamentais da Constituição da República Federativa do Brasil, analise as seguintes afirmações:\nI. A valorização do trabalho e da livre iniciativa é considerada expressamente um dos objetivos fundamentais da República Federativa do Brasil.\nII. O pluralismo político e a soberania são considerados fundamentos da República Federativa do Brasil.\nIII. É considerado princípio expresso das relações internacionais da República Federativa do Brasil a intervenção para fins humanitários e manutenção da paz.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-22",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que tange aos direitos políticos consagrados na Constituição da República Federativa do Brasil, analise as seguintes afirmações:\nI. São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição.\nII. É condição de elegibilidade, dentre outras, a idade mínima de trinta anos para o cargo de Deputado Estadual.\nIII. Para concorrerem a outros cargos, os Deputados Federais, Senadores, Deputados Estaduais e Vereadores devem renunciar aos respectivos mandatos até seis meses antes do pleito.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-24",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que diz respeito às disposições da Constituição da República Federativa do Brasil em relação à Assembleia Legislativa dos Estados e aos Deputados Estaduais, analise as seguintes afirmações:\nI. Os Deputados Estaduais são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.\nII. Os Deputados Estaduais, desde a expedição do diploma, serão submetidos a julgamento criminal perante o Superior Tribunal de Justiça.\nIII. O número de Deputados à Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-25",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que diz respeito ao regime jurídico das medidas provisórias previsto na Constituição da República Federativa do Brasil, assinale a alternativa correta.",
+  "options": [
+   "As medidas provisórias terão sua votação iniciada no Senado Federal.",
+   "Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de cento e vinte dias, contado de sua edição, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional.",
+   "É vedada a edição de medida provisória sobre matéria relativa a cidadania, direitos políticos e direito eleitoral, salvo partidos políticos.",
+   "É vedada a edição de medida provisória sobre matéria reservada à lei complementar.",
+   "É vedada a reedição, na mesma legislatura, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-26",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No âmbito do processo legislativo federal, o Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação. Sobre tais comissões, assinale a alternativa correta.",
+  "options": [
+   "Não cabe às comissões convocar Ministros de Estado para prestar informações sobre assuntos inerentes a suas atribuições.",
+   "Às comissões cabe discutir e votar projeto que exija a competência do Plenário na forma do regimento.",
+   "As comissões parlamentares de inquérito terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas.",
+   "As comissões parlamentares temporárias serão formadas, tanto quanto possível, pelos parlamentares do partido que promoveu a sua constituição, dispensada a representação proporcional.",
+   "As comissões parlamentares de inquérito serão criadas pela respectiva Casa e sua duração se dará pelo prazo necessário à apuração de fato determinado caracterizado, ou não, como infração penal."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-31",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "[...] só se pode, portanto, falar em Direito Administrativo, no pressuposto de que existam princípios que lhe são peculiares e que guardem entre si uma relação lógica de coerência e unidade (BANDEIRA DE MELLO, 2016). Tendo por base essa ideia, NÃO integra o regime jurídico-administrativo:",
+  "options": [
+   "A supremacia do interesse público.",
+   "A indisponibilidade do interesse público.",
+   "A proteção da propriedade privada.",
+   "O controle dos atos administrativos pelo Poder Judiciário.",
+   "O princípio implícito da autotutela."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-32",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Na execução do interesse público, é INCORRETO afirmar que a administração pública deve observar que:",
+  "options": [
+   "O princípio da eficiência, introduzido pela Emenda Constitucional nº 19/1998, decorreu da adoção da teoria da administração pública gerencial.",
+   "O Direito Administrativo está em constante evolução, havendo a utilização de instrumentos típicos do Direito Privado para maior eficácia da atividade administrativa, tais como as avaliações por desempenho e os prêmios por produtividade.",
+   "A administração pública, no exercício da atividade administrativa, deve observar a gestão democrática e a participação popular.",
+   "A administração pública, no exercício da atividade administrativa, deve atuar de modo transversal e integrado para a efetividade jurídica.",
+   "O princípio da finalidade pública demanda que o administrador siga, rigorosamente, seu plano de governo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-36",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação à disciplina dos servidores públicos, é correto afirmar que:",
+  "options": [
+   "O excesso de prazo para conclusão do processo administrativo disciplinar não conduz à sua nulidade automática, devendo, para tanto, ser demonstrado o prejuízo para a defesa.",
+   "O candidato pode ser eliminado de concurso público, na fase de investigação social, em virtude da existência de termo circunstanciado, inquérito policial ou ação penal sem trânsito em julgado ou extinta pela prescrição da pretensão punitiva.",
+   "Os editais de concurso público sempre podem estabelecer restrições às pessoas com tatuagem no corpo.",
+   "Em razão da natureza do cargo, função ou emprego público que irá ocupar, o candidato poderá ser eliminado de concurso público, na fase de investigação social, em virtude da existência de registro em órgãos de proteção ao crédito.",
+   "O candidato poderá ratificar por ocasião da posse no cargo, emprego ou função pública as informações relevantes omitidas na fase de investigação social do concurso público."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-40",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Tendo por base a Lei Federal nº 9.784/1999, que trata do processo administrativo no âmbito da administração pública federal, aplicada subsidiariamente no nível estadual nos casos de ausência de regulamentação especifica, é INCORRETO afirmar que:",
+  "options": [
+   "Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.",
+   "A exigência de numeração sequencial dos processos administrativos visa a garantir a segurança jurídica da administração pública e dos administrados.",
+   "Podem ser objeto de delegação a edição de atos de caráter normativo e a decisão de recursos administrativos.",
+   "O direito da administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.",
+   "Salvo motivo de força maior devidamente comprovado, os prazos administrativos processuais não se suspendem."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-41",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um certo projeto de investimento de longo prazo requer um aporte de R$ 100.000,00 no período inicial e terá os seguintes fluxos de caixa: R$ 10.000,00 após um ano; R$ 20.000,00 após 2 anos; R$ 40.000,00 após 3 anos e R$ 20.000,00 após 4 anos, quando o projeto será finalizado, sem nenhum valor residual. O Valor Presente Líquido (VPL) do projeto, considerando uma taxa de retorno requerido de 5% ao ano, é:",
+  "options": [
+   "R$ 78.670,00.",
+   "– R$ 21.330,00.",
+   "R$ 21.330,00.",
+   "R$ 4.380,00.",
+   "– R$ 4.380,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-53",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Segundo Maximiano (2008), a Escola Clássica da Administração tinha como um dos seus integrantes o engenheiro francês Henry Fayol (1841-1925). Segundo os estudos realizados por Fayol, analise as seguintes assertivas:\nI. Um dos deveres dos gerentes é manter a unidade de comando.\nII. O objetivo da administração é selecionar cientificamente e depois treinar, instruir e desenvolver o trabalhador, que antes, no passado, escolhia seu próprio trabalho e treinava-se o melhor que podia.\nIII. Por causa da influência do sistema social sobre o desempenho individual, a administração deve entender o comportamento dos grupos e fortalecer as relações com os grupos, em vez de tratar os indivíduos como seres isolados.\nIV. O sistema social formado pelos grupos determina o resultado do indivíduo, que pode ser mais leal ao grupo do que à administração.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-54",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando os fatores de influência da liderança com suas definições segundo a Teoria das Relações Humanas.\nColuna 1\n1. Supervisão.\n2. Motivação.\n3. Treinamento.\n4. Comprometimento.\nColuna 2\n( ) Processo educacional aplicado, de maneira sistemática e organizada, sobre a qualificação e a capacitação dos funcionários e executivos de uma organização.\n( ) Processo interativo em que se consolida a responsabilidade isolada ou solidária pelos resultados esperados pela organização e seus proprietários.\n( ) Catalisação e orientação dos recursos humanos, direta ou indiretamente subordinados, em direção às metas e aos objetivos estabelecidos pela organização.\n( ) Processo e consolidação do estímulo e da influência no comportamento das pessoas, tendo em vista um objetivo específico e comum para os profissionais da organização.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 3 – 2 – 4.",
+   "2 – 4 – 3 – 1.",
+   "3 – 4 – 1 – 2.",
+   "4 – 3 – 1 – 2.",
+   "4 – 3 – 2 – 1."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-55",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Assinale a alternativa INCORRETA quanto à contabilidade de custos.",
+  "options": [
+   "A margem de contribuição unitária é o valor que cada unidade efetivamente traz à empresa de sobra entre sua receita e o custo que de fato provocou e que lhe pode ser imputado sem erro.",
+   "No custeio ABC, um direcionador de custos é o fator que determina o custo de uma atividade, sendo a verdadeira causa dos seus custos.",
+   "Se a margem de contribuição unitária é pequena, qualquer pequena alteração nos custos e despesas variáveis provocará grandes alterações nessa mesma margem, o que acarretará, por sua vez, grandes modificações no ponto de equilíbrio.",
+   "No custeio ABC, a atribuição de custos às atividades deve ser feita da forma mais criteriosa possível, de acordo com a seguinte prioridade: alocação direta, rastreamento e rateio.",
+   "A variação total dos custos indiretos de produção, conceituada como a diferença entre a receita e a soma de custo de despesas variáveis, tem a faculdade de tornar bem mais facilmente visível a potencialidade de cada produto, mostrando como cada um colabora na amortização dos gastos fixos e depois para formar o lucro propriamente dito."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ },
+ {
+  "id": "alrsadministrador-2018-59",
+  "exam": "alrsadministrador",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista Legislativo - Administrador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As definições de governança e governabilidade costumam ser confundidas pelos servidores e usuários dos serviços públicos. Embora não coincidentes, podem ser entendidas como complementares sendo aplicados em diferentes contextos. Nesse sentido, analise as assertivas a seguir:\nI. Accountability pode ser entendida como a obrigação permanente de prestar contas sobre o uso de recursos públicos e os resultados alcançados.\nII. Governança, em uma de suas acepções, representa o modo como as organizações são administradas e controladas e como interagem com as partes interessadas.\nIII. Accountability refere-se às condições substantivas do exercício do poder e legitimidade do governo, derivada da relação com a sociedade.\nIV. Governança, enquanto estado mínimo, tem sua origem no Banco Mundial com menção a suas políticas de empréstimos e supõe a eficácia dos serviços públicos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.002_CE_Analista_Legislativo_ADMINISTRADOR_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_13_2018_Gabaritos_Definitivos_462_REV1.pdf"
+ }
+]

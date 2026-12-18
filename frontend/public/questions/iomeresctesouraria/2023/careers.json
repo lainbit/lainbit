@@ -1,0 +1,140 @@
+[
+ {
+  "id": "iomeresctesouraria-2023-32",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando três erros relativamente comuns que podem distorcer o resultado do fluxo de caixa com as suas respectivas definições.\nColuna 1\n1. Lançamento em duplicidade.\n2. Erro de digitação.\n3. Omissão de lançamentos.\nColuna 2\n( ) Ocorre quando a empresa faz uma previsão de pagamento e, posteriormente, lança o mesmo pagamento de forma definitiva.\n( ) Ocorre todas as vezes que o banco faz lançamentos na conta-corrente da empresa que não são capturados pela pessoa responsável pelo acompanhamento do fluxo de caixa.\n( ) Muito comum. Sem a conciliação, pode passar despercebido(a), o que dificulta sua identificação no futuro.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 3 – 2.",
+   "1 – 2 – 3.",
+   "3 – 2 – 1.",
+   "2 – 3 – 1.",
+   "2 – 1 – 3."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ },
+ {
+  "id": "iomeresctesouraria-2023-33",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Paulo é responsável pelo acompanhamento do fluxo de caixa realizado na empresa na qual trabalha. O único recurso existente no Disponível são R$ 20.000 depositados em uma conta-corrente de livre movimentação. O chefe do setor decidiu criar um fundo fixo de caixa de R$ 2.000 para fazer face a pequenas despesas da empresa. Paulo então sacou os R$ 2.000 da conta-corrente da empresa e depositou no fundo fixo de caixa. Com base na situação narrada, assinale a opção correta sobre o resultado da operação feita por Paulo.",
+  "options": [
+   "O saldo do fluxo de caixa será de R$ 18.000.",
+   "O saldo do Disponível não variou.",
+   "O saldo do fluxo de caixa será de R$ 22.000.",
+   "O saldo do Disponível variou em R$ 18.000.",
+   "O saldo do Disponível ficou negativo em R$ 2.000."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ },
+ {
+  "id": "iomeresctesouraria-2023-34",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa de comércio de materiais de construção comprou cimento e areia do seu fornecedor para revenda. O valor total da compra foi de R$ 150.000. O pagamento foi feito 30% à vista e o restante a prazo. Assinale a alternativa que apresenta o lançamento contábil que deve ser feito no momento da compra.",
+  "options": [
+   "D – Estoque R$ 45.000 C – Caixa R$ 45.000 C – Fornecedores R$ 150.000",
+   "D – Caixa R$ 45.000 D – Fornecedores R$ 150.000 C – Estoque R$ 45.000",
+   "D – Estoque R$ 150.000 C – Fornecedores R$ 150.000",
+   "D – Fornecedores R$ 150.000 C – Estoque R$ 105.000",
+   "D – Estoque R$ 150.000 C – Caixa R$ 45.000 C – Fornecedores R$ 105.000"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ },
+ {
+  "id": "iomeresctesouraria-2023-35",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Joana é tesoureira da empresa Aprovados do Sul S/A. Ao ser solicitada a elaborar o livro-caixa, se deparou com os seguintes registros de operações feitas pela empresa:\n• Compra de veículo, em março de 2023, com pagamento à vista no valor de R$ 80.000.\n• Venda de R$ 40.000 a prazo para recebimento em junho de 2023.\n• Venda à vista, em março de 2023, no valor de R$ 85.000.\n• Recebimento, em abril de 2023, no valor de R$ 143.000 de venda feita em março de 2023.\n• Pagamento, em março de 2023, de compra a prazo de R$ 10.000 feita em dezembro de 2022.\n• Recebimento, em março de 2023, de R$ 15.000 de venda feita a prazo em janeiro de 2023.\nQual é o valor do saldo de caixa que Joana deve encontrar para o mês de março de 2023?",
+  "options": [
+   "R$ 153.000.",
+   "R$ 10.000.",
+   "R$ 193.000.",
+   "R$ 20.000.",
+   "R$ 15.000."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ },
+ {
+  "id": "iomeresctesouraria-2023-36",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A empresa Aprovados S/A tem saldo credor de R$ 35.000 na conta Fornecedores no Passivo do seu Balanço Patrimonial, referente a uma compra feita a prazo. Essa mesma compra, se tivesse sido feita à vista, teria 10% de desconto. Assinale a alternativa que indica o lançamento contábil que deverá ser feito no momento do pagamento da dívida, considerando que foi utilizado o disponível da empresa.",
+  "options": [
+   "C – Fornecedores (Ativo) R$ 35.000 D – Pagamento de Dívidas (Passivo) R$ 35.000",
+   "D – Estoque (Ativo) R$ 35.000 D – Fornecedores (Passivo) R$ 35.000",
+   "C – Caixa (Ativo) R$ 35.000 D – Fornecedores (Passivo) R$ 35.000",
+   "C – Fornecedores (Passivo) R$ 35.000 D – Caixa (Ativo) R$ 35.000",
+   "C – Caixa (Ativo) R$ 31.500 D – Fornecedores (Passivo) R$ 31.500"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ },
+ {
+  "id": "iomeresctesouraria-2023-38",
+  "exam": "iomeresctesouraria",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista em Tesouraria",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ana, colega de Joana, também é tesoureira da empresa Aprovados do Sul S/A. A ela foi solicitado que apurasse o resultado contábil, pelo regime de competência, para o mês de abril de 2023. Ela se deparou com os seguintes registros de operações feitas pela empresa:\n• Compra de estoque, em abril/2023, a prazo, com pagamento em agosto/2023, no valor de R$ 80.000.\n• Venda de R$ 40.000, em abril/2023, a prazo, para recebimento em junho/2023.\n• Venda à vista, em março/2023, no valor de R$ 85.000.\n• Recebimento, em abril/2023, no valor de R$ 143.000 de venda feita em março/2023.\n• Pagamento, em março/2023, de compra a prazo de R$ 80.000 feita em dezembro/2022.\n• Recebimento, em abril/2023, de R$ 45.000 de venda feita a prazo em fevereiro/2023.\nQue valor do resultado contábil, pelo regime de competência, Ana deve encontrar para o mês de abril de 2023?",
+  "options": [
+   "R$ 40.000.",
+   "R$ 80.000.",
+   "R$ 120.000.",
+   "R$ 125.000.",
+   "R$ 183.000."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0822.003_Analista_em_Tesouraria_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=822"
+ }
+]

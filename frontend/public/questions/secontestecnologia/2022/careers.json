@@ -1,0 +1,127 @@
+[
+ {
+  "id": "secontestecnologia-2022-85",
+  "exam": "secontestecnologia",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor do Estado (Tecnologia da Informação)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à auditoria de aquisições de bens e serviços de TI e à fiscalização de contratos de TI, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Conforme a Lei n.º 14.133/2021, é vedado ao contratado contratar cônjuge de dirigente do órgão ou da entidade contratante que atue na fiscalização do contrato, independentemente de que essa proibição conste expressamente do edital de licitação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/GAB_DEFINITIVO_690_SECONT_ES_006_01.PDF"
+ },
+ {
+  "id": "secontestecnologia-2022-86",
+  "exam": "secontestecnologia",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor do Estado (Tecnologia da Informação)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à auditoria de aquisições de bens e serviços de TI e à fiscalização de contratos de TI, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "As penalidades e sanções administrativas a serem aplicadas no caso de descumprimento parcial de cláusulas de nível de serviço (SLA) não necessariamente devem estar definidas no edital e no contrato, observando-se os princípios da razoabilidade e da discricionariedade do agente público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/GAB_DEFINITIVO_690_SECONT_ES_006_01.PDF"
+ },
+ {
+  "id": "secontestecnologia-2022-87",
+  "exam": "secontestecnologia",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor do Estado (Tecnologia da Informação)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à auditoria de aquisições de bens e serviços de TI e à fiscalização de contratos de TI, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Na contratação de serviço terceirizado, especialmente no que se refere à definição das cláusulas de nível de serviço (SLA), a Lei n.º 14.133/2021 prevê que a administração pública defina formas de pagamento mediante exclusivo reembolso dos salários pagos, de modo a garantir o equilíbrio financeiro entre as partes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/GAB_DEFINITIVO_690_SECONT_ES_006_01.PDF"
+ },
+ {
+  "id": "secontestecnologia-2022-88",
+  "exam": "secontestecnologia",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor do Estado (Tecnologia da Informação)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "No que diz respeito à auditoria de aquisições de bens e serviços de TI e à fiscalização de contratos de TI, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "De acordo com a Lei n.º 14.133/2021, maior desconto é um critério de julgamento das propostas que terá como referência o preço global fixado no edital de licitação, sendo o desconto estendido aos eventuais termos aditivos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/GAB_DEFINITIVO_690_SECONT_ES_006_01.PDF"
+ },
+ {
+  "id": "secontestecnologia-2022-103",
+  "exam": "secontestecnologia",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Auditor do Estado (Tecnologia da Informação)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, com relação a sistemas de proteção antispam, a normas da NBR ISO/IEC 27005, aos planos de continuidade de negócios e a disposições da Lei Geral de Proteção de Dados Pessoais (LGPD)."
+   }
+  ],
+  "statement": "Conforme definido pela LGPD, o relatório de impacto à proteção de dados pessoais é a documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_006_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/GAB_DEFINITIVO_690_SECONT_ES_006_01.PDF"
+ }
+]

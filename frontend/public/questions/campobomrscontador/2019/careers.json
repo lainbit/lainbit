@@ -1,0 +1,94 @@
+[
+ {
+  "id": "campobomrscontador-2019-31",
+  "exam": "campobomrscontador",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As organizações empresariais integrantes da Administração Indireta, sujeitas a um regime jurídico especial, regidas pelo direito privado e cujo capital pertence apenas ao poder público, classificam-se como:",
+  "options": [
+   "Autarquia.",
+   "Empresa Pública.",
+   "Fundação Pública.",
+   "Sociedade de Economia Mista.",
+   "Sociedade por Ações."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0498.005_CE_Contador_NS_PoS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=498"
+ },
+ {
+  "id": "campobomrscontador-2019-34",
+  "exam": "campobomrscontador",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sabe-se que os Fatos Contábeis são os eventos que devem ser registrados contabilmente nas entidades. Além disso, sobre os Fatos Contábeis, analise as assertivas abaixo:\nI. Classificam-se em permutativos, modificativos e mistos.\nII. Os fatos permutativos provocam variações qualitativas no patrimônio da entidade.\nIII. Os fatos modificativos alteram a estrutura patrimonial, sem alterar o saldo do patrimônio.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0498.005_CE_Contador_NS_PoS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=498"
+ },
+ {
+  "id": "campobomrscontador-2019-35",
+  "exam": "campobomrscontador",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Determinada entidade registra contabilmente em seu estoque de almoxarifado todos os materiais de consumo que adquire, registrando as baixas do estoque mediante a emissão das requisições de acordo com as necessidades de uso ou consumo dos referidos materiais. Essa entidade adquiriu, a prazo, R$ 1.000,00 de material de consumo no dia 20 de janeiro; o material foi entregue no dia 24 de janeiro, e a respectiva fatura foi paga no dia 28 de fevereiro, tudo no mesmo ano. No ato do pagamento, a empresa auferiu um desconto de R$ 50,00 a título de prêmio de pontualidade. Assinale a alternativa correta a respeito da adoção dos regimes de caixa ou de competência pela entidade quando de sua escrituração contábil.",
+  "options": [
+   "Adotando o regime de caixa, no mês de janeiro, ocorre um aumento de R$ 950,00 no estoque da entidade.",
+   "Adotando o regime de caixa, no mês de janeiro, não ocorre qualquer variação quantitativa no patrimônio da entidade.",
+   "Adotando o regime de competência, no mês de fevereiro, ocorre apenas uma variação qualitativa no patrimônio da entidade.",
+   "Adotando o regime de competência, no mês de fevereiro, ocorre um aumento de R$ 950,00 no saldo patrimonial da entidade.",
+   "Adotando o regime de competência, no mês de janeiro, ocorre uma variação quantitativa no valor de R$ 1.000,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0498.005_CE_Contador_NS_PoS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=498"
+ },
+ {
+  "id": "campobomrscontador-2019-37",
+  "exam": "campobomrscontador",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Entre os indicadores tradicionais de liquidez, há um que indica o quanto existe de ativo circulante para cada unidade monetária (um real, por exemplo) de dívida de curto prazo. Esse é o que denominamos de Liquidez:",
+  "options": [
+   "Corrente.",
+   "Financeira.",
+   "Geral.",
+   "Imediata.",
+   "Seca."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0498.005_CE_Contador_NS_PoS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=498"
+ }
+]

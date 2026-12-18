@@ -1,0 +1,249 @@
+[
+ {
+  "id": "vacariarscontrolador-2020-26",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "∨ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Considerando que as coordenadas do vértice da função de segundo grau f (x) = -x² + b são (0, -5), então o valor de b² será:",
+  "options": [
+   "5.",
+   "-5.",
+   "25.",
+   "-25.",
+   "0."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-28",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "∨ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Um capital de R$ 18.000,00, aplicado a uma taxa de 6% ao mês, durante um semestre, produz um montante, no regime de capitalização simples, de:",
+  "options": [
+   "R$ 24.480,00.",
+   "R$ 20.480,00.",
+   "R$ 16.480,00.",
+   "R$ 9.480,00.",
+   "R$ 6.480,00."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-29",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de Símbolos:"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "∨ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Se P, Q e R são proposições simples tais que P e Q são verdadeiras e R é falsa, então o valor lógico de (¬P ∨ Q) ⇒ ¬R é:",
+  "options": [
+   "Enigmático.",
+   "Contraditório.",
+   "Falso.",
+   "Verdadeiro.",
+   "Impossível de determinar."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-30",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de Símbolos:"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "∨ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "A negação da proposição “Vacaria é uma cidade populosa” é dada pela proposição:",
+  "options": [
+   "Vacaria não tem muitos habitantes.",
+   "Vacaria não é uma cidade populosa.",
+   "Vacaria tem menos de duzentos mil habitantes.",
+   "Vacaria tem poucos habitantes.",
+   "É impossível negar que Vacaria não seja uma cidade populosa."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-33",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Determinada empresa comercial, que opera com um único tipo de mercadoria, a qual lhe custa R$ 80,00 a unidade, tem mensalmente um montante de despesas e custos fixos no valor de R$ 12.000,00. Os tributos incidentes sobre o faturamento correspondem a 20%. Sabendo-se que a empresa atinge seu ponto de equilíbrio quando vende 300 unidades ao mês, qual é o preço de venda da referida mercadoria?",
+  "options": [
+   "R$ 100,00.",
+   "R$ 120,00.",
+   "R$ 150,00.",
+   "R$ 175,00.",
+   "Nenhuma das respostas está correta."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-34",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Entre os indicadores mais tradicionais calculados na análise de balanço patrimonial, temos um índice de extrema importância, que é calculado mediante a divisão do somatório dos ativos Circulante e Realizável a Longo Prazo pelo somatório dos passivos Circulante mais o Não Circulante. Como se denomina esse indicador?",
+  "options": [
+   "Índice de Endividamento Geral.",
+   "Índice de Liquidez Corrente.",
+   "Índice de Liquidez Geral.",
+   "Índice de Liquidez Seca.",
+   "Margem de Endividamento."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontrolador-2020-40",
+  "exam": "vacariarscontrolador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Controlador Interno",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Analise as assertivas a seguir a respeito dos órgãos e entidades integrantes da Administração Direta e da Administração Indireta e assinale V, se verdadeiras, ou F, se falsas.\n( ) A Secretaria Municipal de Cultura, Esporte e Lazer do Município de Vacaria é um órgão integrante da Administração Direta.\n( ) As autarquias integram a Administração Indireta e regem-se pelo direito público.\n( ) As fundações públicas, integram a Administração Direta e não visam lucro.\n( ) As sociedades de economia mista integram a Administração Indireta e tem seu capital dividido em ações.\n( ) O capital das empresas públicas, as quais integram a Administração Direta, é totalmente pertencente ao poder público.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F – F – V.",
+   "F – V – V – F – F.",
+   "V – F – F – V – V.",
+   "V – F – V – F – F.",
+   "V – V – F – V – F."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.005_Controlador_Interno_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "cmportovelhoroanalistati-2018-29",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Computadores se utilizam do sistema binário: Em números binários o valor decimal = 7 é representado da seguinte forma:",
+  "options": [
+   "0007",
+   "0070",
+   "0101",
+   "0111",
+   "1101"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ },
+ {
+  "id": "cmportovelhoroanalistati-2018-38",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Suponha uma planilha Excel na qual a célula c2 contenha o valor 45. O valor da célula c1 ao ser inserida nela a função:\n=se(c2<50;5;10) será:",
+  "options": [
+   "45.",
+   "50.",
+   "55.",
+   "10.",
+   "5."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ },
+ {
+  "id": "cmportovelhoroanalistati-2018-40",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Word, quando se deseja criar um apontamento “clicável” para arquivo ou página de web, deve-se usar a função:",
+  "options": [
+   "Indicador.",
+   "Referência Cruzada.",
+   "Linha de assinatura.",
+   "Hiperlink.",
+   "Caixa de Texto."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ },
+ {
+  "id": "cmportovelhoroanalistati-2018-43",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O backup é vital para a preservação dos dados. Com o objetivo de ganhar eficiência foi criada uma técnica grava apenas as alterações ocorridas desde o último backup e assim sucessivamente.\nA esse tipo de backup dá-se o nome de:",
+  "options": [
+   "Journal.",
+   "Full.",
+   "Incremental.",
+   "Diferencial.",
+   "Molecular."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ },
+ {
+  "id": "cmportovelhoroanalistati-2018-48",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Numa intranet fechada (sem acesso à internet) pode-se definir a rede de computadores como uma:",
+  "options": [
+   "Cloud Computing.",
+   "Lan.",
+   "Wan.",
+   "VPN.",
+   "Ran."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ },
+ {
+  "id": "cmportovelhoroanalistati-2018-49",
+  "exam": "cmportovelhoroanalistati",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Tecnologia e Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma tendência atual é o trabalho na modalidade \"Home Office\". Para tanto há que se estabelecer um acesso seguro para a proteção dos dados.\nNesse caso deve-se estabelecer uma rede do tipo:",
+  "options": [
+   "Cloud Computing.",
+   "Lan.",
+   "Wan.",
+   "VPN.",
+   "Ran."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02_T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_apos_recurso.pdf"
+ }
+]

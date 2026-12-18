@@ -1,0 +1,140 @@
+[
+ {
+  "id": "ipmjpsistemas-2018-33",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os diversos protocolos de comunicação que são utilizados na internet podem ser organizados em um esquema de camadas. Nesta organização, o protocolo de transferência de arquivos FTP se encaixa na camada de:",
+  "options": [
+   "rede.",
+   "aplicação.",
+   "transporte.",
+   "enlace.",
+   "física."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpsistemas-2018-34",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A criptografia é um dos elementos principais para garantir a segurança em redes de computadores. Quando o remetente e destinatário precisam compartilhar uma mesma chave secreta para criptografar e descriptografar as mensagens, pode-se dizer que se está utilizando o sistema de chaves:",
+  "options": [
+   "combinadas.",
+   "escondidas.",
+   "assimétricas.",
+   "simétricas.",
+   "criptografadas."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpsistemas-2018-35",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Sistema Operacional Linux oferece um conjunto de comandos que podem ser utilizados para realizar a administração de redes. O comando que mostra o caminho percorrido por um pacote até chegar a seu destino é:",
+  "options": [
+   "traceroute.",
+   "netpoints.",
+   "traceway.",
+   "routeway.",
+   "identification."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpsistemas-2018-36",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Arquivo de configuração do sistema operacional Linux que contém uma relação entre endereços IP e nomes, que pode ser utilizado para acessar computadores por um nome sem utilizar um servidor de nomes:",
+  "options": [
+   "/etc/names",
+   "/etc/ips",
+   "/etc/mapping",
+   "/etc/hosts",
+   "/etc/list"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpsistemas-2018-37",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Trata-se de uma característica presente nos códigos maliciosos da categoria vírus e ausente nos códigos maliciosos do tipo worm:",
+  "options": [
+   "propagar-se por meio da inclusão de cópias de si mesmo em outros programas ou arquivos.",
+   "identificar computadores alvos.",
+   "consumir recursos computacionais.",
+   "permitir o retorno de um invasor a um computador comprometido, por meio da inclusão de serviços criados ou modificados para este fim.",
+   "permitir esconder e assegurar a presença de um invasor."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpsistemas-2018-38",
+  "exam": "ipmjpsistemas",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Analista de Sistemas e Programação",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Como é denominado o código malicioso que tem como principal característica além de executar as funções para as quais foi aparentemente criado, também executar outras funções, normalmente maliciosas, e sem o conhecimento do usuário?",
+  "options": [
+   "Rootkit",
+   "Backdoor",
+   "Cavalo de tróia",
+   "Vírus",
+   "Worm"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S03T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ }
+]

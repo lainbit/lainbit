@@ -1,0 +1,218 @@
+[
+ {
+  "id": "prefestanciafiscal-2022-26",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "\"(...) pessoa jurídica de direito privado, instituída pelo poder público mediante autorização de lei específica, com capital exclusivamente público, para a prestação de serviço público ou a realização de atividade econômica de relevante interesse coletivo, nos moldes da iniciativa particular, podendo revestir qualquer forma e organização empresarial.\""
+   },
+   {
+    "text": "Hely Lopes Meirelles. Direito Administrativo Brasileiro. 27. ed. São Paulo: Editora Malheiros, 2002 (com adaptações).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A entidade da administração pública descrita no texto apresentado trata-se de",
+  "options": [
+   "empresa pública.",
+   "agência reguladora.",
+   "sociedade de economia mista.",
+   "agência executiva."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-27",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que corresponde aos elementos do ato administrativo em que a discricionariedade é revelada.",
+  "options": [
+   "competência e forma",
+   "competência e finalidade",
+   "forma e objeto",
+   "motivo e objeto"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-28",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considere que João tenha sido convidado para ser mesário eleitoral em sua cidade, tendo exercido a função durante todo o período eleitoral. Nessa situação hipotética, assinale a opção que corresponde ao tipo de agente público retratado.",
+  "options": [
+   "agente de fato",
+   "agente político",
+   "agente honorífico",
+   "agente administrativo"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-29",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca de cargo, emprego e função públicos, julgue os itens subsequentes."
+   },
+   {
+    "text": "I As funções de confiança só podem ser exercidas por servidores ocupantes de cargo efetivo e destinam-se, exclusivamente, às atribuições de direção, chefia e assessoramento."
+   },
+   {
+    "text": "II Todo cargo tem função, mas pode haver função sem cargo."
+   },
+   {
+    "text": "III Os cargos em comissão somente podem ser ocupados por pessoas que pertencem aos quadros funcionais da administração pública."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-31",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito de agentes públicos, conforme a Lei de Improbidade Administrativa (com redação dada pela Lei n.º 14.230/2021), assinale a opção correta.",
+  "options": [
+   "O presidente da República é considerado um agente político e, portanto, não é um agente público.",
+   "A remoção de ofício, no interesse da administração pública, do servidor público estatutário, que consiste em ato administrativo discricionário, dispensa motivação, ou seja, é desnecessário expor os fundamentos da decisão.",
+   "A investidura em cargo ou emprego público depende de prévia aprovação em concurso público de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo ou emprego.",
+   "A administração pública, em caso de acumulação remunerada ilegal de cargos públicos, deverá tomar providências com brevidade, pois perderá o direito de rever a ilegalidade em cinco anos após conhecê-la."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-32",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que tange aos poderes da administração pública, assinale a opção correta.",
+  "options": [
+   "A aplicação de sanções pelo órgão competente em decorrência do exercício do poder de polícia, visando à preservação do interesse público, é legítima quando o ato praticado está definido em lei como infração administrativa, sob pena de o agente público responsável incorrer em abuso de poder.",
+   "O poder regulamentar é definido como o poder do administrador público de distribuir e escalonar as funções dos entes públicos, ordenar e rever a função dos agentes públicos, de modo a organizar a função administrativa, o qual tem como desdobramento o poder de dar ordens, avocar atribuições e delegar competências.",
+   "O recurso hierárquico próprio consubstancia o direito do interessado de requerer a revisão do ato ou da decisão à autoridade superior do órgão em que foi praticado o ato e depende de previsão legal, em atendimento ao princípio da legalidade.",
+   "O poder disciplinar, resultante sempre do poder hierárquico, consiste no poder-dever de punir as infrações funcionais dos servidores públicos e dos demais indivíduos sujeitos à disciplina da administração pública."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-33",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com fundamento na Lei n.º 14.133/2021 (nova Lei de Licitações), assinale a opção correta.",
+  "options": [
+   "É inexigível a licitação quando for inviável a competição, como na contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, a exemplo dos serviços de publicidade e divulgação.",
+   "A administração pública, nos dois anos posteriores à publicação oficial da nova lei, poderá optar por licitar ou contratar diretamente conforme a nova lei, a lei anterior (Lei n.º 8.666/1993), a Lei n.º 10.520/2002 (Lei do Pregão) ou a Lei n.º 12.462/2011, desde que a única opção escolhida esteja expressa no edital ou no aviso ou instrumento de contratação direta.",
+   "É autorizada a combinação de diferentes modalidades de licitação, desde que feita com anuência expressa da autoridade competente e prevista no edital de licitação, em atendimento aos princípios da eficiência, do interesse público, da eficácia, da celeridade e da economicidade.",
+   "São as seguintes as modalidades de licitação: pregão, concorrência, concurso, leilão, diálogo competitivo, tomada de preço e carta-convite."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ },
+ {
+  "id": "prefestanciafiscal-2022-35",
+  "exam": "prefestanciafiscal",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Cargo 42",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A respeito da responsabilidade civil do Estado, julgue os itens subsecutivos."
+   },
+   {
+    "text": "I Jair, servidor público da prefeitura de Estância, durante seu expediente e no exercício de suas funções no órgão, irritou-se com João no interior da instituição e lhe desferiu socos e pontapés, porque João usava uma camiseta com as cores do arco-íris, símbolo LGBTQIA+. João ajuizou uma ação indenizatória contra o município, buscando a reparação por danos morais e materiais causados pela ação do agente público. Nesse caso, é objetiva a responsabilidade civil do município, que pode buscar o direito de regresso contra Jair."
+   },
+   {
+    "text": "II As detentas Paula e Maria começaram uma briga, dentro do presídio feminino do estado de Sergipe, quando os agentes prisionais reunidos assistiam a uma live de um influencer. Devido à distração, eles demoraram a reagir e a apartar o conflito, que provocou a morte de Paula, ferida por um canivete em posse de Maria. A família de Paula ajuizou uma ação buscando a responsabilização civil do estado de Sergipe. Como a ação do estado foi omissiva, a responsabilidade civil do poder público será subjetiva."
+   },
+   {
+    "text": "III A prefeitura de determinado município decidiu abrir um concurso público, para o qual contratou a empresa Muniz Concursos. Joaquim, colaborador dessa empresa, concedeu acesso antecipado e indevido às questões da prova a sua filha, para favorecer a sua aprovação. Após a realização do concurso, o Ministério Público denunciou a fraude da empresa organizadora, que culminou na anulação do certame pelo prefeito. Os candidatos desejam obter a restituição dos danos materiais sofridos (taxa de inscrição e custos de deslocamento). Nesse caso, embora a anulação do certame tenha ocorrido por ato do gestor público, gera a responsabilidade direta da empresa Muniz Concursos e a responsabilidade subsidiária do município."
+   },
+   {
+    "text": "IV Maria estava caminhando distraída na rua e não percebeu a sinalização, claramente visível e perceptível, de uma obra pública municipal de manutenção que ocorria em uma via pública. Como Maria caiu e machucou-se, foi orientada por um advogado a entrar com ação indenizatória contra o município, que deveria, segundo ele, ter deixado guardas de plantão para vigiar o local e evitar acidentes, o que não fez. O advogado, cuja orientação está correta, afirma que a pretensão de Maria teria êxito, pois a teoria da responsabilidade civil do Estado adotada no Brasil é a do risco integral."
+   }
+  ],
+  "statement": "Estão certos apenas os itens",
+  "options": [
+   "I e III.",
+   "II e III.",
+   "III e IV.",
+   "I, II e IV."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_042_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/GAB_DEFINITIVO_645_PREF_ESTANCIA_SE_042_01.PDF"
+ }
+]

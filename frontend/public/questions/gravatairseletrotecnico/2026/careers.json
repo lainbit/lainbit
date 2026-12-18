@@ -1,0 +1,751 @@
+[
+ {
+  "id": "gravatairseletrotecnico-2026-1",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a principal ideia desenvolvida pelo texto.",
+  "options": [
+   "Esquecer guarda-chuvas e livros é algo natural da vida.",
+   "É preciso compreender e aceitar as separações.",
+   "Algumas perdas não fazem diferença em nossas vidas.",
+   "Não devemos nos importar com a perda de objetos de valor sentimental.",
+   "Há pessoas que partem de nossa vida porque não se interessam por nós."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-2",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o exposto pelo texto, assinale a alternativa INCORRETA.",
+  "options": [
+   "Para que pessoas se afastem, não é necessário haver um rompimento doloroso.",
+   "Nem todas as situações nas quais esquecemos ou perdemos algo guardam significados ocultos.",
+   "Algumas relações se distanciam, pois nem sempre é possível manter a presença ou ela já não faz mais sentido.",
+   "Com relação à perda de livros, quando alguém não os devolve, tem-se um grande motivo para rompimentos.",
+   "A perda de livros e guarda-chuvas pode ser notada somente tempos depois, e só então sentiremos falta desses objetos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-3",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Sobre a estruturação do texto, assinale a alternativa INCORRETA.",
+  "options": [
+   "Trata-se de uma reflexão subjetiva acerca de determinado tema.",
+   "Apresenta características do gênero crônica.",
+   "Destaca-se o uso de exemplificações de situações para apresentar o ponto de vista.",
+   "Objetiva-se persuadir o leitor à ação, apresentando argumentos de autoridade.",
+   "As relações com os objetos são apresentadas para introduzir uma ideia sobre as relações humanas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-4",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o Acordo Ortográfico vigente, assinale a alternativa que preenche, correta e respectivamente, as lacunas pontilhadas nos trechos a seguir, retirados do texto:\n• “deixamos um guarda-chuva para trá....”.\n• “as perdas tra....em um recado valioso”.\n• “Não por desintere....e, mas porque permanecer”.",
+  "options": [
+   "s – z – ss",
+   "s – z – s",
+   "z – z – s",
+   "z – s – c",
+   "z – s – ss"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-5",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o emprego do acento indicativo de crase, assinale a alternativa que preenche, correta e respectivamente, as lacunas tracejadas dos trechos a seguir, retirados do texto:\n• “___ vezes, lembramos tarde demais”.\n• “o livro passa a cumprir outra função: ___ de testemunha”.\n• “___ partir dali, seguimos caminhos distintos”.",
+  "options": [
+   "As – à – A",
+   "As – a – À",
+   "Às – a – À",
+   "Às – a – A",
+   "Às – à – A"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-9",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando os trechos a seguir, retirados do texto, assinale a alternativa na qual a palavra “que” NÃO tenha sido empregada como pronome relativo.",
+  "options": [
+   "“reconhecemos em algumas pessoas que passam por nós”.",
+   "“Nem tudo que não segue conosco quer dizer algo maior”.",
+   "“Há pessoas e coisas que simplesmente deixam de estar”.",
+   "“estamos acostumados a ritos de passagem que funcionam como marcos simbólicos”.",
+   "“É claro que nem todo esquecimento carrega uma metáfora”."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-10",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No fragmento “Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo”, retirado do texto, a palavra “para” é uma ________________ e poderia ser substituída por _______________ sem causar alterações ao sentido do trecho em que ocorre, _____________, para tanto, necessárias alterações no período.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "conjunção – a fim de – sendo",
+   "conjunção – a fim de – não sendo",
+   "preposição – visto que – sendo",
+   "preposição – para que – sendo",
+   "preposição – para que – não sendo"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-11",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a correta transposição do trecho a seguir, retirado do texto, para a voz passiva:\n“nem sempre a vida oferece essa gentileza”.",
+  "options": [
+   "Nem sempre essa gentileza foi oferecida pela vida.",
+   "Nem sempre a vida foi oferecida por essa gentileza.",
+   "Nem sempre essa gentileza era oferecida pela vida.",
+   "Nem sempre a vida fora oferecida por essa gentileza.",
+   "Nem sempre essa gentileza é oferecida pela vida."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-15",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Feitos para esquecer"
+   },
+   {
+    "text": "Por Pedro Guerra"
+   },
+   {
+    "text": "Guarda-chuvas e livros têm algo em comum: são esquecidos sem alarde. ___ vezes lembramos tarde demais que deixamos um guarda-chuva para trá....; outras vezes, nem lembramos quando (ou com quem) um livro ficou. Talvez porque funcionem bem como ausências — não fazem falta imediata, não cobram, não mandam mensagem. São as ausências mais silenciosas possíveis. Ficam onde foram deixados, cumprindo um papel que também reconhecemos em algumas pessoas que passam por nós: presentes em determinado momento, ausentes no seguinte. Não por crueldade, mas por circunstância."
+   },
+   {
+    "text": "Um livro esquecido raramente volta. Existe um acordo silencioso de que reivindicá-lo é deselegante demais para o valor do objeto. Isso quando lembramos onde ele foi parar. Assim, o livro passa a cumprir outra função: ___ de testemunha. Ele fica ali, na estante de alguém, como um inquilino sem registro. Presente o bastante para não ser esquecido, distante o suficiente para não ser devolvido."
+   },
+   {
+    "text": "É claro que nem todo esquecimento carrega uma metáfora. Em alguns momentos, a cabeça está cheia demais para se lembrar de um simples guarda-chuva. Pode ser que o objeto não tenha valor sentimental algum – e isso basta. Nem tudo que não segue conosco quer dizer algo maior. Algumas coisas apenas são perdidas porque, independentemente do que for, as perdas tra....em um recado valioso: nem todo desprendimento precisa de uma despedida."
+   },
+   {
+    "text": "Ou seja, nem tudo o que cai precisa avisar. Há pessoas e coisas que simplesmente deixam de estar. Não por desintere....e, mas porque permanecer também exige uma forma de presença que nem sempre é possível. Algumas vezes, ir embora é só a consequência natural de não caber mais. Outras vezes, é apenas o mundo seguindo, sem pedir licença. E se estamos acostumados a ritos de passagem que funcionam como marcos simbólicos para términos e despedidas, nem sempre a vida oferece essa gentileza."
+   },
+   {
+    "text": "Talvez o esforço esteja menos em interpretar o esquecimento e mais em aceitá-lo. Nem toda ausência é falta. Algumas coisas — e algumas pessoas — precisam deixar de ser exclusivamente nossas para continuarem existindo. Há afastamentos que não nascem de rupturas, mas de circunstâncias. ___ partir dali, seguimos caminhos distintos, tornando-nos, pouco a pouco, parte da vida de outros. E o tempo, como sempre, cuida do resto."
+   },
+   {
+    "text": "Disponível em: https://gauchazh.clicrbs.com.br/pioneiro/colunistas/pedro-guerra/noticia/2026/01/feitos-para-esquecer-cmkpk4kou01fw0168ddulws6k.html – texto adaptado especialmente para esta prova.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta uma palavra na qual o número de letras e de fonemas seja igual.",
+  "options": [
+   "Permanecer.",
+   "Lembramos.",
+   "Esquecemos.",
+   "Carregar.",
+   "Consequência."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-17",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma escola recebeu 180 livros, 240 cadernos e 300 canetas para serem distribuídos igualmente entre o maior número possível de turmas, de modo que todas recebessem a mesma quantidade de cada material, sem sobrar nenhum item. Nessas condições, quantos livros cada turma recebeu?",
+  "options": [
+   "3.",
+   "6.",
+   "9.",
+   "12.",
+   "15."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-18",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O mapa de um parque foi desenhado na escala de 1 : 25 000 (um para vinte e cinco mil). Considerando que 1 centímetro no mapa equivale a 25 000 centímetros na realidade, uma distância de 8 centímetros no mapa corresponde a:",
+  "options": [
+   "0,02 km.",
+   "0,2 km.",
+   "2 km.",
+   "20 km.",
+   "200 km."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-20",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Analise as seguintes assertivas sobre funções trigonométricas:\nI. O período da função g(x) = sen(2x) é π.\nII. O conjunto imagem da função h(x) = 5 − cos(x) é o intervalo [4, 6].\nIII. O valor mínimo da função f(x) = 2 + cos(x) é 1.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-21",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um evento esportivo, os atletas foram organizados em 10 filas, formando um triângulo. Na primeira fila, havia 1 aluno, na segunda, 2, na terceira, 3, e assim sucessivamente, formando uma progressão aritmética. Qual é o número total de atletas presentes no evento?",
+  "options": [
+   "45.",
+   "50.",
+   "55.",
+   "60.",
+   "65."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-22",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em janeiro, uma funcionária recebia um salário mensal de R$ 1.250,00. Após um reajuste salarial em fevereiro, seu salário passou a ser R$ 1.437,50. Em termos percentuais, o aumento salarial dessa funcionária foi de:",
+  "options": [
+   "15%.",
+   "14%.",
+   "12%.",
+   "11%.",
+   "10%."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-23",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um suco é armazenado em um recipiente cilíndrico cujo diâmetro da base mede 40 mm. Sabendo que o recipiente contém 31 ml de suco, qual é a altura, em centímetros, da parte ocupada pelo líquido? Considere π = 3,1.",
+  "options": [
+   "2.",
+   "2,5.",
+   "3.",
+   "3,5.",
+   "4."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-24",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em um sistema tecnológico de segurança, um dispositivo utiliza 5 sinais luminosos de cores diferentes para gerar códigos de acesso. Cada código é formado por 3 sinais consecutivos, sendo que cada sinal deve usar uma cor diferente. Com base nessas informações, é correto afirmar que a quantidade total de códigos possíveis gerados por esse sistema é:",
+  "options": [
+   "10.",
+   "20.",
+   "36.",
+   "49.",
+   "60."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-25",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Plataformas digitais utilizam Inteligência Artificial (IA) para sugerir conteúdos relevantes aos usuários, com base em histórico de navegação e comportamento. Esses sistemas funcionam principalmente por meio de:",
+  "options": [
+   "Seleção aleatória de conteúdos populares.",
+   "Regras fixas definidas manualmente.",
+   "Ordenação cronológica das informações disponíveis.",
+   "Reconhecimento de padrões em grandes volumes de dados.",
+   "Processos exclusivamente determinísticos sem aprendizado."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-26",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando o Windows 10, são opções encontradas no Painel de Controle:\nI. Desinstalar um programa.\nII. Exibir impressoras e dispositivos.\nIII. Alterar formatos de data, hora ou número.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-28",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na guia Página Inicial do Microsoft Word 2016, é possível utilizar as seguintes funções, EXCETO:",
+  "options": [
+   "Inserir cabeçalho e rodapé no documento.",
+   "Alterar o tipo e o tamanho da fonte do texto.",
+   "Centralizar e justificar um parágrafo.",
+   "Aplicar estilos rápidos de formatação ao texto.",
+   "Localizar e substituir palavras no documento."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-29",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com base no Excel 2016, considere que a célula A1 contém o valor 4,678. Ao digitar na célula B1 a fórmula =ARRED(A1;2), qual será o resultado apresentado?",
+  "options": [
+   "4,6",
+   "4,67",
+   "4,68",
+   "4,70",
+   "5,00"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-30",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Antes de imprimir uma planilha no Excel 2016, um usuário deseja ajustar margens, orientação da página e tamanho do papel. Essas configurações devem ser realizadas em qual guia?",
+  "options": [
+   "Página Inicial.",
+   "Layout da Página.",
+   "Inserir.",
+   "Revisão.",
+   "Exibir."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ },
+ {
+  "id": "gravatairseletrotecnico-2026-32",
+  "exam": "gravatairseletrotecnico",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Pedro utiliza o navegador Google Chrome e costuma empregar atalhos de teclado para agilizar suas atividades. Nesse navegador, o comando Ctrl + W é utilizado para _________________________, enquanto para adicionar uma guia aberta aos favoritos é utilizado o comando ________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "fechar a guia – Ctrl + D",
+   "abrir uma nova janela – Ctrl + F",
+   "selecionar todo o conteúdo da página – Ctrl + T",
+   "procurar um termo na página – Ctrl + J",
+   "abrir janela anônima – Ctrl + P"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1044.072_Eletrotecnico_NM_ST_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1044/publico/1044_Edital_45-M-2026_GabaritosDefinitivosdasProvasPrefeitura_69bddbc73b498.pdf"
+ }
+]

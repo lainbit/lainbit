@@ -1,0 +1,102 @@
+[
+ {
+  "id": "trf6suporte-2025-57",
+  "exam": "trf6suporte",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 28",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de sistemas operacionais, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Quando um computador com Windows é ligado, seu sistema operacional é carregado por programas chamados BIOS ou UEFI, que são responsáveis por iniciar os processos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_028_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_028_01.PDF"
+ },
+ {
+  "id": "trf6suporte-2025-71",
+  "exam": "trf6suporte",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 28",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ferramentas de informática, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A versão mais recente do Microsoft Excel permite a inclusão de uma quantidade ilimitada de linhas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_028_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_028_01.PDF"
+ },
+ {
+  "id": "trf6suporte-2025-72",
+  "exam": "trf6suporte",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 28",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ferramentas de informática, julgue os itens a seguir."
+   }
+  ],
+  "statement": "No Microsoft Excel, o endereço de célula E$6 indica uma referência mista, em que a linha é relativa e a coluna é absoluta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_028_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_028_01.PDF"
+ },
+ {
+  "id": "trf6suporte-2025-73",
+  "exam": "trf6suporte",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 28",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito de ferramentas de informática, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A função ALEATÓRIO do Microsoft Excel gera um número real randômico maior ou igual a 0 e menor que 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_028_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_028_01.PDF"
+ }
+]

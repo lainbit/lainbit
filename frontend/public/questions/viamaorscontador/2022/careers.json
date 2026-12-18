@@ -1,0 +1,94 @@
+[
+ {
+  "id": "viamaorscontador-2022-51",
+  "exam": "viamaorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O Balanço Patrimonial é um dos demonstrativos contábeis mais importantes para os usuários da informação contábil. Em sua composição, são encontrados dois grandes grupos: Ativo e Passivo. Os fatos contábeis afetam de formas diferentes estes grupos. Nesse sentido, indique a alternativa que contemple corretamente o que ocorre no balanço patrimonial com a compra a prazo de mercadorias. A respeito, assinale a alternativa correta.",
+  "options": [
+   "Aumento do passivo e diminuição do ativo.",
+   "Aumento do ativo e diminuição do ativo.",
+   "Aumento do ativo e aumento do passivo.",
+   "Diminuição do ativo e diminuição do passivo.",
+   "Diminuição do ativo e aumento do patrimônio líquido."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.008_CE_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorscontador-2022-52",
+  "exam": "viamaorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O pressuposto da continuidade deve ser considerado para todas as entidades, especialmente para entidades individuais. Na avaliação, se a adoção do pressuposto da continuidade é apropriada, os responsáveis pela elaboração das demonstrações contábeis precisam considerar uma ampla quantidade de fatores relacionados, conforme descrito a seguir, EXCETO:",
+  "options": [
+   "O desempenho atual e esperado.",
+   "A modalidade tributária mais adequada.",
+   "As reestruturações potenciais já anunciadas de unidades organizacionais.",
+   "As estimativas de receitas ou a probabilidade de financiamento contínuo do governo.",
+   "As outras fontes potenciais de refinanciamento antes de concluírem que o pressuposto da continuidade é apropriado."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.008_CE_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorscontador-2022-53",
+  "exam": "viamaorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A análise por meio de índices é amplamente utilizada para verificação da capacidade de pagamento, nível de endividamento, gestão de capital de giro, rentabilidade e outros aspectos por usuários das demonstrações contábeis. Nesse sentido, analise as assertivas abaixo:\nI. Os índices de endividamento verificam tanto a quantidade quanto a qualidade do montante de dívidas da entidade.\nII. Os índices de liquidez verificam a capacidade de geração de riqueza para a empresa.\nIII. Os índices de atividade são também chamados de prazos médios, e verificam os prazos de pagamento, recebimento e de rotação de estoques.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.008_CE_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorscontador-2022-59",
+  "exam": "viamaorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O patrimônio líquido corresponde ao grupo patrimonial em que está demonstrada a participação residual nos ativos da entidade após a dedução de todos os seus passivos. Diferentes classes de direitos sobre o patrimônio líquido, tais como ações ordinárias e ações preferenciais, podem conferir a seus titulares diferentes direitos, por exemplo, direitos de receber a totalidade ou parte de itens do patrimônio líquido. Considerando os itens referidos, analise as assertivas abaixo:\nI. Dividendos, se a entidade decide pagar dividendos aos titulares elegíveis.\nII. Proventos pelo cumprimento dos direitos sobre o patrimônio líquido, seja integralmente na liquidação, ou parcialmente em outras ocasiões.\nIII. Outros direitos sobre o patrimônio líquido.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.008_CE_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ }
+]

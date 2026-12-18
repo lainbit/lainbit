@@ -1,0 +1,462 @@
+[
+ {
+  "id": "ifapadministrador-2024-31",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O Ciclo PDCA, concebido por Walter A. Shewhart e popularizado por William Edwards Deming, é uma ferramenta de gestão usada para o controle e melhoria contínua de processos. Dentro desse ciclo, uma das etapas refere-se a monitorar e medir processos e produtos em relação às políticas, aos objetivos e aos requisitos para o produto, medindo os efeitos da implementação e comparando-os com as metas ou previsões. Com base nessa descrição, a qual das etapas do Ciclo PDCA corresponde a essa ação?",
+  "options": [
+   "Planejar (Plan).",
+   "Executar (Do).",
+   "Verificar (Check).",
+   "Agir (Act).",
+   "Preparar (Prepare)."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-32",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa de tecnologia está experimentando um rápido crescimento no mercado graças à sua inovação em produtos e à alta demanda por soluções digitais durante a pandemia. No entanto, a empresa enfrenta dificuldades em escalar sua produção devido à escassez global de componentes eletrônicos, o que pode afetar a entrega de seus produtos no prazo e a satisfação do cliente. Além disso, grandes concorrentes do setor estão investindo pesadamente em pesquisa e desenvolvimento, aumentando a pressão competitiva. Com base nessa situação, em qual quadrante da Matriz SWOT essa dificuldade de escalabilidade devido à escassez de componentes eletrônicos se encaixa?",
+  "options": [
+   "Forças.",
+   "Fraquezas.",
+   "Oportunidades.",
+   "Ameaças.",
+   "Potencial de crescimento."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-33",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Matriz GUT é uma ferramenta utilizada para priorizar problemas. Uma de suas dimensões refere-se ao potencial de crescimento do problema, ou seja, à propensão de que ele aumente com o passar do tempo. Caso não seja resolvido imediatamente, o problema pode piorar gradualmente ou de maneira brusca. Com base nessa definição, em qual dimensão da Matriz GUT esse critério se encaixa?",
+  "options": [
+   "Gravidade.",
+   "Tendência.",
+   "Urgência.",
+   "Impacto.",
+   "Frequência."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-34",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O Guia PMBOK elenca uma série de áreas de conhecimento em gestão de projetos. Uma delas busca elencar os processos necessários para assegurar que o projeto inclui todo o trabalho necessário, e apenas o necessário, para terminá-lo com sucesso. Ou seja, o objetivo é definir exatamente quais são os processos e atividades necessárias à execução e conclusão eficaz do projeto. A área de conhecimento à qual o trecho se refere é o gerenciamento de _______ do projeto.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "escopo",
+   "integração",
+   "qualidade",
+   "tempo",
+   "riscos"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-35",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Segundo o Guia PMBOK, os ciclos de vida de projetos podem ser preditivos, adaptativos ou híbridos. Com base nas definições desses ciclos, analise as assertivas a seguir:\nI. Nos ciclos de vida preditivos, o escopo, o prazo e o custo do projeto são determinados nas fases iniciais, sendo uma abordagem mais rígida.\nII. Nos ciclos de vida adaptativos, o escopo do projeto é desenvolvido de forma contínua e incremental ao longo do projeto, de acordo com o feedback das partes interessadas.\nIII. Nos ciclos de vida preditivos, as iterações repetem intencionalmente uma ou mais atividades à medida que a equipe do projeto ganha maior compreensão do produto.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-36",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Com base em Chiavenato (2014), assinale a alternativa correta sobre treinamento e desenvolvimento nas organizações.",
+  "options": [
+   "O treinamento foca em preparar as pessoas para cargos futuros, enquanto o desenvolvimento se concentra no desempenho em cargos atuais.",
+   "O treinamento visa melhorar as habilidades necessárias para o cargo atual, enquanto o desenvolvimento foca no crescimento de longo prazo da carreira do indivíduo.",
+   "O desenvolvimento tem um foco imediato, enquanto o treinamento é voltado para o longo prazo.",
+   "Tanto o treinamento quanto o desenvolvimento são voltados exclusivamente para o cargo atual.",
+   "O desenvolvimento visa aprimorar habilidades técnicas, enquanto o treinamento trabalha competências comportamentais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-37",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com Chiavenato (2014), uma das atividades fundamentais no planejamento de operações de uma empresa envolve a configuração do espaço em que os recursos estão localizados, com o objetivo de otimizar a disposição de pessoas, máquinas e equipamentos necessários para a produção de produtos ou serviços. Esse conceito também se refere à localização de diferentes setores da organização, de modo a facilitar a interação e o relacionamento entre eles. Com base nessa definição, qual é o termo que descreve esse processo?",
+  "options": [
+   "Levantamento de necessidades.",
+   "Arranjo físico.",
+   "Fluxo de trabalho.",
+   "Planejamento estratégico.",
+   "Gestão de espaços."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-39",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base no art. 10 da Lei de Acesso à Informação, analise as assertivas a seguir:\nI. Qualquer interessado pode apresentar um pedido de acesso a informações aos órgãos e entidades por qualquer meio legítimo, desde que o pedido contenha a identificação do requerente e a especificação da informação solicitada.\nII. Para o acesso a informações de interesse público, os órgãos públicos podem exigir que o requerente justifique os motivos para solicitar a informação.\nIII. Os órgãos públicos devem oferecer a possibilidade de encaminhamento de pedidos de acesso à informação por meio de seus sítios oficiais na internet.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-40",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei de Acesso à Informação, há previsão de procedimentos em caso de indeferimento de informações por um órgão do Poder Executivo Federal. Em relação a essa temática, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) O interessado tem 5 dias para recorrer à Controladoria-Geral da União após a negativa inicial de acesso à informação.\n( ) A Controladoria-Geral da União tem 10 dias para deliberar sobre um recurso interposto.\n( ) Negado o acesso à informação pela Controladoria-Geral da União, poderá ser interposto recurso à Comissão Mista de Orçamento.\n( ) Verificada a procedência das razões do recurso, a Controladoria-Geral da União determinará ao órgão ou entidade que adote as providências para dar cumprimento ao disposto na Lei.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V – F.",
+   "V – V – F – F.",
+   "F – F – V – V.",
+   "F – F – F – V.",
+   "F – V – F – V."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-42",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com Slack (2018), há uma filosofia de gestão operacional que visa reduzir o desperdício e aumentar a eficiência, garantindo que cada processo seja abastecido com os itens e quantidades corretas, no tempo e lugar adequado. Essa abordagem é amplamente utilizada no planejamento e controle de operações, promovendo a entrega enxuta e pontual dos materiais necessários ao processo produtivo. Qual é o nome dessa filosofia e método?",
+  "options": [
+   "MRP (Material Requirements Planning).",
+   "TOC (Theory of Constraints).",
+   "Kaizen.",
+   "Just in Time.",
+   "Six Sigma."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-45",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 8.429/1992, alterada pela Lei nº 14.230/2021, qual dos atos abaixo constitui improbidade administrativa que causa prejuízo ao erário?",
+  "options": [
+   "Realizar operação financeira sem observância das normas legais e regulamentares.",
+   "Perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+   "Perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel.",
+   "Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público.",
+   "Revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-48",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com Chiavenato (2021), refere-se a uma representação gráfica que utiliza símbolos padronizados para descrever a sequência de passos ou etapas de um processo, com o objetivo de fornecer uma visão clara e organizada do fluxo de atividades, decisões e interações entre diferentes partes de um sistema ou organização. O trecho refere-se ao(à):",
+  "options": [
+   "Diagrama de Ishikawa.",
+   "Fluxograma.",
+   "Organograma.",
+   "Matriz BCG.",
+   "Diagrama de Gantt."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-49",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com o Manual de Auditoria Operacional do TCU (2020), há um importante conceito que diz respeito ao alcance dos resultados pretendidos, a médio e longo prazo. Significa ir além do cumprimento de objetivos imediatos ou específicos, em geral consubstanciados em metas de produção ou de atendimento. Trata-se de verificar se os resultados observados foram realmente causados pelas ações desenvolvidas e não por outros fatores. Ou seja, é a capacidade de alcançar o desejado da melhor forma possível, considerando o impacto das ações. A partir do exposto, que conceito está sendo descrito?",
+  "options": [
+   "Eficácia.",
+   "Eficiência.",
+   "Impacto.",
+   "Efetividade.",
+   "Produtividade."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-52",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Na administração pública, há um conjunto de poderes administrativos, que são instrumentos do Estado para atingir o interesse público. Um deles permite à administração apurar infrações administrativas e aplicar penalidades aos agentes públicos e a outras pessoas, enquanto o outro permite à administração controlar, coordenar, dar ordens e revisar os atos dos seus subordinados, além de permitir a delegação de competências. Esses poderes são chamados de, respectivamente:",
+  "options": [
+   "Disciplinar e Hierárquico.",
+   "Disciplinar e Regulamentar.",
+   "Hierárquico e Disciplinar.",
+   "Disciplinar e Vinculado.",
+   "Vinculado e Hierárquico."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-53",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um gestor de equipe em uma empresa de tecnologia foi designado para realizar a avaliação de desempenho de seus subordinados. Durante a avaliação, ele decidiu focar apenas nos eventos em que os colaboradores tiveram um desempenho extremamente positivo ou extremamente negativo, ignorando os desempenhos medianos. Por exemplo, ele avaliou um dos programadores pela excelência em solucionar um problema crítico em tempo recorde e outro por uma falha grave que gerou retrabalho para toda a equipe. Ele não se preocupou com aspectos rotineiros ou medianos dos colaboradores, mas sim em destacar comportamentos excepcionais, sejam positivos ou negativos. Qual método de avaliação de desempenho o gestor utilizou?",
+  "options": [
+   "Avaliação 360 graus.",
+   "Método dos Incidentes Críticos.",
+   "Método de Escala Gráfica.",
+   "Avaliação por Competências.",
+   "Método de Distribuição Forçada."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-56",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa adota um sistema de controle de estoques no qual todas as entradas e saídas de mercadorias são registradas em tempo real. A cada venda ou reposição de mercadoria, o saldo do estoque é atualizado imediatamente, permitindo que os gestores tenham controle contínuo das quantidades disponíveis em estoque. Esse sistema exige o uso de tecnologia informatizada para garantir a precisão das informações e oferece um monitoramento constante dos níveis de estoque. Com base nas informações acima e na teoria de Slack (2018), assinale a alternativa que indica corretamente o sistema de controle de estoques adotado pela empresa.",
+  "options": [
+   "Sistema de Inventário Periódico.",
+   "Sistema Just in Time (JIT).",
+   "Sistema de Reposição Contínua.",
+   "Sistema ABC.",
+   "Sistema de Inventário Permanente."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-57",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A administração pública utiliza diversas ferramentas de gestão da qualidade para analisar e melhorar a eficiência dos serviços prestados à população. Uma dessas ferramentas possibilita ao gestor público verificar a relação entre duas variáveis, como o aumento de recursos alocados para um programa social e a melhoria nos indicadores de bem-estar da população. Essa análise gráfica permite identificar se há uma correlação entre essas variáveis, facilitando a tomada de decisão baseada em evidências. Qual das seguintes ferramentas de gestão da qualidade é mais apropriada para realizar essa análise?",
+  "options": [
+   "Diagrama de Ishikawa.",
+   "Histograma.",
+   "Ciclo PDCA.",
+   "Fluxograma.",
+   "Diagrama de Dispersão."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-58",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com Chiavenato (2014), o conceito que descreve a percepção do indivíduo sobre sua posição no trabalho, levando em consideração seu contexto cultural, valores pessoais e profissionais, expectativas, saúde física e mental, além de suas relações sociais e com o ambiente de trabalho, refere-se ao(à):",
+  "options": [
+   "Satisfação no trabalho.",
+   "Desenvolvimento pessoal.",
+   "Clima organizacional.",
+   "Cultura organizacional.",
+   "Qualidade de vida no trabalho."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-59",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base na Lei nº 9.784/1999, que regula o processo administrativo no âmbito da administração pública federal, analise as assertivas a seguir sobre impedimentos e suspeições:\nI. O servidor ou autoridade que tiver interesse direto ou indireto na matéria de um processo administrativo está impedido de atuar.\nII. O servidor ou autoridade que tenha participado como perito ou testemunha em processo administrativo está impedido de atuar, não se aplicando tal proibição a seu cônjuge ou parente até o terceiro grau.\nIII. O indeferimento de alegação de suspeição poderá ser objeto de recurso, com efeito suspensivo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ },
+ {
+  "id": "ifapadministrador-2024-60",
+  "exam": "ifapadministrador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base na Lei nº 9.784/1999, analise as seguintes assertivas sobre a forma, o tempo e o lugar dos atos do processo administrativo:\nI. Os atos do processo administrativo devem ser produzidos por escrito, com a data e o local de sua realização, e conter a assinatura da autoridade responsável.\nII. O reconhecimento de firma é obrigatório em todos os atos do processo administrativo, mesmo que não haja dúvidas quanto à autenticidade da assinatura.\nIII. A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0936.008_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/936/publico/Gabarito_Oficial_936_67634c21796bc.pdf"
+ }
+]

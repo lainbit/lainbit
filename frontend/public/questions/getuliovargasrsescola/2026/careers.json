@@ -1,0 +1,90 @@
+[
+ {
+  "id": "getuliovargasrsescola-2026-11",
+  "exam": "getuliovargasrsescola",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Secretário de Escola",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Duas grandezas a e b são tais que: se a = 4, então b = 9. Assim, é correto afirmar que:",
+  "options": [
+   "Se a ≠ 4, então b ≠ 9.",
+   "Se b = 9, então a = 4.",
+   "Se b ≠ 9, então a ≠ 4.",
+   "Se a = 9, então b = 4."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1100.033_Secretario_de_Escola_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1100/publico/1100_Edital_07-2026_Gabaritos_DefinitivosdasProvasTO_Rev1_6a5fd5b421957.pdf"
+ },
+ {
+  "id": "getuliovargasrsescola-2026-12",
+  "exam": "getuliovargasrsescola",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Secretário de Escola",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma escola deseja organizar três turmas que têm, respectivamente, 36, 48 e 60 alunos, em equipes com o mesmo número de alunos, de modo que cada equipe tenha o maior número possível de integrantes. O número de alunos por equipe será:",
+  "options": [
+   "12.",
+   "10.",
+   "8.",
+   "6."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1100.033_Secretario_de_Escola_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1100/publico/1100_Edital_07-2026_Gabaritos_DefinitivosdasProvasTO_Rev1_6a5fd5b421957.pdf"
+ },
+ {
+  "id": "getuliovargasrsescola-2026-15",
+  "exam": "getuliovargasrsescola",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Secretário de Escola",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um comerciante antecipou o pagamento de uma duplicata em 90 dias e, por isso, recebeu um desconto de R$ 1.200,00. Sabendo que a taxa de juros simples utilizada na operação foi de 15% ao ano, determine o valor nominal da duplicata.",
+  "options": [
+   "R$ 31.000,00.",
+   "R$ 32.000,00.",
+   "R$ 33.000,00.",
+   "R$ 34.000,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1100.033_Secretario_de_Escola_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1100/publico/1100_Edital_07-2026_Gabaritos_DefinitivosdasProvasTO_Rev1_6a5fd5b421957.pdf"
+ },
+ {
+  "id": "getuliovargasrsescola-2026-34",
+  "exam": "getuliovargasrsescola",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Secretário de Escola",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "No que se refere à impessoalidade na redação oficial, assinale a alternativa correta.",
+  "options": [
+   "A impessoalidade exige que o redator priorize o interesse público e evite manifestações subjetivas, sendo admissível a identificação da autoridade responsável pelo documento desde que o texto preserve a neutralidade institucional.",
+   "A impessoalidade resulta da combinação da ausência de impressões individuais, da neutralidade em relação ao destinatário e do tratamento de assuntos de interesse público.",
+   "A impessoalidade é alcançada quando o texto adota linguagem formal e padrão culto, ainda que apresente avaliações pessoais do emissor sobre o assunto tratado.",
+   "A impessoalidade decorre principalmente da utilização de estruturas linguísticas que ocultam o agente da ação, tornando secundária a natureza pública do assunto tratado."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1100.033_Secretario_de_Escola_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1100/publico/1100_Edital_07-2026_Gabaritos_DefinitivosdasProvasTO_Rev1_6a5fd5b421957.pdf"
+ }
+]

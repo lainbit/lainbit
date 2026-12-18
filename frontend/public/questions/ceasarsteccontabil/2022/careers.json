@@ -1,0 +1,644 @@
+[
+ {
+  "id": "ceasarsteccontabil-2022-4",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que é agricultura familiar?"
+   },
+   {
+    "text": "Agricultura familiar é toda forma de cultivo de terra que é administrada por uma família e emprega os membros dessa mesma família como mão de obra. A produção de alimentos acontece em pequenas propriedades de terra, e seu destino é a subsistência do produtor rural e o mercado interno do país. Esse modelo de produção tradicional, no Brasil, é o principal produtor dos alimentos que vão para a mesa dos brasileiros e é composto por pequenos produtores rurais, povos indígenas, comunidades quilombolas, assentamentos de reforma agrária, silvicultores, aquicultores, extrativistas e pescadores."
+   },
+   {
+    "text": "A agricultura familiar contrasta com as grandes lavouras do agronegócio, que produzem em massa um único gênero alimentar (monocultura), como soja ou milho, destinado _____ exportação e _____ alimentação de animais para pecuária. Diferente da monocultura, o manejo do solo da agricultura familiar permite que se produzam alimentos variados, com respeito ao solo e ao ecossistema. Ademais, isso é realizado por brasileiras e brasileiros que têm a terra como fonte de sustento já que a gestão da propriedade é compartilhada pela família, e os alimentos produzidos nela constituem a principal fonte de renda para essas pessoas. No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)."
+   },
+   {
+    "text": "Não _____ no mundo uma definição única sobre agricultura familiar uma vez que o tema é abordado e entendido de maneira diferente em cada país, e alguns contam com legislações específicas que regulam esse tipo de produção. A Organização das Nações Unidas (ONU) estima que 80% de toda a comida do planeta venha desse tipo de produção. No Brasil, a agricultura familiar tem uma legislação própria, de acordo com a qual é considerado agricultor familiar aquele que promove atividades no meio rural em terras de área inferior a quatro módulos fiscais (unidade de medida definida em hectares), emprega mão de obra da própria família e tem renda vinculada à produção resultante desse estabelecimento."
+   },
+   {
+    "text": "(Disponível em: https://www.politize.com.br/agricultura-familiar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa em que a palavra retirada do texto tem o mesmo tipo de formação que quilombola.",
+  "options": [
+   "Silvicultores.",
+   "Reforma.",
+   "Agricultura.",
+   "Pescadores.",
+   "Mão de obra."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-5",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que é agricultura familiar?"
+   },
+   {
+    "text": "Agricultura familiar é toda forma de cultivo de terra que é administrada por uma família e emprega os membros dessa mesma família como mão de obra. A produção de alimentos acontece em pequenas propriedades de terra, e seu destino é a subsistência do produtor rural e o mercado interno do país. Esse modelo de produção tradicional, no Brasil, é o principal produtor dos alimentos que vão para a mesa dos brasileiros e é composto por pequenos produtores rurais, povos indígenas, comunidades quilombolas, assentamentos de reforma agrária, silvicultores, aquicultores, extrativistas e pescadores."
+   },
+   {
+    "text": "A agricultura familiar contrasta com as grandes lavouras do agronegócio, que produzem em massa um único gênero alimentar (monocultura), como soja ou milho, destinado _____ exportação e _____ alimentação de animais para pecuária. Diferente da monocultura, o manejo do solo da agricultura familiar permite que se produzam alimentos variados, com respeito ao solo e ao ecossistema. Ademais, isso é realizado por brasileiras e brasileiros que têm a terra como fonte de sustento já que a gestão da propriedade é compartilhada pela família, e os alimentos produzidos nela constituem a principal fonte de renda para essas pessoas. No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)."
+   },
+   {
+    "text": "Não _____ no mundo uma definição única sobre agricultura familiar uma vez que o tema é abordado e entendido de maneira diferente em cada país, e alguns contam com legislações específicas que regulam esse tipo de produção. A Organização das Nações Unidas (ONU) estima que 80% de toda a comida do planeta venha desse tipo de produção. No Brasil, a agricultura familiar tem uma legislação própria, de acordo com a qual é considerado agricultor familiar aquele que promove atividades no meio rural em terras de área inferior a quatro módulos fiscais (unidade de medida definida em hectares), emprega mão de obra da própria família e tem renda vinculada à produção resultante desse estabelecimento."
+   },
+   {
+    "text": "(Disponível em: https://www.politize.com.br/agricultura-familiar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as assertivas a seguir e assinale V, se verdadeiras, ou F, se falsas, de acordo com o texto.\n( ) O agronegócio é responsável pela produção da maior parte da comida consumida pelas pessoas no planeta.\n( ) A agricultura familiar é a principal provedora dos alimentos – vegetais e animais – que compõem a mesa dos brasileiros.\n( ) No Brasil, existe uma lei que define o conceito de agricultor familiar, o que não acontece em nenhum outro país.\n( ) A agricultura familiar gera emprego e renda para cerca de 70% da população brasileira.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V – V.",
+   "F – V – V – F.",
+   "F – V – F – F.",
+   "V – F – F – V.",
+   "V – V – F – V."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-6",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que é agricultura familiar?"
+   },
+   {
+    "text": "Agricultura familiar é toda forma de cultivo de terra que é administrada por uma família e emprega os membros dessa mesma família como mão de obra. A produção de alimentos acontece em pequenas propriedades de terra, e seu destino é a subsistência do produtor rural e o mercado interno do país. Esse modelo de produção tradicional, no Brasil, é o principal produtor dos alimentos que vão para a mesa dos brasileiros e é composto por pequenos produtores rurais, povos indígenas, comunidades quilombolas, assentamentos de reforma agrária, silvicultores, aquicultores, extrativistas e pescadores."
+   },
+   {
+    "text": "A agricultura familiar contrasta com as grandes lavouras do agronegócio, que produzem em massa um único gênero alimentar (monocultura), como soja ou milho, destinado _____ exportação e _____ alimentação de animais para pecuária. Diferente da monocultura, o manejo do solo da agricultura familiar permite que se produzam alimentos variados, com respeito ao solo e ao ecossistema. Ademais, isso é realizado por brasileiras e brasileiros que têm a terra como fonte de sustento já que a gestão da propriedade é compartilhada pela família, e os alimentos produzidos nela constituem a principal fonte de renda para essas pessoas. No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)."
+   },
+   {
+    "text": "Não _____ no mundo uma definição única sobre agricultura familiar uma vez que o tema é abordado e entendido de maneira diferente em cada país, e alguns contam com legislações específicas que regulam esse tipo de produção. A Organização das Nações Unidas (ONU) estima que 80% de toda a comida do planeta venha desse tipo de produção. No Brasil, a agricultura familiar tem uma legislação própria, de acordo com a qual é considerado agricultor familiar aquele que promove atividades no meio rural em terras de área inferior a quatro módulos fiscais (unidade de medida definida em hectares), emprega mão de obra da própria família e tem renda vinculada à produção resultante desse estabelecimento."
+   },
+   {
+    "text": "(Disponível em: https://www.politize.com.br/agricultura-familiar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que classifica INCORRETAMENTE um dos termos do seguinte fragmento do texto: “No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)”.",
+  "options": [
+   "“No Brasil” e “aproximadamente” são adjuntos adverbiais.",
+   "“Essa atividade” exerce função de sujeito.",
+   "“4,4 milhões de pessoas” tem função de objeto direto.",
+   "“responsável” tem valor de predicativo do sujeito.",
+   "“por gerar renda para 70% dos brasileiros no campo” é uma oração com valor de objeto indireto."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-8",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que é agricultura familiar?"
+   },
+   {
+    "text": "Agricultura familiar é toda forma de cultivo de terra que é administrada por uma família e emprega os membros dessa mesma família como mão de obra. A produção de alimentos acontece em pequenas propriedades de terra, e seu destino é a subsistência do produtor rural e o mercado interno do país. Esse modelo de produção tradicional, no Brasil, é o principal produtor dos alimentos que vão para a mesa dos brasileiros e é composto por pequenos produtores rurais, povos indígenas, comunidades quilombolas, assentamentos de reforma agrária, silvicultores, aquicultores, extrativistas e pescadores."
+   },
+   {
+    "text": "A agricultura familiar contrasta com as grandes lavouras do agronegócio, que produzem em massa um único gênero alimentar (monocultura), como soja ou milho, destinado _____ exportação e _____ alimentação de animais para pecuária. Diferente da monocultura, o manejo do solo da agricultura familiar permite que se produzam alimentos variados, com respeito ao solo e ao ecossistema. Ademais, isso é realizado por brasileiras e brasileiros que têm a terra como fonte de sustento já que a gestão da propriedade é compartilhada pela família, e os alimentos produzidos nela constituem a principal fonte de renda para essas pessoas. No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)."
+   },
+   {
+    "text": "Não _____ no mundo uma definição única sobre agricultura familiar uma vez que o tema é abordado e entendido de maneira diferente em cada país, e alguns contam com legislações específicas que regulam esse tipo de produção. A Organização das Nações Unidas (ONU) estima que 80% de toda a comida do planeta venha desse tipo de produção. No Brasil, a agricultura familiar tem uma legislação própria, de acordo com a qual é considerado agricultor familiar aquele que promove atividades no meio rural em terras de área inferior a quatro módulos fiscais (unidade de medida definida em hectares), emprega mão de obra da própria família e tem renda vinculada à produção resultante desse estabelecimento."
+   },
+   {
+    "text": "(Disponível em: https://www.politize.com.br/agricultura-familiar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considere as propostas de reescrita do seguinte segmento do texto:\nAdemais, isso é feito por brasileiras e brasileiros que têm a terra como fonte de sustento (...)\nI. Ademais, isso é feito por brasileiras e brasileiros para quem a terra é fonte de sustento.\nII. Além disso, essa modalidade de agricultura é feito por brasileiras e brasileiros que sua terra é fonte de sustento.\nIII. Além do mais, esse tipo de cultura é praticado por brasileiras e brasileiros que tiram da terra sua fonte de sustento.\nQuais preservam o sentido do texto e a correção gramatical?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-9",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que é agricultura familiar?"
+   },
+   {
+    "text": "Agricultura familiar é toda forma de cultivo de terra que é administrada por uma família e emprega os membros dessa mesma família como mão de obra. A produção de alimentos acontece em pequenas propriedades de terra, e seu destino é a subsistência do produtor rural e o mercado interno do país. Esse modelo de produção tradicional, no Brasil, é o principal produtor dos alimentos que vão para a mesa dos brasileiros e é composto por pequenos produtores rurais, povos indígenas, comunidades quilombolas, assentamentos de reforma agrária, silvicultores, aquicultores, extrativistas e pescadores."
+   },
+   {
+    "text": "A agricultura familiar contrasta com as grandes lavouras do agronegócio, que produzem em massa um único gênero alimentar (monocultura), como soja ou milho, destinado _____ exportação e _____ alimentação de animais para pecuária. Diferente da monocultura, o manejo do solo da agricultura familiar permite que se produzam alimentos variados, com respeito ao solo e ao ecossistema. Ademais, isso é realizado por brasileiras e brasileiros que têm a terra como fonte de sustento já que a gestão da propriedade é compartilhada pela família, e os alimentos produzidos nela constituem a principal fonte de renda para essas pessoas. No Brasil, essa atividade envolve aproximadamente 4,4 milhões de famílias e é responsável por gerar renda para 70% dos brasileiros no campo segundo informações do Ministério da Agricultura, Pecuária e Abastecimento (MAPA)."
+   },
+   {
+    "text": "Não _____ no mundo uma definição única sobre agricultura familiar uma vez que o tema é abordado e entendido de maneira diferente em cada país, e alguns contam com legislações específicas que regulam esse tipo de produção. A Organização das Nações Unidas (ONU) estima que 80% de toda a comida do planeta venha desse tipo de produção. No Brasil, a agricultura familiar tem uma legislação própria, de acordo com a qual é considerado agricultor familiar aquele que promove atividades no meio rural em terras de área inferior a quatro módulos fiscais (unidade de medida definida em hectares), emprega mão de obra da própria família e tem renda vinculada à produção resultante desse estabelecimento."
+   },
+   {
+    "text": "(Disponível em: https://www.politize.com.br/agricultura-familiar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa em que as duas palavras apresentam dígrafo consonantal.",
+  "options": [
+   "Pequenas – hectares.",
+   "Principal – terras.",
+   "Quilombolas – ecossistema.",
+   "Assentamentos – produção.",
+   "Aquele – alguns."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-11",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a Lei nº 12.846/2013, o acordo de leniência poderá ser celebrado pela autoridade máxima de cada órgão ou entidade pública junto às pessoas ______________ responsáveis pela prática dos atos previstos em Lei, desde que colaborem efetivamente com as investigações e com o processo _______________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "físicas – administrativo",
+   "jurídicas – administrativo",
+   "físicas e jurídicas – judicial",
+   "físicas – judicial",
+   "jurídicas – judicial"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-13",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 13.709/2018, que instituiu a proteção de dados pessoais afirma que o controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse. Nesse sentido, analise as assertivas abaixo:\n• A autoridade nacional poderá determinar ao __________________ que elabore relatório de impacto à proteção de dados pessoais, inclusive de dados sensíveis, referente a suas operações de tratamento de dados, nos termos de regulamento, observados os segredos comercial e industrial.\n• O relatório de impacto à proteção de dados pessoais deverá conter, no mínimo, a descrição dos tipos de dados coletados, a metodologia utilizada para a coleta e para a garantia da segurança das informações e a análise do ________________ com relação a medidas, salvaguardas e mecanismos de mitigação de risco adotados.\n• O ________________ deverá realizar o tratamento segundo as instruções fornecidas pelo ______________________, que verificará a observância das próprias instruções e das normas sobre a matéria.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "controlador – controlador – operador – controlador",
+   "operador – controlador – controlador – operador",
+   "operador – operador – controlador – operador",
+   "controlador – controlador – controlador – controlador",
+   "operador – operador – operador – operador"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-15",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Em relação ao mandado de segurança, previsto na Lei nº 12.016/2009, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) Conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por “habeas corpus” ou “habeas data”, sempre que, ilegalmente ou com abuso de poder, qualquer pessoa física ou jurídica sofrer violação ou houver justo receio de sofrê-la por parte de autoridade, seja de que categoria for e sejam quais forem as funções que exerça.\n( ) Quando o direito ameaçado ou violado couber a várias pessoas, qualquer delas poderá requerer o mandado de segurança.\n( ) O mandado de segurança será concedido, dentre outras situações, quando se tratar de decisão judicial transitada em julgado.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – F – V.",
+   "F – V – V.",
+   "V – V – V.",
+   "V – F – F.",
+   "V – V – F."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-20",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Sobre a Lei Maria da Penha (Lei nº 11.340/2006), analise as assertivas abaixo e assinale a alternativa correta.\nI. Configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, no âmbito da unidade doméstica, no âmbito da família ou em qualquer relação íntima de afeto.\nII. A violência moral contra a mulher é entendida como qualquer conduta que vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir ou qualquer outro meio que lhe cause prejuízo.\nIII. Aquele que, por ação ou omissão, causar lesão, violência física, sexual ou psicológica e dano moral ou patrimonial a mulher fica obrigado a ressarcir os danos causados à vítima, desde que o tratamento ambulatorial e hospitalar tenha ocorrido em instituição particular, desobrigando o ressarcimento das despesas no caso de tratamento em entidades conveniadas ao Sistema Único de Saúde (SUS).\nIV. Na inquirição de mulher em situação de violência doméstica e familiar ou de testemunha de violência doméstica, quando se tratar de crime contra a mulher, haverá a garantia de que, em nenhuma hipótese, a mulher em situação de violência doméstica e familiar, familiares e testemunhas terão contato direto com os investigados. O mesmo não se aplica aos suspeitos e pessoas a eles relacionadas.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I está correta.",
+   "Apenas I e II estão corretas.",
+   "Apenas III e IV estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-24",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "São pastas já existentes no Gmail, EXCETO:",
+  "options": [
+   "Com estrela.",
+   "Caixa de e-mails lidos.",
+   "Enviados.",
+   "Rascunhos.",
+   "Adiados."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-25",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre os aplicativos do Google, analise as assertivas abaixo:\nI. Na agenda, ao realizar o agendamento de uma reunião, você pode adicionar e-mail de pessoas externas da empresa, mesmo que não utilizem a agenda do Google.\nII. No Meet você pode apresentar a tela inteira do seu computador, uma guia ou janela do seu navegador.\nIII. No drive você pode criar várias pastas para organizar seus documentos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-26",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Caetano possui um terreno de forma retangular medindo 14 m por 24 m. Se comprar uma parte do terreno do vizinho e aumentar em 1 m a medida do lado menor e em 2 m a medida do lado maior, a área do seu terreno passará a ser de:",
+  "options": [
+   "420 m².",
+   "400 m².",
+   "390 m².",
+   "336 m².",
+   "300 m²."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-27",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Analise o valor-lógico das proposições:\np: Quinze é múltiplo de dois.\nq: Dezoito é múltiplo de dois.\nConsidere o conetivo da conjunção representado por (^) e o conetivo da negação representado por (~), então o valor-lógico verdadeiro está associado à fórmula:",
+  "options": [
+   "(p ^q)",
+   "(~p^q)",
+   "(p^~q)",
+   "(~p^~q)",
+   "~(~p^q)"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-28",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A sentença aberta: Pelo menos um número não é par tem valor-lógico falso no conjunto da alternativa:",
+  "options": [
+   "{3, 4, 6, 8, 10, 12}",
+   "{7, 8, 9, 10, 11, 12}",
+   "{4, 5, 6, 7, 8}",
+   "{5, 7, 9, 11, 13}",
+   "{4, 6, 8, 10, 12}"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-30",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Na fruteira do Zé, o quilograma do tomate custa R$ 7,49. Nessa semana o preço será reajustado em 4%. O preço do quilograma do tomate, após esse reajuste, será de:",
+  "options": [
+   "R$ 7,79.",
+   "R$ 7,72.",
+   "R$ 7,69.",
+   "R$ 7,63.",
+   "R$ 7,53."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-32",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Dentre os critérios para a classificação de um passivo, está a obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados. A transferência do recurso econômico, portanto, é um dos aspectos fundamentais para o reconhecimento de um passivo, e, nesse sentido, as obrigações de transferir um recurso econômico incluem, dentre outros, os aspectos a seguir, EXCETO:",
+  "options": [
+   "Obrigações de pagar o valor à vista.",
+   "Obrigações de entregar produtos ou prestar serviços.",
+   "Obrigações de trocar recursos econômicos com outra parte em condições desfavoráveis.",
+   "Obrigações de transferir um recurso econômico se ocorrer evento futuro incerto específico.",
+   "Obrigações de exigir instrumento financeiro se esse instrumento financeiro proporcionar para a entidade a obtenção de um recurso econômico."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-35",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O processo licitatório exige uma sequência de etapas a serem seguidas para sua perfeita execução. Nesse sentido, a Lei nº 14.133/2021 estabelece as fases do processo licitatório. Considerando o exposto, são exemplos de algumas destas fases, EXCETO:",
+  "options": [
+   "Divulgação do edital de licitação.",
+   "Apresentação de propostas e lances, quando for o caso.",
+   "Remuneração.",
+   "Julgamento.",
+   "Habilitação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-36",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As mensurações ao valor atual fornecem informações monetárias sobre ativos, passivos e respectivas receitas e despesas, utilizando informações atualizadas para refletir condições na data de mensuração. As bases de mensuração pelo valor atual incluem três possibilidades. Nesse sentido, assinale a alternativa correta quanto às bases de mensuração pelo valor atual.",
+  "options": [
+   "Valor justo; valor em uso; custo corrente.",
+   "Custo corrente; fluxo de caixa descontado; custo histórico.",
+   "Custo histórico; valor em uso; valor justo.",
+   "Valor em uso; custo histórico; fluxo de caixa descontado.",
+   "Fluxo de caixa descontado; valor justo; valor em uso."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-40",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No processo licitatório, após o edital e apresentação das propostas, serão considerados diversos aspectos para a determinação dos resultados. No entanto, algumas propostas poderão ser desclassificadas se apresentarem algumas características. NÃO é uma dessas características:",
+  "options": [
+   "Conter vícios insanáveis.",
+   "Não obedecer às especificações técnicas pormenorizadas no edital.",
+   "Apresentar preços inexequíveis ou permanecer acima do orçamento estimado para a contratação.",
+   "Não tiver sua exequibilidade demonstrada, quando exigido pela administração.",
+   "Apresentar desconformidade com quaisquer outras exigências do edital, mesmo que sanável."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-42",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As características qualitativas da informação contábil são fundamentais na elaboração das demonstrações financeiras. Existem as características qualitativas fundamentais e as características qualitativas de melhoria. Considerando esse contexto, a qual característica se refere o parágrafo abaixo, retirado do CPC 00 R2?\n“Relatórios financeiros são elaborados para usuários que têm conhecimento razoável das atividades comerciais e econômicas e que revisam e analisam as informações de modo diligente. Algumas vezes, mesmo usuários bem informados e diligentes podem precisar buscar o auxílio de consultor para compreender informações sobre fenômenos econômicos complexos”.",
+  "options": [
+   "Tempestividade.",
+   "Utilidade.",
+   "Compreensibilidade.",
+   "Comparabilidade.",
+   "Capacidade de verificação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-45",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com relação ao desempenho das funções essenciais para a perfeita execução da Lei de Licitações, a orientação legal é para que a autoridade máxima do órgão ou da entidade promova gestão por competências com a finalidade de designar agentes públicos para o desempenho destas funções essenciais à execução da Lei nº 14.133/2021. No entanto, para essa designação, é necessário que tais agentes preencham alguns requisitos mencionados na referida Lei. É necessário que os agentes:\nI. Sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública.\nII. Tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público.\nIII. Não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.\nQuais estão corretos?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-46",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Dentre os métodos de custeio mais utilizados existe um que apresenta a característica que consiste na apropriação de todos os custos de produção aos produtos e serviços. Assinale a alternativa que apresenta o método que corresponde à descrição aqui mencionada.",
+  "options": [
+   "Custeio direto.",
+   "Custeio absorção.",
+   "Custeio por atividade.",
+   "Custeio padrão.",
+   "Custeio variável."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-47",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O controle vincula um recurso econômico à entidade. Sendo assim, é necessária a avaliação da existência ou não de controle para definição sobre o registro contábil. Considerando esse contexto, analise as assertivas a seguir:\nI. A entidade não possui o controle de um recurso econômico se ela somente tiver a capacidade presente de direcionar o uso do recurso econômico e obter os benefícios econômicos que podem fluir dele.\nII. Controle inclui a capacidade presente de impedir outras partes de direcionar o uso do recurso econômico e de obter os benefícios econômicos que podem fluir econômico se ela tem a capacidade presente de direcionar o uso do recurso econômico e obter os benefícios econômicos que podem fluir dele.\nIII. Controle inclui a capacidade presente de impedir outras partes de direcionar o uso do recurso econômico e de obter os benefícios econômicos que podem fluir dele.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ },
+ {
+  "id": "ceasarsteccontabil-2022-50",
+  "exam": "ceasarsteccontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Reconhecimento é o processo de captação para inclusão no balanço patrimonial ou na demonstração do resultado e na demonstração do resultado abrangente de item que atenda à definição de um dos elementos das demonstrações contábeis – ativo, passivo, patrimônio líquido, receita ou despesa. Considerando o exposto, analise as assertivas a seguir:\nI. Somente itens que atendem à definição de ativo, passivo ou patrimônio líquido devem ser reconhecidos no balanço patrimonial.\nII. Somente itens que atendem à definição de receitas ou despesas devem ser reconhecidos na demonstração do resultado e na demonstração do resultado abrangente.\nIII. Nem todos os itens que atendem à definição de um desses elementos devem ser reconhecidos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0616.007_CE_Agente_Tecnico_Tecnico_em_Contabilidade_NT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=616"
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "ufrgsestatistico-2025-26",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estudo avaliou a diferença de peso (em kg) do início ao fim de 12 semanas em três grupos de participantes: Controle, Exercício e Dieta. Sabendo que valores negativos indicam perda de peso, considere as seguintes medidas resumo:\n• Grupo Controle: Média = 0,1 kg – Mediana = 0,1 kg – Moda = 0,0 kg\n• Grupo Exercício: Média = –2,5 kg – Mediana = –2,0 kg – Moda = –1,5 kg\n• Grupo Dieta: Média = –2,0 kg – Mediana = –3,0 kg – Moda = –1,0 kg\nCom base nesses resultados e considerando as propriedades das medidas de tendência central, assinale a alternativa mais adequada.",
+  "options": [
+   "No grupo Controle, como média, mediana e moda são medidas bem próximas, conclui-se que a distribuição é razoavelmente simétrica em torno do valor 0,1, sugerindo que nenhum participante perdeu peso.",
+   "Entre os três grupos, pode-se dizer que o tratamento mais promissor, em termos de maior probabilidade de perda de peso, é Dieta.",
+   "No grupo Exercício, 50% dos participantes perderam 2,0 kg e o valor de perda de peso mais frequente foi 1,5 kg.",
+   "No grupo Exercício, a ordem Média < Mediana < Moda sugere que a distribuição é unimodal assimétrica à direita (ou negativamente assimétrica).",
+   "A média é sempre a melhor medida de tendência central em pesquisas clínicas, pois não sofre influência de valores extremos."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-27",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No contexto de medidas de dispersão, considere um conjunto de dados qualquer, tal que os desvios são calculados em relação à média. Analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Não se pode usar a soma dos desvios como medida da dispersão porque essa soma é sempre igual a zero.\n( ) Não se deve usar a soma dos quadrados dos desvios como medida de dispersão porque a mesma tende a crescer com o número de observações.\n( ) Por definição, o desvio médio de um conjunto de dados é a média aritmética dos valores absolutos dos desvios.\n( ) A média é a medida de tendência central que minimiza a soma de quadrados dos desvios.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F – F.",
+   "F – F – V – V.",
+   "V – F – V – V.",
+   "F – V – F – F.",
+   "V – V – V – V."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-28",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma determinada empresa, 40% dos funcionários são do setor de tecnologia. Sabe-se que 70% dos funcionários do setor de tecnologia têm curso superior, enquanto apenas 30% dos funcionários dos demais setores têm curso superior. Um funcionário é escolhido aleatoriamente e sabe-se que ele tem curso superior. Qual é a probabilidade, aproximada, de que ele seja do setor de tecnologia?",
+  "options": [
+   "0,28.",
+   "0,40.",
+   "0,46.",
+   "0,61.",
+   "0,70."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-29",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um hospital, um determinado procedimento de emergência aplicado a pacientes com um quadro clínico específico apresenta 95% de chance de sucesso em cada paciente. Durante um determinado plantão, 20 pacientes com esse quadro foram atendidos, e o hospital registrou o número de procedimentos bem-sucedidos. Além disso, sabe-se que, em média, o hospital recebe 3 pacientes por hora com esse tipo de emergência. Com base nessas informações e considerando as distribuições Bernoulli, Binomial e Poisson, assinale a alternativa correta.",
+  "options": [
+   "Se o sucesso do procedimento em um paciente fosse representado por uma variável com distribuição Bernoulli, a variância seria igual a 0,0475.",
+   "A probabilidade de exatamente 20 pacientes terem sucesso no procedimento, modelada pela distribuição binomial, é aproximadamente 0,95.",
+   "A esperança da variável binomial que representa o número de sucessos entre os 20 pacientes é igual a 1,9.",
+   "A distribuição binomial com parâmetros n = 20 e p = 0,95 pode ser bem aproximada por uma Poisson com parâmetro λ = 1.",
+   "A variância da variável que representa a entrada de pacientes por hora na emergência, considerando a distribuição de Poisson com média 3, é aproximadamente 0,15."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-30",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 30 e 31, considere a seguinte instrução:"
+   },
+   {
+    "text": "Na inferência estatística, a estimação de parâmetros pode ser feita por meio de estimadores pontuais ou de intervalos de confiança. Para isso, diferentes estatísticas podem ser utilizadas como estimadores, os quais devem possuir propriedades desejáveis, como não tendenciosidade, consistência e eficiência, entre outras."
+   },
+   {
+    "text": "Um intervalo de confiança (IC) é construído a partir de uma estimativa pontual — por exemplo, a média ou a proporção amostral. A validade e a informatividade desse intervalo dependem diretamente da qualidade da estimativa pontual utilizada. Assim, para que o IC apresente boa cobertura, é essencial que o estimador pontual possua tais propriedades."
+   }
+  ],
+  "statement": "Dado que diferentes estatísticas podem ser utilizadas como estimadores de um mesmo parâmetro populacional, e que a escolha adequada depende das propriedades desses estimadores e de sua compreensão, relacione a Coluna 1 à Coluna 2, associando as seguintes propriedades às suas respectivas definições.\nColuna 1\n1. Eficiente.\n2. Não tendencioso.\n3. Consistente (coerente).\n4. Assintótico.\nColuna 2\n( ) Quando a média da distribuição amostral de uma estatística coincide exatamente com o valor do parâmetro populacional correspondente.\n( ) Quando, entre todas as estatísticas possíveis que possuem a mesma média, identifica-se aquela que apresenta a menor variância.\n( ) Quando o estimador converge para o valor verdadeiro do parâmetro à medida que o tamanho da amostra tende ao infinito.\n( ) Quando a distribuição amostral da estatística se aproxima da distribuição normal conforme o tamanho da amostra cresce.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 2 – 3 – 4.",
+   "1 – 2 – 4 – 3.",
+   "2 – 1 – 3 – 4.",
+   "2 – 1 – 4 – 3.",
+   "3 – 1 – 2 – 4."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-32",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador deseja investigar se existe diferença significativa entre a média de idade dos candidatos aprovados no vestibular para Medicina e a média de idade dos aprovados para Administração. Para isso, coletou amostras independentes das duas turmas de aprovados e aplicou um teste de hipóteses para comparação de médias, com aproximação normal e nível de significância de 5%. Tal que:\nH0: x̅medicina = x̅administração\nH1: x̅medicina ≠ x̅administração\nOs resultados amostrais foram os seguintes:\n• Medicina: n = 18, média = 21 anos, desvio-padrão = 2 anos.\n• Administração: n = 18, média = 19 anos, desvio-padrão = 2 anos.\nSupondo que as distribuições das idades sejam aproximadamente normais com variância 4 em ambas as populações, assinale a alternativa INCORRETA.",
+  "options": [
+   "A estatística de teste z é aproximadamente 3.",
+   "Com 95% de confiança, rejeita-se a hipótese nula.",
+   "Assumindo que a verdadeira diferença é D = 2 anos, o poder do teste será dado por: P(-1,31 < d < 1,31 | D = 2).",
+   "Como a diferença observada entre as médias foi de 2 anos, valor que ultrapassa o limite crítico de aproximadamente ±1,31 anos de idade, conclui-se que o resultado se encontra dentro da região crítica.",
+   "Só se pode cometer o erro tipo I quando se rejeita a hipótese nula e o erro tipo II quando não se rejeita a hipótese nula."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-33",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador acompanhou o peso de um mesmo grupo de pacientes em três momentos distintos: antes do tratamento, após 3 meses e após 6 meses. Para verificar se houve diferenças ao longo do tempo, ele utilizou o SPSS e acessou o caminho Analyze (análise) > Nonparametric Tests (testes não paramétricos) > Related Samples (amostras relacionadas). Dentro dessa opção, escolheu o modo “Automatic” (automático), no qual o próprio software seleciona o teste mais adequado de acordo com a estrutura e o número de medidas relacionadas. Qual teste o SPSS executará?",
+  "options": [
+   "Teste de Wilcoxon para amostras pareadas.",
+   "Teste de Friedman.",
+   "Teste de Kruskal-Wallis.",
+   "ANOVA para medidas repetidas.",
+   "Teste de Mann-Whitney."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-34",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os diferentes tipos de amostragem, considere o seguinte:\nNa amostragem por estratificação, dentro de cada estrato há uma grande ______________ e entre os estratos há uma grande ________________. Já na amostragem por conglomerados, dentro de cada conglomerado há uma grande ______________ e entre os conglomerados há uma grande ______________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "heterogeneidade – homogeneidade – homogeneidade – heterogeneidade",
+   "heterogeneidade – homogeneidade – heterogeneidade – homogeneidade",
+   "homogeneidade – homogeneidade – heterogeneidade – heterogeneidade",
+   "homogeneidade – heterogeneidade – homogeneidade – heterogeneidade",
+   "homogeneidade – heterogeneidade – heterogeneidade – homogeneidade"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-35",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um grupo de pesquisadores está avaliando dois possíveis planos de amostragem para estimar a média de gasto mensal das famílias em uma grande capital:\n• Plano 1 (AAS): Amostra Aleatória Simples (AAS) de domicílios da população-alvo, sem reposição, na qual todos os elementos têm a mesma probabilidade de inclusão.\n• Plano 2 (AC2): Amostragem por conglomerados em dois estágios, em que no primeiro estágio são selecionados setores censitários e, no segundo estágio, domicílios dentro desses setores. Esse plano foi considerado operacionalmente mais viável, devido ao custo e à logística empregada.\nApós simulações, verificou-se que, para um mesmo tamanho amostral n, as estimativas apresentaram:\n• Plano 1 (AAS): E( μ̂)= 1.200 e Var( μ̂)= 10.000\n• Plano 2 (AC2): E( μ̂)= 1.210 e Var( μ̂)= 25.000\nCom base nessas informações e no cálculo do efeito do desenho (design effect, deff), assinale a alternativa correta.",
+  "options": [
+   "deff = 0,4 indicando que o plano AC2 é mais eficiente que a AAS.",
+   "deff = 1,0 indicando que o plano AC2 equivale ao AAS.",
+   "deff = 1,0 indicando que os dois planos apresentaram a mesma eficiência.",
+   "deff = 2,5 indicando que o plano AC2 é menos eficiente que a AAS.",
+   "deff = 2,5 indicando que o plano AC2 é mais eficiente que a AAS."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-37",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma universidade deseja estimar a média de horas semanais dedicadas ao estudo pelos seus alunos de graduação. Para isso, optou por utilizar a Amostragem Aleatória Simples (AAS), na qual cada aluno tem a mesma chance de ser selecionado. Com base em informações da literatura, sabe-se que o desvio-padrão do tempo de estudo é de 6 horas semanais. A universidade deseja que a estimativa da média apresente uma margem de erro máxima de 1,2 horas, considerando um nível de confiança de 95%. De acordo com essas informações, o número mínimo de alunos que deve ser selecionado para garantir a precisão desejada, é de aproximadamente:",
+  "options": [
+   "10.",
+   "30.",
+   "58.",
+   "97.",
+   "115."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-38",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Segundo Lorena Vicini (2005): “É uma técnica que possibilita a identificação das medidas responsáveis pelas maiores variações entre os resultados, sem perdas significativas de informações. Além disso, transforma um conjunto original de variáveis em outro conjunto de variáveis ortogonais. Essa transformação, em outro conjunto de variáveis, ocorre com a menor perda de informação possível. Essa redução de variáveis só será possível se as variáveis iniciais não forem independentes e possuírem coeficientes de correlação não-nulos” (Adaptado de VICINI, Lorena. Análise multivariada da teoria à prática. Universidade Federal de Santa Maria, Centro de Ciências Naturais e Exatas, Santa Maria, 2005). De acordo com o trecho, qual é a alternativa que melhor representa essa técnica?",
+  "options": [
+   "Análise Discriminante.",
+   "Análise de Conglomerados (Cluster Analysis).",
+   "Análise de Componentes Principais (ACP).",
+   "Análise Fatorial Exploratória (AFE).",
+   "Regressão Linear Múltipla."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-39",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No campo da análise multivariada, existem diferentes técnicas estatísticas, cada uma com finalidades específicas, como redução de dimensionalidade, identificação de variáveis latentes ou agrupamento de casos semelhantes. Com base nesse contexto, assinale a alternativa abaixo que corresponde à Análise de Agrupamentos (Cluster Analysis).",
+  "options": [
+   "É uma transformação que gera, a partir de um grupo de p variáveis, outro grupo de p variáveis não correlacionadas entre si.",
+   "Tem como objetivo descrever a estrutura de dependência de um grupo de variáveis por meio da identificação de variáveis latentes (não observáveis), que resumem aspectos comuns das variáveis originais.",
+   "É um conjunto de técnicas utilizadas na identificação de padrões de resposta por meio da formação de grupos homogêneos de casos ou, eventualmente, de variáveis.",
+   "É uma técnica estatística multivariada que, a partir da estrutura de dependência existente entre um grupo de variáveis, permite a criação de um grupo menor de variáveis, que resumem parte da informação contida no conjunto original dos dados.",
+   "É aplicada para gerar variáveis não correlacionadas que explicam progressivamente a variabilidade dos dados originais."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-40",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No contexto da Análise Fatorial Exploratória (AFE), o software SPSS oferece diversos procedimentos e opções de extração, rotação e verificação da adequação dos dados. Com base nesse contexto, assinale a alternativa correta.",
+  "options": [
+   "A matriz de correlações anti-imagem contém os negativos dos coeficientes de correlação parciais, e a matriz de covariâncias anti-imagem contém os negativos das covariâncias parciais.",
+   "O método de rotação Varimax é um método de rotação oblíqua que minimiza o número de variáveis que possuem altos carregamentos em cada fator. Este método simplifica a interpretação dos fatores.",
+   "A medida de adequação de amostragem de Kaiser-Meyer-Olkin (KMO) testa se as correlações parciais entre as variáveis são pequenas, sendo aceitáveis valores próximos de zero.",
+   "O teste de esfericidade de Bartlett testa se a matriz de correlações é uma matriz de identidade, o que indicaria que o modelo de fator é adequado.",
+   "A extração de fator por Análise de Componentes Principais (PCA) é um método utilizado para formar combinações lineares correlacionadas das variáveis observadas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-41",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 41 e 42, considere o desenho experimental descrito a seguir:"
+   },
+   {
+    "text": "Um professor de educação física elaborou 2 programas de treino (programa A e programa B) e quer aplicar em um grupo de 24 alunos, a fim de testar suas eficiências quanto ao ganho de resistência em um determinado período de tempo. Entretanto, ele percebeu que, entre esses 24 alunos, existem 3 níveis de condicionamento físico (baixo, médio e alto). Para controlar essa fonte de variação, o professor estratificou os alunos por nível de condicionamento e, em cada nível, selecionou aleatoriamente 4 alunos para o Programa A e 4 alunos para o Programa B, de modo que cada nível contém o mesmo número de observações por treino."
+   },
+   {
+    "text": "Considere, ainda, que o ganho de resistência dos alunos será avaliado pela diferença entre a distância percorrida em 12 minutos de caminhada/corrida, medida antes e após o período de treinamento."
+   },
+   {
+    "text": "Os dados coletados incluem:"
+   },
+   {
+    "text": "• Aluno: Identificador do aluno."
+   },
+   {
+    "text": "• Programa: A ou B."
+   },
+   {
+    "text": "• Nível: Baixo, médio ou alto."
+   },
+   {
+    "text": "• Resistência: Diferença entre a distância percorrida antes e após o período de"
+   },
+   {
+    "text": "treinamento."
+   }
+  ],
+  "statement": "Analisando as diferentes metodologias de Análise de Variância (ANOVA), a técnica mais indicada para análise do desenho experimental descrito acima (supondo que todos os pressupostos são atendidos) é:",
+  "options": [
+   "Delineamento inteiramente casualizado (DIC).",
+   "Delineamento em blocos casualizados (DBC).",
+   "Delineamento em quadrado latino (DQL).",
+   "Modelo de medidas repetidas em blocos (MMRb).",
+   "Modelo de medidas repetidas (MMR)."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-43",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o modelo de regressão linear simples: yi = a + bxi + ei com i = 1, …, n, tal que ei é o componente aleatório de yi. Sobre as suposições necessárias para que os estimadores de mínimos quadrados ordinários (MQO) sejam eficientes, assinale a alternativa correta.",
+  "options": [
+   "Os erros ei devem ter média zero, variância constante (homocedasticidade) e não serem correlacionados entre si.",
+   "Para validade dos testes de hipótese, é usual pressupor que os erros ei tenham distribuição uniforme.",
+   "Os erros ei devem ser linearmente distribuídos e não pode haver multicolinearidade.",
+   "A correlação entre X e Y deve ser estacionária.",
+   "A eficiência dos estimadores não depende de qualquer pressuposto sobre os erros ei, basta que o modelo seja linear."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-46",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estudo clínico tem como objetivo avaliar o efeito de uma intervenção cirúrgica sobre o peso corporal, verificando se a cirurgia resulta em uma redução significativa do peso em comparação ao grupo que não foi submetido ao procedimento. Para isso, os pacientes foram divididos em dois grupos: caso (submetidos à cirurgia) e controle (sem cirurgia). O peso corporal foi mensurado em dois momentos: antes da cirurgia (peso basal) e três meses após a cirurgia (peso pós-cirurgia), ou apenas após 3 meses, para o grupo controle. Considere os seguintes planejamentos estatísticos:\nI. Plano 1 – ANCOVA (Análise de Covariância): Ajusta os valores de peso pós-cirurgia pelo peso basal, controlando eventuais diferenças iniciais entre os grupos. Nesse caso, o peso pós-cirurgia é a variável dependente, o grupo (caso versus controle) é o fator e o peso basal é incluído como covariável.\nII. Plano 2 – GEE (Generalized Estimating Equations): Leva em conta a correlação entre medidas repetidas do mesmo indivíduo, permitindo estimar efeitos da cirurgia, do tempo e a variabilidade entre os pacientes. Considera as medidas repetidas de peso ao longo do tempo como variáveis dependentes, grupo (caso versus controle) e tempo (basal e pós-cirúrgico) como fatores.\nIII. Plano 3 – Test t pareado: Compara o peso basal e o peso pós-cirurgia dentro de cada grupo, separadamente. O peso é a variável dependente, o tempo (basal e pós-cirúrgico) é o fator de comparação.\nQuais assertivas apresentam planejamentos que oferecem análises que permitem verificar estatisticamente se a cirurgia promove uma redução significativa no peso em comparação ao grupo controle?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-48",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As Equações de Estimação Generalizadas (Generalized Estimating Equations – GEE) foram desenvolvidas com o objetivo de fornecer estimativas consistentes e eficientes dos parâmetros de modelos de regressão em situações em que os dados apresentam correlação. Esse método tem sido amplamente empregado em análises de dados longitudinais e outros cenários com medidas repetidas. Com base nos pressupostos e características dos modelos GEE, assinale a alternativa correta.",
+  "options": [
+   "No GEE, embora as observações pertencentes a um mesmo grupo possam ser correlacionadas, assume-se independência entre as observações de grupos distintos.",
+   "Um dos pressupostos do modelo é que a variável dependente seja quantitativa, podendo ser contínua ou discreta.",
+   "É necessário assumir que os resíduos do modelo sejam normalmente distribuídos para que as estimativas sejam consistentes.",
+   "Um dos pressupostos fundamentais das GEE, assim como nos Modelos Lineares Generalizados (GLM), é a independência dos resíduos.",
+   "O método GEE não admite a presença de dados ausentes (missing values) ou observações atípicas (outliers)."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-53",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No SPSS, diferentes comandos do menu Analyze > Descriptive Statistics permitem realizar análises descritivas e explorar relações entre variáveis. Com base nas funcionalidades desses comandos, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) O comando Analyze (analisar) > Descriptive Statistics (estatística descritiva) > Frequencies (frequências) pode ser utilizado para realizar análise descritiva de variáveis quantitativas, apresentando medidas como média, mediana, moda, desvio-padrão, quartis e outras.\n( ) O comando Analyze (analisar) > Descriptive Statistics (estatística descritiva) > Descriptives (descritivas) realiza uma análise descritiva completa de variáveis quantitativas, apresentando medidas como média, mediana, moda, desvio-padrão, quartis e outras.\n( ) O comando Analyze (analisar) > Descriptive Statistics (estatística descritiva) > Crosstabs (tabelas cruzadas) permite analisar a relação entre variáveis categóricas, apresentando frequências, percentuais, testes de hipóteses e também a opção de gráficos de barras.\n( ) O comando Analyze (análise) > Descriptive Statistics (estatística descritiva) > Explore (explorar), além da análise descritiva, também permite realizar uma diversidade de gráficos, entre eles: histograma, boxplot, gráfico de linhas, de barras, entre outros.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F – F.",
+   "F – F – F – F.",
+   "V – V – V – V.",
+   "F – V – F – V.",
+   "V – F – V – F."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-54",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "R, SPSS e SAS são programas desenvolvidos principalmente para manipulação, análise e modelagem de dados estatísticos, amplamente utilizados em diferentes áreas do conhecimento. Apesar de apresentarem sobreposição de funcionalidades, existem distinções quanto ao grau de flexibilidade, capacidade de integração e suporte a análises específicas. Comparando R, SAS e SPSS, analise as assertivas abaixo:\nI. Por ser de código aberto, o R costuma receber novos métodos apenas depois que eles são implementados e validados em outros programas.\nII. O SAS e o SPSS podem executar rotinas em R, oferecendo a opção de usar funções do R em seus próprios ambientes.\nIII. R é muito flexível no tipo de dados que pode analisar, enquanto SAS e SPSS exigem que os dados estejam organizados em conjuntos ditos “retangulares”.\nIV. O SPSS utiliza principalmente duas janelas: o editor de dados (Data Editor) e o visualizador (Viewer). Um dos pontos fortes do SPSS é a possibilidade de executar a maioria das análises apenas com o uso do mouse, sem necessidade de codificação.\nQuais estão corretas?",
+  "options": [
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsestatistico-2025-55",
+  "exam": "ufrgsestatistico",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador deseja verificar se houve diferença na idade dos participantes entre dois grupos (grupo A e grupo B). Para decidir se deve aplicar um teste paramétrico ou um teste não paramétrico, ele precisa verificar a normalidade dos dados. No SPSS, considerando a versão 18 ou superior, qual é a alternativa que melhor representa o caminho para realizar o teste de normalidade (Kolmogorov-Smirnov e/ou Shapiro-Wilk), levando em conta o objetivo do pesquisador?",
+  "options": [
+   "Analyze (analisar) → Compare Means (comparar médias) → Independent-Samples T Test (teste t para amostras independentes) → Test Variable (variável teste): Idade → Grouping Variable (variável de agrupamento): Grupo → Normality plots with tests (gráficos de normalidade com testes).",
+   "Graphs (gráficos) → Legacy Dialogs (diálogos clássicos / legados) → Histogram (histograma) → Variable (variável): Idade → Display normal curve (Exibir curva normal) → Columns (colunas): Grupo.",
+   "Analyze (analisar) → Nonparametric Tests (testes não paramétricos) → One Sample (uma amostra) → Test Fields (campo teste): Idade.",
+   "Analyze (analisar) → Descriptive Statistics (estatística descritiva) → Frequencies (frequências) → Variable (variável): Idade → Statistics (estatísticas) → Normality plots with tests (gráficos de normalidade com testes), usando Grupo como filtro.",
+   "Analyze (analisar) → Descriptive Statistics (estatística descritiva) → Explore (explorar) → Dependent List (lista dependente): Idade → Factor List (lista fator): Grupo → Plots (gráficos) → Normality plots with tests (gráficos de normalidade com testes)."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.016_Estatistico_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ }
+]

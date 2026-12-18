@@ -1,0 +1,427 @@
+[
+ {
+  "id": "eletrocareletrotecnico-2023-1",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Evolução da tecnologia: importância da eletrônica"
+   },
+   {
+    "text": "Por Marcos Aurélio Souza"
+   },
+   {
+    "text": "Você já parou pra pensar no quanto a eletrônica está presente no seu dia ___ dia? Qual a primeira coisa que você faz ao acordar? Você desliga o despertador no celular?"
+   },
+   {
+    "text": "Mesmo antigamente, com um rádio relógio ou um simples despertador, já era possível ver os primeiros passos dessa ciência que cada vez faz mais parte do nosso mundo."
+   },
+   {
+    "text": "Eletrônica é uma ciência que estuda a manipulação de sinais elétricos, normalmente de baixa corrente e tensão, através de componentes que permitem executar funções deste modo. Divisões como eletrônica analógica, digital, de potência são comuns e permitem um maior aprofundamento nos estudos."
+   },
+   {
+    "text": "Enquanto um sinal analógico pode assumir infinitos valores em determinado intervalo, um sinal digital pode assumir somente dois valores, 0 e 1. E essa é a “chave” que permitiu o avanço da eletrônica. Trabalhando com dispositivos que “chaveiam” entre esses dois níveis, e a condensação deles, foi possível a criação de processadores, memórias, sensores, entre outros."
+   },
+   {
+    "text": "Muitos dispositivos foram concebidos seguindo muitos dos princípios da eletrônica analógica somente, ou a combinação deles com a Engenharia Química e de Materiais, pois sempre é importante a colaboração de diferentes áreas. O fato é que a criação de tais dispositivos permitiu que eles fossem usados como a base para futuros desenvolvimentos. Por exemplo, uma calculadora é um dos primeiros computadores, e, por consequência, o projeto de grandes computadores possibilitou que novos dispositivos, mais e mais avançados, fossem desenvolvidos."
+   },
+   {
+    "text": "Um novo dispositivo que muito se assemelha ao computador e vem tomando também o seu espaço em muitas das mesmas atividades é o smartphone, que hoje já possui muito mais poder de processamento e armazenamento do que um computador tinha há uma década. Ele ainda traz consigo outros benefícios como a fácil portabilidade, e agrega outras funcionalidades como câmera para fotografia e filmagem, GPS, rádio e música, relógio (que também evoluiu de um modo interessante)."
+   },
+   {
+    "text": "Boa parte do desenvolvimento da eletrônica foi através de requisitos da indústria automotiva, onde tudo era feito do modo analógico e, aos poucos, houve uma transição, com a implementação de controles e algoritmos. Mas o ambiente de aplicação era hostil, com temperaturas elevadas, umidade, vibração, e, em alguns locais, com gases no...ivos no ambiente."
+   },
+   {
+    "text": "Das dificuldades é que surgem as melhores invenções e, aos poucos, carburadores foram substituídos por in...eção eletrônica, sensores foram adicionados para controle da queima do combustível e otimização dos ciclos, limpadores de para-brisa que fazem a detec...ão de chuva. Sensores foram adicionados para o conforto do motorista ao manobrar e detectar obstáculos, para o acionamento automático dos faróis quando escurece."
+   },
+   {
+    "text": "Num painel de um carro antigo, era possível notar que tudo se baseava em ponteiros e alavancas. Quando observamos um painel de um veículo moderno, é possível ver uma enorme diferença, os ponteiros dão lugar ___ telas, e alavancas, ___ botões e manipulas. Em todo painel é possível notar uma otimização para o conforto do motorista, e isso é trazido pela eletrônica."
+   },
+   {
+    "text": "Em cada espaço no qual a eletrônica tem aplicações, a tecnologia atual está colaborando para o desenvolvimento da próxima, ainda mais avançada."
+   },
+   {
+    "text": "(Disponível em: https://blogdaengenharia.com/engenharia/engenharia-eletronica/evolucao-da-tecnologia-importancia-eletronica/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o exposto pelo texto, analise as assertivas a seguir:\nI. Cada invenção é um ponto de partida para uma nova, mais complexa e avançada.\nII. O computador é uma das poucas invenções insubstituíveis no mundo moderno.\nIII. A grande maioria das invenções eletrônicas ocorreu por demanda do campo da saúde.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-8",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Evolução da tecnologia: importância da eletrônica"
+   },
+   {
+    "text": "Por Marcos Aurélio Souza"
+   },
+   {
+    "text": "Você já parou pra pensar no quanto a eletrônica está presente no seu dia ___ dia? Qual a primeira coisa que você faz ao acordar? Você desliga o despertador no celular?"
+   },
+   {
+    "text": "Mesmo antigamente, com um rádio relógio ou um simples despertador, já era possível ver os primeiros passos dessa ciência que cada vez faz mais parte do nosso mundo."
+   },
+   {
+    "text": "Eletrônica é uma ciência que estuda a manipulação de sinais elétricos, normalmente de baixa corrente e tensão, através de componentes que permitem executar funções deste modo. Divisões como eletrônica analógica, digital, de potência são comuns e permitem um maior aprofundamento nos estudos."
+   },
+   {
+    "text": "Enquanto um sinal analógico pode assumir infinitos valores em determinado intervalo, um sinal digital pode assumir somente dois valores, 0 e 1. E essa é a “chave” que permitiu o avanço da eletrônica. Trabalhando com dispositivos que “chaveiam” entre esses dois níveis, e a condensação deles, foi possível a criação de processadores, memórias, sensores, entre outros."
+   },
+   {
+    "text": "Muitos dispositivos foram concebidos seguindo muitos dos princípios da eletrônica analógica somente, ou a combinação deles com a Engenharia Química e de Materiais, pois sempre é importante a colaboração de diferentes áreas. O fato é que a criação de tais dispositivos permitiu que eles fossem usados como a base para futuros desenvolvimentos. Por exemplo, uma calculadora é um dos primeiros computadores, e, por consequência, o projeto de grandes computadores possibilitou que novos dispositivos, mais e mais avançados, fossem desenvolvidos."
+   },
+   {
+    "text": "Um novo dispositivo que muito se assemelha ao computador e vem tomando também o seu espaço em muitas das mesmas atividades é o smartphone, que hoje já possui muito mais poder de processamento e armazenamento do que um computador tinha há uma década. Ele ainda traz consigo outros benefícios como a fácil portabilidade, e agrega outras funcionalidades como câmera para fotografia e filmagem, GPS, rádio e música, relógio (que também evoluiu de um modo interessante)."
+   },
+   {
+    "text": "Boa parte do desenvolvimento da eletrônica foi através de requisitos da indústria automotiva, onde tudo era feito do modo analógico e, aos poucos, houve uma transição, com a implementação de controles e algoritmos. Mas o ambiente de aplicação era hostil, com temperaturas elevadas, umidade, vibração, e, em alguns locais, com gases no...ivos no ambiente."
+   },
+   {
+    "text": "Das dificuldades é que surgem as melhores invenções e, aos poucos, carburadores foram substituídos por in...eção eletrônica, sensores foram adicionados para controle da queima do combustível e otimização dos ciclos, limpadores de para-brisa que fazem a detec...ão de chuva. Sensores foram adicionados para o conforto do motorista ao manobrar e detectar obstáculos, para o acionamento automático dos faróis quando escurece."
+   },
+   {
+    "text": "Num painel de um carro antigo, era possível notar que tudo se baseava em ponteiros e alavancas. Quando observamos um painel de um veículo moderno, é possível ver uma enorme diferença, os ponteiros dão lugar ___ telas, e alavancas, ___ botões e manipulas. Em todo painel é possível notar uma otimização para o conforto do motorista, e isso é trazido pela eletrônica."
+   },
+   {
+    "text": "Em cada espaço no qual a eletrônica tem aplicações, a tecnologia atual está colaborando para o desenvolvimento da próxima, ainda mais avançada."
+   },
+   {
+    "text": "(Disponível em: https://blogdaengenharia.com/engenharia/engenharia-eletronica/evolucao-da-tecnologia-importancia-eletronica/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que indica o número correto de pronomes presentes no trecho a seguir:\n“Ele ainda traz consigo outros benefícios como a fácil portabilidade, e agrega outras funcionalidades como câmera para fotografia e filmagem, GPS, rádio e música, relógio (que também evoluiu de um modo interessante)”.",
+  "options": [
+   "2.",
+   "3.",
+   "4.",
+   "5.",
+   "6."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-9",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Evolução da tecnologia: importância da eletrônica"
+   },
+   {
+    "text": "Por Marcos Aurélio Souza"
+   },
+   {
+    "text": "Você já parou pra pensar no quanto a eletrônica está presente no seu dia ___ dia? Qual a primeira coisa que você faz ao acordar? Você desliga o despertador no celular?"
+   },
+   {
+    "text": "Mesmo antigamente, com um rádio relógio ou um simples despertador, já era possível ver os primeiros passos dessa ciência que cada vez faz mais parte do nosso mundo."
+   },
+   {
+    "text": "Eletrônica é uma ciência que estuda a manipulação de sinais elétricos, normalmente de baixa corrente e tensão, através de componentes que permitem executar funções deste modo. Divisões como eletrônica analógica, digital, de potência são comuns e permitem um maior aprofundamento nos estudos."
+   },
+   {
+    "text": "Enquanto um sinal analógico pode assumir infinitos valores em determinado intervalo, um sinal digital pode assumir somente dois valores, 0 e 1. E essa é a “chave” que permitiu o avanço da eletrônica. Trabalhando com dispositivos que “chaveiam” entre esses dois níveis, e a condensação deles, foi possível a criação de processadores, memórias, sensores, entre outros."
+   },
+   {
+    "text": "Muitos dispositivos foram concebidos seguindo muitos dos princípios da eletrônica analógica somente, ou a combinação deles com a Engenharia Química e de Materiais, pois sempre é importante a colaboração de diferentes áreas. O fato é que a criação de tais dispositivos permitiu que eles fossem usados como a base para futuros desenvolvimentos. Por exemplo, uma calculadora é um dos primeiros computadores, e, por consequência, o projeto de grandes computadores possibilitou que novos dispositivos, mais e mais avançados, fossem desenvolvidos."
+   },
+   {
+    "text": "Um novo dispositivo que muito se assemelha ao computador e vem tomando também o seu espaço em muitas das mesmas atividades é o smartphone, que hoje já possui muito mais poder de processamento e armazenamento do que um computador tinha há uma década. Ele ainda traz consigo outros benefícios como a fácil portabilidade, e agrega outras funcionalidades como câmera para fotografia e filmagem, GPS, rádio e música, relógio (que também evoluiu de um modo interessante)."
+   },
+   {
+    "text": "Boa parte do desenvolvimento da eletrônica foi através de requisitos da indústria automotiva, onde tudo era feito do modo analógico e, aos poucos, houve uma transição, com a implementação de controles e algoritmos. Mas o ambiente de aplicação era hostil, com temperaturas elevadas, umidade, vibração, e, em alguns locais, com gases no...ivos no ambiente."
+   },
+   {
+    "text": "Das dificuldades é que surgem as melhores invenções e, aos poucos, carburadores foram substituídos por in...eção eletrônica, sensores foram adicionados para controle da queima do combustível e otimização dos ciclos, limpadores de para-brisa que fazem a detec...ão de chuva. Sensores foram adicionados para o conforto do motorista ao manobrar e detectar obstáculos, para o acionamento automático dos faróis quando escurece."
+   },
+   {
+    "text": "Num painel de um carro antigo, era possível notar que tudo se baseava em ponteiros e alavancas. Quando observamos um painel de um veículo moderno, é possível ver uma enorme diferença, os ponteiros dão lugar ___ telas, e alavancas, ___ botões e manipulas. Em todo painel é possível notar uma otimização para o conforto do motorista, e isso é trazido pela eletrônica."
+   },
+   {
+    "text": "Em cada espaço no qual a eletrônica tem aplicações, a tecnologia atual está colaborando para o desenvolvimento da próxima, ainda mais avançada."
+   },
+   {
+    "text": "(Disponível em: https://blogdaengenharia.com/engenharia/engenharia-eletronica/evolucao-da-tecnologia-importancia-eletronica/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que indica palavra que, após a supressão do acento gráfico, originaria palavra NÃO existente em Língua Portuguesa.",
+  "options": [
+   "Está.",
+   "É.",
+   "Música.",
+   "Até.",
+   "Fácil."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-11",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a Lei de Improbidade Administrativa, constitui ato de improbidade administrativa:",
+  "options": [
+   "Não quitar empréstimo contraído em Banco Público.",
+   "Não pagar pensão alimentícia.",
+   "Perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+   "Assaltar uma padaria.",
+   "O empregador não pagar corretamente as verbas trabalhistas previstas na CLT."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-12",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei de Improbidade Administrativa tem como objetivo tutelar a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a:",
+  "options": [
+   "Proteção das minorias.",
+   "Proteção do lucro dos bancos públicos, privados e estrangeiros.",
+   "Integridade do patrimônio de todos os brasileiros natos e naturalizados.",
+   "Integridade do patrimônio público e social.",
+   "Integridade do mercado de capitais."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-13",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei de Improbidade Administrativa, constituem atos de improbidade administrativa que atentam contra os princípios da administração pública, EXCETO:",
+  "options": [
+   "Deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades.",
+   "Revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado.",
+   "Desferir tiros de arma de fogo contra policial militar em exercício.",
+   "Negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei.",
+   "Descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-21",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Referente aos conjuntos numéricos, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) O número - 3 pertence ao conjunto dos números naturais e ao conjunto dos números inteiros.\n( ) Todo número racional é também um número real.\n( ) Todo número irracional é também um número racional.\n( ) 2 e 3 são exemplos de números naturais.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F – V.",
+   "V – F – F – F.",
+   "F – F – V – F.",
+   "F – V – V – V.",
+   "V – V – F – F."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-24",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Lúcia foi ao shopping comprar algumas roupas e estipulou que a média de gastos por peças não pode ser maior do que R$ 80,00. Ela comprou 2 calças no valor R$ 95,00 cada, dois sapatos no valor de R$ 85,00 cada e ainda precisa comprar uma blusa. Qual o valor máximo que essa blusa pode custar para que Lúcia não ultrapasse a média de gasto estipulada por ela?",
+  "options": [
+   "R$ 50,00.",
+   "R$ 40,00.",
+   "R$ 45,00.",
+   "R$ 35,00.",
+   "R$ 30,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-25",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Juliano aplicou o valor de R$ 20.000,00 a juros simples a uma taxa de 2% ao mês durante 4 meses. Após esse período, o valor do montante que Juliano possui é de:",
+  "options": [
+   "R$ 1.600,00.",
+   "R$ 18.400,00.",
+   "R$ 21.600,00.",
+   "R$ 36.000,00.",
+   "R$ 180.000,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-26",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O valor do mínimo múltiplo comum entre os números 10 e 25 dividido pelo valor do máximo divisor comum entre os números 40 e 35 é:",
+  "options": [
+   "50.",
+   "5.",
+   "250.",
+   "1/5.",
+   "10."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-28",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcos precisou levar seu carro para arrumar na oficina. O valor do conserto foi de R$ 535,00. Como pagará à vista, recebeu 15% de desconto. O valor que Marcos pagará pelo conserto do seu carro será de:",
+  "options": [
+   "R$ 80,25.",
+   "R$ 404,75.",
+   "R$ 434,25.",
+   "R$ 453,25.",
+   "R$ 454,75."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-29",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Seja f(x) = 3x² + 6x – 4 e g(x) = x² – 6x + 2 , o polinômio que representa a diferença entre f(x) e g(x), ou seja, f(x) – g(x) é:",
+  "options": [
+   "2x² – 6",
+   "2x² + 12x – 2",
+   "2x² + 12x – 6",
+   "4x² – 2",
+   "2x² – 12x – 6"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ },
+ {
+  "id": "eletrocareletrotecnico-2023-30",
+  "exam": "eletrocareletrotecnico",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Eletrotécnico",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Pedro faz trabalhos voluntários em uma Organização Não Governamental (ONG) que está montando kits de volta às aulas para distribuir para as crianças do bairro. Ele percebeu que uma pessoa monta 15 kits a cada hora. Considerando que 25 pessoas estão ajudando nessa tarefa e que todas as pessoas mantenham a mesma quantidade de kits por hora, ou seja, montem 15 kits por hora, quantos kits serão montados em 3 horas?",
+  "options": [
+   "375.",
+   "750.",
+   "1.025.",
+   "1.125.",
+   "1.235."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0741.006_CE_Eletrotecnico_NM_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=741"
+ }
+]

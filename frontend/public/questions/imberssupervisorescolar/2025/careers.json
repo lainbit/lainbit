@@ -1,0 +1,117 @@
+[
+ {
+  "id": "imberssupervisorescolar-2025-19",
+  "exam": "imberssupervisorescolar",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Supervisor Escolar",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o art. 2º, parágrafo único, da Lei Federal nº 7.853/1989, Política Nacional para a Integração da Pessoa com Deficiência, é uma medida correta e obrigatória do Poder Público na área da educação para pessoas com deficiência:",
+  "options": [
+   "Oferecer educação especial apenas em escolas privadas com currículos adaptados, mantendo o sistema público como alternativa complementar.",
+   "Garantir o acesso de alunos com deficiência aos mesmos benefícios conferidos aos demais educandos, como material escolar, merenda e bolsas de estudo.",
+   "Proporcionar programas de educação especial exclusivamente em instituições de Ensino Fundamental, com prioridade para turmas segregadas, independentemente da idade ou do nível educacional do aluno.",
+   "Estabelecer que alunos com deficiência frequentem cursos regulares apenas quando houver disponibilidade de vagas em escolas privadas conveniadas, deixando a matrícula em estabelecimentos públicos como opcional.",
+   "Criar unidades hospitalares dedicadas exclusivamente à educação de pessoas com deficiência, substituindo temporariamente o sistema regular de ensino para fins de matrícula obrigatória."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.037_CE_Supervisor_Escolar_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imberssupervisorescolar-2025-26",
+  "exam": "imberssupervisorescolar",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Supervisor Escolar",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Fernando precisa distribuir R$ 1.200,00 entre dois fundos de investimento, A e B. O fundo A rende 10% ao ano e o fundo B rende 15% ao ano. Se o objetivo é obter um rendimento total de R$ 150,00 ao final de um ano, qual é o valor (em R$) investido no fundo A?",
+  "options": [
+   "400,00.",
+   "500,00.",
+   "600,00.",
+   "750,00.",
+   "800,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.037_CE_Supervisor_Escolar_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imberssupervisorescolar-2025-27",
+  "exam": "imberssupervisorescolar",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Supervisor Escolar",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O máximo divisor comum entre os números 252 e 630 é:",
+  "options": [
+   "42.",
+   "126.",
+   "180.",
+   "420.",
+   "1.260."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.037_CE_Supervisor_Escolar_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imberssupervisorescolar-2025-29",
+  "exam": "imberssupervisorescolar",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Supervisor Escolar",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um reservatório de água tem o formato de um cilindro circular reto com 4 metros de altura e 2 metros de diâmetro. Qual é (em m³) o volume máximo de água que esse reservatório pode armazenar? Considere π = 3,14.",
+  "options": [
+   "12,56.",
+   "16,60.",
+   "25,12.",
+   "50,24.",
+   "64,48."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.037_CE_Supervisor_Escolar_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imberssupervisorescolar-2025-30",
+  "exam": "imberssupervisorescolar",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Supervisor Escolar",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considerando que a proposição “Todos os estudantes de Imbé foram aprovados no Exame Nacional do Ensino Médio (ENEM)” é verdadeira, então é necessariamente verdadeiro que:",
+  "options": [
+   "Se Martha foi aprovada no ENEM, então ela é de Imbé.",
+   "Existe ao menos um estudante de Imbé que não foi aprovado no ENEM.",
+   "Se Mariana não foi aprovada no ENEM, então ela não é estudante de Imbé.",
+   "Nem todos os estudantes de Imbé foram aprovados no ENEM.",
+   "Se Marcelo não é estudante de Imbé, então ele não foi aprovado no ENEM."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.037_CE_Supervisor_Escolar_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ }
+]

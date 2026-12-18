@@ -1,0 +1,832 @@
+[
+ {
+  "id": "saofrpaularsoperador-2023-1",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo o texto, onde aconteceu a Copa do Mundo Feminina de 2023?",
+  "options": [
+   "Rio Grande do Sul.",
+   "Qatar.",
+   "Brasil.",
+   "Estádios brasileiros.",
+   "Austrália e Nova Zelândia."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-2",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo o texto, é uma maneira de valorizar o futebol feminino:",
+  "options": [
+   "Frequentar os estádios brasileiros para torcer pelo futebol feminino.",
+   "Interessar-se por futebol feminino apenas na Copa do Mundo.",
+   "Não assistir pela televisão aos jogos de futebol feminino.",
+   "Ignorar a história de vida das jogadoras de times brasileiros.",
+   "Não falar sobre futebol feminino."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-4",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Entre as palavras a seguir, o substantivo feminino é:",
+  "options": [
+   "Estádio.",
+   "Copa.",
+   "Esporte.",
+   "Futebol.",
+   "Jogo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-5",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O número de vogais e consoantes da palavra “futebol” é:",
+  "options": [
+   "5 consoantes e 2 vogais.",
+   "4 consoantes e 3 vogais.",
+   "3 consoantes e 4 vogais.",
+   "2 consoantes e 5 vogais.",
+   "1 consoante e 6 vogais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-6",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “atleta”, conforme o número de sílabas, é:",
+  "options": [
+   "Trissílaba.",
+   "Monossílaba.",
+   "Dissílaba.",
+   "Polissílaba.",
+   "Nenhuma das alternativas anteriores."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-8",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A alternativa que apresenta as palavras retiradas do texto, em ordem alfabética, é:",
+  "options": [
+   "Copa – jogo – mundo.",
+   "Jogo – mundo – copa.",
+   "Mundo – copa – jogo.",
+   "Jogo – copa – mundo.",
+   "Mundo – jogo – copa."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-10",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “história” tem:",
+  "options": [
+   "7 letras e 7 fonemas.",
+   "6 letras e 8 fonemas.",
+   "7 letras e 4 fonemas.",
+   "5 letras e 5 fonemas.",
+   "8 letras e 7 fonemas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-11",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A flexão de plural escrita de forma INCORRETA é:",
+  "options": [
+   "Copa – copas.",
+   "Setor – setors.",
+   "Vida – vidas.",
+   "Esporte – esportes.",
+   "Preço – preços."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-12",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “carreira” é escrita com RR. Assinale a alternativa na qual ocorre o mesmo caso.",
+  "options": [
+   "Ba__ata.",
+   "__ainha.",
+   "Pa__ede.",
+   "Ba__iga.",
+   "Escu__o."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-13",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A separação silábica correta da palavra “futebol” é:",
+  "options": [
+   "Fu-te-bol.",
+   "Fute-bol.",
+   "Fut-ebol.",
+   "Fu-teb-ol.",
+   "F-u-t-e-b-o-l."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-15",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como apoiar o futebol feminino"
+   },
+   {
+    "text": "Por Luana Nunes"
+   },
+   {
+    "text": "A Copa do Mundo Feminina de 2023, que aconteceu na Austrália e na Nova Zelândia, teve grande repercussão e promoveu o debate sobre a importância do apoio ao esporte pelo mundo. No Brasil, a falta de interesse e de visibilidade do futebol feminino atinge, de maneira negativa, as jogadoras de vários times, pois, com a falta de patrocínio e de investimento, seus salários são reduzidos em comparação aos dos jogadores masculinos do mesmo setor. Com o debate em alta, é importante salientar que o futebol feminino não existe apenas durante a Copa do Mundo; o esporte é vivido pelas atletas diariamente."
+   },
+   {
+    "text": "Abaixo, confira uma lista com atitudes que podem ajudar, todos os dias, na valorização do futebol feminino e também na carreira das atletas."
+   },
+   {
+    "text": "• Fale do futebol feminino e de sua importância para amigos, familiares e pessoas do"
+   },
+   {
+    "text": "seu convívio: com essa atitude, aqueles que não acompanham podem passar a se interessar pelo esporte, aumentando a audiência em dias de jogos."
+   },
+   {
+    "text": "• Assista aos jogos de futebol feminino na televisão: essa ação dá impulsionamento à"
+   },
+   {
+    "text": "emissora, que entende que os telespectadores estão gostando daquele conteúdo."
+   },
+   {
+    "text": "• Valorize as jogadoras pesquisando sobre suas vidas e suas carreiras: a história de vida"
+   },
+   {
+    "text": "da maioria das jogadoras dos times brasileiros é emocionante e merece ser conhecida e lembrada. Por isso, compartilhe as informações com o maior número de pessoas possível."
+   },
+   {
+    "text": "• Assista aos jogos, também, nos estádios brasileiros: com o preço médio de R$ 20,00 por"
+   },
+   {
+    "text": "entrada, frequentar os estádios do Brasil para torcer pelo futebol feminino fica acessível ao público, e isso encoraja as jogadoras a continuarem suas carreiras"
+   },
+   {
+    "text": "(Disponível em: https://midianinja.org/news/visibilizacao-como-continuar-apoiando-o-futebol-feminino-apos-o-final-da-copa-do-mundo-2023/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra escrita corretamente é:",
+  "options": [
+   "Obijeto.",
+   "Concerteza.",
+   "Atensão.",
+   "Garagem.",
+   "Umano."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-21",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme a Constituição Federal, são direitos dos trabalhadores urbanos e rurais, EXCETO:",
+  "options": [
+   "Seguro-desemprego.",
+   "Acesso à internet dentro do ambiente de trabalho.",
+   "Irredutibilidade do salário.",
+   "Fundo de garantia.",
+   "Repouso semanal remunerado."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-22",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme o Art. 5º, inciso X, da Constituição Federal, são invioláveis a intimidade, a vida privada, o(a) _____________ e a imagem das pessoas.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "honra",
+   "respeito",
+   "força",
+   "felicidade",
+   "liberdade"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-23",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Segundo a Constituição Federal, são órgãos da segurança pública:",
+  "options": [
+   "Polícia Administrativa.",
+   "Agentes do Ibama.",
+   "Polícia Rodoviária Federal.",
+   "Membros da ABIN.",
+   "Polícia Aeroespacial."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-24",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Segundo a Constituição Federal, são órgãos do Poder Judiciário, EXCETO:",
+  "options": [
+   "Supremo Tribunal Federal.",
+   "Conselho Nacional de Justiça.",
+   "Tribunal Superior do Trabalho.",
+   "Tribunal Penal Internacional.",
+   "Superior Tribunal de Justiça."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ },
+ {
+  "id": "saofrpaularsoperador-2023-25",
+  "exam": "saofrpaularsoperador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Operador de Máquinas",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Segundo a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais por qual dos princípios abaixo?",
+  "options": [
+   "Solução dos conflitos com uso mediano da força armada.",
+   "Concessão de asilo político apenas para pessoas de países em guerra.",
+   "Prevalência dos direitos humanos.",
+   "Retaliação a países orientais.",
+   "Comércio preferencial com o Mercosul."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0810.038_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=810"
+ }
+]

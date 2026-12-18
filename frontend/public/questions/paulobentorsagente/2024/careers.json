@@ -1,0 +1,792 @@
+[
+ {
+  "id": "paulobentorsagente-2024-3",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Enumere as assertivas a seguir de acordo com a ordem em que elas aparecem no texto.\n( ) Menção à necessidade de diálise para pacientes com doença renal crônica.\n( ) Menção aos cuidados que um paciente receptor deve ter após o transplante.\n( ) Menção ao nome de uma médica nefrologista.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "2 – 1 – 3.",
+   "1 – 2 – 3.",
+   "2 – 3 – 1.",
+   "1 – 3 – 2.",
+   "3 – 2 – 1."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-4",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o exposto pelo texto, assinale a alternativa correta.",
+  "options": [
+   "O transplante de rim é o único tratamento para pacientes com doença renal crônica.",
+   "A diálise permite um tempo de sobrevida maior do que o transplante.",
+   "No transplante de rim, não é possível receber o órgão de um doador falecido.",
+   "Em relação ao doador vivo, suas funções renais permanecem funcionando normalmente com um único rim.",
+   "Uma pessoa que passa por uma cirurgia e anestesia não corre riscos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-5",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Sobre o texto, analise as assertivas a seguir:\nI. O paciente receptor de um transplante deve tomar remédios após o procedimento.\nII. O paciente doador também deve tomar medicações após o transplante, mas apenas para alívio da dor e desconforto.\nIII. Apenas parentes podem ser doadores.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-6",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o exposto pelo texto, assinale a alternativa que apresenta o motivo para cruzarem o sangue do doador com o sangue do receptor.",
+  "options": [
+   "Diminuir o risco de rejeição do órgão.",
+   "Escolher os medicamentos adequados.",
+   "Decidir o tipo de anestesia.",
+   "Conferir a saúde dos pacientes.",
+   "Garantir que a cirurgia ocorra tranquilamente."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-9",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Tendo em vista o fragmento extraído do texto “Vale lembrar que o Brasil proíbe a comercialização de órgãos”, assinale a alternativa que apresenta a classe gramatical que NÃO aparece no trecho.",
+  "options": [
+   "Verbo.",
+   "Adjetivo.",
+   "Artigo.",
+   "Substantivo.",
+   "Preposição."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-10",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Tendo em vista o fragmento adaptado do texto “Ele é implantado no paciente”, assinale a alternativa em que a palavra retirada do trecho é um pronome.",
+  "options": [
+   "Ele.",
+   "É.",
+   "Implantado.",
+   "No.",
+   "Paciente."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-14",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta palavra grafada com SS, assim como “progressiva”.",
+  "options": [
+   "Expan__ão.",
+   "Reme__a.",
+   "Manuten__ão.",
+   "Ver__ão.",
+   "Cre__er."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-16",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o fragmento adaptado “Esses pacientes necessitam de diálise”, analise as assertivas a seguir:\nI. O termo “Esses” é classificado como núcleo do sujeito.\nII. O sujeito apresenta apenas um núcleo.\nIII. O fragmento apresenta adjunto adverbial.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-17",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o fragmento adaptado “O doador realiza vários exames”, assinale a alternativa que apresenta a classificação correta do sujeito.",
+  "options": [
+   "Simples.",
+   "Composto.",
+   "Oculto.",
+   "Indeterminado.",
+   "Inexistente."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-18",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o fragmento adaptado “O doador realiza vários exames”, assinale a alternativa correta.",
+  "options": [
+   "O fragmento tem um adjunto adverbial.",
+   "A oração apresenta predicativo do sujeito.",
+   "O predicado é classificado como verbal.",
+   "O verbo “realiza” é um verbo de ligação.",
+   "A expressão “vários exames” é classificada como objeto indireto."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-19",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Transplante de rim: órgão doado faz falta? Quem pode doar? Entenda"
+   },
+   {
+    "text": "O transplante de rim é uma opção de tratamento para pacientes que sofrem com a doença renal crônica em está_io avançado. Trata-se, então de uma cirurgia em que o paciente recebe o órgão de um doador vivo ou falecido."
+   },
+   {
+    "text": "De acordo com a Dra. Caroline Reigada, médica nefrologista, a doença renal crônica consiste em le_ão renal e perda progressiva e irreversível da função dos rins. Esses pacientes necessitam de diálise, mas aqueles que recebem um rim doado têm, geralmente, uma sobrevida maior ao longo dos anos. “Por esse motivo, a doação de órgãos é uma atitude nobre e deve ser encorajada. E a boa notícia é que as funções renais do doador vivo funcionam normalmente com um único rim”, explica."
+   },
+   {
+    "text": "A médica explica que, no transplante renal, retira-se o rim saudável de uma pessoa viva ou que teve morte en_efálica por meio de cirurgia. Em seguida, ele é implantado no paciente, de forma que o órgão passa a exercer as funções de filtração e eliminação de líquidos e toxinas."
+   },
+   {
+    "text": "“É claro que toda pessoa que se submete a uma cirurgia e anestesia geral corre riscos, mas eles diminuem com os exames pré-operatórios e os avanços nas técnicas anestésicas e cirúrgicas, que tornaram o procedimento muito seguro”, afirma a Dra. Caroline."
+   },
+   {
+    "text": "Existem cuidados que o paciente receptor de um transplante de rim deve tomar. Após a cirurgia, por exemplo, são necessários remédios imunossupressores para diminuir a chance de rejeição do órgão que ele recebeu. Assim, os pacientes que recebem o rim devem usar medicações após o transplante. Abandonar a medicação pode ter sérias consequências, como a perda do órgão e outras complicações."
+   },
+   {
+    "text": "Por outro lado, diferentemente do receptor, o doador não precisa tomar medicações contínuas. “Recomendamos apenas remédios para o alívio da dor e desconforto após a cirurgia”, diz a médica."
+   },
+   {
+    "text": "Parentes e não parentes podem ser doadores, mas é necessária uma autorização judicial, de acordo com a médica nefrologista. “O doador realiza vários exames para se certificar que apresenta rins com bom funcionamento e sem qualquer doença que possa ser transmitida ao receptor, bem como baixo risco de realizar a cirurgia para retirar e doar o rim. O sangue do doador será cruzado com o dos receptores, para evitar riscos de rejeição”, explica a médica nefrologista. “As condições necessárias para ser um doador vivo é manifestar desejo espontâneo e voluntário de ser doador”, explica a médica. “Vale lembrar que o Brasil proíbe a comercialização de órgãos”."
+   },
+   {
+    "text": "(Disponível em: www://vitat.com.br/transplante-de-rim/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Tendo em vista o fragmento adaptado “O Brasil proíbe a comercialização de órgãos”, assinale a alternativa que apresenta a correta classificação do verbo no trecho.",
+  "options": [
+   "De ligação.",
+   "Intransitivo.",
+   "Transitivo direto.",
+   "Transitivo indireto.",
+   "Transitivo direto e indireto."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-30",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Sobre os Princípios Fundamentais previstos na Constituição Federal, analise as assertivas abaixo e assinale a alternativa correta.\nI. A conquista de novos territórios constitui um dos objetivos fundamentais da República Federativa do Brasil.\nII. Garantir o desenvolvimento nacional constitui um dos objetivos fundamentais da República Federativa do Brasil.\nIII. O pluralismo político é um dos fundamentos da República Federativa do Brasil.",
+  "options": [
+   "Todas as assertivas estão corretas.",
+   "Todas as assertivas estão incorretas.",
+   "Apenas a assertiva I está correta.",
+   "Apenas a assertiva II está correta.",
+   "Apenas as assertivas II e III estão corretas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-31",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei de Improbidade Administrativa (Lei nº 8.429/1992), que dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade, assinale a alternativa correta sobre a conduta a ser adotada pela autoridade que tiver ciência da prática de atos de improbidade.",
+  "options": [
+   "Deverá informar diretamente ao Presidente da República.",
+   "Comunicará à imprensa sobre o ocorrido.",
+   "Representará ao Ministério Público competente.",
+   "Informará ao Governador do Estado em que esteja lotado.",
+   "Não será necessário adotar providências, por não ser sua atribuição."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-34",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Nos termos da Lei Maria da Penha (Lei nº 11.340/2006), a violência contra a mulher constitui uma das formas de violação dos direitos:",
+  "options": [
+   "Políticos.",
+   "Humanos.",
+   "Penais.",
+   "Trabalhistas.",
+   "Econômicos."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-38",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um investimento garante 8,5% de rendimento ao ano. Caso uma pessoa invista R$ 1.500,00 e cumpra as condições necessárias para receber os rendimentos, qual valor irá receber a título de juros?",
+  "options": [
+   "R$ 127,50.",
+   "R$ 215,70.",
+   "R$ 257,01.",
+   "R$ 572,10.",
+   "R$ 721,50."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-39",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Determine o valor de um capital que foi aplicado sob regime de juros simples, a uma taxa mensal de 1%, durante 6 meses, e gerou juros de R$ 300,00.",
+  "options": [
+   "R$ 3.000,00.",
+   "R$ 4.000,00.",
+   "R$ 5.000,00.",
+   "R$ 6.000,00.",
+   "R$ 7.000,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-40",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O dobro de um número real somado a 16 é igual ao seu triplo menos 20. Esse número real é:",
+  "options": [
+   "12.",
+   "20.",
+   "24.",
+   "36.",
+   "48."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-41",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um professor de matemática, em sua aula, lançou um desafio utilizando uma equação do segundo grau. Os alunos deveriam descobrir a senha numérica para desbloquear um arquivo de texto. A equação é a seguinte: x² + 9x – 10 = 0. A senha é composta por:\n• Coeficiente a.\n• Coeficiente b.\n• Coeficiente c desprezando o sinal.\nA senha que desbloqueia o arquivo é:",
+  "options": [
+   "1 9 10",
+   "9 1 9",
+   "10 1 9",
+   "9 9 1",
+   "1 9 1"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-42",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um aparelho celular custava R$ 900,00 e recebeu um aumento de R$ 45,00. O percentual de aumento no preço do celular foi de:",
+  "options": [
+   "5%.",
+   "10%.",
+   "15%.",
+   "30%.",
+   "45%."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ },
+ {
+  "id": "paulobentorsagente-2024-45",
+  "exam": "paulobentorsagente",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição composta “Jacaré não entra na água salgada ou vacina faz mal” é:",
+  "options": [
+   "Jacaré entra na água salgada ou vacina não faz mal.",
+   "Jacaré entra na água salgada e vacina não faz mal.",
+   "Vacina não faz mal ou jacaré entra na água salgada.",
+   "Jacaré não faz mal ou vacina é feita com água salgada.",
+   "Jacaré não entra na água salgada e vacina não faz mal."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0847.022_BASE_MEDIO_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=847"
+ }
+]

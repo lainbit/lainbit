@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "prodestesanalistati-2024-1",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto “Cérebro em desenvolvimento”:",
+  "options": [
+   "o cérebro se desenvolve durante toda a vida do ser humano;",
+   "o córtex cerebral não se desenvolve nas crianças menores de três anos;",
+   "o controle das emoções está atrelado ao amadurecimento de áreas cerebrais;",
+   "a “massa cinzenta” é responsável pelo desenvolvimento corporal da adolescência;",
+   "as pessoas com mais de 30 anos controlam bem suas emoções."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-2",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas.”, os verbos foram empregados:",
+  "options": [
+   "no presente do indicativo;",
+   "no presente do subjuntivo;",
+   "no pretérito perfeito do indicativo;",
+   "no pretérito imperfeito do subjuntivo;",
+   "no imperativo afirmativo."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-3",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto “Os carros voadores estão chegando?”, é mencionado o chamado carro autônomo, um veículo que, de acordo com o texto, é capaz de se movimentar de maneira:",
+  "options": [
+   "precária;",
+   "individual;",
+   "lento;",
+   "rápido;",
+   "independente."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-4",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Quantas orações adversativas foram empregadas no primeiro parágrafo do segundo texto apresentado?",
+  "options": [
+   "Somente uma.",
+   "Duas orações.",
+   "Três orações.",
+   "Quatro orações.",
+   "Nenhuma oração."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-5",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto “Emigração ou imigração?”, foram inseridas lacunas, que devem ser preenchidas com uma das formas verbais que se encontram entre os respectivos parênteses.\nAssinale a alternativa que preenche adequadamente tais lacunas, de acordo com a concordância verbal padrão da língua portuguesa.",
+  "options": [
+   "fazem | habitam | ocorrem | levam | estão",
+   "fazem | habita | ocorre | leva | estão",
+   "faz | habita | ocorre | leva | está",
+   "fazem | habitam | ocorre | levam | estão",
+   "faz | habitam | ocorre | levam | está"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-6",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é o processo de formação de palavras que originou o vocábulo “sobrevivência”?",
+  "options": [
+   "Derivação sufixal.",
+   "Derivação prefixal e sufixal.",
+   "Derivação prefixal.",
+   "Derivação parassintética.",
+   "Derivação imprópria."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-7",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo o texto “Época das frutas”, as chamadas “frutas da estação”:",
+  "options": [
+   "captam muitos nutrientes do solo independentemente das condições climáticas;",
+   "apresentam problemas constantes com pragas em condições climáticas favoráveis;",
+   "têm seu desenvolvimento condicionado à exposição constante ao sol;",
+   "desenvolvem-se melhor sob temperaturas mais frias e debaixo de chuva;",
+   "apresentam um sabor mais acentuado e um índice maior de nutrientes."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-8",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "TEXTO PARA AS QUESTÕES DE 01 A 08."
+   },
+   {
+    "text": "Mundo de curiosidades"
+   },
+   {
+    "text": "CHC | 354"
+   },
+   {
+    "text": "1. Cérebro em desenvolvimento"
+   },
+   {
+    "text": "Quando nascemos, o nosso cérebro não é considerado totalmente “pronto”. Ele continua crescendo e se desenvolvendo por muitos e muitos anos. Da gestação até os 3 anos de idade é quando o cérebro mais cresce. Esse período de amadurecimento inicial permite, por exemplo, que a criança se comunique, sente, ande e interaja com as pessoas. Já por volta dos 6 anos de idade, o córtex cerebral (a parte externa que todos chamam de “massa cinzenta”) completa seu desenvolvimento. Essa é a região responsável pela nossa capacidade de falar, prestar atenção numa aula, de usar o lápis para escrever nas linhas de um caderno, entre outras coisas. Na adolescência, por volta dos 14 anos, outras regiões amadurecem, permitindo o controle das emoções. Esse período dura mais tempo. Somente por volta dos 30 anos de idade é que o cérebro humano para de crescer. Acredita?"
+   },
+   {
+    "text": "Priscilla Oliveira Silva Bomfim"
+   },
+   {
+    "text": "Núcleo de Pesquisa, Ensino, Divulgação e Extensão"
+   },
+   {
+    "text": "Universidade Federal Fluminense"
+   },
+   {
+    "text": "2. Os carros voadores estão chegando?"
+   },
+   {
+    "text": "Você já deve ter andado em um carro, mas duvido que tenha voado em um! Os carros voadores, porém, já são realidade. Trata-se de um tipo novo de veículo que se parece com um carro, mas possui hélices como um helicóptero. São bem parecidos também com um drone, só que maiores, como um carro de verdade, com hélices bem grandes. Outra curiosidade é que eles podem transportar passageiros sem a presença de um piloto. Sim! Eles voam de forma autônoma."
+   },
+   {
+    "text": "A Embraer (Empresa Brasileira de Aeronaves) está desenvolvendo o primeiro carro voador do Brasil. Outros estão em construção em países como China e Austrália. O que você acharia de voar de carro por aí?"
+   },
+   {
+    "text": "Kalinka Branco"
+   },
+   {
+    "text": "Laboratório de Sistemas Embarcados Críticos"
+   },
+   {
+    "text": "Departamento de Sistemas de Computação"
+   },
+   {
+    "text": "Instituto de Ciências Matemáticas e de Computação"
+   },
+   {
+    "text": "Universidade de São Paulo"
+   },
+   {
+    "text": "3. Emigração ou imigração?"
+   },
+   {
+    "text": "Emigração e imigração são termos que ______ (faz/fazem) referência a movimentos de deslocamento de populações no mundo, em busca de moradia fixa em outra região ou país. Atualmente, cerca de oito bilhões de pessoas ______ (habita/habitam) nosso planeta, distribuídas por diferentes partes e com situações de vida distintas. É justamente em função destes diferentes contextos que ______ (ocorre/ocorrem) as migrações."
+   },
+   {
+    "text": "Emigração é o movimento de saída do local de moradia em busca de uma nova residência em outra região ou país. Dentre os fatores que ______ (leva/levam) as pessoas a saírem estão pobreza, desemprego e risco de vida, seja por guerra ou por mudanças climáticas."
+   },
+   {
+    "text": "Já a imigração é o movimento de entrada em uma nova região ou país para estabelecer moradia. Dentre os fatores que mais atraem as pessoas para isso ______ (está/estão) melhores oportunidades de emprego, estudo e qualidade de vida, além da própria sobrevivência."
+   },
+   {
+    "text": "Deborah da Costa Fontenelle"
+   },
+   {
+    "text": "Instituto de Aplicação Fernando Rodrigues da Silveira"
+   },
+   {
+    "text": "(CAp-Uerj)"
+   },
+   {
+    "text": "4. Época das frutas"
+   },
+   {
+    "text": "[As] frutas produzidas por cada espécie de vegetal passam por seus próprios processos de amadurecimento. E estes processos estão ligados a condições do solo e do clima, como temperatura e volume de chuvas. Há frutas que se dão melhor em estações mais frias e com pouco sol, por exemplo, enquanto outras, precisam de temperaturas mais altas. São [as] chamadas “frutas da época” ou “frutas da estação”, e é natural que se desenvolvam melhor e captem mais nutrientes do solo em condições favoráveis. Além de serem mais saborosas, seus valores nutricionais também são maiores."
+   },
+   {
+    "text": "Outro fato importante é que o combate [a] pragas costuma ser mais intenso em plantações fora de época. Assim, [as] frutas cultivadas em suas épocas específicas necessitam muito pouco ou nenhum agrotóxico. Viu só? O consumo de frutas da estação é uma maneira saudável e consciente de garantir [a] sustentabilidade da produção e torná-la mais segura para o planeta!"
+   },
+   {
+    "text": "Ana Paula Gelli de Faria"
+   },
+   {
+    "text": "Departamento de Botânica"
+   },
+   {
+    "text": "Universidade Federal de Juiz de Fora"
+   },
+   {
+    "text": "MUNDO de curiosidades (seção)."
+   },
+   {
+    "text": "Ciência Hoje das Crianças, ed. 354, maio de 2024. Disponível em: https://chc.org.br/artigo/mundo-de-curiosidades-354/. Acesso em: 04 mai. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Foram destacadas entre colchetes, no quarto texto, cinco ocorrências da vogal A. Quantas delas devem receber o acento indicativo de crase?",
+  "options": [
+   "Nenhuma das ocorrências.",
+   "Somente uma ocorrência.",
+   "Duas das ocorrências.",
+   "Quatro das ocorrências.",
+   "Todas as ocorrências."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-9",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "“Em suma: não é o mundo que vai acabar se deixarmos as mudanças climáticas rolarem soltas. Só o mundo como o conhecemos. E o que é o mundo senão o que você conhece? Pense em cada casa, escola, restaurante etc. que estão debaixo d’água no Rio Grande do Sul: nós somos os lugares em que vivemos, as memórias que cultivamos, as pessoas que amamos e até nossos objetos favoritos. O aquecimento global pode parecer um problema abstrato, mas já estamos experimentando suas consequências reais. Para as vítimas de tragédias ambientais, o mundo já acabou. E agora elas precisam reconstruí-lo.”\nVAIANO, Bruno. O mundo não vai acabar. Mas vai. Superinteressante, 07 de maio de 2024. Disponível em: https://super.abril.com.br/ciencia/o-mundo-nao-vai-acabar-mas-vai/. Acesso em: 08 mai. 2024.\nQual é a temática que norteia o desenvolvimento do trecho apresentado?",
+  "options": [
+   "Construções urbanas.",
+   "Memórias afetivas.",
+   "Mundos desconhecidos.",
+   "Desastres climáticos.",
+   "Problemas abstratos."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-11",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as proposições a seguir:\np: \"O sol está brilhando\".\nq: \"Está um dia ensolarado\".\nDessa forma, é correto afirmar que a proposição composta ~p ∨ (p ∧ ~q) equivale a:",
+  "options": [
+   "O sol não está brilhando ou o sol está brilhando e não está um dia ensolarado.",
+   "O sol está brilhando ou o sol está brilhando e não está um dia ensolarado.",
+   "O sol não está brilhando e o sol está brilhando ou não está um dia ensolarado.",
+   "O sol está brilhando e está um dia ensolarado.",
+   "O sol não está brilhando."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-12",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Se A = {1, 2, 3, 4, 5} e B = {3, 4, 5, 6, 7} é correto afirmar que C = (A ∩ B) − A possui:",
+  "options": [
+   "três elementos;",
+   "dois elementos;",
+   "um elemento;",
+   "nenhum elemento;",
+   "todos os elementos do conjunto B."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-14",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um carro viaja a uma velocidade constante de 60 km/h. Se o tempo de viagem é diretamente proporcional à distância percorrida, quanto tempo levará para percorrer 240 km?",
+  "options": [
+   "1,5 horas.",
+   "2 horas.",
+   "2,5 horas.",
+   "3 horas.",
+   "4 horas."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-15",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "João possui um cubo de aresta 5 cm e precisa saber quantos cubos, iguais a esse, cabem em sua caixa. Sabendo que sua caixa possui 20 cm de comprimento, 15 cm de largura e 30 cm de altura, a quantidade máxima de cubos que podem ser colocados nessa caixa é igual a:",
+  "options": [
+   "60",
+   "72",
+   "86",
+   "92",
+   "120"
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-16",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Se a afirmação “Se Marcos é médico, então Rute é professora” é verdadeira, e a afirmação “Marcos é médico e Rute é professora” é falsa, é necessariamente verdade que:",
+  "options": [
+   "Rute não é professora;",
+   "Marcos não é médico;",
+   "Marcos é médico;",
+   "Marcos é médico ou Rute não é professora;",
+   "Rute é médica."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-17",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Camila é dona de uma papelaria e está fazendo um levantamento sobre as vendas de cadernos ao longo do ano. Ela observou que entre abril e novembro, incluindo esses meses, vende cerca de 5 cadernos de 200 folhas por mês. Porém, nos outros meses as vendas desse item crescem 40%. Quantos cadernos a papelaria de Camila vende, por mês, entre dezembro e março?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-18",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sequência numérica é uma lista formada por números que possui uma ordem, geralmente, bem definida. Considere a sequência a seguir:\n2, 7, 22, 67, ...\nSendo assim, qual é o valor do quinto termo dessa sequência?",
+  "options": [
+   "144",
+   "123",
+   "198",
+   "202",
+   "302"
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-19",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considerando as idades de Alberto, Bruna, Celio, Debora e Euller, observa-se que:\nAlberto não é o mais velho nem o mais novo entre os cinco.\nCelio é mais velho que Alberto.\nBruna é mais velha que Celio.\nDebora é mais velha que Alberto.\nCom relação às idades desses cinco indivíduos é correto afirmar que:",
+  "options": [
+   "Euller é o mais novo;",
+   "Bruna é a mais nova;",
+   "Debora é mais velha que Bruna;",
+   "Celio é mais velho que Bruna;",
+   "Euller é o mais velho."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-21",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei de Licitações e Contratos Administrativos (2021), define como administração:",
+  "options": [
+   "órgão ou entidade por meio do qual a administração pública atua;",
+   "unidade de atuação dotada de personalidade jurídica;",
+   "agência pública dotada de poder de decisão;",
+   "unidade de atuação integrante da estrutura da administração pública;",
+   "seção da administração pública."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-22",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a Lei nº 14.133, caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução da respectiva normativa que preencham os seguintes requisitos:\nI- sejam, obrigatoriamente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;\nII- tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público;\nIII- não sejam, preferencialmente, cônjuge ou companheiro de licitantes ou contratados habituais da administração.\nEstão corretas as afirmativas:",
+  "options": [
+   "I apenas;",
+   "I e III, apenas;",
+   "II apenas;",
+   "I e II apenas;",
+   "III apenas."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-23",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base na Lei nº 14.133, o processo licitatório tem por objetivos:",
+  "options": [
+   "assegurar a seleção da proposta apta a gerar o resultado de contratação mais oneroso para a administração pública, inclusive no que se refere à comercialização do objeto;",
+   "assegurar tratamento isonômico entre os licitantes, bem como a justa competição;",
+   "celebrar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos;",
+   "incentivar a concorrência e o superfaturamento entre as empresas licitantes;",
+   "promover a equiparação de preços e padronização qualitativa entre os produtos."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-24",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No processo licitatório, o reconhecimento de firma somente será exigido:",
+  "options": [
+   "das empresas envolvidas na licitação;",
+   "da empresa com cotação de maior valor;",
+   "da empresa com dúvida de autenticidade, salvo imposição legal;",
+   "da empresa com cotação abaixo do mercado;",
+   "do licitante vencedor."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-27",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Prazo máximo de restrição de acesso à uma informação classificada como secreta:",
+  "options": [
+   "1 ano;",
+   "5 anos;",
+   "10 anos;",
+   "15 anos;",
+   "25 anos."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-28",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 13.709 determina como fundamentos que embasam a disciplina da proteção de dados pessoais:\n(__) o respeito à privacidade.\n(__) a autodeterminação informativa.\n(__) a liberdade de expressão, de informação, de comunicação e de opinião.\n(__) a publicização da honra e da imagem.\n(__) o estabelecimento de condições diferenciadas para a concorrência e a defesa do consumidor.\nA sequência correta é:",
+  "options": [
+   "V. F. V. F. V.",
+   "F. V. F. V. V.",
+   "V. V. V. F. F.",
+   "F. V. V. F. F.",
+   "V. V. V. F. V."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ },
+ {
+  "id": "prodestesanalistati-2024-29",
+  "exam": "prodestesanalistati",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 12.965 afirma que o uso da internet no Brasil tem como fundamento:",
+  "options": [
+   "a criminalização da fake News;",
+   "combater a pluralidade de ideias;",
+   "o respeito à liberdade de expressão;",
+   "regulamentar as formas de comunicação digital;",
+   "intervir na cidadania digital."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/6e4a35115bb723a510575915825d1e9c.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/75/0d33ed1935da13d8d94621cce4272dc3.pdf"
+ }
+]

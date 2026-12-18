@@ -1,0 +1,232 @@
+[
+ {
+  "id": "vilavelhaesgestaoestat-2020-33",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em matemática financeira, os conceitos fundamentais de inflação e correção monetária percorrem o cotidiano de uma população. Assinale a única alternativa correta dentre as abaixo.",
+  "options": [
+   "Quando a inflação é muito elevada, as oportunidades de ganhos financeiros no mercado são dificultadas, pois o risco aumenta, mas o capital estrangeiro não entra em fuga para outros mercados",
+   "A correção monetária é o instrumento que regula a emissão de papel moeda",
+   "Uma inflação de 2% ao mês equivale a uma inflação 26,82% ao ano, aproximadamente",
+   "Um salário de R$ 1500,00 reais, num mercado onde a inflação é de 2 % ao mês, no mês imediatamente seguinte tem um poder de compra equivalente a menos que R$ 1300,00 em termos de valor presente",
+   "Correção monetária é aplicável apenas quando a inflação superior a 15% ao mês"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-34",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere a série temporal de seis itens de dados a seguir: { 200, 210, 205, 217, 207, 203 }. Usando o método de previsão de médias móveis de dois pontos de dados, o valor para a projeção do sétimo item de dado é igual a:",
+  "options": [
+   "200.",
+   "203.",
+   "242.",
+   "207.",
+   "205."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-38",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "As variações numa série temporal, apresentam-se como combinações de um ou mais dentre os fatores de estacionariedade, sazonalidade, tendência ou ciclo. Analise as afirmações abaixo e marque a única afirmação correta.",
+  "options": [
+   "A estacionariedade se caracteriza por uma série onde todos os valores são rigorosamente iguais",
+   "Existe tendência numa série quando se observa que há variação para mais e para menos não sendo verificável um padrão único de crescimento ou decréscimo quando se observa o gráfico da série",
+   "Não existem modelos de previsão para determinar valores a futuro quando a série temporal tem influência sazonal e apresenta tendência",
+   "Diz-se que uma série de tempo possui sazonalidade quando se verifica a repetição de um padrão a cada intervalo de dados. É o caso da série de tempo que registra a temperatura em um local ao longo dos meses",
+   "A auto regressão é a técnica onde uma previsão é realizada com base no computo das médias móveis"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-40",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma aquisição imobiliária exigiu do comprador um financiamento de R$ 100.000,00 a ser quitado em 30 anos com prestações mensais no Sistema de Amortização Constante. Considerando que a taxa constante de atualização do saldo devedor é de 0,72 % ao mês, o valor da segunda prestação mensal será de:",
+  "options": [
+   "R$ 993,78",
+   "R$ 297,78",
+   "R$ 277,72",
+   "R$ 997,78",
+   "R$ 995,78"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-42",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando os indicadores utilizados na análise de regressão, marque a única opção correta dentre as afirmações abaixo.",
+  "options": [
+   "A mediana e a moda são a base da análise de regressão",
+   "O R quadrado é a razão entre a variação explicada e a variação total da dispersão dos dados em relação à reta de regressão no modelo linear",
+   "A análise de regressão requer o teste qui-quadrado para validação",
+   "O erro-padrão é utilizado na análise de regressão para a determinação do intervalo de confiança ao redor de cada ponto da reta de regressão",
+   "A estatística F para os coeficientes da variável independente, é o valor da prova e tem por objetivo testar se o efeito da variável independente sobre a dependente é ou não estatisticamente significativo"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-43",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os modelos de previsão em séries temporais conhecido como modelos de Box-Jenkins, são construídos segundo metodologia estruturada em um processo de três fases que são a identificação, a estimação e a verificação. Abaixo são apresentadas afirmações relativas à essa metodologia, assinale a única das afirmações que está correta.",
+  "options": [
+   "Na fase de identificação, uma inspeção dos dados permite obter o modelo correspondente, seja ele auto regressivo, média móvel ou outras combinações destes métodos",
+   "Na fase de verificação, utiliza-se recursos de inspeção visual de gráficos produzidos para avaliar se o modelo estimado na fase anterior, é adequado ao comportamento da série",
+   "O modelo Box-Jenkins é utilizado para fins de cálculo de previsões, apenas para o dado seguinte não sendo válido para previsões para k itens de dados à frente, k > 1",
+   "Os coeficientes de autocorrelação permitem mensurar o quanto o dado atual está correlacionado com as médias entre os dados passados",
+   "A estimação: consiste em estimar os parâmetros do componente auto-regressivo, os parâmetros do componente de médias móveis e a variância dos erros em cada valor de t"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-44",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere um experimento aleatório composto de variável do tipo Bernoulli onde a de chance de sucesso é de 20% e a de fracasso é de 80%. Considere ainda que havendo o primeiro sucesso o experimento termina. Nestas condições a probabilidade do experimento terminar antes da terceira tentativa é de:",
+  "options": [
+   "36 %",
+   "100 %",
+   "40 %",
+   "21,6 %",
+   "16 %"
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-45",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que numa família, a chance de nascer um bebê menino é de 30 % e a chance de nascer uma menina é 70%. Nesta família o casal tem 3 filhos, uma menina e dois meninos. A probabilidade dessa configuração familiar segundo as chances acima é de:",
+  "options": [
+   "21 %",
+   "49 %",
+   "18,9 %",
+   "44,1 %",
+   "6,3 %"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-46",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O tempo entre chegadas consecutivas a uma fila de serviço é exponencialmente distribuído com uma média de 20 segundos entre duas chegadas consecutivas. O valor esperado do número de atendimentos a serem realizados em uma hora é:",
+  "options": [
+   "180.",
+   "30.",
+   "1200.",
+   "120.",
+   "240."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaesgestaoestat-2020-47",
+  "exam": "vilavelhaesgestaoestat",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Público de Gestão, Estatístico",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um investimento de R$ 100.000,00 é realizado com a previsão de retorno de R$ 60,000,00 no primeiro ano e R$ 60,000,00 no segundo ano. Nestas condições a taxa interna de retorno será aproximadamente igual a:",
+  "options": [
+   "7 %",
+   "20 %",
+   "18 %",
+   "13 %",
+   "5 %"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-167.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ }
+]

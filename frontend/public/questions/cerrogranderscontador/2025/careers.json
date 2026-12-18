@@ -1,0 +1,186 @@
+[
+ {
+  "id": "cerrogranderscontador-2025-31",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre o tratamento diferenciado às microempresas (ME) e empresas de pequeno porte (EPP) nas licitações públicas, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) As ME e EPP podem apresentar documentação fiscal irregular durante a habilitação, desde que regularizem a situação em até 5 dias úteis após a fase de habilitação, prorrogáveis por igual período.\n( ) O empate ocorre quando o valor proposto por uma ME ou EPP é até 10% superior ao da melhor proposta, ou até 5% em pregões eletrônicos.\n( ) O tratamento diferenciado previsto na Lei Complementar (LC) nº 123/2006 é obrigatório para todas as licitações públicas, independentemente do valor ou do objeto.\n( ) As ME e EPP têm prioridade em situações de empate técnico ou de preços, exceto em contratos com valores superiores a R$ 1 milhão.\n( ) Empresas estrangeiras podem ser equiparadas às ME e EPP, basta possuírem filial registrada no Brasil.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F – V – F.",
+   "V – V – F – F – F.",
+   "F – V – V – F – V.",
+   "F – F – F – V – V.",
+   "V – V – V – F – F."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-32",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre modalidades de licitação dispensa e inexigibilidade conforme a Lei nº 14.133/2021, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) A inexigibilidade de licitação ocorre quando há inviabilidade de competição, como em casos de exclusividade de fornecedor comprovada por documento idôneo.\n( ) O pregão eletrônico é vedado para a contratação de bens comuns e serviços comuns de engenharia.\n( ) A concorrência é a modalidade obrigatória para obras e serviços de engenharia com valor superior a R$ 330.000,00.\n( ) A dispensa de licitação é permitida quando o valor do contrato não ultrapassa os limites definidos pela Lei nº 14.133/2021, como R$ 100.000,00 para obras de engenharia.\n( ) A inexigibilidade também pode ser aplicada para contratações emergenciais de serviços essenciais.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F – F – V.",
+   "V – V – F – V – F.",
+   "F – F – V – V – V.",
+   "V – F – V – F – F.",
+   "V – F – F – V – F."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-33",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A empresa XYZ apresentou os seguintes dados financeiros para o ano de 2024:\n• Receita líquida de vendas: R$ 2.500.000.\n• Custos das mercadorias vendidas (CMV): R$ 1.200.000.\n• Despesas operacionais: R$ 450.000.\n• Impostos sobre vendas: 15% sobre a receita líquida.\n• Juros sobre empréstimos: R$ 100.000.\nCom base nesses dados, calcule o lucro operacional antes dos impostos (LOAI).",
+  "options": [
+   "R$ 850.000.",
+   "R$ 950.000.",
+   "R$ 1.000.000.",
+   "R$ 1.150.000.",
+   "R$ 1.200.000."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-34",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A empresa ABC apresentou os seguintes dados para o exercício de 2024:\n• Ativo não circulante: R$ 3.000.000.\n• Passivo circulante: R$ 1.200.000.\n• Passivo não circulante: R$ 1.000.000.\n• Patrimônio líquido: R$ 1.800.000.\n• Receita operacional líquida: R$ 2.000.000.\nCom base nesses dados e considerando a necessidade de fechamento do balanço, calcule o Índice de Liquidez Corrente (ILC).",
+  "options": [
+   "0,4.",
+   "0,83.",
+   "1,5.",
+   "2,5.",
+   "3,0."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-36",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Demonstração do Fluxo de Caixa (DFC) é um relatório contábil essencial para a análise financeira das empresas. Conforme CPC 03 (R2), analise as seguintes assertivas relacionadas ao método direto de elaboração do fluxo de caixa e seus aspectos contábeis:\nI. Detalha as principais fontes de recebimentos e pagamentos do período.\nII. Exige o uso obrigatório da Demonstração do Valor Adicionado (DVA).\nIII. Apresenta o fluxo de caixa das atividades operacionais sem reconciliação com o lucro líquido.\nIV. É amplamente recomendado por normas contábeis internacionais, como as IFRS.\nV. Omite o impacto de juros pagos e recebidos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e IV.",
+   "Apenas II e III.",
+   "Apenas I, III e V.",
+   "Apenas I, IV e V.",
+   "Apenas II, IV e V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-37",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As operações de encerramento do exercício financeiro envolvem ajustes e lançamentos contábeis essenciais para a correta apuração do resultado. Considerando essas operações, qual dos procedimentos abaixo está INCORRETO?",
+  "options": [
+   "Reclassificação de despesas pagas antecipadamente para contas de ativo circulante.",
+   "Reconhecimento de receitas e despesas de competência do exercício, ainda que não pagas ou recebidas.",
+   "Provisão para perdas estimadas em contas a receber.",
+   "Transferência de lucros acumulados diretamente para reservas de lucros sem aprovação em assembleia.",
+   "Apropriação de despesas com depreciação e amortização conforme o uso do ativo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-38",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Durante o encerramento do exercício, a empresa precisa calcular o lucro líquido e realizar a distribuição de dividendos obrigatórios. Com base na legislação societária brasileira e nas normas contábeis, qual das etapas abaixo NÃO faz parte desse processo?",
+  "options": [
+   "Ajustes de resultado do exercício para incorporar receitas e despesas diferidas.",
+   "Constituição de reserva legal com base no lucro líquido ajustado.",
+   "Cálculo de dividendos obrigatórios com base no lucro líquido ajustado às destinações legais.",
+   "Reconhecimento de créditos tributários decorrentes de prejuízos fiscais acumulados.",
+   "Apropriação do imposto de renda e contribuição social sobre o lucro líquido."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrogranderscontador-2025-40",
+  "exam": "cerrogranderscontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "No contexto do fluxo de caixa, as atividades operacionais, de investimento e de financiamento são classificadas para demonstrar a geração e o uso de recursos. Considerando essa estrutura, relacione a Coluna 1 à Coluna 2, associando as operações às suas respectivas características.\nColuna 1\n1. Investimento.\n2. Financiamento.\n3. Operacional.\nColuna 2\n( ) Pagamento de dividendos aos acionistas.\n( ) Aquisição de máquinas e equipamentos para uso na produção.\n( ) Recompra de ações próprias pela empresa.\n( ) Pagamento de fornecedores por mercadorias adquiridas para revenda.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "2 – 1 – 3 – 2.",
+   "2 – 3 – 1 – 3.",
+   "1 – 3 – 2 – 1.",
+   "3 – 2 – 1 – 1.",
+   "2 – 1 – 2 – 3."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.003_Ccontador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ }
+]

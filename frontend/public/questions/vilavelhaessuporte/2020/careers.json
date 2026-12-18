@@ -1,0 +1,209 @@
+[
+ {
+  "id": "vilavelhaessuporte-2020-31",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A transformação criptográfica de uma unidade de dados que permite que um destinatário da unidade de dados comprove a origem e a integridade da unidade de dados e proteja-se contra falsificação é chamada de:",
+  "options": [
+   "cifragem.",
+   "preenchimento de tráfego.",
+   "certificação digital.",
+   "assinatura digital.",
+   "integridade de dados."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-32",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao escopo de um Firewall, considere as afirmativas:\nI - Um Firewall define um único ponto de estrangulamento que mantém usuários não autorizados fora da rede protegida, proíbe que serviços potencialmente vulneráveis entrem ou saiam da rede e oferece proteção contra diversos tipos de ataques de falsificação e roteamento IP.\nII - Um Firewall oferece um local para monitorar eventos relacionados à segurança. Auditorias e alarmes podem ser implementados no sistema de Firewall.\nIII - O Firewall protege contra transferência de programas ou arquivos infectados com vírus.\nEstá(ão) correta(s):",
+  "options": [
+   "somente I.",
+   "somente II.",
+   "somente III.",
+   "somente II e III.",
+   "somente I e II."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-34",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "São componentes estruturais de um processador:",
+  "options": [
+   "unidade de controle, unidade lógica e aritmética e unidade de entrada e saída",
+   "unidade de controle, unidade de entrada e saída e registradores",
+   "unidade de controle, unidade de memória e unidade de entrada e saída",
+   "unidade de controle, unidade de memória e registradores",
+   "unidade de controle, unidade lógica e aritmética, registradores"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-35",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao DNS (Domain Name System):\nI - O DNS utiliza o protocolo UDP.\nII - Um Host com um único nome DNS pode ter vários endereços IP.\nIII - O DNS é extremamente importante para o funcionamento da Internet, a sua função é mapear nomes simbólicos de máquinas em endereços IP, e também ajudar a localizar pessoas, recursos, serviços ou objetos em geral.\nEstá(ão) correta(s):",
+  "options": [
+   "somente I.",
+   "somente II.",
+   "somente III.",
+   "somente II e III.",
+   "somente I e II."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-39",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O IP de uma máquina é 130.72.53.228. Sabendo-se que a máscara de sub-rede é 255.255.255.224, qual a quantidade máxima de hosts que esta sub-rede pode ter?",
+  "options": [
+   "32",
+   "16",
+   "64",
+   "30",
+   "36"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-42",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O dispositivo que opera na camada de enlace de dados, examinando o endereço desta camada para fazer o roteamento é chamado de:",
+  "options": [
+   "roteador.",
+   "modem.",
+   "repetidor.",
+   "ponte.",
+   "hub."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-43",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao mecanismo de autenticação chamado de Assinatura Digital, considere as afirmativas:\nI - A assinatura digital deve ser um padrão de bits que depende da mensagem que está sendo assinada.\nII - A assinatura digital deve usar algumas informações exclusivas do remetente, para evitar falsificação e negação.\nIII - Deve ser difícil reconhecer a assinatura digital.\nEstá(ão) correta(s):",
+  "options": [
+   "somente I.",
+   "somente II.",
+   "somente III.",
+   "somente II e III.",
+   "somente I e II."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-45",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A ________ é uma rede sobreposta à rede pública, mas com a maioria das propriedades de rede privada. A opção correta para completar a lacuna é:",
+  "options": [
+   "ATM",
+   "VPN",
+   "WAN",
+   "VLAN",
+   "PSTN"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaessuporte-2020-48",
+  "exam": "vilavelhaessuporte",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Suporte",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação aos programas maliciosos (malwares), os programas autônomos que se replicam e se propagam por redes de computadores, sem a ajuda das pessoas são chamados de:",
+  "options": [
+   "vírus.",
+   "verme (Worm).",
+   "bomba lógica (Logic Bomb).",
+   "cavalo de Tróia (Trojan Horse).",
+   "backdoor (Trapdoor)."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-162.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ }
+]

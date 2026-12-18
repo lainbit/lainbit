@@ -1,0 +1,596 @@
+[
+ {
+  "id": "casadamoedatecnico-2024-1",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, uma das causas dos altos níveis do efeito estufa é o",
+  "options": [
+   "alagamento das cidades",
+   "aumento das chuvas",
+   "desmatamento das florestas",
+   "entupimento de bueiros",
+   "esvaziamento dos rios"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-2",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, o derretimento das calotas polares é provocado por",
+  "options": [
+   "alteração nos níveis de chuva",
+   "intensificação do aquecimento global",
+   "aumento do nível dos oceanos",
+   "falta de infraestrutura das cidades",
+   "frequência maior de inundações"
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-3",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "O autor afirma, explicitamente, ao final do texto, que a responsabilidade pela reversão do aquecimento da Terra cabe aos",
+  "options": [
+   "cidadãos",
+   "cientistas",
+   "indígenas",
+   "professores",
+   "governantes"
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-6",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "A vírgula está empregada de acordo com as exigências da norma-padrão da língua portuguesa em:",
+  "options": [
+   "Nos últimos dez anos as temperaturas da Terra, ficaram mais altas do que no século passado.",
+   "As atividades humanas que emitem gases de efeito estufa, foram as causadoras do aquecimento global.",
+   "Devemos nos perguntar, o que podemos fazer para reduzir o impacto da mudança climática.",
+   "Ao provocar acúmulo de mais vapor de água na atmosfera, as temperaturas mais altas e os mares mais quentes provocam furacões e chuvas torrenciais.",
+   "O aumento das temperaturas da Terra, provoca a ocorrência de secas e incêndios florestais."
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-9",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com as convenções da norma-padrão da língua portuguesa, a palavra que está grafada corretamente é",
+  "options": [
+   "acusação",
+   "autorisação",
+   "paralização",
+   "tranzação",
+   "utilisação"
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-10",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Mudanças climáticas e enchentes no Brasil:"
+   },
+   {
+    "text": "qual é sua relação?"
+   },
+   {
+    "text": "Atualmente, muito se ouve falar acerca de aquecimento global. O aquecimento global é, em resumo, o aumento da temperatura média do planeta que se dá por meio do efeito estufa. Esse é um fenômeno natural responsável pela manutenção da temperatura na Terra, porém, devido ao aumento da poluição, das queimadas e do desmatamento, o efeito estufa está ocorrendo em níveis muito acima do ideal."
+   },
+   {
+    "text": "Em razão dos altos níveis do efeito estufa, o aquecimento global se intensifica, causando o derretimento de calotas polares (regiões cobertas por gelo, localizadas nas duas extremidades da Terra), aumento no número de queimadas naturais, desertificação de áreas e alterações nos níveis de chuva por todo o globo terrestre."
+   },
+   {
+    "text": "Essas mudanças climáticas causadas pelo efeito estufa geram alterações nos níveis de chuva, resultando em uma elevação em determinada região. Tal aumento, ocorrendo concomitantemente à poluição e à falta de infraestrutura nas cidades, resulta no aumento de enchentes, inundações e alagamentos."
+   },
+   {
+    "text": "As enchentes são fenômenos naturais. Elas ocorrem a partir do aumento do volume de água dos rios. Assim como as enchentes, as inundações também são fenômenos naturais e podem ser definidas como o transbordamento de água em um espaço. Já os alagamentos podem ser descritos como um acúmulo de água que não escoou, seja em zonas urbanas, acarretado pelo entupimento de bueiros, ou em zonas naturais, causado pela baixa capacidade de absorção de água pelo solo."
+   },
+   {
+    "text": "Em zonas urbanas, as enchentes causam danos a casas e comércios, provocando destruição da estrutura destes e de outros bens materiais, como camas, geladeiras e fogões. Em casos mais graves, a força das águas pode acarretar o desmoronamento, além de contribuir para a proliferação de doenças, como, por exemplo, a leptospirose."
+   },
+   {
+    "text": "As mudanças climáticas causadas pelo efeito estufa e pelo aquecimento global estão cada vez mais perceptíveis e prejudiciais a toda a vida na Terra. Logo, cabe a nós, cidadãos, tomarmos as atitudes necessárias para revertermos essa preocupante realidade de forma que possamos garantir um futuro melhor para nós e para as próximas gerações, visando sempre à sustentabilidade e à consciência socioambiental."
+   },
+   {
+    "text": "Disponível em: https://www.florajunior.com/post/mudan%C3%A7 as-clim%C3%A1ticas-e-enchentes-no-brasil-qual-sua-rela%C3%A7%C3%A3o. Acesso em: 18 jan. 2024. Adaptado.",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com a norma-padrão da língua portuguesa, a palavra corretamente acentuada está no seguinte trecho:",
+  "options": [
+   "Todos crêem na mudança de postura do público.",
+   "É preciso que todos dêem as mãos para que os objetivos sejam alcançados.",
+   "Eu sempre perdôo os meus amigos.",
+   "O vôo foi cancelado devido a problemas técnicos.",
+   "Eles vêm sendo apontados como favoritos nas pesquisas."
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-16",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Dois grupos de aventureiros planejam fazer a travessia de 240 km entre Rio Grande e Chuí que é feita pelas praias do Cassino, do Hermenegildo e de Barra do Chuí. Um grupo fará a travessia caminhando em 8 dias, o outro grupo fará a travessia de bicicleta percorrendo 40 km por dia.\nPara que os dois grupos cheguem no final juntos, quantos dias o grupo que usa bicicleta deve esperar antes de iniciar o trajeto?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-17",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma academia de ginástica tem uma estratégia para aumentar sua receita, elevando a anuidade e o número de alunos. Hoje a academia tem 300 alunos e pretende receber mais 40 alunos por ano. Além disso, planeja aumentar a anuidade, que hoje é R$ 5.000,00, em R$ 100,00 por ano.\nSe a estratégia funcionar, a receita total R em x anos será expressa por",
+  "options": [
+   "R = 1500000 + 140 x",
+   "R = 1500000 + 4000 x",
+   "R = 5000 + 4000 x + 30 x²",
+   "R = 5000 + 230000 x + 4000 x²",
+   "R = 1500000 + 230000 x + 4000 x²"
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-18",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere um conjunto com 100 bolinhas distintas: uma de 1 g, uma de 2 g, uma de 3 g e assim por diante, até uma última de 100 g. Deseja-se selecionar três bolinhas, obrigatoriamente distintas, de modo que a soma de suas massas seja igual a 120 g.\nQuantos conjuntos de três bolinhas satisfazem a condição acima?",
+  "options": [
+   "941",
+   "1060",
+   "1105",
+   "1317",
+   "2031"
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-19",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um dado comum é um cubo com faces equiprováveis numeradas de 1 a 6. Um jogador lança simultaneamente 4 dados comuns: um vermelho e três brancos.\nQual é a probabilidade de que o número sorteado no dado vermelho seja maior ou igual a cada um dos números sorteados nos dados brancos?",
+  "options": [
+   "1/4",
+   "11/36",
+   "23/72",
+   "49/144",
+   "53/1296"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-20",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma bola é arremessada para cima verticalmente com uma velocidade de 40 m/s. A bola estava inicialmente a 2 m acima do solo. A altura h, em metros, no instante t, em segundos, da bola é dada por h(t) = –5t² + 40t + 2.\nPor quantos segundos a bola estará acima de 77 m?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-21",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma vitrine de uma loja estão expostos 5 camisas, 2 calças, 1 saia e 2 pares de sapatos.\nDe quantas maneiras diferentes é possível um cliente se vestir usando 3 peças, sem usar saia e calça ao mesmo tempo?",
+  "options": [
+   "10",
+   "15",
+   "30",
+   "35",
+   "40"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-22",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um contrato de uma companhia telefônica prevê a cobrança mensal de R$ 42,00 mais 40 centavos por minuto de ligação. Em novembro de 2023, foi cobrado de um cliente o valor de R$ 168,00.\nQuantos minutos de ligação esse cliente utilizou nesse mês?",
+  "options": [
+   "40",
+   "42",
+   "126",
+   "315",
+   "1680"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-25",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere a equação:\n4ˣ – 5.2ˣ – 6 = 0\nQuantas soluções reais distintas tem essa equação?",
+  "options": [
+   "0, ou seja, não existe nenhuma solução real",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-26",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma pessoa que não exerce atividade remunerada contribui ao INSS facultativamente pagando 11% do salário mínimo nacional por mês. Em 2023, o salário mínimo nacional era R$ 1.302,00 nos quatro primeiros meses e R$ 1.320,00 nos demais meses do ano.\nQuanto essa pessoa pagou, em reais, ao INSS, em 2023?",
+  "options": [
+   "288,42",
+   "718,08",
+   "1.311,00",
+   "1.734,48",
+   "1.918,40"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-27",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A relação entre as escalas termométricas Fahrenheit, símbolo F, e Celsius, símbolo C, é dada por F=9C/5+32.\nUm aumento da temperatura em 1 grau Celsius significa um aumento de quantos graus Fahrenheit?",
+  "options": [
+   "0",
+   "32",
+   "9/5",
+   "73/2",
+   "100"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-29",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um conjunto de medidores de cozinha com 8 peças, a menor peça tem capacidade de 1,25 mililitro. Nesse conjunto, colocando-se as peças em ordem crescente de capacidade, cada peça tem o dobro da capacidade da anterior.\nQuantos mililitros cabem nas 8 peças juntas?",
+  "options": [
+   "318,75",
+   "158,75",
+   "122,25",
+   "85,50",
+   "82,25"
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ },
+ {
+  "id": "casadamoedatecnico-2024-30",
+  "exam": "casadamoedatecnico",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Técnico de Segurança",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um investimento bancário paga 1% a juros compostos a cada mês e cobra 10% de taxa sobre os rendimentos, uma única vez no dia do resgate.\nAplicando-se R$ 20.000,00 nesse investimento, qual será o valor do resgate, em reais, após 3 meses?",
+  "options": [
+   "20.500,00",
+   "20.460,60",
+   "20.545,42",
+   "20.560,40",
+   "20.606,02"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/9d626907-6c73-4916-84e2-a9607cee3f8a.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/9/conteudos/e81a2238-c294-4cf6-9d44-44d393428c08.pdf"
+ }
+]

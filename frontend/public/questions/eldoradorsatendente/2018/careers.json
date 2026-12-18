@@ -1,0 +1,504 @@
+[
+ {
+  "id": "eldoradorsatendente-2018-1",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Após ler o texto, qual das perguntas abaixo NÃO pode ser respondida por ele?",
+  "options": [
+   "No que se concentra a pesquisa?",
+   "Qual a descoberta da pesquisa em relação à mortalidade entre adultos?",
+   "Quantos pessoas do sexo masculino participaram da pesquisa?",
+   "Quantas pessoas, mais ou menos, foram estudadas pela pesquisa?",
+   "Em que país foi realizada a pesquisa?"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-2",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Depois de ler o texto e compreender o seu tema, é correto afirma que:",
+  "options": [
+   "Dormir mais nos finais de semana não traz benefícios.",
+   "A pesquisa estudou o mesmo que outras pesquisas já haviam mostrado.",
+   "Somente o sono foi usado como fator relevante na pesquisa.",
+   "É possível compensar o sono perdido durante a semana no final de semana.",
+   "Dormir muito, assim como dormir pouco, pode elevar a taxa de mortalidade."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-7",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “óbitos” contém o mesmo número de sílabas que a palavra:",
+  "options": [
+   "Líder.",
+   "Adultos.",
+   "Taxa.",
+   "Longo.",
+   "Exatidão."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-8",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “tabagismo” é grafada com ‘G’, assim como a palavra:",
+  "options": [
+   "Gara_em.",
+   "Lison_eiro.",
+   "Gor_eta.",
+   "Lo_ista.",
+   "Berin_ela."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-9",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual das palavras abaixo apresenta o encontro de duas consoantes?",
+  "options": [
+   "Calejados.",
+   "Dias.",
+   "Saúde.",
+   "Curioso.",
+   "Porque."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-10",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dormir até tarde no fim de semana faz você viver mais"
+   },
+   {
+    "text": "Por Ingrid Luisa"
+   },
+   {
+    "text": "Não, aquela velha história de compensar o sono perdido durante os dias úteis no fim de semana ainda não é verdade. Mas uma pesquisa realizada na Suécia, que estudou mais de 38 mil adultos, concluiu que dormir mais nos dias de folga pode salvar você de uma morte precoce."
+   },
+   {
+    "text": "Estamos calejados de ver estudos que examinam a relação entre sono e saúde, mas essa nova pesquisa se concentra na relação entre o sono dos dias de semana e o do fim de semana. E isso é algo que não é levado em consideração em muitas outras pesquisas: “Eu suspeitava que poderia haver alguma modificação se você incluísse também o fim de semana de sono ou o sono de folga”, diz Torbjörn Akerstedt, líder do estudo."
+   },
+   {
+    "text": "Os cientistas descobriram uma taxa de mortalidade 65% mais alta entre adultos (com menos de 65 anos) que dormem durante 5 horas (ou menos) nos 7 dias da semana, comparando com aqueles que dormem de 6 a 7 horas. O curioso vem justamente em relação ao sono no final de semana pessoas que dormem pouco durante os dias úteis, mas que têm uma soneca longa nos dias de folga (no mínimo 8 horas) não tiveram aumento no risco de morte."
+   },
+   {
+    "text": "Esses dados seguem os registros de óbitos ao longo de 13 anos (1997 a 2010) – é importante observar que o comportamento do sono foi medido apenas uma vez, no início desse período. Fatores como sexo, índice de massa corporal, tabagismo e atividade física também foram levados em consideração na pesquisa – para os cientistas terem maior exatidão da influência do sono nas ocorrências."
+   },
+   {
+    "text": "Outro dado relevante diz que os dorminhocos que ficaram mais de 9 horas na cama por noite também tiveram uma taxa de mortalidade maior que a galera que dorme de 6 a 7 horas todos os dias. Os autores do estudo afirmam que isso ocorre porque mais tempo na cama está relacionado a outros problemas de saúde."
+   },
+   {
+    "text": "Stuart Peirson, especialista em sono da Universidade de Oxford, falou ao jornal The Guardian que os requisitos de sono variam de pessoa para pessoa, é um fator genético, mas afirmou que a “dívida de sono” precisa ser “paga”. E é uma boa ideia tentar tirar o atraso no sábado e no domingo."
+   },
+   {
+    "text": "(https://super.abril.com.br/comportamento/dormir-ate-tarde-no-fim-de-semana-faz-voce-viver-mais/– Adaptação)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a palavra que tem dígrafo, ou seja, duas letras que emitem um mesmo som.",
+  "options": [
+   "Precisa.",
+   "Folga.",
+   "Saúde.",
+   "Dorminhocos.",
+   "Exatidão."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-26",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma sentença declarativa fechada, denominada de proposição, é uma afirmação com sujeito próprio ou determinado. Com base nessa informação, assinale a alternativa que apresenta uma proposição.",
+  "options": [
+   "Qual a capital do estado do Rio Grande do Sul?",
+   "Bom dia!",
+   "O estado do Rio Grande do Sul é banhado pelo Oceano Atlântico.",
+   "Maria desligue a televisão ao sair da sala.",
+   "Todos os municípios do estado do Rio Grande do Sul têm postos de saúde."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-27",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Os conetivos lógicos chamados de conetivos são um dos componentes da álgebra proposicional. A partir dos conetivos formamos as proposições compostas. A alternativa que apresenta uma sentença composta falsa é:",
+  "options": [
+   "Dois é número natural par ou ímpar.",
+   "Se seis é número natural par então seis é divisível por dois.",
+   "Cinco não é número natural par.",
+   "Dois é número natural par e não é primo.",
+   "Se cinco não é número natural par então cinco é número natural ímpar."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-28",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Analise as sentenças compostas abaixo:\nI. Se cinco é maior que dois então cinco é maior que nove.\nII. Doze é número par, portanto doze dividido por dois tem resto igual a zero.\nIII. Quinze é divisível por três, logo quinze dividido por três tem resto igual a zero.\nA alternativa correta para as proposições compostas verdadeiras é:",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-29",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A alternativa que completa a sequência dos números 4 – 5 – 7 – 14 – 15 – 17 – 24 – 25 é:",
+  "options": [
+   "34.",
+   "27.",
+   "29.",
+   "37.",
+   "45."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-31",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Três alunos: Artur, Daniel e Flávio são namorados de Marina, Cláudia e Beatriz, mas desconhecemos quem é namorado de quem. Os rapazes são torcedores do Grêmio, Flamengo e Internacional, mas também não sabemos a qual time eles são torcedores. Com base nas afirmações verdadeiras abaixo, assinale a alternativa correta.\n• O gremista namora com a Beatriz.\n• Flávio é colorado.\n• Cláudia não namora com Flávio.\n• Daniel não é gremista.",
+  "options": [
+   "Daniel é torcedor do Flamengo e namora a Marina.",
+   "Flávio é torcedor do Grêmio e namora a Cláudia.",
+   "Artur é torcedor do Grêmio e namora a Beatriz.",
+   "Flávio é torcedor do Internacional e namora a Cláudia.",
+   "Artur é torcedor do Internacional e namora a Marina."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-32",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a sequência numérica de números inteiros: 2, 18, 30, 60. A sentença aberta para descrever a verdade desses números é:",
+  "options": [
+   "Existe um número negativo na sequência numérica.",
+   "Algum número da sequência numérica é igual a 15.",
+   "Todos os números da sequência numérica são ímpares.",
+   "Todos os números da sequência numérica são maiores que dez.",
+   "Todos os números da sequência numérica são pares."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-34",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Assinale o termo que está fora do contexto para identificarmos uma proposição na frase abaixo:\nJOGO DE FUTEBOL TERMINOU MÚSICA EMPATADO.",
+  "options": [
+   "Jogo.",
+   "Música.",
+   "Futebol.",
+   "Terminou.",
+   "De"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ },
+ {
+  "id": "eldoradorsatendente-2018-35",
+  "exam": "eldoradorsatendente",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Atendente de Creche",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Supondo que: Carmen é enfermeira ou professora. Contudo Carmem não é enfermeira, e gosta de trabalhar na escola, é verdade que:",
+  "options": [
+   "Carmen é professora e gosta de trabalhar na escola.",
+   "Carmen não é professora e gosta de trabalhar na escola.",
+   "Carmen é professora e não gosta de trabalhar na escola.",
+   "Carmen não é professora e não gosta de trabalhar na escola.",
+   "Carmen não é professora e não é enfermeira."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0474.035_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=474"
+ }
+]

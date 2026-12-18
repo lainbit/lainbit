@@ -1,0 +1,796 @@
+[
+ {
+  "id": "paraisosulrsoperario-2022-2",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Após a leitura do texto, pode-se afirmar que:",
+  "options": [
+   "O uso da urna eletrônica nas eleições é arriscado e pode comprometer negativamente o processo eleitoral.",
+   "A urna eletrônica não inclui pessoas analfabetas e deficientes visuais.",
+   "O Tribunal Superior Eleitoral era contra o uso de urnas eletrônicas nas eleições.",
+   "A urna eletrônica é uma ferramenta segura e confiável para a realização das eleições brasileiras.",
+   "Antes das urnas, a contagem dos votos era muito mais rápida."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-3",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as assertivas a seguir sobre o texto:\nI. Conforme o TSE, a urna eletrônica fez com que o número de votos inválidos tivesse uma queda de mais de 80%.\nII. Em 1996, os eleitores no Brasil inteiro utilizaram telefones para votar.\nIII. Desde o ano 2000, quando tivemos a primeira eleição 100% informatizada, a urna eletrônica modelo UE2000 não passou por mudanças.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-8",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta palavra oxítona.",
+  "options": [
+   "Porém.",
+   "Eletrônica.",
+   "Públicos.",
+   "Responsável.",
+   "Máquina."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-9",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que destaca corretamente a sílaba tônica da palavra.",
+  "options": [
+   "Hu-ma-nos.",
+   "Tri-bu-nal.",
+   "Pa-pel.",
+   "Ex-tre-ma-men-te.",
+   "Sis-te-ma."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-10",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a correta separação silábica da palavra “Suficiente”.",
+  "options": [
+   "Su-fi-cien-te.",
+   "Su-fi-ci-en-te.",
+   "Su-fici-ente.",
+   "Sufi-ci-ente.",
+   "Sufi-cien-te."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-11",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável.”, retirado do texto, há a ocorrência de:",
+  "options": [
+   "1 advérbio.",
+   "5 verbos.",
+   "4 artigos.",
+   "6 preposições.",
+   "4 adjetivos."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-12",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “exemplo” é escrita com X mas tem som de Z. Considerando essa informação, assinale a alternativa em que ocorra o mesmo caso.",
+  "options": [
+   "E_tensão.",
+   "Comple_o.",
+   "Má_imo.",
+   "E_ato.",
+   "Refle_ão."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-14",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quem criou a urna eletrônica? Veja a história do aparelho de votação"
+   },
+   {
+    "text": "Por Carlos Palmeira"
+   },
+   {
+    "text": "Apesar de ser uma tecnologia que completou 25 anos em 2021 a urna eletrônica ainda é alvo de polêmicas Parte da população brasileira e políticos discursam contra o equipamento e sugerem que ela não é segura o suficiente para garantir a lisura do processo eleitoral."
+   },
+   {
+    "text": "Apesar de a urna precisar de revisões constantes e melhorias em alguns processos, assim como qualquer dispositivo, o fato é que ela é um equipamento extremamente confiável. A cada eleição a máquina passa por vários testes públicos de segurança que demonstram como ela pode garantir que a vontade de mais de duzentos milhões de pessoas seja respeitada."
+   },
+   {
+    "text": "O Tribunal Superior Eleitoral (TSE), órgão responsável pelas eleições brasileiras e pela urna, explica que o primeiro Código Eleitoral do país já mostrava um anseio das autoridades por votações em formato eletrônico. Falando sobre o voto secreto, o artigo 57 do Decreto 21.076, de 24 de fevereiro de 1932, já previa o “uso das máquinas de votar, regulado oportunamente pelo Tribunal Superior [Eleitoral]”. Foi somente na década de 90, porém, que o projeto “andou” e ficou mais concreto. Em 1995, o TSE montou uma comissão técnica formada por especialistas do Instituto Nacional de Pesquisas Espaciais (Inpe) e do Centro Técnico Aeroespacial (CTA), duas entidades extremamente competentes. Para se ter uma ideia, o Inpe foi o responsável pelo primeiro satélite de Observação da Terra que é 100% brasileiro, por exemplo."
+   },
+   {
+    "text": "Desenvolvido em 1995, o Coletor Eletrônico de Votos, ou urna eletrônica, foi utilizado pela primeira vez em 1996. Como poucas pessoas tinham computador, a máquina tinha um layout de telefone, com a mesma disposição das teclas, tudo para facilitar o entendimento dos brasileiros e, como ainda estava em fase de testes e não tinha unidades para o Brasil todo, naquele ano um terço do eleitorado da época utilizou o equipamento."
+   },
+   {
+    "text": "Em 2000 foi realizada a primeira eleição 100% informatizada no país. Naquele ano foi utilizada a urna eletrônica modelo UE2000, que com variações e atualizações é o modelo que se baseia no equipamento atual."
+   },
+   {
+    "text": "O TSE decidiu trocar as votações de cédulas de papel pelas urnas eletrônicas por várias razões, dentre elas a falta de segurança e as fraudes. Além disso, a votação em papel tinha uma apuração muita lenta e com muitos erros humanos, já que a leitura dos votos era feita por pessoas."
+   },
+   {
+    "text": "Antes das urnas, era comum ouvir histórias de eleições em que parte da população brasileira votava em celebridades em forma de protesto ou simplesmente para tirar um sarro do processo eleitoral. O papel também oferecia problemas de acessibilidade para o povo, já que eleitores analfabetos e deficientes visuais, por exemplo, eram praticamente excluídos do processo democrático."
+   },
+   {
+    "text": "Além da segurança, agilidade, confiabilidade e privacidade, a urna eletrônica realizou a inclusão dos brasileiros. Desde o modelo UE2000 a tecnologia oferece ativações como sinal sonoro, possibilidade de inserção de fones de ouvido, números em sistema braile (para cegos) e mais. A peça também é responsável, por exemplo, por uma diminuição de 82% no número de votos inválidos, segundo o TSE."
+   },
+   {
+    "text": "(Disponível em: https://www.tecmundo.com.br/mercado/245906-criou-urna-eletronica-veja-historia-aparelho-votacao.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta dígrafo consonantal.",
+  "options": [
+   "Políticos.",
+   "Brasileira.",
+   "Comissão.",
+   "Centro.",
+   "Unidades."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-26",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com fundamento na Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "O direito de propriedade é garantido.",
+   "A propriedade atenderá a sua função social.",
+   "É vedado que a Lei estabeleça qualificação profissional para o exercício de qualquer profissão.",
+   "O direito de herança é garantido.",
+   "Não haverá tribunal de exceção."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-28",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Com base no Estatuto Nacional da Igualdade Racial, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) A incorporação de temas que incluam valores concernentes à pluralidade étnica e cultural da sociedade brasileira será incentivada pelo Poder Executivo Federal.\n( ) Políticas públicas capazes de promover o acesso da população negra à terra e às atividades produtivas no campo serão elaboradas e implementadas pelo poder público.\n( ) O acesso ao crédito para a pequena produção será assegurado com ações afirmativas para mulheres negras.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – V.",
+   "F – F – F.",
+   "V – F – F.",
+   "V – V – V.",
+   "V – F – V."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-29",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo os termos da Lei de Improbidade Administrativa, o mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ______________, afasta a responsabilidade por ato de improbidade administrativa.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "lícito",
+   "comprovado",
+   "regular",
+   "espontâneo",
+   "ilícito"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-30",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Com referência na Lei Maria da Penha, analise as assertivas abaixo:\nI. As medidas protetivas de urgência poderão ser pedidas pela ofendida.\nII. Será assegurada a toda mulher a oportunidade e facilidade para viver sob violência.\nIII. A Lei não protege o sofrimento psicológico sofrido pela mulher no âmbito doméstico e familiar.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-31",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Regina fez um bolo de chocolate, a receita solicitava ¾ de xícara de farinha. A forma correta de leitura da fração correspondente à quantidade de farinha é:",
+  "options": [
+   "Três quatro.",
+   "Três quartos.",
+   "Três quatro avos.",
+   "Três quartos avos.",
+   "Quatro terços."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-32",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Analise as sentenças abaixo e assinale a alternativa correta.",
+  "options": [
+   "O zero é divisor comum de todos os números naturais. Esta divisão sempre resulta em um número natural.",
+   "Os múltiplos de um número natural são finitos.",
+   "O maior divisor de um número natural é o próprio número natural.",
+   "O menor divisor do número 10 é o número 5.",
+   "Os divisores de um número natural são infinitos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-33",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O salário de Francisco é R$ 3.550,00 e ele reserva 1/5 do seu salário para o supermercado. Qual a porcentagem do salário de Francisco é gasta em supermercado?",
+  "options": [
+   "0,20%.",
+   "10%.",
+   "20%.",
+   "25%.",
+   "50%."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-34",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um concurso público inscreveram-se 780 candidatos. Sabendo que 2/5 dos inscritos foram aprovados, a quantidade de pessoas reprovadas foi:",
+  "options": [
+   "156.",
+   "312.",
+   "458.",
+   "468.",
+   "624."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-35",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Lucas e Daniel trabalham juntos em uma empresa de construção. Eles receberam R$ 20.000,00 por um serviço. Sabendo que Lucas realizou 3/8 do trabalho e que receberão o valor proporcional à parte trabalhada, quanto cada um receberá?",
+  "options": [
+   "Daniel receberá R$ 7.500 e Lucas R$ 12.500,00.",
+   "Daniel e Lucas receberão R$ 10.000,00 cada um.",
+   "Daniel receberá R$ 12.500 e Lucas R$ 8.000,00.",
+   "Daniel receberá R$ 7.000,00 e Lucas R$ 12.500,00.",
+   "Daniel receberá R$ 12.500,00 e Lucas R$ 7.500,00."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-36",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Sandro trabalha 8 horas por dia durante 5 dias por semana, Juliano trabalha duas horas a menos por dia durante 6 dias por semana. Em relação à quantidade de horas trabalhadas por Sandro e Juliano, em uma semana, podemos afirmar que:",
+  "options": [
+   "Sandro e Juliano trabalham a mesma quantidade de horas.",
+   "Sandro trabalha 2 horas semanais a mais que Juliano.",
+   "Juliano trabalha 2 horas a mais que Sandro por semana.",
+   "Sandro trabalha 4 horas semanais a mais que Juliano.",
+   "Juliano trabalhar 4 horas semanais a mais que Sandro."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-37",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma jarra de vidro, há 3/5 de suco de uva. Como Márcia gosta de seu suco mais fraco, adicionou 2/6 de água. A fração que representa a quantidade de líquido na jarra é:",
+  "options": [
+   "4/15.",
+   "8/30.",
+   "14/15.",
+   "15/14.",
+   "28/15."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-38",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Vítor é dono de uma empreiteira que foi contratada para fazer 4 obras. Sabendo que a empresa conta com 20 pedreiros, 8 eletricistas e 4 mestres de obras e que cada obra receberá o mesmo número de pedreiros, eletricistas e mestres de obras. A quantidade de pedreiros, eletricistas e mestres de obras que cada obra receberá é:",
+  "options": [
+   "6 pedreiros, 4 eletricistas e 1 mestre de obras.",
+   "5 pedreiros, 2 eletricistas e 2 mestres de obras.",
+   "5 pedreiros, 2 eletricistas e 1 mestre de obras.",
+   "6 pedreiros, 2 eletricistas e 2 metres de obras.",
+   "4 pedreiros, 2 eletricistas e 1 mestre de obras."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-39",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O resultado da expressão numérica 35 + (12 : 3 x 7) é:",
+  "options": [
+   "37.",
+   "53.",
+   "60.",
+   "63.",
+   "109."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ },
+ {
+  "id": "paraisosulrsoperario-2022-40",
+  "exam": "paraisosulrsoperario",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Operário",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "João e Pedro são amigos. João é casado e tem dois filhos. Pedro é solteiro e não tem filhos. João e Pedro trabalham na mesma empresa. João estuda à noite e Pedro faz um curso aos sábados e estuda à noite, sendo assim, é correto afirmar que:",
+  "options": [
+   "João e Pedro não se conhecem.",
+   "Tanto João quanto Pedro estudam.",
+   "Pedro e João têm filhos.",
+   "Pedro e João não trabalham na mesma empresa.",
+   "Tanto Pedro quanto João são casados."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0673.042_BASE_NFC_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=673"
+ }
+]

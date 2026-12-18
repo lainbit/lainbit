@@ -1,0 +1,117 @@
+[
+ {
+  "id": "novapalmarsagente-2020-16",
+  "exam": "novapalmarsagente",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Quanto de capital deve ser investido, sob regime de juros simples, para gerar juros de R$ 150,00, aplicado a uma taxa de 2% ao bimestre, durante 06 meses?",
+  "options": [
+   "R$ 2.000,00.",
+   "R$ 2.500,00.",
+   "R$ 3.000,00.",
+   "R$ 3.500,00.",
+   "R$ 4.000,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0527.027_BASE_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=527"
+ },
+ {
+  "id": "novapalmarsagente-2020-17",
+  "exam": "novapalmarsagente",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Samuel trabalha em uma metalúrgica e seu salário é baseado no valor-hora. Após um período de trabalho na empresa, ele recebeu um aumento de 15% e passou a receber R$ 9,20. O valor que Samuel recebia antes do aumento era de:",
+  "options": [
+   "R$ 7,82.",
+   "R$ 7,90.",
+   "R$ 8,00.",
+   "R$ 8,12.",
+   "R$ 8,20."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0527.027_BASE_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=527"
+ },
+ {
+  "id": "novapalmarsagente-2020-18",
+  "exam": "novapalmarsagente",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um supermercado, 180 pessoas foram indagadas sobre as duas frutas que deveriam ser postas em promoção: banana e/ou maçã. 165 pessoas disseram que deveria ser banana e 130 disseram que deveria ser maçã. Todos os entrevistados escolheram pelo menos uma e ninguém deixou de votar em pelo menos uma. A quantidade de pessoas que votaram nas duas opções foi de:",
+  "options": [
+   "100.",
+   "105.",
+   "110.",
+   "115.",
+   "120."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0527.027_BASE_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=527"
+ },
+ {
+  "id": "novapalmarsagente-2020-19",
+  "exam": "novapalmarsagente",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Quanto mede o raio de uma circunferência cujo perímetro possui 75,36 cm? (utilizar π=3,14)",
+  "options": [
+   "12.",
+   "14.",
+   "16.",
+   "18.",
+   "20."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0527.027_BASE_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=527"
+ },
+ {
+  "id": "novapalmarsagente-2020-20",
+  "exam": "novapalmarsagente",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as seguintes proposições:\nI. p ^ ~p\nII. p → q\nIII. p ↔ q\nIV. p v ~p\nQuais são tautologias?",
+  "options": [
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas IV.",
+   "Apenas I e II.",
+   "Apenas II e IV."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0527.027_BASE_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=527"
+ }
+]

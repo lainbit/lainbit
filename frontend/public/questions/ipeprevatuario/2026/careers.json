@@ -1,0 +1,163 @@
+[
+ {
+  "id": "ipeprevatuario-2026-36",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um especialista em previdência está utilizando o Windows 11 e deseja visualizar, em tempo real, o uso de CPU, memória, disco e rede. Para isso, qual guia do Gerenciador de Tarefas deve ser consultada?",
+  "options": [
+   "Desempenho.",
+   "Histórico de aplicativos.",
+   "Inicializar.",
+   "Detalhes.",
+   "Serviços."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-37",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando a organização de documentos sigilosos em um sistema de arquivos NTFS no Windows 10 ou 11, analise as assertivas a seguir:\nI. A guia Segurança, nas propriedades de uma pasta, permite definir permissões específicas para usuários e grupos.\nII. O atributo Somente leitura, por si só, substitui as permissões NTFS e impede a exclusão do arquivo por qualquer usuário.\nIII. A permissão de Gravação permite criar arquivos em uma pasta, mas não concede, isoladamente, o direito de excluir a própria pasta.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-38",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre práticas de segurança e privacidade no Google Chrome, analise as assertivas a seguir:\nI. O cadeado exibido na barra de endereços indica que a conexão entre navegador e servidor utiliza TLS, com proteção do tráfego em trânsito.\nII. A navegação anônima impede que o navegador registre histórico local e cookies da sessão, mas não garante anonimato total nem oculta necessariamente o IP do usuário.\nIII. O recurso Safe Browsing compara URLs acessadas com listas conhecidas de phishing e malware, podendo bloquear o acesso a páginas suspeitas.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-40",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma autarquia previdenciária pretende usar IA generativa integrada ao ambiente de escritório para resumir processos, sugerir minutas e apoiar a triagem inicial de demandas. Considerando os fundamentos de IA, os riscos de automação, a Lei Geral de Proteção de Dados Pessoais (LGPD) e a segurança da informação, analise as assertivas abaixo:\nI. Como a triagem inicial não produz decisão final, é dispensável o controle em relação ao viés, o registro de revisão humana e o tratamento de dados pessoais nos prompts.\nII. A utilização de IA generativa em apoio à análise pode ser admitida se houver minimização de dados, controles de acesso, validação humana efetiva, rastreabilidade das intervenções e vedação ao uso de conteúdo sigiloso em ferramenta externa sem salvaguardas contratuais e técnicas.\nIII. Modelos supervisionados eliminam riscos de viés discriminatório quando treinados com grande volume de dados históricos, razão pela qual a supervisão humana se torna facultativa.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-43",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma seguradora observa que o número de segurados que acionam o seguro em determinado ano pode ser modelado por uma distribuição binomial, uma vez que cada segurado representa um ensaio independente com apenas dois resultados possíveis (acionar ou não acionar o seguro), sendo a probabilidade de acionamento igual a 20% para todos os segurados. Considerando um grupo de cinco segurados independentes, a probabilidade de exatamente dois deles acionarem o seguro durante o ano é:",
+  "options": [
+   "0,4096.",
+   "0,2048.",
+   "0,1024.",
+   "0,0819.",
+   "0,0512."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-46",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considerando uma taxa de desconto de 10% ao ano e juros compostos, o valor presente de R$ 5.000,00 recebidos daqui a dois anos é:",
+  "options": [
+   "R$ 4.545,45.",
+   "R$ 4.500,00.",
+   "R$ 4.238,42.",
+   "R$ 4.132,23.",
+   "R$ 4.050,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipeprevatuario-2026-48",
+  "exam": "ipeprevatuario",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Especialista, Ciências Atuariais",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "De acordo com a Lei Complementar nº 109/2001, que dispõe sobre o Regime de Previdência Complementar, e com a Resolução CNPC nº 41/2021, que estabelece parâmetros para os planos administrados pelas Entidades Fechadas de Previdência Complementar (EFPC), analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Nos planos de Contribuição Definida (CD), o benefício programado é determinado em função do saldo acumulado em conta individual do participante, sendo esse saldo constituído pelas contribuições efetuadas e pela rentabilidade líquida dos investimentos, de modo que o risco financeiro é predominantemente suportado pelo participante.\n( ) Nos planos de Benefício Definido (BD), o valor do benefício é previamente estabelecido no regulamento do plano. Nessa modalidade, as contribuições são calculadas atuarialmente para garantir o financiamento dos compromissos futuros, podendo haver necessidade de contribuições extraordinárias em situações de déficit atuarial.\n( ) Nos planos de Contribuição Variável (CV), tanto a fase de acumulação quanto a fase de pagamento dos benefícios são estruturadas exclusivamente sob o regime financeiro de capitalização individual, inexistindo características típicas de planos de Benefício Definido.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – V.",
+   "V – F – F.",
+   "F – V – V.",
+   "V – V – F.",
+   "F – F – V."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.002_Ciencias_Atuariais_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ }
+]

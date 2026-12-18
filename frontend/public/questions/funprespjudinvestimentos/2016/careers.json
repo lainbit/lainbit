@@ -1,0 +1,832 @@
+[
+ {
+  "id": "funprespjudinvestimentos-2016-51",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "A respeito de finanças nos regimes de juros simples e compostos e da precificação de títulos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Um título prefixado, sem cupom e com vencimento em cinco anos possui duration modificada superior a cinco, caso a taxa de juros da operação seja de 25% ao ano.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-52",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "A respeito de finanças nos regimes de juros simples e compostos e da precificação de títulos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para uma operação com prazo de um ano, com taxa de juros anual e mesmo capital investido, os sistemas de juros simples e de juros compostos produzem o mesmo montante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-62",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito de risco e retorno e dos resultados clássicos relacionados à teoria de carteiras, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O desvio padrão esperado de um portfólio é calculado a partir da média aritmética ponderada do desvio padrão de cada ativo que compõe o portfólio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-63",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito de risco e retorno e dos resultados clássicos relacionados à teoria de carteiras, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O risco de um portfólio composto por dois ativos reduz-se à medida que o coeficiente de correlação entre esses ativos aumenta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-64",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito de risco e retorno e dos resultados clássicos relacionados à teoria de carteiras, julgue os seguintes itens."
+   }
+  ],
+  "statement": "O retorno esperado médio de um portfólio é calculado a partir da média aritmética ponderada dos ativos que o compõem.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-68",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que Z represente uma distribuição normal padrão, julgue os próximos itens."
+   }
+  ],
+  "statement": "O valor esperado da variável aleatória Z(Z – 1) é igual a 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-69",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Considerando que Z represente uma distribuição normal padrão, julgue os próximos itens."
+   }
+  ],
+  "statement": "A variável aleatória 5 × Z + 3 segue uma distribuição normal com média igual a 3 e variância igual a 5.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-86",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Os programas de BDR (Brazilian Depositary Receipts) podem ser patrocinados ou não pela companhia aberta, ou assemelhada, emissora dos valores mobiliários objeto do certificado de depósito. Com relação aos programas de BDR patrocinados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A negociação em mercado de balcão, mesmo não organizado, não é admitida no programa BDR patrocinado Nível III, mas é admitida em bolsa de valores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-88",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Os programas de BDR (Brazilian Depositary Receipts) podem ser patrocinados ou não pela companhia aberta, ou assemelhada, emissora dos valores mobiliários objeto do certificado de depósito. Com relação aos programas de BDR patrocinados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O registro do programa de BDR patrocinado Nível III será realizado quando a distribuição de valores mobiliários ocorrer unicamente no Brasil.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-89",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Os programas de BDR (Brazilian Depositary Receipts) podem ser patrocinados ou não pela companhia aberta, ou assemelhada, emissora dos valores mobiliários objeto do certificado de depósito. Com relação aos programas de BDR patrocinados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A companhia aberta, ou assemelhada, emissora dos valores mobiliários estará dispensada de registro na Comissão de Valores Mobiliários (CVM) se o programa BDR patrocinado por essa companhia for classificado como de Nível I.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-90",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às características formais dos derivativos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A margem de garantia constitui elemento fundamental dos contratos futuros e visa assegurar o cumprimento das obrigações assumidas pelos participantes, que são ajustadas diariamente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-91",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às características formais dos derivativos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Os contratos a termo são comumente negociados no mercado de balcão e geralmente são liquidados integralmente apenas no vencimento, não havendo a possibilidade de o vendedor sair da posição antes disso.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-92",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às características formais dos derivativos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Os contratos de swap consistem em acordos entre duas partes para a troca de risco de uma posição ativa (credora) ou de uma posição passiva (devedora), em data futura, conforme critérios preestabelecidos pelas bolsas de valores e com ajustes diários.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-93",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que concerne às características formais dos derivativos, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No modelo europeu, a opção de compra poderá ser exercida a qualquer momento, desde que antes da data de vencimento.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-94",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos títulos públicos e do tesouro direto, julgue os itens que se seguem.",
+    "kind": "source"
+   }
+  ],
+  "statement": "O Tesouro Direto é um programa do Tesouro Nacional desenvolvido em parceria com a BMF&F BOVESPA para a venda de títulos públicos federais, por meio da Internet, tanto para pessoas físicas quanto para pessoas jurídicas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-95",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos títulos públicos e do tesouro direto, julgue os itens que se seguem.",
+    "kind": "source"
+   }
+  ],
+  "statement": "A Nota do Tesouro Nacional série F (NTN-F) é um título com rentabilidade prefixada pela taxa interna de retorno (TIR) do fluxo de pagamentos dos cupons de juros e do deságio ou ágio sobre o valor nominal do título.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-96",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos títulos públicos e do tesouro direto, julgue os itens que se seguem.",
+    "kind": "source"
+   }
+  ],
+  "statement": "A rentabilidade da Nota do Tesouro Nacional série B Principal (NTN-B Principal) é composta por uma taxa anual pactuada no momento da compra mais a variação do Índice Nacional de Preços ao Consumidor (INPC).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-97",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos títulos públicos e do tesouro direto, julgue os itens que se seguem.",
+    "kind": "source"
+   }
+  ],
+  "statement": "Na LTN, assim como na LFT, o investidor recebe o rendimento apenas na data de vencimento do título, sendo determinada a rentabilidade da LTN pelo deságio do título e a da LFT pela variação da taxa do sistema especial de liquidação e de custódia (SELIC) diária registrada entre a data de liquidação da compra e a data de vencimento do título, acrescida, se houver, de ágio ou deságio no momento da compra.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-98",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos títulos públicos e do tesouro direto, julgue os itens que se seguem.",
+    "kind": "source"
+   }
+  ],
+  "statement": "A NTN-B paga ao investidor juros semestrais prefixados, que sofrem a incidência do imposto de renda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-99",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito das competências e atribuições do Conselho Monetário Nacional (CMN), do Banco Central do Brasil (BCB), da Comissão de Valores Mobiliários (CVM), da Superintendência Nacional de Previdência Complementar (PREVIC) e da Superintendência de Seguros Privados (SUSEP), julgue os próximos itens."
+   }
+  ],
+  "statement": "É competência do BCB conceder autorizações a instituições financeiras para serem transformadas, fundidas, incorporadas ou encampadas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-100",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito das competências e atribuições do Conselho Monetário Nacional (CMN), do Banco Central do Brasil (BCB), da Comissão de Valores Mobiliários (CVM), da Superintendência Nacional de Previdência Complementar (PREVIC) e da Superintendência de Seguros Privados (SUSEP), julgue os próximos itens."
+   }
+  ],
+  "statement": "Ao CMN compete definir a política a ser observada na organização e no funcionamento do mercado de valores mobiliários.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-101",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito das competências e atribuições do Conselho Monetário Nacional (CMN), do Banco Central do Brasil (BCB), da Comissão de Valores Mobiliários (CVM), da Superintendência Nacional de Previdência Complementar (PREVIC) e da Superintendência de Seguros Privados (SUSEP), julgue os próximos itens."
+   }
+  ],
+  "statement": "A PREVIC é responsável por autorizar a movimentação e liberação de bens e valores obrigatoriamente inscritos em garantia das reservas técnicas e do capital vinculado das sociedades seguradoras.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-102",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito das competências e atribuições do Conselho Monetário Nacional (CMN), do Banco Central do Brasil (BCB), da Comissão de Valores Mobiliários (CVM), da Superintendência Nacional de Previdência Complementar (PREVIC) e da Superintendência de Seguros Privados (SUSEP), julgue os próximos itens."
+   }
+  ],
+  "statement": "A CVM tem a responsabilidade de expedir normas para que demonstrações financeiras de emissores de ações sejam auditadas por auditor independente nela registrado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-103",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "A respeito das competências e atribuições do Conselho Monetário Nacional (CMN), do Banco Central do Brasil (BCB), da Comissão de Valores Mobiliários (CVM), da Superintendência Nacional de Previdência Complementar (PREVIC) e da Superintendência de Seguros Privados (SUSEP), julgue os próximos itens."
+   }
+  ],
+  "statement": "À SUSEP compete decretar a intervenção e liquidação extrajudicial de entidade fechada de previdência complementar, bem como nomear interventor ou liquidante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-104",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Investidor profissional é considerado investidor qualificado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-105",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Investidores não residentes são pessoas físicas ou jurídicas, incluindo-se os fundos ou outras entidades de investimento coletivo, com residência, sede ou domicílio no exterior e que investem no Brasil.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-107",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O imposto de renda incide regressivamente, até o limite de 10%, sobre os rendimentos decorrentes de investimentos em letra de crédito imobiliário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-108",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O certificado de recebíveis do agronegócio é um instrumento de captação de recursos destinados a financiar transações do mercado do agronegócio e é emitido com lastro em recebíveis originados, entre outros, de negócios entre produtores rurais, ou suas cooperativas e terceiros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-109",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "É permitido por lei que cédula de crédito bancário em favor de instituição domiciliada no exterior seja emitida em moeda estrangeira.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-110",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "No que se refere aos investidores qualificados e não residentes e aos títulos corporativos, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Cédula de crédito imobiliário deve ser emitida com garantia real e na forma escritural.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-111",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com relação às normas aplicáveis às entidades fechadas de previdência complementar (EFPC), julgue os próximos itens."
+   }
+  ],
+  "statement": "A definição do plano de aplicação de recursos é uma das competências do conselho fiscal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-114",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com relação às normas aplicáveis às entidades fechadas de previdência complementar (EFPC), julgue os próximos itens."
+   }
+  ],
+  "statement": "Os princípios do conservadorismo e da prudência norteiam a avaliação dos riscos identificados nas EFPC.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ },
+ {
+  "id": "funprespjudinvestimentos-2016-115",
+  "exam": "funprespjudinvestimentos",
+  "year": 2016,
+  "day": 1,
+  "booklet": "Cargo 6",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com relação às normas aplicáveis às entidades fechadas de previdência complementar (EFPC), julgue os próximos itens."
+   }
+  ],
+  "statement": "O equacionamento de déficit em plano de benefícios das EFPC poderá ser realizado mediante redução do valor dos benefícios, porém apenas daqueles a conceder.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/274FUNPRESP_JUD_006_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_16_JUD/arquivos/Gab_Definitivo_274FUNPRESP_JUD_006_01.pdf"
+ }
+]

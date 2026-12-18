@@ -1,0 +1,117 @@
+[
+ {
+  "id": "aebtecnologistati-2025-38",
+  "exam": "aebtecnologistati",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnologista (Tecnologia da Informação)",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Acerca da gestão de programas e da gestão de portfólio de projetos nas organizações, assinale a opção correta.",
+  "options": [
+   "O planejamento de programa de projetos se dá a partir dos níveis mais baixos, que levarão aos arranjos mais detalhados.",
+   "O sucesso do portfólio é medido de acordo com o atendimento das necessidades e dos benefícios esperados em sua alçada.",
+   "O interesse na estruturação do programa de projetos se insere na esfera operacional da organização.",
+   "O portfólio é um conjunto de projetos, programas e outros esforços que são agrupados para facilitar o atingimento dos objetivos estratégicos da organização.",
+   "As mudanças no portfólio são ajustadas mais em função das necessidades do gestor do que em função das demandas do mercado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/051_AEB_24_004_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/Gab_Definitivo_051_AEB_24_004_01.pdf"
+ },
+ {
+  "id": "aebtecnologistati-2025-39",
+  "exam": "aebtecnologistati",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnologista (Tecnologia da Informação)",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Determinado atributo de indicadores permite a construção de séries históricas devido à integridade em relação a fatores externos ou outras variáveis, possibilitando o acompanhamento das especificidades do projeto que foram selecionadas para monitoramento. Trata-se do atributo denominado",
+  "options": [
+   "representatividade.",
+   "disponibilidade.",
+   "sensibilidade.",
+   "tempestividade.",
+   "estabilidade."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/051_AEB_24_004_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/Gab_Definitivo_051_AEB_24_004_01.pdf"
+ },
+ {
+  "id": "aebtecnologistati-2025-47",
+  "exam": "aebtecnologistati",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnologista (Tecnologia da Informação)",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção que apresenta perspectivas consideradas originais do BSC (balanced scorecard).",
+  "options": [
+   "SMART e processos internos",
+   "KPI e processos internos",
+   "clientes e processos internos",
+   "finanças e SMART",
+   "clientes e KPI"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/051_AEB_24_004_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/Gab_Definitivo_051_AEB_24_004_01.pdf"
+ },
+ {
+  "id": "aebtecnologistati-2025-49",
+  "exam": "aebtecnologistati",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnologista (Tecnologia da Informação)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Assinale a opção cuja sigla corresponde a uma notação gráfica utilizada para a modelagem de processos de negócio.",
+  "options": [
+   "SIPOC",
+   "XML",
+   "SWOT",
+   "GUT",
+   "BPMN"
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/051_AEB_24_004_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/Gab_Definitivo_051_AEB_24_004_01.pdf"
+ },
+ {
+  "id": "aebtecnologistati-2025-51",
+  "exam": "aebtecnologistati",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnologista (Tecnologia da Informação)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A mensuração de indicadores de processos é",
+  "options": [
+   "um mecanismo de avaliação operacional de custos de TI que indica quais processos são onerosos ao negócio organizacional.",
+   "uma atividade que envolve coletar, analisar e relatar dados sobre o desempenho de uma organização e que ajuda a avaliar a eficiência, a eficácia e a qualidade dos processos organizacionais.",
+   "uma atividade que determina quais serão os processos monitorados dentro do que foi estabelecido pelas melhores práticas do ciclo PDCA (plan-do-check-act).",
+   "um método de alinhamento estratégico de negócio da organização com as melhores práticas de gerenciamento de serviços de TI.",
+   "uma estratégia organizacional que diz como a organização deve reportar à autoridade competente os incidentes de TI em função de sistemas de infraestrutura crítica."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/051_AEB_24_004_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AEB_24/arquivos/Gab_Definitivo_051_AEB_24_004_01.pdf"
+ }
+]

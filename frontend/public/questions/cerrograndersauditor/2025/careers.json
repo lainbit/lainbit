@@ -1,0 +1,209 @@
+[
+ {
+  "id": "cerrograndersauditor-2025-31",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Técnica de auditoria que objetiva verificar a compatibilidade entre o saldo das contas sintéticas com aqueles das contas analíticas ou o confronto dos registros mantidos pela entidade com elementos recebidos de fontes externas. Essa técnica é denominada:",
+  "options": [
+   "Conferência de cálculo.",
+   "Observação.",
+   "Entrevista.",
+   "Revisão analítica.",
+   "Conciliação."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-33",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre o planejamento de auditoria baseado em riscos, assinale a alternativa correta.",
+  "options": [
+   "Risco inerente é o nível de risco antes que quaisquer ações de mitigação de risco, como atividades de controle, sejam levadas em consideração.",
+   "Eventos com impacto positivo representam riscos, enquanto eventos com impacto negativo representam oportunidades.",
+   "Estatística é o nível de risco que uma organização está disposta a aceitar na busca de seus objetivos.",
+   "O auditor não deve avaliar os riscos para a consecução dos objetivos da organização, mesmo que a administração não avalie.",
+   "A perda não planejada de pessoas e habilidades importantes não pode afetar significativamente a organização."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-34",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre o uso da amostragem em auditoria, analise as assertivas a seguir:\nI. A escolha do tipo de amostragem é determinada pela finalidade do procedimento de auditoria, devendo ser considerado também o dever de fornecer informação baseada em evidência suficiente e apropriada e a necessidade de reduzir ou administrar o risco de chegar a conclusões inapropriadas.\nII. Devido às particularidades técnicas que envolvem a amostragem, o auditor deve dispor dos recursos e conhecimentos técnicos necessários para a escolha da estratégia adequada, sempre observando o princípio do zelo profissional e da proficiência.\nIII. Na definição de uma amostra, devem ser consideradas as características da população e ser determinado um tamanho de amostra que torne o risco de amostragem alto o suficiente para o atingimento dos objetivos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-35",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Conforme Jeronimo Rosário Tanan Pereira (2021): “a evidência ________ é aquela obtida dos exames de ofícios, contratos, documentos comprobatórios e informações prestadas por pessoas de dentro e de fora da entidade auditada”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "física",
+   "documental",
+   "testemunhal",
+   "analítica",
+   "sintética"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-36",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Segundo a norma de auditoria NBC TA 720/2016, “Se o auditor é requerido por lei ou regulamento de jurisdição específica a se referir a outras informações no seu relatório, utilizando modelo específico ou texto padrão, o relatório do auditor deve fazer referência às normas de auditoria (NBCs TA) somente se o seu relatório incluir, no mínimo”:\nI. Identificação das outras informações obtidas pelo auditor antes da data do seu relatório.\nII. Descrição das responsabilidades do auditor em relação às outras informações.\nIII. Declaração explícita endereçando o resultado do trabalho do auditor para esse propósito.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-37",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base na norma de auditoria NBC TA 705/2016, assinale a alternativa INCORRETA sobre a modificação da opinião do auditor independente.",
+  "options": [
+   "O auditor, ao formar uma opinião sobre as demonstrações contábeis, deve concluir se foi obtida segurança razoável de que elas, como um todo, estão livres de distorções relevantes.",
+   "Se a modificação for decorrente da impossibilidade de se obter evidência de auditoria apropriada e suficiente, o auditor não deve incluir as razões dessa impossibilidade.",
+   "Pode surgir distorção relevante nas demonstrações contábeis em relação à adequação e aplicação das políticas contábeis selecionadas ou adequação das divulgações nas demonstrações contábeis.",
+   "Em relação à adequação das divulgações, podem surgir distorções relevantes nas demonstrações contábeis quando, por exemplo, elas não incluem todas as divulgações exigidas pela estrutura de relatório financeiro aplicável.",
+   "A limitação no alcance da auditoria pode ser decorrente de circunstâncias que estão fora do controle da entidade."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-38",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Como dispõe a norma de auditoria NBC TA 540 (R2)/2019, em relação aos métodos, os procedimentos adicionais de auditoria devem abordar, EXCETO:",
+  "options": [
+   "Se o método é apropriado no contexto da estrutura de relatório financeiro aplicável e se as alterações no método utilizado em períodos anteriores são apropriadas, quando aplicável.",
+   "Se os julgamentos exercidos na seleção do método geram indicadores de possível tendenciosidade da administração.",
+   "Se os cálculos são aplicados de acordo com o método e são matematicamente exatos.",
+   "Se a integridade das premissas não significativas e dos dados foi mantida na aplicação do método aleatório.",
+   "Se o desenho do modelo atende ao objetivo de mensuração da estrutura de relatório financeiro aplicável, é apropriado nas circunstâncias e, se aplicável, as mudanças no modelo do período anterior são apropriadas nas circunstâncias."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-39",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Segundo o item A37 da norma de auditoria NBC TA 220(R3)/2021, “O envolvimento suficiente e apropriado durante todo o trabalho de auditoria quando procedimentos, tarefas ou ações foram designados a outros membros da equipe de trabalho pode ser demonstrado pelo sócio do trabalho de diversas maneiras”, inclusive:\nI. Informar as pessoas designadas sobre a natureza de suas responsabilidades e autoridade, o alcance do trabalho designado e os seus objetivos, e fornecer quaisquer outras instruções necessárias e informações relevantes.\nII. Dirigir e supervisionar os indivíduos designados.\nIII. Revisar o trabalho dos indivíduos designados para avaliar as conclusões obtidas.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ },
+ {
+  "id": "cerrograndersauditor-2025-40",
+  "exam": "cerrograndersauditor",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor Fiscal",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre os procedimentos analíticos em matéria de auditoria, analise as assertivas a seguir com base na norma de auditoria NBC TA 520/2009:\nI. À medida que aumenta o risco avaliado, diminui o valor da diferença considerado aceitável sem investigação adicional para se alcançar o nível desejado de evidência persuasiva.\nII. A confiabilidade dos dados é influenciada por sua fonte e natureza, e independe das circunstâncias em que foram obtidos.\nIII. Diferentes tipos de procedimentos analíticos normalmente fornecem idênticos níveis de segurança.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0964.002_AAuditor_Fiscal_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/964/publico/964_Edital_09-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_680fa4426578f.pdf"
+ }
+]

@@ -1,0 +1,1177 @@
+[
+ {
+  "id": "surubimpeauxadm-2023-1",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A mediana é uma medida de dispersão que indica o quão espalhados estão os dados em torno do valor central.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-2",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O juro simples é mais vantajoso para investimentos de longo prazo, pois os juros são calculados apenas sobre o capital inicial.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-3",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Demonstração do Resultado do Exercício (DRE) é uma demonstração contábil que apresenta as receitas, despesas e lucro ou prejuízo líquido de uma entidade durante um período contábil.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-5",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A mediana é sempre igual à média em um conjunto de dados simétrico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-7",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em uma planilha do Microsoft Excel, as células A1 até A6 foram preenchidas com os seguintes valores, respectivamente: 4, 6, 3, 8, 9, 9. Na célula C1, foi inserido o valor 4. Na célula E1, foi inserida a fórmula =SE(C1>MÉDIA(A1:A6);”pago”;”dívida”). Assim, é correto afirmar que na célula E1 foi exibida a palavra “pago”.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-8",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Fluxo de Caixa é uma ferramenta útil para prever a necessidade de financiamento de uma entidade no curto prazo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-12",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A técnica PERT (Program Evaluation and Review Technique) é usada principalmente para estimar os custos de um projeto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-14",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Nos cálculos de juros compostos, a frequência de capitalização (quantas vezes os juros são calculados e adicionados ao principal) não afeta o valor final dos juros ganhos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-15",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os ataques de phishing são sempre fáceis de detectar, pois envolvem mensagens de e-mail óbvias e maliciosas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-16",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em um empréstimo com juros simples, a taxa de juros permanece constante ao longo do tempo, enquanto em um empréstimo com juros compostos, a taxa pode variar.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-18",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O conceito de “taxa de juros efetiva” leva em consideração eventuais taxas adicionais ou encargos que podem afetar o montante total em um empréstimo com juros simples.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-20",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O BIOS (Sistema Básico de Entrada/Saída) é um software de baixo nível que controla o hardware do computador e inicializa o sistema operacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-23",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se todos os valores em um conjunto de dados tiverem a mesma frequência, não haverá moda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-25",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A função de controle é retroativa, o que significa que se concentra principalmente em corrigir erros e problemas após sua ocorrência.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-29",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Google Chrome e o Mozilla Firefox são ambos compatíveis com extensões e complementos que permitem aos usuários personalizar e estender a funcionalidade de seus navegadores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-32",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O poder regulamentar é um dos poderes administrativos que permite que a administração pública elabore normas e regulamentos para detalhar a aplicação das leis.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-33",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O 5S é uma metodologia que se concentra principalmente na redução de custos e não tem impacto direto na qualidade do trabalho.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-34",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A moda é influenciada por valores extremos (outliers) em um conjunto de dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-36",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A matriz GUT (Gravidade, Urgência e Tendência) é uma ferramenta usada para priorizar problemas de qualidade com base em sua gravidade, urgência e probabilidade de ocorrência.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-40",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Teoria da Contingência na administração afirma que não existe uma única abordagem universalmente válida para a gestão, e as práticas administrativas devem ser adaptadas às circunstâncias específicas de cada organização.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-41",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A moda pode ser calculada em conjuntos de dados contínuos, mas geralmente é mais aplicável a conjuntos de dados discretos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-42",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O planejamento tático está relacionado principalmente à alta administração e envolve decisões de longo prazo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-47",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Nos cálculos de juros compostos, o tempo é expresso em anos e a taxa de juros devem ser expressos na mesma unidade de tempo (por exemplo, taxa anual para tempo em anos).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-48",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O “Modo de Compatibilidade” no Windows permite executar aplicativos mais antigos que podem não ser compatíveis com versões mais recentes desse sistema operacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-49",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No intervalo de células B1 a B5 do Microsoft Excel, foram inseridos os seguintes dados: 4, 9, 12, 11, 45. Na célula D7 foi inserida a fórmula =MENOR(B1:B5;2). Assim, é correto afirmar que o número exibido em D7 foi 9.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-50",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A gestão da qualidade total (Total Quality Management – TQM) é uma abordagem que se concentra na qualidade do serviço final em detrimento das necessidades primárias de cada usuário dos serviços.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-51",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O planejamento estratégico é uma forma de planejamento que se concentra em curto prazo e em ações operacionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-52",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O poder vinculado é um dos poderes administrativos que confere à administração pública ampla discricionariedade na tomada de decisões.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-54",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No Balanço Patrimonial, o passivo circulante engloba as obrigações de longo prazo da entidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-56",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O método Scrum é uma estrutura de gerenciamento de projetos que se concentra em entregas contínuas de incrementos de produto, em vez de em um plano de projeto detalhado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-57",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O “Windows Defender” é um programa antivírus embutido nas versões mais recentes do sistema operacional Windows.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-59",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Tanto o Google Chrome quanto o Mozilla Firefox são navegadores de código aberto, o que significa que seu código-fonte é acessível publicamente e pode ser modificado por desenvolvedores externos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-61",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A taxa interna de retorno (TIR) de um investimento é a taxa de juros que torna o VPL desse investimento igual a zero.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-66",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A mediana é útil quando se deseja encontrar um valor que represente o ponto central dos dados e seja menos afetado por valores extremos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-67",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O uso de uma conexão VPN (Rede Virtual Privada) torna automaticamente todas as atividades na internet completamente seguras e anônimas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-70",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O valor presente líquido (VPL) de um projeto de investimento é calculado somando-se o fluxo de caixa inicial ao valor presente de todos os fluxos de caixa futuros, descontados a uma taxa apropriada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-78",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Joana quer calcular quantas laranjas são necessárias para produzir 2 litros de suco. Sabemos que 4 laranjas produzem 1 litro de suco. Portanto, o cálculo da proporção indica que são necessárias 8 laranjas para produzir 2 litros de suco.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-79",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O volume de um cilindro é igual ao raio ao quadrado vezes a altura vezes π (pi).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-80",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O volume de um prisma triangular é dado pela fórmula V = Bh, onde B é a área da base triangular e h é a altura do prisma.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-81",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Considerando a equação 3x + 5 = 14, é correto afirmar que o valor de x pode ser descoberto seguindo o seguinte raciocínio: 3x + 5 = 14; 3x = 14 – 5; 3x = 9; x = 9/3; x = 3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-84",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O montante no regime de juros compostos é dado pela fórmula M = P * (1 + i)^n, onde P é o capital inicial, i é a taxa de juros e n é o número de períodos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-86",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Heitor tem um capital inicial de R$ 1.000 que foi aplicado a uma taxa de juros de 10% ao ano, durante 5 anos. Utilizando a fórmula de juros simples, teríamos como valor final de capitalização de R$ 1.500.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-87",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Considerando um conjunto de dados: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, é correto afirmar que: o valor da média é 55/10 = 5,5; a mediana é determinada por (5 + 6) / 2 = 5,5; e não existe moda nesse conjunto de dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-88",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O Decreto Federal nº 1.171/94 é exclusivamente direcionado aos servidores públicos do Poder Executivo Federal, não contemplando regras, direitos ou deveres análogos aos de outros servidores públicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-89",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O Decreto Federal nº 1.171/94 prevê a possibilidade de demissão de servidor público civil que cometer infrações éticas graves.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-90",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Os servidores públicos têm direito a férias remuneradas, de no mínimo 45 dias, de acordo com a Constituição de 1988.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ },
+ {
+  "id": "surubimpeauxadm-2023-92",
+  "exam": "surubimpeauxadm",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Auxiliar Administrativo",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A Constituição de 1988 assegura aos servidores públicos o direito de greve, conforme disposto no artigo 37, inciso VII, da Carta Magna.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/9667126a860aa7dc4cf5aa94967677cc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/708cceecdbac59ea3a2c75a10924d7a2.pdf"
+ }
+]

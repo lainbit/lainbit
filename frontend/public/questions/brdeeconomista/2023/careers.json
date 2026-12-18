@@ -1,0 +1,255 @@
+[
+ {
+  "id": "brdeeconomista-2023-27",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Sobre gestão de crédito, analise as assertivas abaixo e assinale a alternativa correta.\nI. Compete ao Conselho Monetário Nacional (CMN) o controle do crédito na economia. De acordo com a Lei nº 4.595/64, Art. 4º, inciso VI, um dos papéis do CMN é “Disciplinar o crédito em todas as suas modalidades e as operações creditícias em todas as suas formas, inclusive aceites, avais e prestações de quaisquer garantias por parte das instituições financeiras”.\nII. De acordo com o Banco Central (Bacen), o risco de crédito pode ser subdividido em três tópicos: risco de crédito do tomador, considerada a maior parcela do risco de crédito, uma vez que é a principal “função” dos bancos como intermediários financeiros. O risco-país, que envolve a possibilidade de perdas relacionadas à inadimplência de um tomador de crédito que está no exterior em decorrência de ações realizadas pelo governo local. E o risco de transferência, que está associado à conversão cambial dos valores.\nIII. O risco de crédito pode ser subdividido em quatro grupos: risco do cliente, risco da operação, risco de concentração e risco da administração de crédito. Apesar de estar nesse grupo, o risco do cliente atualmente já não existe, devido à rigidez dos mecanismos de análise e do lançamento dos cadastros positivos por parte das empresas credoras.\nIV. Um dos enfoques tradicionais de cálculo do risco de crédito são os sistemas especialistas. Esses sistemas têm como origem o U.S. Office of the Comptroller of the Currency (OCC), estabelecido em 1863, e têm por objetivo avaliar a adequação de suas reservas para perdas decorrentes de empréstimos e garantir aos poupadores a expectativa de recebimento de suas aplicações.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I está correta.",
+   "Apenas I e II estão corretas.",
+   "Apenas III e IV estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-28",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Carlos é uma pessoa que não gosta de deixar seu dinheiro parado em conta corrente e resolveu aplicar R$ 150.000,00. Sobre isso, analise as assertivas abaixo:\nI. Carlos aplicou o valor de R$ 150.000,00 a juros simples, tendo resgatado R$ 180.000,00 cinco meses depois, indicando que a taxa de juros foi de 3% ao mês.\nII. Se Carlos tivesse aplicado os mesmos R$ 150.000,00 durante os mesmos cinco meses à mesma taxa de juros da assertiva I só que a juros compostos, teria resgatado o valor de R$ 182.497,54.\nIII. A taxa de juros utilizada na aplicação foi de 4% ao mês.\nQuais estão corretas?",
+  "options": [
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-30",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma empresa deseja fazer o desconto de um título no valor de R$ 50.000,00 dois meses antes do vencimento. Ela tem conhecimento que o banco cobra taxa de juros de 2% ao mês, e os valores dos encargos serão descontados no ato da operação. O banco informou que irá calcular pelo desconto comercial simples (por fora). O empresário solicitou ao seu Gerente Financeiro o cálculo do desconto com juros simples por dentro e por fora e a taxa de custo efetiva para cada operação para verificar o motivo do banco escolher a referida metodologia. Assinale a alternativa que apresenta o cálculo correto feito pelo Gerente Financeiro referente ao valor do desconto comercial simples (por fora) e o desconto racional simples (por dentro), respectivamente, e os respectivos custos efetivos da operação no período.",
+  "options": [
+   "Desconto comercial simples (por fora): R$ 1.000,00, custos efetivos de 3,5% – Desconto racional simples (por dentro): R$ 950,00, custos efetivos de 2,5%.",
+   "Desconto comercial simples (por fora): R$ 2.000,00, custos efetivos de 4,17% – Desconto racional simples (por dentro): R$ 1.923,08, custos efetivos de 4,0%.",
+   "Desconto comercial simples (por fora): R$ 1.500,00, custos efetivos de 2,7% – Desconto racional simples (por dentro): R$ 1.000,00, custos efetivos de 3,0%.",
+   "Desconto comercial simples (por fora): R$ 1.800,00, custos efetivos de 1,5% – Desconto racional simples (por dentro): R$ 1.700,00, custos efetivos de 2,0%.",
+   "Desconto comercial simples (por fora): R$ 2.000,00, custos efetivos de 4,0% – Desconto racional simples (por dentro): R$ 1.900,00, custos efetivos de 3,5%."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-35",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa prestadora de serviços no segmento do Agronegócio tem um total de investimento (capital fixo e capital de giro) de R$ 8 milhões. Cerca de 30% desses investimentos são financiados por bancos, que cobram uma taxa líquida de juros de 10% ao ano, já deduzido os impostos, e os 70% restante representados por recursos próprios, com uma expectativa de retorno de 12% ao ano. O custo total de capital (WACC – Weighted Average Cost of Capital) será de:",
+  "options": [
+   "22%.",
+   "12%.",
+   "11,4%.",
+   "10%.",
+   "9,5%."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-37",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre alavancagem financeira, analise as seguintes assertivas, assinalando V, se verdadeiras, ou F, se falsas.\n( ) A alavancagem financeira é o efeito causado por se tomar recursos de terceiros emprestados a determinado custo, aplicando-os em ativos com outra taxa de retorno. A diferença vai para o proprietário e altera, para mais ou para menos, o seu retorno sobre o patrimônio líquido.\n( ) A alavancagem financeira é o resultado da diferença entre a taxa de retorno que a empresa obtém sobre os investimentos em seus próprios ativos e a taxa de retorno que a empresa tem que pagar aos seus credores.\n( ) Quanto maior a utilização de recursos de terceiros, maior será a capacidade de alavancagem e melhor será o retorno do patrimônio líquido, reduzindo o risco financeiro da empresa em suas decisões de financiamento.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F.",
+   "V – F – F.",
+   "F – V – V.",
+   "F – F – F.",
+   "V – V – V"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-49",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "As teorias que procuram explicar a estrutura a termo das taxas de juros são:",
+  "options": [
+   "Teoria da irrelevância dos dividendos e teoria de Modigliani-Miller (MM).",
+   "Teoria do portfólio, teoria do ajuste rápido e teoria do resíduo de juros.",
+   "Teoria das expectativas, taxa de preferência pela liquidez e teoria da segmentação de mercado.",
+   "Teoria das finanças rentáveis, teoria das transações comparáveis e medidas de valor.",
+   "Teoria da diversificação, técnicas fundamentalistas e retorno de portfólios múltiplos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-50",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Referente aos elementos da estatística, relacione a Coluna 1 à Coluna 2.\nColuna 1\n1. Desvio-médio.\n2. Variância.\n3. Distribuição Poisson.\n4. Variável aleatória discreta.\n5. Probabilidade.\nColuna 2\n( ) É aquela que assume valores em um conjunto enumerável, não podendo assumir, portanto, valores decimais ou não inteiros.\n( ) É dada pela razão entre o número de casos favoráveis ao evento e o número total de possíveis casos.\n( ) É a diferença entre cada valor observado e a média da variável.\n( ) Medida de dispersão que avalia o quanto os dados estão dispersos em relação à média aritmética.\n( ) É utilizada para registrar a ocorrência de eventos raros, com probabilidade de sucesso muito pequena, em determinada exposição, por exemplo, em determinado intervalo de tempo ou espaço.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 2 – 3 – 4 – 5.",
+   "2 – 3 – 4 – 5 – 1.",
+   "3 – 4 – 5 – 1 – 2.",
+   "4 – 5 – 1 – 2 – 3.",
+   "5 – 1 – 2 – 3 – 4."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-52",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Quanto ao tema Inovação, analise as afirmações abaixo:\n1. A inovação está intrinsecamente relacionada com o processo de mudança. Existem quatro categorias abrangentes no processo de mudança, são conhecidos com os “4Ps” da inovação, quais sejam: inovação de Produto; inovação de Processo; inovação de Posição e; inovação de Paradigma.\n2. As empresas inovadoras alcançam sucesso pela sua tradição corporativa, patrimônio e segmento de atuação. Sem o lastro histórico e a significativa participação no mercado, os esforços para inovação tornam-se ineficazes.\n3. A inovação pode estar relacionada ao grau de novidade envolvido no produto ou serviço prestado. Há diferentes graus de novidades que podem ser melhorias incrementais com menores mudanças até as mudanças radicais que transformam totalmente o produto ou serviço fornecido pelas empresas e organizações em geral.\n4. A inovação está relacionada intimamente ao desconhecimento. A falta de conhecimento dos produtos, processos e serviços desperta nos técnicos e gestores a necessidade da busca pelo novo. A partir de então, é possível gerar mudanças capazes de agregar valor ao produto.\n5. Segundo Clayton Christensen, considerado um dos gurus da inovação, “a passagem do modo de estratégia emergente para o modo estratégia deliberada é fundamental para o sucesso no negócio disruptivo inicial de uma empresa”.\nO resultado da somatória dos números correspondentes às afirmações corretas é:",
+  "options": [
+   "09.",
+   "10.",
+   "11.",
+   "14.",
+   "15."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-54",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "As taxas de juros mensal e trimestral equivalentes a 2% ao ano, respectivamente, serão de:",
+  "options": [
+   "0,33% a.m. – 0,66% a.t.",
+   "0,20% a.m. – 0,40% a.t.",
+   "0,17% a.m. – 0,50% a.t.",
+   "0,25% a.m. – 0,30% a.t.",
+   "1,50% a.m. – 0,55% a.t."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-55",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Sobre indicadores financeiros da economia e Sistema Financeiro Nacional, analise as assertivas abaixo:\nI. No Brasil, a meta para a inflação é definida pelo Conselho Monetário Nacional (CMN) e cabe ao Banco Central (BC) adotar as medidas necessárias para alcançá-la. O índice de preços utilizado é o Índice Nacional de Preços ao Consumidor Amplo (IPCA), calculado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). A meta se refere à inflação acumulada no ano. Por exemplo, a meta para 2023 é de uma inflação de 3,25%.\nII. O Conselho Monetário Nacional é um órgão normativo que determina as regras gerais para o bom funcionamento do Sistema Financeiro Nacional. Entre outras atribuições, seu Presidente e Diretores reúnem-se a cada 45 dias para definir a taxa básica de juros da economia – a Selic.\nIII. O Sistema Financeiro Nacional é composto por órgãos normativos, entidades supervisoras e operadores. O principal ramo do SFN lida diretamente com quatro tipos de mercado: mercado monetário: é o mercado que fornece à economia papel-moeda e moeda escritural, aquela depositada em conta corrente; mercado de crédito: é o mercado que fornece recursos para o consumo das pessoas em geral e para o funcionamento das empresas; mercado de capitais: é o mercado que permite às empresas em geral captar recursos de terceiros e, portanto, compartilhar os ganhos e os riscos; e mercado de câmbio: é o mercado de compra e venda de moeda estrangeira.\nIV. O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) foi fundado em 20 de junho de 1952, é uma empresa pública federal vinculada ao Ministério da Fazenda, sendo o principal instrumento do Governo Federal, e tem como principal acionista o Bird (Banco Internacional para Reconstrução e Desenvolvimento).\nV. Mercado a termo é o mercado em que são realizadas operações de compra e venda de contratos de ativos, para liquidação em uma data futura, o preço é o de mercado previamente fixado mais uma taxa. O preço a futuro de um ativo é, de modo geral, igual ao preço praticado no mercado à vista acrescido de uma remuneração esperada, relativa ao intervalo entre a negociação do contrato futuro e a sua respectiva liquidação.\nVI. A empresa para reduzir sua exposição ao risco com derivativos utiliza o hedge. Este visa neutralizar o risco da empresa, ou de um projeto, por meio de operações nos mercados financeiros. Já as swaps são acordos entre duas contrapartes para trocar fluxos de caixa ao longo do tempo. Existem três tipos básicos de swaps: swaps de taxa de juros, swaps de moedas e swaps de crédito, conhecidas como CDS – Credit Default Swap.\nQuais estão corretas?",
+  "options": [
+   "Apenas IV, V e VI.",
+   "Apenas I, II, III e V.",
+   "Apenas I, III, IV e VI.",
+   "Apenas I, III, V e VI.",
+   "Apenas III, IV, V e VI."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdeeconomista-2023-56",
+  "exam": "brdeeconomista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Economista",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Sobre as normatizações, legislação, acordos e resoluções do sistema financeiro, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) A Resolução CMN nº 5.047/2022 dispõe sobre a constituição e o funcionamento dos bancos de desenvolvimento. Segundo o Capítulo II, Art. 2º “Os bancos de desenvolvimento são instituições financeiras privadas, criadas por unidade da Federação, sob forma de sociedade anônima, nos termos da Lei nº 6.404, de 15 de dezembro de 1976”. A resolução destaca ainda que as fontes de recursos dos bancos de desenvolvimento são os bancos de fomento internacionais.\n( ) A Lei nº 9.613/1998 que dispõe sobre os crimes de “lavagem” ou ocultação de bens, direitos e valores, a prevenção da utilização do sistema financeiro para os ilícitos em seu Capítulo VIII, Art. 12 estabelece como sanção uma única advertência aos administradores das pessoas jurídicas que deixem de cumprir as obrigações previstas nos Artigos 10 e 11 e será aplicada, cumulativamente ou não, pelas autoridades competentes.\n( ) A denominação dos acordos de Basileia deriva da cidade suíça de mesmo nome que sedia o Comitê de Supervisão Bancária de Basileia (BCBS). Essa organização é formada pelas autoridades monetárias de quase 30 países relevantes no cenário econômico mundial, inclusive o Brasil. Os acordos de Basileia constituem uma série de recomendações para assegurar a regulação e a supervisão e buscar maior estabilidade e menor risco nas atividades bancárias. Além disso, têm por alvo o setor bancário, porém certos princípios, regras, mecanismos de controle e metodologias neles definidos podem oferecer insumos para a implantação de um processo de gestão de riscos em organizações que atuam em outras áreas de atividade, inclusive no setor público.\n( ) A Resolução nº 4.557/2017 dispõe sobre a estrutura de gerenciamento de riscos e a estrutura de gerenciamento de capital. Em seu Capítulo VII, que trata da Transparência, apresenta: Art. 56. A descrição da estrutura de gerenciamento de riscos e da estrutura de gerenciamento de capital deve ser evidenciada em relatório de acesso público, com periodicidade mínima anual. § 1º O conselho de administração deve fazer constar do relatório mencionado no caput sua responsabilidade pelas informações divulgadas. § 2º O relatório de que trata o caput deve estar disponível em local único e de fácil identificação no sítio da instituição na internet, em seção específica de informações relativas ao gerenciamento de riscos da instituição. § 3º Deve ser publicado, em conjunto com as demonstrações contábeis, resumo da descrição das estruturas de gerenciamento de riscos e de gerenciamento de capital, indicando a localização, no sítio da instituição na internet, do relatório citado no caput.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F – V.",
+   "F – V – F – F.",
+   "V – F – V – F.",
+   "F – V – F – V.",
+   "F – F – V – V."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.013_CE_Analista_de_Projetos_Economista_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ }
+]

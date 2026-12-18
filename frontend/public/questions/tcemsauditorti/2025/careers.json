@@ -1,0 +1,533 @@
+[
+ {
+  "id": "tcemsauditorti-2025-41",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos ao Windows Subsystem Linux (WSL) e ao pacote Microsoft Office."
+   }
+  ],
+  "statement": "I No Windows, o WSL permite a execução de um ambiente Linux sem a necessidade de dual boot. II No Excel, ao selecionar a célula B2 e ativar o recurso Congelar Painéis, apenas as colunas à esquerda serão congeladas. III No PowerPoint, é possível vincular dados de uma planilha do Excel, de modo que as alterações feitas na planilha são atualizadas na apresentação. Assinale a opção correta.",
+  "options": [
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-42",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Durante uma auditoria acerca do uso de recursos tecnológicos em um órgão público, observou-se que os servidores utilizam intranet para comunicação interna e navegadores distintos (Microsoft Edge e Google Chrome) para acesso a sistemas, além de serviços de email corporativo (Outlook) integrados a soluções de computação em nuvem."
+   }
+  ],
+  "statement": "A partir da situação hipotética precedente, assinale a opção correta, considerando boas práticas de governança de TI e conceitos correlatos.",
+  "options": [
+   "A utilização de navegadores distintos compromete a segurança da informação, visto que apenas navegadores homologados por órgãos de segurança são totalmente livres de vulnerabilidades.",
+   "A sincronização do Outlook com o Microsoft Cloud torna inviável o uso de autenticação condicional, disponibilizando os dados sem controle associado.",
+   "O uso de computação em nuvem exige a substituição imediata de toda a infraestrutura local, pois modelos híbridos não são recomendados em ambientes públicos.",
+   "A intranet, diferentemente da Internet, não requer protocolos de comunicação padronizados, podendo operar com protocolos proprietários específicos de cada instituição.",
+   "Os navegadores Edge e Chrome operam em ambientes internos e externos, desde que façam parte da mesma pilha de protocolos TCP/IP."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-43",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando o contexto das práticas de segurança da informação em órgãos públicos, assinale a opção correta acerca de procedimentos de segurança, pragas virtuais, aplicativos de proteção, backup e armazenamento em nuvem.",
+  "options": [
+   "Firewalls são projetados exclusivamente para filtrar tráfego de rede em servidores, não possuindo aplicação em estações de trabalho.",
+   "Ransomware é um tipo de worm que utiliza exclusivamente falhas de hardware para se propagar e criptografar dados.",
+   "Rootkits são utilizados para impedir a propagação de worms, pois reforçam o sistema operacional com mecanismos nativos de defesa.",
+   "O modelo 3-2-1 de backup recomenda que sejam feitas três cópias dos dados, em dois tipos diferentes de mídia, estando pelo menos uma dessas cópias fora do ambiente físico principal.",
+   "Antivírus e antispywares modernos utilizam apenas assinaturas estáticas para detectar ameaças, o que limita sua eficácia contra malwares desconhecidos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-52",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Acerca dos métodos de autenticação (senhas, tokens, certificados e biometria), assinale a opção correta.",
+  "options": [
+   "Por não requererem integração com hardware adicional, as senhas descartáveis (OTP) são menos seguras que as estáticas.",
+   "Tokens físicos ou virtuais são vantajosos porque podem fornecer autenticação baseada em algo que o usuário possui, o que reduz o risco de compartilhamento indevido.",
+   "Certificados digitais têm como principal fraqueza o fato de dependerem de uma autoridade certificadora, o que inviabiliza o seu uso em ambientes corporativos.",
+   "A biometria é o método de autenticação recomendável em todos os casos porque não está sujeita a falhas de leitura nem a riscos de falsificação.",
+   "Senhas oferecem maior resistência contra ataques de força bruta que biometria."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-53",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No que se refere a phishing, pharming e hoax, assinale a opção correta.",
+  "options": [
+   "O phishing caracteriza-se pelo envio de mensagens enganosas que simulam comunicações legítimas para a obtenção de dados confidenciais do usuário.",
+   "O pharming é um golpe baseado em correntes de email que disseminam boatos ou informações falsas para enganar o usuário.",
+   "O hoax consiste na captura de senhas e dados bancários por meio de formulários fraudulentos em sites clonados.",
+   "No furto de identidade, criminosos criam sites falsos que redirecionam o usuário para páginas aparentemente legítimas a fim de capturar credenciais de acesso.",
+   "Na fraude de antecipação de recursos, a vítima é induzida a fornecer informações pessoais em troca de supostos prêmios inexistentes."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-54",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao ransomware e às formas de prevenção e combate a esse tipo de ataque, assinale a opção correta.",
+  "options": [
+   "O uso de backups regulares e atualizados reduz significativamente o impacto de um ataque de ransomware.",
+   "A melhor forma de se evitar ransomware é desativar periodicamente os antivírus, para permitir sua atualização sem interferências.",
+   "Evitar atualizações sistemáticas diminui as chances de infecção do sistema por ransomware, pois previne conflitos com softwares de segurança.",
+   "O ransomware atua apenas contra servidores em nuvem, não afetando dispositivos locais.",
+   "O ataque por ransomware, embora infecte o sistema, não restringe o acesso a arquivos ou dispositivos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-61",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, relativos aos tipos de planejamento organizacional e suas características."
+   }
+  ],
+  "statement": "I O planejamento estratégico é voltado para a definição da estratégia da organização como um todo, de modo a orientar sua identidade, ações e objetivos globais. II O planejamento tático desdobra o planejamento estratégico em metas e iniciativas específicas para cada área de TI, marketing ou finanças. III O planejamento operacional consiste em planos de ação que especificam recursos, prazos, responsáveis e procedimentos. Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-69",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "De acordo com a Lei de Acesso à Informação (Lei n.º 12.527/2011), um cidadão tem o direito de obter informações"
+   }
+  ],
+  "statement": "I contidas em registros ou documentos, produzidos ou acumulados por seus órgãos ou entidades. II relativas às atividades exercidas pelos órgãos e entidades, inclusive as relativas à sua política, organização e serviços. III relativas aos resultados de inspeções, auditorias, prestações e tomadas de contas realizadas pelos órgãos de controle interno e externo. Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-70",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a Lei de Acesso à Informação (Lei n.º 12.527/2011), é concedido acesso irrestrito às informações quando os dados forem relativos a",
+  "options": [
+   "inteligência, investigação ou fiscalização em andamento.",
+   "segurança, vida e saúde da população.",
+   "violações de direitos humanos cometidas por agentes públicos.",
+   "relações internacionais e negociações diplomáticas.",
+   "estabilidade econômica, financeira ou monetária."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-74",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito da Lei n.º 14.133/2021, o planejamento e a fiscalização dos contratos de TI devem estar de acordo com regras que tratam da matriz de riscos, da alocação de responsabilidades e da manutenção do equilíbrio econômico-financeiro. Conforme essa lei, a matriz de riscos em contratos de TI",
+  "options": [
+   "autoriza o contratado a revisar unilateralmente os preços do contrato sempre que houver alteração cambial ou inflacionária.",
+   "serve exclusivamente para registrar falhas de execução verificadas durante a fiscalização do contrato pela administração.",
+   "substitui a necessidade de manutenção do mapa de gerenciamento de riscos previsto em normas infralegais de contratações de TIC.",
+   "permite que a administração transfira integralmente ao contratado todos os riscos da execução contratual, inclusive os de caso fortuito ou força maior.",
+   "estabelece a alocação objetiva de riscos entre a administração e o contratado, fixando responsabilidades e impactos econômico-financeiros previstos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-77",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No ciclo de vida das contratações de soluções de TI, a fase de gestão do contrato é essencial para a garantia de que o objeto contratado seja entregue conforme os requisitos técnicos e administrativos estabelecidos. Na gestão de contratos de TI, é atribuição típica do gestor e da equipe de fiscalização do contrato",
+  "options": [
+   "conduzir a análise jurídica do edital e do contrato, emitindo parecer vinculante para a administração.",
+   "acompanhar a execução, emitir ordens de serviço, registrar reuniões em ata e atualizar o mapa de riscos.",
+   "aprovar a pesquisa de preços como referência de valor estimado, fixando os parâmetros estatísticos a serem utilizados.",
+   "elaborar o estudo técnico preliminar e o termo de referência, articulando-os ao Plano Diretor de Tecnologia da Informação e Comunicação.",
+   "definir a modalidade de licitação e homologar o resultado, mediante decisão final da autoridade competente."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-78",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "A Lei n.º 14.133/2021 apresenta inovações relevantes sobre garantias em contratos administrativos, incluindo contratos de obras, serviços e fornecimentos de bens de TI. A esse respeito, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "I Em contratos de obras e serviços de grande vulto, a administração poderá exigir garantia de até 30% do valor inicial, desde que prevista no edital e justificada tecnicamente. II A referida lei não menciona a modalidade seguro-garantia, prevendo apenas caução em dinheiro ou títulos da dívida pública. III A garantia prestada pelo contratado deve ser restituída após a execução do contrato e o recebimento definitivo do objeto. Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-81",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante a fase interna da aquisição de bens de tecnologia da informação, a indicação de marca pode ser excepcionalmente considerada válida quando",
+  "options": [
+   "estiver fundamentada em pesquisa de mercado que aponte maior participação da marca no setor.",
+   "for recomendada por fornecedor que já atende a outros órgãos públicos.",
+   "estiver prevista em contrato anterior firmado com o mesmo fornecedor.",
+   "estiver formalmente justificada, em decorrência da necessidade de padronização do objeto.",
+   "for baseada em preferência do gestor responsável pela área requisitante."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-82",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção correta quanto aos modelos de adjudicação.",
+  "options": [
+   "A adjudicação global é obrigatória nas contratações cujo objeto envolva serviços contínuos.",
+   "É recomendada a adjudicação global quando se deseja contratar diversos fornecedores para diferentes partes do objeto.",
+   "Quando demonstrada a inviabilidade da adjudicação por item, poderá ser adotado o critério de julgamento de menor preço por grupo de itens, desde que evidenciada sua vantagem técnica e econômica.",
+   "É vedada a adjudicação por grupo em processos que envolvam bens de consumo duráveis.",
+   "A adjudicação por grupo é utilizada quando os itens possuem características técnicas distintas e não se relacionam entre si."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-83",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a opção que apresenta um elemento obrigatório do termo de referência para a contratação de bens e serviços.",
+  "options": [
+   "cronograma de capacitação de usuários finais após entrega dos bens",
+   "definição do objeto, incluídos sua natureza, os quantitativos, o prazo do contrato e, se for o caso, a possibilidade de sua prorrogação",
+   "previsão de plano de comunicação entre as partes para acompanhamento do projeto",
+   "cláusula que determine o foro de eleição para dirimir eventuais controvérsias",
+   "dispositivo que preveja a correção monetária incidente sobre o valor contratual"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-84",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação à execução indireta (terceirização) de contratos administrativos na área de tecnologia da informação, assinale a opção correta, de acordo com a Lei n.º 14.133/2021.",
+  "options": [
+   "Durante a vigência do contrato de terceirização, os empregados da empresa contratada ficam subordinados à administração pública.",
+   "A administração pública pode, mediante justificativa expressa e atendidos os requisitos legais, contratar mais de uma empresa ou instituição para executar o mesmo serviço.",
+   "Uma vez que a contratação dos funcionários é incumbência da empresa terceirizada, não se aplicam aos contratos de execução indireta as regras da Lei n.º 14.133/2021 que buscam obstar o nepotismo.",
+   "Serviços que envolvam tomada de decisão ou posicionamento institucional nas áreas de planejamento, coordenação, supervisão e controle devem preferencialmente ser objeto de terceirização.",
+   "Nos contratos de execução indireta, ocorre a transferência, para o terceiro contratado, da responsabilidade pela realização de atos administrativos ou pela tomada de decisão."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-85",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "São legitimadas a apresentar impugnações e pedidos de esclarecimentos na fase externa de processo licitatório para aquisição de bens e serviços de tecnologia da informação",
+  "options": [
+   "somente pessoas físicas administradoras de empresas que seriam prejudicadas pelo edital.",
+   "quaisquer pessoas, sem restrições.",
+   "somente empresas da área de tecnologia da informação.",
+   "somente empresas que seriam prejudicadas pelo edital.",
+   "somente pessoas físicas administradoras de empresas da área de tecnologia da informação."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-86",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com pertinência à análise de documentação na aquisição de bens e serviços de tecnologia da informação (TI), assinale a opção correta, conforme a Lei n.º 14.133/2021.",
+  "options": [
+   "Deve-se exigir a comprovação dos documentos relativos à regularidade fiscal de todos os licitantes no momento do julgamento das propostas.",
+   "A apresentação de atestados que demonstrem a capacidade operacional dos licitantes deve ser exigida para todas as parcelas da aquisição de bens e serviços de TI.",
+   "As sociedades empresárias estrangeiras devem atender à exigência de registro ou inscrição na entidade profissional competente, podendo fazê-lo por meio da apresentação do referido registro no país de origem.",
+   "Nas contratações de projetos ou de serviços técnicos especializados de TI, inclusive naquelas cujo objeto envolva atividade de pesquisa e desenvolvimento de caráter científico e tecnológico, é obrigatória a apresentação de documento de cessão de todos os direitos patrimoniais para a administração pública.",
+   "Após a entrega dos documentos para habilitação de licitante, é permitida a complementação de informações acerca dos documentos já apresentados, desde que essa complementação seja necessária para apurar fatos existentes à época da abertura do certame."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-87",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca da solicitação e da análise de amostras no âmbito dos processos licitatórios, assinale a opção correta.",
+  "options": [
+   "Segundo o TCU, o edital de licitação deve contemplar as condições de entrega da amostra ou de realização da prova de conceito (data, horário e local), os procedimentos para o exame da amostra (roteiro detalhado da avaliação), bem como os critérios objetivos para a sua aceitação.",
+   "É vedado à administração pública oferecer protótipo do objeto pretendido para a exigência de amostras, mesmo que haja previsão expressa no edital de licitação.",
+   "As amostras do objeto que se pretende contratar somente podem ser exigidas dos licitantes após a fase de julgamento das propostas.",
+   "A administração pública pode exigir amostras de todos os licitantes de um certame para realizar análise e avaliação da conformidade das propostas, mediante homologação de amostras ou outros testes que sejam de seu interesse.",
+   "As amostras fornecidas pelo licitante provisoriamente vencedor devem ser analisadas pela administração pública, sendo vedado o seu encaminhamento a outra instituição."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-88",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que concerne às condições de recebimento e aceite do objeto de contrato firmado com a administração pública, é correto afirmar, de acordo com a Lei n.º 14.133/2021 (Lei de Licitações e Contratos Administrativos), que o recebimento",
+  "options": [
+   "definitivo referente a compras deve ser realizado, mediante termo detalhado, por comissão designada pela autoridade competente, com verificação posterior do atendimento das exigências contratuais.",
+   "definitivo exclui a responsabilidade civil pela solidez e segurança da obra ou serviço, bem como a responsabilidade ético-profissional pela perfeita execução do contrato, nos limites estabelecidos pela lei ou pelo contrato.",
+   "definitivo de projeto de obra pela administração não exime o projetista da responsabilidade objetiva por todos os danos causados por falha de projeto.",
+   "provisório referente a contratação de serviços deve ser realizado pelo responsável por acompanhar os serviços, de forma sumária, de modo que se certifique o atendimento das exigências contratuais.",
+   "provisório referente a compras deve ser realizado, de forma sumária, por servidor designado pela autoridade competente, com verificação posterior da conformidade do material com as exigências contratuais."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-89",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que se refere à aplicação das penalidades e sanções administrativas decorrentes de irregularidades em licitações e execuções contratuais, assinale a opção correta.",
+  "options": [
+   "A prescrição da aplicação das sanções de impedimento de licitar e contratar, bem como da sanção de declaração de inidoneidade para licitar e contratar, ocorrerá em 10 anos, contados da ciência da infração pela administração.",
+   "A sanção de advertência deve ser aplicada exclusivamente em face do cometimento de infração que tenha dado causa à inexecução parcial do contrato e tenha resultado em grave dano à administração, quando não se justificar a imposição de penalidade mais grave.",
+   "A sanção de impedimento de licitar e contratar, quando aplicada, impedirá o sancionado de licitar ou contratar no âmbito da administração pública direta e indireta de todos os entes federativos, pelo prazo máximo de 3 anos.",
+   "A sanção de declaração de inidoneidade para licitar ou contratar, quando aplicada pelo Poder Executivo estadual, é de competência exclusiva do governador de estado, e impedirá o sancionado de licitar ou contratar no âmbito da administração pública direta e indireta do ente federativo que a aplicar, pelo prazo máximo de 6 anos.",
+   "A sanção de multa, única que pode ser aplicada cumulativamente com as demais, poderá ser aplicada ao responsável por qualquer das infrações administrativas previstas na Lei de Licitações e Contratos Administrativos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ },
+ {
+  "id": "tcemsauditorti-2025-90",
+  "exam": "tcemsauditorti",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auditor de Controle Externo (TI)",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que se refere à formalização de aditivos contratuais, assinale a opção correta.",
+  "options": [
+   "A formalização do termo aditivo é, em todos os casos, condição para a execução, pelo contratado, das prestações determinadas pela administração pública no curso da execução do contrato.",
+   "Na formalização de termo aditivo destinado à prorrogação de vigência de contrato com vigência inicial de doze meses, a administração não é obrigada a verificar a regularidade fiscal e a idoneidade do contratado.",
+   "Em contratações por escopo com conclusão predefinida, o prazo de vigência deverá ser prorrogado, mediante formalização de termo aditivo, quando o objeto não for concluído no período firmado no contrato.",
+   "É dispensada a celebração de termo aditivo para registrar variação de valor contratual decorrente de reajuste de preços previstos no próprio contrato, podendo tal registro ser realizado por apostila.",
+   "É legal a celebração de termo aditivo com efeitos retroativos para permitir o pagamento de serviços efetivamente prestados em contratos com vigência expirada."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/91F14B9C2E9EA64EC21D23D16A19FB81C245FEFA0C5A0A5AB4D5D231A5BC83DA.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25/arquivos/7E717CA4B1A5DDEAF925C3BC83DF01AA85472D352AF567D5A061E34C493AC0BF.pdf"
+ }
+]

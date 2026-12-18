@@ -1,0 +1,436 @@
+[
+ {
+  "id": "criciumascsocial-2024-11",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Admitindo como verdadeira a proposição “Todos os profissionais bem-sucedidos são pessoas competentes”, analise as assertivas a seguir:\nI. Alguns profissionais bem-sucedidos são pessoas competentes.\nII. Todos os profissionais bem-sucedidos não são pessoas incompetentes.\nIII. Alguns profissionais bem-sucedidos não são pessoas competentes.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-12",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Assinale a alternativa que apresenta uma proposição lógica.",
+  "options": [
+   "X+4 = 10.",
+   "Que dia é hoje?",
+   "2+4 = 8.",
+   "Fale baixo.",
+   "O número 17 é um número primo?"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-15",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em um grupo de 120 adolescentes, apenas 10 não utilizam diariamente as redes sociais, 80 utilizam diariamente o mesmo aplicativo para envio de mensagens, e 75 utilizam o aplicativo da mesma empresa para publicação de fotos e vídeos. Com base nessas informações, é possível e correto concluir que:",
+  "options": [
+   "35 adolescentes do grupo utilizam diariamente apenas o aplicativo de fotos e vídeos.",
+   "40 adolescentes do grupo utilizam diariamente apenas o aplicativo para envio de mensagens.",
+   "75 adolescentes utilizam diariamente ambos os aplicativos.",
+   "45 adolescentes do grupo utilizam ambos os aplicativos diariamente.",
+   "O grupo tem mais de 120 adolescentes."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-16",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sejam as proposições lógicas:\np: Hoje é sábado.\nq: Hoje é domingo.\nA expressão simbólica p ↔ ~q pode ser escrita de forma equivalente na linguagem corrente como:",
+  "options": [
+   "Se hoje é sábado, então não é domingo.",
+   "Hoje é sábado se, e somente se, é domingo.",
+   "Hoje é sábado ou domingo.",
+   "Hoje é sábado se, e somente se, não é domingo.",
+   "Ou hoje é sábado ou não é domingo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-17",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a seguinte proposição:\n“O médico irá prescrever o medicamento adequado ou não irá prescrever o medicamento adequado”.\nAnalisando a sentença conforme a lógica, essa afirmação é um exemplo de:",
+  "options": [
+   "Contradição.",
+   "Contingência.",
+   "Tautologia.",
+   "Equivalência.",
+   "Redundância."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-18",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição conjuntiva “Davi não é filho de João e não é neto de Agostinho” é:",
+  "options": [
+   "João é pai de Davi, e Agostinho é seu avô.",
+   "Davi é filho de João e neto de Agostinho.",
+   "Davi é filho de Agostinho e não é neto de João.",
+   "Davi não é filho de João ou é neto de Agostinho.",
+   "Davi é filho de João ou é neto de Agostinho."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-21",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O componente de hardware de computador responsável pelo processamento dos dados, buscando e executando instruções, é chamado de:",
+  "options": [
+   "Memória RAM.",
+   "HD.",
+   "Placa-mãe.",
+   "CPU.",
+   "Barramento."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-22",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a alternativa que NÃO corresponde a um software de compressão de arquivos.",
+  "options": [
+   "WinZip.",
+   "Thunderbird.",
+   "IZArc.",
+   "7-Zip.",
+   "WinRAR."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-23",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Analise as assertivas abaixo sobre o Microsoft Windows 10, em sua configuração padrão:\nI. Windows Upgrade é o serviço de atualização do sistema operacional.\nII. Não é possível ocultar os ícones da área de trabalho.\nIII. O Gerenciador de Tarefas permite a visualização de informações de desempenho do sistema operacional.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-24",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre segurança na internet, são elementos que não devem ser utilizados na elaboração de senhas, EXCETO:",
+  "options": [
+   "Sequências numéricas.",
+   "Dados pessoais.",
+   "Palavras comumente usadas, como personagens de filmes e nomes de times de futebol.",
+   "Sequências de teclado.",
+   "Números aleatórios."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-25",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No navegador Mozilla Firefox, versão atualizada para computador, a presença de um botão na barra de endereços, localizado à esquerda do endereço web, identificado por um cadeado sem triângulo de alerta nem cortado por uma barra vermelha, indica que o(a):",
+  "options": [
+   "Proteção contra conteúdo perigoso ou enganoso está ativada.",
+   "Navegador está sendo executado em modo de navegação privada.",
+   "Conexão entre o navegador e o site é criptografada.",
+   "Site exige autenticação do usuário.",
+   "Bloqueio de abertura de janelas está ligado."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-26",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 26 a 28, considere a versão Microsoft 365, em sua configuração padrão e em português."
+   }
+  ],
+  "statement": "No Microsoft Word, em qual guia da faixa de opções está disponível o botão Ler em Voz Alta?",
+  "options": [
+   "Revisão.",
+   "Layout.",
+   "Página Inicial.",
+   "Ajuda.",
+   "Exibir."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-27",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 26 a 28, considere a versão Microsoft 365, em sua configuração padrão e em português."
+   }
+  ],
+  "statement": "Em relação à exibição de páginas no Microsoft Word, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) O modo de exibição “Rascunho” não mostra cabeçalhos e rodapés no documento.\n( ) É possível exibir mais de uma página do documento na mesma janela, até o limite de quatro páginas.\n( ) As linhas de grade são apenas para referência visual e não podem ser impressas.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – F – V.",
+   "F – V – F.",
+   "V – F – F.",
+   "V – F – V.",
+   "V – V – F."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-29",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 29 e 30, considere a versão 6 do pacote LibreOffice, em sua configuração padrão e em português."
+   }
+  ],
+  "statement": "Sobre o LibreOffice Writer, o atalho de teclado Ctrl+P é utilizado para:",
+  "options": [
+   "Criar um novo documento.",
+   "Ativar a barra de ferramenta “Pesquisar”.",
+   "Imprimir o documento atual.",
+   "Abrir um documento.",
+   "Salvar o documento atual."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-30",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 29 e 30, considere a versão 6 do pacote LibreOffice, em sua configuração padrão e em português."
+   }
+  ],
+  "statement": "No LibreOffice Calc, qual sinal é utilizado para representar uma referência absoluta?",
+  "options": [
+   "$ (cifrão)",
+   "# (cerquilha)",
+   "% (percentual)",
+   "! (exclamação)",
+   "@ (arroba)"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-38",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o Estatuto do Idoso, obstar o acesso de alguém a qualquer cargo público por motivo de idade é considerado crime, punível com:",
+  "options": [
+   "Reclusão de 4 a 12 anos.",
+   "Reclusão de 1 a 4 anos.",
+   "Detenção de 2 meses a 1 ano e multa.",
+   "Reclusão de 6 meses a 1 ano e multa.",
+   "Detenção de 6 meses a 1 ano e multa."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-39",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "No que se refere à temática do trabalho previsto no Estatuto da Igualdade Racial, assinale a alternativa correta.",
+  "options": [
+   "O Conselho Deliberativo do Fundo de Amparo ao Trabalhador (Codefat) formulará políticas, programas e projetos voltados para a inclusão da população negra no mercado de trabalho e orientará a destinação de recursos para seu financiamento.",
+   "As ações de emprego e renda, promovidas por meio de financiamento para constituição e ampliação de pequenas e médias empresas e de programas de geração de renda, contemplarão o estímulo à promoção de empresários pardos.",
+   "O Poder Executivo Federal poderá implementar critérios para provimento de cargos em comissão e funções de confiança destinados a ampliar a participação de negros, buscando reproduzir a estrutura da distribuição étnica nacional ou, quando for o caso, municipal, observados os dados demográficos oficiais.",
+   "A legislação proíbe a inclusão de campos destinados a identificar o segmento étnico e racial nos registros administrativos direcionados a órgãos e entidades da Administração Pública, a empregadores privados e a trabalhadores que lhes sejam subordinados, abolindo a utilização do critério da autoclassificação em grupos previamente delimitados.",
+   "O poder público desencorajará as atividades voltadas ao turismo étnico com enfoque nos locais, monumentos e cidades que retratem a cultura, os usos e os costumes da população negra."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ },
+ {
+  "id": "criciumascsocial-2024-40",
+  "exam": "criciumascsocial",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Os serviços socioassistenciais destinados à pessoa com deficiência em situação de dependência deverão contar com:",
+  "options": [
+   "Medicamentos psiquiátricos para garantir o bem-estar e o funcionamento adequado da saúde mental.",
+   "Apoio psicossocial e familiar.",
+   "Profissionais capacitados para fornecer assistência personalizada.",
+   "Livre acesso de visitas familiares.",
+   "Cuidadores sociais para prestar-lhe cuidados básicos e instrumentais."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0870.001_Assistente_Social_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=870"
+ }
+]

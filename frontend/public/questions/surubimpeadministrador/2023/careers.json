@@ -1,0 +1,1127 @@
+[
+ {
+  "id": "surubimpeadministrador-2023-1",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Os seguintes valores foram inseridos em uma planilha do Microsoft Excel: na célula B1, foi colocado o valor R$ 2,00; na célula B2, foi escrita a palavra “casa”; em B3, colocou-se o valor 3; em B4, escreveu-se “rosa”; em B5 escreveu-se 18,000%. Na célula E1, foi inserida a fórmula =CONT.NÚM(B1:B5). Assim, é correto afirmar que o valor exibido em E1 como resultado da fórmula nela inserida é 3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-2",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Google Chrome é o navegador mais utilizado no mundo inteiro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-4",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Considere um tributo cujo valor inicial era de R$ 33.981,00 e sobre o qual incidiu uma multa de 0,5%. Após uma renegociação, foi possível obter um desconto de R$ 200,00 sobre o valor total da dívida (principal + multa). Assim, é correto afirmar que, após o desconto, houve uma economia de 0,9% sobre o valor inicial do tributo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-5",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Balanço Patrimonial é composto por três partes: Ativo, Passivo e Patrimônio Líquido.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-6",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Uma planilha do Excel foi preenchida com os seguintes valores: na célula A1, foi escrito o nome de João; em B1, foi inserido o valor R$ 1,00; em A2, foi escrito o nome de Pedro; em B2, foi inserido o valor de R$ 2,00; em A3, foi escrito novamente o nome de Pedro; em B3, foi inserido o valor de R$ 45,00. Se na célula B7 foi inserida a fórmula =SOMASE(B1:B5;\"Pedro\";A1:A5), então essa célula exibirá o valor R$ 47,00, que representa o resultado da soma dos valores das células B2 com B3.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-7",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Há vários tipos de navegadores que permitem o acesso à Internet. Desde navegadores para dispositivos móveis (para Android ou iOS, por exemplo), para desktop (Windows, Linux e Mac OS) e outras para dispositivos como smart TVs. Dentre esses navegadores, um dos mais populares é o Mozilla Firefox, desenvolvido pela entidade Microsoft, que permite o acesso a sites, redes sociais e serviços na rede mundial de computadores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-8",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Com base no artigo 5º, a Constituição da República Federativa do Brasil de 1988 garante o direito à igualdade de todos perante a lei, sem distinção de qualquer natureza, garantindo a proteção legal aos grupos minoritários.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-11",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O modelo de gestão patrimonialista, comumente encontrado em países em desenvolvimento, caracteriza-se pela prática da corrupção e do nepotismo, bem como pela falta de transparência e de profissionalização na gestão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-15",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No que diz respeito ao regime de juros compostos, os juros acumulados são reinvestidos a cada período.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-16",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A nova Lei de Licitações estabelece que todos os contratos administrativos devem ter prazo de vigência determinado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-19",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A média aritmética pode ser usada para representar um conjunto de dados de forma precisa, pois leva em consideração todos os valores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-20",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em uma planilha do Microsoft Excel, a célula A1 foi preenchida com o valor R$ 2.345,00. Na célula A2, foi colocado o valor de R$ 6.781,00. Na célula A3, é inserido o valor R$ 5.510,00. Na célula C1, foi inserida a fórmula =SE(MÉDIA(A1:A3)>A3;\"apto\";\"inapto\"). Assim, é correto afirmar que na célula C1 foi exibido o valor #DIV/0!, pois o resultado do teste lógico da equação reflete um erro na divisão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-21",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O sistema operacional Windows 10 é uma versão completamente baseada na nuvem.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-23",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A técnica de análise SWOT é usada no gerenciamento de riscos em projetos para identificar forças e fraquezas internas, mas não considera ameaças e oportunidades externas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-24",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O direito à liberdade de expressão previsto na Constituição da República Federativa do Brasil de 1988 pode ser limitado em casos de discurso de ódio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-25",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O balanço patrimonial é uma das principais demonstrações contábeis e tem a finalidade de demonstrar a posição patrimonial e financeira de uma entidade, bem como as mutações ocorridas no seu patrimônio líquido.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-27",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O principal objetivo do gerenciamento do fluxo de caixa é garantir que a entidade tenha sempre um saldo positivo no caixa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-28",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O poder regulamentar permite que a administração estabeleça normas gerais e abstratas para complementar a lei. Segundo Maria Sylvia Zanella Di Pietro, em sua obra “Direito Administrativo”, o poder regulamentar é a competência atribuída à administração pública para expedir decretos e regulamentos, estabelecendo normas gerais e abstratas que complementam a lei.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-29",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O sistema operacional Windows 8 introduziu o conceito de Menu Iniciar em tela cheia.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-30",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A divulgação de informações sigilosas é obrigatória de acordo com a Lei de acesso à informação.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-31",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Demonstração do Resultado do Exercício (DRE) é um documento contábil que mostra a variação do patrimônio líquido de uma entidade ao longo do tempo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-33",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No cálculo de Juros Simples, o montante = valor principal + (valor principal x taxa de juros x tempo).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-34",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A teoria da Administração Burocrática, desenvolvida por Max Weber, defende que a hierarquia e a divisão de trabalho são princípios essenciais para uma administração eficiente e eficaz. Pois, para Weber, o conceito de burocracia refere-se a uma organização transacional socialmente fechada, que é governada pelo princípio de que, para cada tipo de tarefa, existe um único cargo específico com um conjunto determinado de direitos e obrigações atribuídos a um ocupante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-35",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No regime de juros simples, os juros são calculados apenas sobre o valor principal.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-36",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "Temos que o poder discricionário é a liberdade de ação conferida à Administração Pública, porém o poder discricionário do administrador público é absoluto, não estando sujeito a qualquer controle.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-38",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O princípio da legalidade é a pedra angular das liberdades individuais. Sem ele, estaríamos sujeitos à tirania de um governo que agiria de acordo com seus próprios interesses, em vez de respeitar os direitos e as proteções legais de seus cidadãos. Assim, é correto afirmar que o princípio da legalidade é um dos pilares do Direito Administrativo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-40",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O processador é considerado o “cérebro” de um computador, responsável por executar todas as instruções e operações necessárias para o funcionamento do sistema. Ele é responsável por interpretar o software e transformá-lo em ações físicas dentro do hardware. Portanto, pode-se dizer que o processador é o componente mais importante de um computador, uma vez que sem ele nenhum software seria executado”. O processador é o componente mais importante de um computador.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-41",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O agente público civil que impor sigilo à informação para obter proveito próprio terá cometido conduta ilícita.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-44",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A responsabilidade civil do Estado ocorre quando há conduta ilícita por parte da Administração Pública que cause danos a terceiros, sendo o Estado obrigado a reparar o prejuízo causado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-47",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A terceirização é uma estratégia frequentemente utilizada pela administração pública para reduzir custos e aumentar a eficiência na prestação de serviços à sociedade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-48",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A administração geral e pública requer mínima habilidade de liderança, pois os líderes administrativos possuem limitada responsabilidade de coordenar e orientar equipes, tomar decisões estratégicas ou resolver conflitos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-51",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No intervalo de células de A1 até A9, no Microsoft Excel, foram escritos os seguintes nomes, respectivamente: João, Maria, José, Ana, Pedro, Cátia, João, Bia e Maria. Em seguida, a coluna A foi selecionada e, em seguida, o comando “Remover Duplicadas”, presente na guia “Dados” foi aplicado. Assim, é correto afirmar que, após essa ação, na coluna “A” restaram 8 nomes únicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-52",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O gerenciamento de fluxo de caixa consiste em controlar somente as entradas e saídas de dinheiro de uma entidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-53",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "À luz da Lei Federal nº 14.133, de 2021, é dever primário do agente público designado para atuar na área de licitações e contratos, admitir situações que tolhem ou restringem o caráter competitivo do processo licitatório, inclusive nos casos de participação de sociedades cooperativas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-54",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O Google Chrome oferece uma melhor integração com os serviços do Google, como Gmail e Google Drive.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-58",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O 5S ou House keeping é um conjunto de técnicas desenvolvidas no Japão e utilizadas inicialmente pelas donas de casa japonesas para envolver todos os membros da família na administração e organização do lar. A metodologia 5S consiste em um programa de gestão de qualidade no qual os cinco princípios utilizados são Senso de Utilização, Senso de Organização, Senso de Limpeza, Senso de Padronização e Senso de Disciplina.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-59",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Constituição da República Federativa do Brasil de 1988, de fato, prevê a limitação da possibilidade de prisão em flagrante delito.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-62",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "No processo licitatório, o desatendimento de exigências meramente formais que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta importará seu afastamento da licitação e a invalidação do processo (Lei Federal nº 14.133, de 2021).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-64",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O trabalho em equipe é a habilidade de trabalhar junto com outros membros da organização em direção a uma visão comum, ou seja, a uma meta ou objetivo previamente estabelecidos. A habilidade de direcionar as realizações individuais para o trabalho em equipe é fundamental para fazer uma organização bem-sucedida.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-65",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Constituição de 1988 do Brasil estabelece, em seu artigo 5º, que a pena de morte é proibida, salvo em caso de guerra declarada, nos termos do artigo 84, inciso XIX, da CF88. Portanto, de acordo com o texto da Carta Magna, a pena de morte é constitucional e pode ser aplicada em casos de crimes hediondos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-66",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Lei nº 8.429/1992 define e tipifica os atos de improbidade administrativa cometidos por agentes públicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-67",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A Lei Federal nº 12.527, de 18 de novembro de 2011, estabelece que o acesso à informação é restrito apenas a funcionários públicos, com o objetivo de manter a transparência e a prestação de contas governamental.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-68",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "O sistema operacional Windows 7 inclui um recurso de reconhecimento de voz integrado à interface.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-69",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "A porcentagem é uma forma de representar uma proporção de número em relação a outro, normalmente indicada por um valor entre 0 e 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ },
+ {
+  "id": "surubimpeadministrador-2023-70",
+  "exam": "surubimpeadministrador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir."
+   }
+  ],
+  "statement": "É possível realizar o gerenciamento de fluxo de caixa de uma entidade sem a análise detalhada das entradas e saídas de dinheiro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/ee5be591dcf840e72835d1d93f6f9fcc.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/20/anexos/4fb3f3cbee0ef77eeb49c031c5d9cdab.pdf"
+ }
+]

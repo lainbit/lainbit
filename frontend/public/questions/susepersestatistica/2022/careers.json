@@ -1,0 +1,209 @@
+[
+ {
+  "id": "susepersestatistica-2022-52",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma indústria de aparelhos de ar condicionado venceu um pregão para o fornecimento de 400 aparelhos de ar condicionados ao governo. Um dos requisitos para a compra dos aparelhos era que o nível médio de ruído produzido pelas unidades não fosse maior que 85db. Para testar se os aparelhos fornecidos pela empresa satisfazem esta condição, 50 aparelhos foram selecionados aleatoriamente do lote e o nível de ruído produzido pelos aparelhos foi medido. Após o levantamento dos dados, foi conduzido o teste de hipótese apropriado resultando p-valor de 0,037. Analise as seguintes afirmações e assinale a alternativa correta.\nI. O teste conduzido tem hipóteses H₀: μ ≤ 85 vs H₁: μ > 85, onde μ denota a verdadeira média do ruído produzido pelos aparelhos.\nII. Como o tamanho amostral é 50, podemos utilizar o teorema central do limite para conduzir o teste, de forma que não precisamos assumir que o nível produzido por cada aparelho segue uma distribuição normal.\nIII. Nas condições do problema, como o desvio padrão populacional é desconhecido, utilizamos o desvio padrão amostral na estatística de teste, que neste caso tem distribuição t de student com 49 graus de liberdade.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-53",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere o modelo dado por:\nYt = 0,2εt−1 − 0,1εt−2 + εt,\nOnde εt é um ruído branco com média 0 e variância σε2 > 0. Analise as assertivas abaixo e assinale a alternativa correta.\nI. E(Yt) = 0 e Var(Yt) > σε2.\nII. A covariância de Yt com Yt+h só depende de t e não de h, para todo t ∈ {1,2, ⋯ } e h ∈ {1,2, ⋯ }.\nIII. O modelo é um MA(2) estacionário.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I está correta.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-56",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico preparou um relatório a respeito do número de casos graves de Covid- 19 registrados numa amostra da população carcerária rio-grandense, contendo várias informações, incluindo média, mediana e variância dos dados. Suponha que o maior valor observado na amostra fosse multiplicado por 2. Nesse caso, analise as assertivas abaixo e assinale a alternativa correta.\nI. A média aumentaria.\nII. A mediana permaneceria a mesma.\nIII. A variância permaneceria a mesma.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I está correta.",
+   "Apenas I e II estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-60",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma grande central de atendimento, 40% das reclamações recebidas são relacionadas à serviços de internet e telefonia. Se em um dia a empresa recebe 3.750 ligações, qual a probabilidade de que pelo menos 1.452 delas sejam relacionadas à serviços de internet e telefonia?",
+  "options": [
+   "Menos de 5%.",
+   "Entre 5 e 10%.",
+   "Entre 90 e 95%.",
+   "Maior que 95%.",
+   "Nenhuma das alternativas anteriores."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-61",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que um programa estadual para o bem-estar e saúde mental da população carcerária está sendo planejado com o intuito de prover tratamento psicológico aos detentos diagnosticados com depressão. Para a alocação de recursos, é necessária uma estimativa da proporção da população carcerária que sofre de depressão. A quantidade aproximada de detentos que precisam ser avaliados para que a estimativa amostral dessa proporção esteja a no máximo 5% da verdadeira proporção de detentos com depressão, com nível de confiança de 98%, está entre",
+  "options": [
+   "231 e 234.",
+   "381 e 384.",
+   "421 e 424.",
+   "541 e 544.",
+   "1.080 e 1.090."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-62",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Acredita-se que 10% da população carcerária nacional sofre de glaucoma. Para testar essa hipótese, uma amostra aleatória de 81 detentos foi examinada, sendo que 13 deles sofriam de glaucoma. Denotando por p a verdadeira proporção de detentos que sofre de glaucoma, sobre o teste de hipótese para testar H₀: p = 0,1 são feitas as seguintes assertivas:\nI. Se conduzíssemos o teste de hipóteses com alternativa H₁: p > 0,1 ao nível de 95%, rejeitaríamos H₀.\nII. Se conduzíssemos o teste de hipóteses com alternativa H₁: p ≠ 0,1 ao nível de 95%, rejeitaríamos H₀.\nIII. Para testar H₀: p ≤ 0,1 vs. H₁: p > 0,1 e H₀: p = 0,1 vs. H₁: p > 0,1, ao mesmo nível de significância, os testes de hipóteses utilizados são conduzidos de forma idêntica e os resultados coincidem.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-63",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um estatístico gostaria de aplicar um modelo ARIMA à série do consumo mensal de energia elétrica em sua residência. Considere os seguintes testes:\nI. Ljung-Box.\nII. Dickey-Fuller.\nIII. Kruskall-Wallis.\nAssinale a alternativa que contém apenas testes que serão úteis para esta análise.",
+  "options": [
+   "Todos estão corretos.",
+   "Todos estão incorretos.",
+   "Apenas III esta correto.",
+   "Apenas I e II estão corretos.",
+   "Apenas II e III estão corretos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-64",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Preocupada com o bem-estar de seus funcionários, uma empresa está interessada no tempo gasto (Y) e a distância percorrida (X) por seus funcionarios ao se deslocar de casa para o trabalho. As informações de 50 funcionários escolhidos aleatoriamente foram coletadas, resultando em médias x̅ = 20 km e y̅ = 0,8 horas e desvios padrões Sx = 0,2 km e Sy = 0,08 horas . A correlação amostral entre X e Y na amostra foi 0,6. Nesse caso, a reta de regressão de Y em X tem intercepto e inclinação, respectivamente, de:",
+  "options": [
+   "0,24 e −4.",
+   "−4 e 0,24.",
+   "1,5 e −29,2.",
+   "−29,2 e 1,5.",
+   "−4 e 1,5."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ },
+ {
+  "id": "susepersestatistica-2022-65",
+  "exam": "susepersestatistica",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico Superior Penitenciário, Estatística",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um dado desonesto é construído de tal forma que, em um lançamento, a probabilidade de rolar a face marcada com 6 é 25% maior que qualquer outra face. Seja X a variável aleatória que representa a face obtida ao se lançar esse dado, então, o valor esperado de X é:",
+  "options": [
+   "0,1 maior do que o valor esperado do lançamento de um dado honesto.",
+   "25% maior do que o valor esperado do lançamento um dado honesto.",
+   "Igual ao valor esperado do lançamento de um dado honesto.",
+   "10% menor que o valor esperado de um dado honesto.",
+   "25% menor do que o valor esperado do lançamento de um dado honesto."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0650.013_CE_Tecnico_Superior_Penitenciario_Estatistica_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=650"
+ }
+]

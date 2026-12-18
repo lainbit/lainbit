@@ -1,0 +1,232 @@
+[
+ {
+  "id": "vilhenaroanalistasistemas-2019-36",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com respeito à programação orientada a objetos, encapsulamento pode ser definido como:",
+  "options": [
+   "método abstrato que permite o acesso à classe com uso de Threads.",
+   "princípio que permite o acesso a variáveis privadas através de métodos públicos de uma classe.",
+   "implementação de uma classe Multithreading.",
+   "método que permite herdar da classe filha suas funções.",
+   "recurso que permite a reutilização do código."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-38",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em Orientação a Objetos define-se o processo de Refatoração como:",
+  "options": [
+   "processo de criação de entidades com herança e polimorfismo.",
+   "classe abstrata que permite a criação de métodos fatorados.",
+   "classe que permite herdar da classe pai todos os seus objetos.",
+   "processo para melhorar a legibilidade ou a eficiência do código, preservando seu comportamento.",
+   "objeto que permite acessar classes fatoradas."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-39",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre teste de software, podemos diferenciar teste da caixa preta e teste da caixa branca respectivamente da seguinte maneira:",
+  "options": [
+   "enquanto o primeiro ignora o código fonte, o segundo busca garantir que os componentes do software estejam concisos.",
+   "no primeiro são gerados dados aleatórios para teste, enquanto no segundo os dados são passados manualmente.",
+   "no primeiro o teste é feito de forma obscura sem saber o que o programa faz, enquanto que no segundo é feito de forma clara, analisando as entradas e saídas esperadas pelo programa.",
+   "enquanto que no primeiro há a necessidade de conhecer a estrutura do código, no segundo há apenas a necessidade de saber o resultado esperado para cada entrada de dados.",
+   "enquanto que no primeiro teste não se conhece a entrada de dados, mas se sabe a saída esperada, no segundo não se sabe a saída esperada, mas se conhece as entradas de dados possíveis."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-40",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com respeito à norma ISO 27001, é correto afirmar que:",
+  "options": [
+   "é um código de práticas com um conjunto completo de controles que auxiliam aplicação do Sistema de Gestão da Segurança da Informação.",
+   "fornece um conjunto de Controles baseados em melhores práticas para a Segurança da Informação.",
+   "não deve ser utilizada em auditorias mas simplesmente servir como um guia.",
+   "aumenta o risco de responsabilidade pela não implementação ou determinação de políticas e procedimentos.",
+   "é a norma que define os requisitos para um Sistema de Gestão da Segurança da Informação (SGSI)."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-42",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O uso de Pipeline aumenta significativamente o desempenho da CPU (no número de instruções executadas por unidade de tempo), mas este não reduz o tempo de execução das instruções individualmente; outro problema é que existem situações nas quais acontecem conflitos de recursos (quando o hardware não pode suportar todas as combinações possíveis de instruções em execução concorrente). A que se refere o texto?",
+  "options": [
+   "falta de Página (Page Fault)",
+   "multiplexação",
+   "distúrbio Estrutural",
+   "multithread",
+   "fragmentação"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-43",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma das características esperadas de um servidor é a escalabilidade. Neste sentido, o aumento da capacidade computacional pode ser dividido em escalabilidade horizontal e escalabilidade vertical. Assim, podemos definir escalabilidade horizontal como:",
+  "options": [
+   "aumento da quantidade de servidores.",
+   "aumento da quantidade de recursos no mesmo servidor.",
+   "aumento da disponibilidade.",
+   "diminuição da fragmentação.",
+   "montagem de cluster em rack U."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-44",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Podemos definir SSH como:",
+  "options": [
+   "protocolo de comunicação da camada de enlace.",
+   "tipo de terminal do sistema Unix. Outros tipos são o bash, shell, cshell, entre outros.",
+   "protocolo de comunicação sem fio.",
+   "protocolo de rede criptográfico para operação de serviços de rede de forma segura sobre uma rede insegura.",
+   "serviço disponibilizado para compartilhamento de arquivos na rede Windows através da porta 22."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-45",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "CRC e Paridade servem para:",
+  "options": [
+   "detecção de erros na camada de rede.",
+   "detecção de erros na camada de transporte.",
+   "detecção de erros na camada de enlace.",
+   "correção de erros na camada de rede.",
+   "detecção e correção de erros em todas as camadas do modelo OSI."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-46",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre o IP 192.168.0.55 e máscara de sub-rede 255.255.255.224, é correto afirmar que:",
+  "options": [
+   "a máscara de sub-rede possui 28 bits.",
+   "o IP 192.168.0.1 é o primeiro IP válido desta rede.",
+   "o IP 192.168.0.33 não faz parte desta rede.",
+   "o IP da rede deste endereço é 192.168.0.32.",
+   "este é um IP de classe B."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenaroanalistasistemas-2019-50",
+  "exam": "vilhenaroanalistasistemas",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre o Commit em duas fases (Two-phase commit) é correto afirmar que:",
+  "options": [
+   "refere-se a uma transação que pode utilizar dois ou mais bancos de dados, que podem estar localizados em servidores diferentes.",
+   "é um modelo relacional que permite extrair dados de duas tabelas ao mesmo tempo.",
+   "é um tipo de consulta onde são passados dois parâmetros para a SQL de forma a filtrar o conteúdo do SELECT.",
+   "é um modelo de banco de dados distribuídos que permite criar uma hierarquia em dois níveis.",
+   "são modelos de banco de dados relacionais com autenticação em duas fases."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-Analista-de-Sistemas-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ }
+]

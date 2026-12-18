@@ -1,0 +1,238 @@
+[
+ {
+  "id": "trf6dados-2025-51",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um perito avalia o risco de sinistros, considerando as seguintes probabilidades de ocorrência de diferentes tipos de eventos, como acidentes de trânsito e furtos."
+   },
+   {
+    "text": "I A probabilidade de um segurado sofrer um acidente de trânsito (A) é de 20%, ou seja, P(A) = 0,2."
+   },
+   {
+    "text": "II A probabilidade de um segurado ser vítima de furto (F) é de 15%, isto é, P(F) = 0,15."
+   },
+   {
+    "text": "III A probabilidade de um segurado sofrer ambos os eventos (A e F) é P(A e F) 5%."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "Se A e F forem eventos independentes, então a probabilidade de um segurado sofrer ambos os eventos (acidente e furto) será igual a zero.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-52",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um perito avalia o risco de sinistros, considerando as seguintes probabilidades de ocorrência de diferentes tipos de eventos, como acidentes de trânsito e furtos."
+   },
+   {
+    "text": "I A probabilidade de um segurado sofrer um acidente de trânsito (A) é de 20%, ou seja, P(A) = 0,2."
+   },
+   {
+    "text": "II A probabilidade de um segurado ser vítima de furto (F) é de 15%, isto é, P(F) = 0,15."
+   },
+   {
+    "text": "III A probabilidade de um segurado sofrer ambos os eventos (A e F) é P(A e F) 5%."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A probabilidade de um segurado sofrer um acidente ou ser vítima de furto é de 35%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-53",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um perito avalia o risco de sinistros, considerando as seguintes probabilidades de ocorrência de diferentes tipos de eventos, como acidentes de trânsito e furtos."
+   },
+   {
+    "text": "I A probabilidade de um segurado sofrer um acidente de trânsito (A) é de 20%, ou seja, P(A) = 0,2."
+   },
+   {
+    "text": "II A probabilidade de um segurado ser vítima de furto (F) é de 15%, isto é, P(F) = 0,15."
+   },
+   {
+    "text": "III A probabilidade de um segurado sofrer ambos os eventos (A e F) é P(A e F) 5%."
+   },
+   {
+    "text": "Com base nessas informações, julgue os seguintes itens."
+   }
+  ],
+  "statement": "A probabilidade de um segurado ter sido vítima de furto, dado que ele sofreu um acidente, é de 25%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-54",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Supondo que o número de documentos com erros processuais em uma amostra aleatória de 1.000 documentos seja uma variável aleatória binomial, denotada por X, com parâmetros n = 1.000 e probabilidade de sucesso 0,01, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Cada elemento que constitui essa amostra aleatória de documentos pode ser descrito por uma distribuição de Bernoulli cuja média é igual a 0,01.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-55",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Supondo que o número de documentos com erros processuais em uma amostra aleatória de 1.000 documentos seja uma variável aleatória binomial, denotada por X, com parâmetros n = 1.000 e probabilidade de sucesso 0,01, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A variância de X é igual ou inferior a 10.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-56",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Supondo que o número de documentos com erros processuais em uma amostra aleatória de 1.000 documentos seja uma variável aleatória binomial, denotada por X, com parâmetros n = 1.000 e probabilidade de sucesso 0,01, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A moda de X é igual a zero, pois a probabilidade de sucesso é baixa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-92",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos modelos de serviços e de implementação de computação em nuvem, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O modelo de implantação de nuvem híbrida, também conhecido como Multicloud, é uma combinação da utilização de diferentes nuvens, utilizando diferentes provedores desses serviços.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ },
+ {
+  "id": "trf6dados-2025-93",
+  "exam": "trf6dados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Cargo 2",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos modelos de serviços e de implementação de computação em nuvem, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "Se comparado aos demais tipos de serviço de computação em nuvem, o IaaS é considerado o mais básico, pois fornece acesso a recursos de computação e armazenamento baseados na Internet.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_002_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/GAB_DEFINITIVO_034_TRF6_002_01.PDF"
+ }
+]

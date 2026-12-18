@@ -1,0 +1,163 @@
+[
+ {
+  "id": "bndeseconomista-2024-45",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os modelos de regressão com dados em painel se baseiam em dados, que são observações sobre as mesmas unidades de corte transversal, ou individuais, ao longo de vários períodos.\nOs dois métodos mais utilizados no contexto de dados em painéis estáticos são o modelo de efeitos fixos (MEF) e o modelo de efeitos aleatórios (MEA), existindo algumas orientações gerais para decidir qual dos dois modelos pode ser adequado em aplicações práticas, quais sejam:",
+  "options": [
+   "caso o número de unidades de corte seja grande e o número de observações temporais seja pequeno e caso as premissas que fundamentam o MEA se sustentem, os estimadores do MEA serão mais eficientes do que os do MEF.",
+   "caso o número de observações temporais seja grande e o número de unidades de corte transversal seja pequeno, os valores dos parâmetros estimados pelo MEF e pelo MEA diferirão consideravelmente.",
+   "caso o painel seja curto (muitas unidades de corte transversal e poucas observações temporais), as estimativas obtidas com os dois modelos diferirão consideravelmente.",
+   "caso o teste de Hausmann rejeite a hipótese nula, isso sugere que o modelo de efeitos aleatórios é preferível.",
+   "caso o modelo seja o MEA, podem-se estimar coeficientes de variáveis invariantes no tempo, como sexo e raça."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-47",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A necessidade de teoria econômica para definir as variáveis explicada e explicativa de um modelo torna-se muito importante, na presença de raiz unitária. Isso porque é possível encontrar relações econométricas entre duas ou mais variáveis econômicas, sem qualquer relação de causalidade entre uma e outra.\nÉ típico, nas relações entre as séries econômicas, que,",
+  "options": [
+   "se duas séries yt e xt são ambas estacionárias, a regressão convencional não se aplica devido ao problema de regressão espúria.",
+   "se duas séries yt e xt são integradas de diferentes ordens, pode-se regredir uma contra a outra, sem incorrer no problema de regressão espúria.",
+   "se duas séries yt e xt são integradas de mesma ordem e o resíduo ainda é integrado, não há o problema de regressão espúria.",
+   "se duas séries yt e xt são integradas de mesma ordem e os resíduos são estacionários, não há cointegração.",
+   "se duas séries yt e xt, independentes, são integradas de ordens diferentes, pode-se incorrer em regressão espúria."
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-48",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que as empresas Y, W e Z disputem a obtenção do contrato de prestação de um determinado serviço. A empresa Y estima que ela tenha probabilidade igual à da empresa W de obter o contrato, mas que, por sua vez, é igual a duas vezes a probabilidade de Z obter o mesmo contrato.\nSendo assim, a probabilidade de que as empresas Y ou Z obtenham o contrato é de",
+  "options": [
+   "20%",
+   "30%",
+   "40%",
+   "50%",
+   "60%"
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-49",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um projeto, com vida útil de dois anos, prevê um investimento inicial de R$ 20 milhões no ano zero e tem prognósticos simplificados de lucro (fluxos de caixa do projeto) de R$ 10 milhões no ano 1 e de R$ 20 milhões no ano 2.\nA aproximação menos distante da Taxa Interna de Retorno (TIR) anual desse projeto é de",
+  "options": [
+   "25%",
+   "26%",
+   "27%",
+   "28%",
+   "29%"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-50",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma empresa se credenciou em um banco para tomar empréstimo em uma linha de crédito ASG, visando a ampliar o uso de energia limpa em suas instalações. A empresa contratou um empréstimo no valor de R$ 100 milhões, a uma taxa de juro de 1% a.m. no sistema francês de amortização, com um período de carência de 6 meses (a primeira prestação será paga somente seis meses após a assinatura do contrato), e pagamento em 36 prestações mensais e iguais. Sabe-se que, para esse tipo de contrato, o tomador do empréstimo pagará, no período de carência, somente os juros. Sabe-se, ainda, que a data do empréstimo foi em dez/2023 e que a primeira prestação foi paga exatamente 6 meses depois, em jun/2024. A última prestação está prevista para mai/2027.\nDado: 1,01³⁶ = 1,431\nConsiderando-se apenas essas informações e que, no período de carência, a empresa pagou mensalmente os juros cobrados, o valor mais próximo da segunda prestação, em milhões de reais, é",
+  "options": [
+   "3,32",
+   "3,38",
+   "3,49",
+   "3,52",
+   "3,68"
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-56",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Das diversas competências das Agências de Crédito à Exportação, no Brasil, NÃO compete a elas a seguinte função:",
+  "options": [
+   "intermediar o contato direto entre o exportador e o importador, através da elaboração do contrato de exportação.",
+   "prover financiamento às exportações de bens e serviços de elevado valor agregado.",
+   "prover garantias e seguros de crédito às exportações.",
+   "prover condições equânimes de financiamento ao exportador brasileiro, comparativamente aos concorrentes externos, com juros e prazos compatíveis com os praticados no mercado internacional.",
+   "dirimir riscos associados às vendas externas."
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndeseconomista-2024-57",
+  "exam": "bndeseconomista",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Economia",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Desde o final da década de 1980, o Comitê de Basileia para Supervisão Bancária realizou diversos Acordos (Basileia I, II e III) envolvendo Bancos Centrais e instituições supervisoras do sistema financeiro, com recomendações para reforçar a regulação, a supervisão e as melhores práticas bancárias, visando à promoção da estabilidade do sistema financeiro global. Um pilar comum aos Acordos de Basileia já firmados é a recomendação de exigências mínimas de capital por parte das instituições financeiras.\nDe acordo com Basileia III, as exigências de capital requeridas por cada instituição financeira devem aumentar na proporção direta do",
+  "options": [
+   "respectivo tamanho da instituição",
+   "grau de diversificação dos ativos existentes",
+   "tamanho do sistema financeiro do país",
+   "risco operacional da instituição",
+   "valor dos ativos existentes, ponderados pelos respectivos riscos desses ativos"
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/9240c091-9599-4257-8823-fe1faf5243bb.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "samaecnovosanalista-2026-31",
+  "exam": "samaecnovosanalista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Técnico",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao criar uma nova pasta no Windows 11, o usuário deve respeitar as regras de nomes válidos. Qual dos nomes abaixo NÃO pode ser utilizado para uma pasta?",
+  "options": [
+   "Relatórios_2026",
+   "Projeto Final:SAMAE",
+   "Arquivos Públicos (SAMAE)",
+   "Projeto SAMAE & Relatório"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.003_Analista_Tecnico_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosanalista-2026-32",
+  "exam": "samaecnovosanalista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Técnico",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto da segurança da informação, a criação de senhas robustas é fundamental para a proteção contra acessos não autorizados. Considerando as boas práticas recomendadas por órgãos especializados, assinale a alternativa que apresenta uma característica adequada para a construção de uma senha segura.",
+  "options": [
+   "Uso de sequências numéricas pouco previsíveis, sem combinação com outros tipos de caracteres.",
+   "Emprego exclusivo de letras, com variação entre maiúsculas e minúsculas.",
+   "Utilização de palavras longas, independentemente da combinação com outros caracteres.",
+   "Combinação de diferentes tipos de caracteres, como letras, números e símbolos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.003_Analista_Tecnico_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosanalista-2026-33",
+  "exam": "samaecnovosanalista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Técnico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A Inteligência Artificial pode ser definida como:",
+  "options": [
+   "Um método de compressão de arquivos.",
+   "Um tipo de hardware específico para redes.",
+   "Um sistema exclusivo de armazenamento de dados.",
+   "Um conjunto de técnicas que permite que as máquinas simulem capacidades humanas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.003_Analista_Tecnico_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosanalista-2026-34",
+  "exam": "samaecnovosanalista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Técnico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Durante a análise de duas versões de um relatório no Microsoft Word 2019, Carlos precisa identificar automaticamente todas as diferenças entre os documentos, como inserções, exclusões e alterações de formatação, reunindo essas informações em um único arquivo para revisão. Para isso, ele deve utilizar o recurso denominado:",
+  "options": [
+   "Localizar e Substituir.",
+   "Dividir Tela.",
+   "Comparar.",
+   "Validação Condicional."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.003_Analista_Tecnico_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosanalista-2026-35",
+  "exam": "samaecnovosanalista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista Técnico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Durante a elaboração de um relatório financeiro no Microsoft Excel 2019, Mariana inseriu o valor 10,896 na célula A1 e precisa arredondá-lo para duas casas decimais após a vírgula, utilizando uma função nativa do Excel. Considerando essa situação, qual fórmula deve ser utilizada para obter corretamente o valor arredondado?",
+  "options": [
+   "=ARRED(A1;2)",
+   "=AJUSTAR(A1;2)",
+   "=DECIMAL(A1;2)",
+   "=TRUNCAR(A1;2)"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.003_Analista_Tecnico_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ }
+]

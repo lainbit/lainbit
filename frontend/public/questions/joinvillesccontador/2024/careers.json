@@ -1,0 +1,324 @@
+[
+ {
+  "id": "joinvillesccontador-2024-31",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Demonstração do Fluxo de Caixa (DFC) é uma ferramenta essencial na análise financeira, permitindo aos stakeholders compreender como a empresa gera e utiliza seu caixa. Nesse contexto, qual característica distingue o método direto do indireto na elaboração da DFC?",
+  "options": [
+   "O método direto detalha origens e usos específicos do caixa, enquanto o indireto começa com o lucro líquido e ajusta por itens não caixa.",
+   "Apenas o método indireto é aceito pelas normas internacionais de contabilidade.",
+   "O método direto é obrigatório para todas as empresas listadas em bolsa de valores.",
+   "Ambos métodos são idênticos, mudando apenas a apresentação visual.",
+   "O método indireto enfoca exclusivamente nas atividades de financiamento e investimento."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-32",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando a preparação da Demonstração do Fluxo de Caixa, é fundamental entender as diferenças entre os métodos direto e indireto. Qual dos seguintes itens é verdadeiro sobre esses métodos?",
+  "options": [
+   "Somente o método direto permite uma análise detalhada das atividades de financiamento.",
+   "O método indireto é menos detalhado, focando apenas nas atividades operacionais.",
+   "Ambos métodos são capazes de mostrar o impacto das atividades operacionais, de investimento e de financiamento no caixa da empresa.",
+   "O método direto utiliza o lucro líquido como ponto de partida para o cálculo do fluxo de caixa.",
+   "A norma internacional de contabilidade exige o uso exclusivo do método indireto."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-37",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "No âmbito dos conceitos de custo, como é definido o Custo Variável?",
+  "options": [
+   "Custos que se mantêm constantes, independentemente do volume de produção.",
+   "Custos diretamente associados à produção, que variam proporcionalmente ao volume produzido.",
+   "Despesas fixas mensais, como aluguel e salários de administrativos.",
+   "Custos que não podem ser diretamente atribuídos a um produto ou serviço.",
+   "Custos incorridos uma única vez, independentemente da quantidade produzida."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-38",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na gestão financeira e na contabilidade de custos, compreender a estrutura de custos de uma organização é fundamental para o planejamento estratégico e a tomada de decisão. Qual a diferença entre Custos Fixos e Custos Variáveis?",
+  "options": [
+   "Custos Fixos variam de acordo com a produção, enquanto Custos Variáveis são constantes.",
+   "Custos Fixos são independem da quantidade produzida, enquanto Custos Variáveis se alteram com a produção.",
+   "Custos Variáveis são despesas administrativas, enquanto Custos Fixos são despesas de produção.",
+   "Custos Fixos são diretamente atribuíveis aos produtos, enquanto Custos Variáveis não.",
+   "Não existe diferença significativa entre Custos Fixos e Custos Variáveis."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-39",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na gestão de custos industriais, diferentes sistemas de acumulação são aplicados conforme a natureza da produção. Entre esses sistemas, o de custeio por ordem de produção é escolhido com base na maneira como os produtos são fabricados. Esse sistema é particularmente adequado para empresas que produzem sob encomenda, onde cada lote ou pedido tem características específicas. O que caracteriza um sistema de custeio por ordem de produção?",
+  "options": [
+   "Acumulação de custos de maneira uniforme, dividindo-os igualmente por todas as unidades produzidas.",
+   "Acumulação de custos para lotes específicos ou ordens de produção, permitindo a rastreabilidade direta dos custos a produtos ou serviços específicos.",
+   "Acumulação de custos apenas no final do processo produtivo, sem distinção entre os diferentes produtos fabricados.",
+   "Tratamento de todos os custos como variáveis, ajustando-se proporcionalmente ao volume de produção.",
+   "Ignorar os custos indiretos de fabricação, focando exclusivamente nos custos diretos de materiais e mão de obra."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-40",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em um cenário de produção contínua e padronizada, empresas podem optar por um sistema de acumulação de custos que se alinha melhor às suas necessidades de monitoramento e controle. Um sistema de custeio por processo é frequentemente utilizado nesses casos, diferenciando-se por sua abordagem na acumulação e atribuição de custos. O sistema de custeio por processo é definido por:",
+  "options": [
+   "acumular custos por departamentos ou estágios de produção, apropriando-os aos produtos à medida que passam por cada fase do processo produtivo;",
+   "identificar e acumular custos somente ao final do ciclo de produção, distribuindo-os igualmente entre as unidades vendidas;",
+   "concentrar em custos diretos, com custos indiretos sendo completamente excluídos do cálculo do custo do produto;",
+   "aplicar uma taxa fixa de custo por unidade produzida, independentemente do processo ou tempo de fabricação envolvido;",
+   "utilizar custos históricos para a acumulação de custos, sem ajustar os valores conforme variações na produção ou nos preços dos insumos."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-41",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Dentro dos sistemas de custeio utilizados pelas empresas para avaliar seus custos de produção e definir preços de venda, o custeio baseado em atividades (ABC) se destaca. Nesse sentido, no que o custeio baseado em atividades (ABC) difere de sistemas tradicionais de custeio?",
+  "options": [
+   "Atribui todos os custos indiretamente, sem considerar as atividades específicas.",
+   "Distribui os custos indiretos de produção com base em múltiplos direcionadores de custo, relacionados às atividades que geram custo.",
+   "Foca exclusivamente em custos diretos, ignorando os custos indiretos.",
+   "Utiliza uma única base de rateio para todos os custos indiretos, geralmente as horas de mão de obra direta.",
+   "Aplica custos indiretos de produção diretamente aos produtos, sem necessidade de rateio."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-42",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O custeio variável é um método que tem uma abordagem específica para tratamento de custos dentro da contabilidade de gestão. Assim, o que define o custeio variável é:",
+  "options": [
+   "considera todos os custos como fixos, independente do volume de produção;",
+   "inclui tanto custos diretos quanto indiretos como variáveis na composição do custo do produto;",
+   "atribui apenas os custos variáveis aos produtos, tratando os custos fixos como despesas do período;",
+   "ignora os custos de produção na determinação do custo dos produtos vendidos;",
+   "rateia custos fixos de forma igual entre as unidades produzidas, independentemente da variação na produção."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-43",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na contabilidade de custos, uma distinção fundamental é feita entre custos diretos, que podem ser diretamente atribuídos a um produto ou serviço, e custos indiretos, que são necessários para o processo produtivo, mas não podem ser atribuídos diretamente a produtos individuais. Paralelamente, os custos são classificados como fixos ou variáveis, com base na sua reação ao volume de produção ou vendas. Qual a principal diferença entre custos indiretos e custos fixos?",
+  "options": [
+   "Custos indiretos variam com o volume de produção, enquanto custos fixos permanecem constantes, independentemente da quantidade produzida.",
+   "Custos fixos são diretamente atribuíveis a produtos, enquanto custos indiretos necessitam de critérios de rateio para sua alocação.",
+   "Custos indiretos são aqueles que não podem ser diretamente atribuídos a um objeto de custo específico, diferentemente dos custos fixos, que, apesar de permanecerem constantes com o volume de produção, podem ser diretamente relacionados a um produto ou serviço.",
+   "Custos indiretos são sempre considerados variáveis, enquanto custos fixos são inalterados, independentemente das atividades da empresa.",
+   "Custos fixos aplicam-se exclusivamente ao setor administrativo da empresa, enquanto custos indiretos estão relacionados somente ao setor produtivo."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-44",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A análise de custos em uma empresa não está completa sem entender como os custos fixos afetam a estrutura de custos e, consequentemente, a rentabilidade. Os custos fixos, como aluguel de fábrica ou salários de funcionários administrativos, não mudam com o nível de produção ou vendas. Isso significa que, à medida que a empresa aumenta sua produção, o impacto dos custos fixos por unidade tende a diminuir, um conceito conhecido como economias de escala. Considerando isso, como os custos fixos impactam a estrutura de custos de uma empresa?",
+  "options": [
+   "Reduzem-se proporcionalmente com o aumento da produção, contribuindo para a diminuição do custo unitário.",
+   "Elevam-se junto com o aumento do volume de produção, elevando o custo total.",
+   "Mantêm-se inalterados, independentemente do nível de atividade da empresa, influenciando o custo por unidade com base na escala de produção.",
+   "São distribuídos de maneira igual por cada unidade produzida, independentemente da quantidade produzida.",
+   "Impactam apenas a margem de lucro, sem influenciar o custo de produção."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-45",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "No universo contábil, o método de custeio direto é frequentemente discutido por sua simplicidade e abordagem direta ao associar custos aos produtos. Esse método foca exclusivamente nos custos que estão diretamente relacionados à produção, como matéria-prima e mão de obra direta, excluindo custos indiretos fixos do cálculo do custo do produto. Diante dessa explicação, a principal vantagem do método de custeio direto para a gestão de custos de uma empresa é:",
+  "options": [
+   "permitir uma alocação precisa de todos os custos indiretos de fabricação aos produtos;",
+   "facilitar a tomada de decisão por fornecer uma visão clara do custo variável de produção;",
+   "oferecer uma visão mais completa da rentabilidade dos produtos ao incluir custos fixos e variáveis;",
+   "eliminar a necessidade de calcular e aplicar taxas de absorção de custos indiretos;",
+   "reduzir significativamente os custos gerais de produção da empresa."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-47",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A Contribuição Social sobre o Lucro Líquido (CSLL) é um tributo federal no Brasil, que incide sobre o lucro líquido das empresas antes da distribuição aos sócios. A alíquota pode variar conforme o tipo de atividade e regime tributário da empresa. Considerando a finalidade da CSLL, qual é o principal objetivo deste tributo no contexto da política fiscal brasileira?",
+  "options": [
+   "Financiar exclusivamente o sistema de seguridade social, incluindo saúde, previdência e assistência social.",
+   "Prover recursos para o desenvolvimento de infraestrutura tecnológica nas empresas privadas.",
+   "Reduzir as desigualdades sociais por meio da redistribuição de renda.",
+   "Estimular o reinvestimento dos lucros em atividades operacionais da empresa.",
+   "Garantir um piso salarial nacional unificado para todos os trabalhadores."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-48",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Em relação ao cálculo da Contribuição Social sobre o Lucro Líquido (CSLL), as empresas precisam estar atentas às particularidades que podem influenciar o valor devido. Nesse sentido, o aspecto fundamental para determinar a base de cálculo correta da CSLL é:",
+  "options": [
+   "apenas o lucro contábil, desconsiderando quaisquer ajustes fiscais e contábeis;",
+   "o lucro líquido do período ajustado por adições, exclusões ou compensações prescritas pela legislação fiscal;",
+   "o total de vendas da empresa, independente do lucro ou prejuízo operacional;",
+   "a soma de todos os custos fixos e variáveis, excluindo receitas;",
+   "o valor total dos dividendos distribuídos aos acionistas no período."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ },
+ {
+  "id": "joinvillesccontador-2024-49",
+  "exam": "joinvillesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A Contribuição Previdenciária, conhecida como INSS, é devida por empresas e trabalhadores, visando financiar a Previdência Social. Empresas contribuem com uma alíquota sobre a folha de pagamento, enquanto trabalhadores têm contribuições descontadas diretamente de seus salários. A principal razão para a existência da contribuição previdenciária por parte das empresas é:",
+  "options": [
+   "financiar integralmente os custos administrativos da previdência Social;",
+   "cobrir exclusivamente os benefícios previdenciários dos sócios e administradores da empresa;",
+   "assegurar recursos para o pagamento de benefícios como aposentadoria, auxílio-doença e pensão por morte aos trabalhadores;",
+   "permitir a redução dos impostos sobre o consumo;",
+   "subsidiar políticas de emprego e renda para a população economicamente inativa."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/2795187e8b294a40c7151ecd0b775437.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/76/01707c9e604166ad0a43f2a4bb611d7a.pdf"
+ }
+]

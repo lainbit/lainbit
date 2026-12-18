@@ -1,0 +1,936 @@
+[
+ {
+  "id": "ouropretoroprocurador-2024-1",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda às questões 1 e 2."
+   },
+   {
+    "text": "O QUE HÁ EM MIM É SOBRETUDO CANSAÇO"
+   },
+   {
+    "text": "O que há em mim é sobretudo cansaço —"
+   },
+   {
+    "text": "Não disto nem daquilo,"
+   },
+   {
+    "text": "Nem sequer de tudo ou de nada:"
+   },
+   {
+    "text": "Cansaço assim mesmo, ele mesmo,"
+   },
+   {
+    "text": "Cansaço."
+   },
+   {
+    "text": "A subtileza das sensações inúteis,"
+   },
+   {
+    "text": "As paixões violentas por coisa nenhuma,"
+   },
+   {
+    "text": "Os amores intensos por o suposto em alguém,"
+   },
+   {
+    "text": "Essas coisas todas —"
+   },
+   {
+    "text": "Essas e o que falta nelas eternamente —;"
+   },
+   {
+    "text": "Tudo isso faz um cansaço,"
+   },
+   {
+    "text": "Este cansaço,"
+   },
+   {
+    "text": "Cansaço."
+   },
+   {
+    "text": "Há sem dúvida quem ame o infinito,"
+   },
+   {
+    "text": "Há sem dúvida quem deseje o impossível,"
+   },
+   {
+    "text": "Há sem dúvida quem não queira nada —"
+   },
+   {
+    "text": "Três tipos de idealistas, e eu nenhum deles:"
+   },
+   {
+    "text": "Porque eu amo infinitamente o finito,"
+   },
+   {
+    "text": "Porque eu desejo impossivelmente o possível,"
+   },
+   {
+    "text": "Porque quero tudo, ou um pouco mais, se puder ser, Ou até se não puder ser…"
+   },
+   {
+    "text": "E o resultado?"
+   },
+   {
+    "text": "Para eles a vida vivida ou sonhada,"
+   },
+   {
+    "text": "Para eles o sonho sonhado ou vivido,"
+   },
+   {
+    "text": "Para eles a média entre tudo e nada, isto é, isto…"
+   },
+   {
+    "text": "Para mim só um grande, um profundo,"
+   },
+   {
+    "text": "E, ah com que felicidade infecundo, cansaço,"
+   },
+   {
+    "text": "Um supremíssimo cansaço,"
+   },
+   {
+    "text": "Íssimo, íssimo, íssimo,"
+   },
+   {
+    "text": "Cansaço…"
+   },
+   {
+    "text": "CAMPOS, Álvaro de. O que há em mim é sobretudo cansaço. Disponível em: https://ensina.rtp.pt/artigo/alvaro-de-campos-o-que-ha-em-mim-e-sobretudo-cansaco/. Acesso em: 21 de mai. de 2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considere o trecho do texto:\nHá sem dúvida quem ame o infinito, Há sem dúvida quem deseje o impossível, Há sem dúvida quem não queira nada [...]\nAssinale a alternativa que indica a figura de linguagem utilizada.",
+  "options": [
+   "anáfora;",
+   "hipérbole;",
+   "anacoluto;",
+   "eufemismo;",
+   "onomatopeia."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-2",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda às questões 1 e 2."
+   },
+   {
+    "text": "O QUE HÁ EM MIM É SOBRETUDO CANSAÇO"
+   },
+   {
+    "text": "O que há em mim é sobretudo cansaço —"
+   },
+   {
+    "text": "Não disto nem daquilo,"
+   },
+   {
+    "text": "Nem sequer de tudo ou de nada:"
+   },
+   {
+    "text": "Cansaço assim mesmo, ele mesmo,"
+   },
+   {
+    "text": "Cansaço."
+   },
+   {
+    "text": "A subtileza das sensações inúteis,"
+   },
+   {
+    "text": "As paixões violentas por coisa nenhuma,"
+   },
+   {
+    "text": "Os amores intensos por o suposto em alguém,"
+   },
+   {
+    "text": "Essas coisas todas —"
+   },
+   {
+    "text": "Essas e o que falta nelas eternamente —;"
+   },
+   {
+    "text": "Tudo isso faz um cansaço,"
+   },
+   {
+    "text": "Este cansaço,"
+   },
+   {
+    "text": "Cansaço."
+   },
+   {
+    "text": "Há sem dúvida quem ame o infinito,"
+   },
+   {
+    "text": "Há sem dúvida quem deseje o impossível,"
+   },
+   {
+    "text": "Há sem dúvida quem não queira nada —"
+   },
+   {
+    "text": "Três tipos de idealistas, e eu nenhum deles:"
+   },
+   {
+    "text": "Porque eu amo infinitamente o finito,"
+   },
+   {
+    "text": "Porque eu desejo impossivelmente o possível,"
+   },
+   {
+    "text": "Porque quero tudo, ou um pouco mais, se puder ser, Ou até se não puder ser…"
+   },
+   {
+    "text": "E o resultado?"
+   },
+   {
+    "text": "Para eles a vida vivida ou sonhada,"
+   },
+   {
+    "text": "Para eles o sonho sonhado ou vivido,"
+   },
+   {
+    "text": "Para eles a média entre tudo e nada, isto é, isto…"
+   },
+   {
+    "text": "Para mim só um grande, um profundo,"
+   },
+   {
+    "text": "E, ah com que felicidade infecundo, cansaço,"
+   },
+   {
+    "text": "Um supremíssimo cansaço,"
+   },
+   {
+    "text": "Íssimo, íssimo, íssimo,"
+   },
+   {
+    "text": "Cansaço…"
+   },
+   {
+    "text": "CAMPOS, Álvaro de. O que há em mim é sobretudo cansaço. Disponível em: https://ensina.rtp.pt/artigo/alvaro-de-campos-o-que-ha-em-mim-e-sobretudo-cansaco/. Acesso em: 21 de mai. de 2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considere o trecho:\nPorque eu amo INFINITAMENTE o finito, Porque eu desejo IMPOSSIVELMENTE o possível [...] Assinale a alternativa que indica, respectivamente, a classe gramatical das palavras em destaque.",
+  "options": [
+   "verbo - verbo;",
+   "advérbio - advérbio;",
+   "advérbio - pronome;",
+   "substantivo - advérbio;",
+   "substantivo - substantivo."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-3",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Na frase “Não cheguei atrasada, porquanto não queria perder o início da reunião”, a conjunção PORQUANTO estabelece uma relação de:",
+  "options": [
+   "causa;",
+   "tempo;",
+   "condição;",
+   "concessão;",
+   "proporção."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-4",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a alternativa em que o emprego do acento indicativo de crase é facultativo.",
+  "options": [
+   "Nós sempre saímos às escondidas;",
+   "O elevador fica à esquerda da sala;",
+   "Elas foram à festa de encerramento;",
+   "Eu irei à sua casa para conversarmos;",
+   "Ele aprendia à medida que estudava."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-5",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta a relação adequada entre SUBSTANTIVO, ADJETIVO e VERBO.",
+  "options": [
+   "alusão - iludido - iludir;",
+   "variedade - variado - variar;",
+   "grandeza - grande - engradar;",
+   "velhice - velhaco - envelhecer;",
+   "censo - censurado - censurar."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-6",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Conforme a NORMA CULTA da Língua Portuguesa, assinale a alternativa em que a colocação pronominal está correta.",
+  "options": [
+   "Te adoro;",
+   "Ninguém viu-nos;",
+   "Ela sempre ajudou-te;",
+   "Não me disseram nada;",
+   "Me diga a verdade, por favor."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-7",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta todas as palavras grafadas segundo a ortografia oficial da língua portuguesa.",
+  "options": [
+   "chicote, bizantino, guizado, genjiva;",
+   "admição, usurpar, catequisar, bexiga;",
+   "mendingo, ferrugem, obesceno, giz;",
+   "escassez, heresia, exaltar, enxurrada;",
+   "xuxu, perspicaz, insentivo, disciplina."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-8",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Considere as frases abaixo.\n1- A trabalhadora está _______ cansada;\n2- O trabalhador tem ________ tarefas para fazer; e 3- Há _________ equipes trabalhando na outra cidade.\nAssinale a alternativa que preenche corretamente as lacunas.",
+  "options": [
+   "1- meio, 2- bastantes, 3- menos;",
+   "1- meia, 2- bastantes, 3- menos;",
+   "1- meio, 2- bastante, 3- menos;",
+   "1- meio, 2- bastante, 3- menas;",
+   "1- meio, 2- bastantes, 3- menas."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-9",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta um substantivo flexionado no grau diminutivo.",
+  "options": [
+   "viela;",
+   "corpanzil;",
+   "fornalha;",
+   "vozeirão;",
+   "pratarraz."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-10",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a alternativa em que a concordância verbal está correta.",
+  "options": [
+   "Devem haver muitos carros na rua;",
+   "Deve haver pessoas interessadas;",
+   "Existe tratamentos para essa doença;",
+   "Fazem duas horas que estou esperando;",
+   "Haviam vinte moradores no condomínio."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-11",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considerando os conjuntos: A = {1, 3, 4, 6}, B = { 4, 5, 8, 9} e C = {2, 3, 5, 8}, assinale a alternativa que representa corretamente o conjunto (A ∪ B) ∩ C.",
+  "options": [
+   "{5, 8, 9};",
+   "{1, 3, 4, 8, 9};",
+   "{4, 5, 8, 9};",
+   "{3, 5, 8};",
+   "{2, 3, 5, 8}."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-12",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Dadas as expressões algébricas: A = 3x + 2y − z e B = x + y − 2z, encontre o valor de A e B para x = 2, y = −1 e z = 3.",
+  "options": [
+   "A = 1; B = −5;",
+   "A = 3; B = 8;",
+   "A = −3; B = 6;",
+   "A = −1; B = −4;",
+   "A = 3; B = −6."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-13",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A sequência a seguir segue um padrão específico: 2, 6, 12, 20, 30, … Qual é o 8º termo dessa sequência?",
+  "options": [
+   "72;",
+   "36;",
+   "90;",
+   "92;",
+   "42."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-15",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um investidor aplica R$ 20.000,00 a um rendimento de 1,5% ao mês, com juros compostos. Após 5 meses, o valor acumulado será de, aproximadamente:",
+  "options": [
+   "R$ 21.500,00;",
+   "R$ 20.604,50;",
+   "R$ 21.545,68;",
+   "R$ 20.300,00;",
+   "R$ 20.315,00."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-16",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma dívida de R$ 8.000,00 deve ser paga em 2 anos com juros simples de 9% ao ano. Ao final do período de pagamento, o valor total pago será de:",
+  "options": [
+   "R$ 8.450,00;",
+   "R$ 9.440,00;",
+   "R$ 9.580,00;",
+   "R$ 8.850,00;",
+   "R$ 7.450,00."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-17",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Carla possui R$ 5.000,00 em sua conta bancária. Esse valor rendeu 2% ao mês, a juros simples, durante 10 meses. Após esse período, Carla emprestou R$ 2.000,00 para sua irmã.\nCalcule o valor que sobrou na conta de Carla e assinale a alternativa correta.",
+  "options": [
+   "R$ 3.000,00;",
+   "R$ 4.000,00;",
+   "R$ 4.093,77;",
+   "R$ 6.000,00;",
+   "R$ 6.093,77."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-18",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Dados os conjuntos A e B, onde A = {2, 4, 6, 8, 10} e B = {5, 6, 7, 8, 9}, determine o conjunto C que é a interseção dos conjuntos A e B.",
+  "options": [
+   "C = {6, 8};",
+   "C = {2, 4};",
+   "C = {2, 4, 6};",
+   "C = {4, 6, 8, 9};",
+   "C = {6, 8, 9}."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-20",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "É uma medida de tendência central que representa o valor que ocorre com maior frequência em um conjunto de dados. Em outras palavras, é o valor que é mais comum ou mais frequentemente observado.\nMarque a alternativa que corresponda à definição acima.",
+  "options": [
+   "amplitude;",
+   "moda;",
+   "média;",
+   "mediana;",
+   "variância."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-22",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A atualização do sistema operacional Windows 10 traz consigo opções que permitem ao usuário uma navegação personalizada em sua máquina.\nDentre as alternativas abaixo, indique a opção CORRETA que indica o nome dado aos ícones personalizados do menu iniciar que permite acesso direto a programas e recursos instalados no computador:",
+  "options": [
+   "blocos dinâmicos;",
+   "grupos dinâmicos;",
+   "blocos de notas;",
+   "blocos personalizados;",
+   "grupos personalizados."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-23",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual o nome dado à assistente pessoal do sistema operacional Microsoft Windows 10?",
+  "options": [
+   "Siri;",
+   "Alexia;",
+   "Cortana;",
+   "Google assistente;",
+   "Bixby."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-24",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um “navegador” de internet é o que permite aos usuários se moverem de um website para outro, usando um conjunto de informações denominadas hipertexto, que são interligadas e hospedadas em um servidor da web.\nDentre as alternativas abaixo, assinale a sigla que representa a maior coleção interligada de documentos:",
+  "options": [
+   "HTML - HyperText Markup Language;",
+   "WWW - World Wide Web;",
+   "URL - Uniform Resource Locator;",
+   "http:// HyperText Transfer Protocol;",
+   ".com – organização comercial."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-26",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O poder de polícia é um instrumento fundamental da Administração Pública para promover o interesse público e proteger os direitos coletivos.\nA esse respeito, assinale a alternativa CORRETA:",
+  "options": [
+   "o poder público pode exercer o poder de polícia para encerrar as atividades de um estabelecimento sem licença, sendo, contudo, imprescindível a provocação do Poder Judiciário neste caso específico;",
+   "a aplicação do poder de polícia não requer embasamento legal em razão do atributo da discricionariedade, podendo ser exercido de forma arbitrária pela Administração Pública;",
+   "uma das características do poder de polícia é a coercibilidade, que significa a capacidade de a Administração Pública impor suas decisões independentemente da vontade dos administrados;",
+   "o poder de polícia é utilizado apenas em situações de emergência e não pode ser aplicado de forma rotineira;",
+   "as guardas municipais podem exercer o poder de polícia de trânsito, exceto a aplicação de sanções administrativas, como multas."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-27",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um servidor público foi removido de sua função original por um agente público competente, sem que houvesse uma justificativa clara e fundamentada. Após análise da situação, verificou-se que a remoção teve um caráter punitivo.\nCom base nessa situação, qual das seguintes opções melhor descreve a legalidade da remoção do servidor:",
+  "options": [
+   "a remoção do servidor foi legal, pois a discricionariedade da Administração Pública permite a realização de atos administrativos sem a necessidade de motivação;",
+   "a remoção do servidor foi realizada com desvio de finalidade, revelando um caráter punitivo do ato;",
+   "a remoção do servidor foi ilegal devido à falta de motivação, mas não configurou abuso de poder;",
+   "a remoção configurou apenas um excesso de poder;",
+   "a remoção possui vício sanável com a convalidação do ato por outra autoridade competente."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-28",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Os atos administrativos são manifestações de vontade da Administração Pública ou de particulares no exercício de prerrogativas públicas.\nA esse respeito, assinale a alternativa CORRETA:",
+  "options": [
+   "os atos discricionários da Administração Pública não estão sujeitos ao controle pelo Judiciário no que diz respeito à legalidade;",
+   "a revogação do ato administrativo decorre da ilegalidade e não por um exame de conveniência e oportunidade;",
+   "a anulação do ato administrativo só pode ser realizada pelo Poder Judiciário e não pela própria administração;",
+   "a Teoria dos Motivos Determinantes estabelece que, ao adotar determinados motivos para a prática de um ato administrativo, a Administração fica vinculada a esses motivos, mesmo que esteja se utilizando de sua discricionariedade;",
+   "a revogação dos atos administrativos possui efeito ex tunc, diferentemente da anulação."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-30",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante a fiscalização de um contrato administrativo, foram identificadas diversas infrações administrativas. A esse respeito, é CORRETO afirmar que:",
+  "options": [
+   "o impedimento de licitar e contratar será aplicado exclusivamente pela infração de inexecução parcial do contrato, quando não se justificar a imposição de penalidade mais grave;",
+   "as cláusulas contratuais devem permitir a aplicação de percentual sancionatório linear para todo e qualquer descumprimento parcial do contrato;",
+   "os efeitos das sanções aplicadas à pessoa jurídica nunca poderão ser estendidos aos seus administradores;",
+   "a aplicação de algumas sanções administrativas podem se dar de ofício, sem a necessidade de contraditório;",
+   "algumas sanções administrativas podem ser aplicadas cumulativamente."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-31",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a alternativa que descreve corretamente um princípio informativo do serviço público:",
+  "options": [
+   "princípio da Continuidade: o serviço público deve ser prestado de maneira constante, sem interrupções, garantindo a continuidade na prestação dos serviços essenciais à sociedade;",
+   "princípio da Economicidade: o serviço público deve ser prestado ao menor custo possível, mesmo que isso implique na redução da qualidade do serviço oferecido;",
+   "princípio da Exclusividade: apenas o governo pode prestar serviços públicos, sem permitir a delegação a particulares ou a concessão a empresas privadas;",
+   "princípio da Rigidez: as normas que regem a prestação dos serviços públicos devem ser estáticas e imutáveis;",
+   "princípio da Parcialidade: o serviço público deve atender prioritariamente a certos grupos sociais ou interesses específicos."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-32",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Quanto ao regime jurídico dos bens públicos, analise as seguintes afirmações:\nI. Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação.\nII. Os bens públicos são suscetíveis de usucapião, desde que preenchidos os requisitos legais.\nIII. A impenhorabilidade dos bens públicos impede que sejam objeto de penhora, sendo que os créditos contra a Fazenda Pública são pagos mediante precatórios.\nIV. A não onerabilidade dos bens públicos significa que eles não podem ser objeto de direitos reais de garantia, como hipoteca, penhor ou anticrese.\nAssinale a opção que indica apenas as afirmações corretas:",
+  "options": [
+   "apenas I e II;",
+   "apenas II e III;",
+   "apenas III e IV;",
+   "apenas I, III e IV;",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-35",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Qual é o principal objetivo da análise de economicidade realizada pelo Tribunal de Contas em contratos administrativos?",
+  "options": [
+   "Verificar a legalidade dos contratos firmados pela Administração Pública;",
+   "Garantir que os fornecedores habituais da Administração sejam sempre escolhidos para os contratos;",
+   "Verificar se os contratos garantem a qualidade e quantidade apropriada de bens ou serviços necessários, buscando obtê-los ao menor custo possível;",
+   "Assegurar que os contratos firmados estejam de acordo com o princípio da legitimidade;",
+   "Avaliar a adequação dos procedimentos administrativos à legislação vigente."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-36",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Qual é o princípio jurídico que estabelece a responsabilidade do Estado por danos causados por seus agentes públicos no exercício de suas funções administrativas?",
+  "options": [
+   "Princípio da supremacia do interesse público;",
+   "Princípio da legalidade;",
+   "Princípio da responsabilidade objetiva;",
+   "Princípio da boa-fé administrativa;",
+   "Princípio da autotutela."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-38",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Sobre o intervalo intrajornada e os efeitos de sua concessão parcial após a Lei nº 13.467/2017, assinale a alternativa CORRETA:",
+  "options": [
+   "a concessão parcial do intervalo intrajornada implica o pagamento de todo o período do intervalo, de forma indenizada, com adicional de 50% sobre o valor da remuneração da hora normal de trabalho;",
+   "a não concessão ou a concessão parcial do intervalo intrajornada mínimo implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% sobre o valor da remuneração da hora normal de trabalho;",
+   "a parcela decorrente da concessão parcial do intervalo intrajornada mantém, após a Lei nº 13.467/2017, a natureza de horas extras;",
+   "a concessão parcial do intervalo intrajornada implica o pagamento do período suprimido como salário normal sem adicional;",
+   "a concessão parcial do intervalo intrajornada não gera pagamento adicional de horas extras, apenas o direito à indenização por danos morais."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-39",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Uma pessoa trabalha como cozinheira, exposta a calor elevado, em uma prefeitura. Diante dessa situação, analise as seguintes afirmações:\nI. Essa pessoa só terá direito ao adicional de insalubridade, se a exposição ao calor em seu ambiente de trabalho exceder os limites de tolerância estabelecidos pela própria prefeitura.\nII. De acordo com a legislação vigente, o adicional de insalubridade é calculado com base no salário mínimo, ou, em alguns casos, de acordo com critérios estabelecidos por normas coletivas de trabalho.\nIII. A insalubridade no ambiente de trabalho é aferida por meio de laudo técnico.\nIV. A depender do grau de intensidade, o valor do adicional de insalubridade pode ser de até 40%.\nAssinale a opção que indica apenas as afirmações corretas:",
+  "options": [
+   "apenas I e II;",
+   "apenas II e III;",
+   "apenas III e IV;",
+   "apenas I, II e III;",
+   "apenas II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ },
+ {
+  "id": "ouropretoroprocurador-2024-40",
+  "exam": "ouropretoroprocurador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Procurador do Município",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Acerca dos princípios gerais que informam o processo trabalhista, assinale a alternativa CORRETA:",
+  "options": [
+   "pelo princípio da concentração dos atos processuais, é permitida a apresentação de documentos a qualquer momento do processo, mesmo após a fase de instrução;",
+   "na justiça do trabalho, o princípio da simplicidade e da informalidade não se aplica, exigindo-se uma detalhada exposição dos fatos desde a peça inicial;",
+   "pelo princípio da imediação, o juiz deve se abster de participar ativamente da colheita das provas, deixando essa tarefa exclusivamente para as partes;",
+   "de acordo com o princípio da primazia da realidade, o que importa à análise jurídica da questão é a formalidade dos documentos apresentados pelas partes;",
+   "o princípio da proteção compreende a regra in dubio pro operário, ou seja, em caso de dúvida, a interpretação da norma deve ser favorável ao empregado."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/75e7c65c600fc319d4d61a58dc1778b3.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/77/0fe969966f5922f81de674ee6b9e5932.pdf"
+ }
+]

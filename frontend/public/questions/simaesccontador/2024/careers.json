@@ -1,0 +1,784 @@
+[
+ {
+  "id": "simaesccontador-2024-30",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "São componentes que podem prejudicar, de forma temporária ou permanente, o funcionamento de um sistema de informação, EXCETO:",
+  "options": [
+   "Firewall.",
+   "Hackers.",
+   "Crackers.",
+   "Programas desatualizados.",
+   "Spam."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-32",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na lição de Abdalla e Guesse (2012, p. 24): “Um _____________, também conhecido pelos termos ingleses web browser ou simplesmente browser, é um programa de computador que habilita seus usuários a interagirem com documentos virtuais da Internet, também conhecidos como páginas HTML, que estão hospedadas num servidor Web”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "atalho",
+   "hardware",
+   "certificado digital",
+   "navegador",
+   "documento eletrônico"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-33",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em matéria de Segurança da Informação, a garantia da identidade de uma pessoa, seja ela física ou jurídica ou de um servidor (computador) com quem se estabelece uma transação, é chamada de:",
+  "options": [
+   "Confiabilidade.",
+   "Disponibilidade.",
+   "Integridade.",
+   "Confidencialidade.",
+   "Autenticidade."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-35",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Com base no Microsoft Excel 2016, Pacote Office 365, assinale a alternativa que apresenta o significado da função estatística absoluta =CONT.NÚM(intervalo).",
+  "options": [
+   "n-ésimo menor termo da matriz m.",
+   "n-ésimo maior termo da matriz m.",
+   "menor valor do intervalo.",
+   "número de células do intervalo com números.",
+   "número de células estão presentes no intervalo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-41",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo o artigo 17, §2º da Lei nº 14.133/2021: “as licitações serão realizadas preferencialmente sob a forma ____________, admitida a utilização da forma ____________, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo”.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "presencial – eletrônica",
+   "eletrônica – presencial",
+   "eletrônica – eletrônica",
+   "aberta – fechada",
+   "fechada – aberta"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-42",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base no artigo 75 da Lei Federal nº 14.133/2021, é dispensável a licitação:",
+  "options": [
+   "Nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem.",
+   "Para aquisição de medicamentos destinados ao tratamento de doenças comuns definidas pelo Ministério da Saúde.",
+   "Quando a iniciativa privada tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento.",
+   "Para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico sem notória especialização.",
+   "Para contratação de associação de pessoas com deficiência, com fins lucrativos e de comprovada idoneidade, por órgão ou entidade da administração pública, para a prestação de serviços, desde que o preço contratado seja compatível com o praticado no mercado e os serviços contratados sejam prestados exclusivamente por pessoas com deficiência."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-43",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "São pessoas jurídicas alcançadas pela imunidade tributária do artigo 150, VI, alínea c da Constituição Federal, atendidos os requisitos da lei, EXCETO:",
+  "options": [
+   "Partidos políticos.",
+   "Entidades sindicais.",
+   "Entidades de assistência social.",
+   "Indústrias alimentícias da cadeia da cesta básica.",
+   "Instituições de educação."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-44",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "São procedimentos auxiliares das licitações públicas:\nI. Pós-qualificação.\nII. Procedimento de Manifestação de Interesse (PMI).\nIII. Melhor técnica e preço.\nQuais estão corretos?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-45",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito dos princípios constitucionais tributários, analise as assertivas a seguir:\nI. A vedação à confiscabilidade proíbe a instituição de quaisquer tributos com caráter de absorção substancial da propriedade privada, sem a proporcional indenização.\nII. O princípio da uniformidade geográfica (ou tributária) prevê a instituição de tributos federais de modo não uniforme em todo o território.\nIII. O princípio da incapacidade contributiva, como projeção do postulado da concentração tributária, tem por objetivo a consecução do ideal de injustiça fiscal ou justiça favorecedora.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-46",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Recém-empossado no cargo de Contador em órgão público municipal, o servidor José foi questionado sobre os impostos de competência do Estado e, imediata e corretamente, citou como exemplo o Imposto sobre:",
+  "options": [
+   "Propriedade de Veículos Automotores.",
+   "Serviços.",
+   "A Renda das Pessoas Jurídicas.",
+   "A Renda das Pessoas Físicas.",
+   "Propriedade Predial e Territorial Urbana."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-47",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Segundo o Código Tributário Nacional, o momento em que o que foi previsto na lei tributária (hipótese de incidência) realmente ocorre no mundo real é chama-se:",
+  "options": [
+   "Isenção.",
+   "Fato passivo.",
+   "Fato gerador.",
+   "Alíquota.",
+   "Base de cálculo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-51",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "São causas excludentes ou atenuantes da responsabilidade civil do Estado:\nI. Caso fortuito ou força maior.\nII. Culpa exclusiva da vítima.\nIII. Fato exclusivo de terceiro.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-52",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Na lição de Alexandre Guimarães Gavião Pinto (2008, p. 134): “o princípio da ______________ também combate o desvirtuamento da atuação do administrador público como meio de promoção pessoal, sendo, portanto, vedada a utilização de nomes, símbolos e imagens nas realizações da administração, que, em prejuízo do interesse público, promovam partidos políticos e agentes públicos, comprometendo a legítima atuação administrativa [...]”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "eficiência",
+   "eficácia",
+   "legalidade",
+   "impessoalidade",
+   "moralidade"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-53",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Assinale a alternativa que apresenta o princípio administrativo através do qual a Administração Pública tem o poder de rever os seus próprios atos, seja para revogá-los, quando inconvenientes, ou para anulá-los, quando ilegais.",
+  "options": [
+   "Disponibilidade.",
+   "Autotutela.",
+   "Substancialidade.",
+   "Formalismo Estrito.",
+   "Continuidade."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-54",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre os princípios relacionados aos serviços públicos, assinale a alternativa INCORRETA.",
+  "options": [
+   "Pelo princípio da cortesia ou urbanidade, as tarifas não devem impedir o acesso do usuário em potencial ao serviço, devendo ser levado em consideração, na sua fixação, o perfil social e econômico do usuário, o custo da prestação e a necessidade de aperfeiçoamento e remuneração do prestador.",
+   "O princípio da continuidade determina que o serviço que começou a ser prestado não pode deixar de ser ofertado aos usuários em potencial.",
+   "O princípio da regularidade significa que o serviço público deve ser prestado de acordo com as condições estabelecidas pelo Poder Público, como necessárias ao pleno atendimento das necessidades do usuário.",
+   "Em razão do princípio da atualidade, o prestador do serviço deve se manter plenamente informado e atualizado das permanentes evoluções tecnológicas, proporcionando um melhor atendimento às necessidades dos usuários.",
+   "O princípio da segurança revela que o serviço público deve ser prestado com observância das regras básicas de segurança, não devendo representar riscos desarrazoados para o usuário."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-55",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Quanto aos aspectos gerais da Administração Pública brasileira, é INCORRETO afirmar que:",
+  "options": [
+   "Segundo o princípio da legalidade, a Administração Pública só é exercida nos limites impostos pela lei.",
+   "As empresas públicas são constituídas de recursos públicos e privados, sendo que o poder público detém a maioria das ações com direito a voto.",
+   "A Administração Pública pode ser dividida em Administração Direta e Indireta.",
+   "A Administração Pública Indireta é composta por entidades que possuem personalidade jurídica própria e são responsáveis pela execução de atividades administrativas que necessitam ser desenvolvidas de forma descentralizada, de forma a favorecer a eficiência e a especialização no exercício da função pública.",
+   "As autarquias são criadas por lei para prestar serviços públicos típicos do Estado ou para exercer atividade de regulação ou fiscalização."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-56",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com relação aos direitos individuais e coletivos previstos na Constituição Federal, analise as assertivas a seguir:\nI. Haverá juízo ou tribunal de exceção.\nII. A lei penal retroagirá, salvo para beneficiar o réu.\nIII. Ninguém poderá ser compelido a associar-se ou a permanecer associado.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-57",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Segundo o artigo 5º, LXXVIII da Constituição Federal: “a todos, no âmbito ______________, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "administrativo, exclusivamente",
+   "judicial, exclusivamente",
+   "extrajudicial, exclusivamente",
+   "judicial e administrativo",
+   "informal e burocrático"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-58",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme estabelece o artigo 54 da Constituição Federal, são atribuições do Presidente da República, EXCETO:",
+  "options": [
+   "Fixar os subsídios do Presidente e do Vice-Presidente da República e dos Ministros de Estado.",
+   "Vetar projetos de lei, total ou parcialmente.",
+   "Manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos.",
+   "Decretar o estado de defesa e o estado de sítio.",
+   "Enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-59",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Nos termos do artigo 7º, XVI da Constituição Federal, são direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social: “a remuneração do serviço extraordinário superior, no mínimo, em ___________ por cento à do normal”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "quinze",
+   "vinte",
+   "trinta",
+   "cinquenta",
+   "sessenta"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-60",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Servidor público titular de cargo efetivo que passa ao exercício de cargo com atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, configura exemplo de:",
+  "options": [
+   "Recondução.",
+   "Reversão.",
+   "Readaptação.",
+   "Exoneração.",
+   "Demissão."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-61",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Quanto aos sistemas de amortização de financiamento a longo prazo, NÃO é uma vantagem do Sistema de Amortização Constante – Tabela SAC:",
+  "options": [
+   "Amortização constante com valor fixo.",
+   "Última prestação mais barata.",
+   "Saldo devedor sofre redução um pouco mais acelerada.",
+   "Montante de juros tende a ser menor ao fim do prazo.",
+   "As primeiras prestações são mais caras."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-62",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Sobre o método de análise de investimentos denominado Valor Presente Líquido (VPL), analise as assertivas a seguir:\nI. VPL maior que zero: projeto inviável, com o qual a empresa não vai ter retorno.\nII. VPL igual a zero: projeto indiferente, pois não resultará nem em lucro nem em prejuízo.\nIII. VPL menor que zero: projeto viável, com o qual a empresa vai ter retorno.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-64",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em estatística básica, ao se analisar determinado conjunto de dados, consiste no resultado mais recorrente no conjunto, ou seja, com maior frequência absoluta. Trata-se da:",
+  "options": [
+   "Média.",
+   "Mediana.",
+   "Moda.",
+   "Dispersão.",
+   "Amostra."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-65",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assinale a alternativa INCORRETA quanto às amostragem probabilística e não probabilística.",
+  "options": [
+   "A amostragem será probabilística se todos os elementos da população tiverem probabilidade conhecida, e diferente de zero, de pertencer à amostra.",
+   "Amostras não probabilísticas são também, muitas vezes, empregadas em trabalhos estatísticos, por simplicidade ou por impossibilidade de se obterem amostras probabilísticas, como seria desejável.",
+   "A amostragem probabilística implica um sorteio com regras bem determinadas, cuja realização só será possível se a população for finita e totalmente acessível.",
+   "Numa amostragem múltipla, a amostra é retirada em uma única etapa.",
+   "Na amostragem casual simples, todos os elementos da população têm igual probabilidade de pertencer à amostra, e todas as possíveis amostras têm também igual probabilidade de ocorrer."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-66",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A Prefeitura de ABCD consultou fornecedores para cotar os preços de móveis de escritório para diversas secretarias municipais. Considere que o valor à vista dos bens totalizou R$ 420.000,00 (quatrocentos e vinte mil reais) e, em caso de opção pelo parcelamento em 4 parcelas mensais e sucessivas, a taxa de juros simples é de 3% ao mês, acertada para incidir sobre o total do valor parcelado. O montante a ser desembolsado caso o município opte pela aquisição parcelada dos bens é:",
+  "options": [
+   "R$ 369.600,00.",
+   "R$ 420.000,00.",
+   "R$ 470.400,00.",
+   "R$ 520.400,00.",
+   "R$ 675.000,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-67",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Na matemática financeira, o valor da dívida em um determinado momento, depois de deduzido o valor já pago ao credor a título de amortização, corresponde ao:",
+  "options": [
+   "Montante inicial.",
+   "Percentual de juros.",
+   "Custo de oportunidade do capital.",
+   "Prazo.",
+   "Saldo devedor."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-68",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em 01/03/2021, Carlos contratou um empréstimo bancário no valor de R$ 150.000,00 e pagou, ao final de 1 ano, 10 meses e 3 dias, o montante de R$ 200.000,00. Qual é o valor dos juros pagos nessa operação?",
+  "options": [
+   "R$ 37.500,00.",
+   "R$ 50.000,00.",
+   "R$ 52.500,00.",
+   "R$ 150.000,00.",
+   "R$ 200.000,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-69",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Segundo Mathias e Gomes (2013), trata-se do custo do crédito ou a remuneração de uma aplicação, constituindo pagamento pela utilização do poder aquisitivo durante um período de tempo. O conceito apresentado corresponde ao(à):",
+  "options": [
+   "Multa.",
+   "Juro.",
+   "Aluguel.",
+   "Arrendamento.",
+   "Aforamento."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-70",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Na notação da matemática financeira, a letra “i” é utilizada nos cálculos para representar o(a):",
+  "options": [
+   "Tempo.",
+   "Montante.",
+   "Capital.",
+   "Taxa de juros.",
+   "Fração correlativa."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-71",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Para a apuração de juros em operações comerciais, convencionou-se utilizar como base o ano comercial, que compreende um período de ______ dias.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "355",
+   "360",
+   "361",
+   "365",
+   "366"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-72",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Quanto ao regime de capitalização composta, assinale a alternativa INCORRETA.",
+  "options": [
+   "O valor total dos juros varia exponencialmente em função do tempo.",
+   "Os rendimentos provêm de taxas de juros que incidem sobre o capital inicial e sobre o rendimento acumulado.",
+   "Nos investimentos, os juros compostos são mais vantajosos para o investidor, já que eles proporcionam um retorno superior ao dos juros simples.",
+   "Os juros são aplicados sobre juros, fazendo com que o valor do investimento cresça exponencialmente ao longo do tempo.",
+   "Os juros incidem apenas em cima do valor inicialmente aplicado ou emprestado."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-73",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A operação de desconto do tipo comercial ou bancário, decorrente da antecipação do pagamento de um título, também é conhecida como desconto:",
+  "options": [
+   "Nulo.",
+   "Ao portador.",
+   "Endossado.",
+   "Por fora.",
+   "Por dentro."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ },
+ {
+  "id": "simaesccontador-2024-74",
+  "exam": "simaesccontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A Empresa Gama S/A investiu um capital de R$ 30.000,00 na aplicação financeira Delta1234, tendo obtido, após 6 meses, um rendimento de juros de R$ 5.000,00. Assinale a alternativa que apresenta a taxa de juros simples da operação.",
+  "options": [
+   "1,77% ao mês.",
+   "2,17% ao mês.",
+   "2,77% ao mês.",
+   "2,77% ao ano.",
+   "17,77% ao ano."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0897.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=897"
+ }
+]

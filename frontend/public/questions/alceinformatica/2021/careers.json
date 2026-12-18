@@ -1,0 +1,301 @@
+[
+ {
+  "id": "alceinformatica-2021-27",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais), são princípios observados para as atividades de tratamento de dados pessoais",
+  "options": [
+   "prevenção, não discriminação e anonimização.",
+   "finalidade, não descriminação e urgência.",
+   "adequação, necessidade, responsabilização e prestação de contas.",
+   "livre acesso, discriminação e segurança.",
+   "transparência, qualidade dos dados e acesso restrito."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-30",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No Scrum, que é um framework estrutural usado para gerenciar o trabalho em produtos complexos,",
+  "options": [
+   "é vedado, durante a sprint, que o escopo seja renegociado, sendo necessário cancelar a sprint em curso e iniciar outra com o escopo ajustado.",
+   "o product owner é a única pessoa responsável por gerenciar o backlog do produto e a única que tem a autoridade para cancelar a sprint.",
+   "a sprint tem time-boxed de um mês ou menos, sendo finalizada quando todos os itens do product backlog forem considerados prontos.",
+   "a reunião de revisão da sprint, executada diariamente, dura no máximo 15 minutos e visa discutir quais problemas ocorreram dentro da sprint e como esses problemas foram resolvidos.",
+   "cabe ao scrum master juntamente com o product owner, no planejamento da sprint, avaliar o que pode ser completado ao longo da próxima sprint."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-49",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No ciclo de vida básico PDCA (plain, do, check, act), um dos objetivos da fase Do é a",
+  "options": [
+   "criação de novos papéis e responsabilidades ou modificação dos já existentes.",
+   "definição dos sistemas de informação utilizados para apoiar a execução do processo.",
+   "medição do desempenho real do processo em comparação com o esperado.",
+   "classificação e priorização dos requisitos do processo.",
+   "identificação de mudanças para definição e implementação de processos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-50",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As ferramentas de BPM que têm como objetivos a modelagem e a automação de processo, além de acompanhamento de desempenho, são identificadas como",
+  "options": [
+   "BRMS (Business Rules Management System).",
+   "BPMN (Business Process Modeling and Notation).",
+   "BPMS (Business Process Management Suit).",
+   "BPA (Business Process Analysis).",
+   "BAM (Business Activity Monitoring)."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-51",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A decomposição de um processo de negócio resulta nas visões lógica e física; na visão física, a atividade refere-se a",
+  "options": [
+   "um conjunto de passos ou ações para realizar o trabalho.",
+   "uma ação em nível atômico.",
+   "um conjunto de tarefas necessárias para entregar um produto ou serviço.",
+   "um grupo de competências especializadas.",
+   "uma modalidade de execução da tarefa."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-52",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A metodologia de gestão de processos pode ser dividida em um ciclo de vida com seis fases: projeto, modelagem, simulação, execução, monitoramento e melhoria. Os testes para se verificar se as tarefas são executadas da maneira correta ocorrem na fase",
+  "options": [
+   "modelagem.",
+   "execução.",
+   "melhoria.",
+   "monitoramento.",
+   "simulação."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-53",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A ferramenta ARIS divide o processo em cinco visões: organização, dados, controle, função e produto/serviço. A questão: por que o processo é feito? é respondida na visão",
+  "options": [
+   "função.",
+   "controle.",
+   "organização.",
+   "produto/serviço.",
+   "dados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-54",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em determinado escritório de gerenciamento de projetos (PMO), o controle dos projetos ocorre por meio do gerenciamento direto, e o nível de controle exercido pelo PMO é alto. Esse escritório é do tipo",
+  "options": [
+   "diretivo.",
+   "de suporte.",
+   "matriz forte.",
+   "de controle.",
+   "projetizado."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-55",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Projeto é um esforço temporário",
+  "options": [
+   "para produzir produtos de natureza temporária, sem um término definido.",
+   "para criar um resultado único, seja tangível ou intangível.",
+   "de curta duração, ainda que não se atinjam os seus objetivos.",
+   "com o objetivo de criar um produto, desde que não seja aprimoramento de outro item, pois deve ser exclusivo.",
+   "com o objetivo de criar produtos exclusivos, necessariamente tangíveis e sem elementos repetitivos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-56",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No gerenciamento de um projeto por meio de iterações, com duração de até quatro semanas, de modo a permitir reação a altos níveis de mudanças, o ciclo de vida é do tipo",
+  "options": [
+   "incremental.",
+   "sobreposto.",
+   "iterativo.",
+   "adaptativo.",
+   "predeterminado."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-57",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O gerente de projetos é a pessoa alocada pela organização executora para",
+  "options": [
+   "atingir os resultados esperados pelo projeto de forma independente, uma vez que ele não se reporta a um gerente funcional.",
+   "proporcionar a supervisão de gerenciamento de uma unidade de negócios.",
+   "alcançar a eficiência das operações de negócios.",
+   "atender as necessidades de equipe do projeto, elidindo-se as necessidades individuais.",
+   "liderar a equipe responsável com o fulcro de alcançar os objetivos do projeto."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-58",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Caso se deseje obter uma priorização de riscos para ação posterior por meio da avaliação e combinação de sua probabilidade de ocorrência e impacto, é correto realizar uma análise",
+  "options": [
+   "positiva dos riscos.",
+   "qualitativa dos riscos.",
+   "negativa dos riscos.",
+   "estimativa dos riscos.",
+   "quantitativa dos riscos."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ },
+ {
+  "id": "alceinformatica-2021-59",
+  "exam": "alceinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Analista (Informática)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A estimativa de custo embasada na informação conhecida em determinado momento e realizada pela avaliação do custo de pacotes de trabalho individuais com o maior nível de detalhes especificados é a estimativa do tipo",
+  "options": [
+   "bottom-up.",
+   "de três pontos.",
+   "especializada.",
+   "paramétrica.",
+   "análoga."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/539_ALCE_012_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/AL_CE_20/arquivos/GAB_DEFINITIVO_539_ALCE_012_01.PDF"
+ }
+]

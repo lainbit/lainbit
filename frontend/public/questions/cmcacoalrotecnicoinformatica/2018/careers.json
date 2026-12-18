@@ -1,0 +1,301 @@
+[
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-31",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Foi feita uma pesquisa, com todos os 60 funcionários de setor administrativo, para saber a preferência em relação a três tipos de bebidas. Os resultados foram os seguintes:\n- três gostam apenas de chocolate;\n- 33 gostam de suco;\n- 34 gostam de café;\n- oito gostam das três bebidas;\n- sete gostam apenas de chocolate e suco;\n- 14 gostam de café e chocolate;\n- 12 gostam apenas de suco e café.\nDe acordo com os dados anteriores, quantos funcionários gostam apenas de café?",
+  "options": [
+   "6",
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-32",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma pesquisa foi realizada com três funcionários da câmara Municipal de Cacoal – RO. Um deles é telefonista, outro é agente e o outro é intérprete. O pesquisador sabe que um deles se chama Alexandre, o outro se chama Diego e o outro se chama Guto. Sabe, ainda que cada um deles mora em um bairro diferente de Cacoal – RO: um deles mora no Centro, outro mora no Liberdade e o outro no Floresta. Ao pesquisador eles deram as seguintes informações:\n- o telefonista: “não moro no Liberdade nem no Floresta”;\n- o agente: “meu nome não é Diego nem Guto.” - o intérprete: “nem eu nem Diego moramos no Liberdade”.\nO pesquisador concluiu que o:",
+  "options": [
+   "telefonista é Guto e mora no Floresta.",
+   "intérprete é Guto e mora no Liberdade.",
+   "telefonista é Diego e mora no Centro.",
+   "agente é Alexandre e mora no Centro.",
+   "intérprete é Alexandre e mora no Floresta."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-35",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma fila, tem-se oito pessoas, dentre elas Andréa e Osvaldo.\nO número de filas distintas que se pode formar, de modo que Andréa e Osvaldo sempre estejam juntos, é:",
+  "options": [
+   "6!.",
+   "6!.2!.",
+   "7!.",
+   "7!.2!.",
+   "8!."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-37",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O comando Linux utilizado para enviar pacotes ICMP para um determinado host e medir tempos de resposta é o:",
+  "options": [
+   "ls.",
+   "ftp.",
+   "netstat.",
+   "namp.",
+   "ping."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-38",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um tipo de memória auxiliar ou secundária utilizada em computadores atuais é o(a):",
+  "options": [
+   "EPROM.",
+   "L3.",
+   "Pendrive.",
+   "RAM.",
+   "ROM."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-39",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um administrador precisa instalar um equipamento compatível com o padrão IEEE que tem como características utilizar fibra ótica e funcionar a no máximo 10Mbit/s (ou 1.25 MB/s). Nesse caso, esse equipamento é do padrão IEEE 802.3",
+  "options": [
+   "a.",
+   "b.",
+   "i.",
+   "j.",
+   "u."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-42",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sempre que X está ao ar livre e está chovendo, X usa seu guarda-chuva. Sempre que X está ao ar livre e não está chovendo, X carrega seus guarda-chuva na bolsa. Algumas vezes está chovendo quando X não está ao ar livre. Sendo as afirmações acima verdadeiras, e X não está usando seu guarda-chuva, das afirmações a seguir, a que também é verdadeira, é a que diz que X:",
+  "options": [
+   "não está ao ar livre e/ou não está chovendo.",
+   "não está ao ar livre e não está chovendo.",
+   "não está ao ar livre.",
+   "está carregando seu guarda-chuva na bolsa.",
+   "está ao ar livre e/ou não está chovendo."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-43",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um hacker de computador fez operações de ataques com base em Testes de Penetração em um servidor com o objetivo de descobrir a senha do administrador da rede. Um tipo de Teste de Penetração é:",
+  "options": [
+   "Access list.",
+   "Brute-Force.",
+   "Cookies.",
+   "Cross Site Scripting.",
+   "Metasploit."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-44",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um técnico de informática realizou um trabalho de modelagem e normalização de um banco de dados. Nesse trabalho, ele definiu uma tabela T que está na Segunda Forma Normal (2FN). Isso significa que essa tabela T:",
+  "options": [
+   "também está na forma normal Boyce-Codd.",
+   "possui atributos não atômicos.",
+   "possui chave primária com apenas um atributo.",
+   "contém atributos não chave que são totalmente dependentes de toda a chave primária.",
+   "contém atributos não chave que são transitivamente dependentes de parte da chave primária ou que são independentes."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-45",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma rede de computadores possui o endereço de rede igual a 10.10.96.0 e a máscara de subrede 255.255.224.0. O endereço de broadcast dessa rede é:",
+  "options": [
+   "10.10.255.255",
+   "10.10.223.255",
+   "10.10.127.255",
+   "10.10.95.255",
+   "10.10.63.255"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-47",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um técnico de rede montou um estrutura de storage utilizando RAID 5. A estrutura tem 6 HDs de 5TB cada. Nesse caso, essa estrutura tem uma área útil total de:",
+  "options": [
+   "10 TB.",
+   "15 TB.",
+   "20 TB.",
+   "25 TB.",
+   "30 TB."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-48",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um programador pretende construir um sistema para gerenciar protocolos que pertençam a camada 3 do modelo OSI/ISO. Um dos protocolos sobre o qual esse programa vai atuar é o:",
+  "options": [
+   "IGMP.",
+   "ISDN.",
+   "RS-232.",
+   "UDP.",
+   "TLS."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ },
+ {
+  "id": "cmcacoalrotecnicoinformatica-2018-50",
+  "exam": "cmcacoalrotecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um administrador de rede vai instalar um firewall e configurá-lo para trabalhar com o protocolo SSH. Para isso, ele vai configurar, nesse firewall, a porta TCP de número:",
+  "options": [
+   "20",
+   "22",
+   "23",
+   "25",
+   "37"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M03_T_-_T_cnico_em_Inform_tica.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-final-retificado-da-Prova-Objetiva-IBADE.pdf"
+ }
+]

@@ -1,0 +1,974 @@
+[
+ {
+  "id": "ivorarseletricista-2026-1",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando a evolução dos dados entre 2011 e 2026, o que diferencia o Brasil da maioria dos países pesquisados?",
+  "options": [
+   "Manteve o recorde de 2023.",
+   "Teve queda superior à média.",
+   "Registrou alta no longo prazo.",
+   "Lidera o ranking mundial."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-2",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o levantamento de 2026, qual afirmação sobre a felicidade no Brasil está correta?",
+  "options": [
+   "O índice brasileiro superou a média global.",
+   "A felicidade no país é a maior desde 2011.",
+   "O resultado de 2026 foi menor que o de 2025.",
+   "A economia é o maior motivo de alegria."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-3",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é a ideia principal do texto em relação ao Brasil?",
+  "options": [
+   "Oitenta por cento dos brasileiros são felizes.",
+   "A Indonésia lidera o ranking mundial.",
+   "A média global de felicidade é 74%.",
+   "A pesquisa entrevistou mil pessoas no país."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-5",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “o principal motor é a fé”, retirado do texto, a palavra “motor” foi utilizada com o sentido de:",
+  "options": [
+   "Problema.",
+   "Máquina elétrica.",
+   "Motivo.",
+   "Desejo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-6",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “Apenas Holanda, Índia e Argentina registraram recuo no período”, retirado do texto, a palavra “recuo” pode ser substituída, sem mudar o sentido, por:",
+  "options": [
+   "Exceção.",
+   "Queda.",
+   "Ganho.",
+   "Problemática."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-7",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026”, retirado do texto, o sinal de dois-pontos (:) foi utilizado para:",
+  "options": [
+   "Iniciar um questionamento.",
+   "Marcar uma fala.",
+   "Indicar uma dúvida.",
+   "Introduzir uma explicação."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-8",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “o Brasil aparece em sétimo lugar”, retirado do texto, o termo “sétimo” classifica-se como um numeral:",
+  "options": [
+   "Ordinal.",
+   "Cardinal.",
+   "Fracionário.",
+   "Nominal."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-9",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “43% consideram a situação econômica boa”, retirado do texto, o verbo flexionado “consideram” está empregado em qual tempo verbal?",
+  "options": [
+   "Futuro do presente.",
+   "Pretérito perfeito.",
+   "Presente do subjuntivo.",
+   "Presente do indicativo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-10",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “avaliam a economia positivamente”, retirado do texto, a palavra “positivamente” é classificada como um advérbio de:",
+  "options": [
+   "Tempo.",
+   "Lugar.",
+   "Modo.",
+   "Intensidade."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-11",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “está relacionada ao aumento de felicidade”, retirado do texto, o termo “ao” é formado pela união de:",
+  "options": [
+   "Artigo + pronome.",
+   "Preposição + pronome.",
+   "Preposição + artigo.",
+   "Artigo + artigo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-12",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “A amostra brasileira tende a ser mais urbana”, retirado do texto, as palavras “amostra” e “brasileira” são classificadas, respectivamente, como:",
+  "options": [
+   "Verbo e advérbio.",
+   "Artigo e substantivo.",
+   "Adjetivo e pronome.",
+   "Substantivo e adjetivo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-13",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é a quantidade de fonemas (sons) e grafemas (letras), respectivamente, da palavra “pessoas”?",
+  "options": [
+   "7 e 6.",
+   "6 e 7.",
+   "6 e 6.",
+   "7 e 7."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-14",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “histórica”, recebe acento gráfico seguindo a mesma regra da palavra:",
+  "options": [
+   "Países.",
+   "Saúde.",
+   "Fé.",
+   "Econômica."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-15",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "População brasileira é a 7ª mais feliz do mundo, diz pesquisa"
+   },
+   {
+    "text": "Por Redação g1"
+   },
+   {
+    "text": "Oitenta por cento dos brasileiros se declaram felizes, segundo a edição de 2026 do índice anual de felicidade do instituto Ipsos. O resultado representa alta em relação ao ano anterior, mas fica abaixo dos 83% registrados em janeiro de 2023, o maior patamar já medido no país desde o início da série histórica, em 2011."
+   },
+   {
+    "text": "No ranking global, o Brasil aparece em sétimo lugar entre os 29 países avaliados. Indonésia (85%) e Holanda (84%) lideram o levantamento, enquanto Hungria (54%) e Coreia do Sul (57%) têm os menores índices. A média mundial ficou em 74%. A tendência de alta é ampla: em 25 dos 29 países pesquisados, a população está mais feliz do que há 12 meses. Apenas Holanda, Índia e Argentina registraram recuo no período. No longo prazo, porém, o quadro é menos otimista. Em 15 dos 20 países com dados desde 2011, a proporção de felizes é menor do que era há 14 anos."
+   },
+   {
+    "text": "O Brasil é uma das poucas exceções: saiu de 77% naquele ano para 80% em 2026, acumulando alta de três pontos percentuais no período. Para os brasileiros que se declaram felizes, o principal motor é a fé ou a vida espiritual, citada por 22% — o maior índice entre todos os países pesquisados nesse quesito. Em seguida aparecem sentir-se valorizado ou amado (34%), saúde mental e bem-estar (31%) e sensação de controle sobre a própria vida (29%). Entre os que se declaram infelizes no Brasil, a situação financeira pessoal é o fator mais citado, por 54% — índice alinhado à média global de 57%, que se repete em 28 dos 29 países. A saúde mental aparece em segundo lugar, mencionada por 37% dos brasileiros insatisfeitos, acima da média mundial de 30%."
+   },
+   {
+    "text": "O levantamento também mapeia como os entrevistados avaliam a economia de seus países. No Brasil, 43% consideram a situação econômica boa, e a proporção que avalia a economia positivamente cresceu dez pontos percentuais em relação a janeiro de 2025, uma das maiores altas registradas no estudo. A pesquisa aponta que essa melhora de percepção econômica está relacionada ao aumento de felicidade observado em vários países neste ciclo."
+   },
+   {
+    "text": "A pesquisa foi realizada entre 24 de dezembro de 2025 e 9 de janeiro de 2026 com 23.268 adultos em 29 países. No Brasil, foram entrevistadas mil pessoas. A amostra brasileira tende a ser mais urbana, escolarizada e de renda mais alta do que a população geral, fator que deve ser considerado na leitura dos dados, segundo o próprio instituto."
+   },
+   {
+    "text": "(Disponível em: g1.globo.com/ciencia/noticia/2026/03/20/pesquisa-felicidade-brasil.ghtml – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa em que a palavra está escrita corretamente.",
+  "options": [
+   "Análize.",
+   "Praser.",
+   "Sucesso.",
+   "Amiztoso."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-21",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O produto entre os números 102 e 98 resulta em um número que possui:",
+  "options": [
+   "2 classes e 4 ordens.",
+   "2 classes e 5 ordens.",
+   "4 classes e 2 ordens.",
+   "4 classes e 3 ordens."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-22",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para o número 549C ser divisível por 5, o valor que C poderá assumir é:",
+  "options": [
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-23",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é o valor de y na equação: 3(y + 2) = y + 30?",
+  "options": [
+   "18.",
+   "12.",
+   "9.",
+   "3."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-24",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considerando que:\nA + A + A = 66\nA + B = 37\nC – B = 25\nO valor de A + B + C é igual a:",
+  "options": [
+   "77.",
+   "75.",
+   "55.",
+   "3."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-25",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Júlio recebeu seu salário e o dividiu em 12 partes iguais. Ele utilizou 3 partes do salário para pagar a faculdade. Qual é a leitura correta da fração que representa a parte que restou do salário de Júlio?",
+  "options": [
+   "Três doze avos.",
+   "Nove doze avos.",
+   "Doze terços.",
+   "Doze nonos."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-27",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um fio de cobre está enrolado em um suporte circular com 30 cm de raio. Considerando π = 3,1, qual é o comprimento desse fio?",
+  "options": [
+   "93 cm.",
+   "186 cm.",
+   "1.395 cm.",
+   "2.790 cm."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-28",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um reservatório em formato de paralelepípedo, com capacidade para 3 m³, ele foi preenchido completamente de material para reciclagem. Considerando que seu comprimento seja 2 m e sua largura 1 m, qual é a altura do reservatório?",
+  "options": [
+   "2,5 m.",
+   "2 m.",
+   "1,5 m.",
+   "1 m."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-30",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O professor está para o estudante assim como o médico está para o:",
+  "options": [
+   "Estudante.",
+   "Farmacêutico.",
+   "Hospital.",
+   "Paciente."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-35",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o art. 13 da Lei Federal nº 12.288/2010 (Estatuto da Igualdade Racial), o que o Poder Executivo federal, por meio dos órgãos competentes, deverá incentivar nas instituições de Ensino Superior públicas e privadas, sem prejuízo da legislação em vigor?",
+  "options": [
+   "Estabelecimento de programas de cooperação técnica, nos estabelecimentos de ensino públicos, privados e comunitários, com as escolas de Educação Infantil, Ensino Fundamental, Ensino Médio e Ensino Técnico, para a formação docente baseada em princípios de equidade, de tolerância e de respeito às diferenças étnicas.",
+   "Criação de programas nacionais de premiação financeira a instituições de Ensino Superior com maior número de matrículas de estudantes negros.",
+   "Desenvolvimento de programas de extensão universitária destinados prioritariamente à capacitação político-partidária de lideranças estudantis negras.",
+   "Apoio aos centros de pesquisa destinados ao mapeamento eleitoral da população negra nas capitais brasileiras."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-37",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com o art. 5º da Constituição Federal de 1988, todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no país a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos seguintes termos:",
+  "options": [
+   "Mesmo no caso de iminente perigo público, a autoridade competente não poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano.",
+   "A lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem.",
+   "A pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, poderá ser objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento.",
+   "A lei penal retroagirá ainda que para prejudicar o réu."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-38",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com o art. 22 da Constituição Federal de 1988, sobre o que compete privativamente à União legislar?",
+  "options": [
+   "Juntas comerciais.",
+   "Custas dos serviços forenses.",
+   "Florestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção do meio ambiente e controle da poluição.",
+   "Direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-39",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "De acordo com o art. 23 da Lei nº 11.340/2006 (Lei Maria da Penha), poderá o juiz, quando necessário, sem prejuízo de outras medidas:",
+  "options": [
+   "Determinar a concessão imediata de aposentadoria especial à ofendida em razão da violência doméstica sofrida.",
+   "Conceder à ofendida auxílio-aluguel, com valor fixado em função de sua situação de vulnerabilidade social e econômica, por período não superior a 2 meses.",
+   "Determinar a recondução da ofendida e a de seus dependentes ao respectivo domicílio, após afastamento do agressor.",
+   "Ordenar a inclusão automática da ofendida em programa habitacional permanente custeado pela União."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ },
+ {
+  "id": "ivorarseletricista-2026-40",
+  "exam": "ivorarseletricista",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Eletricista",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com o art. 9º da Lei nº 8.429/1992 (Lei de Improbidade Administrativa), assinale a alternativa que apresenta uma atitude que constitui ato de improbidade administrativa importando em enriquecimento ilícito.",
+  "options": [
+   "Nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas.",
+   "Praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o disposto no § 1º do art. 37 da Constituição Federal, de forma a promover inequívoco enaltecimento do agente público e personalização de atos, de programas, de obras, de serviços ou de campanhas dos órgãos públicos.",
+   "Perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+   "Descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1071.018_Eletricista_NFC_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1071/publico/1071_Edital_09-2026_GabaritosDefinitivosdasProvasTO_6a2acce86f147.pdf"
+ }
+]

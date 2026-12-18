@@ -1,0 +1,533 @@
+[
+ {
+  "id": "brdecontador-2023-28",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As instituições autorizadas a funcionar pelo Banco Central do Brasil, inclusive administradoras de consórcio e instituições de pagamento, devem observar o Plano de Contas das Instituições Financeiras (COSIF) na escrituração, reconhecimento, mensuração e evidenciação contábeis. Quanto à escrituração contábil, assinale a alternativa INCORRETA.",
+  "options": [
+   "A instituição deve realizar as devidas conciliações dos títulos contábeis com os respectivos controles analíticos e mantê-las atualizadas, devendo a respectiva documentação ser arquivada por, pelo menos, um ano.",
+   "A instituição deve realizar as devidas conciliações dos títulos contábeis com os respectivos controles analíticos e mantê-las atualizadas, devendo a respectiva documentação ser arquivada por, pelo menos, cinco anos.",
+   "Todos os eventos, transações e atos e fatos administrativos devem integrar a escrituração relativa à data em que ocorreram.",
+   "A escrituração deve ser realizada por agência ou dependência da instituição.",
+   "Admite-se a centralização da contabilidade das agências de um mesmo município em agência da mesma praça."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-29",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Conforme prevê o Art. 18-A do Código Tributário Nacional, “para fins da incidência do imposto de que trata o inciso II do caput do Art. 155 da Constituição Federal, os combustíveis, o gás natural, a energia elétrica, as comunicações e o transporte coletivo são considerados bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos”. Nesse sentido, o Código Tributário Nacional, no dispositivo citado, está fazendo referência ao:",
+  "options": [
+   "Imposto sobre serviços.",
+   "Imposto sobre operações financeiras.",
+   "Imposto sobre circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação.",
+   "Imposto sobre produtos industrializados.",
+   "Imposto sobre a renda."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-30",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Sobre Provisões, Passivos Contingentes e Ativos Contingentes, o Pronunciamento Técnico CPC 25, reconhecido pela Resolução CMN nº 3.823/2009, foi editado com o objetivo de assegurar que sejam aplicados critérios de reconhecimento e bases de mensuração apropriados a provisões, passivos contingentes e ativos contingentes e que seja divulgada informação suficiente nas notas explicativas, para permitir que os usuários entendam a sua natureza, oportunidade e valor. Sobre esse Pronunciamento Técnico, analise as assertivas a seguir:\nI. Ativo contingente é um ativo possível que resulta de eventos passados e cuja existência será confirmada apenas pela ocorrência, ou não, de um ou mais eventos futuros incertos não totalmente sob controle da entidade.\nII. Contrato oneroso é um contrato em que os custos inevitáveis de satisfazer suas obrigações não excedem os benefícios econômicos que se esperam que sejam recebidos ao longo do mesmo contrato.\nIII. Uma provisão deve ser reconhecida quando as seguintes condições forem satisfeitas: a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado; seja provável que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e possa ser feita uma estimativa confiável do valor da obrigação.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-31",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "A Resolução CMN nº 4.966/ 2021 dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil. A base de cálculo a ser considerada para fins de mensuração da Provisão para Perdas Esperadas Associadas ao Risco de Crédito é:\nI. O valor contábil bruto dos ativos financeiros, inclusive operações de arrendamento mercantil e de projetos estruturantes de longa maturação.\nII. O valor presente corrigido do crédito a liberar ou de créditos já liberados há pelo menos 30 dias.\nIII. O valor presente dos desembolsos futuros estimados de responsabilidade da instituição vinculados a contratos de garantias financeiras prestadas.\nIV. O valor presente da estimativa de utilização de recursos de compromissos de crédito.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e III.",
+   "Apenas II e IV.",
+   "Apenas III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-32",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Para os efeitos da Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, são consideradas instituições financeiras, EXCETO:",
+  "options": [
+   "Administradoras de cartões de crédito.",
+   "Outras sociedades que, em razão da natureza de suas operações, assim venham a ser consideradas pelo Banco Central do Brasil.",
+   "Bancos de qualquer espécie.",
+   "Bolsas de valores e de mercadorias e futuros.",
+   "Entidades de liquidação e compensação."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-33",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 33 e 34, considere a Lei nº 6.404/1976, que dispõe sobre as Sociedades por Ações."
+   }
+  ],
+  "statement": "A Comissão de Valores Mobiliários poderá autorizar as bolsas de valores e outras entidades, que sejam ou não instituições financeiras, a prestar os seguintes serviços previstos na referida Lei:\nI. Escrituração e guarda dos livros de registro e transferência de ações e a emissão dos certificados.\nII. Escrituração de ações e de outros valores mobiliários.\nIII. Emissão de cédulas lastreadas em debêntures, com garantia própria, que conferirão a seus titulares direito de crédito contra o emitente, pelo valor nominal e os juros nela estipulados.\nIV. Deliberação sobre a avaliação de bens com que o acionista concorrer para a formação do capital social.\nV. Averbação de usufruto, fideicomisso, alienação fiduciária em garantia e quaisquer cláusulas ou ônus que gravarem a ação, observadas as particularidades estabelecidas em lei, em especial quanto a ser nominativa ou escritural.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II, III e V.",
+   "Apenas II, III, IV e V.",
+   "I, II, III, IV e V."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-35",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 35 e 36, considere a Resolução CMN nº 5.047/2022, que dispõe sobre a constituição e o funcionamento dos bancos de desenvolvimento."
+   }
+  ],
+  "statement": "Os bancos de desenvolvimento podem empregar em suas atividades, observada a legislação e a regulamentação específica aplicável a cada caso, além de recursos próprios, os provenientes de outras fontes. Em relação a essas fontes, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Negociação de certificados de cédulas de crédito bancário.\n( ) Depósitos a prazo, condicionados à emissão de certificado.\n( ) Negociação de títulos, cédulas e certificados do agronegócio.\n( ) Operações de crédito ou aportes do setor público federal, estadual ou municipal.\n( ) Empréstimos e financiamentos obtidos no país e no exterior.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V – V – V.",
+   "V – F – F – V – F.",
+   "V – V – F – V – F.",
+   "F – V – F – F – V.",
+   "F – F – V – F – V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-36",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 35 e 36, considere a Resolução CMN nº 5.047/2022, que dispõe sobre a constituição e o funcionamento dos bancos de desenvolvimento."
+   }
+  ],
+  "statement": "Os bancos de desenvolvimento podem realizar as seguintes operações e atividades, desde que compatíveis com o seu objetivo, observada a legislação e a regulamentação específica aplicável a cada caso. Em relação a essas operações a atividades, analise as assertivas abaixo:\nI. Subscrição de ações ou debêntures para revenda no mercado.\nII. Participação no capital social de sociedades empresárias.\nIII. Operação em aceites de títulos cambiários para colocação no mercado de capitais.\nIV. Operações de arrendamento mercantil, inclusive com recursos provenientes de instituições públicas federais de desenvolvimento.\nV. Constituição, administração e gestão de fundos de investimentos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I, II e III.",
+   "Apenas I, II e IV.",
+   "Apenas II, IV e V.",
+   "Apenas II, III, IV e V.",
+   "I, II, III, IV e V."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-37",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 37 e 38, considere a Resolução CMN nº 4.557/2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações."
+   }
+  ],
+  "statement": "Sobre gestão de risco de mercado e de instrumentos de carteira bancária, analise as assertivas a seguir e assinale a alternativa correta.\nI. Os instrumentos sujeitos ao risco de mercado devem ser gerenciados por uma estrutura de mesa de operações, definida como o órgão para exercício, com finalidade definida, de avaliação prospectiva dos potenciais impactos de eventos e circunstâncias adversos na instituição ou em um portfólio específico.\nII. Transferência interna de riscos corresponde ao registro interno de operação com instrumentos derivativos que possibilite a transferência de riscos dentro da carteira bancária, entre a carteira bancária e a carteira de negociação ou dentro da carteira de negociação de um mesmo conglomerado financeiro.\nIII. Define-se o IRRBB como o risco decorrido ou atual do impacto de movimentos adversos das taxas de juros no capital e nos resultados da instituição financeira, para os instrumentos classificados na carteira financeira.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I está correta.",
+   "Apenas I e II estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-38",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 37 e 38, considere a Resolução CMN nº 4.557/2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações."
+   }
+  ],
+  "statement": "Quanto à governança das estruturas de gerenciamento e à política de divulgação de informações e à transparência, analise as assertivas a seguir:\nI. O comitê de riscos deve ser composto por, no mínimo, 5 (cinco) integrantes.\nII. Deve ser estabelecida política de divulgação de informações que evidenciem o atendimento de requerimentos prudenciais pela instituição, conforme detalhamento a ser estabelecido pelo Banco Central do Brasil.\nIII. Uma das atribuições do CRO é a supervisão do desenvolvimento, da implementação e do desempenho da estrutura de gerenciamento de riscos, incluindo seu aperfeiçoamento.\nIV. A instituição deve estabelecer condições adequadas para que o CRO exerça suas atribuições de maneira independente e possa se reportar, diretamente e sem a presença dos membros da diretoria, ao comitê de riscos, ao principal executivo da instituição e ao conselho de administração.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I, II e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-39",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "A Empresa XYZ S/A adquiriu um imóvel por R$ 500.000,00. Exatamente um ano depois, diante da necessidade de obtenção de recursos financeiros para suportar o pagamento de fornecedores e considerando um momento favorável no mercado imobiliário local, realizou a venda do imóvel por R$ 550.000,00. Nesse período de um ano, a inflação acumulada foi de 5%. Assim, a taxa de ganho aparente da operação foi de _________, enquanto a taxa de ganho real foi de ________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "10% – 4,76%",
+   "10% – 4,73%",
+   "10% – 5,35%",
+   "9% – 4,76%",
+   "8% – 5,35%"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-40",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Com base na Resolução CMN nº 4.966/2021, que dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, analise as assertivas a seguir:\nI. Instrumento financeiro é a contraprestação pelo valor do dinheiro no tempo, pelo risco de crédito associado ao saldo do principal em aberto durante período de tempo específico e por outros riscos e custos básicos do instrumento, bem como pela margem de lucro.\nII. No caso de reestruturação de ativos financeiros, o valor contábil líquido do instrumento deve ser avaliado para representar o valor presente dos fluxos de caixa contratuais reestruturados, descontados pela taxa de juros efetiva futuramente ajustada.\nIII. É vedada a reclassificação de passivos financeiros.\nIV. É vedado o reconhecimento, no resultado do período, de receita de qualquer natureza ainda não recebida relativa a ativo financeiro com problema de recuperação de crédito.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "Apenas III e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-41",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Compete ao Conselho Monetário Nacional, segundo diretrizes estabelecidas pelo Presidente da República, EXCETO:",
+  "options": [
+   "Aprovar os orçamentos monetários, preparados pelo Banco Central da República do Brasil, por meio dos quais se estimarão as necessidades globais de moeda e crédito.",
+   "Fixar, até dez (10) vezes a soma do capital realizado e reservas livres, o limite além do qual os excedentes dos depósitos das instituições financeiras serão recolhidos ao Banco Central da República do Brasil ou aplicados de acordo com as normas que o Conselho estabelecer.",
+   "Limitar, sempre que necessário, as taxas de juros, descontos comissões e qualquer outra forma de remuneração de operações e serviços bancários ou financeiros, inclusive os prestados pelo Banco Central da República do Brasil.",
+   "Determinar a percentagem máxima dos recursos que as instituições financeiras poderão emprestar a um mesmo cliente ou grupo de empresas.",
+   "Delimitar, com periodicidade não inferior a dois anos, o capital mínimo das instituições financeiras privadas, levando em consideração sua natureza, bem como a localização de suas sedes e agências ou filiais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-44",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em relação à política monetária, seus conceitos, instrumentos e reflexos na tomada de decisão dos agentes econômicos, assinale a alternativa correta.",
+  "options": [
+   "A política monetária pode ser definida como a atuação das autoridades financeiras por meio de instrumentos de efeito direto ou induzido, com o propósito de controlar a liquidez do sistema financeiro e de crédito imobiliário.",
+   "As operações de redesconto consistem em empréstimos ou redesconto de títulos que os bancos comerciais adquirem do Conselho Monetário Nacional para cobrir problemas de liquidez em curto prazo.",
+   "A política monetária atua indiretamente no controle da liquidez do sistema econômico. De modo geral, o banco central de cada nação pode determinar a oferta de moeda que circula na economia, além das reservas que os bancos comerciais mantêm nos bancos setoriais e descentralizados.",
+   "A principal função de um banco central consiste em adequar o volume dos meios de recebimento à real capacidade dos agentes fiduciários e absorver recursos, incrementando desequilíbrios marginais nos preços.",
+   "Os instrumentos de política monetária podem ser definidos como um conjunto de procedimentos que as autoridades monetárias utilizam para o controle da moeda e da taxa de juros. São métodos usados na operacionalização da política monetária que afetam diretamente as variáveis operacionais, com vistas a alcançar as metas desejadas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-46",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Empresa ABC, pertencente ao ramo da comercialização de insumos agrícolas, apresentou em seu Balanço Patrimonial de 31/12/2021 saldo de R$ 487.500,00 em passivos circulantes. Além disso, a composição de suas exigibilidades era de 80%, e a relação entre as fontes de recursos era igual a 1,0. Considerando essas informações, conclui-se que o montante de Recursos Próprios, em reais, será:",
+  "options": [
+   "Superior a R$ 662.500,00.",
+   "Superior a R$ 610.000,00 e inferior a R$ 662.500,00.",
+   "Superior a R$ 243.000,00 e inferior a R$ 487.500,00.",
+   "Superior a R$ 487.500,00 e inferior a R$ 610.000,00.",
+   "Inferior a R$ 243.000,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-47",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Quando um analista se depara com empresa que está com necessidade de capital de giro negativa, pode-se afirmar que:",
+  "options": [
+   "O fluxo de caixa financeiro é inferior ao operacional.",
+   "Os empréstimos e financiamento de capital de giro são inferiores ao saldo de caixa e equivalentes ao caixa.",
+   "Somando-se o tempo de estocagem ao de recebimento de clientes, ele é inferior ao de pagamento de fornecedores.",
+   "As aplicações de recursos são superiores às origens de recursos.",
+   "O saldo em valores monetários de fornecedores é menor que o de clientes."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-48",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um Analista de Projetos de Instituição Financeira foi incumbido da realização da análise econômico-financeira e de viabilidade de um projeto para implantação de um robusto sistema de geração de energia sustentável na Companhia Verde XZT. De posse das demonstrações contábeis, deparou-se com os seguintes saldos, em reais, na data de 31/12/2021:\nAtivo Circulante: 1.050.000\nAtivo Realizável a Longo Prazo: 350.000\nAtivo Total: 2.100.000\nPassivo Circulante: 700.000\nPassivo Não Circulante: 175.000\nReceita Bruta de Vendas: 923.732\nCom base nessas informações, analise as assertivas a seguir:\nI. O Índice de Imobilização do Capital Próprio é 0,51.\nII. O Índice de Liquidez Corrente é 1,68.\nIII. O Índice de Participação de Capitais de Terceiros – PCT é 0,74.\nIV. O Índice de Liquidez Geral é 1,60.\nQuais estão INCORRETAS?",
+  "options": [
+   "Apenas IV.",
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "Apenas I, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-49",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Dados extraídos dos Demonstrativos Contábeis da Indústria ZZQ indicaram a seguinte situação de contas e saldos em 31/12/2021:\nVendas Líquidas: R$ 32.000.000\nAtivo Total: R$ 64.000.000\nExigível Total: R$ 24.000.000\nCMV: R$ 12.500.000\nAtivo Intangível – Marcas e Patentes: R$ 1.000.000\nPatrimônio Líquido: R$ 40.000.000\nAlém disso, seu indicador de margem líquida era de 10%. Com base nessas informações, conclui-se que as taxas de Retorno do Patrimônio Líquido e do Ativo são, respectivamente:",
+  "options": [
+   "4% e 2%.",
+   "5% e 8%.",
+   "7% e 10%.",
+   "8% e 5%.",
+   "10% e 7%."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-50",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Gestão do Capital de Giro está intimamente associada a um processo robusto de governança e gestão financeira de recebíveis pelas organizações. Para Neto e Silva (2012), em sua célebre obra Administração do Capital de Giro, a política de crédito fixa os parâmetros da empresa em termos de vendas a prazo. Suas principais medidas financeiras são:",
+  "options": [
+   "Investimento de circulante, investimento em estoques, despesas de cobrança e despesas com devedores duvidosos.",
+   "Despesas de divulgação e marketing, investimento em estoques, despesas de cobrança e despesas com devedores duvidosos.",
+   "Investimento de capital, investimento em estoques, despesas de cobrança e despesas com devedores duvidosos.",
+   "Investimento de capital, despesas tributárias com folha de pagamento, despesas de divulgação e despesas com devedores duvidosos.",
+   "Investimento de capital, despesas de divulgação e marketing, despesas de cobrança e despesas com devedores duvidosos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-51",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em outubro de 2022, ao verificar os relatórios gerenciais da Empresa DFCS Cia. Ltda., o Analista de Projetos de uma instituição bancária bastante conhecida pela sua atuação no fomento às atividades rurais deparou-se com a seguinte situação:\nExatamente no mês de outubro de 2022, a empresa foi acionada judicialmente pela Fazenda Estadual em relação a débitos decorrentes de valores já inscritos em Dívida Ativa Tributária e Não Tributária. A empresa estima que haverá uma provável saída de recursos em 4 anos e o valor estimado de forma confiável para pagamento da ação judicial é de R$ 2.000.000,00.\nConsiderando uma taxa de desconto de 10%, assinale a alternativa que apresenta o valor da provisão tributária que será reconhecida em outubro de 2022 e o seu lançamento contábil. Para os arredondamentos, deverão ser consideradas até 3 (três) casas decimais após a vírgula.",
+  "options": [
+   "Débito: Provisão Tributária (DRE) – Crédito: Provisão Tributária (Passivo) R$ 1.200.000,00.",
+   "Débito: Provisão Tributária (Ativo) – Crédito: Provisão Tributária (Passivo) R$ 1.200.000,00.",
+   "Débito: Provisão Tributária (Ativo) – Crédito: Provisão Tributária (Passivo) R$ 1.366.120,22.",
+   "Débito: Provisão Tributária (DRE) – Crédito: Provisão Tributária (Passivo) R$ 1.366.120,22.",
+   "Débito: Provisão Tributária (DRE) – Crédito: Provisão Tributária (Passivo) R$ 2.200.000,48."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-52",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2022, as informações apresentadas pela Cia AXV a determinado banco de fomento apontaram um lucro líquido de R$ 1.125.000. Conforme previsão estatutária, os percentuais destinados à Reserva Estatutária e aos Dividendo Mínimos Obrigatórios são, respectivamente, de 10% e 30% do lucro líquido. A Cia. deveria obrigatoriamente constituir reserva legal, nos termos da Lei no 6.404/1976, sendo que o limite estabelecido na lei não foi atingido. Além disso, de acordo com o orçamento de capital aprovado na Assembleia Geral da empresa, precisaria reter R$ 743.000 do lucro para realizar os investimentos planejados na ampliação de geração de energia própria com a utilização de energias renováveis. Assinale a alternativa que apresenta, respectivamente, o valor distribuído, em reais, como Reserva para Expansão e o valor retido como Dividendo Mínimo Obrigatório.",
+  "options": [
+   "618.750 e 337.500.",
+   "750.000 e 206.250.",
+   "750.000 e 318.750.",
+   "750.000 e 337.500.",
+   "731.250 e 337.500."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ },
+ {
+  "id": "brdecontador-2023-54",
+  "exam": "brdecontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando a definição ou característica com a respectiva estratégia de financiamento das Necessidades de Capital de Giro – NCG.\nColuna 1\n1. Considera o princípio “de que o ativo econômico de caráter permanente deve ser financiado pelos capitais permanentes, enquanto os ativos temporários devem ser financiados com capitais de curto prazo” (NEVES, 1989, p.146).\n2. No âmbito desta estratégia, “os capitais permanentes superam o ativo econômico permanente (NCG permanente e investimentos de longo prazo), resultando, assim, em períodos de superávit (T > O), bem como de déficit (T < O) de tesouraria” (ROCHA et al., 2005, p. 5).\n3. Estratégia que “conduz a que parte dos ativos econômicos permanentes sejam financiados por endividamento líquido a curto prazo, garantindo-se no mínimo o financiamento do ativo fixo com capital permanente (NEVES, 1989, p. 148)”.\n4. Estratégia na qual “os capitais permanentes apresentam-se como insuficientes para financiar os ativos permanentes, implicando, assim, na utilização de recursos de curto prazo para o financiamento de investimentos de longo prazo (ROCHA et al., 2005, p. 5)”.\nColuna 2\n( ) Estratégia arriscada.\n( ) Estratégia ortodoxa.\n( ) Estratégia defensiva.\n( ) Estratégia agressiva.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 2 – 4 – 3.",
+   "2 – 1 – 3 – 4.",
+   "2 – 3 – 1 – 4.",
+   "4 – 1 – 2 – 3.",
+   "4 – 3 – 2 – 1."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0706.007_CE_Analista_de_Projetos_Contador_%2BDiscursiva_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=706"
+ }
+]

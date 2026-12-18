@@ -1,0 +1,234 @@
+[
+ {
+  "id": "agepareconomia-2026-40",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considerando o atual regime constitucional do IPVA, do ITCMD e da base de cálculo do IPTU, bem como os conceitos econômicos de progressividade e capacidade contributiva, assinale a opção correta.",
+  "options": [
+   "A ampliação da incidência do IPVA sobre embarcações e aeronaves confirma a orientação já consolidada do Supremo Tribunal Federal, que sempre admitiu a cobrança do imposto sobre esses bens com fundamento na redação original do art. 155 da Constituição Federal de 1988.",
+   "A progressividade em razão do valor, por onerar proporcionalmente mais os patrimônios maiores, converte o ITCMD e o IPVA em impostos indiretos, pois a graduação de alíquotas pressupõe a translação do encargo ao consumidor final.",
+   "A incidência do IPVA sobre veículos automotores terrestres, aquáticos e aéreos, com exceções constitucionalmente definidas — como aeronaves agrícolas e embarcações destinadas ao transporte aquaviário ou à pesca — reforça a equidade vertical ao alcançar manifestações de riqueza antes excluídas da base do imposto, admitindo-se alíquotas diferenciadas do tributo em razão do tipo, do valor, da utilização e do impacto ambiental do veículo.",
+   "A progressividade do ITCMD é obrigatória e deve ser graduada em razão do valor total do acervo hereditário transmitido, pois é o montante da herança — e não a fração recebida por cada sucessor — que mede a capacidade contributiva alcançada pelo imposto.",
+   "A possibilidade de o Poder Executivo municipal atualizar a base de cálculo do IPTU por decreto transfere integralmente ao administrador a definição dos critérios de avaliação dos imóveis urbanos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-47",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Um investidor está avaliando a aquisição de um título de renda fixa de longo prazo. Para calcular o valor presente dos fluxos de caixa desse título, o analista considera a taxa de desconto, a duration do título e a estrutura a termo das taxas de juros."
+   }
+  ],
+  "statement": "Tendo como referência a situação hipotética apresentada, assinale a opção correta.",
+  "options": [
+   "A taxa de desconto utilizada na avaliação deve ser compatível com o prazo do título e com as características de seus fluxos de caixa.",
+   "Caso o título tenha pagamento de cupons periódicos, a duration do título corresponderá ao seu prazo de vencimento.",
+   "A estrutura a termo das taxas de juros baseia-se em taxa de desconto única para os fluxos de caixa de títulos com diferentes prazos.",
+   "Na avaliação do título, deve-se utilizar como parâmetro de desconto a taxa básica de juros da economia.",
+   "A duration de um título corresponde ao prazo necessário para que o investidor recupere o valor inicialmente aplicado por meio do recebimento dos fluxos de caixa."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-53",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A regulação econômica do setor de saneamento básico no Brasil envolve agências reguladoras que fixam tarifas, fiscalizam a qualidade dos serviços e promovem a mediação de conflitos entre concessionárias e usuários. Uma das teorias mais discutidas na economia da regulação é a teoria da captura regulatória (ou capture theory). Segundo essa abordagem, ao longo do tempo, o órgão regulador tende a atuar em benefício do setor regulado (concessionárias), em detrimento dos consumidores e da eficiência alocativa."
+   }
+  ],
+  "statement": "Com base na teoria mencionada no parágrafo precedente, assinale a opção correta.",
+  "options": [
+   "A captura regulatória beneficia exclusivamente os consumidores, que conseguem pressionar o regulador para obter tarifas mais baixas e maior qualidade dos serviços.",
+   "A teoria da captura pressupõe que o regulador busca maximizar o bem-estar social, mas falha por falta de capacidade técnica para avaliar os custos da concessionária.",
+   "Em uma situação de captura regulatória, a agência reguladora tende a fixar tarifas acima do custo marginal, permitindo que a concessionária obtenha lucros extraordinários, enquanto a quantidade ofertada é reduzida, o que gera perda de bem-estar social.",
+   "O regulador, mesmo após a captura regulatória, mantém total independência e estabelece tarifas iguais ao custo marginal, garantindo a eficiência alocativa.",
+   "A captura regulatória ocorre exclusivamente em setores de monopólio natural, como o saneamento, pois apenas nesses mercados há assimetria de informação relevante entre regulador e concessionária."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-54",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Os contratos de concessão e as parcerias público-privadas (PPP) no setor de infraestrutura de água e esgotamento sanitário são instrumentos de longo prazo que envolvem elevados investimentos e incertezas regulatórias, econômicas e ambientais. Para garantir a viabilidade dos projetos e a continuidade dos serviços, a legislação brasileira consagra o princípio da mutabilidade dos contratos administrativos e o instituto do reequilíbrio econômico-financeiro, mecanismos que permitem a preservação da equação original do contrato diante de eventos supervenientes que afetem a relação custo-receita prevista no momento da licitação."
+   }
+  ],
+  "statement": "Considerando os conceitos expressos no parágrafo precedente e a prática regulatória do setor de infraestrutura de água e esgotamento sanitário, assinale a opção correta.",
+  "options": [
+   "O reequilíbrio econômico-financeiro pode ser solicitado exclusivamente pela concessionária, sempre que esta desejar aumentar suas margens de lucro, independentemente da ocorrência de eventos externos que afetem seus custos ou receitas.",
+   "A renegociação anual dos contratos é obrigatória para todas as concessões e PPP do setor, independentemente da ocorrência de fatos supervenientes, sendo essa a única forma de mutabilidade prevista na legislação.",
+   "A mutabilidade contratual autoriza o poder concedente a substituir integralmente o contrato por novo instrumento sempre que julgar conveniente, sem necessidade de motivação ou justificativa técnica, desde que haja interesse público.",
+   "Os contratos de concessão e PPP do setor de água e esgoto são imutáveis, não admitindo qualquer revisão tarifária ou alteração de cláusulas, sob pena de violação do ato convocatório e do previsto em lei.",
+   "A mutabilidade contratual permite ajustes para recompor o equilíbrio econômico-financeiro sempre que ocorrerem fatos supervenientes, imprevisíveis ou extraordinários, tal como alterações legais, variações cambiais ou eventos climáticos extremos e que rompam a equação originalmente pactuada entre o poder concedente e a concessionária."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-55",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "As PPP no setor de infraestrutura de água e esgotamento sanitário envolvem contratos de longo prazo com elevados investimentos e compartilhamento de riscos entre o poder público e a iniciativa privada. Nesse contexto, os riscos fiscais e as garantias públicas são elementos centrais para a viabilidade financeira dos projetos e para a sustentabilidade das contas públicas. A respeito dos riscos fiscais e das garantias públicas, assinale a opção correta.",
+  "options": [
+   "Riscos fiscais são despesas operacionais das empresas reguladas, e as garantias públicas reduzem automaticamente as tarifas cobradas dos usuários finais.",
+   "Riscos fiscais correspondem às receitas tarifárias obtidas pelas concessionárias, e as garantias públicas têm como objetivo substituir integralmente os investimentos privados nos projetos de infraestrutura.",
+   "Os riscos fiscais são suportados exclusivamente pelo parceiro privado, enquanto as garantias públicas servem para impedir qualquer revisão contratual ao longo da vigência da concessão.",
+   "Riscos fiscais em PPP referem-se exclusivamente aos custos variáveis de produção das empresas privadas, enquanto as garantias públicas eliminam integralmente os riscos privados do projeto.",
+   "Riscos fiscais são compromissos financeiros futuros do governo, como contraprestações e garantias contratuais; as garantias públicas, por sua vez, asseguram ao parceiro privado o cumprimento dessas obrigações pelo poder concedente."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-56",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No setor de infraestrutura de água e esgotamento sanitário, a regulação econômica enfrenta desafios relacionados à assimetria de informação entre o regulador e a concessionária, o que pode gerar seleção adversa nos processos licitatórios e contratuais. Diante desses problemas, os modelos de regulação evoluíram do tradicional custo do serviço para abordagens baseadas em incentivos, como o price cap e o revenue cap, que visam alinhar os interesses da empresa regulada com a eficiência produtiva e a modicidade tarifária, reduzindo a assimetria informacional e os incentivos à ineficiência."
+   }
+  ],
+  "statement": "Em relação à temática tratada no parágrafo precedente, assinale a opção correta.",
+  "options": [
+   "A seleção adversa é um fenômeno que ocorre exclusivamente após a assinatura do contrato, quando o agente oculta seu esforço, podendo ser resolvida por qualquer modelo de regulação tarifária.",
+   "A seleção adversa ocorre quando os agentes ocultam características relevantes, atraindo participantes inadequados; para mitigar esse problema, o modelo price cap estabelece um teto tarifário ajustado por inflação menos fator de produtividade, enquanto o revenue cap limita a receita total da empresa, incentivando a eficiência operacional.",
+   "A assimetria de informação não afeta a seleção adversa, pois os agentes revelam todas as informações relevantes antes da assinatura do contrato de concessão.",
+   "A regulação por incentivos, como o price cap e o revenue cap, elimina totalmente a assimetria de informação e dispensa qualquer tipo de fiscalização pelo regulador.",
+   "O modelo price cap limita a receita total da empresa regulada, enquanto o revenue cap estabelece um teto tarifário ajustado por índice de inflação menos fator de produtividade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-57",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Uma indústria de móveis fabrica mesas e cadeiras em uma mesma unidade produtiva. Para controlar os custos de cada produto, a empresa identifica separadamente a madeira efetivamente consumida na fabricação de cada modelo. O aluguel do galpão industrial, por sua vez, é comum à fabricação dos diversos produtos, havendo necessidade de um critério de rateio para sua atribuição."
+   }
+  ],
+  "statement": "Nessa situação hipotética, de acordo com a classificação dos custos em relação aos produtos fabricados, a madeira consumida e o aluguel do galpão classificam-se, respectivamente, como",
+  "options": [
+   "custo indireto e custo fixo direto.",
+   "custo direto e custo indireto.",
+   "custo variável e custo direto.",
+   "custo direto e despesa administrativa.",
+   "custo indireto e custo direto."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-58",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa fabrica equipamentos industriais personalizados de acordo com as especificações técnicas apresentadas individualmente por seus clientes. Cada contrato contém a identificação dos materiais, da mão de obra e dos demais custos relacionados ao equipamento encomendado, sendo necessário conhecer separadamente o custo de cada trabalho executado. Nessa situação hipotética, consideradas as características dos sistemas de acumulação de custos, o sistema mais adequado para a empresa é o de acumulação de custos",
+  "options": [
+   "contínua, acumulando-se os custos de unidades homogêneas produzidas ininterruptamente.",
+   "conjunta, com a distribuição dos custos comuns entre produtos originados de um mesmo processo produtivo.",
+   "por processo, independentemente das condições específicas das encomendas realizadas.",
+   "por processo, acumulando-se os custos em cada departamento e calculando-se custos médios de produção.",
+   "por ordem, sendo os custos acumulados especificamente para cada encomenda ou trabalho."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ },
+ {
+  "id": "agepareconomia-2026-59",
+  "exam": "agepareconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Cargo 4",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em determinado período, uma indústria iniciou sua produção sem estoques e produziu 10.000 unidades de um único produto, tendo vendido 8.000 unidades. O custo variável de produção foi de R$ 30 por unidade, e os custos fixos de fabricação do período totalizaram R$ 100.000. Não houve variação nos demais elementos necessários à comparação dos métodos. Considerados exclusivamente os dados apresentados na situação hipotética precedente, é correto afirmar que os valores correspondentes ao estoque final pelo custeio por absorção e ao estoque final pelo custeio variável são, respectivamente,",
+  "options": [
+   "R$ 60.000 e R$ 100.000.",
+   "R$ 60.000 e R$ 80.000.",
+   "R$ 80.000 e R$ 80.000.",
+   "R$ 100.000 e R$ 60.000.",
+   "R$ 80.000 e R$ 60.000."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/727E15D9C204404D515F87E0135AA5F05955E38AD7CAC6E50DDF0C59E5AF5893.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/8A4BFFA640B86677A79829D176C770B5CB43339E62366FB51E30982B129597F1.pdf"
+ }
+]

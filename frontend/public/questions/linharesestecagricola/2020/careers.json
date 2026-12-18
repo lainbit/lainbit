@@ -1,0 +1,393 @@
+[
+ {
+  "id": "linharesestecagricola-2020-21",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma sala de aula com 20 alunos, 12 jogam futebol e 16 são amantes de videogames. Assim o percentual de alunos que jogam futebol e são amantes de videogames é de:",
+  "options": [
+   "exatos 40%",
+   "no mínimo 40%",
+   "exatos 60%",
+   "no mínimo 60%",
+   "exatos 50%"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-22",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sabe-se que i⁰ = 1, i¹ = i, i² = -1, i³ = -i, assim, i²⁰²⁰ é:",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "i",
+   "-i"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-23",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma empresa quer selecionar dentre os 12 executivos, 3 para a diretoria geral, sabendo que 5 desses executivos são do sexo masculino. Se a diretoria for composta por pessoas de sexos diferentes, então o maior número possível de maneiras distintas de se formar esta diretoria é:",
+  "options": [
+   "175.",
+   "180.",
+   "105.",
+   "70.",
+   "75."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-25",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Numa festa há 198 pessoas. Sabe-se que para cada 8 homens há 10 mulheres. O número de mulheres e homens nesta festa é:",
+  "options": [
+   "80, 118.",
+   "70, 128.",
+   "100, 98.",
+   "110, 88.",
+   "58, 148."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-26",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Redes de computadores são classificadas através de sua abrangência. A rede global que conhecemos como internet é uma rede do tipo:",
+  "options": [
+   "sdram",
+   "lan",
+   "man",
+   "wan",
+   "ran"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-27",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A criação de um protocolo de uso universal, viabilizou a internet e universalizou a comunicação entre computadores. Esse protocolo é chamado:",
+  "options": [
+   "VPN",
+   "Super VGA",
+   "TCP/IP",
+   "USB",
+   "Smart Protocol"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-28",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Numa planilha do MS Excel, desejamos que a célula a1 contenha uma constante a ser utilizada em vários locais da planilha. Entretanto, ao copiar uma referência à célula a1 e colar na linha abaixo, o Excel muda a referência para a2. Como utilizar a facilidade de copiar e colar, evitando-se que a referência à célula a1 seja mudada?",
+  "options": [
+   "/a1/",
+   "*a1*",
+   "$a1$",
+   "%a%1",
+   "$a$1"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-29",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dos softwares abaixo aquele que NÃO é um sistema operacional é:",
+  "options": [
+   "SOLARIS.",
+   "Windows Office.",
+   "IOS.",
+   "Windows Server.",
+   "Android."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-30",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O disco rígido de um computador, gerenciado pelo Windows, devido ao seu uso frequente, vai espalhando o conteúdo dos arquivos em blocos que ficam fisicamente em vários pontos do disco. Devido a isso o acesso vai ficando mais lento. Existe um procedimento para reorganizar o disco, colocando os arquivos em blocos contíguos. Trata-se do seguinte procedimento:",
+  "options": [
+   "Limpeza de disco.",
+   "Desfragmentador do disco.",
+   "Restauração do sistema.",
+   "Status e configuração do back-up.",
+   "Monitor de desempenho."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-31",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Numa edição de texto utilizando-se o MS Word podemos utilizar “balões” para destacar mudanças no texto e comentários. Essa facilidade encontra-se no seguinte item da barra de ferramentas:",
+  "options": [
+   "Layout da Página.",
+   "Referências.",
+   "Correspondências.",
+   "Exibição.",
+   "Revisão."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-32",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O MS Word possui uma função de Hifenização que permite quebrar palavras entre linhas, separando as sílabas. Podemos encontrar essa facilidade no item da barra de ferramentas:",
+  "options": [
+   "Layout da Página.",
+   "Início.",
+   "Inserir.",
+   "Revisão.",
+   "Exibição."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-33",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Utilizando-se dos recursos físicos da internet podemos criar uma rede privada. A esse tipo de rede chamamos:",
+  "options": [
+   "Cloud.",
+   "Wan.",
+   "VPN.",
+   "IP.",
+   "Lan."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-34",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Serviços como o Netflix e o Spotify se utilizam de uma tecnologia de transmissão de dados para prestar seu serviço, enviando os arquivos de forma contínua. Essa técnica chama-se:",
+  "options": [
+   "Download.",
+   "Backup.",
+   "Streaming.",
+   "Recovery.",
+   "Podcast."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-35",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um website no qual utilizadores modificam colaborativamente o conteúdo e a estrutura diretamente através da web browser é um:",
+  "options": [
+   "Dicionário de dados.",
+   "Banco de Dados Relacional.",
+   "Podcast.",
+   "Wiki.",
+   "Web Browser."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-37",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A República Federativa do Brasil é composta por três Poderes, independentes e harmônicos entre si, a saber:",
+  "options": [
+   "Legislativo, Moderador e Judiciário.",
+   "Legislativo, Executivo e Judiciário.",
+   "Executivo, Moderador e Militar.",
+   "Executivo, Constituinte e Militar.",
+   "Unidirecional, Constituinte e Centrífugo."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-39",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito da ética no setor público, é certo que o servidor público, no exercício de seu cargo ou função, e ainda fora dele, materializa o próprio poder do Estado, ou seja: suas ações, mais do que a qualquer outro indivíduo, devem influenciar positivamente toda a comunidade, reforçando valores socialmente relevantes e servindo de exemplo aos seus concidadãos. Portanto, deve o servidor público passar cada uma de suas ações pelo crivo de sua consciência moral, a fim de verificar, por si, se pratica a ética para si mesmo, já que:",
+  "options": [
+   "não existe lei de improbidade administrativa no Brasil.",
+   "a ética e a moral são questões inexistentes no serviço público nacional.",
+   "a maioria dos servidores públicos comete crimes de responsabilidade, previstos na Lei 9605/98.",
+   "é grande a expectativa da sociedade com relação à conduta dos que desempenham funções ou gestão de bens públicos.",
+   "o servidor público deve se preocupar apenas em fazer o seu serviço, independentemente da qualidade ou do correto atendimento ao púbico."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ },
+ {
+  "id": "linharesestecagricola-2020-40",
+  "exam": "linharesestecagricola",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico Agrícola",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal, o registro civil de nascimento é gratuito para os:",
+  "options": [
+   "nascidos no mês de dezembro.",
+   "servidores públicos estaduais em geral.",
+   "reconhecidamente pobres, na forma da lei.",
+   "criminosos com sentença condenatória transitada em julgado.",
+   "advogados regularmente inscritos na Ordem dos Advogados do Brasil - OAB."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-LINHARES-ES-T-CNICO-AGR-COLA-T01-Tipo-1_20200128.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-atualizado.pdf"
+ }
+]

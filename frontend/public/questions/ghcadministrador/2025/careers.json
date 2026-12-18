@@ -1,0 +1,439 @@
+[
+ {
+  "id": "ghcadministrador-2025-21",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A empresa Alfa, atuante no setor de cosméticos, observou uma queda em sua participação de mercado nos últimos trimestres. Diante disso, decidiu realizar uma análise sistemática dos processos de produção, marketing e logística de suas principais concorrentes, com o intuito de identificar práticas que pudessem ser adaptadas e implementadas internamente para melhorar seu desempenho. A estratégia adotada pela empresa Alfa é conhecida como:",
+  "options": [
+   "Downsizing.",
+   "Benchmarking.",
+   "Coaching corporativo.",
+   "Reengenharia de processos.",
+   "Empowerment."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-25",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um servidor público efetivo foi submetido a processo administrativo após reiteradas ausências injustificadas ao trabalho. Ao final do processo, foram garantidos o contraditório e a ampla defesa, e a autoridade competente aplicou a penalidade de suspensão por 30 dias, conforme previsto em lei. Tal conduta por parte da Administração Pública decorre do exercício de qual poder administrativo?",
+  "options": [
+   "Poder regulamentar.",
+   "Poder hierárquico.",
+   "Poder de polícia.",
+   "Poder disciplinar.",
+   "Poder vinculado."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-26",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa do setor industrial identificou que, devido à instabilidade de seus fornecedores e ao aumento da demanda inesperada por determinados insumos, frequentemente ocorria a ruptura de estoque, prejudicando a continuidade da produção. Como medida preventiva, o setor de suprimentos decidiu manter uma quantidade adicional desses insumos, mesmo quando o ponto de reposição ainda não havia sido atingido. Essa prática é conhecida como:",
+  "options": [
+   "Lead Time.",
+   "Ponto de pedido.",
+   "Lote econômico de compra.",
+   "Estoque de segurança.",
+   "Curva ABC."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-27",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa do setor de manufatura deseja analisar a variabilidade no tempo de produção de um de seus produtos. Para isso, decide utilizar uma ferramenta da qualidade que permite visualizar graficamente a distribuição de frequências dos dados coletados, facilitando a identificação de padrões, tendências e possíveis anomalias no processo. Qual ferramenta é a mais adequada para essa análise?",
+  "options": [
+   "Diagrama de Pareto.",
+   "Diagrama de Ishikawa.",
+   "Fluxograma.",
+   "Diagrama de dispersão.",
+   "Histograma."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-29",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa fabricante de peças automotivas decidiu reorganizar seu sistema logístico com o objetivo de reduzir custos com armazenagem, eliminar desperdícios e manter o menor nível possível de estoques. Para isso, passou a receber seus insumos apenas no momento exato em que seriam utilizados na linha de produção, sincronizando os pedidos com a demanda real. Essa abordagem está alinhada ao conceito de:",
+  "options": [
+   "Lote econômico de compra.",
+   "Cross Docking.",
+   "Just-in-Time.",
+   "Estoque de segurança.",
+   "Curva ABC."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-30",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma prefeitura municipal decidiu repensar completamente a forma como realizava a concessão de alvarás de funcionamento. O processo, antes manual, lento e burocrático, foi substituído por uma nova abordagem digital e automatizada, com reestruturação total dos fluxos de trabalho, eliminação de etapas desnecessárias e redistribuição de responsabilidades. O objetivo foi obter ganhos expressivos em agilidade, eficiência e qualidade no atendimento ao cidadão. A estratégia adotada caracteriza a:",
+  "options": [
+   "Reengenharia.",
+   "Melhoria contínua.",
+   "Terceirização.",
+   "Qualidade total.",
+   "Governança corporativa."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-33",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um administrador, servidor público municipal, atuando como membro de uma comissão de concurso, direcionou a seleção para beneficiar um familiar, manipulando critérios de avaliação de modo a comprometer a isonomia entre os candidatos. Essa conduta, dolosa e violadora da imparcialidade, teve como efeito frustrar o caráter concorrencial do certame. De acordo com a Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021, tal ato configura:",
+  "options": [
+   "Improbidade administrativa por enriquecimento ilícito.",
+   "Improbidade administrativa por dano ao erário.",
+   "Improbidade administrativa por concessão indevida de vantagem econômica.",
+   "Improbidade administrativa que atenta contra os princípios da Administração Pública.",
+   "Infração disciplinar punível exclusivamente na esfera administrativa."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-36",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização do setor público está implementando um programa voltado à formação de futuros gestores, com foco no aprimoramento de competências de liderança, visão estratégica e tomada de decisão. O programa prevê capacitações contínuas a longo prazo e está alinhado ao planejamento de sucessão e à preparação dos profissionais para assumir funções de maior responsabilidade no futuro. Esse programa se caracteriza como uma ação de:",
+  "options": [
+   "Treinamento.",
+   "Integração.",
+   "Cultura organizacional.",
+   "Desenvolvimento.",
+   "Avaliação de desempenho."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-37",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma equipe de gestão de projetos enfrenta diversos problemas simultâneos e precisa estabelecer prioridades para solucioná-los de maneira eficiente. Para isso, decide utilizar uma ferramenta que considera três critérios: o impacto do problema, o tempo disponível para resolvê-lo e a probabilidade de agravamento se não for tratado. Essa ferramenta é conhecida como:",
+  "options": [
+   "Diagrama de Ishikawa.",
+   "Matriz GUT.",
+   "Matriz SWOT.",
+   "Diagrama de Pareto.",
+   "5W2H."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-38",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante a elaboração do planejamento estratégico, uma instituição pública identificou que possui uma equipe altamente qualificada e comprometida, com grande domínio técnico nas áreas em que atua. Essa característica interna tem contribuído para a execução eficiente dos projetos institucionais, gerando reconhecimento da sociedade e de órgãos de controle. De acordo com a Matriz SWOT, essa situação deve ser classificada como:",
+  "options": [
+   "Força.",
+   "Oportunidade.",
+   "Ameaça.",
+   "Fraqueza.",
+   "Desvantagem competitiva."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-39",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante a implementação de um novo sistema de atendimento ao cidadão, o gestor de uma secretaria municipal definiu previamente os objetivos do projeto, estabeleceu prazos e recursos necessários, traçou metas para cada fase e elaborou um cronograma de execução. Essa situação corresponde a qual das funções administrativas clássicas?",
+  "options": [
+   "Organizar.",
+   "Dirigir.",
+   "Controlar.",
+   "Executar.",
+   "Planejar."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-40",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante a elaboração de um relatório público, um servidor da Controladoria Geral de um município buscou utilizar apenas dados diretamente coletados da fonte original, com o máximo de detalhamento possível e sem qualquer modificação, conforme estabelece a Lei nº 12.527/2011 (Lei de Acesso à Informação). A qualidade da informação buscada pelo servidor é conhecida como:",
+  "options": [
+   "Primariedade.",
+   "Autenticidade.",
+   "Integridade.",
+   "Disponibilidade.",
+   "Fidedignidade."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-41",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um servidor da Secretaria de Administração de um município determinou verbalmente a exoneração de um ocupante de cargo em comissão. No entanto, a medida não foi formalizada por escrito e não foi publicada oficialmente, impedindo a produção de efeitos jurídicos. De acordo com os elementos do ato administrativo, essa situação demonstra vício em qual elemento?",
+  "options": [
+   "Finalidade.",
+   "Motivo.",
+   "Forma.",
+   "Competência.",
+   "Objeto."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-42",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme o disposto no art. 3º da Lei nº 13.303/2016, empresa pública é a entidade dotada de personalidade jurídica de direito ____________, com criação autorizada por ____________ e com patrimônio próprio, cujo capital social é ____________ detido pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "público – decreto – parcialmente",
+   "privado – lei – integralmente",
+   "privado – decreto – parcialmente",
+   "público – lei – integralmente",
+   "privado – lei – parcialmente"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-43",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme a Constituição Federal de 1988, a lei que instituir o plano plurianual estabelecerá, de forma _____________, as diretrizes, objetivos e metas da administração pública federal para as despesas de _____________ e outras delas decorrentes e para as relativas aos programas de duração _____________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "planejada – custeio – periódica",
+   "setorial – capital – ampliada",
+   "regionalizada – capital – continuada",
+   "descentralizada – custeio – periódica",
+   "estratégica – custeio – continuada"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-44",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização implementou um sistema de avaliação de desempenho que envolve a coleta de feedbacks de múltiplas fontes: gestor direto, colegas de trabalho, subordinados, clientes internos e até fornecedores. O objetivo é obter uma visão ampla e multidimensional sobre o comportamento, competências e resultados de cada colaborador, promovendo o autoconhecimento e a melhoria contínua. Esse modelo é conhecido como:",
+  "options": [
+   "Avaliação por objetivos.",
+   "Avaliação Nine Box.",
+   "Avaliação de equipe.",
+   "Escala gráfica.",
+   "Avaliação 360 graus."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-45",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No processo de formulação do planejamento estratégico, uma organização precisa estabelecer um elemento que expresse sua identidade institucional, indicando seu propósito central e o papel que desempenha na sociedade. Esse elemento, que é a razão de ser da empresa, é essencial para alinhar as decisões estratégicas e orientar os rumos da organização ao longo do tempo. Esse elemento é conhecido como:",
+  "options": [
+   "Visão.",
+   "Missão.",
+   "Valores.",
+   "Objetivos estratégicos.",
+   "Posicionamento competitivo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-46",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização pública adotou uma nova política de gestão de pessoas que visa promover a autonomia dos servidores em suas funções. Os gestores passaram a delegar maior poder de decisão, incentivando a participação ativa nas soluções de problemas, além de fornecer recursos, capacitação e apoio necessários para que os colaboradores se sintam responsáveis pelos resultados. Essa prática é conhecida como:",
+  "options": [
+   "Avaliação por competências.",
+   "Gestão participativa.",
+   "Empowerment.",
+   "Endomarketing.",
+   "Coaching organizacional."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ },
+ {
+  "id": "ghcadministrador-2025-47",
+  "exam": "ghcadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante a implementação de um sistema de melhoria contínua em um órgão público, uma equipe de gestão adotou uma metodologia composta por quatro etapas: planejar as ações, executá-las, verificar os resultados e, com base nessa verificação, agir corretivamente ou padronizar os procedimentos. Essa metodologia, amplamente utilizada em processos de gestão da qualidade, é conhecida como:",
+  "options": [
+   "Matriz GUT.",
+   "Ciclo PDCA.",
+   "Diagrama de Pareto.",
+   "Balanced Scorecard.",
+   "Diagrama de Ishikawa."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0984.019_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/984/publico/AnexosVeVI-JustificativasparaManutenAAoAlteraAAodosGabaritosPreliminareseGabaritosDefinitivos-CargosdeNAvelSuperiorExcetoMAdicos_68915dccd837c.pdf"
+ }
+]

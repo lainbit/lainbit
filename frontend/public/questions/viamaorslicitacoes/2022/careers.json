@@ -1,0 +1,577 @@
+[
+ {
+  "id": "viamaorslicitacoes-2022-22",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da sentença “Existe aluno da turma de matemática que não estudou para a prova” é:",
+  "options": [
+   "Todos os alunos da turma de matemática estudaram para a prova.",
+   "Existe aluno da turma de matemática que estudou para a prova.",
+   "Nenhum aluno da turma de matemática estudou para a prova.",
+   "Existe aluno que estudou para a prova de matemática.",
+   "Todos os alunos da turma de matemática não estudaram para a prova."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-25",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Sabendo que é verdadeira a proposição “Patrícia é professora e gosta de matemática”, podemos dizer que é falso que:",
+  "options": [
+   "Patrícia gosta de matemática ou é professora.",
+   "Se Patrícia é professora, então gosta de matemática.",
+   "Patrícia não é professora ou não gosta de matemática.",
+   "Patrícia não é professora se, e somente se, não gosta de matemática.",
+   "Se Patrícia não é professora, então gosta de matemática."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-26",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considerando como universo da variável “x” o conjunto U={0,1,2,3,4,5}, analise as seguintes afirmações e assinale a alternativa correta.\nI. ∀x ∈ U, x + 1 é primo.\nII. ∃x ∈ U, 2x + 4 = 5.\nIII. ∀x ∈ U, x³ < 40.",
+  "options": [
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas.",
+   "Todas estão corretas.",
+   "Todas estão incorretas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-27",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O perímetro de um terreno retangular é igual a 88m. O lado maior do terreno mede 19 m a mais do que o lado menor. Assim, podemos dizer que a área do terreno é igual a:",
+  "options": [
+   "237,5m².",
+   "267,75 m².",
+   "315,5 m².",
+   "393,75 m².",
+   "598,5 m²."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-28",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A proposição composta que representa uma contradição é a que está indicada na alternativa:",
+  "options": [
+   "(~p ∧ q) → ~p.",
+   "(p ∧ q) → ~p.",
+   "(~ p ∧ q) ∨ p.",
+   "~((p ∧ q) → p).",
+   "~(p ∧ q) → ~p."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-29",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Se o conjunto universo da variável x é U={0,2,4,6,8,10,12}, então o conjunto verdade da sentença aberta x é múltiplo de 2 ∧ x é múltiplo de 3 é igual a:",
+  "options": [
+   "{6,12}.",
+   "{0,6,12}.",
+   "{0,2,4,812}.",
+   "{2,4,6,8,10}.",
+   "{0,2,4,6,8,10,12}."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-30",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O vendedor de uma loja de eletrodomésticos recebe mensalmente um salário fixo de R$ 1.720,00, mais uma comissão de 12% sobre as vendas feitas no mês. Em um determinado mês, o vendedor vendeu um total de R$ 13.750,00. Nesse mês, o salário que o vendedor deve receber é de:",
+  "options": [
+   "R$ 3.370,00.",
+   "R$ 3.250,00.",
+   "R$ 3.000,00.",
+   "R$ 2.950,00.",
+   "R$ 2.650,00."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-31",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Explorador de Arquivos do Microsoft Windows 10, ao abrir a caixa de diálogo \"Propriedades\" de uma pasta, é possível definir os atributos dessa pasta na aba \"Geral\". Quais atributos são esses?",
+  "options": [
+   "Bloqueado e Oculto.",
+   "Bloqueado e Somente leitura (arquivos da pasta).",
+   "Somente escrita (arquivos da pasta) e Criptografado.",
+   "Privado e Público.",
+   "Oculto e Somente leitura (arquivos da pasta)."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-32",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta uma ferramenta do Microsoft Windows 10 que permite verificar a quantidade de recursos do sistema consumida por cada programa ou serviço em execução.",
+  "options": [
+   "Gerenciador de Dispositivos.",
+   "Gerenciador de Arquivos.",
+   "Monitor de Recursos.",
+   "Monitor de Desempenho.",
+   "Informações do Sistema."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-33",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Microsoft Word 2016, o alinhamento de parágrafo chamado de __________ permite distribuir um texto uniformemente entre as margens.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "alinhar à esquerda",
+   "justificar",
+   "centralizar",
+   "espelhar",
+   "alinhar à direita"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-34",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "São opções disponíveis no agrupamento \"Texto\" da guia \"Inserir\" do Microsoft Word 2016:",
+  "options": [
+   "Inserir uma Equação e Inserir um Símbolo.",
+   "Adicionar um Cabeçalho e Adicionar um Rodapé.",
+   "Adicionar uma Página em Branco e Adicionar uma Quebra de Página.",
+   "Inserir um Ícone e Desenhar uma Forma.",
+   "Adicionar um Capitular e Adicionar uma Linha de Assinatura."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-35",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a alternativa que NÃO apresenta uma função de planilha do Microsoft Excel 2016.",
+  "options": [
+   "SUBTRAÇÃO",
+   "MÉDIA",
+   "SE",
+   "SOMA",
+   "PROCV"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-36",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a alternativa cujos efeitos de fonte listados podem ser aplicados por meio da caixa de diálogo \"Formatar Células\" do Microsoft Excel 2016.",
+  "options": [
+   "Sobrescrito e Tachado Duplo.",
+   "Sobrescrito e Tachado.",
+   "Subscrito e Tachado Duplo.",
+   "Oculto e Tachado.",
+   "Oculto e Visível."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-37",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Microsoft Excel 2016 usa o estilo de referência A1, que se refere a colunas com letras e se refere a linhas com números. Analise as assertivas abaixo, verificando se são referências válidas no Excel 2016:\nI. C5\nII. B1;B10\nIII. F:F\nIV. 4.4\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e IV.",
+   "Apenas I, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-39",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao navegador Mozilla Firefox, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) Tela inteira é um recurso do Firefox que permite que ele ocupe toda a tela do computador.\n( ) Por padrão, o Firefox permite abrir, na mesma janela, um máximo de 10 abas.\n( ) A verificação ortográfica do Firefox só é ativada em caixas de texto que contenham mais de uma linha.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V.",
+   "V – V – V.",
+   "F – F – F.",
+   "F – V – F.",
+   "F – F – V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-40",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao ser enviado um e-mail pelo Gmail, os destinatários que forem incluídos no campo __________ não serão visualizados pelos demais destinatários.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "Assunto",
+   "Para",
+   "Cc",
+   "Cco",
+   "Remetente"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-52",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a nova Lei de Licitações, Lei nº 14.133/2021, o processo licitatório tem por objetivos:\nI. Assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto.\nII. Assegurar tratamento isonômico entre os licitantes, bem como a justa competição.\nIII. Evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos.\nIV. Incentivar a inovação e o desenvolvimento nacional sustentável.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas I e IV.",
+   "Apenas III e IV.",
+   "Apenas I, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-53",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Para a modalidade de licitação chamada concorrência, prevista na Lei nº 14.133/2021, utilizada para a contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia, nos termos do artigo 6º, inciso XXXVIII da referida lei, poderão ser utilizados os seguintes critérios de julgamento:",
+  "options": [
+   "Menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico e maior desconto.",
+   "Melhor preço, técnica e preço, maior retorno econômico e menor desconto.",
+   "Menor preço, melhor técnica ou conteúdo artístico, maior retorno econômico e maior desconto.",
+   "Melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico e maior desconto.",
+   "Técnica e preço, maior retorno econômico e maior desconto."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-54",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 13.303/16, analise as assertivas abaixo e assinale a alternativa correta.\nI. Será considerado sobrepreço quando os preços orçados para a licitação ou os preços contratados são expressivamente superiores aos preços referenciais de mercado, podendo referir-se ao valor unitário de um item, se a licitação ou a contratação for por preços unitários de serviço, ou ao valor global do objeto, se a licitação ou a contratação for por preço global ou por empreitada.\nII. A licitação será considerada superfaturada quando houver dano ao patrimônio da Administração Pública em decorrência da contratação de empresa que ofertou preços expressivamente superiores aos referenciais de mercado.\nIII. A contratação semi-integrada envolverá a elaboração e o desenvolvimento do projeto executivo, a execução de obras e serviços de engenharia, a montagem, a realização de testes, a pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto.\nIV. É vedada a execução, sem projeto executivo, de obras e serviços de engenharia.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas III e IV estão corretas.",
+   "Apenas I, III e IV estão corretas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-55",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Decreto Federal nº 10.024/2019 regulamentou a licitação, na modalidade pregão, na forma eletrônica, para a aquisição de bens e a contratação de serviços comuns, incluídos os serviços comuns de engenharia. Sobre as disposições constantes na referida legislação, assinale a alternativa correta.",
+  "options": [
+   "A utilização da modalidade de pregão, na forma eletrônica, pelos órgãos da administração pública federal direta, pelas autarquias, pelas fundações e pelos fundos especiais não é obrigatória.",
+   "O planejamento da contratação não constitui uma etapa para a realização do pregão, na forma eletrônica.",
+   "O princípio do desenvolvimento sustentável será observado nas etapas do processo de contratação, em suas dimensões econômica, social, ambiental e cultural, no mínimo, com base nos planos de gestão de logística sustentável dos órgãos e das entidades.",
+   "Caberá ao pregoeiro a homologação do certame.",
+   "O pregoeiro verificará as propostas apresentadas e inabilitará aquelas que não estejam em conformidade com os requisitos estabelecidos no edital."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-56",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando o disposto na nova Lei de Licitações, Lei nº 14.133/2021, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) O critério de julgamento por maior desconto terá como referência o preço global fixado no edital de licitação, e o desconto será estendido aos eventuais termos aditivos.\n( ) É inexigível a licitação para a contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.\n( ) É dispensável a licitação nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem desde que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores.\n( ) O sistema de Registro de Preços é um dos procedimentos auxiliares das licitações e das contratações previstos na nova lei de licitações.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – F – F – F.",
+   "V – V – V – F.",
+   "F – F – V – V.",
+   "V – V – F – F.",
+   "V – V – F – V."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-57",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação ao tratamento concedido para as micro e pequenas empresas na Lei Complementar nº 123/2006, assinale a alternativa correta.",
+  "options": [
+   "As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, estarão isentas de apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista.",
+   "Nas licitações será assegurada, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte. Na modalidade pregão, entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até 10% (dez por cento) superiores à proposta mais bem classificada.",
+   "A Administração Pública deverá realizar processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até R$ 80.000,00 (oitenta mil reais).",
+   "Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de três dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado vencedor do certame, prorrogável por igual período, a critério da administração pública, para regularização da documentação, para pagamento ou parcelamento do débito e para emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.",
+   "Não se aplicará o tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte quando não houver um mínimo de 5 (cinco) fornecedores competitivos enquadrados como tal e sediados local ou regionalmente e capazes de cumprir as exigências estabelecidas no instrumento convocatório."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-58",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando as licitações realizadas e os contratos celebrados por empresas públicas e sociedades de economia mista, analise as assertivas abaixo:\nI. Na contratação de obras e serviços, inclusive de engenharia, poderá ser estabelecida remuneração variável vinculada ao desempenho do contratado, com base em metas, padrões de qualidade, critérios de sustentabilidade ambiental e prazos de entrega definidos no instrumento convocatório e no contrato.\nII. Na licitação para aquisição de bens, não poderá ser solicitada a certificação da qualidade do produto ou do processo de fabricação.\nIII. Poderão ser adotados os modos de disputa aberto ou fechado, ou, quando o objeto da licitação puder ser parcelado, a combinação de ambos.\nIV. O contratado é obrigado a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em parte, o objeto do contrato em que se verificarem vícios, defeitos ou incorreções resultantes da execução ou de materiais empregados, e responderá por danos causados diretamente a terceiros ou à empresa pública ou sociedade de economia mista, independentemente da comprovação de sua culpa ou dolo na execução do contrato.\nQuais estão corretas?",
+  "options": [
+   "Apenas III.",
+   "Apenas I e IV.",
+   "Apenas II e III.",
+   "Apenas I, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-59",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando as sanções administrativas previstas na Lei nº 14.133/2021, assinale a alternativa correta.",
+  "options": [
+   "Serão aplicadas ao responsável pelas infrações administrativas previstas exclusivamente as seguintes sanções: advertência, multa e impedimento de licitar e contratar.",
+   "Na aplicação das sanções, serão considerados os seguintes fatores: a natureza e a gravidade da infração cometida; as peculiaridades do caso concreto; as circunstâncias agravantes ou atenuantes; os danos que dela provierem para a Administração Pública; a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.",
+   "A sanção de multa será calculada na forma do edital ou do contrato e não poderá ser inferior a 10% sobre o valor total da contratação.",
+   "A personalidade jurídica poderá ser desconsiderada apenas por intervenção judicial, sempre que utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial, sendo que, nesse caso, os efeitos das sanções aplicadas à pessoa jurídica serão estendidos exclusivamente aos seus administradores e sócios com poderes de administração.",
+   "É vedada a aplicação de forma cumulativa de quaisquer penalidades previstas na referida Lei, devendo a Administração optar por apenas uma penalidade de acordo com as peculiaridades do caso concreto."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ },
+ {
+  "id": "viamaorslicitacoes-2022-60",
+  "exam": "viamaorslicitacoes",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista de Licitações",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A modalidade diálogo competitivo representa uma importante inovação trazida pela Lei nº 14.133/2021. Considerando as disposições legais previstas na legislação acerca do tema, assinale a alternativa INCORRETA.",
+  "options": [
+   "O diálogo competitivo será conduzido por comissão de contratação composta de pelo menos 3 (três) servidores efetivos ou empregados públicos pertencentes aos quadros permanentes da Administração, admitida a contratação de profissionais para assessoramento técnico da comissão.",
+   "A Administração deverá, ao declarar que o diálogo foi concluído, juntar aos autos do processo licitatório os registros e as gravações da fase de diálogo, iniciar a fase competitiva com a divulgação de edital contendo a especificação da solução que atenda às suas necessidades e os critérios objetivos a serem utilizados para seleção da proposta mais vantajosa e abrir prazo, não inferior a 60 (sessenta) dias úteis, para todos os licitantes pré-selecionados apresentarem suas propostas, que deverão conter os elementos necessários para a realização do projeto.",
+   "A Administração definirá a proposta vencedora de acordo com critérios divulgados no início da fase competitiva, assegurada a contratação mais vantajosa como resultado.",
+   "A Administração não poderá revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento.",
+   "A Administração apresentará, aos licitantes convidados um breve relato sobre suas necessidades e estabelecerá prazo mínimo de 15 (quinze) dias úteis para manifestação de interesse na participação da licitação."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0649.002_CE_Analista_de_Licitacoes_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=649"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "esteiorsguarda-2022-28",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Microsoft Windows 10, para excluir todos os arquivos da Lixeira basta clicar com o botão direito do mouse sobre o ícone da Lixeira e selecionar a opção:",
+  "options": [
+   "Apagar arquivos.",
+   "Excluir todos os arquivos.",
+   "Esvaziar Lixeira.",
+   "Excluir Lixeira.",
+   "Limpar Lixeira."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-29",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Assinale a alternativa que mostra, correta e sequencialmente, os passos para inserir uma tabela básica em um documento do Microsoft Word 2016.",
+  "options": [
+   "(1) Clicar na guia \"Inserir\"; (2) clicar no botão \"Tabela\"; (3) mover o cursor sobre a grade exibida até realçar o número de colunas e linhas desejado; (4) clicar na grade ou pressionar a tecla <Enter>.",
+   "(1) Clicar na guia \"Inserir\"; (2) clicar no botão \"Tabela\"; (3) digitar o número de linhas no campo \"Linhas\"; (4) digitar o número de colunas no campo \"Colunas\"; (5) clicar no botão \"OK\".",
+   "(1) Clicar na guia \"Inserir\"; (2) clicar no botão \"Objeto\"; (3) selecionar o tipo \"Tabela\"; (4) mover o cursor sobre a grade exibida até realçar o número de colunas e linhas desejado; (5) clicar na grade ou pressionar a tecla <Enter>.",
+   "(1) Clicar na guia \"Design\"; (2) clicar no botão \"Objeto\"; (3) selecionar o tipo \"Tabela\"; (4) mover o cursor sobre a grade exibida até realçar o número de colunas e linhas desejado; (5) clicar na grade ou pressionar a tecla <Enter>.",
+   "(1) Clicar na guia \"Design\"; (2) clicar no botão \"Tabela\"; (3) digitar o número de linhas no campo \"Linhas\"; (4) digitar o número de colunas no campo \"Colunas\"; (5) clicar no botão OK."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-30",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em uma planilha do Microsoft Excel 2016, qual fórmula poderia ser inserida na célula C9 para que fosse calculada a média aritmética dos valores de um intervalo de células contínuo iniciando na célula C4 e terminando na célula C8?",
+  "options": [
+   "(C4:C8)/2",
+   "=(C4;C8)/2",
+   "MEDIA(C4:C8)",
+   "=MÉDIA(C4:C8)",
+   "=MEDIA(C4;C8)"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-31",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre o Google Chrome, assinale a alternativa que corresponde ao atalho de teclado utilizado para abrir a barra Localizar, cujo objetivo é pesquisar na página atual.",
+  "options": [
+   "Alt + e",
+   "Alt + Home",
+   "Ctrl + Tab",
+   "Ctrl + t",
+   "Ctrl + f"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-32",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao enviar um e-mail no Microsoft Outlook 2016, os destinatários incluídos na caixa _______ não serão exibidos aos outros destinatários que receberem a mensagem.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "Cc",
+   "Cco",
+   "De",
+   "Para",
+   "Oculto"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-46",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Um servidor da Guarda Municipal da cidade de Esteio cometeu atos que são tipificados como crime de constrangimento ilegal (Pena – detenção, de três meses a um ano, ou multa), procurou um Advogado e este lhe apresentou uma sugestão, principalmente devido a ele ser uma pessoa sem antecedentes criminais, e não responder processo relacionado com este tipo de situação. Nestas condições, qual a possível alternativa oferecida, conforme a Lei dos Juizados Especiais Criminais (Lei Federal nº 9.099/1995)?",
+  "options": [
+   "Pedido de Retratação.",
+   "Transação penal.",
+   "Punição condicionada.",
+   "Compromisso de boa conduta.",
+   "Trânsito em julgado."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorsguarda-2022-47",
+  "exam": "esteiorsguarda",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Guarda Municipal",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Em um acidente de trânsito, um dos veículos estava sob a condução de parente de um dos integrantes da equipe que atendeu a ocorrência. Esse motorista (A) estava visivelmente embriagado. A guarnição constatou o óbito do outro motorista (B). O parente do motorista A forçou a condução do morto para o Hospital de Emergência e forçou o seu atendimento, como se não tivesse ocorrido o óbito. Qual a tipificação dessa atuação do integrante da guarnição?",
+  "options": [
+   "Pronto atendimento.",
+   "Presunção de inocência.",
+   "Abuso de autoridade.",
+   "Legítima defesa.",
+   "Prevaricação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.026_CE_Guarda_Municipal_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ }
+]

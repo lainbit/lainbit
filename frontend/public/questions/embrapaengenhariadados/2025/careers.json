@@ -1,0 +1,127 @@
+[
+ {
+  "id": "embrapaengenhariadados-2025-96",
+  "exam": "embrapaengenhariadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Engenharia de Dados)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos de estatística descritiva e de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se o processo de construção de intervalos de confiança de 95% para a média for repetido várias vezes, cerca de 95% desses intervalos conterão o valor real do parâmetro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_034_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_034_01.PDF"
+ },
+ {
+  "id": "embrapaengenhariadados-2025-97",
+  "exam": "embrapaengenhariadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Engenharia de Dados)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos de estatística descritiva e de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em análises de regressão, o coeficiente de determinação (R²) mede a proporção da variabilidade da variável dependente, explicada pelas variáveis independentes, o que indica a intensidade do ajuste do modelo, sem implicar causalidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_034_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_034_01.PDF"
+ },
+ {
+  "id": "embrapaengenhariadados-2025-98",
+  "exam": "embrapaengenhariadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Engenharia de Dados)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos de estatística descritiva e de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se dois conjuntos de dados apresentam a mesma média e a mesma mediana, então suas distribuições são idênticas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_034_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_034_01.PDF"
+ },
+ {
+  "id": "embrapaengenhariadados-2025-99",
+  "exam": "embrapaengenhariadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Engenharia de Dados)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos de estatística descritiva e de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em uma distribuição com cauda à direita, a maior parte dos valores se concentra à esquerda do gráfico, enquanto valores maiores e mais raros se estendem à direita.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_034_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_034_01.PDF"
+ },
+ {
+  "id": "embrapaengenhariadados-2025-100",
+  "exam": "embrapaengenhariadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Engenharia de Dados)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de conceitos de estatística descritiva e de inferência estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Se o coeficiente de correlação de Pearson entre duas variáveis é superior a 0,8, há uma relação causal forte entre elas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_034_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_034_01.PDF"
+ }
+]

@@ -1,0 +1,301 @@
+[
+ {
+  "id": "fozpragentefiscal-2018-6",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Excel 2013, é possível realizar diversos tipos de cálculos que facilitam nosso dia a dia. Em qual guia é possível encontrar essas possibilidades de cálculo?",
+  "options": [
+   "Dados.",
+   "Ferramentas.",
+   "Arquivo.",
+   "Fórmulas.",
+   "Exibição."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-10",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre o Mozilla Firefox, em sua versão mais atualizada, analise as seguintes assertivas:\nI. Não é possível limpar o cache do navegador.\nII. É possível remover cookies individualmente no Firefox.\nIII. Não é possível definir o Firefox como navegador padrão no Windows 10.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-12",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "No conjunto definido por A = {10,11,12,13,14,15,16,17}, é verdadeiro afirmar que:",
+  "options": [
+   "Algum número é par e primo.",
+   "Todos os números são divisíveis por cinco.",
+   "Pelo menos um número é par e divisível por cinco.",
+   "Qualquer número não é par.",
+   "Há número maior que dezessete."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-13",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Patrícia, Carlos e Manuel não praticam o mesmo esporte. Patrícia ou Carlos pratica natação. Carlos e Manuel não praticam judô. Mas Manuel ou Patrícia pratica vôlei. Portanto:",
+  "options": [
+   "Manuel pratica vôlei e Patrícia natação.",
+   "Manuel pratica vôlei e Patrícia judô.",
+   "Carlos pratica natação e Patrícia vôlei.",
+   "Carlos pratica judô e Patrícia natação.",
+   "Patrícia pratica judô e Manuel natação."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-14",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A interpretação pela tabela-verdade da fórmula ¬(¬p∨ q) ↔ ¬(¬q→p) é uma:",
+  "options": [
+   "Contingência.",
+   "Contradição.",
+   "Tautologia.",
+   "Implicação lógica.",
+   "Equivalência lógica."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-15",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um atleta percorreu 20km em 2 horas, 45 minutos e 20 segundos. Para um cronômetro que registrasse o tempo de prova somente em horas, o tempo de percurso seria representando por:",
+  "options": [
+   "2,452h.",
+   "2,650h.",
+   "2,700h.",
+   "2,755h.",
+   "2,805h."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-19",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando os termos da Súmula 473 do Supremo Tribunal Federal quanto aos atos discricionários, é correto afirmar que a administração pública:",
+  "options": [
+   "Deve revogá-los quando enviados de ilegalidades sanáveis.",
+   "Deve anulá-los quando se tornem inconvenientes ou inoportunos.",
+   "Pode revogá-los quando eivados de ilegalidades insanáveis.",
+   "Deve anulá-los quando ilegais ou inoportunos.",
+   "Pode revogá-los quando se tornem inconvenientes ou inoportunos."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-52",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Os princípios básicos da administração pública estão consubstanciados em doze regras de observância permanente e obrigatória para o bom administrador. Um dos princípios que estão expressamente previstos no Art. 37, caput, da Constituição Federal de 1988 é o da:",
+  "options": [
+   "Ampla defesa.",
+   "Razoabilidade.",
+   "Motivação.",
+   "Moralidade.",
+   "Proporcionalidade."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-53",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Para bem atender ao interesse público, a Administração é dotada de determinados poderes administrativos. Segundo Meirelles (2009), a faculdade de que dispõe a Administração Pública para condicionar e restringir o uso e gozo de bens, atividades e direitos individuais, em benefício da coletividade ou do próprio Estado, denomina-se Poder:",
+  "options": [
+   "Vinculado.",
+   "De Polícia.",
+   "Discricionário.",
+   "De Eficácia.",
+   "Disciplinar."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-54",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A multa, a interdição de atividades e a destruição de coisas, segundo Meirelles (2009), são consideradas, quanto à espécie, Atos Administrativos:",
+  "options": [
+   "Enunciativos.",
+   "Gradativos.",
+   "Normativos.",
+   "Punitivos.",
+   "Provisórios."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-55",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com base no Art. 30 da Constituição Federal de 1988, analise as seguintes assertivas, que sumariamente expressam algumas das competências dos Municípios:\nI. Organizar e prestar os serviços de transporte coletivo, com caráter de essencialidade.\nII. Manter programas de educação infantil e de ensino fundamental.\nIII. Prestar serviços de atendimento à saúde da população.\nIV. Organizar os serviços de telecomunicações em geral.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas I, II e III.",
+   "Apenas I, III e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-56",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A declaração pelo Poder Público do valor histórico, artístico, paisagístico, turístico, cultural ou científico de coisas ou locais que, por essa razão, devam ser preservados, de acordo com a inscrição em livro próprio, segundo Meirelles (2009), denomina-se:",
+  "options": [
+   "Arquivamento.",
+   "Armazenagem.",
+   "Conservação.",
+   "Nivelamento.",
+   "Tombamento."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ },
+ {
+  "id": "fozpragentefiscal-2018-57",
+  "exam": "fozpragentefiscal",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Fiscal de Preceitos Júnior",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo Meirelles (2009), dentre os serviços públicos de incumbência do Poder Público estão os serviços de utilidade pública. Nesse sentido, são exemplos de serviços de utilidade pública, EXCETO:",
+  "options": [
+   "Transporte coletivo.",
+   "Imprensa oficial.",
+   "Energia elétrica.",
+   "Gás.",
+   "Telefone."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0461.019_CE_AGENTE_FISCAL_PRECEITOS_JUNIOR.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=461"
+ }
+]

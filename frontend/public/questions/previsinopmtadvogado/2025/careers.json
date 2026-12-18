@@ -1,0 +1,463 @@
+[
+ {
+  "id": "previsinopmtadvogado-2025-1",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Um país que não sabe contar Sabe-se há décadas que a educação nacional, em todas as áreas, não é das melhores. Do ensino infantil à pós-graduação, o sistema educacional brasileiro patina desastrosamente, como comprovam, de tempos em tempos, as avaliações feitas com nossos estudantes. Um desses testes internacionais, o TIMSS (Trends in International Mathematics and Science Study, ou Tendências em Estudos Internacionais de Matemática e Ciências), cujos resultados relativos a 2023 foram divulgados este mês, colocou o país entre os piores do mundo quando o assunto é matemática."
+   },
+   {
+    "text": "O TIMSS avalia estudantes do 4º e do 8º ano do ensino fundamental de mais de 50 países. No exame de matemática para estudantes do 4º ano do ensino fundamental, o Brasil terminou na 55ª posição entre 58 países, atrás de nações como Irã e Uzbequistão. Do total de alunos avaliados, apenas 49% atingiram 400 pontos, patamar de quem consegue somar e subtrair números de até três dígitos e aplicar conceitos iniciais de geometria. Os outros 51% não foram capazes de atingir esse nível. A média internacional foi de 503 pontos."
+   },
+   {
+    "text": "Pior ainda foi o desempenho dos estudantes brasileiros do 8º ano do ensino fundamental. O Brasil ficou no penúltimo lugar, só ultrapassando Marrocos, com 378 pontos e atrás de países como Irã, África do Sul e Malásia. A média internacional foi de 478 pontos. A proficiência dos alunos em ciências também foi avaliada. Nessa disciplina, o Brasil se saiu um pouco melhor, mas ainda muito atrás no ranking, ficando em 51º, entre 58 países, no 4º ano; e em 33º lugar entre 42 países no 8º ano."
+   },
+   {
+    "text": "Tamanho desastre não tem uma única causa. Especialistas ouvidos pela Gazeta do Povo apontam que há vários fatores envolvidos, incluindo a desmotivação dos próprios pais e familiares em cobrar melhor qualidade no ensino e se envolver diretamente no acompanhamento do que é ensinado às crianças – no Brasil, de acordo com a Constituição, a responsabilidade pela educação é compartilhada pelo Estado e pela família. Mas a família nem de longe é o fator fundamental para o baixo desempenho dos estudantes brasileiros. Esse papel cabe ao Estado e aos governos, que têm se mostrado pouco efetivos na busca por uma educação realmente de qualidade."
+   },
+   {
+    "text": "Fonte: https://www.gazetadopovo.com.br/opiniao/editoriais/timss-brasil-matematica-pais-que-nao-sabe-contar/. Acesso em 07/01/2025. Excerto.",
+    "kind": "source"
+   }
+  ],
+  "statement": "O objetivo principal do texto é:",
+  "options": [
+   "tecer críticas às famílias brasileiras, que não se interessam pela educação dos filhos",
+   "divulgar os resultados negativos dos estudantes brasileiros em exames internacionais",
+   "informar a população sobre o significado do TIMSS (Tendências em Estudos Internacionais de Matemática e Ciências)",
+   "comparar o Brasil com outros países da América Latina com relação ao aprendizado de português, matemática e ciências"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-6",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma empresa ofereceu aos seus 132 funcionários a possibilidade de participação nos planos de saúde A ou B, sendo possível a participação em ambos. Após todos terem feito suas escolhas, o RH da empresa constatou que todos os funcionários optaram por participar de pelo menos um dos planos e que 36 optaram apenas pelo Plano A. Foi constatado ainda, que o número de funcionários que optaram pelo Plano B corresponde ao triplo do número de funcionários que optaram por ambos os planos. Portanto, a soma dos algarismos do número que representa a quantidade de funcionários que optaram por participar de ambos os planos é igual a:",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-7",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em um posto de saúde, todas as pessoas atendidas são identificadas por uma sequência formada por duas letras diferentes, seguidas de dois algarismos não necessariamente diferentes. Nessa sequência, são utilizadas apenas as letras S, I, N, O e P e os algarismos 6, 7, 8 e 9. Nessas condições, o número máximo de pessoas que podem ser identificadas corresponde a:",
+  "options": [
+   "320",
+   "340",
+   "360",
+   "380"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-8",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma estante, foram colocados 6 livros de Direito Penal e 8 livros de Direito Tributário. Escolhendo-se ao acaso, sem reposição, 3 desses livros, a probabilidade de apenas o segundo livro escolhido ser de Direito Penal é igual a:",
+  "options": [
+   "1/15",
+   "1/13",
+   "2/15",
+   "2/13"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-9",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A senha de acesso a um arquivo confidencial é um número múltiplo de 9 formado por 6 algarismos, sendo quatro deles iguais a 2, 3, 4 e 7. O maior valor possível para a soma dos outros dois algarismos da senha é:",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-10",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "No fim do expediente em uma sexta-feira, Mariano afirmou: “Amanhã eu vou dormir até o meio-dia ou não me chamo Mariano!”.\nA negação lógica da afirmação de Mariano é a seguinte proposição:",
+  "options": [
+   "Amanhã eu vou dormir até o meio-dia ou me chamo Mariano.",
+   "Amanhã eu vou dormir até o meio-dia e não me chamo Mariano.",
+   "Amanhã eu não vou dormir até o meio-dia e me chamo Mariano.",
+   "Amanhã eu não vou dormir até o meio-dia ou me chamo Mariano."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-14",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um funcionário da PREVI/SINOP está trabalhando em um microcomputador Intel com Windows 10 BR e no momento está acessando a internet por meio do browser Google Chrome BR, em uma de suas últimas versões português. Nessa atividade, ele executou um atalho de teclado para verificar o andamento dos downloads em execução e os já realizados. Na sequência, para acessar a Área de Trabalho, ele deve executar outro atalho de teclado. Esses atalhos de teclado são, respectivamente:",
+  "options": [
+   "Ctrl + J e logotipo do Windows + T",
+   "Ctrl + J e logotipo do Windows + D",
+   "Ctrl + W e logotipo do Windows + T",
+   "Ctrl + W e logotipo do Windows + D"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-15",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A computação em nuvem está diretamente associada à oferta de serviços sob demanda por meio da internet, incluindo armazenamento de arquivos, redes, softwares, bancos de dados, servidores e outros tantos. A característica principal é que esse sistema torna desnecessário salvar arquivos e instalar programas no próprio computador, estando tudo armazenado em servidores das empresas que prestam o serviço, acessíveis aos usuários pela rede mundial de computadores, o que vai permitir a oferta sob demanda, só se pagando por aquilo que, de fato, é consumido. Em consequência, a computação em nuvem permite grande economia, flexibilidade e escalabilidade, entre outros benefícios. Nesse contexto, o Google disponibiliza um serviço de armazenamento em nuvem, disponível em planos gratuitos e de assinatura, permitindo que os usuários enviem e armazenem os arquivos na plataforma, podendo acessá-los de qualquer lugar e dispositivo, bastando para isso, ter acesso à internet. O serviço de armazenamento exemplificado é conhecido por Google:",
+  "options": [
+   "Meet",
+   "Drive",
+   "Teams",
+   "Dropbox"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-22",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A transmissão \"inter vivos\", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, gera o dever de pagar imposto. O tributo em questão tem natureza:",
+  "options": [
+   "Real",
+   "Indireta",
+   "Extrafiscal",
+   "Cumulativa"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-23",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Em síntese, o crédito tributário é o valor que o sujeito ativo tem direito a receber do sujeito passivo em razão do não pagamento ou pagamento insuficiente de um tributo. De acordo com o ordenamento jurídico tributário:",
+  "options": [
+   "a constituição do fato gerador do crédito tributário torna líquida, certa e exigível a obrigação tributária",
+   "o crédito tributário é constituído por meio do procedimento administrativo denominado lançamento",
+   "o crédito tributário surge exclusivamente em função da ocorrência do fato gerador da obrigação tributária",
+   "as circunstâncias que excluem a exigibilidade do crédito tributário afetam a obrigação tributária que lhe deu origem"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-24",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O princípio da legalidade tributária expressa a necessidade de que só através de lei em sentido estrito é possível obter a elevação das alíquotas dos impostos. Esse imperativo se aplica para a seguinte exação:",
+  "options": [
+   "imposto de exportação",
+   "imposto sobre operações financeiras",
+   "imposto sobre produtos industrializados",
+   "imposto sobre serviços de qualquer natureza"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-25",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A repartição de receitas tributárias é um mecanismo previsto na Constituição Federal que visa a garantir a autonomia financeira dos entes federativos e corrigir desequilíbrios econômicos entre eles. De acordo com o sistema tributário nacional:",
+  "options": [
+   "as espécies tributárias vinculadas são sujeitas à repartição de receitas",
+   "é vedada a repartição da arrecadação da Contribuição de Intervenção no Domínio Econômico",
+   "impostos estaduais quando arrecadados pelo Distrito Federal não se sujeitam à repartição de receita",
+   "a repartição constitucional incide sobre as receitas tributárias de União, Estados, Distrito Federal e Municípios"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-26",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "O Código de Processo Civil determina que o processo civil será ordenado, disciplinado e interpretado conforme os valores e as normas fundamentais estabelecidos na Constituição da República Federativa do Brasil, observando-se as disposições do Código. Neste, há determinadas normas que consistem em cópias de artigos da Constituição. Nesses termos, uma vez identificada a transgressão a esse tipo específico de norma constante do Código em causa decidida em única ou última instância, enseja-se a interposição da seguinte peça processual:",
+  "options": [
+   "recurso especial",
+   "recurso extraordinário",
+   "mandado de segurança",
+   "ação direta de inconstitucionalidade por omissão"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-27",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Para que o processo não se perpetue no tempo, a própria lei estabelece prazos para a prática dos atos. Quanto às características dos prazos processuais, de acordo com o previsto no Código de Processo Civil:",
+  "options": [
+   "a ocorrência do fenômeno da preclusão, com a produção dos seus efeitos, depende de declaração judicial",
+   "os prazos processuais preclusivos que competem aos juízes e ao Ministério Público são classificados como próprios",
+   "decorrido o prazo, extingue-se o direito de praticar ou de emendar o ato processual, operando-se, nessa circunstância, a preclusão lógica",
+   "demonstrada a existência de evento alheio à vontade da parte e que a impediu de praticar o ato, o juiz permitirá a prática do ato no prazo que lhe assinar"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-30",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Requisito da petição inicial, o pedido é a conclusão lógica da exposição das questões de fato e de direito pelo autor. Com relação a esse elemento da peça inaugural do processo:",
+  "options": [
+   "é indispensável que, para a condenação do réu em honorários, o pedido seja feito expressamente",
+   "é admitida a formulação de pedido genérico nas ações universais, se não puder o autor individuar os bens demandados",
+   "é ilícito formular mais de um pedido em ordem subsidiária, a fim de que o juiz conheça do posterior, quando não acolher o anterior",
+   "é vedada a cumulação, em um único processo, contra o mesmo réu, de vários pedidos, ainda que entre eles não haja conexão"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-31",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "A obrigação de dar é uma obrigação do direito civil que consiste na entrega de uma coisa móvel ou imóvel pelo devedor ao credor. Para o direito das obrigações:",
+  "options": [
+   "a obrigação de dar coisa incerta tem como objeto um bem substancialmente indeterminável",
+   "a locação e o comodato são exemplos de obrigação de dar coisa certa, da espécie de obrigação de restituir",
+   "deteriorada a coisa, sendo o devedor culpado, poderá o credor resolver a obrigação, ou aceitar a coisa, abatido de seu preço o valor que perdeu",
+   "a perda fortuita do objeto da obrigação de dar coisa certa, antes da tradição, extingue a obrigação, mas o dever de reparação pela perda e danos permanece"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-32",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Constituição Federal confere aos entes políticos autonomia para escolher o meio pelo qual prestarão os serviços públicos designados pelo constituinte. Uma técnica de organização administrativa que visa a tornar a prestação de serviços mais eficiente e ágil é a desconcentração. Essa forma de organização administrativa:",
+  "options": [
+   "resulta na situação em que a atividade administrativa é exercida diretamente pelo próprio Estado, ou seja, pelo conjunto de órgãos que lhe compõe por meio dos entes que constituem a administração pública direta",
+   "é realizada mediante a transferência da execução da atividade administrativa por meio de contrato ou ato administrativo unilateral para pessoa jurídica de direito privado",
+   "envolve a distribuição interna de atividades dentro de uma mesma pessoa jurídica, que resulta na criação de órgãos públicos com competências determinadas",
+   "é um modelo de gestão administrativa em que o poder central transfere atribuições a órgãos específicos, que são dotados de personalidade jurídica própria"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-35",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O princípio da legalidade está expressamente citado entre os preceitos que a Administração Pública deve obediência. De acordo com o entendimento corrente no ordenamento jurídico brasileiro:",
+  "options": [
+   "o princípio da legalidade prega a vinculação do administrador à lei de forma mais extensiva que os limites da juridicidade, que exige a submissão da atuação administrativa à lei e ao Direito",
+   "o princípio da legalidade deve ser reinterpretado a partir do fenômeno da constitucionalização do Direito Administrativo, relativizando-o por meio do conceito de juridicidade",
+   "o princípio da legalidade, em sentido amplo e negativo, expressa que os atos administrativos só podem ser praticados mediante autorização legal",
+   "o princípio da legalidade, em sentido estrito e positivo, manifesta a primazia da lei, de modo que atos administrativos não podem contraria-la"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-36",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O ato administrativo é dotado dos atributos de perfeição, de validade e de eficácia. Um contrato administrativo, celebrado sem licitação, fora das hipóteses permitidas pela lei, que foi declarado nulo após três meses de execução, é:",
+  "options": [
+   "imperfeito, válido e ineficaz",
+   "imperfeito, válido e eficaz",
+   "perfeito, inválido e eficaz",
+   "perfeito, válido e eficaz"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ },
+ {
+  "id": "previsinopmtadvogado-2025-40",
+  "exam": "previsinopmtadvogado",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição de 1988 separou as ordens econômica e social em títulos próprios, de modo a abordar as questões econômicas de forma detalhada e específica. A ordem econômica tem por fim assegurar a todos uma existência digna, conforme os ditames da justiça social, observado, entre outros, o seguinte princípio:",
+  "options": [
+   "livre mercado",
+   "transparência e equilíbrio fiscal",
+   "garantia da renda mínima ao trabalhador",
+   "redução das desigualdades regionais e sociais"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/757d3b32-e8a4-4cb4-9e3a-a45306eb4cbe.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/47/anexos/c2ac0d89-c8f2-4ad6-a767-23ad25010df8.pdf"
+ }
+]

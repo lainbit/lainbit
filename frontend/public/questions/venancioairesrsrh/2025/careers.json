@@ -1,0 +1,117 @@
+[
+ {
+  "id": "venancioairesrsrh-2025-16",
+  "exam": "venancioairesrsrh",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considerando como universo o conjunto U = {−4, −2,0,2,4}, analise as afirmações a seguir e assinale a alternativa correta.\nI. ∃x ∈ U, x² − 4 = 0.\nII. ∀x ∈ U, x² > 0.\nIII. ∀x ∈ U, x é par.",
+  "options": [
+   "Todas as afirmações são verdadeiras.",
+   "Todas as afirmações são falsas.",
+   "Apenas as afirmações I e II são verdadeiras.",
+   "Apenas as afirmações I e III são verdadeiras.",
+   "Apenas as afirmações II e III são verdadeiras."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1034.002_CE_Analista_de_Recursos_Humanos_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1034/publico/1042_Edital_009-2025_GabaritosDefinitivosdasProvasTO_Rev2_6946a963bd5ca.pdf"
+ },
+ {
+  "id": "venancioairesrsrh-2025-17",
+  "exam": "venancioairesrsrh",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição quantificada “Todo estudante de medicina é curioso” é a sentença:",
+  "options": [
+   "Nenhum estudante de medicina é curioso.",
+   "Existe estudante de medicina que não é curioso.",
+   "Todo estudante curioso faz medicina.",
+   "Existe estudante de medicina que é curioso.",
+   "Todos que são curiosos fazem medicina."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1034.002_CE_Analista_de_Recursos_Humanos_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1034/publico/1042_Edital_009-2025_GabaritosDefinitivosdasProvasTO_Rev2_6946a963bd5ca.pdf"
+ },
+ {
+  "id": "venancioairesrsrh-2025-31",
+  "exam": "venancioairesrsrh",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Carlos, presidente de uma empresa pública municipal, nomeou sua esposa para ocupar um cargo em comissão, com atribuições de assessoramento na referida instituição. Considerando as disposições da Lei Federal nº 8.429/1992, o ato praticado por Carlos constitui um ato de improbidade administrativa que:",
+  "options": [
+   "Importa em enriquecimento ilícito.",
+   "Causa dano ao patrimônio público.",
+   "Causa prejuízo ao erário.",
+   "Atenta contra os princípios da administração pública.",
+   "Importa em aplicação financeira indevida."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1034.002_CE_Analista_de_Recursos_Humanos_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1034/publico/1042_Edital_009-2025_GabaritosDefinitivosdasProvasTO_Rev2_6946a963bd5ca.pdf"
+ },
+ {
+  "id": "venancioairesrsrh-2025-39",
+  "exam": "venancioairesrsrh",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Segundo Laudon (2014), a gestão de projetos é definida como o(a):",
+  "options": [
+   "Aplicação de conhecimento, habilidades, ferramentas e técnicas para alcançar alvos específicos dentro das restrições de tempo e orçamento.",
+   "Conjunto de processos desenvolvidos em uma organização para criar, reunir, armazenar, manter e disseminar o conhecimento da empresa.",
+   "Metodologia para mensurar o desempenho da empresa utilizando indicadores-chave de desempenho baseados em estratégias da empresa.",
+   "Ferramenta e metodologia para melhoria contínua e gestão dos processos de negócios.",
+   "Automatização dos relacionamentos da empresa com seus parceiros de vendas por meio de ferramentas analíticas e dados dos clientes para melhorar a coordenação e aumentar as vendas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1034.002_CE_Analista_de_Recursos_Humanos_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1034/publico/1042_Edital_009-2025_GabaritosDefinitivosdasProvasTO_Rev2_6946a963bd5ca.pdf"
+ },
+ {
+  "id": "venancioairesrsrh-2025-40",
+  "exam": "venancioairesrsrh",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Santos (2014) define que o treinamento se refere ao desenvolvimento de capacidades individuais, basicamente relacionadas a funções próprias. Segundo o autor, o programa de treinamento compreende as seguintes etapas principais:\nI. Levantamento de necessidades.\nII. Programação.\nIII. Desenvolvimento e controle.\nIV. Avaliação.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas I, II e III.",
+   "Apenas I, III e IV.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1034.002_CE_Analista_de_Recursos_Humanos_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1034/publico/1042_Edital_009-2025_GabaritosDefinitivosdasProvasTO_Rev2_6946a963bd5ca.pdf"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "vacariarscontador-2020-26",
+  "exam": "vacariarscontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "∨ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Se f (2) =16 em f (x) = (a -1)x² + ax + 2, então o valor de “a” será:",
+  "options": [
+   "6.",
+   "5.",
+   "4.",
+   "3.",
+   "2."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.004_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontador-2020-32",
+  "exam": "vacariarscontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As informações sobre o fluxo de caixa de uma entidade são úteis para proporcionar aos usuários das demonstrações contábeis uma base para avaliar a capacidade de a entidade gerar caixa e equivalentes de caixa. De acordo com as definições do Pronunciamento Técnico CPC 03, Demonstração dos Fluxos de Caixa, analise as seguintes assertivas:\nI. Equivalentes de caixa são aplicações financeiras de curto prazo, de alta liquidez, que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um insignificante risco de mudança de valor.\nII. Atividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa.\nIII. Atividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no capital de terceiros da entidade.\nIV. A entidade deve apresentar os fluxos de caixa das atividades operacionais, usando alternativamente: o método direto ou o método indireto.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.004_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontador-2020-38",
+  "exam": "vacariarscontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As demonstrações contábeis são uma representação estruturada da posição patrimonial e financeira e do desempenho da entidade. Considerando o Balanço Patrimonial de um supermercado, relacione a Coluna 1 à Coluna 2.\nColuna 1\n1. Passivo Circulante.\n2. Ativo Circulante.\n3. Passivo não Circulante.\n4. Patrimônio Líquido.\n5. Ativo não Circulante.\nColuna 2\n( ) Terrenos para investimento.\n( ) Duplicatas a Receber (curto prazo).\n( ) Salários a pagar (referente ao mês anterior).\n( ) Reservas de Lucros.\n( ) Financiamentos (longo prazo).\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "5 – 2 – 1 – 4 – 3.",
+   "2 – 5 – 4 – 1 – 3.",
+   "1 – 2 – 5 – 3 – 4.",
+   "3 – 4 – 2 – 5 – 1.",
+   "4 – 3 – 1 – 2 – 5."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.004_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ },
+ {
+  "id": "vacariarscontador-2020-39",
+  "exam": "vacariarscontador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Considerando os indicadores econômico-financeiros, qual a fórmula para cálculo do Indicador de Liquidez Geral?",
+  "options": [
+   "Liquidez Geral = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo Circulante + Passivo Não Circulante).",
+   "Liquidez Geral = (Ativo Circulante – Estoques) ÷ (Passivo Circulante + Passivo Não Circulante).",
+   "Liquidez Geral = (Ativo Circulante + Imobilizado) ÷ (Passivo Circulante + Passivo Não Circulante).",
+   "Liquidez Geral = (Ativo Circulante) ÷ (Passivo Circulante + Passivo Não Circulante).",
+   "Liquidez Geral = (Ativo Circulante + Investimentos) ÷ (Passivo Circulante)."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0555.004_Contador_NS_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=555"
+ }
+]

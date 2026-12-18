@@ -1,0 +1,439 @@
+[
+ {
+  "id": "telebrastecnico-2022-103",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito de contagem, probabilidade e estatística."
+   }
+  ],
+  "statement": "Considere que seja preciso comprar duas peças p₁ e p₂ para um projeto de satélite. Considere ainda que a probabilidade de ter a peça p₁ no estoque na distribuidora é de 1/3 e a probabilidade de ter a peça p₂ no estoque na mesma distribuidora é de 3/5. Nesse caso, a probabilidade de que pelo menos uma das peças esteja no estoque é de 11/15.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-104",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito de contagem, probabilidade e estatística."
+   }
+  ],
+  "statement": "Considere que três amigos farão uma dinâmica de grupos e precisarão se sentar em uma roda com outras 5 pessoas. Considere ainda que os três amigos fazem questão de ficarem juntos. Nessa situação, a roda poderá ser formada de 720 maneiras distintas, sem haver repetição das posições.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-106",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 106,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens que se seguem, a respeito de contagem, probabilidade e estatística."
+   }
+  ],
+  "statement": "Considere que o lançamento de um satélite no centro de lançamento de Alcântara esteja previsto para o dia 5 de abril, e que, naquela região, chove apenas 10 dias durante esse mês. Considere ainda que a meteorologia prevê chuva para o dia do lançamento e que, quando efetivamente chove, a meteorologia prevê corretamente a chuva em 90% das vezes, e, quando não chove, ela prevê incorretamente chuva 10% das vezes. Nessa situação, a probabilidade de chover no dia do lançamento do satélite é inferior a 80%.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-107",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 107,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quanto a equações e inequações de 1.º e 2.º graus, julgue os próximos itens."
+   }
+  ],
+  "statement": "Para o conjunto C = {x ∈ ℝ : (4x + 1)/3 − x/2 ≤ 4}, o maior número inteiro é x = 4.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-108",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 108,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quanto a equações e inequações de 1.º e 2.º graus, julgue os próximos itens."
+   }
+  ],
+  "statement": "Se x₁ = −1 e x₂ = −3 são as raízes da equação de 2.º grau x² + ax + b = 0, então não existem raízes reais para a equação −ax² + bx + 1 = 0.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-109",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 109,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quanto a equações e inequações de 1.º e 2.º graus, julgue os próximos itens."
+   }
+  ],
+  "statement": "Os valores de m para que 2x² + mx + 2 > 0 pertencem ao intervalo [−4, 4].",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-110",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 110,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Quanto a equações e inequações de 1.º e 2.º graus, julgue os próximos itens."
+   }
+  ],
+  "statement": "O sistema linear {mx + y = 2; −x + my = 4} terá sempre solução única, para todo m ∈ ℝ.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-111",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 111,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "De forma simplificada, os foguetes aeroespaciais funcionam expelindo massa em alta velocidade para fora de suas extremidades, a fim de produzir o impulso necessário para sua subida. À medida que a massa de combustível deixa o foguete, a sua massa total diminui e, portanto, a velocidade aumenta à medida que ele se torna cada vez mais leve. A velocidade final de subida de um foguete pode ser modelada e calculada por meio do que é conhecido como equação do foguete, expressa como vₙ = 0,6vₙ₋₁, para todo n ≥ 2, com v₁ = 2.400 metros por segundo. Nessa expressão, vₙ é a velocidade medida em metros por segundo e n é um número natural que representa o tempo em segundos."
+   },
+   {
+    "text": "Com relação às informações precedentes, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Considere que a massa do propelente de um foguete varie com o tempo n ∈ ℤ₊ de acordo com a função m(n) = m₀ − d · n, em que m₀ é a massa inicial de propelente no foguete. Nesse caso, se n é tal que m₀/d > n, então o foguete terá expelido todo o seu propelente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-112",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 112,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "De forma simplificada, os foguetes aeroespaciais funcionam expelindo massa em alta velocidade para fora de suas extremidades, a fim de produzir o impulso necessário para sua subida. À medida que a massa de combustível deixa o foguete, a sua massa total diminui e, portanto, a velocidade aumenta à medida que ele se torna cada vez mais leve. A velocidade final de subida de um foguete pode ser modelada e calculada por meio do que é conhecido como equação do foguete, expressa como vₙ = 0,6vₙ₋₁, para todo n ≥ 2, com v₁ = 2.400 metros por segundo. Nessa expressão, vₙ é a velocidade medida em metros por segundo e n é um número natural que representa o tempo em segundos."
+   },
+   {
+    "text": "Com relação às informações precedentes, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A equação do foguete é uma progressão geométrica de razão r = 0,6.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-113",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 113,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "De forma simplificada, os foguetes aeroespaciais funcionam expelindo massa em alta velocidade para fora de suas extremidades, a fim de produzir o impulso necessário para sua subida. À medida que a massa de combustível deixa o foguete, a sua massa total diminui e, portanto, a velocidade aumenta à medida que ele se torna cada vez mais leve. A velocidade final de subida de um foguete pode ser modelada e calculada por meio do que é conhecido como equação do foguete, expressa como vₙ = 0,6vₙ₋₁, para todo n ≥ 2, com v₁ = 2.400 metros por segundo. Nessa expressão, vₙ é a velocidade medida em metros por segundo e n é um número natural que representa o tempo em segundos."
+   },
+   {
+    "text": "Com relação às informações precedentes, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se a velocidade final V do foguete é dada pela soma dos termos da equação do foguete para todos os n ∈ ℕ, então V = 6.000 metros por segundo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-114",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 114,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "De forma simplificada, os foguetes aeroespaciais funcionam expelindo massa em alta velocidade para fora de suas extremidades, a fim de produzir o impulso necessário para sua subida. À medida que a massa de combustível deixa o foguete, a sua massa total diminui e, portanto, a velocidade aumenta à medida que ele se torna cada vez mais leve. A velocidade final de subida de um foguete pode ser modelada e calculada por meio do que é conhecido como equação do foguete, expressa como vₙ = 0,6vₙ₋₁, para todo n ≥ 2, com v₁ = 2.400 metros por segundo. Nessa expressão, vₙ é a velocidade medida em metros por segundo e n é um número natural que representa o tempo em segundos."
+   },
+   {
+    "text": "Com relação às informações precedentes, julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Se o foguete irá carregar satélites do tipo CubeSat, que são cubos de aresta 10 cm, e o espaço disponível para carga é de 7,65 litros, então cabem exatamente 76 satélites no foguete.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-115",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 115,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relacionados a problemas aritméticos."
+   }
+  ],
+  "statement": "Se, para uma progressão aritmética, a soma dos 2 primeiros termos é 100 e a soma dos 6 primeiros termos é 276, então existirá um n ∈ ℕ tal que a soma dos n primeiros termos dessa progressão aritmética será negativa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-116",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 116,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relacionados a problemas aritméticos."
+   }
+  ],
+  "statement": "A sequência recursiva aₙ = aₙ₋₁ + n, com a₁ = 1 e n ≥ 2, é uma progressão aritmética de razão 1.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-117",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 117,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções e suas propriedades, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "A função f(x) = (2ˣ − 2⁻ˣ)/(2ˣ + 2⁻ˣ) definida para todo x ∈ ℝ será sempre não negativa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-118",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 118,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções e suas propriedades, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "A combinação de funções trigonométricas h(x) = sen(x/2) − cos(√2x) é uma função periódica de período T = 4π + √2π.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-119",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 119,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções e suas propriedades, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O domínio da função L(x) = log(3 − 2x) é o conjunto D = {x ∈ ℝ : x < 3/2}.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ },
+ {
+  "id": "telebrastecnico-2022-120",
+  "exam": "telebrastecnico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Assistente Técnico",
+  "number": 120,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "A respeito das funções e suas propriedades, julgue os itens subsecutivos."
+   }
+  ],
+  "statement": "O vértice da função quadrática q(x) = x² + x − 7/4 ocorre no ponto V = (−1/2, −2).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/657_TELEBRAS_017_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_21/arquivos/GAB_DEFINITIVO_657_TELEBRAS_017_01.PDF"
+ }
+]

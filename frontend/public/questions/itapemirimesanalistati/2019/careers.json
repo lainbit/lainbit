@@ -1,0 +1,810 @@
+[
+ {
+  "id": "itapemirimesanalistati-2019-1",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo a leitura do texto, a expressão 'ecologia profunda' é decorrente:",
+  "options": [
+   "da vivência do ser humano afastada do convívio social.",
+   "da percepção de que os animais são um reino separado do humano.",
+   "do sentimento de que todos os homens são irmãos em humanidade.",
+   "da consciência de que o ser humano é parte integrante da natureza.",
+   "de um acontecimento que poderá levar à pacificação do planeta."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-2",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com a leitura do texto, o ativismo ecológico teve sua forte expansão a partir da:",
+  "options": [
+   "filosofia ambiental.",
+   "ecologia profunda.",
+   "vivência nas grandes metrópoles.",
+   "amorosidade pelos animais.",
+   "atividade na esfera do meio ambiente."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-3",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em “A INJUNÇÃO de pensar como uma montanha se tornou intimamente associada com o conceito de ecologia profunda.”, a palavra destacada NÃO tem correspondência semântica em:",
+  "options": [
+   "costume.",
+   "permissão.",
+   "imposição.",
+   "exigência.",
+   "pressão."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-4",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em 'Pense como uma montanha. ', o modo verbal, presente no período, indica:",
+  "options": [
+   "certeza.",
+   "progressão.",
+   "exortação.",
+   "incerteza.",
+   "hipótese."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-6",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho:\nSou ecologista. Tenho a natureza dentro de mim. Faço parte dela.\nOs elementos coesivos que, de acordo com a norma padrão da língua, uniriam essas três orações, sem prejuízo do sentido, são, respectivamente:",
+  "options": [
+   "logo / no entanto.",
+   "se / porém.",
+   "por conseguinte / porquanto.",
+   "pois / quando.",
+   "não obstante / porque."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-8",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Observe os períodos abaixo e confira as respectivas classificações.\nI – “O ecologista caminhou pela floresta pensativo.”\né período simples, de predicado verbal.\nII– “Afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu.”, é período composto por subordinação.\nIII – “É difícil a conexão com o “eu ecológico”, contudo pode ser possível.”,é período composto por coordenação.\nIV– “Ainda que vivamos cem anos sem desmatar, haverá ainda pendências ecológicas!”, pode-se substituir o operador linguístico AINDA QUE, sem prejuízo do sentido, por CONQUANTO.\nV– O acento nas palavras possível, balaústre e história se justifica pela mesma regra de acentuação.\nEstão corretas apenas:",
+  "options": [
+   "I, IV e V.",
+   "I, II e V.",
+   "I,III e IV.",
+   "II,III e IV.",
+   "II,III e V."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-9",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Conforme a norma padrão da língua, todas as opções abaixo estão corretas quanto à colocação da vírgula, EXCETO em:",
+  "options": [
+   "O filósofo norueguês Arne Naess e o ecologista norte-americano Leopold, construíram a noção de ecologia profunda.",
+   "Homens e animais, produtos da natureza, devem se respeitar.",
+   "Ó homem, até quando aniquilareis a vossa casa planetária?",
+   "Atirou, procurou a caça, no entanto não a encontrou.",
+   "Pensar como um urso, por exemplo, faz de você um ecologista."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-10",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda."
+   },
+   {
+    "text": "PENSE COMO UMA MONTANHA"
+   },
+   {
+    "text": "A injunção de pensar como uma montanha se tornou intimamente associada com o conceito de “ecologia profunda” – termo cunhado em 1973 pelo filósofo e ecologista norueguês Arne Naess (1912-2009). Ele usou o termo para ressaltar sua crença de que devemos primeiro reconhecer que somos parte da natureza, e não separados dela, se pretendemos evitar a catástrofe ecológica. Mas a noção de “pensar como uma montanha” remonta a 1949, quando foi formulada pelo ecologista norte-americano Aldo Leopold, no livro do mesmo nome, na tradução em português."
+   },
+   {
+    "text": "Trabalhando como guarda-florestal no início do século XX, Leopold atirou numa fêmea de lobo na montanha. “Alcançamos a velha loba a tempo de ver um brilho verde selvagem morrendo em seus olhos”, ele escreveu. “Percebi, então, e sei desde então, que havia algo de novo naqueles olhos, algo conhecido apenas pela loba e pela montanha”."
+   },
+   {
+    "text": "A partir dessa experiência, Leopold chegou à ideia de que devemos pensar como uma montanha, reconhecendo não apenas nossas necessidades ou as dos seres humanos, mas as de todo o mundo natural. Ele sugeriu que, com frequência, não percebemos as implicações mais amplas de nossas ações, considerando apenas o benefício próprio e imediato. Pensar como uma montanha significa se identificar com o ambiente mais vasto e estar consciente do seu papel em nossas vidas."
+   },
+   {
+    "text": "Naess adotou a ideia de Leopold ao propor sua “ecologia profunda”. Ele afirmava que somente protegeremos o meio ambiente, passando pelo tipo de transformação que Leopold descreveu. Naess nos conclamou a ver a nós mesmos como parte da biosfera. Em lugar de ver o mundo apartado de nós, devemos descobrir nosso lugar na natureza, reconhecendo o valor intrínseco de todos os elementos do mundo em que vivemos."
+   },
+   {
+    "text": "Naess introduziu o “eu ecológico”, uma percepção de “si” enraizada na consciência de nossa relação com uma “comunidade maior de todos os seres vivos”. Ele afirmou que a ampliação de nossa identificação com o mundo para incluir lobos, sapos, aranhas, e até montanhas, leva a uma vida mais prazerosa e significativa."
+   },
+   {
+    "text": "A “ecologia profunda” de Naess teve um efeito poderoso na filosofia ambiental e no desenvolvimento do ativismo ecológico. Para quem vive na cidade, pode parecer difícil ou mesmo impossível se conectar com um “eu ecológico”. Contudo pode ser possível. Como escreveu o mestre zen Robert Aitken Roshi em 1984, “quando pensamos como uma montanha, pensamos também como um urso negro, de modo que o mel escorre por sua pele enquanto você toma o ônibus para o trabalho."
+   },
+   {
+    "text": "(O Livro da Filosofia. Tradução Douglas Kim. S.Paulo: ed. Globo, 2011)",
+    "kind": "source"
+   }
+  ],
+  "statement": "A noção de “Pensar como uma montanha” não passou DESPERCEBIDA por Naess. A palavra destacada tem o seu parônimo correspondente em desapercebida. Das opções abaixo, a que NÃO apresenta par de parônimos é:",
+  "options": [
+   "degredado / degradado.",
+   "flagrante / fragrante.",
+   "descargo / desencargo.",
+   "conjetura / conjuntura.",
+   "estático / extático."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-11",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com observância da isonomia e visando à seleção da proposta mais vantajosa para a Administração, ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados pelo Poder Público mediante processo:",
+  "options": [
+   "disciplinar-administrativo.",
+   "de pesquisa dos três melhores preços do mercado.",
+   "de licitação pública.",
+   "judicial.",
+   "tributário."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-12",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Trata-se de conduta proibida ao servidor público pelo Código de Ética Profissional federal (Decreto 1.171/1994):",
+  "options": [
+   "deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento do seu mister.",
+   "desempenhar, a tempo, as atribuições do cargo, função ou emprego público de que seja titular.",
+   "zelar, no exercício do direito de greve, pelas exigências específicas da defesa da vida e da segurança coletiva.",
+   "facilitar a fiscalização de todos atos ou serviços por quem de direito.",
+   "apresentar-se ao trabalho com vestimentas adequadas ao exercício da função."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-13",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Mévio é funcionário público municipal e tem em sua posse, em razão do cargo que ocupa, uma alta quantia em dinheiro pertencente à Administração. Como estava passando por dificuldades financeiras, ele decidiu se apropriar de apenas metade dessa quantia, para não desfalcar muito os cofres públicos e não levantar suspeitas. Nesse caso, é possível dizer que Mévio praticou o crime de:",
+  "options": [
+   "corrupção.",
+   "prevaricação.",
+   "roubo.",
+   "peculato.",
+   "advocacia administrativa."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-22",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma caixa estão guardadas 12 balas de chocolate, 8 balas de morango, 5 balas de laranja e 15 balas de limão. Todas essas balas são de mesmo tamanho e indistinguíveis pelo tato. Uma pessoa, de olhos vendados, vai sortear uma dessas balas e, em seguida, sem a recolocar na caixa, vai sortear uma segunda bala. A probabilidade de que as duas balas sorteadas sejam de chocolate, é de, aproximadamente:",
+  "options": [
+   "8,46%.",
+   "9,00%.",
+   "9,58%.",
+   "10,25%.",
+   "12,45%."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-23",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A empresa XYZ foi constituída da seguinte forma: o sócio X entrou com o capital de R$ 5000,00, permanecendo na empresa por 8 meses; o sócio Y, entrou com R$ 6000,00, ficando por 6 meses e o sócio Z, entrou com R$ 3000,00, permanecendo por 8 meses. O lucro final da empresa, a ser partilhado entre esses sócios foi de R$ 10 000,00. A parte do lucro que coube ao sócio Z, foi de:",
+  "options": [
+   "R$ 1800,00.",
+   "R$ 2000,00.",
+   "R$ 2400,00.",
+   "R$ 3600,00.",
+   "R$ 4000,00."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-24",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação lógica da sentença “Brasília é capital do Brasil e Londres não é capital da Suécia”, é:",
+  "options": [
+   "Brasília não é capital do Brasil ou Londres é capital da Suécia.",
+   "Brasília não é capital do Brasil e Londres é capital da Suécia.",
+   "Se Brasília não é capital do Brasil, então Londres não é capital da Suécia.",
+   "Londres é capital da Suécia e Brasília é capital do Brasil.",
+   "Se Londres não é capital da Suécia, então Brasília é capital do Brasil."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-26",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "MOLECA está para MOCA, assim como LIGADO está para ...:",
+  "options": [
+   "GADO.",
+   "MOLE.",
+   "LEMO.",
+   "CALE.",
+   "LIDO."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-29",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Supondo o país Zeta (imaginário) que fosse formado por 40 estados. Das sentenças a seguir, a única obrigatoriamente verdadeira acerca de Zeta, seria:",
+  "options": [
+   "Num grupo de 10 pessoas nascidas em Zeta, duas, pelo menos, teriam que ter nascido no mesmo estado.",
+   "Num grupo de 10 pessoas nascidas em Zeta, ao menos duas teriam que ter a mesma idade.",
+   "Num grupo de 41 pessoas nascidas em Zeta, duas, pelo menos, teriam que ter nascido no mesmo estado.",
+   "Num grupo de 40 homens nascidos em Zeta, ao menos dois seriam irmãos.",
+   "Sobre esse país fictício, com os dados apresentados, nada se pode afirmar."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-31",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Durante a navegação pela WEB alguns sites criam arquivo sem seu computador, no formato texto, com dados relativos à sua consulta, que podem ser utilizados na próxima vez em que você acessar o site. Esses arquivos são chamados de:",
+  "options": [
+   "Vírus.",
+   "Plugin.",
+   "Cookies.",
+   "Spy.",
+   "Favoritos."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-32",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Equipamentos de rede que executam a transferência de pacotes, entre redes diferentes, analisando os endereços dos pacotes de dados e enviando-os ao destino, pelo melhor caminho disponível são chamados:",
+  "options": [
+   "Hub.",
+   "Data Sync.",
+   "Switch.",
+   "Roteador.",
+   "Moden."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-33",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Existe uma função em diversos sistemas operacionais que consiste em armazenar em disco os arquivos de impressão produzidos pelos aplicativos e promover sua impressão de forma sequencial, permitindo ao usuário intervir na ordem da fila, cancelar arquivos, suspender a impressão, etc.... Chama-se essa função de:",
+  "options": [
+   "Buffer.",
+   "Spooling.",
+   "Print File.",
+   "Defrag.",
+   "Retain."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-34",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Há uma diferença entre o código fonte que se escreve e as instruções que a máquina compreende. Para tanto o código fonte deve ser traduzido para linguagem de máquina pelos interpretadores ou compiladores. A linguagem abaixo que mais se aproxima da linguagem de máquina é:",
+  "options": [
+   "Java.",
+   "PHP.",
+   "Cobol.",
+   "Assembler.",
+   "HTML."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-36",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "É uma tecnologia para discos, baseada em memória flash:",
+  "options": [
+   "SATA.",
+   "SCSI.",
+   "SSD.",
+   "ATA.",
+   "ESCON."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-38",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Computadores se utilizam do sistema binário. Em números binários, o valor decimal = 13 é representado da seguinte forma:",
+  "options": [
+   "1000.",
+   "1111.",
+   "1001.",
+   "0111.",
+   "1101."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-40",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dos IP's apresentados, o inválido é:",
+  "options": [
+   "132.198.234.098",
+   "134.024.091.018",
+   "192.263.003.026",
+   "202.115.233.094",
+   "138.194.055.012"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-41",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um dispositivo no qual estão conectados os cabos de rede de diversos computadores e que, ao receber uma informação, a envia a todos os computadores nele conectados, chama-se:",
+  "options": [
+   "Roteador.",
+   "Barramento.",
+   "Switch.",
+   "HUB.",
+   "Moden."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-42",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma funcionalidade que pesquisa, agrega e organiza dados, de maneira que, através de análises encontre padrões, associações, mudanças, anomalias e outras informações relevantes, chama-se:",
+  "options": [
+   "Data Mining.",
+   "Data Storage.",
+   "Data Scale.",
+   "Big Data.",
+   "Data Center."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ },
+ {
+  "id": "itapemirimesanalistati-2019-44",
+  "exam": "itapemirimesanalistati",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Analista de Tecnologia da Informação",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O acesso a uma rede privada necessita de proteção e garantia de origem. Uma ferramenta que dá proteção a redes de computadores impedindo acessos não autorizados é:",
+  "options": [
+   "Criptografia.",
+   "Anti-Vírus.",
+   "Hub.",
+   "FireWall.",
+   "Band Switch."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S02T-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-Final-da-Prova-Objetiva-IBADE-RETIFICADO.pdf"
+ }
+]

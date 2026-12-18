@@ -1,0 +1,630 @@
+[
+ {
+  "id": "sinopmtmotoristaiv-2025-1",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto anterior é uma crônica produzida por Rubem Braga. Seu objetivo é:",
+  "options": [
+   "incentivar um maior número de transações comerciais no ramo imobiliário",
+   "criticar os empreendimentos que têm potencial de destruição do meio ambiente",
+   "retratar uma cena do cotidiano de modo leve, com o intuito de provocar uma reflexão",
+   "informar acerca de negócios, como é o caso das compras de terrenos e os perigos implicados"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-5",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "“[...] ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu [...]” (6º parágrafo). Nesse trecho, infere-se que houve o uso de expressões em língua estrangeira porque a mulher:",
+  "options": [
+   "era falante nativa de castelhano",
+   "não conhecia a língua portuguesa",
+   "foi sarcástica ou debochada na conversa",
+   "queria demonstrar maior conhecimento que o homem"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-6",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "“[...] partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico” (6º parágrafo). Nesse trecho, o homem:",
+  "options": [
+   "teve raiva da mulher",
+   "sentiu-se seduzido pela mulher",
+   "percebeu que foi enganado pela mulher",
+   "teve um mal-estar físico, associado à tontura"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-7",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma ‘parcela’, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil” (2º parágrafo). Nesse trecho, há a tentativa da mulher de vender o terreno e há a reação do homem de se colocar “na defensiva”. Entre essas duas ações, há uma relação textual de:",
+  "options": [
+   "fato e finalidade",
+   "fato e conclusão",
+   "problema e solução",
+   "causa e consequência"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-8",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "Com relação às personagens, o texto apresenta:",
+  "options": [
+   "duas personagens principais: o homem e a mulher",
+   "duas personagens secundárias: o homem e a mulher",
+   "uma personagem principal (o homem) e uma personagem secundária (a mulher)",
+   "uma personagem principal (a mulher) e uma personagem secundária (o homem)"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-9",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Em termos cronológicos, a compra do terreno:",
+  "options": [
+   "não ocorreu na realidade, pois tudo foi um sonho do homem",
+   "já tinha sido decidida antes de o homem ver a fotografia do local",
+   "acabou não se concretizando, pois o homem já havia decidido que não investiria em países estrangeiros",
+   "foi decidida após o diálogo entre o homem e a mulher acerca das características físicas e ambientais do local"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-10",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto é narrado em primeira pessoa. Logo, o narrador é:",
+  "options": [
+   "personagem, pois participa da história",
+   "personagem, pois não participa da história",
+   "observador, pois participa da história",
+   "observador, pois não participa da história"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-17",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "A corretora"
+   },
+   {
+    "text": "Rubem Braga A mulher entrou no meu escritório com um sorriso muito amável e os olhos muito azuis. Desenrolou um mapa e começou a falar com uma certa velocidade, como é uso dos chilenos. Gosto de ver mapas, e me ergui para olhar aquele."
+   },
+   {
+    "text": "Quando percebi que se tratava de um loteamento, e a mulher queria me vender uma “parcela”, me coloquei na defensiva; disse que no momento suspendi meus negócios imobiliários, e até estava pensando em vender meus imensos territórios no Brasil; que além disso o Chile é um país muito estreito e sua terra deveria ser dividida entre seu povo; até ficaria mal a um estrangeiro querer especular com um trecho de “faja angosta”, que é como os chilenos chamam sua tira estreita de terra, que por sinal costumam dizer que é “larguísima”, para assombro do brasileiro, recém-chegado que não sabe que isso em castelhano quer dizer “compridíssima”."
+   },
+   {
+    "text": "Os olhos azuis fixaram-se nos meus, a mão ágil mergulhou numa pasta, extraiu de lá a fotografia de um terreno plantado de pinheirinhos de dois ou três anos; não se tratava de especulação imobiliária; dentro de poucos anos eu seria um madeireiro, poderia cortar meus pinheiros... Ponderei que tenho uma pena imensa de cortar árvores."
+   },
+   {
+    "text": "— A senhora não tem?"
+   },
+   {
+    "text": "Ela também tinha. E então baixou a voz, sombreou os olhos de poesia, e me disse que ela mesma, corretora, também comprara duas parcelas naquele terreno. E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira; o lugar é lindo, em um pequeno planalto, dá para uns penedos junto ao mar; as árvores choram e cantam com as ondas quando sopra o vento do oceano..."
+   },
+   {
+    "text": "Confesso que paguei a primeira prestação; ela passou o recibo, sorriu, me disse muchas gracias, e hasta lueguito e partiu com seus olhos azuis, me deixando meio tonto, com a vaga impressão de ter comprado o oceano Pacífico."
+   },
+   {
+    "text": "Fonte: https://cronicabrasileira.org.br/cronicas/11250/a-corretora. Acesso em 08/01/2025",
+    "kind": "source"
+   }
+  ],
+  "statement": "“E tinha certeza — confessava — que também não teria coragem de mandar cortar seus pinheiros; também adorava árvores e passarinhos, cortaria apenas os pinheiros necessários para fazer uma casinha de madeira” (5º parágrafo). Nesse trecho, os travessões foram empregados para:",
+  "options": [
+   "realçar uma conclusão",
+   "inserir a fala de outra pessoa",
+   "apresentar um comentário irônico",
+   "indicar uma interrupção na fala ou pensamento de alguém"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-18",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A única frase em que todas as palavras estão corretamente acentuadas é:",
+  "options": [
+   "A joia foi levada à assembleia dos fiéis.",
+   "Todos os que crêem em Deus estão aqui.",
+   "Os passageiros sentiram grande enjôo no vôo.",
+   "A idéia de levar uma jibóia ao palco foi péssima."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-19",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A palavra ASSOMBRO é:",
+  "options": [
+   "trissílaba e oxítona",
+   "trissílaba e paroxítona",
+   "polissílaba e oxítona",
+   "polissílaba e paroxítona"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-20",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "A única frase em que o acento grave, indicador de crase, está adequadamente empregado é:",
+  "options": [
+   "A prova precisa ser feita à lápis.",
+   "Todos precisam se esforçar no dia à dia.",
+   "Comi um bife à milanesa que estava delicioso!",
+   "Todos voltaremos à Goiás para um novo espetáculo."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-21",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma determinada cidade, a partir de 6 de janeiro, a passagem de ônibus aumentou de R$ 4,40 para R$ 5,00. Considere uma pessoa que trabalha 24 dias em um mesmo mês e paga duas dessas passagens para ir e duas para voltar do trabalho. Essa pessoa pagará a mais, mensalmente, em reais, um total de:",
+  "options": [
+   "57,60 reais",
+   "48,00 reais",
+   "36,00 reais",
+   "28,80 reais"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-22",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Segundo o IBGE, em 2023, o PIB do Brasil foi de R$ 10,9 trilhões. Esse valor pode ser representado, em reais, por:",
+  "options": [
+   "109.000.000.000.000,00 reais",
+   "10.900.000.000.000,00 reais",
+   "1.090.000.000.000,00 reais",
+   "109.000.000.000,00 reais"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-23",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para fazer farinha de rosca, basta torrar uma certa quantidade de pães num forno comum com temperatura constante de 180°C por 10 minutos. Se a temperatura constante do forno fosse de 240°C, o tempo que seria necessário, em minutos, para torrar a mesma quantidade de pães seria igual a:",
+  "options": [
+   "13,5 minutos",
+   "10 minutos",
+   "8 minutos",
+   "7,5 minutos"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-25",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A seguir temos a arrecadação mensal, em reais, de uma pequena empresa no primeiro semestre de um determinado ano: Janeiro: R$ 8.500\nFevereiro: R$ 6.400\nMarço: R$ 10.200\nAbril: R$ 9.000\nMaio: R$ 4.800\nJunho: R$ 6.100\nA arrecadação média dessa empresa, em reais, nesse semestre correspondeu a:",
+  "options": [
+   "9.000 reais",
+   "7.500 reais",
+   "6.900 reais",
+   "4.800 reais"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-26",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um grande grupo varejista da internet adquiriu um produto por 2.600 reais e o revendeu com 32% de lucro sobre esse valor. O preço de venda desse produto, em reais, foi igual a:",
+  "options": [
+   "3.222 reais",
+   "3.232 reais",
+   "3.422 reais",
+   "3.432 reais"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-27",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Um trabalhador escolheu como senha de sua conta bancária o maior múltiplo de 5 com 4 algarismos diferentes. A soma desses 4 algarismos é igual a:",
+  "options": [
+   "32",
+   "27",
+   "29",
+   "17"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-28",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A base plana de uma escultura de madeira tem a forma de um triângulo retângulo cuja hipotenusa mede 15 dm. Se a medida do menor cateto desse triângulo é 9 dm, a medida do maior cateto, em dm, é:",
+  "options": [
+   "10 dm",
+   "11 dm",
+   "12 dm",
+   "13 dm"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ },
+ {
+  "id": "sinopmtmotoristaiv-2025-29",
+  "exam": "sinopmtmotoristaiv",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Motorista IV",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma propriedade rural tem área igual a 10 alqueires paulista. Se 1 alqueire paulista corresponde a 24.200 m², a área dessa propriedade, em km², equivale a:",
+  "options": [
+   "0,0242",
+   "0,242",
+   "2,42",
+   "24,2"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/e6c51452-83ec-40ef-8687-69bbb62a3f56.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/45/anexos/0860d166-7aa8-467f-8e22-f6e2dff447fc.pdf"
+ }
+]

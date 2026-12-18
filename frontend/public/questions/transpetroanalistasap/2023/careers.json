@@ -1,0 +1,163 @@
+[
+ {
+  "id": "transpetroanalistasap-2023-22",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante o desenvolvimento de um projeto, seu gestor pediu para que fosse desenvolvida toda a estratégia de gerenciamento de riscos. Em uma certa etapa desse gerenciamento, deveriam ser criadas estratégias para que, dado um determinado risco, fosse informado se esse risco deveria estar mapeado em contrato.\nNesse mapeamento, é necessário prever, dentre outras possibilidades, se o risco deve:\n(i) ser transferido ao cliente;\n(ii) ser explorado como uma oportunidade;\n(iii) ser ignorado, não se tomando nenhuma providência para lidar com tal ocorrência.\nA atividade descrita deve ser feita na seguinte etapa do processo de gerenciamento de riscos:",
+  "options": [
+   "Análise de Riscos",
+   "Identificação de Riscos",
+   "Monitoramento e Controle",
+   "Planejamento de Respostas",
+   "Implementação das Respostas"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-23",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em gerenciamento de projetos, o processo de gerenciamento do escopo envolve várias etapas essenciais para garantir o sucesso de um projeto.\nAssocia-se corretamente a atividade a ser realizada com a respectiva etapa do gerenciamento do escopo em:",
+  "options": [
+   "Mapear as expectativas das partes interessadas, na etapa de Coleta de Requisitos.",
+   "Criar uma hierarquia visual das entregas e atividades do projeto, na etapa de Controle do Escopo.",
+   "Criar uma descrição detalhada do escopo do projeto, na etapa de Criação da Estrutura Analítica do Projeto.",
+   "Monitorar mudanças no escopo do projeto, evitando desvios não autorizados ou não gerenciados, na etapa de Verificação do Escopo.",
+   "Garantir que os resultados do projeto estejam alinhados com o que foi solicitado pelas partes interessadas, na etapa de Definição do Escopo."
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-24",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O PMBOK é um guia de boas práticas, diretrizes e definições relacionadas à gestão de projetos.\nFaz parte do Grupo de Processos de Planejamento do PMBOK o seguinte processo:",
+  "options": [
+   "Verificar e validar escopo.",
+   "Controlar os custos do projeto.",
+   "Definir as atividades do projeto.",
+   "Realizar análise de Stakeholders.",
+   "Realizar análise de lições aprendidas."
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-25",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em um ambiente de desenvolvimento de software, uma equipe decide adotar o método KANBAN para melhorar a eficiência do fluxo de trabalho. Durante o processo de implementação do KANBAN, a equipe implementa um sistema de pull.\nNesse contexto, o principal objetivo do sistema de pull é",
+  "options": [
+   "aumentar a complexidade do processo para desafiar a equipe.",
+   "facilitar a adição de tarefas ao fluxo de trabalho, sem restrições.",
+   "maximizar a quantidade de trabalho em andamento para acelerar a entrega.",
+   "manter o foco em tarefas individuais, independentemente do estado do projeto.",
+   "permitir que a equipe assuma uma tarefa nova apenas quando houver capacidade para isso."
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-26",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em gerência de projetos, o Gráfico de Gantt é frequentemente usado para o planejamento e o acompanhamento do progresso das atividades.\nNesse contexto, sabe-se que o Gráfico de Gantt",
+  "options": [
+   "impossibilita a visualização da sequência lógica das atividades.",
+   "tem as atividades representadas por retângulos horizontais, cujo tamanho representa a duração das atividades.",
+   "é uma técnica especialmente adequada para projetos pequenos e simples.",
+   "é útil apenas na fase de planejamento do projeto, mas não durante a execução.",
+   "é incompatível com Waterfall, sendo sua utilização indicada ao se aplicar SCRUM."
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-28",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em gerência de projetos, a definição clara de papéis e responsabilidades dos atores envolvidos é fundamental para o sucesso do projeto.\nA associação correta entre os papéis e as responsabilidades dos atores envolvidos em um projeto está apresentada em:",
+  "options": [
+   "cliente - responsável por gerenciar o cronograma e por definir os marcos do projeto.",
+   "gerente de projeto - responsável apenas pela execução das tarefas técnicas do projeto.",
+   "patrocinador do projeto - responsável por executar as atividades técnicas e por garantir a conclusão das entregas.",
+   "time de desenvolvimento, no SCRUM - responsável por determinar quais itens do backlog do produto serão incluídos em cada sprint.",
+   "product owner, no SCRUM - responsável por garantir que o time de desenvolvimento tenha recursos suficientes para concluir as tarefas do sprint."
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroanalistasap-2023-29",
+  "exam": "transpetroanalistasap",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Análise de Sistemas SAP",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As práticas descritas no PMBOK sobre as Etapas do Ciclo de Vida do Projeto descrevem as etapas quanto à sua execução durante o tempo de vida de um projeto, à sobreposição e ao nível de interação entre as etapas, e ao volume de atividades realizadas no decorrer do tempo do projeto, considerando-se o esperado para um projeto típico.\nSobre as Etapas do Ciclo de Vida do Projeto, verifica-se que elas ocorrem na seguinte sequência:",
+  "options": [
+   "Iniciação → Planejamento → Execução → Encerramento, e a etapa de Monitoramento e Controle ocorre como um “Processo de fundo”, sendo executado durante praticamente todo o tempo do projeto.",
+   "Iniciação → Planejamento → Execução → Encerramento, e a etapa de Monitoramento e Controle ocorre como um processo paralelo aos processos de planejamento e execução.",
+   "Iniciação → Planejamento → Monitoramento e Controle → Execução → Encerramento, e as atividades de iniciação, de planejamento, de execução e de encerramento acontecem de forma distintas e independentes.",
+   "Planejamento → Iniciação → Execução → Encerramento, e a etapa de Monitoramento e Controle ocorre como um processo constante durante todo o projeto sem relevante variação na intensidade das atividades.",
+   "Planejamento → Iniciação → Execução → Encerramento, e a etapa de Monitoramento e Controle ocorre como um processo constante que se inicia após a etapa de planejamento e termina durante a etapa de encerramento."
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/9a46b924-1a03-4308-9597-bea9850e3bd8.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ }
+]

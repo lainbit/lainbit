@@ -1,0 +1,117 @@
+[
+ {
+  "id": "ipepreveconomia-2026-31",
+  "exam": "ipepreveconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Economia",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Analise a seguinte sequência:\n3, 7, 15, 31, 63, ...\nÉ correto afirmar que o próximo termo é:",
+  "options": [
+   "95",
+   "111",
+   "123",
+   "127",
+   "129"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.008_Economia_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipepreveconomia-2026-33",
+  "exam": "ipepreveconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Economia",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A proposição ¬(P → Q) é logicamente equivalente a:",
+  "options": [
+   "¬P ∨ Q",
+   "P ∧ ¬Q",
+   "¬P ∧ ¬Q",
+   "P ∨ ¬Q",
+   "¬P → ¬Q"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.008_Economia_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipepreveconomia-2026-34",
+  "exam": "ipepreveconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Economia",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação lógica da proposição “Todos os servidores do setor participaram do treinamento” é:",
+  "options": [
+   "Nenhum servidor do setor participou do treinamento.",
+   "Alguns servidores do setor participaram do treinamento.",
+   "Todos os servidores do setor não participaram do treinamento.",
+   "Pelo menos um servidor do setor participou do treinamento.",
+   "Existe pelo menos um servidor do setor que não participou do treinamento."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.008_Economia_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipepreveconomia-2026-35",
+  "exam": "ipepreveconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Economia",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as seguintes premissas:\n• Se o sistema está atualizado, então o computador está protegido.\n• O computador não está protegido.\nAssim, é correto concluir que:",
+  "options": [
+   "O sistema não está atualizado.",
+   "O sistema está atualizado.",
+   "O computador está desligado.",
+   "O sistema foi instalado recentemente.",
+   "Nenhuma conclusão pode ser obtida."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.008_Economia_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ },
+ {
+  "id": "ipepreveconomia-2026-47",
+  "exam": "ipepreveconomia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Economia",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Em uma operação de mercado aberto expansionista, na qual o Banco Central compra títulos, é correto afirmar que:",
+  "options": [
+   "Os preços dos títulos caem.",
+   "Os preços dos títulos não se alteram.",
+   "Os preços dos títulos sobem.",
+   "As taxas de juros dos títulos sobem.",
+   "As taxas de juros dos títulos não se alteram."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1081.008_Economia_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1081/publico/1081-EditalnA12-2026-EditaldeDivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivasrev2_6a870de554c5b.pdf"
+ }
+]

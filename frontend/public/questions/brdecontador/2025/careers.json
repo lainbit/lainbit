@@ -1,0 +1,490 @@
+[
+ {
+  "id": "brdecontador-2025-32",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A NBC TG Estrutura Conceitual estabelece conceitos fundamentais para a elaboração e interpretação das demonstrações contábeis. Considerando os elementos definidos pela Norma, assinale a alternativa correta.",
+  "options": [
+   "Ativo é definido como qualquer recurso detido pela entidade que tenha sido adquirido mediante pagamento em dinheiro, ainda que não tenha potencial de gerar benefícios futuros.",
+   "Passivo é uma obrigação presente da entidade de transferir um recurso econômico, desde que exista como resultado de eventos passados.",
+   "Patrimônio líquido corresponde ao total de ativos da entidade antes da dedução de seus passivos, servindo como medida absoluta da riqueza da entidade.",
+   "Receita é o aumento no ativo ou a redução no passivo que resulta sempre de contribuições de proprietários, independentemente de seu efeito no patrimônio líquido.",
+   "Despesa é definida como qualquer saída de caixa da entidade, mesmo quando não relacionada a um passivo ou à redução do patrimônio líquido."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-34",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 33 a 35, considere as disposições da Lei Federal nº 6.404/1976 – Lei das Sociedades por Ações."
+   }
+  ],
+  "statement": "Quanto ao tratamento legal e contábil das ações, assinale a alternativa INCORRETA.",
+  "options": [
+   "É vedada a emissão de ações por preço inferior ao seu valor nominal.",
+   "Os dividendos, ainda que fixos ou cumulativos, não poderão ser distribuídos em prejuízo do capital social, salvo quando, em caso de liquidação da companhia, essa vantagem tiver sido expressamente assegurada.",
+   "A alteração do estatuto na parte em que regula a diversidade de classes, se não for expressamente prevista e regulada, requererá a concordância de, pelo menos, 50% dos titulares das ações atingidas.",
+   "Além dos casos regulados em lei especial, as ações terão obrigatoriamente forma nominativa ou endossável até o integral pagamento do preço de emissão.",
+   "Quando a ação pertencer a mais de uma pessoa, os direitos por ela conferidos serão exercidos pelo representante do condomínio."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-36",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em 31/12/2022, a Empresa Gama S.A. apresentou em suas demonstrações contábeis os seguintes saldos e informações:\nLucro líquido do exercício: R$ 1.000.000,00.\nReservas de capital constituídas: R$ 200.000,00.\nCapital social: R$ 2.000.000,00.\nTaxa de remuneração dos Juros sobre o Capital Próprio fixada pela legislação: 8% a.a.\nConsiderando que a companhia está sujeita à legislação societária e tributária brasileira (Lei nº 6.404/1976 e Lei nº 9.249/1995, respectivamente), e que não há outras reservas estatutárias específicas ou ajustes adicionais, assinale a alternativa correta.",
+  "options": [
+   "O valor máximo dedutível a título de juros sobre capital próprio será de R$ 176.000,00.",
+   "Os dividendos obrigatórios correspondem a 55% do lucro líquido ajustado, salvo disposição estatutária em contrário.",
+   "O pagamento de juros sobre capital próprio reduz o lucro líquido contábil do exercício, impactando diretamente a DRE.",
+   "Os dividendos são contabilizados como despesa financeira, reduzindo a base de cálculo do IRPJ e da CSLL.",
+   "O limite para dedução fiscal dos juros sobre capital próprio é calculado exclusivamente sobre o capital social integralizado, desconsiderando reservas de capital."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-37",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Considerando a Lei Federal nº 14.467/2022 que dispõe sobre o tratamento tributário aplicável às perdas incorridas no recebimento de créditos por instituições financeiras e demais instituições autorizadas pelo Banco Central do Brasil, assinale a alternativa INCORRETA.",
+  "options": [
+   "A Lei abrange as empresas que concedem crédito no Brasil, incluindo instituições de pagamento e administradoras de consórcio.",
+   "A dedução das perdas incorridas no recebimento de créditos pôde ser efetuada a partir de 1º de janeiro de 2025 para as instituições abrangidas pela Lei.",
+   "Para a apuração das operações inadimplidas, considera-se inadimplida a operação com atraso superior a 90 dias no pagamento do principal ou de encargos.",
+   "Os fatores “A” e “B” são aplicados para calcular o valor da perda dedutível em operações inadimplidas, variando de acordo com a modalidade de crédito.",
+   "O valor da perda dedutível relativa a operações com pessoa jurídica em falência ou recuperação judicial poderá corresponder ao valor total do crédito quando na hipótese de falência."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-38",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Segundo o Banco Central do Brasil (2025), “As recomendações do Comitê de Basileia visam harmonização da regulação prudencial adotadas pelos seus membros, com objetivo de melhorar a competição entre os bancos internacionalmente ativos, cuja relevância é crescente em face da internacionalização dos mercados financeiros”. Sobre o tema, analise as assertivas a seguir:\nI. O arcabouço das recomendações conhecidas como “Basileia III” é a resposta à crise financeira internacional de 2007/2008, tendo como objetivo o fortalecimento da capacidade de as instituições financeiras absorverem choques provenientes do próprio sistema financeiro ou dos demais setores da economia, reduzindo o risco de propagação de crises financeiras para a economia real, bem como eventual efeito dominó no sistema financeiro em virtude de seu agravamento.\nII. O Banco Central do Brasil, como membro do Comitê da Basileia desde 2009, busca assegurar que a convergência da regulação financeira brasileira para as recomendações do Comitê considere as condições estruturais da economia brasileira.\nIII. O arcabouço de Basileia II representou importante melhoria para avaliação de riscos, tornando os requisitos prudenciais menos sensíveis ao risco, bem como considerando aspectos associados as crescentes inovações financeiras.\nIV. O Pilar 2 do arcabouço de Basileia II traz princípios de supervisão para a revisão de processos internos de avaliação da adequação de capital, de forma a incentivar a aplicação, pelos próprios supervisionados, de melhores práticas de gerenciamento de riscos por meio do seu monitoramento e total eliminação.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "Apenas III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-39",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "A Resolução CMN nº 4.955/2021 dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR), parâmetro fundamental para aferir a capacidade das instituições financeiras de suportar riscos e atender aos requerimentos prudenciais estabelecidos pelo Banco Central do Brasil. Considerando as disposições dessa Resolução, assinale a alternativa correta.",
+  "options": [
+   "O PR corresponde exclusivamente ao Capital Principal, acrescido de reservas de capital e de lucros.",
+   "A apuração deve ocorrer apenas de forma individual, não havendo consolidação em conglomerados prudenciais.",
+   "O PR resulta da soma do Nível I e do Nível II, sendo o Nível I formado pelo Capital Principal e pelo Capital Complementar.",
+   "Administradoras de consórcio e instituições de pagamento estão obrigadas às mesmas regras de cálculo do PR previstas na Resolução.",
+   "O Nível II é idêntico ao Capital Complementar, não existindo distinção entre esses componentes."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-40",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "De acordo com as normativas do Conselho Monetário Nacional, assinale a alternativa correta quanto ao tratamento dos Instrumentos por Carteiras.",
+  "options": [
+   "Grupo homogêneo de risco é o conjunto de instrumentos não financeiros com características semelhantes que permitam a avaliação e a quantificação do risco de débito de forma individualizada.",
+   "A instituição pode estabelecer critérios consistentes e passíveis de verificação, ainda que não documentados, para definir grupo homogêneo de risco, valor do instrumento e exposição total a uma contraparte considerados na determinação de operações de varejo.",
+   "A apuração do risco de crédito e da perda esperada associada ao risco de crédito pode ser realizada de forma coletiva mediante utilização de modelo adequado ao tratamento de risco de crédito por carteira.",
+   "Na definição dos grupos homogêneos de risco, a instituição não deve concentrar significativamente os instrumentos em determinados grupos, mesmo quando concentrações forem justificadas por evidências que comprovem razoável homogeneidade dos instrumentos e das respectivas contrapartes.",
+   "A instituição deve revisar a alocação dos instrumentos nos grupos homogêneos de risco: mensalmente, em face de atraso no pagamento de principal ou de encargos; sempre que houver evidências de que as características do instrumento deixaram de se assemelhar às do grupo; e bianualmente, nos demais casos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-41",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Conforme o art. 53 da Resolução CNM nº 4.966/2021, são itens objeto de hedge, EXCETO:",
+  "options": [
+   "Ativo.",
+   "Passivo.",
+   "Compromisso firme ainda não reconhecido como ativo ou passivo.",
+   "Transação prevista altamente provável, realizados com contraparte externa à instituição.",
+   "Investimento bruto em operação no exterior, exceto para proteção de risco cambial."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-42",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Em matéria de regulação contábil de instrumentos financeiros, assinale a alternativa que apresenta a definição correta de Instrumento Patrimonial.",
+  "options": [
+   "Contrato que possua um componente principal não derivativo e pelo menos um derivativo embutido.",
+   "Componente de contrato híbrido cujo efeito consiste em determinar que parte dos fluxos de caixa do instrumento combinado varie de forma similar a instrumento financeiro derivativo individual.",
+   "Operação que requer que o prestador da garantia efetue pagamentos definidos contratualmente, a fim de reembolsar o detentor de um instrumento de dívida, ou outro instrumento de natureza semelhante, por perda decorrente do descumprimento da obrigação pelo devedor na data prevista, a exemplo de prestação de aval, fiança, coobrigação, ou qualquer outra operação que represente garantia do cumprimento de obrigação financeira de terceiro.",
+   "Título ou contrato que dá origem a um ativo financeiro para uma das partes e a um passivo financeiro ou instrumento patrimonial para a outra parte.",
+   "Título ou contrato que evidencie interesse residual nos ativos de uma entidade ou de um fundo de investimento após a dedução de todos os seus passivos."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-43",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O Sistema Público de Escrituração Digital (SPED), instituído em 2007, integra as administrações tributária e fiscal nas esferas federal, estadual e municipal, substituindo diversas obrigações acessórias em papel por arquivos digitais. Entre suas principais vertentes, destacam-se a Escrituração Contábil Digital (ECD), a Escrituração Contábil Fiscal (ECF), a EFD-Reinf, a EFD-Contribuições e a e-Financeira, cada qual com suas finalidades específicas. Sobre o tema, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) A ECD substituiu a escrituração física do Livro Diário e do Livro Razão, sendo exigida de diversas pessoas jurídicas, inclusive aquelas imunes e isentas em determinadas situações.\n( ) A ECF sucedeu a DIPJ, devendo ser transmitida por todas as pessoas jurídicas, inclusive as optantes pelo Simples Nacional.\n( ) A EFD-Reinf complementa a EFD-Contribuições, abrangendo retenções previdenciárias, informações sobre serviços tomados ou prestados e dados da CPRB.\n( ) A EFD-Contribuições trata da escrituração do ICMS e do IPI, sem incluir contribuições federais como PIS e Cofins.\n( ) A e-Financeira é obrigação acessória destinada às instituições financeiras, seguradoras e administradoras de cartões, que devem reportar operações financeiras realizadas por pessoas físicas e jurídicas.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F – V – F.",
+   "F – F – F – V – V.",
+   "V – F – V – F – V.",
+   "V – F – F – V – F.",
+   "F – V – V – F – V."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-44",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "O SPED contempla diversos módulos, entre eles o que unifica a coleta de informações trabalhistas, previdenciárias, fiscais e tributárias, instituído pelo Decreto nº 8.373/2014. Em relação ao módulo descrito, assinale a alternativa correta.",
+  "options": [
+   "Criou novas obrigações acessórias e substituiu integralmente a legislação trabalhista e previdenciária em vigor.",
+   "Tem caráter facultativo para empregadores de pequeno porte e órgãos públicos.",
+   "Centraliza e padroniza o envio de dados já exigidos pela legislação, sem alterar as normas materiais existentes.",
+   "Dispensa, em todas as situações, o uso de certificado digital para transmissão de eventos.",
+   "Ao recepcionar os eventos enviados, reconhece automaticamente a legalidade das informações prestadas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-45",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com o art. 17 da Lei Federal nº 11.196/2005, que institui o Regime Especial de Tributação para a Plataforma de Exportação de Serviços de Tecnologia da Informação (REPES), o Regime Especial de Aquisição de Bens de Capital para Empresas Exportadoras (RECAP) e o Programa de Inclusão Digital, são incentivos fiscais à inovação tecnológica, EXCETO:",
+  "options": [
+   "Depreciação integral, no próprio ano da aquisição, de máquinas, equipamentos, aparelhos e instrumentos, novos, destinados à utilização nas atividades de pesquisa tecnológica e desenvolvimento de inovação tecnológica, para efeito de apuração do IRPJ e da CSLL.",
+   "Redução de 100% do ICMS incidente sobre equipamentos, máquinas, aparelhos e instrumentos, exceto os acessórios sobressalentes e ferramentas que acompanhem esses bens, destinados à pesquisa e ao desenvolvimento tecnológico.",
+   "Dedução, para efeito de apuração do lucro líquido, de valor correspondente à soma dos dispêndios realizados no período de apuração com pesquisa tecnológica e desenvolvimento de inovação tecnológica classificáveis como despesas operacionais pela legislação do Imposto sobre a Renda da Pessoa Jurídica (IRPJ).",
+   "Amortização acelerada, mediante dedução como custo ou despesa operacional, no período de apuração em que forem efetuados, dos dispêndios relativos à aquisição de bens intangíveis, vinculados exclusivamente às atividades de pesquisa tecnológica e desenvolvimento de inovação tecnológica, classificáveis no ativo diferido do beneficiário, para efeito de apuração do IRPJ.",
+   "Redução a zero da alíquota do imposto de renda retido na fonte nas remessas efetuadas para o exterior destinadas ao registro e manutenção de marcas, patentes e cultivares."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-47",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "No âmbito da gestão da dívida pública federal, os Títulos Públicos apresentam diferentes estruturas de remuneração e impacto sobre a previsibilidade do custo da dívida. Considerando as modalidades LTN, NTN-B, NTN-F e LFT, assinale a alternativa correta.",
+  "options": [
+   "A LTN (Tesouro Prefixado) reduz a incerteza do Tesouro em relação ao custo futuro da dívida, mas aumenta o risco do investidor diante de variações da taxa de juros.",
+   "A NTN-B (Tesouro IPCA+) garante ao Tesouro maior previsibilidade de fluxo nominal, já que não sofre influência da inflação.",
+   "A NTN-F (Tesouro Prefixado com Juros Semestrais) é pós-fixada, pois o pagamento dos cupons depende da taxa Selic acumulada no período.",
+   "A LFT (Tesouro Selic) expõe o investidor a risco inflacionário, pois sua remuneração é prefixada e não acompanha os movimentos da política monetária.",
+   "Tanto a LTN quanto a LFT transferem integralmente o risco de variação da taxa de juros do mercado para o Tesouro Nacional."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-48",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um banco de desenvolvimento está avaliando as demonstrações contábeis de uma cooperativa agroindustrial que pleiteia financiamento para ampliar sua capacidade produtiva. Antes de aplicar os métodos tradicionais de análise econômico-financeira, a equipe técnica realiza ajustes e padronizações para tornar os dados comparáveis, eliminando efeitos pontuais que poderiam distorcer os indicadores. Considerando os métodos de análise econômico-financeira, assinale a alternativa INCORRETA.",
+  "options": [
+   "A análise horizontal consiste em comparar a evolução dos saldos das contas ao longo de diferentes exercícios, identificando variações absolutas e percentuais.",
+   "A análise vertical avalia a participação relativa de cada conta em relação a um total (como ativos sobre o total do balanço ou despesas sobre a receita líquida), permitindo identificar a estrutura financeira da entidade.",
+   "A análise por quocientes ou índices utiliza relações entre contas contábeis (como liquidez corrente, margem líquida, retorno sobre o patrimônio) para avaliar desempenho e solvência.",
+   "A padronização dos critérios contábeis antes da análise é necessária para garantir comparabilidade, incluindo ajustes em políticas de depreciação, provisões e reavaliações de ativos.",
+   "A análise horizontal também é chamada de análise estrutural, pois mede a composição percentual de cada grupo dentro de um exercício contábil específico."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-49",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Empresa Blue Garden S.A. apresentou, em 31/12/2024, um Ativo Circulante de R$ 2.080.000,00 e um Passivo Circulante de R$ 1.600.000,00. No mesmo exercício, o Patrimônio Líquido foi de R$ 2.400.000,00 e o Lucro Líquido registrado atingiu R$ 720.000,00, já considerando os devidos ajustes e padronizações contábeis para fins de análise. Com base nesses dados, os indicadores de Liquidez Corrente e Rentabilidade do PL foram, respectivamente:",
+  "options": [
+   "1,2 e 28%.",
+   "1,2 e 30%.",
+   "1,3 e 28%.",
+   "1,3 e 30%.",
+   "1,4 e 32%."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-51",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "O Banco de Desenvolvimento Green foi procurado por um consórcio empresarial interessado em financiar a ampliação da rede de saneamento básico em uma grande região metropolitana. O empreendimento exige elevado investimento inicial, longo prazo de maturação e receitas futuras destinadas ao pagamento da dívida. Na análise de projetos estruturados (project finance), a instituição deverá considerar a viabilidade econômico-financeira, o arranjo de garantias, o plano de financiamento e a definição do valor da empresa (valuation). Com base nesse contexto, assinale a alternativa INCORRETA.",
+  "options": [
+   "O plano de financiamento busca maximizar a alavancagem, permitindo que a participação de capital próprio seja residual, sem necessidade de equilíbrio com a capacidade de geração de caixa.",
+   "A avaliação de viabilidade envolve não apenas indicadores de retorno, como TIR e VPL, mas principalmente a consistência do fluxo de caixa projetado para assegurar o serviço da dívida.",
+   "Os arranjos de garantias normalmente incluem cláusulas de step-in rights, cessão de recebíveis e alienação fiduciária de ativos vinculados ao próprio projeto.",
+   "O valuation pode ser realizado por diferentes métodos, como fluxo de caixa descontado, múltiplos de mercado ou transações comparáveis, servindo para mensurar o valor econômico da empresa-projeto.",
+   "A lógica central do project finance é a segregação do risco do projeto em relação ao risco dos patrocinadores, de modo que os credores dependam essencialmente do desempenho do empreendimento."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-52",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em 13/04/2021, o Banco de Desenvolvimento Gama aprovou financiamento de R$ 250.000,00 para uma empresa de geração de energia elétrica. O contrato prevê prazo de 3 anos, com juros compostos de 20% ao ano e pagamento em parcela única no final do período. Considerando exclusivamente as informações fornecidas, o valor total que a empresa deverá pagar ao final do contrato será de:",
+  "options": [
+   "R$ 360.000,00.",
+   "R$ 400.000,00.",
+   "R$ 420.000,00.",
+   "R$ 432.000,00.",
+   "R$ 450.000,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-53",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Em 07/02/2024, a Empresa INOVATEC S.A., do setor de tecnologia, contratou um financiamento de R$ 9.600,00 para a aquisição de novos servidores. O contrato prevê o pagamento em 2 prestações anuais iguais e consecutivas, pelo Sistema Price, com taxa de juros de 25% ao ano. Com base nesses dados, o valor de cada prestação anual será, aproximadamente:",
+  "options": [
+   "R$ 6.200,00.",
+   "R$ 6.400,00.",
+   "R$ 6.666,67.",
+   "R$ 6.800,00.",
+   "R$ 7.000,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-54",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um projeto de eficientização de parques de energia eólica exige um aporte inicial de R$ 600.000,00 no instante zero. As receitas esperadas são: R$ 300.000,00 ao final do 1º ano, R$ 300.000,00 ao final do 2º ano e R$ 180.000,00 ao final do 3º ano. Com base nesses dados de fluxos de caixa, assinale a alternativa que apresenta a Taxa Interna de Retorno (TIR) aproximada do projeto.",
+  "options": [
+   "9% a.a.",
+   "12% a.a.",
+   "15% a.a.",
+   "19% a.a.",
+   "22% a.a."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-55",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Segundo a Lei Federal nº 7.492/1986, que define os crimes contra o sistema financeiro nacional, a ação penal, nos crimes previstos nesta lei, será promovida pelo __________, perante a Justiça ________.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "Ministério Público Federal – Federal",
+   "Banco Central – Estadual",
+   "Banco Central – Federal",
+   "Ministério Público Estadual – Estadual",
+   "Ministério Público Estadual – Federal"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ },
+ {
+  "id": "brdecontador-2025-56",
+  "exam": "brdecontador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista de Projetos, Contador",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Os Organismos Multilaterais de Desenvolvimento (OMDs), como o Banco Mundial e o Banco Interamericano de Desenvolvimento (BID), são importantes instrumentos de apoio financeiro e institucional para os países membros. Considerando a natureza, a estrutura de capital e as funções desses organismos, assinale a alternativa correta.",
+  "options": [
+   "A estrutura de governança baseia-se no princípio “um país, um voto”, garantindo igualdade formal entre todos os membros, independentemente da participação no capital.",
+   "Os países que integram esses organismos contribuem para o capital social e podem figurar tanto na condição de financiadores quanto de mutuários.",
+   "O financiamento realizado pelos OMDs é direcionado unicamente ao setor público, não abrangendo operações voltadas ao setor privado.",
+   "A participação de países desenvolvidos como acionistas é vedada, uma vez que os organismos têm como foco exclusivo atender a economias em desenvolvimento.",
+   "A atuação dos OMDs restringe-se ao fornecimento de crédito, sem incluir atividades de apoio técnico ou de assessoramento institucional."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0979.007_C.03_Analista_de_Projetos_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/979/publico/979_Edital_14-2025_GabaritosDefinitivosdasProvas_6926062f629de.pdf"
+ }
+]

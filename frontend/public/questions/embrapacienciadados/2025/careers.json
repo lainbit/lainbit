@@ -1,0 +1,327 @@
+[
+ {
+  "id": "embrapacienciadados-2025-56",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a modelos estatísticos."
+   }
+  ],
+  "statement": "Em um conjunto de dados, é possível que a amplitude seja um valor grande e a variância seja um valor pequeno.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-58",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a modelos estatísticos."
+   }
+  ],
+  "statement": "Um modelo de regressão linear representa uma relação linear entre a variável resposta e as variáveis preditoras.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-59",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a modelos estatísticos."
+   }
+  ],
+  "statement": "Um modelo de regressão linear que explica o valor do escalar Y em função dos escalares X₁, X₂ e X₃ é uma regressão linear multivariada.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-60",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens a seguir, relativos a modelos estatísticos."
+   }
+  ],
+  "statement": "Na comparação da média entre dois grupos, supondo-se distribuição normal, se as médias dos grupos forem iguais, a amplitude do intervalo de confiança poderá ser maior que o valor do limite superior do intervalo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-61",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas de análise estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O erro percentual absoluto médio é a métrica que mais penaliza outliers.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-62",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas de análise estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Uma alternativa para modelos de regressão com presença de outliers é o uso de modelos de mistura, tal como o modelo normal contaminado, pois este modelo consiste na mistura de duas distribuições normais com a mesma variância.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-63",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas de análise estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "O tamanho amostral para a estimação de proporções é inversamente proporcional ao valor máximo fixado para o erro amostral.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-64",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas de análise estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A distância de Cook é uma medida de influência de um ponto no ajuste de um modelo de regressão, sendo diretamente proporcional ao erro quadrático médio.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-65",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca das técnicas de análise estatística, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A comparação de médias entre grupos para uma variável aleatória não normal pode ser feita com o uso de uma técnica de ANOVA (análise de variância), mas somente para amostras grandes o suficiente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C05_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_C05_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-72",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de técnicas e métodos estatísticos para a análise de dados agrícolas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Boxplots são úteis para comparar a variabilidade da qualidade das culturas entre diferentes tratamentos agrícolas, pois destacam a mediana, a dispersão dos dados e os possíveis valores atípicos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_026_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_026_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-73",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de técnicas e métodos estatísticos para a análise de dados agrícolas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O coeficiente de variação (CV) é um indicador estatístico que mede a dispersão dos dados em relação à média e, em experimentos agrícolas, valores de CV superiores a 30% são considerados inaceitáveis para quaisquer atributos físicos do solo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_026_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_026_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-74",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de técnicas e métodos estatísticos para a análise de dados agrícolas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A regressão linear simples, aplicada à análise de dados agrícolas, permite prever valores da variável independente com base na variável dependente.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_026_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_026_01.PDF"
+ },
+ {
+  "id": "embrapacienciadados-2025-75",
+  "exam": "embrapacienciadados",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca de técnicas e métodos estatísticos para a análise de dados agrícolas, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Em estatística descritiva aplicada a dados agrícolas, a mediana é uma medida de tendência central menos sensível a valores extremos do que a média aritmética.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_026_01.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/Gab_Definitivo_042_EMBRAPA_ANALISTA_026_01.PDF"
+ }
+]

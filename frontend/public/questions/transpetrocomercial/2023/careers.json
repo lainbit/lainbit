@@ -1,0 +1,508 @@
+[
+ {
+  "id": "transpetrocomercial-2023-21",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "O método de avaliação econômica que é obtido pela diferença entre o valor presente dos benefícios líquidos de caixa, previstos para cada período de duração do projeto, e o valor presente do investimento denomina-se",
+  "options": [
+   "Taxa Interna de Retorno",
+   "Taxa Interna de Retorno Modificada",
+   "Payback",
+   "Valor Presente Líquido",
+   "Índice de Lucratividade"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-22",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "O valor presente líquido de uma máquina é o valor presente do(s)",
+  "options": [
+   "lucro menos o custo do investimento",
+   "fluxos de caixa dividido pelo investimento inicial",
+   "fluxos de caixa menos o custo do investimento",
+   "fluxos de caixa menos o investimento inicial",
+   "lucro líquido dos impostos menos o custo do investimento"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-23",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma empresa, com restrição orçamentária, precisa decidir entre dois projetos mutuamente excludentes. O projeto M possui taxa interna de retorno de 12%, e o projeto P, de 14%. Os projetos apresentam riscos iguais, e, quando o custo de capital é de 7%, os projetos geram o mesmo valor presente líquido.\nA partir dos elementos oferecidos, constata-se que a avaliação adequada, na comparação entre a viabilidade dos projetos M e P, está descrita a seguir:",
+  "options": [
+   "se o custo de capital é 13%, o projeto P é melhor que o projeto M.",
+   "se o custo de capital é 13%, o projeto M é melhor que o projeto P.",
+   "se o custo de capital é de 7%, o projeto P é melhor que o projeto M.",
+   "se o custo de capital é de 7%, o projeto M é melhor que o projeto P.",
+   "os dois projetos devem ser colocados em prática, pois a taxa interna de retorno de ambos é maior que o custo de capital."
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-32",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A receita bruta de uma empresa apresentou uma taxa de crescimento anual constante, no período de 2020 a 2022, conforme mostrado na Tabela a seguir.\nAno | Receita Bruta (milhões de reais) | Receita Bruta acumulada (milhões de reais)\n2020 | 50 | 50\n2021 | 60 | 110\n2022 | 72 | 182\nSuponha que essa taxa de crescimento anual se mantenha constante nos próximos anos, e que a meta da empresa seja atingir uma receita bruta acumulada, a partir de 2020 (soma das receitas dos anos a partir de 2020, inclusive), de cinco bilhões de reais, em algum ano entre 2020 e 2040.\nDado: log 21 = 1,322; log 12 = 1,079\nDentre as alternativas, o primeiro ano, a partir do qual a meta será atingida, nas condições apresentadas, será",
+  "options": [
+   "2032",
+   "2034",
+   "2036",
+   "2038",
+   "2040"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-33",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa tem 5 navios petroleiros do tipo Panamax, com capacidade de carregamento na faixa de 65 mil a 80 mil TPB. Será preciso programar 8 viagens usando essa frota, de modo que cada petroleiro participe de, pelo menos, uma viagem. Considere que todos os 5 petroleiros estejam aptos a fazer qualquer uma das 8 viagens, cujas rotas são exatamente iguais (mesma origem e mesmo destino).\nO número total de possibilidades de se distribuirem essas 8 viagens entre os 5 petroleiros, nas condições apresentadas, é igual a",
+  "options": [
+   "35",
+   "40",
+   "56",
+   "120",
+   "136"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-34",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma empresa planeja comprar, em janeiro 2024, um equipamento cujo preço à vista é de R$ 4 milhões. Desse valor, 20% serão financiados em duas prestações anuais e iguais, a serem pagas daqui a exatos 1 e 2 anos, da data planejada da compra, respectivamente, em janeiro de 2025 e em janeiro de 2026.\nConsiderando-se a equivalência financeira a juros compostos, se a taxa de juros cobrada no financiamento é de 10% ao ano, a melhor aproximação para o valor de cada uma dessas duas prestações, em milhares de reais, é",
+  "options": [
+   "461",
+   "472",
+   "484",
+   "492",
+   "498"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-35",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Para a modernização dos navios de sua frota, uma empresa realizou, nos anos de 2020 a 2022, investimentos anuais, conforme a apresentação no Quadro a seguir.\nAno | Valor investido (milhões de reais)\n2020 | 54\n2021 | 82\n2022 | 110\nConsiderando-se que o crescimento anual dos investimentos, observado nesse período, se mantenha constante pelos próximos anos, o valor total previsto para ser investido por essa empresa, em bilhões de reais, nos anos de 2020 a 2029, é de",
+  "options": [
+   "2,0",
+   "1,8",
+   "1,6",
+   "1,4",
+   "1,2"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-36",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma empresa precisa distribuir 5 contratos diferentes, denominados C1, C2, C3, C4 e C5, entre 4 prestadores de serviços (A, B, C e D), de modo que todos os 5 contratos sejam distribuídos, e que não haja prestador sem, pelo menos, um contrato.\nO número de possibilidades de distribuição dos 5 contratos pelos 4 prestadores, nessas condições, é igual a",
+  "options": [
+   "80",
+   "120",
+   "240",
+   "300",
+   "360"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-37",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere x e y duas grandezas que se relacionam por meio de uma função, expressa pela lei y = f(x) = ax² + bx + c, com x variando continuamente no intervalo [0;100]. Sabe-se que a, b e c são parâmetros que dependem das condições de mercado. Considere que f(0) = 200 e f(45) = 605, sendo esse último o valor máximo atingido pela variável y no intervalo dado.\nNessas condições, o valor da variável y, quando x vale 85, é igual a",
+  "options": [
+   "175",
+   "185",
+   "195",
+   "215",
+   "285"
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-38",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um empresário constituiu pequena empresa, que cresceu participando de licitações promovidas por sociedades de economia mista e empresas públicas, tornando-se um participando de certames para aquisição de bens e serviços. Nos termos da Lei Complementar nº 123/2006, nos casos de empate, ocorrerá o desempate em favor da pequena empresa.\nO critério considerado como empate ocorre para aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até",
+  "options": [
+   "cinco por cento superiores à proposta mais bem classificada.",
+   "dez por cento superiores à proposta mais bem classificada.",
+   "quinze por cento superiores à proposta mais bem classificada.",
+   "vinte por cento superiores à proposta mais bem classificada.",
+   "vinte e cinco por cento superiores à proposta mais bem classificada."
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-39",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um economista foi indicado para coordenar o grupo de licitações de determinada empresa pública. Ao verificar que os integrantes do setor de compras carecem de conhecimentos específicos sobre a legislação aplicável, apresenta proposta de treinamento aos Recursos Humanos, que restou aprovada.\nNos termos da Lei nº 13.303/2016, para além dos princípios aplicáveis à Administração Pública também previstos no texto constitucional, em que as licitações realizadas e os contratos celebrados se destinam a assegurar a seleção da proposta mais vantajosa, tais licitações e contratos devem observar também a obtenção da",
+  "options": [
+   "adequação",
+   "autorização",
+   "atualidade",
+   "competitividade",
+   "proporcionalidade"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-42",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "J é designado para administrar o patrimônio de um município e, com o objetivo de realizar levantamento dos bens existentes, verificou que alguns necessitam de manutenção.\nNos termos da Lei nº 13.303/2016, no caso de restauração de obras de arte e bens de valor histórico, é possível a",
+  "options": [
+   "indicação de artista consagrado",
+   "escolha por concurso",
+   "contratação direta",
+   "perícia especializada",
+   "licitação por menor preço"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-56",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "vendas-negociacao"
+  ],
+  "statement": "Da mesma forma que ocorre em qualquer outro segmento econômico, as mercadorias transportadas via marítima devem atender às necessidades do dono da carga quanto ao marketing mix. Assim, o transportador marítimo tem a obrigação de cumprir as datas e a rotação de portos previamente divulgadas, para que o contratante do frete possa honrar os compromissos por ele assumidos quanto aos quatro Ps.\nO único elemento listado que NÃO faz parte dos quatro Ps é o(a)",
+  "options": [
+   "pedido",
+   "produto",
+   "preço",
+   "praça",
+   "promoção"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-61",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.\nAs operações relativas aos combustíveis, ao gás natural, à energia elétrica, às comunicações e ao transporte coletivo, para fins de incidência do referido imposto, são consideradas operações de bens e serviços",
+  "options": [
+   "supérfluos, sendo permitida a fixação de alíquotas sobre tais operações em patamar superior ao das operações em geral.",
+   "supérfluos, sendo vedada ao ente federativo competente a aplicação de alíquotas reduzidas em relação a tais bens.",
+   "supérfluos, sendo facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação a tais bens.",
+   "essenciais e indispensáveis, sendo permitida a fixação de alíquotas sobre tais operações em patamar superior ao das operações em geral.",
+   "essenciais e indispensáveis, sendo facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação a tais bens."
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-62",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Estão sujeitos à incidência do imposto na fonte, principalmente, os rendimentos do trabalho assalariado pagos por pessoas físicas ou jurídicas, os rendimentos do trabalho não assalariado pagos por pessoa jurídicas, os rendimentos de aluguéis e royalties pagos por pessoas jurídicas e os rendimentos pagos por serviços entre pessoas jurídicas, tais como os de natureza profissional, serviços de corretagem, de propaganda e publicidade.\nEsse tipo de imposto tem como característica principal o fato de que o(a):",
+  "options": [
+   "encargo de apurar a incidência, de calcular e de recolher o imposto é do beneficiário, e não da fonte pagadora.",
+   "encargo de apurar a incidência e de calcular o imposto é do beneficiário, mas o de recolher o imposto deve ser da fonte pagadora.",
+   "encargo de apurar a incidência, de calcular e de recolher o imposto deve ser tanto do beneficiário quanto da fonte pagadora.",
+   "encargo de apurar a incidência e de calcular o imposto é da fonte pagadora, mas o de recolher o imposto é do beneficiário.",
+   "encargo de apurar a incidência, de calcular e de recolher o imposto é da fonte pagadora, e não do beneficiário."
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-63",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "As contribuições para Pis/Pasep e Cofins possuem regras bastante similares, variando conforme seus contribuintes sejam pessoas jurídicas de direito privado, pessoas jurídicas de direito público ou contribuintes especiais.\nAmbos os tributos incidem sobre a(o):",
+  "options": [
+   "arrecadação mensal de receitas correntes e o recebimento mensal de recursos, no caso de entidades de relevância social determinadas em lei.",
+   "faturamento ou o auferimento de receitas, no caso de pessoas jurídicas de direito privado.",
+   "faturamento ou o auferimento de receitas, no caso de entidades de direito público.",
+   "pagamento da folha de salários, no caso de pessoas jurídicas de direito privado.",
+   "pagamento da folha de salários, no caso de entidades de direito público."
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-64",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A Lei nº 10.336, de 19 de dezembro de 2001, instituiu a Contribuição de Intervenção no Domínio Econômico – CIDE.\nÉ (são) contribuinte(s) da CIDE, o",
+  "options": [
+   "produtor, apenas",
+   "formulador e o produtor, apenas",
+   "importador e o produtor, apenas",
+   "formulador e o importador, apenas",
+   "importador, o formulador e o produtor"
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-65",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A Lei nº 10.336, de 19 de dezembro de 2001, instituiu a Contribuição de Intervenção no Domínio Econômico – CIDE.\nA CIDE NÃO incide sobre as operações de",
+  "options": [
+   "comercialização, no mercado interno de óleo combustível",
+   "comercialização, no mercado interno de gasolina",
+   "exportação de álcool etílico combustível",
+   "importação de diesel",
+   "importação de querosene de aviação"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-67",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "As contribuições previdenciárias de pessoas físicas englobam as contribuições devidas pelo empregado, inclusive o doméstico, o trabalhador avulso, o contribuinte individual, o microempresário individual (MEI), o segurado especial, o produtor rural pessoa física e o empregador doméstico.\nVia de regra, a base de cálculo da contribuição é o(a)",
+  "options": [
+   "FGTS mensal",
+   "salário de contribuição mensal",
+   "imposto de renda anual",
+   "previdência privada mensal",
+   "participação nos lucros anual"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-68",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "São contribuintes e, portanto, estão sujeitos ao pagamento do IRPJ as pessoas jurídicas e as pessoas físicas a elas equiparadas, domiciliadas no país. Elas devem apurar o IRPJ com base no lucro, que pode ser real, presumido ou arbitrado.\nA alíquota do IRPJ é de",
+  "options": [
+   "34% sobre o lucro apurado.",
+   "25% sobre o lucro apurado.",
+   "25% sobre o lucro apurado, com adicional de 9% sobre a parcela do lucro que exceder R$ 200.000,00 / mês.",
+   "15% sobre o lucro apurado, com adicional de 10% sobre a parcela do lucro que exceder R$ 20.000,00 / mês.",
+   "15% sobre o lucro apurado, com adicional de 10% sobre a parcela do lucro que exceder R$ 2.000.000,00 / mês."
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-69",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Estão sujeitas ao pagamento da CSLL as pessoas jurídicas e as pessoas físicas a elas equiparadas e domiciliadas no país. A apuração da CSLL deve acompanhar a forma de tributação do lucro adotada para o IRPJ.\nAs alíquotas da CSLL para as pessoas jurídicas em geral e para as pessoas jurídicas consideradas instituições financeiras, de seguros privados e de capitalização são, respectivamente, de",
+  "options": [
+   "9% e 15%",
+   "15% e 9%",
+   "10% e 15%",
+   "15% e 10%",
+   "25% e 9%"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetrocomercial-2023-70",
+  "exam": "transpetrocomercial",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Comércio e Suprimentos",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Contribuições previdenciárias de pessoas jurídicas abrangem diversas contribuições cobradas de empresas ou de entidades equiparadas a empresas pela legislação.\nEm regra, a contribuição incide sobre a(o)",
+  "options": [
+   "folha de pagamento",
+   "despesa financeira",
+   "distribuição de dividendos",
+   "lucro tributável",
+   "ganho de capital"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/96ff63a1-4799-45fb-920c-600fb0506684.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ }
+]

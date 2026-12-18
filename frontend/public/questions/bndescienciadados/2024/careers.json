@@ -1,0 +1,209 @@
+[
+ {
+  "id": "bndescienciadados-2024-39",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O teorema de Bayes é um mecanismo formal para atualizar probabilidades. Considere o caso de um analista de mercado que, após o encerramento de um pregão, pretende divulgar informações sobre a probabilidade de queda de determinada ação. O analista tinha uma previsão inicial de queda dessa ação de 10% e recebeu novas informações sobre a economia, no que diz respeito a um aumento da taxa de juros. O analista tem registros de que, quando houve queda nessa ação, em 20% das vezes essa queda foi precedida pelo aumento dos juros e de que, nos dias em que a ação esteve em alta, apenas em 5% das vezes elas foram precedidas pela notícia de aumento da taxa de juros.\nLevando-se em conta esse cenário, e com base no teorema de Bayes, a nova probabilidade de queda da ação será de",
+  "options": [
+   "45%",
+   "40%",
+   "33%",
+   "31%",
+   "29%"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-40",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quando se analisa a relação entre variáveis em estatística, é crucial entender as diferenças entre causalidade e correlação.\nEm uma análise de correlação,",
+  "options": [
+   "é necessário recorrer a considerações a priori ou teóricas.",
+   "é inexistente a premissa de que as variáveis são aleatórias.",
+   "existe uma simetria na maneira como as variáveis são tratadas.",
+   "determina-se qual é a variável explicativa e qual é a variável explicada.",
+   "há o objetivo de encontrar a causalidade entre duas variáveis."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-41",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere um grupo de 600 funcionários de uma empresa que registram os seguintes valores com relação ao tempo de permanência em um curso de aperfeiçoamento:\nMédia = 9 dias 1º Quartil = 5 dias 3º Quartil = 15 dias Coeficiente de variação = 20%\nConsiderando-se essas informações, é possível concluir que",
+  "options": [
+   "160 funcionários ficam mais de 15 dias no curso.",
+   "180 funcionários ficam mais de 15 dias no curso.",
+   "350 funcionários permanecem entre 5 e 15 dias no curso.",
+   "360 funcionários permanecem entre 5 e 15 dias no curso.",
+   "o desvio padrão para o tempo de permanência no curso é 1,8."
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-43",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Diferentemente dos modelos de equação única, nos modelos de equações simultâneas há mais do que uma variável dependente ou endógena envolvida.\nQuando isso acontece, um método recomendado para contornar esse viés de endogeneidade é o",
+  "options": [
+   "Método de Mínimos Quadrados Ordinários",
+   "Método de Mínimos Quadrados Generalizados",
+   "Método de Mínimos Quadrados Ponderados",
+   "Método de Variáveis Instrumentais",
+   "Método de Raiz Unitária"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-44",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "conhecimentos-bancarios"
+  ],
+  "statement": "Quando os agentes econômicos possuem incertezas em relação a variação cambial, isto é, do preço do Real em relação ao Dólar (R$/US$), eles procuram se proteger de suas posições descobertas, realizando uma operação conhecida por swap cambial, ou seja, uma troca de moedas. O swap cambial utilizado pelo Banco Central do Brasil é um contrato padrão que utiliza como taxa de juros a taxa DI (Depósito Interbancário) de um dia e a variação da taxa de câmbio Real/Dólar.\nNa operação de swap cambial, a(o)",
+  "options": [
+   "venda de um contrato indica uma posição de pagamento da variação cambial e de cobrança da taxa de juros.",
+   "compra de um contrato prevê o pagamento da taxa de juros e o recebimento da variação cambial.",
+   "operação prevê a participação de duas partes que apostam na valorização da moeda nacional.",
+   "contrato de swap cambial reverso exige que o vendedor dos contratos pague a variação cambial verificada no período, conhecida por cupom cambial.",
+   "investidor da operação deve pagar, na data acordada, a diferença para o agente que apostou na desvalorização, caso o Real apresente desvalorização frente ao Dólar."
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-45",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um dos tipos importantes de dados utilizados em análises são os de séries temporais.\nNas análises aplicadas às séries temporais,",
+  "options": [
+   "a raiz unitária implica reconhecer que a série é estacionária.",
+   "a rejeição da hipótese nula do teste de Dickey-Fuller implica série não estacionária.",
+   "as séries temporais podem ser diferença-estacionária ou tendência-estacionária.",
+   "os testes clássicos t e F não se baseiam na premissa de que as séries temporais são estacionárias.",
+   "os modelos de cointegração não podem ser aplicados às séries temporais não estacionárias."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-46",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Os modelos de vetores autorregressivos (VAR) são uma classe de modelos estatísticos usados para capturar as interações dinâmicas entre múltiplas séries temporais.\nUma característica dessa categoria de modelos VAR é que",
+  "options": [
+   "a utilização é recomendada para análises de longo prazo.",
+   "a estimativa é conduzida com testes de cointegração.",
+   "o aumento do número de variáveis e defasagens implica aumento no número de parâmetros a serem estimados.",
+   "as variáveis explicativas são exógenas.",
+   "as previsões obtidas são inferiores às obtidas com base em modelos mais complexos de equações simultâneas."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-47",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Considere um investidor que tenha a opção de aplicar seus recursos de R$ 60.000,00 à taxa de juros compostos de 9,9% ao semestre (opção P) ou à taxa de 20,78% ao ano (opção Q).\nAo comparar essas duas opções de investimento, conclui-se que",
+  "options": [
+   "a opção Q é a mais rentável, visto que implica pagamento de uma maior taxa de juros.",
+   "a opção P é mais rentável do que a opção Q.",
+   "as duas opções são indiferentes, para um mesmo prazo, considerando-se o regime de juros compostos.",
+   "o montante final será R$ 72.000,00, se os recursos forem aplicados à taxa de juros da opção Q, pelo período de 1 ano.",
+   "o montante final será R$ 69.300,00, se os recursos forem aplicados à taxa de juros da opção P, pelo período de 1 ano."
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ },
+ {
+  "id": "bndescienciadados-2024-54",
+  "exam": "bndescienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma equipe de análise de riscos de um banco de investimentos precisa avaliar o risco de diferentes carteiras de clientes, que possuem ativos em escalas variadas. Para isso, ela decidiu utilizar modelos de aprendizado de máquina, a fim de auxiliar o seu processo de tomada de decisão. Os analistas da equipe perceberam que parte dos ativos disponíveis poderia influenciar desproporcionalmente a análise de risco. Assim, decidiram aplicar a técnica de normalização z-score. Com essa medida, pretendem reduzir a influência de uma variação abrupta no treinamento dos modelos de aprendizado de máquina, promovendo uma comparação justa entre os ativos e uma avaliação mais precisa do risco em cada carteira. Considere que W seja o conjunto de todos os valores em reais dos ativos de carteiras de investimentos que a equipe de analistas precisa avaliar.\nUma das características da normalização z-score é que, em sua definição original (clássica), essa normalização",
+  "options": [
+   "altera a escala decimal dos valores integrantes do atributo W, dependendo do valor máximo absoluto desse conjunto.",
+   "apresenta maior robustez a outliers quando comparada à normalização z-score aplicada com o desvio absoluto médio dos valores do atributo W.",
+   "promove uma transformação linear nos dados originais do conjunto W, pela aplicação do valor absoluto máximo do conjunto.",
+   "revela-se útil quando os valores mínimo e máximo dos valores integrantes do conjunto W são desconhecidos.",
+   "subtrai a mediana dos dados e depois os escala de acordo com o intervalo interquartil."
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/c4e36a3d-8b4a-4e07-b97a-80626ba90837.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/14/conteudos/6b451d7a-bf6a-4252-92a8-bef76c3d47db.pdf"
+ }
+]

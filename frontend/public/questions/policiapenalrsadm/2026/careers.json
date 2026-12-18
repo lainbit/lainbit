@@ -1,0 +1,531 @@
+[
+ {
+  "id": "policiapenalrsadm-2026-51",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Polícia Penal de determinado estado identificou que os agentes responsáveis pelo atendimento de ocorrências internas nas unidades prisionais precisavam acionar a supervisão para tomar qualquer decisão, mesmo em situações rotineiras, como a resolução de conflitos menores entre reeducandos ou a adoção de medidas imediatas de contenção não coercitiva. Esse fluxo gerava lentidão no atendimento, sobrecarga dos supervisores e desmotivação nos agentes. Com base nesse diagnóstico, a gestão da instituição adotou uma prática que consiste em conferir aos servidores autoridade, responsabilidade e acesso às informações necessárias para tomarem decisões dentro de sua esfera de atuação, sem dependência constante da hierarquia, aliada à capacitação técnica e ao reconhecimento pelos resultados alcançados. Essa prática de gestão é denominada:",
+  "options": [
+   "Benchmarking.",
+   "Ciclo PDCA.",
+   "Empowerment.",
+   "Gerenciamento pelas Diretrizes (GPD).",
+   "Balanced Scorecard (BSC)."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-52",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Secretaria de Administração Penitenciária de determinado estado iniciou um projeto para implantação de um sistema eletrônico de monitoramento de reeducandos. Com base nas boas práticas do Guia PMBOK®, analise as assertivas a seguir:\nI. O gerenciamento de riscos inclui processos de identificação, análise e resposta a eventos incertos, sendo a análise quantitativa considerada pelo PMBOK® a abordagem padrão recomendada, por ser mais precisa e objetiva do que a análise qualitativa, que possui caráter meramente introdutório.\nII. O gerenciamento do escopo define e controla o que faz parte do projeto e o que não faz parte, evitando a expansão desordenada do trabalho ao longo do tempo, sendo as mudanças de escopo gerenciadas por meio de processos formais.\nIII. O gerenciamento das comunicações assegura que as informações do projeto sejam geradas, distribuídas e organizadas de forma oportuna, considerando o perfil do receptor, de modo que executivos recebam informações consolidadas e técnicos recebam informações detalhadas.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-56",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A administração de um complexo penitenciário estadual enfrentava recorrentes problemas com o gerenciamento de insumos essenciais, como materiais de limpeza, medicamentos e equipamentos de proteção individual. O almoxarifado acumulava grandes volumes de estoque, gerando custos elevados de armazenagem, perdas por vencimento de produtos e imobilização desnecessária de recursos financeiros. Para solucionar esse cenário, a gestão adotou uma filosofia de abastecimento que preconiza o recebimento dos materiais no momento exato em que são necessários, na quantidade certa e com qualidade assegurada, eliminando desperdícios e reduzindo os estoques ao mínimo possível. Essa filosofia é denominada:",
+  "options": [
+   "Benchmarking.",
+   "Just In Time.",
+   "Kanban.",
+   "Milk Run.",
+   "Cross-docking."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-57",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Secretaria de Administração Penitenciária de determinado estado determinou que sua equipe de inteligência penitenciária consolidasse, em um único relatório estratégico, as informações provenientes de diferentes fontes já documentadas, como boletins de ocorrência digitalizados, laudos técnicos de segurança, relatórios de movimentação de reeducandos e dados estatísticos de reincidência criminal. O objetivo era cruzar e reorganizar esses registros para gerar um novo documento de inteligência institucional, sem que houvesse necessidade de captar novos conhecimentos externos ou realizar entrevistas com servidores. De acordo com a teoria de gestão do conhecimento e com o modelo de Nonaka e Takeuchi, o modo de conversão do conhecimento que melhor representa essa prática é denominado:",
+  "options": [
+   "Combinação.",
+   "Externalização.",
+   "Internalização.",
+   "Socialização.",
+   "Codificação."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-58",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre os conceitos e finalidades dos indicadores no âmbito do planejamento estratégico de recursos humanos, analise as assertivas abaixo:\nI. O índice de turnover mensura a taxa de rotatividade de pessoal na organização, sendo calculado com base nas admissões e desligamentos ocorridos em determinado período. Taxas elevadas de turnover em unidades prisionais indicam instabilidade no quadro de servidores e podem comprometer a segurança operacional e a memória institucional da organização.\nII. O ROI de treinamento mensura o retorno sobre o investimento realizado em capacitação, permitindo que a organização avalie se os recursos aplicados em desenvolvimento de pessoas geraram resultados concretos para o desempenho institucional.\nIII. O indicador Time to Fill refere-se ao tempo médio que um servidor leva para atingir plena produtividade após ser admitido na organização, sendo utilizado para avaliar a eficiência dos programas de integração e onboarding institucional.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-59",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A Secretaria de Administração Penitenciária de determinado estado contratou uma solução tecnológica para gerenciar a escala de serviço dos agentes penitenciários. A ferramenta é acessada diretamente pelo navegador de internet, sem necessidade de instalação em nenhum equipamento da instituição. Toda a infraestrutura, o banco de dados, as atualizações do sistema e a manutenção são de responsabilidade da empresa fornecedora. Os servidores da Secretaria apenas realizam login e utilizam as funcionalidades disponíveis. De acordo com a teoria da tecnologia da informação e da computação em rede, a solução contratada corresponde ao modelo:",
+  "options": [
+   "IaaS (Infrastructure as a Service).",
+   "PaaS (Platform as a Service).",
+   "DaaS (Desktop as a Service).",
+   "SaaS (Software as a Service).",
+   "TaaS (Technology as a Service)."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-61",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A direção de uma unidade prisional estadual implantou o Ciclo PDCA como metodologia de melhoria contínua dos processos internos de segurança e atendimento aos reeducandos. Sobre os conceitos e a aplicação do Ciclo PDCA, analise as assertivas abaixo:\nI. O Ciclo PDCA é estruturado em quatro etapas sequenciais: Planejar, Executar, Verificar e Agir. Na etapa “Agir”, adotam-se ações corretivas ou padroniza-se o processo caso a meta tenha sido atingida.\nII. A etapa “Verificar” corresponde à fase em que a organização implementa as ações planejadas, treinando equipes e mobilizando recursos para a execução do processo, sendo a etapa de maior esforço operacional do ciclo.\nIII. O Ciclo PDCA é aplicado uma única vez por processo, encerrando-se com a padronização definitiva na etapa “Agir”. A repetição do ciclo só é recomendada quando surgem novos problemas não previstos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-62",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Secretaria de Administração Penitenciária de determinado estado identificou que seus analistas, embora tecnicamente preparados para as funções atuais, precisavam ampliar suas competências para assumir posições de maior complexidade no futuro, acompanhando o crescimento e as transformações institucionais previstas no planejamento estratégico. Para atender essa demanda, a área de gestão de pessoas estruturou uma ação educacional com foco no longo prazo, voltada não às exigências do cargo ocupado, mas à trajetória profissional de cada servidor. De acordo com Chiavenato (2014), essa ação corresponde ao conceito de:",
+  "options": [
+   "Treinamento.",
+   "Capacitação Operacional.",
+   "Desenvolvimento.",
+   "Circularização.",
+   "Onboarding."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-63",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No âmbito da teoria de Gerenciamento da Cadeia de Suprimentos, relacione a Coluna 1 à Coluna 2, associando os conceitos às suas respectivas definições.\nColuna 1\n1. Efeito Chicote (Bullwhip Effect).\n2. Fluxo de Informações.\n3. Vendor Managed Inventory.\n4. Giro de Estoque.\nColuna 2\n( ) Indicador que mensura quantas vezes o estoque é completamente renovado em determinado período, sendo utilizado para avaliar a eficiência da gestão de materiais.\n( ) Modelo de gestão em que o próprio fornecedor assume a responsabilidade pelo monitoramento e pela reposição do estoque do cliente, com base em dados de consumo compartilhados.\n( ) Fenômeno em que pequenas variações na demanda do consumidor final se amplificam progressivamente ao longo da cadeia de suprimentos, gerando distorções crescentes nos pedidos dos elos anteriores.\n( ) Conjunto de pedidos, previsões de demanda e dados de rastreamento que percorrem a cadeia de suprimentos de forma bidirecional, conectando fornecedores, operadores logísticos e clientes.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "3 – 4 – 2 – 1.",
+   "4 – 3 – 1 – 2.",
+   "3 – 4 – 1 – 2.",
+   "4 – 3 – 2 – 1.",
+   "2 – 4 – 3 – 1."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-64",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Analise as seguintes asserções e a relação proposta entre elas:\nI. Na administração pública, o princípio da Supremacia do Interesse Público diz que este prevalece sobre o interesse privado quando houver conflito entre eles. O Estado, ao agir em nome da coletividade, possui posição de superioridade jurídica em relação aos particulares.\nPORQUE\nII. O princípio da Indisponibilidade do Interesse Público confere à Administração Pública a prerrogativa de anular seus próprios atos ilegais ou revogar os inconvenientes, sem necessidade de intervenção do Poder Judiciário.\nA respeito dessas asserções, assinale a alternativa correta.",
+  "options": [
+   "As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.",
+   "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.",
+   "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+   "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+   "As asserções I e II são proposições falsas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-66",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 12.527/2011, conhecida como Lei de Acesso à Informação, define em seu art. 4º uma série de conceitos essenciais para a correta aplicação de seus dispositivos. De acordo com o referido artigo, primariedade refere-se à qualidade da informação:",
+  "options": [
+   "Que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.",
+   "Não modificada, inclusive quanto à origem, trânsito e destino.",
+   "Que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados.",
+   "Coletada na fonte, com o máximo de detalhamento possível, sem modificações.",
+   "Submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do estado."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-68",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma Secretaria de Administração Penitenciária estadual implantou um novo modelo de avaliação de desempenho para seus analistas. Nesse modelo, os gestores passaram a registrar sistematicamente os comportamentos extremos de cada servidor ao longo do período avaliativo, anotando tanto as atitudes que resultaram em desempenho notadamente superior quanto aquelas que geraram falhas ou resultados negativos relevantes. Esses registros acumulados ao longo do tempo serviram de base para a avaliação final de cada servidor. De acordo com Chiavenato (2014), o método de avaliação de desempenho descrito corresponde à:",
+  "options": [
+   "Avaliação por Incidentes Críticos.",
+   "Avaliação por Objetivos (APO).",
+   "Autoavaliação.",
+   "Avaliação 360 graus.",
+   "Avaliação por Competências."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-69",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A direção de um complexo penitenciário estadual iniciou um programa de melhoria da qualidade dos processos internos, adotando as sete ferramentas clássicas da qualidade sistematizadas por Kaoru Ishikawa (1993). Sobre o tema, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) O Diagrama de Pareto baseia-se no princípio de que 80% dos problemas são causados por 20% das causas, sendo representado por um gráfico de barras ordenadas em frequência decrescente, o que permite à gestão priorizar os problemas de maior impacto antes de atuar sobre os demais.\n( ) O Diagrama de Ishikawa, também conhecido como Espinha de Peixe, é utilizado para representar a distribuição de frequência de um conjunto de dados ao longo do tempo, permitindo identificar a variabilidade do processo e os desvios em relação à média esperada.\n( ) O Gráfico de Controle monitora a variabilidade de um processo ao longo do tempo por meio de limites estatísticos, permitindo distinguir variações naturais do processo daquelas que exigem intervenção corretiva.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – V.",
+   "F – F – V.",
+   "V – F – F."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-70",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma Secretaria de Administração Penitenciária estadual, diante de sucessivas crises de segurança e de um diagnóstico institucional que apontava falhas estruturais profundas, decidiu reformular integralmente seu modelo de gestão. Foram redefinidos os valores institucionais, a estrutura hierárquica foi descentralizada, os processos operacionais foram completamente redesenhados e um novo perfil de liderança foi exigido de todos os gestores. A mudança afetou simultaneamente a cultura, a estratégia e a estrutura da organização, alterando sua essência de forma ampla e definitiva. Quanto à amplitude, o tipo de mudança organizacional descrito corresponde à mudança:",
+  "options": [
+   "Evolucionária.",
+   "Emergente.",
+   "Incremental.",
+   "Urgente.",
+   "Transformacional."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-71",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No âmbito da Teoria Administrativa de Chiavenato (2020), relacione a Coluna 1 à Coluna 2, associando os conceitos às suas respectivas definições.\nColuna 1\n1. Eficiência.\n2. Eficácia.\n3. Efetividade.\nColuna 2\n( ) Capacidade de alcançar os resultados e objetivos propostos, independentemente dos recursos consumidos no processo.\n( ) Capacidade de gerar impacto real e duradouro na organização, verificando se os resultados alcançados produziram as transformações esperadas para o público beneficiado.\n( ) Capacidade de alcançar os objetivos com o menor consumo possível de recursos, relacionando os resultados obtidos aos meios utilizados para alcançá-los.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 3 – 2.",
+   "2 – 3 – 1.",
+   "3 – 1 – 2.",
+   "1 – 2 – 3.",
+   "2 – 1 – 3."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-72",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Conforme a teoria do Planejamento Estratégico de Oliveira (2015), analise a sentença abaixo:\nA análise de cenários consiste em projetar possíveis situações futuras que podem impactar a organização, auxiliando os gestores a antecipar riscos e oportunidades antes que se concretizem (1ª parte). A Matriz SWOT é uma ferramenta de análise do ambiente que identifica as forças e fraquezas no ambiente externo da organização, e as oportunidades e ameaças no ambiente interno (2ª parte). A Matriz GUT prioriza problemas com base em três critérios: gravidade, urgência e tendência, permitindo que a organização concentre seus esforços nos problemas de maior impacto antes de atuar sobre os demais (3ª parte).\nQuais partes estão corretas?",
+  "options": [
+   "Apenas a 1ª parte.",
+   "Apenas a 2ª parte.",
+   "Apenas a 1ª e a 3ª partes.",
+   "Apenas a 2ª e a 3ª partes.",
+   "Todas as partes."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-73",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Secretaria de Administração Penitenciária de determinado estado aprovou a execução de um projeto para implantação de câmeras de monitoramento inteligente em todas as unidades prisionais do estado. Para formalizar o início do projeto, a equipe de gestão elaborou um documento que autoriza oficialmente sua existência, define seu objetivo geral, identifica o gerente responsável e lhe confere autoridade para mobilizar os recursos humanos e financeiros necessários à sua execução. De acordo com o Guia PMBOK® (2017), esse documento é denominado:",
+  "options": [
+   "Plano de Gerenciamento do Projeto.",
+   "Estrutura Analítica do Projeto (EAP).",
+   "Relatório de Desempenho do Projeto.",
+   "Termo de Abertura do Projeto (TAP).",
+   "Plano de Gerenciamento de Riscos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-74",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante uma fiscalização rotineira em uma unidade prisional, a administração penitenciária constatou que determinada empresa fornecedora de insumos havia descumprido cláusulas contratuais relativas aos prazos de entrega. Sem necessidade de recorrer ao Poder Judiciário, a secretaria aplicou à empresa uma multa administrativa, compelindo-a indiretamente ao cumprimento de suas obrigações por meio de sanção pecuniária prevista em lei. Essa atuação da administração pública corresponde à manifestação de qual atributo do ato administrativo?",
+  "options": [
+   "Imperatividade.",
+   "Tipicidade.",
+   "Presunção de Legitimidade.",
+   "Autoexecutoriedade, em sua dimensão de Executoriedade.",
+   "Autoexecutoriedade, em sua dimensão de Exigibilidade."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-76",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a Lei nº 14.133/2021, Lei de Licitações e Contratos Administrativos, analise as assertivas abaixo:\nI. Considera-se licitante a pessoa física ou jurídica que participa ou manifesta intenção de participar de processo licitatório, sendo vedada sua equiparação ao fornecedor ou prestador de serviço que oferece proposta em atendimento à solicitação da Administração.\nII. Considera-se compra a aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, sendo considerada imediata aquela com prazo de entrega de até 60 dias da ordem de fornecimento.\nIII. Considera-se estudo técnico preliminar o documento constitutivo da primeira etapa do planejamento de uma contratação que caracteriza o interesse público envolvido e a sua melhor solução e dá base ao anteprojeto, ao termo de referência ou ao projeto básico a serem elaborados caso se conclua pela viabilidade da contratação.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-77",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme a Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, analise a sentença abaixo:\nA competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos (1ª parte). A avocação de competência atribuída a órgão hierarquicamente inferior poderá ser realizada a qualquer tempo, sem necessidade de justificativa, desde que de caráter temporário (2ª parte). Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de dez dias, podendo esse prazo ser dilatado até o dobro mediante comprovada justificação (3ª parte).\nQuais partes estão corretas?",
+  "options": [
+   "Apenas a 1ª parte.",
+   "Apenas a 2ª parte.",
+   "Apenas a 1ª e a 2ª partes.",
+   "Apenas a 2ª e a 3ª partes.",
+   "Todas as partes."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-78",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um agente público foi condenado por ato de improbidade administrativa enquadrado no art. 11 da Lei nº 8.429/1992, que trata da violação aos princípios da administração pública. De acordo com a previsão de penas da referida lei, quais são as sanções aplicáveis a essa hipótese?",
+  "options": [
+   "Perda da função pública, suspensão dos direitos políticos por até 12 anos e pagamento de multa civil equivalente ao valor do dano.",
+   "Perda dos bens acrescidos ilicitamente, suspensão dos direitos políticos por até 14 anos e proibição de contratar com o poder público por até 14 anos.",
+   "Pagamento de multa civil de até 24 vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público por prazo não superior a 4 anos.",
+   "Perda da função pública, suspensão dos direitos políticos por até 8 anos e pagamento de multa civil de até 24 vezes o valor da remuneração.",
+   "Suspensão dos direitos políticos por até 4 anos e proibição de contratar com o poder público por prazo não superior a 12 anos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-79",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O almoxarifado de um complexo penitenciário estadual armazena centenas de itens diferentes, entre medicamentos, materiais de limpeza, equipamentos de proteção individual e materiais de escritório. Diante da dificuldade de controlar todos os itens com o mesmo nível de atenção, o gestor de materiais decidiu adotar uma ferramenta que classifica os itens do estoque em três grupos, de acordo com sua representatividade em valor de consumo, permitindo concentrar o controle mais rigoroso nos itens que representam a maior parcela do investimento em estoque, mesmo que correspondam a uma pequena quantidade de itens. Qual é a ferramenta descrita?",
+  "options": [
+   "Inventário Rotativo.",
+   "Matriz GUT.",
+   "Diagrama de Ishikawa.",
+   "Estoque de Segurança.",
+   "Curva ABC."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsadm-2026-80",
+  "exam": "policiapenalrsadm",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Administração",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O sistema de gestão penitenciária de determinado estado registra automaticamente a transferência de um reeducando de uma unidade prisional para outra. Essa operação envolve simultaneamente a baixa do reeducando na unidade de origem e sua inclusão na unidade de destino. Durante uma queda de energia, o sistema foi interrompido no meio da operação, gerando o risco de que o reeducando constasse como baixado na unidade de origem sem ter sido incluído na unidade de destino. Para evitar esse tipo de inconsistência, o banco de dados foi configurado para garantir que essa operação seja executada por completo ou revertida integralmente, como se nunca tivesse sido iniciada. A propriedade ACID que assegura esse comportamento é:",
+  "options": [
+   "Atomicidade.",
+   "Consistência.",
+   "Isolamento.",
+   "Durabilidade.",
+   "Disponibilidade."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.001_Analista_de_Policia_Penal_Administracao_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ }
+]

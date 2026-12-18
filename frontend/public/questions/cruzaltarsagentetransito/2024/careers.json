@@ -1,0 +1,94 @@
+[
+ {
+  "id": "cruzaltarsagentetransito-2024-32",
+  "exam": "cruzaltarsagentetransito",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Fiscal de Trânsito",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Assinale a alternativa que apresenta a negação da proposição composta “Manoel trabalha na padaria e Ângela não gosta de bolo”.",
+  "options": [
+   "Manoel não trabalha na padaria ou Ângela não gosta de bolo.",
+   "Manoel não gosta de bolo ou Ângela não trabalha na padaria.",
+   "Manoel não trabalha na padaria ou Ângela gosta de bolo.",
+   "Manoel não trabalha na padaria e Ângela gosta de bolo.",
+   "Manoel não trabalha na padaria e Ângela não gosta de bolo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0863.052_Agente_Fiscal_de_Transito_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/863/publico/Gabarito_Oficial_863_672d2760364dc.pdf"
+ },
+ {
+  "id": "cruzaltarsagentetransito-2024-33",
+  "exam": "cruzaltarsagentetransito",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Fiscal de Trânsito",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma disjunção só é falsa quando:",
+  "options": [
+   "As proposições simples envolvidas forem verdadeiras.",
+   "A primeira proposição simples envolvida for falsa.",
+   "A segunda proposição simples envolvida for falsa.",
+   "As proposições envolvidas forem falsas.",
+   "A primeira proposição simples for verdadeira e a segunda for falsa."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0863.052_Agente_Fiscal_de_Transito_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/863/publico/Gabarito_Oficial_863_672d2760364dc.pdf"
+ },
+ {
+  "id": "cruzaltarsagentetransito-2024-34",
+  "exam": "cruzaltarsagentetransito",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Fiscal de Trânsito",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Quanto às funções lógicas, analise as assertivas a seguir e assinale a alternativa correta.\nI. Tautologias: o resultado é sempre verdadeiro em todos os casos.\nII. Contradições: o resultado é sempre falso em todos os casos.\nIII. Contingências: o resultado admite verdadeiro e falso.",
+  "options": [
+   "Todas as assertivas estão corretas.",
+   "Todas as assertivas estão incorretas.",
+   "Apenas as assertivas I e II estão corretas.",
+   "Apenas as assertivas I e III estão corretas.",
+   "Apenas as assertivas II e III estão corretas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0863.052_Agente_Fiscal_de_Transito_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/863/publico/Gabarito_Oficial_863_672d2760364dc.pdf"
+ },
+ {
+  "id": "cruzaltarsagentetransito-2024-35",
+  "exam": "cruzaltarsagentetransito",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Fiscal de Trânsito",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Com base nas seguintes proposições, qual das alternativas abaixo apresenta uma operação lógica cujo resultado final é falso?\n• p = v\n• q = f\n• r = f\n• s = v",
+  "options": [
+   "p v q",
+   "q → r",
+   "s ↔ p",
+   "p ^ s",
+   "p → r"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0863.052_Agente_Fiscal_de_Transito_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/863/publico/Gabarito_Oficial_863_672d2760364dc.pdf"
+ }
+]

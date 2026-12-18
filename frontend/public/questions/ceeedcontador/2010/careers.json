@@ -1,0 +1,352 @@
+[
+ {
+  "id": "ceeedcontador-2010-21",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com a Lei das Sociedades por Ações, atualmente em vigor, os direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens, devem ser registrados no grupo de contas do Ativo denominado:",
+  "options": [
+   "Circulante.",
+   "Bens Incorpóreos.",
+   "Imobilizado.",
+   "Diferido.",
+   "Realizável a Longo Prazo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-22",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os Princípios Fundamentais de Contabilidade, normatizados pelo Conselho Federal de Contabilidade, são de observância obrigatória no exercício da profissão do Contador e, portanto, devem ser de pleno domínio do profissional. Um desses princípios é o que se refere, simultaneamente, à tempestividade e à integridade do registro do patrimônio e das suas mutações, determinando que este seja feito de imediato e com a extensão correta, independentemente das causas que as originaram. Esse é o Princípio da",
+  "options": [
+   "Competência.",
+   "Continuidade.",
+   "Oportunidade.",
+   "Prudência.",
+   "Simultaneidade."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-24",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na entidade ABC, a folha de pagamento de seus empregados, no mês de dezembro, foi de R$ 10.000,00, dos quais foram descontados 11% a título de contribuição previdenciária, e mais R$ 900,00 em favor da associação dos empregados. O valor líquido da folha de pagamento foi pago no próprio mês de dezembro, enquanto que os descontos somente foram repassados aos respectivos favorecidos em janeiro do ano seguinte. Desconsiderando quaisquer outros cálculos e valores relacionados à folha de pagamento, ou seja, levando em conta apenas os fatos e valores citados, está correto afirmar que a repercussão do registro contábil, no exercício encerrado em 31 de dezembro, foi uma redução patrimonial de R$",
+  "options": [
+   "8.000,00, se a entidade adota o regime de caixa.",
+   "8.000,00, se a entidade adota o regime de competência.",
+   "8.900,00, se a entidade adota o regime de caixa.",
+   "8.900,00, se a entidade adota o regime de competência.",
+   "10.000,00, se a entidade adota o regime de caixa."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-25",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com o Princípio da Competência, as receitas e despesas devem ser incluídas na apuração do resultado do período em que ocorrerem, sempre simultaneamente quando se correlacionarem, independente de recebimento ou pagamento. Para efeito desse princípio, as receitas consideram-se realizadas:\nI. Nas transações com terceiros, quando estes efetuarem o pagamento ou assumirem compromisso firme de efetivá-lo, quer pela investidura na propriedade de bens anteriormente pertencentes à entidade, quer pela fruição de serviços por esta prestados.\nII. Quando houver extinção parcial ou total de um ativo, qualquer que seja o motivo, sem o desaparecimento concomitante de um passivo de valor igual ou maior.\nIII. Pela geração natural de novos ativos, independentemente de intervenção de terceiros.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-26",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A legislação societária vigente estabelece as normas gerais sobre as demonstrações financeiras das companhias, inclusive quanto ao agrupamento e à classificação dos elementos patrimoniais. De acordo com essas normas, por exemplo, numa companhia cujo único objeto explorado seja a prestação do serviço público de energia elétrica, devem ser classificados no Ativo Circulante os direitos realizáveis",
+  "options": [
+   "no curso do exercício social subseqüente e as aplicações de recursos em despesas do exercício seguinte.",
+   "derivados de adiantamentos a diretores e a acionistas da companhia.",
+   "relativos a adiantamentos a acionistas e a participantes no lucro da companhia.",
+   "referentes a empréstimos a diretores e a participantes no lucro da companhia.",
+   "derivados de empréstimos a diretores e a acionistas da companhia."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-27",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com as novas e vigentes normas que regem a elaboração das demonstrações financeiras das companhias (mais precisamente o que prevê a Lei 11.638/2007), apenas uma das contas a seguir relacionadas não deve figurar no Patrimônio Líquido. Assinale a alternativa que corresponda a essa conta.",
+  "options": [
+   "Reservas de Capital.",
+   "Capital Social.",
+   "Ajustes de Avaliação Patrimonial.",
+   "Lucros Acumulados.",
+   "Prejuízos Acumulados."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-28",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma das inovações da Lei 11.638/2007 foi a exigência da Demonstração dos Fluxos de Caixa. Entretanto, nem todas as companhias estão obrigadas a elaborar e publicar tal demonstração. A lei dispensa dessa obrigatoriedade as companhias fechadas com patrimônio, na data do balanço, inferior a R$",
+  "options": [
+   "240.000,00.",
+   "360.000,00.",
+   "500.000,00.",
+   "1.000.000,00.",
+   "2.000.000,00."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-29",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As notas explicativas às demonstrações financeiras, nos termos da legislação societária vigente, visam a fornecer informações adicionais às demonstrações, não evidenciadas nestas e consideradas necessárias a uma mais adequada apresentação. Nesse sentido, as notas explicativas devem informar, por exemplo:\nI. Os investimentos em outras sociedades, quando estes não forem relevantes.\nII. Os ônus reais constituídos sobre elementos do ativo, as garantias prestadas a terceiros e outras responsabilidades eventuais ou contingentes.\nIII. A taxa de juros, as datas de vencimento e as garantias das obrigações de curto prazo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-30",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Na demonstração do resultado do exercício de uma companhia prestadora de serviço cujo faturamento bruto foi de R$ 1.200.000,00, está evidenciado que as deduções da receita bruta correspondem a um montante equivalente a 25% de tudo que foi faturado pela empresa. Também está demonstrado que, sobre aquela mesma base de cálculo, o custo dos serviços prestados corresponde a 45% e das despesas operacionais a 15%. Com base nisso, a receita líquida que consta na referida demonstração é de R$",
+  "options": [
+   "180.000,00.",
+   "360.000,00.",
+   "720.000,00.",
+   "900.000,00.",
+   "1.020.000,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-32",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Relacione os conceitos de Contabilidade Financeira e de Contabilidade de Custos com suas respectivas descrições.\n( ) Custo\n( ) Desembolso\n( ) Despesa\n( ) Doação\n( ) Perda\n1. Gasto voluntário efetuado sem intenção de obtenção de receita e sem qualquer ligação com as atividades para as quais a empresa foi criada.\n2. Pagamento de parte ou do total adquirido, elaborado ou comercializado; ou seja, a parcela ou o todo que foi pago.\n3. Parcela do gasto que é aplicada na produção de bens ou serviços ou em qualquer outra função do processo produtivo; esse valor é desembolsado ou não.\n4. Parcela do gasto desligada das atividades de elaboração dos bens e serviços, ou seja, independente do processo produtivo. São gastos decorrentes do consumo de bens e serviços ocorrido na obtenção de receitas.\n5. Gasto involuntário e anormal que ocorre sem intenção de obtenção de receita, tais como parcelas de matéria-prima perdida em acidentes, como inundações e incêndios.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é",
+  "options": [
+   "1 – 2 – 3 – 4 – 5.",
+   "2 – 3 – 4 – 5 – 1.",
+   "3 – 2 – 4 – 1 – 5.",
+   "4 – 1 – 2 – 3 – 5.",
+   "5 – 4 – 3 – 2 – 1."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-34",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Para responder as questões 33 e 34, considere que, no último mês de maio, determinada empresa vendeu 250 unidades da mercadoria que produz, obtendo um lucro de R$4,00 por unidade"
+   }
+  ],
+  "statement": "Com base nos valores apurados no período, quantas unidades do produto precisam ser vendidas para a empresa atingir o ponto de equilíbrio?",
+  "options": [
+   "40.",
+   "50.",
+   "75.",
+   "125.",
+   "500."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-35",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O planejamento do trabalho de auditoria interna deve considerar todos os fatores relevantes para sua execução. Considere os seguintes aspectos necessários para a execução da auditoria interna.\nI. O conhecimento detalhado dos sistemas contábil e de controles internos da entidade bem como de seu grau de confiabilidade.\nII. Os recursos técnicos, materiais ou imateriais, desconsiderando plenamente o trabalho de outros auditores.\nIII. O foco na entidade auditada, não incluindo, no planejamento, as relações desta com entidades associadas ou partes relacionadas em nenhuma hipótese.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-38",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O custo das mercadorias vendidas de uma empresa comercial, em determinado ano, foi de R$234.000,00. O estoque de mercadorias, no início daquele ano era de R$ 3.600,00; e, no final, de R$4.800,00. No ano seguinte, o custo das mercadorias vendidas foi de R$246.000,00 e, no final do ano, o estoque era de R$5.400,00. Em relação à rotação dos estoques da empresa, pode-se concluir que,",
+  "options": [
+   "no primeiro ano, a rotação dos estoque foi maior que no ano seguinte.",
+   "no segundo ano, o prazo médio de estoque foi superior a 48 dias.",
+   "no primeiro ano, o prazo médio de estoque foi inferior a 6 dias.",
+   "no segundo ano, o prazo médio de estoque foi menor que no primeiro.",
+   "no primeiro ano, o prazo médio de estoque superior a 7 dias."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-40",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O relatório do auditor interno é o produto final dos trabalhos desenvolvidos em uma entidade, que deve ser elaborado de acordo com as normas do Conselho Federal de Contabilidade. Assinale a alternativa que apresenta uma das normas para produção de relatório.\nEntre as disposições das referidas normas pode ser citada a seguinte:",
+  "options": [
+   "A responsabilidade técnica pelo relatório do auditor interno deve ser de profissional habilitado junto ao Conselho Regional de Contabilidade, seja ele Contador ou Técnico em Contabilidade.",
+   "Ao auditor interno é vedado mencionar, no seu relatório, quando for o caso, as áreas não examinadas, independentemente dos motivos pelos quais não as contemplou.",
+   "No relatório, o auditor interno comunica os trabalhos realizados, suas conclusões, recomendações e as providências a serem tomadas pelos acionistas.",
+   "O relatório do auditor interno não é confidencial e deve ser disponibilizado ao público em geral, especialmente aos acionistas, antes de ser apresentado para a pessoa que o tenha solicitado.",
+   "O relatório deve ser redigido com objetividade e imparciabilidade, de forma a expressar claramente os resultados dos trabalhos realizados."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ },
+ {
+  "id": "ceeedcontador-2010-44",
+  "exam": "ceeedcontador",
+  "year": 2010,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Um ativo não-corrente (ou grupo de ativo), segundo as normas internacionais de contabilidade (IFRS), deve ser classificado como mantido para venda nas situações em que o seu valor será recuperado por meio de uma transação de venda, ao invés de ser recuperado por meio de seu uso, bem como nas situações em que o ativo está disponível para venda imediata nas condições atuais e, ainda, sua venda é altamente provável.\nEm relação a esses ativos (ou grupo de ativos), classificados como mantidos para venda, as referidas normas estabelecem, também, que:\nI. Devem ser mensurados pelo menor valor entre o valor contábil e o valor justo menos o custo para vendê-los.\nII. Continuam sofrendo depreciação normalmente até a data de sua realização (venda).\nIII. Devem ser apresentados separadamente no balanço patrimonial.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0133_009.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=133"
+ }
+]

@@ -1,0 +1,937 @@
+[
+ {
+  "id": "imbersmanutencao-2025-1",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é o tema principal abordado pelo texto?",
+  "options": [
+   "Dicas de organização do ambiente de trabalho.",
+   "Economia na compra de produtos de limpeza.",
+   "Maneiras para reaproveitar alimentos vencidos.",
+   "Como fazer uma faxina de final de ano em casa.",
+   "Dicas para divisão de tarefas no trabalho durante o carnaval."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-2",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assim como “organizado”, qual palavra é escrita corretamente com a letra “z”?",
+  "options": [
+   "Aprendi_ado.",
+   "Ca_o.",
+   "Apre_entador.",
+   "Ca_ebre.",
+   "Ca_amento."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-4",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual alternativa abaixo apresenta um sinônimo (palavra de mesmo sentido) da palavra “antigo”?",
+  "options": [
+   "Novo.",
+   "Recente.",
+   "Atual.",
+   "Moderno.",
+   "Velho."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-5",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “renovação” poderia ser substituída por qual palavra sem alterar o seu sentido?",
+  "options": [
+   "Fracasso.",
+   "Vergonha.",
+   "Recomeço.",
+   "Encerramento.",
+   "Término."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-6",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em relação à palavra “esponja”, é correto afirmar que:",
+  "options": [
+   "Sua separação silábica é es-po-n-ja.",
+   "É uma palavra trissílaba.",
+   "Sua sílaba tônica (sílaba mais forte) é “es”.",
+   "Contém 5 fonemas.",
+   "Contém 4 vogais e 3 consoantes."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-7",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assim como “lâmpada”, qual palavra abaixo é corretamente escrita com acento?",
+  "options": [
+   "Xicara.",
+   "Quarto.",
+   "Garagem.",
+   "Jardim.",
+   "Caneca."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-8",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “vassoura” tem, em relação a letras e fonemas:",
+  "options": [
+   "8 letras e 3 fonemas.",
+   "7 letras e 7 fonemas.",
+   "7 letras e 8 fonemas.",
+   "8 letras e 7 fonemas.",
+   "8 letras e 9 fonemas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-9",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale alternativa que apresenta uma palavra que contém dígrafo.",
+  "options": [
+   "Tapetes.",
+   "Cortinas.",
+   "Azulejo.",
+   "Cômodo.",
+   "Banheiro."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-10",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assim como “faxina”, qual palavra abaixo é corretamente escrita com “x”?",
+  "options": [
+   "Ca__orro.",
+   "Cai__ote.",
+   "Mo__ila.",
+   "Borra__a.",
+   "__urrasqueira."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-12",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta o verbo “limpar” corretamente conjugado no pretérito perfeito.",
+  "options": [
+   "Eu limpo.",
+   "Tu limparás.",
+   "Ele limpou.",
+   "Nós limparemos.",
+   "Eles limpavam."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-13",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta corretamente as palavras em ordem alfabética.",
+  "options": [
+   "Cortina – persiana – tapete.",
+   "Persiana – cortina – tapete.",
+   "Tapete – cortina – persiana.",
+   "Persiana – tapete – cortina.",
+   "Tapete – persiana – cortina."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-15",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas para fazer uma faxina de final de ano"
+   },
+   {
+    "text": "Por Sonhar e Morar"
+   },
+   {
+    "text": "O final do ano é um bom momento para renovar as energias e deixar tudo organizado para o novo ano que vai começar. Além de pensar nos planos e nos sonhos, muitas pessoas aproveitam para fazer uma grande faxina na casa. Essa limpeza não é só tirar poeira: ela ajuda a jogar fora o que não serve mais, abrir espaço para o novo e trazer uma sensação de renovação."
+   },
+   {
+    "text": "Antes de começar, é importante fazer um pequeno planejamento. É útil fazer uma lista dos cômodos e das tarefas, como limpar janelas, arrumar armários ou lavar tapetes. Também é bom separar os materiais de limpeza, como panos baldes esponjas, vassouras, produtos e sacos de lixo. Quando a faxina é grande, vale dividir o trabalho em etapas ou em vários dias."
+   },
+   {
+    "text": "Esse também é um bom momento para desapegar. Comece vendo roupas, sapatos e objetos que não são mais usados. O que estiver em bom estado pode ser doado para outras pessoas. Depois, veja também livros, utensílios, eletrônicos e papéis que podem ser organizados, reciclados ou descartados."
+   },
+   {
+    "text": "Para facilitar, comece pelos cômodos que dão mais trabalho: a cozinha e o banheiro. Na cozinha, limpe os armários, veja alimentos vencidos, lave azulejos, tire a gordura do fogão e limpe geladeira e micro-ondas. No banheiro, limpe azulejos, torneiras, rejuntes e o box do chuveiro."
+   },
+   {
+    "text": "Alguns detalhes podem passar despercebidos no dia a dia, como vidros das janelas, persianas, lustres, lâmpadas, cantinhos dos móveis, cortinas e tapetes. Eles também precisam ser limpos para deixar a casa bem arrumada."
+   },
+   {
+    "text": "Se houver outras pessoas na casa, é bom dividir as tarefas. Assim, o trabalho fica mais rápido e mais leve para todos. Cada pessoa pode ajudar com uma parte da faxina, como arrumar um cômodo, limpar janelas ou organizar armários."
+   },
+   {
+    "text": "(Disponível em: sonharemorar.mrv.com.br/faxina-de-final-de-ano/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual palavra abaixo está escrita corretamente?",
+  "options": [
+   "Defícil.",
+   "Lijeiro.",
+   "Cançado.",
+   "Anciedade.",
+   "Higiene."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-22",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Qual é o um dos pilares da Lei Maria da Penha?",
+  "options": [
+   "A garantia de direitos trabalhistas para mulheres vítimas de violência, apenas.",
+   "A criação de Juizados de Violência Doméstica e Familiar contra a Mulher.",
+   "A implementação de políticas de segurança pública focadas em crimes cibernéticos.",
+   "A revisão de tratados internacionais sobre direitos humanos.",
+   "A regulamentação do uso de armas de fogo para defesa pessoal."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-23",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Eduarda, vítima de violência doméstica, sofreu lesões que a levaram a buscar atendimento médico emergencial no SUS. Após o tratamento, surgiu a discussão sobre quem deveria arcar com os custos dos serviços de saúde prestados. De acordo com a Lei Maria da Penha, qual é a responsabilidade do agressor em relação a esses custos?",
+  "options": [
+   "O agressor não tem responsabilidade financeira pelos custos de saúde da vítima.",
+   "O agressor é obrigado a ressarcir o SUS pelos custos relativos aos serviços de saúde prestados.",
+   "A responsabilidade é exclusiva do Estado, sem ônus para o agressor.",
+   "O agressor deve pagar diretamente à vítima os custos de saúde, sem envolver o SUS.",
+   "O ressarcimento é opcional e depende da decisão judicial."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-24",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o Estatuto Nacional da Igualdade Racial, na produção de filmes e programas para televisão, deverá ser adotada qual prática?",
+  "options": [
+   "A valorização exclusiva de atores e técnicos de origem europeia.",
+   "A vedação de qualquer menção à diversidade étnica.",
+   "A priorização de equipes de produção estrangeiras.",
+   "Conferir oportunidades de emprego para atores, figurantes e técnicos negros.",
+   "A exigência de que todos os personagens sejam de uma única etnia."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-25",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Em uma roda de conversa sobre a cultura afro-brasileira, um grupo de jovens capoeiristas discutia a importância de sua arte. Eles se perguntavam se a capoeira tinha um reconhecimento legal que garantisse sua valorização. De acordo o Estatuto Nacional da Igualdade Racial, como a capoeira é reconhecida e protegida pelo Poder Público?",
+  "options": [
+   "Como um bem de natureza imaterial e de formação da identidade cultural brasileira.",
+   "Como um esporte olímpico de criação nacional.",
+   "Exclusivamente como uma luta marcial.",
+   "Como uma manifestação cultural de matriz africana a ser incentivada, mas sem proteção legal específica.",
+   "Como um esporte de criação nacional, mas sem reconhecimento como bem imaterial."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-31",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um número foi decomposto e resultou na seguinte soma: 3.000 + 70 + 2. Que número é este?",
+  "options": [
+   "372",
+   "3.072",
+   "3.702",
+   "3.720",
+   "2.730"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-32",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcos e seu filho estão preenchendo um álbum de figurinhas de futebol. Eles já colaram 72 figurinhas e ainda faltam 122 para completar o álbum. Quantas figurinhas são necessárias para que o álbum fique completo?",
+  "options": [
+   "194.",
+   "184.",
+   "142.",
+   "50.",
+   "40."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-33",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considerando um mês de 30 dias, quantos dias representam 2/5 do mês?",
+  "options": [
+   "6 dias.",
+   "8 dias.",
+   "10 dias.",
+   "12 dias.",
+   "15 dias."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-34",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é a metade do mínimo múltiplo comum entre os números 2 e 6?",
+  "options": [
+   "2.",
+   "3.",
+   "5.",
+   "6.",
+   "7."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-35",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Cris coloca 2,5 colheres de achocolatado no leite de seus filhos. Sabendo que Cris tem 3 filhos e que eles tomam achocolatado 2 vezes por dia, quantas colheres de achocolatado ela utiliza por dia?",
+  "options": [
+   "20 colheres.",
+   "18 colheres.",
+   "15,5 colheres.",
+   "15 colheres.",
+   "7,5 colheres."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-36",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual número a seguir é múltiplo natural do número 50?",
+  "options": [
+   "10.",
+   "20.",
+   "30.",
+   "40.",
+   "50."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-37",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Sabendo que Maria tem 16 anos, como se representa a idade dela no sistema de numeração romano?",
+  "options": [
+   "XVI",
+   "VVVI",
+   "IVX",
+   "IXV",
+   "IVVV"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-38",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é o resultado da expressão numérica abaixo?\n12 x 3 + 1",
+  "options": [
+   "7.",
+   "16.",
+   "37.",
+   "48.",
+   "72."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersmanutencao-2025-39",
+  "exam": "imbersmanutencao",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Oficial Geral de Manutenção",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O valor que corresponde a “x” na sequência a seguir é:\n13, 18, 23, 28, x ...",
+  "options": [
+   "31.",
+   "32.",
+   "33.",
+   "34.",
+   "35."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.072_Oficial_Geral_de_Manutencao_ALF_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ }
+]

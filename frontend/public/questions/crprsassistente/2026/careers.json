@@ -1,0 +1,370 @@
+[
+ {
+  "id": "crprsassistente-2026-32",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um assistente administrativo de uma autarquia é responsável por acompanhar o controle de materiais de escritório utilizados nas atividades administrativas, como formulários de registro profissional, papel timbrado e materiais de expediente. Para evitar falta de materiais ou excesso de compras, ele passa a aplicar conceitos básicos de gestão de estoques. Nesse sentido, analise as assertivas a seguir:\nI. A gestão de estoques busca equilibrar dois objetivos principais: garantir a disponibilidade de materiais quando necessários e, ao mesmo tempo, minimizar os custos de armazenagem e manutenção do estoque.\nII. O estoque de segurança é uma quantidade adicional de itens mantida no estoque com o objetivo de reduzir o risco de falta de produtos causado por variações na demanda ou atrasos no fornecimento.\nIII. No sistema de controle de estoque denominado PEPS (Primeiro que Entra, Primeiro que Sai), os itens mais recentemente adquiridos são os primeiros a serem utilizados ou distribuídos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-34",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante suas atividades em um órgão público, um assistente administrativo auxilia na preparação de documentos relacionados a decisões administrativas, como concessão de licenças, aplicação de sanções administrativas e expedição de certidões. Ao estudar noções de Direito Administrativo para compreender melhor essas atividades, ele revisa alguns conceitos sobre atos administrativos. Nesse sentido, analise as assertivas a seguir e assinale V, se verdadeiras, ou F, se falsas.\n( ) Ato administrativo é a manifestação unilateral da Administração Pública que produz efeitos jurídicos, com o objetivo de atender ao interesse privado.\n( ) Atos administrativos possuem atributos próprios, tais como a imperatividade e a autoexecutoriedade.\n( ) Todo ato administrativo é irrevogável, mas pode ser anulado pela própria Administração Pública após sua edição.\n( ) A presunção de legitimidade dos atos administrativos significa que eles são considerados válidos até prova em contrário.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F – V.",
+   "V – V – F – F.",
+   "V – F – V – F.",
+   "F – V – F – V.",
+   "F – F – V – V."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-35",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante suas atividades em um conselho profissional, um assistente administrativo observa que determinados servidores têm autoridade para fiscalizar o cumprimento de normas profissionais e aplicar penalidades administrativas quando identificadas irregularidades. Essa atuação decorre de prerrogativas conferidas à Administração Pública para garantir o interesse coletivo. Nesse contexto, assinale a alternativa correta sobre os poderes administrativos.",
+  "options": [
+   "O poder hierárquico permite à Administração Pública aplicar sanções a particulares que descumprem normas administrativas.",
+   "O poder disciplinar refere-se à organização interna da Administração Pública, sem relação com sanções.",
+   "O poder vinculado ocorre quando o administrador possui liberdade para decidir conforme sua conveniência e oportunidade.",
+   "O poder regulamentar permite que a Administração Pública crie leis com a mesma força jurídica das aprovadas pelo Poder Legislativo.",
+   "O poder de polícia permite à Administração Pública restringir ou condicionar o exercício de direitos individuais em benefício do interesse público."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-36",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante a rotina de trabalho em um órgão público, um administrador auxilia na organização das atividades de um setor, definindo responsabilidades, distribuindo atividades entre os membros da equipe e estruturando os recursos necessários para executá-las. No contexto do processo administrativo, essa atividade está relacionada principalmente à função de:",
+  "options": [
+   "Planejamento.",
+   "Organização.",
+   "Liderança.",
+   "Controle.",
+   "Avaliação."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-37",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Durante a elaboração de um relatório, um assistente administrativo de um órgão estadual busca seguir rigorosamente as normas de redação oficial. Ele se certifica de que a linguagem técnica utilizada permita a perfeita compreensão da ideia, evita o emprego de sinonímia com propósito meramente estilístico e revisa cada expressão para garantir que não haja margem para interpretações ambíguas. Considerando o Manual de Redação da Presidência da República (2018), o assistente está aplicando o atributo da:",
+  "options": [
+   "Impessoalidade.",
+   "Concisão.",
+   "Precisão.",
+   "Formalidade.",
+   "Clareza."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-38",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante a análise de documentos administrativos, um assistente administrativo percebe que determinado servidor público utilizou recursos institucionais para fins particulares, obtendo vantagem indevida em razão do cargo. A situação foi encaminhada para apuração com base na Lei de Improbidade Administrativa, Lei nº 8.429/1992. Com base nessa Lei e suas alterações, assinale a alternativa correta.",
+  "options": [
+   "A Lei tem como destinatários principais os servidores públicos efetivos da administração direta, aplicando-se de forma limitada a agentes de outros vínculos funcionais.",
+   "A configuração de ato de improbidade administrativa depende da demonstração de prejuízo financeiro ao erário, sendo esse elemento indispensável para a responsabilização do agente.",
+   "As sanções por improbidade administrativa podem ser aplicadas diretamente pela autoridade administrativa competente, após a conclusão de processo administrativo disciplinar.",
+   "A prática de ato de improbidade administrativa exige a comprovação de dolo do agente público.",
+   "A Lei disciplina as condutas ímprobas com foco nos atos que importam enriquecimento ilícito, sendo as demais categorias tratadas em legislação complementar."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-41",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre os conceitos relacionados à administração de materiais e à logística, analise as assertivas abaixo:\nI. A logística reversa envolve o retorno de produtos, embalagens e materiais usados do consumidor aos pontos de coleta ou de reciclagem, visando à redução de resíduos e à sustentabilidade.\nII. A cadeia de suprimentos (supply chain) integra empresas, fornecedores, transportadoras, clientes, sistemas de informação, entre outros, em um fluxo contínuo de materiais, informação e valor.\nIII. Entre os indicadores de desempenho logístico, estão as métricas como giro de estoque, custo de estoque, custo de transporte, tempo de ciclo de pedido e taxa de ruptura.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-42",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em um órgão público, um assistente administrativo reorganizou o processo de solicitação de materiais de escritório. Ele padronizou formulários, reduziu retrabalhos e passou a utilizar melhor os recursos disponíveis, com menor gasto de tempo e menor desperdício de materiais. Nos conceitos básicos da Administração, essa situação está relacionada principalmente ao conceito de:",
+  "options": [
+   "Planejamento.",
+   "Eficiência.",
+   "Efetividade.",
+   "Eficácia.",
+   "Liderança."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-43",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, Nova Lei de Licitações e Contratos Administrativos, fase de ________ é o momento em que a Administração verifica a capacidade jurídica, econômico‑financeira e técnica e a regularidade fiscal do licitante declarado vencedor, assegurando sua aptidão para celebrar o contrato. Já a fase ________ é destinada à apresentação e à análise de recursos administrativos contra atos da licitação, mantendo suspensos os efeitos até sua apreciação. Por fim, a fase ________ é o ato da autoridade competente que confirma a lisura do procedimento e consagra o resultado da licitação, tornando-o definitivo.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "julgamento – recursal – de homologação",
+   "habilitação – recursal – de homologação",
+   "homologação – de habilitação – recursal",
+   "julgamento – de habilitação– recursal",
+   "habilitação – de homologação – de julgamento"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-44",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um órgão público pretende contratar uma solução tecnológica inovadora para integrar diversos sistemas institucionais, melhorar o atendimento ao público e incorporar recursos de inteligência artificial. No entanto, a Administração reconhece que ainda não possui clareza sobre qual seria a melhor solução técnica disponível no mercado. Assim, decide realizar um procedimento em que empresas previamente selecionadas possam apresentar propostas e contribuir tecnicamente para a definição da melhor alternativa antes da apresentação das propostas finais. De acordo com a Lei nº 14.133/2021, a modalidade de licitação mais adequada para essa situação é:",
+  "options": [
+   "Pregão.",
+   "Concorrência.",
+   "Concurso.",
+   "Leilão.",
+   "Diálogo competitivo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-45",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 14.133/2021 prevê instrumentos auxiliares que apoiam os processos de licitação e contratação pública, tornando-os mais eficientes e organizados. Sobre esses instrumentos, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) O Procedimento de Manifestação de Interesse (PMI) permite que particulares apresentem estudos, projetos ou levantamentos que possam subsidiar futuras contratações públicas.\n( ) O Sistema de Registro de Preços (SRP) é utilizado quando a Administração pretende credenciar diversos fornecedores interessados em prestar determinado serviço, permitindo a contratação de todos os que atenderem aos requisitos estabelecidos.\n( ) O credenciamento é o instrumento utilizado para registrar preços de bens ou serviços para contratações futuras, sem obrigatoriedade de contratação imediata.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F.",
+   "V – F – V.",
+   "V – V – F.",
+   "F – V – F.",
+   "F – F – V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-46",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre as disposições gerais da Lei de Acesso à Informação, Lei nº 12.527/2011, analise as assertivas abaixo:\nI. Primariedade diz respeito à qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.\nII. Autenticidade diz respeito à qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações.\nIII. Integridade diz respeito à qualidade da informação não modificada, inclusive quanto à origem, ao trânsito e ao destino.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-47",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Durante suas atividades em um órgão público, um assistente administrativo recebe um memorando eletrônico com orientações sobre novos procedimentos internos. Ao ler a mensagem, ele interpreta o conteúdo e compreende as instruções que deverão ser aplicadas no setor. No processo de comunicação, a etapa em que o receptor interpreta e atribui significado à mensagem recebida é denominada:",
+  "options": [
+   "Feedback.",
+   "Codificação.",
+   "Decodificação.",
+   "Canal.",
+   "Ruído."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-48",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A diretoria de uma empresa identificou a necessidade de comunicar uma reestruturação organizacional que afetará diferentes setores, implicando realocação de equipes, alteração de cargos e redefinição de responsabilidades. O gestor de RH, ciente de que a medida pode gerar insegurança e resistência entre os colaboradores, propõe que a comunicação seja feita em etapas: primeiro, um encontro presencial com as lideranças intermediárias para alinhamento estratégico; posteriormente, a formalização das mudanças por escrito a todos os colaboradores. Durante esse processo, boatos sobre possíveis demissões em massa começam a circular entre os funcionários, amplificando a ansiedade e o clima de incerteza no ambiente de trabalho. Considerando esse cenário, assinale a alternativa que descreve, correta e respectivamente, a estratégia proposta pelo gestor de RH e o fenômeno paralelo identificado.",
+  "options": [
+   "A proposta configura exclusivamente comunicação horizontal, uma vez que o alinhamento com lideranças intermediárias pressupõe troca entre pares; o fenômeno paralelo caracteriza comunicação descendente não estruturada.",
+   "A proposta utiliza comunicação descendente combinada com formalização escrita, respeitando os fluxos hierárquicos; o fenômeno paralelo representa a comunicação informal.",
+   "A proposta configura comunicação ascendente; o fenômeno paralelo representa ruído semântico originado nos canais formais de comunicação.",
+   "A proposta adota comunicação informal estruturada no encontro presencial com lideranças; a formalização posterior configura comunicação ascendente, e o fenômeno paralelo representa falha exclusiva nos canais verticais.",
+   "A comunicação presencial com lideranças prevista na proposta caracteriza comunicação horizontal; e o fenômeno paralelo decorre de ruído físico nos canais organizacionais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-49",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Um servidor público atende cidadãos em um balcão de atendimento, seguindo procedimentos alinhados às boas práticas de atendimento ao público. Em sua rotina, ele busca garantir um atendimento ético, organizado e padronizado para todas as pessoas, não recorrendo à burocracia excessiva. Considerando as técnicas de atendimento ao público, analise as assertivas abaixo sobre procedimentos profissionais:\nI. Utilizar linguagem técnica, com siglas e termos jurídico‑administrativos, é recomendável para demonstrar capacidade técnica do servidor e conferir maior segurança jurídica às orientações.\nII. Ouvir com atenção o cidadão, permitindo que ele termine de falar, sem interrupções, e buscando compreender sua necessidade real, é uma prática essencial nos procedimentos profissionais de atendimento.\nIII. Encaminhar corretamente o usuário ao setor competente, informando claramente quais documentos devem ser apresentados e o local em que deve procurar o serviço, faz parte dos procedimentos profissionais padronizados de atendimento ao público.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ },
+ {
+  "id": "crprsassistente-2026-50",
+  "exam": "crprsassistente",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Assistente Administrativo",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Durante suas atividades em um conselho profissional, um assistente administrativo participa do acompanhamento de um contrato administrativo firmado para a prestação de serviços de manutenção do sistema de informática utilizado no registro de profissionais. Ao revisar o contrato, ele observa que a Administração possui determinadas prerrogativas previstas em lei, que não estão presentes em contratos firmados entre particulares. Com base na Lei nº 14.133/2021, assinale a alternativa correta.",
+  "options": [
+   "Nos contratos administrativos, a Administração Pública possui cláusulas exorbitantes que permitem, entre outras prerrogativas, modificar unilateralmente o contrato para melhor adequação ao interesse público, respeitados os direitos do contratado.",
+   "A Administração Pública não pode alterar unilateralmente contratos administrativos, devendo qualquer alteração ocorrer apenas mediante acordo entre as partes.",
+   "Os contratos administrativos possuem a mesma natureza jurídica dos contratos privados, não havendo prerrogativas especiais para a Administração.",
+   "Após a assinatura do contrato administrativo, a Administração Pública não pode rescindi-lo antes do término do prazo, exceto mediante autorização judicial.",
+   "Contratos administrativos não podem sofrer alterações quantitativas ou qualitativas após sua celebração."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1065.007_Assistente_Administrativo_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1065/publico/1065_Edital_09-2026_GabaritosDefinitivosdasProvasTO_COMRECURSO_6a0e1dee0e2ea.pdf"
+ }
+]

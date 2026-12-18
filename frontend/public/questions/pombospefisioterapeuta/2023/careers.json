@@ -1,0 +1,127 @@
+[
+ {
+  "id": "pombospefisioterapeuta-2023-73",
+  "exam": "pombospefisioterapeuta",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Fisioterapeuta",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Seja a proposição R: Se hoje está nublado, então vai chover o dia inteiro. A proposição equivalente a R é S: Hoje não está nublado e vai chover o dia inteiro.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/0b6a979cdfb781a7d37d2d40d1ea34ef.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/265e0c35b3475bb181ad8b48fd18264d.pdf"
+ },
+ {
+  "id": "pombospefisioterapeuta-2023-79",
+  "exam": "pombospefisioterapeuta",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Fisioterapeuta",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Está correta a sintaxe da seguinte função do Excel: =PROCV(D2;FALSO;A:B;1).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/0b6a979cdfb781a7d37d2d40d1ea34ef.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/265e0c35b3475bb181ad8b48fd18264d.pdf"
+ },
+ {
+  "id": "pombospefisioterapeuta-2023-88",
+  "exam": "pombospefisioterapeuta",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Fisioterapeuta",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Um navegador de Internet é um programa de computador que permite ao usuário acessar sites, informações e serviços na rede mundial de computadores.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/0b6a979cdfb781a7d37d2d40d1ea34ef.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/265e0c35b3475bb181ad8b48fd18264d.pdf"
+ },
+ {
+  "id": "pombospefisioterapeuta-2023-89",
+  "exam": "pombospefisioterapeuta",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Fisioterapeuta",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "A placa de vídeo é o componente específico do computador responsável por realizar o processamento lógicos de dados, operações matemáticas e armazenar os dados dos arquivos após o equipamento ser desligado.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/0b6a979cdfb781a7d37d2d40d1ea34ef.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/265e0c35b3475bb181ad8b48fd18264d.pdf"
+ },
+ {
+  "id": "pombospefisioterapeuta-2023-93",
+  "exam": "pombospefisioterapeuta",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Fisioterapeuta",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Para criar senhas fortes, você pode usar uma combinação de letras, números e símbolos. Além disso, escolher senhas longas também é uma forma de evitar que outras pessoas consigam acessar os seus dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/0b6a979cdfb781a7d37d2d40d1ea34ef.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/265e0c35b3475bb181ad8b48fd18264d.pdf"
+ }
+]

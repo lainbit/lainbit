@@ -1,0 +1,327 @@
+[
+ {
+  "id": "pombospeprofessorpa-2023-71",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Dados A e B dois conjuntos unitários, podemos afirmar que a interseção entre A e B também é um conjunto unitário.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-73",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Um capital de R$ 2.700 aplicado a uma taxa de juros compostos de 0,8% a.m., ao longo de 11 meses, resultará em um montante maior que 2.940.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-74",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Considere um conjunto de 3 números, sendo eles: 45,7; 123,7; e 334,8. É correto afirmar que a média desses valores é inferior a 155 km.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-77",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Está correta a sintaxe da seguinte fórmula no Excel: =A1+SOMA(B1:B2)-A2.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-78",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "O complementar de um conjunto A em relação ao conjunto universo U é denotado por A′. Assim, é correto afirmar que U = (intersecção de A com A′)′.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-80",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Um scanner e uma impressora são hardwares essencialmente distintos, pois um possui a função primária de transformar objetos físicos em dados, enquanto a outra permite transformar dados em um objeto físico.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-81",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Na equação 8X - 13 = 149, o valor de X corresponde a um número primo, ímpar, maior que 9 e menor que 33.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-82",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No Microsoft Excel, a função SE admite a seguinte sintaxe: =SE(B1>=A1;\"Ímpar\";\"Par\").",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-87",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Sabe-se que 1 máquina aplica 360 metros de asfalto em uma pista a cada 180 minutos. Assim, é correto afirmar que em 270 minutos, 7 máquinas aplicarão mais de 3,7 km de asfalto.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-90",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No Microsoft Word, o comando Ctrl + U permite salvar o arquivo e anexá-lo ao e-mail. Quando o arquivo é criptografado ou protegido por senha, esse comando desabilita o módulo de segurança.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-95",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Após um desconto de 12%, um cliente pagou apenas R$ 105,60 por um produto. Assim, é correto afirmar que o valor inicial desse item era de R$ 125.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-96",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "No Microsoft WORD, a fonte do texto nada mais é do que o formato do papel a ser utilizado, ou seja, as dimensões de largura e altura da página na qual o documento está sendo produzido.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ },
+ {
+  "id": "pombospeprofessorpa-2023-98",
+  "exam": "pombospeprofessorpa",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Professor PA",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Julgue os itens subsequentes."
+   }
+  ],
+  "statement": "Um círculo com raio igual a 44 cm terá uma área maior que 5.819 cm², se considerarmos o valor de Pi igual a 3,1415.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/94ef5eaf698d2d6dce27f7896faa9ef5.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/21/anexos/36d62e8db976ab28bc0efb823e5a4da1.pdf"
+ }
+]

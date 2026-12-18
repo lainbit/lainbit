@@ -1,0 +1,531 @@
+[
+ {
+  "id": "alrsagentelegislativo-2018-12",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Observe as frases a seguir:\n1. As empresas são tal qual a nossa vida: precisam de dedicação e cuidado.\n2. Ao trabalhar muito, ouça Mozart.\nQue figuras de linguagem são identificadas, respectivamente, nas frases acima?",
+  "options": [
+   "Metáfora e Metonímia.",
+   "Comparação e Metonímia.",
+   "Metonímia e Metáfora.",
+   "Metáfora e Comparação.",
+   "Comparação e Metáfora."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-16",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A alternativa que apresenta uma proposição composta de valor-lógico falso com conjunção e negação é:",
+  "options": [
+   "Dois e quatro não são números ímpares.",
+   "Dois é número par, mas cinco não é número ímpar.",
+   "Quatro é número par, entretanto cinco não é par.",
+   "Quatro é número par, contudo quatro não é número primo.",
+   "Quinze não é número par e não é número primo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-17",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A tabela-verdade da fórmula (P→¬(Q∨R)) é equivalente à tabela-verdade da fórmula da alternativa:",
+  "options": [
+   "(¬P→(Q∨R))",
+   "(P∨(¬Q∨¬R))",
+   "(P∨(Q∨R))",
+   "(P→(¬Q∧¬R))",
+   "((Q∨R)→P)"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-18",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere A e B subconjuntos dos números naturais. Se A tem 56 elementos, B tem 73 elementos e a intersecção de A e B tem 25 elementos, então a união desses conjuntos terá:",
+  "options": [
+   "154.",
+   "104.",
+   "99.",
+   "81.",
+   "79."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-19",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Assinale a alternativa que apresenta um conjunto em que a sentença: qualquer número do conjunto não é maior que trinta, é verdadeira.",
+  "options": [
+   "{30,41,52,63,74,85}",
+   "{50,51,52,53,54}",
+   "{15,18,24,26,28}",
+   "{10,15,20,25,30,31}",
+   "{32,34,36,38,40}"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-20",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A alternativa que apresenta uma contradição lógica é:",
+  "options": [
+   "Mário é deputado estadual ou Mário não é deputado estadual.",
+   "Mário é deputado estadual e Mário não é deputado estadual.",
+   "Se Mário é deputado estadual então Mário não é deputado estadual.",
+   "Se Mário não é deputado estadual então Mário é deputado estadual.",
+   "Nego que Mário não é deputado estadual."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-21",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O algarismo da dezena do produto entre 28,4 e 5,7 é:",
+  "options": [
+   "6.",
+   "1.",
+   "8.",
+   "3.",
+   "2."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-23",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Ana é oito anos mais velha que Carla. A diferença entre o quíntuplo da idade de Ana e o dobro da idade de Carla é 124. A idade de Ana e Carla é respectivamente:",
+  "options": [
+   "30 e 22.",
+   "16 e 8.",
+   "36 e 28.",
+   "48 e 40.",
+   "44 e 36."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-24",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A alternativa que apresenta uma argumentação análoga à dedução de que: Se o deputado estadual participou da sessão plenária ou da reunião da comissão, mas ele não participou da reunião da comissão, então ele participou da sessão plenária, é:",
+  "options": [
+   "Se o vereador aprovou uma lei e participa da mesa diretiva então ele aprovou uma lei.",
+   "Se o vereador é eleito pelo voto direto contudo não é eleito pelo voto direto então ele é eleito pelo voto direto.",
+   "O vereador aprovou uma lei, logo o vereador aprovou uma lei mas não aprovou uma lei.",
+   "Se o vereador aprovou uma lei ou participa da mesa diretiva então o vereador aprovou uma lei e participa da mesa diretiva.",
+   "Se o vereador aprovou uma lei ou participa da mesa diretiva, entretanto ele não participa da mesa diretiva, então ele aprovou uma lei."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-26",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A locadora de carros ABC cobra R$ 137,00 de diária para um carro médio e mais R$ 2,30 por quilômetro rodado. Se um cliente gastou, na locação de um carro, R$ 1.330,00 e registrou 340 Km de percurso, quantas diárias foram pagas nessa locação?",
+  "options": [
+   "3.",
+   "4.",
+   "6.",
+   "8.",
+   "10."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-27",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número de emendas cadastradas em determinado projeto de lei, durante 22 dias, está na sequência descrita por: 9, 15, 21, 27, 33, 39, 45, 51, 57, 63, .... A alternativa que representa o número total de emendas cadastradas nesses 22 dias é:",
+  "options": [
+   "198.",
+   "792.",
+   "1.485.",
+   "1.584.",
+   "3.168."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-28",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Observando o número diário de peças de roupa doadas em determinada campanha de agasalho constatou-se que no primeiro dia foram doadas 54 peças e ao longo de todo o período de campanha o número de doações diárias triplicava, quantas peças de roupa foram doadas no quinto dia de campanha?",
+  "options": [
+   "13.122.",
+   "4.374.",
+   "3.734.",
+   "864.",
+   "270."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-30",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número de senhas de exatamente 6 caracteres contendo somente sílabas distintas de BE, SE, TE, RE, MU, MI, MA, MO é:",
+  "options": [
+   "336.",
+   "168.",
+   "112.",
+   "48.",
+   "24."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-32",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que diz respeito aos direitos e deveres individuais e coletivos previstos no art. 5º da Constituição da República Federativa do Brasil, analise as seguintes afirmações:\nI. O exercício de qualquer trabalho, ofício ou profissão pode ser limitado por qualificações profissionais estabelecidas em lei.\nII. O acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional, é assegurado a todos pela Constituição.\nIII. Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigida prévia autorização da autoridade competente.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-33",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que tange aos direitos políticos consagrados na Constituição da República Federativa do Brasil, analise as seguintes afirmações:\nI. Os analfabetos são inelegíveis e não podem alistar-se como eleitores.\nII. O militar é elegível, mas passará para a inatividade se, eleito, contar menos de dez anos de serviço.\nIII. A fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta, lei complementar estabelecerá outros casos de inelegibilidade não previstos na Constituição e os prazos de sua cessação.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-34",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Acerca do processo legislativo de emenda à Constituição Federal, analise as seguintes afirmações:\nI. A Constituição poderá ser emendada mediante proposta de mais da metade das Assembleias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros.\nII. Caso a proposta de emenda constitucional seja rejeitada, a mesma matéria não poderá ser objeto de nova proposta na mesma legislatura.\nIII. A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com a respectiva sanção do Presidente da República.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-39",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O princípio administrativo da impessoalidade orienta a atuação dos gestores e servidores públicos. De acordo com o que estabelece a Constituição Federal de 1988, é INCORRETO afirmar que:",
+  "options": [
+   "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+   "Pode-se afirmar que o princípio da impessoalidade decorre da supremacia do interesse público.",
+   "Para garantir a preservação do interesse público, os atos administrativos deverão ser imputados ao servidor que os pratica e não à entidade à qual está vinculado.",
+   "O provimento de cargo público efetivo por nomeação e classificação em concurso público de provas e títulos é um exemplo concreto da impessoalidade.",
+   "A impessoalidade é uma forma de garantir a finalidade pública."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-45",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Em uma audiência pública na Assembleia Legislativa, houve a necessidade de utilizar serviço de tradução simultânea, com a utilização de aparelhos auditivos entre microfone de alto-falantes. Uma das pessoas que utilizou esse aparelho não o devolveu e, após sua saída do prédio, já distante do local do evento, vendeu-o para outra pessoa. Qual o crime cometido nessa situação?",
+  "options": [
+   "Furto de coisa comum.",
+   "Roubo sem ameaça.",
+   "Furto qualificado por abuso de confiança.",
+   "Apropriação indébita.",
+   "Fraude intencional."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-47",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Durante uma atividade na Assembleia Legislativa do RS, alguns manifestantes quebraram móveis e danificaram as instalações do prédio, além de agredirem algumas pessoas na sala de audiência pública. Os agentes da segurança do prédio contiveram aqueles agressores e os mantiveram sob sua guarda até as autoridades policiais comparecerem e adotarem as medidas legais correspondentes. Nesse intervalo de tempo, alguns agentes utilizaram uma placa que colocaram no pescoço dos manifestantes com dizeres “Animais irresponsáveis, não merecem liberdade”, para que fossem vistos e ridicularizados perante os presentes. Qual foi o ato cometido por esses agentes?",
+  "options": [
+   "Crime hediondo.",
+   "Contravenção insidiosa.",
+   "Acusação caluniosa.",
+   "Abuso de autoridade.",
+   "Excesso de arbitrariedade."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-49",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Um agente responsável pela segurança de uma instituição recebeu de um amigo um revólver calibre 38, cano longo, e passou a utilizá-lo na sua atividade profissional como uma 2ª arma, porém, manteve essa situação na informalidade. Em uma inspeção por seus superiores, foi constatada a situação. Qual o crime cometido por esse agente?",
+  "options": [
+   "Posse irregular de arma de fogo de uso permitido.",
+   "Omissão de cautela.",
+   "Porte ilegal de arma de fogo de uso permitido.",
+   "Concurso de crimes administrativos.",
+   "Abuso de autoridade operacional."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-54",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Durante a prisão em flagrante, o condutor, um agente responsável pela segurança de um prédio, apresentou a pessoa presa perante a autoridade policial na Delegacia, porém não houve testemunha da infração. Nesse caso, qual a situação quanto à lavratura do Auto de Prisão em Flagrante (APF)?",
+  "options": [
+   "Não pode ser lavrado o APF.",
+   "Pode ser lavrado, mas com 02 (duas) testemunhas no momento da apresentação.",
+   "Não pode ser lavrado, pois é abuso de autoridade.",
+   "Pode ser lavrado, mas requer presença de advogado no momento da apresentação.",
+   "Não pode ser lavrado devido à presunção de inocência ficta."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-55",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "Durante a fase processual judicial, existem provas que podem ser juntadas aos autos, porém, decorrem de outros processos. Supondo-se que, nos autos de um processo, a pessoa “X” cometeu um assalto à mão armada em um banco, no outro processo, anterior, ficou provado que cometeu um homicídio e restou comprovado que aquela arma utilizada para matar foi a mesma utilizada para o assalto ao banco, o juiz utilizou-se, documentalmente, da prova do homicídio para integrar o processo de roubo. Como se denomina esse tipo de prova?",
+  "options": [
+   "Cabalística.",
+   "Judicial vinculativa.",
+   "Emprestada.",
+   "Latente.",
+   "Indiscutível."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ },
+ {
+  "id": "alrsagentelegislativo-2018-56",
+  "exam": "alrsagentelegislativo",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Agente Legislativo",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "processo-penal"
+  ],
+  "statement": "O Código de Processo Penal (CPP) brasileiro, no seu art. 20, caput, define que a autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade. Porém, esse sigilo não é absoluto, pois o juiz, o promotor de justiça e a autoridade policial poderão ter acesso integral. Ainda o advogado tem acesso aos atos já documentados nos autos. Qual o limite de acesso do advogado no inquérito?",
+  "options": [
+   "Amplo e irrestrito.",
+   "Apenas às informações já introduzidas nos autos.",
+   "Se limita às diligências em andamento.",
+   "Está previsto no máximo até 48 horas após a Procuração.",
+   "Amplo, decorre de concessão do contraditório penal."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0462.001_BASE_AGENTE_LEGISLATIVO_NM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/462/Edital_14_Gabarito_Justificativas_Retificativos_Agente_Legislativo_462.pdf"
+ }
+]

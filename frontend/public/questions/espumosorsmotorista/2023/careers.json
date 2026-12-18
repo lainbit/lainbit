@@ -1,0 +1,624 @@
+[
+ {
+  "id": "espumosorsmotorista-2023-1",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Quando se analisa qual das sílabas de “aniversário” é a mais forte, percebe-se que tal palavra é uma:",
+  "options": [
+   "Oxítona.",
+   "Paroxítona.",
+   "Proparoxítona.",
+   "Monossílabo átono.",
+   "Monossílabo tônico."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-2",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O verbo “encher” está escrito corretamente. A palavra que NÃO se escreve com ch é:",
+  "options": [
+   "Encharcado.",
+   "Inchaço.",
+   "Enchame.",
+   "Chave.",
+   "Cachê."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-4",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual das seguintes palavras retiradas do texto tem uma semivogal?",
+  "options": [
+   "Balões.",
+   "Grupo.",
+   "Mistura.",
+   "Outra.",
+   "Resposta."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-5",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “preenchidos” é formada por:",
+  "options": [
+   "Dois encontros consonantais e dois dígrafos.",
+   "Um encontro consonantal e um dígrafo.",
+   "Dois dígrafos e um encontro vocálico.",
+   "Dois encontros consonantais e um encontro vocálico.",
+   "Um encontro consonantal, um encontro vocálico e um dígrafo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-8",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual das seguintes palavras encontradas no texto recebe acento por ser proparoxítona?",
+  "options": [
+   "Carbônico.",
+   "Substâncias.",
+   "Você.",
+   "Já.",
+   "Após."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-10",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que acontece com o balão enchido com gás hélio?"
+   },
+   {
+    "text": "Por Raoni Schroeder Gonçalves"
+   },
+   {
+    "text": "Talvez você já tenha ajudado seus familiares ou amigos a encher balões para alguma festa de aniversário. O ritual é mais ou menos assim: você preenche seus pulmões com ar, estufa o peito de forma muito valente e assopra com bastante força até o balão inflar. Após dar um nó, evitando que o ar saia do balão, você deve ter notado que, infelizmente, ele não flutua. Ao contrário daqueles balões que compramos no parque e precisamos segurar com uma linha ou uma fita para que eles não se percam pelos ares, os que enchemos e soltamos vão direto para o chão."
+   },
+   {
+    "text": "A diferença está no fato de que o balão que flutua não é preenchido com ar, mas com outro gás, o hélio. O que você talvez não saiba é que o hélio pertence a um grupo que cientistas chamam de gases nobres. A característica principal dos gases nobres é o fato de serem praticamente inertes, isto é, não se misturam, ou melhor, raramente participam de reações químicas."
+   },
+   {
+    "text": "Por que os balões preenchidos com hélio flutuam e aqueles preenchidos com ar não A resposta é bastante simples e está relacionada a uma propriedade chamada densidade. Para calcularmos a densidade, precisamos fazer a seguinte conta: dividir a massa (seja de um sólido, um líquido ou um gás) pelo seu volume – algo que talvez lhe pareça complicado. Mas nós também podemos verificar se determinada substância é mais densa ou menos densa do que outra comparando-as entre si."
+   },
+   {
+    "text": "Exemplo? Se você colocar água e óleo em um copo, verá que essas duas substâncias não se misturam e que o óleo “flutua” sobre a água. Isso acontece porque o óleo é menos denso do que a água. Agora, vamos aos balões! O ar é uma mistura de gases, contém nitrogênio, oxigênio, gás carbônico, vapor d’água e outras substâncias. O hélio é menos denso do que essa mistura. Por isso, balões preenchidos com hélio flutuam no ar."
+   },
+   {
+    "text": "Na mitologia grega, Hélio é o nome dado ao antigo deus que representava o Sol. O gás recebeu esse nome por conta de como ele foi observado pela primeira vez. Em 1868, ocorreu um eclipse solar que seria visível na Índia. Em função desse evento, um grupo de cientistas se reuniu naquele país. Eles levaram um equipamento que permitia observar os diferentes comprimentos de onda da radiação emitida pelo Sol. Ao longo de suas observações, esses cientistas verificaram um tipo de radiação que ainda era desconhecido e concluíram que se tratava da presença de um novo componente no Sol. Tempos depois, descobriu-se que esse componente, ou melhor, esse elemento químico, poderia ser encontrado na Terra também. Atualmente, sabemos que o hélio é o segundo elemento químico mais abundante no Universo, ficando atrás apenas do hidrogênio."
+   },
+   {
+    "text": "(Disponível em: chc.org.br/artigo/segura-para-nao-voar – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as seguintes afirmações sobre o texto:\nI. O balão de gás hélio cai direto no chão.\nII. O cálculo da densidade é feito pegando a massa de um elemento qualquer e subtraindo o seu volume.\nIII. O hidrogênio é o elemento químico mais abundante no Universo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-11",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número romano MDCCLX corresponde ao número indo-arábico:",
+  "options": [
+   "1.527.",
+   "1.575.",
+   "1.750.",
+   "1.760.",
+   "152.510."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-12",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considerando que o número 7 51∎ é um número de 4 ordens, para que ele seja divisível por 10, o símbolo “∎” deve ser substituído por:",
+  "options": [
+   "0.",
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-13",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O resultado da expressão numérica 20 – 2 x 6 + 15 : 3 é:",
+  "options": [
+   "13.",
+   "15.",
+   "41.",
+   "113.",
+   "115."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-14",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número que corresponde à decomposição 100.000 + 50.000 + 2.000 + 100 + 2 é:",
+  "options": [
+   "105.112.",
+   "152.102.",
+   "152.112.",
+   "152.122.",
+   "1.152.102."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-15",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcelo tinha R$ 3.500,00 em sua conta bancária no dia 05 de maio. No dia 10 de maio, ele pagou suas contas cujo valor total foi de R$ 2.300,00. No dia 11 de maio, um amigo que lhe devia dinheiro depositou R$ 500,00 em sua conta. Considerando que não aconteceram outras movimentações, qual o saldo de Marcelo após o depósito de seu amigo?",
+  "options": [
+   "R$ 800,00.",
+   "R$ 1.200,00.",
+   "R$ 1.650,00.",
+   "R$ 1.700,00.",
+   "R$ 1.800,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-16",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Luciana fez uma torta de maçã. Luciana comeu 2/6 da torta, e sua filha, Catarina, comeu 1/3 da torta de maçã. Qual a fração que corresponde à soma da quantidade de torta que Luciana e Catarina comeram?",
+  "options": [
+   "1/3.",
+   "2/6.",
+   "3/6.",
+   "3/9.",
+   "4/6."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-17",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Lucas é motorista e costuma fazer um trajeto que demora 50 minutos. Ele faz esse trajeto 5 vezes ao dia. Quanto tempo Lucas passa nesse trajeto por dia?",
+  "options": [
+   "50 minutos.",
+   "150 minutos.",
+   "200 minutos.",
+   "240 minutos.",
+   "250 minutos."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-18",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Laura fez uma compra no mercado cujo valor final foi de R$ 343,50. Ela pagou com duas notas de R$ 200,00. O valor do troco de Laura foi de:",
+  "options": [
+   "R$ 46,50.",
+   "R$ 56,00.",
+   "R$ 56,50.",
+   "R$ 66,00.",
+   "R$ 66,50."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-19",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Liz foi à padaria comprar queijo fatiado. A atendente que trabalha na padaria colocou 400 g na balança, Liz pediu que ela acrescentasse 130 g de queijo ao queijo que já estava na balança. A quantidade de queijo que Liz deseja é de:",
+  "options": [
+   "270 g.",
+   "430 g.",
+   "530 g.",
+   "570 g.",
+   "600 g."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-20",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A forma correta de leitura da fração 4/33 é:",
+  "options": [
+   "Quatro e trinta e três.",
+   "Trinta e três quartos.",
+   "Trinta e três quartos avos.",
+   "Quatro trinta e três avos.",
+   "Quarto, trinta e três."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-37",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Conforme o Estatuto Nacional da Igualdade Racial, o poder público promoverá ações com o objetivo de elevar:",
+  "options": [
+   "O desemprego.",
+   "A escolaridade.",
+   "O preconceito.",
+   "A discriminação.",
+   "O estrangeiro."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-38",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal, qual é o nome da capital do Brasil?",
+  "options": [
+   "Brasil.",
+   "Rio de Janeiro.",
+   "Porto Alegre.",
+   "Rio Grande do Sul.",
+   "Brasília."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-39",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme o texto da Constituição Federal, qual é a língua oficial do Brasil?",
+  "options": [
+   "Guarani.",
+   "Inglês.",
+   "Espanhol.",
+   "Português.",
+   "Francês."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ },
+ {
+  "id": "espumosorsmotorista-2023-40",
+  "exam": "espumosorsmotorista",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Segundo a Lei Maria da Penha, os Juizados de __________ contra a Mulher que vierem a ser criados poderão contar com uma equipe de atendimento multidisciplinar.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "Violência Doméstica e Familiar",
+   "Potencial Ofensivo Aumentado",
+   "Menor Interesse",
+   "Direito Tributarista",
+   "Máxima Proibição"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0756.023_CE_Motorista_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=756"
+ }
+]

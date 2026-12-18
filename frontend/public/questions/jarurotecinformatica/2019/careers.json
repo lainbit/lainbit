@@ -1,0 +1,623 @@
+[
+ {
+  "id": "jarurotecinformatica-2019-31",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Raid 0 e Raid 1 são tipos de organização de HD’s em uma estrutura chamada de:",
+  "options": [
+   "data warehouse.",
+   "disk array.",
+   "disk storage.",
+   "data mining.",
+   "data check."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-32",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O comando SQL utilizado para selecionar o banco de dados que queremos utilizar é:",
+  "options": [
+   "extract.",
+   "select.",
+   "use.",
+   "import.",
+   "open."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-33",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O modelo de fita LTO que tem a capacidade nativa de 6 Tb e compactada de 15 Tb é:",
+  "options": [
+   "LTO 8.",
+   "LTO 7.",
+   "LTO 6.",
+   "LTO 5.",
+   "LTO 4."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-34",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Profissionais de TI são convocados a liderar projetos de sistemas e o conhecimento nessa área pode ser obtido através de um treinamento e certificação em gerência de projetos. A certificação mais adequada a esse propósito é:",
+  "options": [
+   "MCSE.",
+   "ITIL.",
+   "CISM.",
+   "MCITP.",
+   "PMP."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-36",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A segurança de seus dados passa necessariamente pela realização periódica de back-up’s. O tipo de backup que consiste em copiar apenas os dados que foram alterados em relação ao último backup completo denomina-se:",
+  "options": [
+   "full.",
+   "relativo.",
+   "diferencial.",
+   "incremental.",
+   "atômico."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-37",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A interfaces que NÃO se aplica aos hard disks é:",
+  "options": [
+   "SCSI.",
+   "ATA.",
+   "SATA.",
+   "HDMI.",
+   "SAS."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-38",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Pode-se, por questões de segurança, definir uma rede privada utilizando-se da infraestrutura da rede pública (internet). A essa rede chamamos:",
+  "options": [
+   "VPN.",
+   "LAN.",
+   "Cloud.",
+   "WAN.",
+   "RAN."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-39",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma rede fechada, restrita ao ambiente de uma empresa, sem acesso à internet é chamada:",
+  "options": [
+   "VPN.",
+   "LAN.",
+   "Cloud.",
+   "WAN.",
+   "RAN."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-41",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A linguagem que não é interpretável, necessitando ser obrigatoriamente compilada para ser executada denomina-se:",
+  "options": [
+   "Java.",
+   "Basic.",
+   "Phyton.",
+   "Cobol.",
+   "Rexx."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-42",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um banco de dados baseado em tabelas, entidades e atributos é do tipo:",
+  "options": [
+   "Cúbico.",
+   "Hierárquico.",
+   "Randômico.",
+   "NoSql.",
+   "Relacional."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-43",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ultimamente há um movimento que propõe novas estruturas de bancos de dados “não relacionais”, chamado NoSql. O banco que pode ser considerado NoSql é:",
+  "options": [
+   "Mysql.",
+   "Postgree.",
+   "Oracle.",
+   "MongoDB.",
+   "DB 2."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-44",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O endereço IP é válido é:",
+  "options": [
+   "002.256.034.016",
+   "341.027.111.088",
+   "221.107.055.012",
+   "258.042.231.060",
+   "094.259.023.152"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-45",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O software que emula servidores virtuais, permitindo a criação de vários servidores virtuais em um servidor físico é:",
+  "options": [
+   "VmWare.",
+   "AIX.",
+   "Linux.",
+   "Windows Server.",
+   "Z/OS."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-46",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O sistema binário é a base do funcionamento dos computadores. O número binário abaixo que representa o valor decimal 14 é:",
+  "options": [
+   "0101",
+   "0111",
+   "1101",
+   "1000",
+   "1110"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-47",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Memórias intermediárias otimizam o fluxo de dados entre os periféricos e o processador. Residem nos servidores e também em alguns tipos de periféricos. São chamadas de Memória:",
+  "options": [
+   "SDRAM.",
+   "VRAM.",
+   "CACHE.",
+   "RAM.",
+   "ROM."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-48",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Todo dado é relevante. Baseado nessa premissa algumas empresas acumulam e mantém grandes quantidades de dados que, organizados e analisados, fornecem informações relevantes para os processos de decisão. A esses “depósitos” de dados chamamos Data:",
+  "options": [
+   "Check.",
+   "Mart.",
+   "Pool.",
+   "Mining.",
+   "Warehouse."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-49",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Identificar as informações, seus fluxos de dados e interações, criando o perfil de uma base de dados é uma parte do desenvolvimento de um sistema a que chamamos:",
+  "options": [
+   "projeto conceitual.",
+   "modelagem de dados.",
+   "arquitetura da informação.",
+   "projeto lógico.",
+   "projeto físico"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-50",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A transmissão de dados por rede pública pode expor o conteúdo das informações. Uma maneira eficiente de evitar que um dado interceptado seja conhecido é o uso de:",
+  "options": [
+   "certificado digital.",
+   "firewall.",
+   "estalamento.",
+   "criptografia.",
+   "antivírus."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-51",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Linux, em seu estado natural, é:",
+  "options": [
+   "pago com código fonte fechado.",
+   "gratuito e com o código fonte aberto.",
+   "gratuito e com código fonte fechado.",
+   "pago com código fonte aberto.",
+   "gratuito com código fonte bloqueado."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-53",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O comando SQL que remove os espaços em branco que antecedem uma cadeia de caracteres é:",
+  "options": [
+   "get.",
+   "rtrim.",
+   "select.",
+   "ltrim.",
+   "remove."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-54",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um programa que recebe objetos produzidos por uma compilação e os transforma num executável é o:",
+  "options": [
+   "Linkeditor.",
+   "Editor.",
+   "Compilador.",
+   "Tradutor.",
+   "Executor."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-55",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A linguagem indicada para o desenvolvimento de sites na internet é:",
+  "options": [
+   "Cobol.",
+   "Java Script.",
+   "Assembler.",
+   "C ++.",
+   "Fortran."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-56",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dos itens abaixo, aquele que é uma linguagem de programação:",
+  "options": [
+   "Firefox.",
+   "Explorer.",
+   "Chrome.",
+   "Phyton.",
+   "Safari."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-57",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O desempenho das CPU’s é usualmente medido em:",
+  "options": [
+   "Megabytes.",
+   "Gigabytes.",
+   "Gigahertz.",
+   "KVA.",
+   "Data Cycles."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-58",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A garantia de origem é importante numa remessa de documentos e para autenticá-los existe uma “assinatura eletrônica” através do uso de:",
+  "options": [
+   "certificação digital.",
+   "firewall.",
+   "sites seguros.",
+   "criptografia.",
+   "antivírus."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-59",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O sistema operacional indicado para dispositivos móveis é denominado:",
+  "options": [
+   "Windows Server.",
+   "Linux.",
+   "IOS.",
+   "Z/OS.",
+   "AIX."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ },
+ {
+  "id": "jarurotecinformatica-2019-60",
+  "exam": "jarurotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Pen Drives utilizam o seguinte tipo de memória:",
+  "options": [
+   "VRAM.",
+   "FLASH.",
+   "SDRAM.",
+   "ROM.",
+   "RAM."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/M07T-2.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-6.pdf"
+ }
+]

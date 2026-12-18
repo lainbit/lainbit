@@ -1,0 +1,232 @@
+[
+ {
+  "id": "ipeacienciadados-2024-20",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um estudo de saúde pública, um pesquisador está analisando um conjunto de dados que inclui informações sobre idade, peso, altura e nível de atividade física dos participantes, no entanto ele percebe que alguns dados referentes ao peso estão ausentes.\nConsiderando-se a necessidade de manter a precisão e a confiabilidade do estudo, qual das seguintes abordagens seria a mais apropriada para tratar esses dados ausentes sobre o peso dos participantes?",
+  "options": [
+   "Interpolação de dados, para estimar os valores de peso ausentes, com base em um modelo matemático que leva em conta as tendências e os padrões dos dados existentes.",
+   "Remoção de registros, para excluir todos os registros de participantes que não incluíram informações de peso, mesmo que as outras informações estejam completas.",
+   "Substituição por zero, para substituir os dados de peso ausentes por zero, assumindo que a ausência de informação indica a menor medida possível.",
+   "Substituição por valores extremos, para substituir os dados de peso ausentes pelos valores máximos ou mínimos observados no conjunto de dados.",
+   "Uso de dados de outra pesquisa, para substituir os dados de peso ausentes por dados de peso de um estudo similar."
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-21",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Outliers são pontos ou observações em um conjunto de dados que diferem significativamente da maioria dos demais outros pontos. Eles podem ser resultados de variações na medição, erros de entrada de dados ou, ainda, podem indicar uma variação genuína da fonte de coleta.\nEm preparação para análise de um conjunto de dados, o tratamento de outliers",
+  "options": [
+   "é sempre necessário, independentemente do tamanho do conjunto de dados ou do objetivo da análise.",
+   "é sempre uma tarefa simples que pode ser realizada por qualquer analista de dados, sem risco de perder informações valiosas.",
+   "é sempre uma tarefa complexa que requer um conhecimento profundo de estatística e que independe do conjunto de dados e do objetivo da análise.",
+   "deve ser realizado antes de realizar agregações, pois os outliers podem afetar os resultados da análise que inclua uma agregação.",
+   "deve ser realizado após realizar agregações, pois os outliers podem obscurecer os resultados da agregação."
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-38",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um estudo sobre tráfico de pessoas realizado pelo Ipea, os autores trazem as seguintes afirmações:\nI - “Na medida em que haja desacordo sobre a definição de tráfico de pessoas entre diferentes países [...], os números globais do tráfico de pessoas são provavelmente enviesados” (p.23).\nII - “Em tese, identificar as vítimas do tráfico de pessoas poderia ser difícil, pois estas fazem parte de populações com baixa visibilidade (por exemplo, profissionais do sexo, imigrantes indocumentados)” (p.24).\nMORAES, R. F. de et al. Uma solução em busca de um problema: repensando o enfrentamento ao tráfico de pessoas no Brasil. Rio de Janeiro: Ipea, 2022.\nAmbas as afirmações se referem a vieses de seleção da amostra, e esses vieses",
+  "options": [
+   "são de tipos diferentes, sendo o primeiro um exemplo de reporting bias e o segundo, de measurement bias.",
+   "são de tipos diferentes, sendo o primeiro um exemplo de measurement bias e o segundo, de reporting bias.",
+   "são ambos exemplos de reporting bias.",
+   "são ambos exemplos de measurement bias.",
+   "são ambos exemplos de attrition bias."
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-40",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere um exame para detectar o uso de uma droga. Suponha que, para um usuário da droga, o exame tenha probabilidade 0,95 de dar, corretamente, positivo. Suponha que, para um não usuário, o exame tenha probabilidade 0,9 de dar, corretamente, negativo.\nPara um certo indivíduo, a probabilidade de que ele use a droga é estimada, antes do exame, como sendo de 0,8. Após a aplicação do exame, o resultado foi positivo. Seja P a probabilidade que se deve estimar, com os dados acima, de que o resultado do exame esteja errado, ou seja, de que o resultado seja um falso positivo.\nQuanto vale, aproximadamente, P?",
+  "options": [
+   "P < 0,01",
+   "0,01 < P < 0,02",
+   "0,02 < P < 0,05",
+   "0,05 < P < 0,1",
+   "P > 0,1"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-41",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um dado comum tem seis faces equiprováveis numeradas de 1 a 6. Um jogador lança três dados comuns e independentes — um vermelho, um verde e um azul — e anota a soma dos três números obtidos.\nSabendo-se que o total é maior ou igual a 16, qual é a probabilidade condicional de que os dados verde e azul marquem o mesmo número?",
+  "options": [
+   "1/6",
+   "1/5",
+   "1/3",
+   "2/5",
+   "1/2"
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-42",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um baralho tem 26 cartas vermelhas e 26 cartas pretas. Um jogador embaralha as cartas e pousa 5 sobre a mesa, de tal forma que não se veja a cor. Ele então revela as 4 primeiras cartas: são todas vermelhas.\nQual é a probabilidade P de que a quinta carta também seja vermelha?",
+  "options": [
+   "P = 1/2, exatamente",
+   "9/20 < P < 1/2",
+   "1/2 < P < 11/20",
+   "P < 9/20",
+   "P > 11/20"
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-44",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma maternidade, 400 bebês nasceram em uma semana. Sejam H e M os números de meninos e de meninas, respectivamente. Sabe-se, portanto, que H + M = 400. Suponha para esse problema que, para cada bebê, a probabilidade de que seja menino seja exatamente igual a 1/2; suponha também que os sexos dos bebês sejam perfeitamente independentes uns dos outros. Seja P a probabilidade condicional de que H < 90, dado que H < 100.\nAproximadamente, quanto vale P?",
+  "options": [
+   "P < 1/400",
+   "1/400 < P < 1/10",
+   "1/10 < P < 1/4",
+   "1/4 < P < 1/2",
+   "P > 1/2"
+  ],
+  "answer": "A",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-45",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere uma comunidade na qual o coeficiente de variação populacional (CV) da renda de seus indivíduos é de 20%.\nUm conjunto de políticas públicas que elevasse a renda de todos esses indivíduos em 10% provocaria, no CV,",
+  "options": [
+   "uma redução, passando a ser de 10%",
+   "uma redução, passando a ser de 18%",
+   "um aumento, passando a ser de 22%",
+   "um aumento, passando a ser de 30%",
+   "nem redução, nem aumento"
+  ],
+  "answer": "E",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-48",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um técnico, a fim de monitorar a mobilidade social de renda em uma região geográfica, criou um modelo agrupando as tradicionais classes sociais A, B, C, D e E em três extratos:\nClasses A e B: Alta renda Classe C: Média renda Classes D e E: Baixa renda\nA partir de uma extensa pesquisa, verificou que as probabilidades de um indivíduo transitar de um extrato para outro ou permanecer no mesmo extrato dependiam apenas de seu extrato atual e permaneciam constantes ao longo do tempo.\nLevantou, assim, para cada extrato, as seguintes probabilidades de permanência ou mudança de extrato, após o período de tempo de um ano:\nAlta renda Permanência: 80% Mudança para média renda: 10% Mudança para baixa renda: 10%\nMédia renda Permanência: 60% Mudança para alta renda: 20% Mudança para baixa renda: 20%\nBaixa renda Permanência: 70% Mudança para alta renda: 10% Mudança para média renda: 20%\nA probabilidade de um indivíduo, inicialmente de média renda, ter mobilidade social de renda (ascenso ou descenso), terminando num extrato diferente do inicial, após um período de 2 anos é de",
+  "options": [
+   "12%",
+   "42%",
+   "58%",
+   "67%",
+   "88%"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeacienciadados-2024-49",
+  "exam": "ipeacienciadados",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Ciência de Dados",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Até o Censo de 2010, a região Norte ainda possuía mais homens do que mulheres, mas, segundo os dados do Censo 2022, divulgados em outubro de 2023 pelo IBGE, as mulheres já são a maioria em todas as regiões do Brasil.\nA matéria a seguir mostra os municípios do Brasil com maior proporção de mulheres em relação a homens.\nSantos (SP) tem o maior percentual de mulheres no Brasil; veja lista\nSantos, no litoral paulista, é a cidade brasileira com a maior proporção de mulheres em relação a homens, segundo dados do Censo 2022 divulgados hoje pelo IBGE.\nA cidade paulista lidera o ranking de municípios com mais mulheres, com uma proporção de 54,68%.\n1. Santos (SP) - 54,68% 2. Salvador (BA) - 54,49% 3. São Caetano do Sul (SP) - 54,32% 4. Niterói (RJ) - 54,19% 5. Aracaju (SE) - 54,11%\nDisponível em: https://noticias.uol.com.br/cotidiano/ultimas-noticias/2023/10/27/santos-ibge-censo-2022-cidades-com-mais-mulheres.htm. Acesso em: 11 jan. 2024. Adaptado.\nSuponha que a Prefeitura de Santos, cidade brasileira com o maior percentual de mulheres, de aproximadamente 55%, realize um sorteio de 4 habitantes que cadastraram suas notas fiscais num aplicativo do município. Considere, ainda, que cada munícipe efetue tais cadastramentos de forma independente dos demais habitantes.\nA probabilidade de que o número de mulheres sorteadas seja maior que o de homens sorteados é de aproximadamente:",
+  "options": [
+   "30%",
+   "32%",
+   "39%",
+   "55%",
+   "76%"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/9c271b85-8c3c-4304-ac73-dd04bd3bd3ef.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ }
+]

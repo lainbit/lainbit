@@ -1,0 +1,794 @@
+[
+ {
+  "id": "cmrondonopolismtagenteadm-2024-1",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Ex-primeira-ministra da França se despede com mensagem para mulheres: 'Mantenham-se firmes!'"
+   },
+   {
+    "text": "A ex-primeira-ministra Élisabeth Borne se despediu do cargo nesta terça-feira (9), após a nomeação de Gabriel Attal como o primeiro-ministro mais jovem da França, com uma mensagem para as mulheres: \"Mantenham-se firmes! O futuro é de vocês\". \"Tenho percebido com bastante frequência que ainda há um longo caminho a percorrer para a igualdade entre mulheres e homens. Então, digo a todas as mulheres: Mantenham-se firmes! O futuro é de vocês\", disse Borne ao revisar seus 20 meses no cargo."
+   },
+   {
+    "text": "Ao assumir seu segundo mandato, o presidente francês, Emmanuel Macron, designou em maio de 2022 essa funcionária tecnocrata como a segunda mulher a liderar o governo da França, depois da socialista Edith Cresson (1991-1992)."
+   },
+   {
+    "text": "Na época, Borne dedicou sua nomeação \"a todas as meninas\", dizendo: \"Persigam seus sonhos, nada deve impedir a luta pelo lugar das mulheres em nossa sociedade\", lembrou a ex-primeira-ministra."
+   },
+   {
+    "text": "A política centrista, de 62 anos, renunciou na segunda-feira depois que Macron indicou que queria nomear um novo primeiro-ministro, após semanas de rumores, como escreveu em sua carta de renúncia."
+   },
+   {
+    "text": "Seus 20 meses como chefe de um governo sem maioria absoluta no Parlamento foram marcados por protestos contra a reforma da Previdência imposta por decreto e por episódios de distúrbios urbanos em meados de 2023."
+   },
+   {
+    "text": "No entanto, a aprovação em dezembro de uma reforma migratória, que o governo endureceu para obter o apoio da direita, dividiu e paralisou a base governista, forçando Macron a uma mudança profunda no governo para retomar seu mandato."
+   },
+   {
+    "text": "Attal, que aos 34 anos se tornou o primeiro-ministro mais jovem da França e o primeiro abertamente homossexual, será encarregado de liderar o governo em um ano crucial marcado pelas eleições europeias e pelos Jogos Olímpicos."
+   },
+   {
+    "text": "Fonte: https://odia.ig.com.br/mundo-e-ciencia/2024/01/6771700-ex-primeira-ministra-da-franca-se-despede-com-mensagem-para-mulheres-mantenham-se-firmes.html. Acesso em: 09 jan. 2024.",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Mantenham-se firmes! O futuro é de vocês” (1.º parágrafo). Com essas frases, Borne convoca todas as mulheres francesas a:",
+  "options": [
+   "resistir à sua demissão do governo francês",
+   "iniciar uma luta contra a posse de Attal, por ser muito jovem",
+   "organizar um movimento social amplo pelo fim do presidencialismo",
+   "garantir maior presença feminina na sociedade, em condições de igualdade com os homens"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-2",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Ex-primeira-ministra da França se despede com mensagem para mulheres: 'Mantenham-se firmes!'"
+   },
+   {
+    "text": "A ex-primeira-ministra Élisabeth Borne se despediu do cargo nesta terça-feira (9), após a nomeação de Gabriel Attal como o primeiro-ministro mais jovem da França, com uma mensagem para as mulheres: \"Mantenham-se firmes! O futuro é de vocês\". \"Tenho percebido com bastante frequência que ainda há um longo caminho a percorrer para a igualdade entre mulheres e homens. Então, digo a todas as mulheres: Mantenham-se firmes! O futuro é de vocês\", disse Borne ao revisar seus 20 meses no cargo."
+   },
+   {
+    "text": "Ao assumir seu segundo mandato, o presidente francês, Emmanuel Macron, designou em maio de 2022 essa funcionária tecnocrata como a segunda mulher a liderar o governo da França, depois da socialista Edith Cresson (1991-1992)."
+   },
+   {
+    "text": "Na época, Borne dedicou sua nomeação \"a todas as meninas\", dizendo: \"Persigam seus sonhos, nada deve impedir a luta pelo lugar das mulheres em nossa sociedade\", lembrou a ex-primeira-ministra."
+   },
+   {
+    "text": "A política centrista, de 62 anos, renunciou na segunda-feira depois que Macron indicou que queria nomear um novo primeiro-ministro, após semanas de rumores, como escreveu em sua carta de renúncia."
+   },
+   {
+    "text": "Seus 20 meses como chefe de um governo sem maioria absoluta no Parlamento foram marcados por protestos contra a reforma da Previdência imposta por decreto e por episódios de distúrbios urbanos em meados de 2023."
+   },
+   {
+    "text": "No entanto, a aprovação em dezembro de uma reforma migratória, que o governo endureceu para obter o apoio da direita, dividiu e paralisou a base governista, forçando Macron a uma mudança profunda no governo para retomar seu mandato."
+   },
+   {
+    "text": "Attal, que aos 34 anos se tornou o primeiro-ministro mais jovem da França e o primeiro abertamente homossexual, será encarregado de liderar o governo em um ano crucial marcado pelas eleições europeias e pelos Jogos Olímpicos."
+   },
+   {
+    "text": "Fonte: https://odia.ig.com.br/mundo-e-ciencia/2024/01/6771700-ex-primeira-ministra-da-franca-se-despede-com-mensagem-para-mulheres-mantenham-se-firmes.html. Acesso em: 09 jan. 2024.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto, há uma opinião em:",
+  "options": [
+   "“A ex-primeira-ministra Élisabeth Borne se despediu do cargo nesta terça-feira (9), após a nomeação de Gabriel Attal como o primeiro-ministro mais jovem da França” (1.º parágrafo)",
+   "“Tenho percebido com bastante frequência que ainda há um longo caminho a percorrer para a igualdade entre mulheres e homens” (2.º parágrafo)",
+   "“Ao assumir seu segundo mandato, o presidente francês, Emmanuel Macron, designou em maio de 2022 essa funcionária tecnocrata como a segunda mulher a liderar o governo da França” (3.º parágrafo)",
+   "“A política centrista, de 62 anos, renunciou na segunda-feira depois que Macron indicou que queria nomear um novo primeiro-ministro” (5.º parágrafo)"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-3",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Ex-primeira-ministra da França se despede com mensagem para mulheres: 'Mantenham-se firmes!'"
+   },
+   {
+    "text": "A ex-primeira-ministra Élisabeth Borne se despediu do cargo nesta terça-feira (9), após a nomeação de Gabriel Attal como o primeiro-ministro mais jovem da França, com uma mensagem para as mulheres: \"Mantenham-se firmes! O futuro é de vocês\". \"Tenho percebido com bastante frequência que ainda há um longo caminho a percorrer para a igualdade entre mulheres e homens. Então, digo a todas as mulheres: Mantenham-se firmes! O futuro é de vocês\", disse Borne ao revisar seus 20 meses no cargo."
+   },
+   {
+    "text": "Ao assumir seu segundo mandato, o presidente francês, Emmanuel Macron, designou em maio de 2022 essa funcionária tecnocrata como a segunda mulher a liderar o governo da França, depois da socialista Edith Cresson (1991-1992)."
+   },
+   {
+    "text": "Na época, Borne dedicou sua nomeação \"a todas as meninas\", dizendo: \"Persigam seus sonhos, nada deve impedir a luta pelo lugar das mulheres em nossa sociedade\", lembrou a ex-primeira-ministra."
+   },
+   {
+    "text": "A política centrista, de 62 anos, renunciou na segunda-feira depois que Macron indicou que queria nomear um novo primeiro-ministro, após semanas de rumores, como escreveu em sua carta de renúncia."
+   },
+   {
+    "text": "Seus 20 meses como chefe de um governo sem maioria absoluta no Parlamento foram marcados por protestos contra a reforma da Previdência imposta por decreto e por episódios de distúrbios urbanos em meados de 2023."
+   },
+   {
+    "text": "No entanto, a aprovação em dezembro de uma reforma migratória, que o governo endureceu para obter o apoio da direita, dividiu e paralisou a base governista, forçando Macron a uma mudança profunda no governo para retomar seu mandato."
+   },
+   {
+    "text": "Attal, que aos 34 anos se tornou o primeiro-ministro mais jovem da França e o primeiro abertamente homossexual, será encarregado de liderar o governo em um ano crucial marcado pelas eleições europeias e pelos Jogos Olímpicos."
+   },
+   {
+    "text": "Fonte: https://odia.ig.com.br/mundo-e-ciencia/2024/01/6771700-ex-primeira-ministra-da-franca-se-despede-com-mensagem-para-mulheres-mantenham-se-firmes.html. Acesso em: 09 jan. 2024.",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto, o termo “política centrista” (5.º parágrafo) faz referência à:",
+  "options": [
+   "política social estabelecida por Emmanuel Macron",
+   "clássica ação política desenvolvida na França",
+   "ex-primeira-ministra Élisabeth Borne",
+   "socialista Edith Cresson"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-4",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Ex-primeira-ministra da França se despede com mensagem para mulheres: 'Mantenham-se firmes!'"
+   },
+   {
+    "text": "A ex-primeira-ministra Élisabeth Borne se despediu do cargo nesta terça-feira (9), após a nomeação de Gabriel Attal como o primeiro-ministro mais jovem da França, com uma mensagem para as mulheres: \"Mantenham-se firmes! O futuro é de vocês\". \"Tenho percebido com bastante frequência que ainda há um longo caminho a percorrer para a igualdade entre mulheres e homens. Então, digo a todas as mulheres: Mantenham-se firmes! O futuro é de vocês\", disse Borne ao revisar seus 20 meses no cargo."
+   },
+   {
+    "text": "Ao assumir seu segundo mandato, o presidente francês, Emmanuel Macron, designou em maio de 2022 essa funcionária tecnocrata como a segunda mulher a liderar o governo da França, depois da socialista Edith Cresson (1991-1992)."
+   },
+   {
+    "text": "Na época, Borne dedicou sua nomeação \"a todas as meninas\", dizendo: \"Persigam seus sonhos, nada deve impedir a luta pelo lugar das mulheres em nossa sociedade\", lembrou a ex-primeira-ministra."
+   },
+   {
+    "text": "A política centrista, de 62 anos, renunciou na segunda-feira depois que Macron indicou que queria nomear um novo primeiro-ministro, após semanas de rumores, como escreveu em sua carta de renúncia."
+   },
+   {
+    "text": "Seus 20 meses como chefe de um governo sem maioria absoluta no Parlamento foram marcados por protestos contra a reforma da Previdência imposta por decreto e por episódios de distúrbios urbanos em meados de 2023."
+   },
+   {
+    "text": "No entanto, a aprovação em dezembro de uma reforma migratória, que o governo endureceu para obter o apoio da direita, dividiu e paralisou a base governista, forçando Macron a uma mudança profunda no governo para retomar seu mandato."
+   },
+   {
+    "text": "Attal, que aos 34 anos se tornou o primeiro-ministro mais jovem da França e o primeiro abertamente homossexual, será encarregado de liderar o governo em um ano crucial marcado pelas eleições europeias e pelos Jogos Olímpicos."
+   },
+   {
+    "text": "Fonte: https://odia.ig.com.br/mundo-e-ciencia/2024/01/6771700-ex-primeira-ministra-da-franca-se-despede-com-mensagem-para-mulheres-mantenham-se-firmes.html. Acesso em: 09 jan. 2024.",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto está predominantemente registrado em linguagem formal, já que:",
+  "options": [
+   "está pautado na norma-padrão da língua portuguesa",
+   "utiliza vocabulário regional e algumas poucas informalidades",
+   "apresenta linguagem cotidiana e usos atípicos da norma culta",
+   "são empregadas formas argumentativas mais antigas da língua"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-13",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Obtida a aprovação em concurso público, devem ser observadas diferentes e sucessivas etapas até que seja alcançado o momento em que o candidato aprovado se torne servidor e efetivamente exerça o cargo. Nesse sentido, para que o processo de investidura seja concluído, é necessário que o candidato tome posse no cargo. A posse é o ato:",
+  "options": [
+   "no qual ocorre a atribuição dos cargos disponíveis aos candidatos aprovados no concurso público",
+   "que representa o efetivo desempenho das atribuições do cargo público ou da função de confiança",
+   "em que ocorre a aceitação expressa das atribuições, deveres e responsabilidades inerentes ao cargo público, mediante ato formal",
+   "dotado de natureza convocatória pelo qual os candidatos aprovados são chamados oficialmente para assumir os cargos para os quais foram aprovados"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-16",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um administrador de rede de computadores deseja instalar um firewall de proxy. Nesse caso, esse firewall vai ter a função principal de:",
+  "options": [
+   "funcionar como um antivírus comum",
+   "funcionar como a passagem de uma rede para outra de uma aplicação específica",
+   "monitorar a rede permitindo ou não o tráfego de acordo com o estado, a porta e o protocolo",
+   "gerenciar as regras de filtragem com base em eventos anteriores registrados na tabela de estado"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-17",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário de computador precisa comprar um tipo de memória não volátil que seja capaz de preservar os dados armazenados por um longo tempo sem precisar de alimentação elétrica. Esse tipo de memória é conhecido como:",
+  "options": [
+   "DDR4",
+   "SIMM",
+   "SRAM",
+   "FLASH"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-18",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um usuário do MS Access 2019 em português deseja abrir um banco de dados já existente usando teclas de atalho. As teclas de atalho para essa ação são:",
+  "options": [
+   "F6",
+   "ALT + G",
+   "CTRL + O",
+   "SHIFT + TAB"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-19",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em uma rede de computadores, um computador tem seu IPv4 igual a 100.200.30.120, a máscara de subrede para esse IPv4 é 255.224.0.0. Qual o IPv4 da rede a qual esse computador pertence?",
+  "options": [
+   "100.32.0.0",
+   "100.64.0.0",
+   "100.128.0.0",
+   "100.192.0.0"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-20",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em um determinado Sistema operacional, há um processo que está na condição de ocupar dinamicamente a CPU. Nesse caso, diz-se que esse processo está:",
+  "options": [
+   "ativo",
+   "pronto",
+   "inativo",
+   "bloqueado"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-21",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma rua tem exatamente 200 casas, numeradas sequencialmente de 1 a 200. A quantidade de casas cujo número apresenta somente um algarismo 5 é igual a:",
+  "options": [
+   "35",
+   "36",
+   "37",
+   "38"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-22",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em um grupo de N pessoas que trabalham em uma determinada empresa, 60 delas recebem 3.000 reais por mês, 48 trabalham no setor A, e 12 recebem 3.000 reais por mês e trabalham no setor A. Se 47 funcionários dessa empresa recebem mensalmente mais de 3.000 reais e não trabalham no setor A, o valor de N é:",
+  "options": [
+   "140",
+   "141",
+   "142",
+   "143"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-23",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Admita que sejam verdadeiras as proposições p e q a seguir: p: Toda pessoa aventureira é destemida.\nq: Toda pessoa ajuizada não é destemida.\nPortanto, podemos afirmar que, necessariamente:",
+  "options": [
+   "alguma pessoa destemida é ajuizada",
+   "alguma pessoa aventureira é ajuizada",
+   "nenhuma pessoa aventureira é ajuizada",
+   "nenhuma pessoa destemida é aventureira"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-24",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Joana possui 7 livros de Matemática, 6 livros de Geografia e x livros de Sociologia, todos diferentes entre si. Ela pretende doar 3 desses livros, sendo um de cada disciplina, para uma biblioteca. Se Joana pode escolher esses 3 livros de mais de 480 maneiras diferentes, o menor valor possível de x é:",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-25",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "As letras x e y representam, respectivamente, o 8º e o 9º termos da sequência (4, 7, 13, 22, 34, 49, 67, x, y) cujos termos obedecem a um determinado padrão lógico. Portanto, a soma (x + y) é igual a:",
+  "options": [
+   "200",
+   "208",
+   "218",
+   "220"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-36",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O princípio da teoria da burocracia segundo o qual, nas organizações, as funções devem ser bem definidas, subdivididas racionalmente em tarefas simples e rotineiras é denominado princípio da:",
+  "options": [
+   "hierarquia",
+   "impessoalidade",
+   "divisão do trabalho",
+   "padronização e formalização"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-37",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O tipo de planejamento que tem por finalidade otimizar determinada área de resultado da empresa, definindo as principais ações por departamentos, e que tem foco no médio prazo é denominado planejamento:",
+  "options": [
+   "tático",
+   "estratégico",
+   "operacional",
+   "institucional"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-38",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No desenho organizacional, existe um princípio que define o número ideal de subordinados que cada administrador deve ter, variando em função do nível e natureza do cargo, a complexidade e a viabilidade do trabalho e o preparo dos subordinados. Esse é o princípio da:",
+  "options": [
+   "cadeia escalar",
+   "cadeia de comando",
+   "amplitude de controle",
+   "especialização do trabalho"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-39",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A direção busca gerir esforços individuais em função de objetivos organizacionais e, de acordo com McGregor, procura entender o comportamento humano nas organizações, considerando em consideração certos pressupostos a respeito da natureza humana, através do que ele denominou Teoria X e Teoria Y. Assim, um gerente que, em suas ações na organização, é adepto à Teoria Y tem a seguinte perspectiva com relação aos seus subordinados:",
+  "options": [
+   "evitam assumir responsabilidades e buscam orientação formal",
+   "devem ser controlados e ameaçados para que alcancem as metas organizacionais",
+   "têm autocontrole e direção quando comprometidos com os objetivos da organização",
+   "buscam satisfazer a necessidade de segurança acima de outros fatores e não são ambiciosos"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-40",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O princípio que defende que o controle deve focar apenas naquilo que ocorre fora dos padrões da normalidade ou nos desvios significativos, para que o administrador possa focar nas soluções e nas providências necessárias, é o princípio da:",
+  "options": [
+   "exceção",
+   "execução",
+   "adequação",
+   "intensificação"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-41",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A estratégia empresarial que é caracterizada pela ausência de mudanças significativas nas orientações estratégicas e que busca ofertar os mesmos produtos ou serviços para os mesmos clientes, de forma a manter sua rentabilidade e participação no mercado, é denominada estratégia de:",
+  "options": [
+   "integração",
+   "estabilidade",
+   "saneamento",
+   "diversificação"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-42",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A estrutura organizacional frequentemente utilizada nas indústrias e que se caracteriza pela quebra do produto em partes sequenciais, de que vão se ocupar as pessoas encarregadas de sua manipulação e montagem, é a estrutura do tipo:",
+  "options": [
+   "função",
+   "projeto",
+   "produto",
+   "processo"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-43",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O principal objetivo do planejamento do layout é permitir que os trabalhadores e equipamentos operem de maneira eficiente e eficaz, minimizando o desperdício de materiais e tornando os arranjos físicos mais seguros, atraentes e acessíveis para funcionários e consumidores. Assim, o layout funcional apresenta a seguinte vantagem:",
+  "options": [
+   "elevada flexibilidade nas operações",
+   "maior especialização de equipamentos e trabalhadores",
+   "custos unitários mais baixos para volume de produção elevados",
+   "planejamento e controle do processo de produção mais simples"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-44",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A teoria da hierarquia das necessidades propõe que o comportamento individual é motivado por estímulos internos que se dispõem em uma ordem hierárquica de cinco níveis. Nesse sentido, o bom ambiente de trabalho e a cooperação entre os trabalhadores de uma organização está relacionado ao seguinte tipo de necessidade:",
+  "options": [
+   "autorrealização",
+   "fisiológicas",
+   "segurança",
+   "sociais"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-45",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No contexto das organizações, a capacidade que um indivíduo tem de influenciar, através do processo de comunicação, o comportamento das pessoas para que realizem algo em proveito da empresa, refere-se ao conceito de:",
+  "options": [
+   "poder",
+   "liderança",
+   "hierarquia",
+   "autoridade"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-49",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O princípio básico da administração pública que exige resultados positivos para o serviço público e satisfatório atendimento das necessidades da comunidade e seus membros é denominado princípio da:",
+  "options": [
+   "eficiência",
+   "moralidade",
+   "razoabilidade",
+   "proporcionalidade"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-52",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei n.º 14.133/2021, o contrato cujo objeto é a prestação de serviços com o objetivo de proporcionar economia ao contratante, na forma de redução de despesas correntes, e remuneração do contratado com base em percentual de economia que é gerado, é denominado:",
+  "options": [
+   "matriz de risco",
+   "contrato integrado",
+   "empreitada integral",
+   "contrato de eficiência"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-54",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A classificação de um documento como sigiloso significa que ele será submetido, temporariamente, à restrições de acesso público, em razão de sua imprescindibilidade para a segurança da sociedade e do Estado. Assim, o documento que fica restrito ao público, por um período de 5 (cinco) anos, é aquele que tem o seguinte grau de sigilo:",
+  "options": [
+   "secreto",
+   "reservado",
+   "ostensivo",
+   "ultrassecreto"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-58",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os fatos administrativos que acarretam alterações, para mais ou para menos, no Patrimônio Líquido da organização são denominados fatos:",
+  "options": [
+   "quantitativos",
+   "permutativos",
+   "qualitativos",
+   "mistos"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ },
+ {
+  "id": "cmrondonopolismtagenteadm-2024-59",
+  "exam": "cmrondonopolismtagenteadm",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "As receitas que são destinadas a cobrir os custos das obras públicas e que beneficiam o particular pela valorização de seus imóveis, como os custos de uma praça ou urbanização de uma rua, são denominadas:",
+  "options": [
+   "taxas",
+   "impostos",
+   "receitas de contribuição",
+   "contribuição de melhoria"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/bZqos7PZjl4SupxWU2Jnck2Y68xr4jlNY1SsdWQx.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/10/anexos/amTkyv8p9QcyJFeWMY3ROPdLIy7YgVK2RHeXIUD5.pdf"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "erechimrsprofessor-2022-17",
+  "exam": "erechimrsprofessor",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor de Matemática",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A função __________, do LibreOffice Calc 7.2, em sua configuração padrão e versão em português, combina várias cadeias de caracteres de texto em apenas uma cadeia de caracteres.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "CARACT",
+   "EXT.TEXTO",
+   "MUDAR",
+   "CONCATENAR",
+   "TEXTO"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.045_CE_Professor_de_Matematica_%2BDiscursiva_NS_SM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrsprofessor-2022-18",
+  "exam": "erechimrsprofessor",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor de Matemática",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No LibreOffice Calc 7.2, em sua configuração padrão e versão em português, a função MÉDIA é utilizada para calcular a média aritmética. Assinale a alternativa que apresenta uma forma INCORRETA de utilização da função MÉDIA.",
+  "options": [
+   "=MÉDIA(A1:A5;20)",
+   "=MÉDIA(A5:A10)",
+   "=MÉDIA(B1:C5)",
+   "=MÉDIA(C5,C10)",
+   "=MÉDIA(B5;B10;B15)"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.045_CE_Professor_de_Matematica_%2BDiscursiva_NS_SM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrsprofessor-2022-19",
+  "exam": "erechimrsprofessor",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor de Matemática",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Analise as assertivas abaixo sobre o navegador Google Chrome, versão 103, em sua configuração padrão para computador:\nI. Não permite o download de arquivos executáveis.\nII. Não pode ser definido como navegador padrão do computador.\nIII. Permite imprimir uma página web.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.045_CE_Professor_de_Matematica_%2BDiscursiva_NS_SM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrsprofessor-2022-26",
+  "exam": "erechimrsprofessor",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Professor de Matemática",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o Estatuto Nacional da Igualdade Racial, os conteúdos referentes à história da população negra no Brasil serão ministrados no âmbito de todo o currículo escolar, resgatando sua contribuição decisiva para o desenvolvimento, EXCETO:",
+  "options": [
+   "Social.",
+   "Econômico.",
+   "Administrativo.",
+   "Político.",
+   "Cultural."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.045_CE_Professor_de_Matematica_%2BDiscursiva_NS_SM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ }
+]

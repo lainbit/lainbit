@@ -1,0 +1,370 @@
+[
+ {
+  "id": "policiapenalrsestat-2026-52",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre intervalos de confiança e intervalos de credibilidade, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) No enfoque frequentista, um intervalo de confiança de 95% significa que, em repetidas amostragens, aproximadamente 95% dos intervalos construídos pelo mesmo método conterão o verdadeiro valor do parâmetro.\n( ) Após observado um intervalo de confiança de 90%, pode-se afirmar que há 90% de probabilidade de o parâmetro estar dentro daquele intervalo específico.\n( ) No enfoque bayesiano, um intervalo de credibilidade de 99% indica que, condicionados aos dados observados e à distribuição a priori adotada, há probabilidade posterior de 99% de o parâmetro pertencer ao intervalo.\n( ) Na abordagem frequentista, o parâmetro populacional é tratado como uma quantidade aleatória, enquanto o intervalo calculado é fixo antes da amostragem.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V – F.",
+   "V – V – F – F.",
+   "F – V – V – F.",
+   "V – F – F – V.",
+   "F – F – V – V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-54",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O tempo padronizado de processamento de determinado procedimento administrativo é representado por uma variável aleatória contínua X, cuja função densidade de probabilidade é dada por:\nf(x) = (3/32) · x · (4 − x), para 0 ≤ x ≤ 4 e f(x) = 0, caso contrário.\nCom base nessa função densidade, assinale a alternativa correta.",
+  "options": [
+   "P(X > 2) = 1/2.",
+   "E(X) = 5/2.",
+   "P(1 < X < 3) = 5/8.",
+   "E(X²) = 4.",
+   "Var(X) = 6/5."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-55",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma delegacia especializada, foram registradas 750 ocorrências ao longo de determinado período. Desse total, 40% estavam relacionadas a crimes patrimoniais, 180 correspondiam a crimes contra a pessoa e as demais pertenciam a outras naturezas. Após a triagem inicial, verificou-se que 18% dos registros patrimoniais foram classificados como urgentes, assim como 1/3 dos casos envolvendo crimes contra a pessoa e 20% das ocorrências de outras naturezas. Sabendo que um registro foi selecionado ao acaso entre todos aqueles classificados como urgentes, assinale a alternativa que apresenta a probabilidade de esse registro estar relacionado a crime contra a pessoa.",
+  "options": [
+   "30,0%.",
+   "32,1%.",
+   "35,7%.",
+   "40,0%.",
+   "42,9%."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-56",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A coordenação de uma unidade pública implantou uma nova rotina de atendimento com o objetivo de reduzir o tempo médio gasto por usuário. Historicamente, o tempo médio de atendimento era de 30 minutos. Após a implantação da medida, o analista selecionou uma amostra de atendimentos para verificar, por meio de um teste de hipóteses, se há evidências estatísticas de redução desse tempo médio. Considerando os conceitos fundamentais de testes de hipóteses, assinale a alternativa correta.",
+  "options": [
+   "A hipótese nula deve indicar que houve redução no tempo médio, enquanto a hipótese alternativa deve indicar ausência de alteração.",
+   "O nível de significância representa a probabilidade máxima admitida de rejeitar a hipótese nula quando ela é verdadeira.",
+   "O valor-p indica a probabilidade de a hipótese alternativa ser falsa.",
+   "Quando o valor-p é inferior ao nível de significância, conclui-se que a hipótese nula é verdadeira, pois há evidência estatística suficiente para aceitá-la.",
+   "A formulação das hipóteses nula e alternativa pode ser dispensada quando se utiliza um nível de significância previamente definido, pois a decisão estatística passa a depender exclusivamente do valor-p obtido no teste."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-57",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um órgão público deseja realizar uma pesquisa sobre condições de trabalho entre servidores distribuídos em diversas unidades administrativas. Como seria muito custoso sortear e entrevistar servidores individualmente em todas as unidades, optou-se por selecionar aleatoriamente algumas unidades inteiras. Essas unidades apresentam composição semelhante entre si, pois cada uma reúne servidores de diferentes cargos, idades e áreas de atuação. Após o sorteio, todos os servidores das unidades selecionadas responderam ao questionário. Esse procedimento corresponde à amostragem",
+  "options": [
+   "por conglomerados.",
+   "estratificada.",
+   "sistemática.",
+   "aleatória simples.",
+   "por conveniência."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-58",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma central de monitoramento, são registradas as solicitações de apoio recebidas ao longo do tempo. Com base no histórico de funcionamento, verificou-se que a central recebe, em média, 2 solicitações por hora. Admitindo que o número de solicitações possa ser modelado por uma distribuição de Poisson, assinale a alternativa que apresenta, aproximadamente, a probabilidade de serem recebidas exatamente 3 solicitações em 2 horas. Considere, para fins de cálculo, e⁻¹ ≈ 0,3679, e⁻² ≈ 0,1353 e e⁻⁴ ≈ 0,0183.",
+  "options": [
+   "0,073.",
+   "0,146.",
+   "0,195.",
+   "0,238.",
+   "0,367."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-61",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "No R, um servidor está estudando a distribuição de Gauss e deseja distinguir funções usadas para densidade, probabilidade acumulada e geração de valores aleatórios. Para uma variável normal, as funções dnorm, pnorm e rnorm têm finalidades distintas. Nesse contexto, assinale a alternativa correta.",
+  "options": [
+   "dnorm() calcula quantis, pnorm() retorna valores da densidade, e rnorm() calcula probabilidades acumuladas.",
+   "dnorm() retorna valores da função densidade da normal, pnorm() retorna probabilidades acumuladas, e rnorm() gera valores aleatórios com distribuição normal.",
+   "dnorm() retorna probabilidades acumuladas, pnorm() gera valores aleatórios, e rnorm() calcula quantis da distribuição normal.",
+   "dnorm() retorna valores da função densidade da normal, pnorm() gera valores aleatórios com distribuição normal, e rnorm() retorna probabilidades acumuladas.",
+   "dnorm() gera valores aleatórios com distribuição normal, pnorm() retorna valores da função densidade, e rnorm() retorna quantis da distribuição normal."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-62",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma rotina administrativa, sabe-se que a probabilidade de um processo apresentar inconsistência documental é de 30%. Em determinado dia, foram analisados 5 processos, de forma independente e sob as mesmas condições. Considerando que o número de processos com inconsistência documental segue uma distribuição binomial, assinale a alternativa que apresenta, aproximadamente, a probabilidade de no máximo 2 processos apresentarem inconsistência documental.",
+  "options": [
+   "0,309.",
+   "0,471.",
+   "0,669.",
+   "0,837.",
+   "0,900."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-64",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere Y uma variável aleatória com distribuição uniforme contínua no intervalo de –3 a 9. Um analista deseja calcular uma expressão envolvendo a variância e o segundo momento dessa variável. Sabendo que Var(Y) = E(Y²) – [E(Y)]², assinale a alternativa que apresenta o valor de 2Var(Y) – [E(Y²)]².",
+  "options": [
+   "–417.",
+   "–189.",
+   "12.",
+   "24.",
+   "441."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-65",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma central policial, cada chamado recebido durante o plantão é classificado conforme a quantidade de viaturas que precisam ser deslocadas para o atendimento. Com base no histórico da unidade, verificou-se que 20% dos chamados não exigem deslocamento de viatura, 50% exigem o deslocamento de uma viatura e 30% exigem o deslocamento de duas viaturas. Considerando X a variável aleatória que representa o número de viaturas deslocadas para um chamado selecionado ao acaso, assinale a alternativa que apresenta corretamente a esperança matemática e a variância de X.",
+  "options": [
+   "E(X) = 1,1 e Var(X) = 0,49.",
+   "E(X) = 1,0 e Var(X) = 0,30.",
+   "E(X) = 0,8 e Var(X) = 1,10.",
+   "E(X) = 1,5 e Var(X) = 0,49.",
+   "E(X) = 2,0 e Var(X) = 1,70."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-66",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Analise as assertivas a seguir e assinale V, se verdadeiras, ou F, se falsas.\n( ) Pelo Teorema Central do Limite, se uma população possui média μ e variância finita σ², então, para amostras aleatórias constituídas por observações independentes e identicamente distribuídas, de tamanho suficientemente grande, a distribuição da média amostral tende a ser aproximadamente normal, com média μ e variância σ²/n.\n( ) Pela Lei Forte dos Grandes Números, a média amostral converge apenas em probabilidade para a média populacional, sem garantia de convergência quase certa.\n( ) Pela Lei Fraca dos Grandes Números, a média amostral converge quase certamente para a média populacional.\n( ) A Desigualdade de Jensen estabelece que, se φ é uma função convexa definida em um intervalo que contém os valores de uma variável aleatória integrável X, sendo φ(X) também integrável, então φ(E[X]) ≤ E[φ(X)].\n( ) A Desigualdade de Chebyshev afirma que, para uma variável aleatória X com média μ e variância finita σ²/n, a probabilidade de X se afastar da média por uma distância igual ou superior a k, com k < 0, satisfaz P(|X − μ| ≥ k) ≤ σ²/(nk ²).\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – V – F – V.",
+   "V – F – F – V – F.",
+   "F – F – V – V – F.",
+   "V – F – F – V – V.",
+   "V – V – F – F – V."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-67",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um programa de capacitação digital promovido por uma secretaria estadual, sabe-se que a probabilidade de um participante avaliar positivamente a atividade realizada é igual a 0,60. Para verificar a estabilidade dessa proporção em uma amostra grande, foram coletadas avaliações independentes de 400 participantes, sendo atribuído a cada avaliação o valor 1, quando positiva, e 0, quando não positiva. Seja X a proporção amostral de avaliações positivas, considerando a Lei dos Grandes Números e utilizando a desigualdade de Chebyshev, P(|X − μ| ≥ ε) ≤ σ² / (nε²), assinale a alternativa que apresenta corretamente um limite superior para a probabilidade de a proporção amostral diferir da proporção populacional em pelo menos 0,10.",
+  "options": [
+   "0,240.",
+   "0,024.",
+   "0,060.",
+   "0,940.",
+   "0,976."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-68",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma divisão da Polícia Penal do Estado do Rio Grande do Sul, deseja-se estimar a altura média dos servidores lotados no setor. Uma amostra aleatória de 25 servidores apresentou média igual a 156 cm. Estudos anteriores indicam que a variância populacional das alturas é igual a 361 cm², e admite-se normalidade para a variável analisada. Considerando um intervalo de confiança de 95% para a média populacional, assinale a alternativa que apresenta o intervalo aproximado.",
+  "options": [
+   "[146,21; 165,79].",
+   "[148,55; 163,45].",
+   "[149,75; 162,25].",
+   "[149,34; 162,66].",
+   "[150,41; 161,59]."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-69",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em um setor de atendimento de um órgão público, sabe-se que a probabilidade de um requerimento ser aprovado em uma análise é de 25%. As análises são realizadas de forma independente, uma a uma, até que ocorra a primeira aprovação. Seja X a variável aleatória que representa o número de requerimentos analisados até a ocorrência da primeira aprovação, incluindo o requerimento aprovado, assinale a alternativa que apresenta corretamente a esperança matemática e a variância de X.",
+  "options": [
+   "Esperança = 2 e Variância = 4.",
+   "Esperança = 3 e Variância = 8.",
+   "Esperança = 4 e Variância = 12.",
+   "Esperança = 4 e Variância = 16.",
+   "Esperança = 5 e Variância = 20."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-74",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma central policial, o tempo de resposta às ocorrências registradas durante o plantão segue aproximadamente uma distribuição normal, com média de 18 minutos e desvio-padrão de 4 minutos. Um gestor deseja calcular a probabilidade de uma ocorrência selecionada ao acaso ter tempo de resposta entre 17 e 22 minutos. Assinale a alternativa que apresenta corretamente os valores de Z e a probabilidade aproximada correspondente.",
+  "options": [
+   "Z₁ = 0,25 e Z₂ = 1,00; probabilidade aproximada de 0,341.",
+   "Z₁ = –0,25 e Z₂ = 1,00; probabilidade aproximada de 0,599.",
+   "Z₁ = –1,00 e Z₂ = 1,00; probabilidade aproximada de 0,683.",
+   "Z₁ = –1,00 e Z₂ = 0,25; probabilidade aproximada de 0,440.",
+   "Z₁ = –0,25 e Z₂ = 1,00; probabilidade aproximada de 0,440."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ },
+ {
+  "id": "policiapenalrsestat-2026-78",
+  "exam": "policiapenalrsestat",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista, Estatística",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um teste de hipóteses rejeita H₀ quando a estatística observada cai em uma região crítica definida previamente. Ao reduzir o erro tipo II, mantendo o contexto do problema, aumenta-se a capacidade do teste de detectar uma alternativa verdadeira. Essa capacidade é chamada de:",
+  "options": [
+   "Probabilidade de erro tipo I.",
+   "Nível de significância.",
+   "Probabilidade de erro tipo II.",
+   "Potência do teste.",
+   "Nível descritivo do teste."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1092.013_Analista_de_Policia_Penal_Estatistica_NS_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1092/publico/1092-EditalnA24-2026-DivulgaAAodosGabaritosDefinitivosdasProvasTeArico-Objetivas_6aa21274c9f5b.pdf"
+ }
+]

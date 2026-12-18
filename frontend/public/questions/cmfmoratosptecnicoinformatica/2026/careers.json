@@ -1,0 +1,94 @@
+[
+ {
+  "id": "cmfmoratosptecnicoinformatica-2026-15",
+  "exam": "cmfmoratosptecnicoinformatica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere os números 729 e 6561. Assinale a alternativa que apresenta corretamente o Mínimo Múltiplo Comum (MMC) desses dois números.",
+  "options": [
+   "6561",
+   "729",
+   "648",
+   "81",
+   "9"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/536861bc-1fb8-4609-9f0c-11eecd0cf3ca.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/8258124b-d867-4d31-9e1d-ed971f997315.pdf"
+ },
+ {
+  "id": "cmfmoratosptecnicoinformatica-2026-16",
+  "exam": "cmfmoratosptecnicoinformatica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Roberto aplicou R$ 18.350,00 em um investimento que rende juros simples a uma certa taxa ao ano. Após 6 anos, Roberto pretende retirar o montante.\nConsiderando o contexto acima, utilize as afirmativas a seguir como parte integrante da resolução, identifique quais são verdadeiras ou falsas e, em seguida, assinale a alternativa correta correspondente:\nI. Adotando que a taxa de juros simples aplicada seja de 5% ao ano.\nII. Adotando que a taxa de juros simples aplicada seja de 11% ao ano.\nIII. O montante obtido foi de R$ 30.461,00.\nIV. O montante obtido foi de R$ 24.000,00.",
+  "options": [
+   "I, II, III e IV estão corretas.",
+   "Apenas I, II e III estão corretas.",
+   "Apenas II e III estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas I e IV estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/536861bc-1fb8-4609-9f0c-11eecd0cf3ca.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/8258124b-d867-4d31-9e1d-ed971f997315.pdf"
+ },
+ {
+  "id": "cmfmoratosptecnicoinformatica-2026-19",
+  "exam": "cmfmoratosptecnicoinformatica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é o perímetro do triângulo PQR, retângulo em P, sabendo que um dos catetos é dado por PQ = x + 3, o outro por PR = x − 2 e a hipotenusa por QR = x + 8?\nAssinale a alternativa correta.",
+  "options": [
+   "13",
+   "24",
+   "30",
+   "48",
+   "60"
+  ],
+  "answer": "E",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/536861bc-1fb8-4609-9f0c-11eecd0cf3ca.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/8258124b-d867-4d31-9e1d-ed971f997315.pdf"
+ },
+ {
+  "id": "cmfmoratosptecnicoinformatica-2026-20",
+  "exam": "cmfmoratosptecnicoinformatica",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Jair, técnico de informática em uma empresa de desenvolvimento de software, está organizando os arquivos de backup do servidor. Ele percebe que um dos diretórios ocupa 3.072 MB e precisa informar ao gestor o tamanho aproximado desse diretório em gigabytes (GB), utilizando o sistema de medidas usual em informática, onde: 1 GB = 1024 MB. Com base nessas informações, qual é o tamanho do diretório em gigabytes?\nAssinale a alternativa correta.",
+  "options": [
+   "2 GB",
+   "2,5 GB",
+   "3 GB",
+   "3,5 GB",
+   "4 GB"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/536861bc-1fb8-4609-9f0c-11eecd0cf3ca.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/301/concursos/234/anexos/8258124b-d867-4d31-9e1d-ed971f997315.pdf"
+ }
+]

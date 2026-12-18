@@ -1,0 +1,899 @@
+[
+ {
+  "id": "rbprevanalistati-2023-26",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um editor de vídeos está revisando seu último projeto editado para transferir para um pendrive. Ao verificar o tamanho do projeto, o editor reparou que o Windows mostra que a pasta tem um tamanho de 4096 MB. O pendrive possui 4 GB de armazenamento disponível. Seria possível salvar o projeto no pendrive?",
+  "options": [
+   "Convertendo o valor de 4096 MB para GB o resultado é 4,0 GB fazendo com que seja possível salvar no pendrive",
+   "Não é possível salvar o projeto no pendrive, pois os 4096 MB excedem o valor de 4GB",
+   "Convertendo o valor de 4096 MB para GB o resultado é 4,9 GB fazendo com que não seja possível salvar o projeto no pendrive",
+   "Convertendo o valor de 4096 MB o resultado é de 4,096 GB com que seja menor que a capacidade do pendrive, assim sendo possível salvar o projeto",
+   "Convertendo o valor de 4096 MB o resultado é 409.600 GB fazendo com que não seja possível salvar o projeto"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-28",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um arquivo possui 5MB (megabytes) de tamanho e necessita ser transferido por uma rede, cuja velocidade é de 1 Mbps (megabits por segundo).\nQual será o tempo necessário, em segundos, para que a transmissão seja feita?",
+  "options": [
+   "40s",
+   "120s",
+   "10s",
+   "160s",
+   "8s"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-29",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual das descrições abaixo configura um spyware?",
+  "options": [
+   "Programa de computador que pode se replicar e se espalhar de um sistema para outro, se anexando a arquivos legítimos e causando danos ao corromper ou destruir arquivos e programas.",
+   "Programas de malware autônomos que se espalham rapidamente através de redes, explorando vulnerabilidades de segurança, sem a necessidade de se anexar a um arquivo existente para se espalhar.",
+   "Programas que se disfarçam de software legítimo ou inofensivo, enganando os usuários para que os executem. Eles podem abrir uma porta de entrada para um invasor, permitindo que o malware seja instalado ou dando a um atacante acesso remoto ao sistema.",
+   "É um tipo de malware projetado para coletar informações sobre as atividades do usuário sem o seu conhecimento ou consentimento. Ele pode registrar digitações, capturar informações pessoais, monitorar o histórico de navegação etc.",
+   "É um tipo de malware que exibe anúncios indesejados no sistema infectado. Esses anúncios geralmente são intrusivos e podem interferir na experiência de navegação do usuário."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-33",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual a diferença entre multiprogramação e multiprocessamento?",
+  "options": [
+   "Multiprogramação é quando um computador executa várias tarefas ao mesmo tempo, e multiprocessamento é quando o computador processa dados em sequência dependendo do término de um processo para início de outro.",
+   "Multiprogramação é quando várias pessoas desenvolvem a mesma aplicação, e multiprocessamento é quando a aplicação roda ao mesmo tempo em diversos processadores.",
+   "Multiprogramação e multiprocessamento tem o mesmo significado;",
+   "Multiprogramação é quando uma aplicação tem compatibilidade com várias gerações de processadores, e multiprocessamento é quando vários processadores rodam vários programas diferentes por vez;",
+   "A multiprogramação é quando várias aplicações são executadas ao mesmo tempo em um único processador. Multiprocessamento é quando um computador utiliza mais de uma CPU por vez;"
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-34",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual das alternativas abaixo contém apenas dispositivos de entrada de dados?",
+  "options": [
+   "Monitor, mouse, impressora e caixas de som",
+   "Monitor, impressora, webcam",
+   "Teclado, mouse, microfone, webcam",
+   "Teclado, mouse, pendrive, impressora",
+   "Fones de ouvido, webcam, microfone, monitor"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-35",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dentre os exemplos abaixo, qual o dispositivo de armazenamento que tem maior velocidade de leitura e escrita?",
+  "options": [
+   "HD",
+   "CD ROM",
+   "PenDrive",
+   "SSD",
+   "Disquete"
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-39",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a função principal de um microprocessador em um computador?",
+  "options": [
+   "Gerenciar a memória ram",
+   "Controlar os dispositivos de entrada e saída",
+   "Armazenar permanentemente os dados do sistema",
+   "Executar as instruções e realizar cálculos",
+   "Gerar energia para o funcionamento do computador"
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-40",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a função dos barramentos em um computador?",
+  "options": [
+   "Controlar a velocidade do processador",
+   "Armazenar dados temporários durante o processamento",
+   "Realizar a comunicação entre os componentes do computador",
+   "Gerenciar as configurações de energia",
+   "Fornecer energia aos dispositivos periféricos"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-43",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual dos seguintes dispositivos é classificado como um dispositivo de entrada?",
+  "options": [
+   "Impressora",
+   "Monitor",
+   "Caixa de som",
+   "Disco rígido",
+   "Teclado"
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-44",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual das seguintes medidas é mais eficaz para proteger um computador contra picos de tensão e quedas de energia?",
+  "options": [
+   "Utilizar um estabilizador de tensão",
+   "Utilizar um filtro de linha",
+   "Desligar o computador durante tempestades",
+   "Utilizar um no-break (ups)",
+   "Utilizar um gerador de energia"
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-45",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é o objetivo principal da técnica de multiprogramação em um sistema operacional?",
+  "options": [
+   "Aumentar a velocidade do processador",
+   "Permitir que vários programas sejam executados simultaneamente",
+   "Alocar recursos de memória de forma eficiente",
+   "Garantir a segurança do sistema contra ameaças",
+   "Automatizar tarefas repetitivas"
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-46",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O que é multitarefa em um sistema operacional, e qual é o objetivo do escalonamento de processos?",
+  "options": [
+   "Multitarefa permite que um único programa seja executado em várias cpus, enquanto o escalonamento de processos define a ordem de execução dos programas.",
+   "Multitarefa permite que vários programas sejam executados simultaneamente, enquanto o escalonamento de processos gerencia a alocação de recursos do sistema.",
+   "Multitarefa permite que o sistema operacional execute várias tarefas de manutenção em segundo plano, enquanto o escalonamento de processos garante a segurança do sistema contra ameaças.",
+   "Multitarefa permite que os usuários executem tarefas em diferentes janelas do sistema operacional, enquanto o escalonamento de processos gerencia as configurações de energia.",
+   "Multitarefa permite que o sistema operacional execute tarefas de backup automáticas, enquanto o escalonamento de processos determina a velocidade do processador."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-48",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a função principal das pastas e diretórios em um sistema de arquivos?",
+  "options": [
+   "Armazenar arquivos temporários",
+   "Exibir atalhos para programas e aplicativos",
+   "Realizar a transferência de dados entre diferentes dispositivos",
+   "Organizar e estruturar os arquivos em hierarquias",
+   "Controlar o acesso e segurança dos arquivos"
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-49",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a finalidade do compartilhamento de arquivos e pastas em uma rede de computadores?",
+  "options": [
+   "Permite que vários usuários acessem simultaneamente os mesmos arquivos e pastas",
+   "Facilita a transferência de arquivos entre diferentes dispositivos sem fio",
+   "Protege os arquivos e pastas contra acesso não autorizado",
+   "Reduz o espaço ocupado pelos arquivos e pastas no disco rígido",
+   "Aumenta a velocidade de processamento dos arquivos e pastas compartilhados"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-50",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a finalidade básica dos dispositivos de proteção, como estabilizadores de tensão e filtros de linha?",
+  "options": [
+   "Aumentar o desempenho do equipamento",
+   "Melhorar a qualidade de áudio e vídeo",
+   "Proteger o equipamento contra picos de tensão e interferências elétricas",
+   "Ampliar a capacidade de armazenamento do equipamento",
+   "Reduzir o consumo de energia do equipamento"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-52",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a função principal da placa mãe em um computador?",
+  "options": [
+   "Fornecer interfaces de conexão para os componentes do computador",
+   "Gerenciar a memória do computador",
+   "Controlar a velocidade do processador",
+   "Prover energia para os componentes do computador",
+   "Executar os programas e aplicativos instalados no computador"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-53",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é o objetivo principal do gerenciamento de memória em um sistema operacional?",
+  "options": [
+   "Alocar recursos de memória de forma eficiente",
+   "Controlar o acesso e segurança dos arquivos",
+   "Gerenciar a velocidade de processamento do computador",
+   "Estabelecer comunicação entre dispositivos de entrada e saída",
+   "Facilitar a transferência de dados entre diferentes dispositivos"
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-54",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Como os navegadores exibem corretamente páginas da web que possuem diferentes padrões e tecnologias, como HTML, CSS?",
+  "options": [
+   "Os navegadores convertem automaticamente o código das páginas para uma linguagem universal deste tipo de software.",
+   "Os navegadores utilizam mecanismos de renderização para interpretar o código e aplicar as regras de estilo.",
+   "Os navegadores dependem exclusivamente dos servidores web para carregar o conteúdo das páginas e conseguir exibir de forma correta os detalhes de cada página.",
+   "Os navegadores utilizam plugins e extensões adicionais para interpretar todas as tecnologias presentes nas páginas web.",
+   "Para que os diferentes navegadores do mercado possam reconhecer os códigos, os desenvolvedores criam versões específicas de cada página para cada navegador."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-55",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O que é um protocolo de rede?",
+  "options": [
+   "Regras estabelecidas para permitir uma comunicação confiável e eficiente entre dispositivos em uma rede.",
+   "Dispositivo físico que conecta os cabos de rede entre os computadores.",
+   "Técnica usada para transferir energia sem fio entre dispositivos.",
+   "Senha pública compartilhada entre todos os dispositivos em uma rede que garante a segurança durante trocas de pacotes.",
+   "Linguagem de programação usada para configurar a hospedagem de sistemas em nuvens."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-57",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O que é o procedimento \"three-way handshake\" utilizado pelo protocolo de rede TCP?",
+  "options": [
+   "é uma forma de criptografia avançada usada para ocultar os dados transmitidos entre o cliente e o servidor",
+   "é um código criptografado compartilhado por dentro do servidor para verificar a autenticidade das mensagens trocadas",
+   "é um mecanismo utilizado para estabelecer conexões confiáveis entre um cliente e um servidor em uma rede",
+   "é o procedimento que gera os IPs externos para os clientes de um servidor",
+   "é o procedimento que gerencia quantos clientes saíram e entraram em um servidor desde sua inicialização"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-58",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a função da cache de um processador e como ela contribui para o desempenho do sistema?",
+  "options": [
+   "A cache é responsável pelo armazenamento temporário de dados interagindo com a memória RAM para acelerar o acesso aos dados.",
+   "A cache é responsável pela execução das operações matemáticas e interage com a unidade de processamento central (CPU) para otimizar o desempenho.",
+   "A cache é responsável pela exibição dos gráficos e interage com a placa de vídeo para processar as informações visuais.",
+   "A cache é responsável pela comunicação com dispositivos externos e por interagir com portas de entrada e saída para transferir dados.",
+   "A cache é responsável pela gestão do consumo de energia e interage com a fonte de alimentação para otimizar a eficiência energética."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-59",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual a diferença entre o protocolo de rede TCP e UDP?",
+  "options": [
+   "O TCP oferece uma transmissão confiável com garantia de ordem de chegada de dados, enquanto o UDP oferece uma transmissão mais e eficiente, mas sem garantia de entrega confiável ou ordem de chegada de dados.",
+   "O UDP oferece uma transmissão confiável com garantia de ordem de chegada de dados, enquanto o TCP oferece uma transmissão mais e eficiente, mas sem garantia de entrega confiável ou ordem de chegada de dados.",
+   "O TCP oferece uma transmissão veloz, enquanto o UDP oferece uma transmissão mais segura.",
+   "Eles não possuem diferenças entre si.",
+   "O UDP permite uma conexão constante, enquanto o TCP não."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-61",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual a diferença entre o protocolo de rede HTTP e HTTPs?",
+  "options": [
+   "Não há diferença interna entre eles, já que o “s” em HTTPs apenas indica que o Google reconhece um site como seguro.",
+   "O HTTPS possui protocolos de hierarquia que o HTTP não possui.",
+   "O HTTPs é apenas uma versão mais veloz do HTTP.",
+   "O HTTPs e o HTTP apenas são protocolos criados por empresas diferentes.",
+   "O HTTPS é uma versão segura do HTTP, que utiliza uma camada do protocolo de segurança TLS ou SSL para proteger a confidencialidade dos dados transmitidos."
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-62",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a importância de um protocolo de comunicação em redes de computadores e como ele contribui para a troca de informações entre dispositivos?",
+  "options": [
+   "Um protocolo de comunicação é responsável pela codificação e decodificação de dados durante a transmissão, o que garante a integridade das informações trocadas.",
+   "Um protocolo de comunicação define as regras e os formatos utilizados na transmissão de dados, o que garante que diferentes dispositivos e sistemas possam se comunicar.",
+   "Um protocolo de comunicação é responsável por estabelecer as conexões físicas entre dispositivos em uma rede, permitindo assim a transmissão de dados.",
+   "Um protocolo de comunicação permite a priorização de diferentes tipos de tráfego de rede, garantindo a qualidade de serviço e minimizando a latência em transmissões críticas.",
+   "Um protocolo de comunicação é utilizado para configurar e monitorar dispositivos de rede, como roteadores e switches, garantindo um fluxo adequado de informações."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-66",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O que é uma criptografia assimétrica?",
+  "options": [
+   "Criptografia que possui apenas uma chave de substituição",
+   "Criptografia que consiste em inverter a ordem das letras da informação que queremos criptografar",
+   "Criptografia que utiliza um algoritmo chamado assimetria para gerar a chave de criptografia",
+   "Criptografia que não utiliza nenhum tipo de método matemático para ser realizada",
+   "Criptografia em que é usado um par de chaves relacionadas, sendo uma chave pública e uma chave privada"
+  ],
+  "answer": "E",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-68",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual das criptografias abaixo representa uma criptografia assimétrica?",
+  "options": [
+   "des",
+   "rsa",
+   "blowfish",
+   "3des",
+   "aes"
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-69",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é o significado da sigla LGPD?",
+  "options": [
+   "Lei Governamental de Privação de Dados",
+   "Limite de Garantia de Privacidade Digital",
+   "Lei Geral de Proteção de Dados Pessoais",
+   "Listagem Geral de Princípios de Dados",
+   "Lista Geral de Práticas de Dados"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-72",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual das entradas abaixo é responsável pelo compartilhamento de imagem entre a placa de vídeo de um computador e um monitor?",
+  "options": [
+   "ethernet",
+   "c3po",
+   "hdmi",
+   "p2",
+   "micro sd"
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-76",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Leia as afirmativas abaixo.\nA Previdência Social rege-se pelos seguintes princípios e objetivos:\nI – universalidade de participação nos planos previdenciários.\nII – uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais.\nIII – seletividade e acumulação na prestação dos benefícios.\nIV – cálculo dos benefícios considerando-se os salários-de-contribuição corrigidos monetariamente.\nEstão corretas as afirmativas:",
+  "options": [
+   "II, III e IV.",
+   "I e II.",
+   "I, II e IV.",
+   "II e III.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-77",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Compete ao Conselho Nacional de Previdência Social– CNPS, EXCETO:",
+  "options": [
+   "estabelecer diretrizes gerais e apreciar as decisões de políticas aplicáveis à Previdência Social.",
+   "apreciar e aprovar os planos e programas da Previdência Social.",
+   "apreciar a prestação de contas anual a ser remetida ao Ministério Público Federal, podendo, se for necessário, contratar auditoria externa.",
+   "elaborar e aprovar seu regimento interno.",
+   "acompanhar e apreciar, através de relatórios gerenciais por ele definidos, a execução dos planos, programas e orçamentos no âmbito da Previdência Social."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-78",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "São segurados obrigatórios da Previdência Social como contribuinte individual:",
+  "options": [
+   "quem presta serviço de natureza urbana ou rural, em caráter eventual, a uma ou mais empresas, sem relação de emprego.",
+   "aquele que presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob sua subordinação e mediante remuneração, inclusive como diretor empregado.",
+   "o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de empresa nacional no exterior.",
+   "o servidor público ocupante de cargo em comissão, sem vínculo efetivo com a União, Autarquias, inclusive em regime especial, e Fundações Públicas Federais.",
+   "o exercente de mandato eletivo federal, estadual ou municipal, desde que não vinculado a regime próprio de previdência social."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-79",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Em consonância com a Lei n° 8.213/1991, assinale a alternativa correta.",
+  "options": [
+   "Para serem considerados segurados especiais, o cônjuge ou companheiro e os filhos maiores de 18 (dezoito) anos ou os a estes equiparados deverão ter participação ativa nas atividades rurais do grupo familiar.",
+   "Descaracteriza a condição de segurado especial a outorga, por meio de contrato escrito de parceria, meação ou comodato, de até 50% (cinquenta por cento) de imóvel rural cuja área total não seja superior a 4 (quatro) módulos fiscais, desde que outorgante e outorgado continuem a exercer a respectiva atividade, individualmente ou em regime de economia familiar.",
+   "Não descaracteriza a condição de segurado especial ser beneficiário ou fazer parte de grupo familiar que tem algum componente que seja beneficiário de programa assistencial oficial de governo.",
+   "Todo aquele que exercer, concomitantemente, mais de uma atividade remunerada sujeita ao Regime Geral de Previdência Social é filiado em relação a apenas uma delas.",
+   "A exploração da atividade turística da propriedade rural, inclusive com hospedagem, por não mais de 120 (cento e vinte) dias ao ano descaracteriza a condição de segurado especial."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-81",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Mantém a qualidade de segurado, independentemente de contribuições:",
+  "options": [
+   "até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória.",
+   "até 6 (seis) meses após o livramento, o segurado retido ou recluso.",
+   "até 12 (doze) meses após a cessação das contribuições, o segurado facultativo.",
+   "até 3 (três) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração.",
+   "até 6 (seis) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-82",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "São beneficiários do Regime Geral de Previdência Social, na condição de dependentes do segurado, EXCETO:",
+  "options": [
+   "O irmão não emancipado, de qualquer condição.",
+   "O irmão que tenha deficiência intelectual ou mental ou deficiência grave.",
+   "Os pais.",
+   "O filho emancipado menor de 21 anos.",
+   "O cônjuge e a companheira."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-83",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "O Regime Geral de Previdência Social compreende prestações, devidas inclusive em razão de eventos decorrentes de acidente do trabalho, expressas em benefícios e serviços. É prestação devida quanto ao segurado e dependente:",
+  "options": [
+   "serviço social.",
+   "salário-família.",
+   "aposentadoria especial.",
+   "auxílio-reclusão.",
+   "salário-maternidade."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-84",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 84,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Leia as afirmativas abaixo.\nSegundo a Lei n° 8.213/1991, não são consideradas como doença do trabalho:\nI - a inerente a grupo etário.\nII - a que produza incapacidade laborativa.\nIII - a doença endêmica adquirida por segurado habitante de região em que ela se desenvolva, salvo comprovação de que é resultante de exposição ou contato direto determinado pela natureza do trabalho.\nIV – a doença degenerativa.\nEstão corretas as afirmativas:",
+  "options": [
+   "III e IV.",
+   "I e II.",
+   "II e III.",
+   "I, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-85",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Independe de carência a concessão das seguintes prestações:",
+  "options": [
+   "auxílio-doença e aposentadoria por invalidez.",
+   "pensão por morte, salário-família e auxílio-acidente.",
+   "auxílio-reclusão.",
+   "aposentadoria por idade, aposentadoria por tempo de serviço e aposentadoria especial.",
+   "salário-maternidade, em todos os casos."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-86",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A respeito da aposentadoria por invalidez, assinale a alternativa INCORRETA.",
+  "options": [
+   "O segurado aposentado por invalidez poderá ser convocado a qualquer momento para avaliação das condições que ensejaram o afastamento ou a aposentadoria, concedida judicial ou administrativamente.",
+   "A aposentadoria por invalidez, uma vez cumprida, quando for o caso, a carência exigida, será devida ao segurado que, estando ou não em gozo de auxílio-doença, for considerado incapaz e insusceptível de reabilitação para o exercício de atividade que lhe garanta a subsistência, e ser-lhe-á paga enquanto permanecer nesta condição.",
+   "A concessão de aposentadoria por invalidez dependerá da verificação da condição de incapacidade mediante exame médico-pericial a cargo da Previdência Social, podendo o segurado, às suas expensas, fazer-se acompanhar de médico de sua confiança.",
+   "A doença ou lesão de que o segurado já era portador ao filiar-se ao Regime Geral de Previdência Social não lhe conferirá direito à aposentadoria por invalidez, mesmo quando a incapacidade sobrevier por motivo de progressão ou agravamento dessa doença ou lesão.",
+   "A aposentadoria por invalidez será devida a partir do dia imediato ao da cessação do auxílio-doença."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ },
+ {
+  "id": "rbprevanalistati-2023-91",
+  "exam": "rbprevanalistati",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Tecnologia da Informação",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Leia o excerto abaixo.\n“É o alicerce do Direito Previdenciário. Ele estabelece que a proteção social deve ser garantida a todos os cidadãos, visando à promoção do bem-estar e da dignidade humana.”\nO trecho acima diz respeito ao seguinte princípio do direito previdenciário:",
+  "options": [
+   "Princípio da Irredutibilidade do Valor dos Benefícios.",
+   "Princípio da Seletividade e Distributividade na Prestação dos Benefícios.",
+   "Princípio da Uniformidade e Equivalência dos Benefícios e Serviços às Populações Urbanas e Rurais.",
+   "Princípio da Seguridade Social.",
+   "Princípio da Universalidade da Cobertura e do Atendimento."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/64ec6d6c4c3965ad688e69f6e9717707.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/52/3f9b4c93d16b03f88f1dabf021365d3a.pdf"
+ }
+]

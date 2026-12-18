@@ -1,0 +1,117 @@
+[
+ {
+  "id": "erechimrstecnicocontabil-2022-17",
+  "exam": "erechimrstecnicocontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação ao Microsoft Word 2016, em sua configuração padrão e versão em português, o botão Controlar Alterações, utilizado para marcar todas as adições, exclusões, movimentações e mudanças de formatação em um documento está localizado na guia:",
+  "options": [
+   "Referências.",
+   "Revisão.",
+   "Página Inicial.",
+   "Exibir.",
+   "Inserir."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.061_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrstecnicocontabil-2022-18",
+  "exam": "erechimrstecnicocontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando as fórmulas para somar os valores das células A3, A5, A6 e A7 em uma planilha do Microsoft Excel 2016, em sua configuração padrão e versão em português, assinale a alternativa que apresenta uma fórmula utilizada INCORRETAMENTE.",
+  "options": [
+   "=A3+A5+A6+A7",
+   "=A3+SOMA(A5:A7)",
+   "=SOMA(A3;A5;A6;A7)",
+   "=SOMA(A3;A5:A7)",
+   "=SOMA(A3,A5,A6,A7)"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.061_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrstecnicocontabil-2022-19",
+  "exam": "erechimrstecnicocontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre o navegador Google Chrome, versão 103, em sua configuração padrão para computador, assinale o atalho de teclado utilizado para atualizar a página atual.",
+  "options": [
+   "F1",
+   "Alt + F4",
+   "Ctrl + f",
+   "F5",
+   "Esc"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.061_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrstecnicocontabil-2022-20",
+  "exam": "erechimrstecnicocontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A respeito do Gmail, versão para computador, analise as assertivas abaixo:\nI. Não permite configurar uma resposta automática de férias ou fora do escritório.\nII. Permite ler, responder e pesquisar mensagens, mesmo sem se conectar à Internet (modo off-line).\nIII. Permite a criação de uma única assinatura de e-mail.\nQuais estão corretas?",
+  "options": [
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.061_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ },
+ {
+  "id": "erechimrstecnicocontabil-2022-36",
+  "exam": "erechimrstecnicocontabil",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os atributos da conta contábil são características próprias que as distinguem de outras contas do plano de contas. Os atributos podem ser decorrentes de conceitos teóricos, da lei ou do sistema operacional utilizado. Nesse sentido, analise as assertivas a seguir:\nI. Código: estrutura numérica que identifica cada uma das contas que compõem o plano de contas.\nII. Título/Nome: designação que identifica o objeto de uma conta.\nIII. Natureza do saldo: descrição da natureza dos atos e fatos registráveis na conta.\nQuais estão corretas?",
+  "options": [
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0669.061_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=669"
+ }
+]

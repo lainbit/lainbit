@@ -1,0 +1,222 @@
+[
+ {
+  "id": "vilavelhaesprofessorseries-2020-2",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda ao que se pede."
+   },
+   {
+    "text": "Tecendo a Manhã"
+   },
+   {
+    "text": "Um galo sozinho não tece uma manhã:"
+   },
+   {
+    "text": "ele precisará sempre de outros galos."
+   },
+   {
+    "text": "De um que apanhe esse grito que ele"
+   },
+   {
+    "text": "e o lance a outro; de um outro galo"
+   },
+   {
+    "text": "que apanhe o grito de um galo antes"
+   },
+   {
+    "text": "e o lance a outro; e de outros galos"
+   },
+   {
+    "text": "que com muitos outros galos se cruzem"
+   },
+   {
+    "text": "os fios de sol de seus gritos de galo,"
+   },
+   {
+    "text": "para que a manhã, desde uma teia tênue,"
+   },
+   {
+    "text": "se vá tecendo, entre todos os galos."
+   },
+   {
+    "text": "E se encorpando em tela, entre todos,"
+   },
+   {
+    "text": "se erguendo tenda, onde entrem todos,"
+   },
+   {
+    "text": "se entretendendo para todos, no toldo"
+   },
+   {
+    "text": "(a manhã) que plana livre de armação."
+   },
+   {
+    "text": "A manhã, toldo de um tecido tão aéreo"
+   },
+   {
+    "text": "que, tecido, se eleva por si: luz balão."
+   },
+   {
+    "text": "João Cabral de Melo Neto"
+   }
+  ],
+  "statement": "No verso “Um galo sozinho não tece uma manhã” há o recurso expressivo denominado:",
+  "options": [
+   "prosopopeia.",
+   "metáfora.",
+   "metonímia.",
+   "eufemismo.",
+   "catacrese."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-3",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Utilizou-se a norma culta para a colocação pronominal em:",
+  "options": [
+   "Ali encontra-se todo tipo de argumentação.",
+   "Tendo arrependido-se da compra, devolveu.",
+   "Perdoaria-me se pedisse desculpas?",
+   "Não os entregamos ainda, pois não estão prontos.",
+   "Daqui ver-se-á todo o espetáculo com nitidez."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-5",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Nas alternativas abaixo, para se alcançar coerência e coesão, foram utilizados operadores linguísticos para se estabelecerem relações. A alternativa cuja relação foi identificada corretamente entre as proposições é:",
+  "options": [
+   "Tamanho foi o esforço dos galos que alguns emudeceram. Relação de explicação.",
+   "A manhã surgiu vigorosa, por conseguinte os galos retomaram suas rotinas. Relação de conclusão.",
+   "Não pouparam a cantoria, embora se exigisse muitos esforços. Relação de tempo.",
+   "A manhã surgiu como uma deusa de luz, iluminando os campos. Relação de causa.",
+   "Antes que as pessoas acordassem, os galos preparavam a manhã. Relação de consequência."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-6",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em uma escola, o aluno pode escolher entre três línguas estrangeiras: inglês, francês e espanhol. A razão entre os alunos que estudam inglês, os que estudam francês e os que estudam espanhol é 11:8:5. A quantidade de alunos que estuda inglês supera em 12 a quantidade de alunos que estuda francês. A quantidade de alunos que estudam espanhol é:",
+  "options": [
+   "12.",
+   "16.",
+   "18.",
+   "20.",
+   "24."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-7",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Paula resolveu organizar os seus livros e decidiu que iria doar alguns. Ela separou 3 livros de romance, dos quais ela irá escolher 1 para doar, e 5 livros de suspense, dos quais ela irá escolher 2 para doar. Portanto, a sua doação conterá 1 livro de romance e 2 de suspense. A quantidade de combinações de livros diferentes que Paula consegue fazer para doar é de:",
+  "options": [
+   "6.",
+   "10.",
+   "30.",
+   "15.",
+   "8."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-8",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Ana é irmã da Bruna ou é amiga da Cláudia. Ana é prima da Dani ou não é irmã da Bruna. Ana é amiga da Fernanda ou não é amiga da Cláudia. Se Ana não é amiga da Fernanda, então:",
+  "options": [
+   "Ana é irmã da Bruna e prima da Dani.",
+   "Ana não é prima da Dani e é amiga da Bruna.",
+   "Ana é amiga da Fernanda e amiga da Cláudia.",
+   "Ana é amiga da Cláudia e não é irmã da Bruna.",
+   "Ana é prima da Fernanda e é irmã da Dani."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ },
+ {
+  "id": "vilavelhaesprofessorseries-2020-9",
+  "exam": "vilavelhaesprofessorseries",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Professor de Séries Iniciais",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Numa Progressão Geométrica, o primeiro termo da sequência é igual a 4096 e a razão dessa progressão é igual a 1/2.\nCom base nessas informações, o valor do 14º termo é:",
+  "options": [
+   "2.",
+   "1.",
+   "1/4.",
+   "1/2.",
+   "4."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-VILA-VELHA-PA-PROFESSOR-S-RIES-INICIAIS-P01-Tipo-1_20200218.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-acertado.pdf"
+ }
+]

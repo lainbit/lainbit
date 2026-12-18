@@ -1,0 +1,416 @@
+[
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-11",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Os conjuntos A, B e C de números inteiros têm as seguintes características:\n- A apresenta apenas múltiplos de 4, possui 5 elementos e está contido em B;\n- B é o conjunto de múltiplos de 2, possui 10 elementos sendo o maior deles igual a 20;\n- C possui 6 elementos, composto pela sequência de números de 0 a 6\nConsiderando os conjuntos descritos, o resultado da operação (B – A) ∩ C é igual a:",
+  "options": [
+   "{4,8,12,16}",
+   "{2,4,6}",
+   "{1,2,3,4,5,6,10,14,16,18,20}",
+   "{2,6,10,14,28,20}",
+   "{2,6}"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-12",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O quociente entre dois números naturais é igual a 8. Se multiplicarmos o dividendo por 2 e o divisor por 4, o quociente da nova divisão será igual a:",
+  "options": [
+   "16.",
+   "4.",
+   "2.",
+   "8.",
+   "12."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-13",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "O almoço executivo no restaurante Comer Bem possui 2 opções de entrada, 3 opções de prato principal e 2 opções de sobremesa. Para beber, pode-se escolher entre refrigerante, suco, água e cerveja.\nJoão vai começar a frequentar esse restaurante diariamente, e quer pedir em cada visita uma combinação diferente de opções. Quantos dias João conseguirá pedir cardápios distintos?",
+  "options": [
+   "4.",
+   "60.",
+   "12.",
+   "48.",
+   "36."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-14",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a sentença: Ricardo é médico ou Gabriel é enfermeiro.\nA negação lógica para a afirmação acima é:",
+  "options": [
+   "Ricardo não é médico ou Gabriel não é enfermeiro.",
+   "Se Ricardo é médico então Gabriel é enfermeiro.",
+   "Ricardo não é médico e Gabriel não é enfermeiro.",
+   "Ricardo é médico e Gabriel não é enfermeiro.",
+   "Ricardo não é médico ou Gabriel é enfermeiro."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-15",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Rodrigo quer fazer uma horta em um canteiro de 1m². O espaço do canteiro é equivalente a um quadrilátero que possui quatro ângulos de 90°, e um dos seus lados de maior comprimento é encostado em um muro. Nos outros 3 lados, Rodrigo deseja colocar uma tela para impedir a entrada de animais. Sabendo que o lado maior do canteiro é 4 vezes o comprimento do lado menor, e que o perímetro total é de 5 metros, Rodrigo precisará da seguinte quantidade de tela:",
+  "options": [
+   "1m.",
+   "2m.",
+   "3m.",
+   "4m.",
+   "5m."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-22",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os endereços IP são compostos por 4 grupos de números de até 3 dígitos. Das sequências de valores abaixo, a correta para cada grupo de 3 dígitos é:",
+  "options": [
+   "0 a 255.",
+   "1 a 255.",
+   "0 a 256.",
+   "1 a 256.",
+   "0 a 999."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-23",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dentre os equipamentos abaixo, aquele que NÃO se aplica ao uso em redes é:",
+  "options": [
+   "Hub.",
+   "SDLT Drive.",
+   "Switch.",
+   "Roteador.",
+   "Modem."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-24",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um arquivo eletrônico usado como garantia de procedência e autenticidade, é chamado de:",
+  "options": [
+   "Ransomware.",
+   "Firewall.",
+   "Criptografia.",
+   "Defender.",
+   "Certificado Digital."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-25",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na arquitetura de redes existem servidores que têm a função de traduzir os endereços de sites, do tipo WWW..., em endereços IP. Dos servidores abaixo, o que executa esta tarefa é:",
+  "options": [
+   "SMTP.",
+   "Firewall.",
+   "FTP.",
+   "DNS.",
+   "LTO."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-26",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Tipo de periférico que se conecta a uma interface SATA:",
+  "options": [
+   "discos rígidos.",
+   "pen drives.",
+   "scanners.",
+   "monitores.",
+   "impressoras."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-28",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quando instalamos um “array” de discos no qual os dados são gravados em 2 discos simultaneamente (Mirror), dizemos que trata-se de um “array” do tipo:",
+  "options": [
+   "RAID 0.",
+   "RAID 1.",
+   "RAID 2.",
+   "RAID 3.",
+   "RAID 4."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-31",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em uma planilha Excel as células têm os seguintes valores: A1=10, A2=20, A3 =35 e A4=50 Qual será o valor da C3 ao inserirmos nela a seguinte fórmula: =SE(SOMA(A1:A3)<A4;5;10)?",
+  "options": [
+   "45",
+   "50",
+   "10",
+   "35",
+   "5"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-32",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Excel, quando se deseja criar um caminho “clicável” para uma outra tabela, deve-se usar a função:",
+  "options": [
+   "Referência Cruzada.",
+   "Hiperlink.",
+   "Caixa de Texto.",
+   "Indicador.",
+   "Linha de Assinatura."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-36",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Numa planilha são apresentados os seguintes valores nas células: A1=12, A2=31, A3=27, A4=4, A5=8 Se nela introduzirmos a fórmula:\n=PAR(7)+SOMA(A1:A5)/2, o valor de C1 será:",
+  "options": [
+   "32.",
+   "34.",
+   "49.",
+   "45.",
+   "18."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-37",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dos protocolos abaixo, aquele utilizado para acesso a servidores de correio eletrônico é:",
+  "options": [
+   "SMTP.",
+   "FTP.",
+   "HTTP.",
+   "DNS.",
+   "POP3."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-38",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Editando um texto, você necessita inserir uma nota de rodapé. Utilizando-se da barra de ferramentas, encontra-se essa alternativa em:",
+  "options": [
+   "Início.",
+   "Inserir.",
+   "Layout da Página.",
+   "Referências.",
+   "Correspondências."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-39",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os HD’s que se utilizam da tecnologia conhecida como Memória Flash são tidos como:",
+  "options": [
+   "LINK.",
+   "SCSI.",
+   "SSD.",
+   "ATA.",
+   "ESCON."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ },
+ {
+  "id": "cmvilavelhaestecnicoinformatica-2021-40",
+  "exam": "cmvilavelhaestecnicoinformatica",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O dispositivo no qual conectamos vários cabos de uma rede, com fio, de vários computadores e que transmite uma informação recebida a todos os computadores nele conectados, sem análise do endereço de destino, chama-se:",
+  "options": [
+   "Moden.",
+   "Switch.",
+   "HUB.",
+   "Roteador.",
+   "Interface."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/C-mara-Municipal-de-Vila-Velha-ES-T-CNICO-EM-INFORM-TICA-M05-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito_final-3.pdf"
+ }
+]

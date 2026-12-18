@@ -1,0 +1,619 @@
+[
+ {
+  "id": "samaecnovosauxoper-2026-1",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, o que ajuda a diminuir o risco de ter doenças?",
+  "options": [
+   "Ficar ao ar livre.",
+   "Ter bons hábitos alimentares.",
+   "Tomar suplementos vitamínicos.",
+   "Acordar cedo todos os dias."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-2",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Para a Organização Mundial da Saúde (OMS), ter saúde é:",
+  "options": [
+   "Não sentir dores.",
+   "Trabalhar muito.",
+   "Estar bem de corpo e mente.",
+   "Somente beber água."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-3",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “Quanto antes você iniciar, melhor”, retirado do texto, a palavra “iniciar” tem o mesmo sentido de:",
+  "options": [
+   "Ficar.",
+   "Continuar.",
+   "Voltar.",
+   "Começar."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-5",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em “Organização Mundial da Saúde”, todas as palavras começam com letra maiúscula, porque",
+  "options": [
+   "indicam o nome próprio de um lugar.",
+   "formam o nome de uma instituição.",
+   "fazem parte de um título de livro ou artigo.",
+   "são palavras importantes do texto."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-6",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é o plural da expressão “atividade física”?",
+  "options": [
+   "Atividade físicas.",
+   "Atividade físicos.",
+   "Atividades física.",
+   "Atividades físicas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-7",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a palavra com a separação silábica correta.",
+  "options": [
+   "Saúd-e.",
+   "Cor-po.",
+   "Águ-a.",
+   "Doe-nça."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-8",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta as palavras em ordem alfabética.",
+  "options": [
+   "Alimentação – bem-estar.",
+   "Doença – bebida.",
+   "Corpo – adulto.",
+   "Natural – doente."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-9",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “errada” é escrita com “rr”. Assinale a alternativa em que a palavra deve ter a sua lacuna preenchida corretamente com “rr”.",
+  "options": [
+   "Co__ida.",
+   "Diá__io.",
+   "Vassou__a.",
+   "A__oma."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-10",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O que significa ter saúde?"
+   },
+   {
+    "text": "Por Ministério da Saúde"
+   },
+   {
+    "text": "Pode parecer óbvio dizer que uma pessoa está saudável quando não está doente. Essa ideia não está totalmente errada, mas o conceito de saúde pode ser ainda mais amplo, principalmente levando em consideração o que pode provocar o surgimento das doenças."
+   },
+   {
+    "text": "Seguindo essa linha, a Organização Mundial da Saúde (OMS), em 1946, definiu saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade. A ideia de qualidade de vida também tem muitos pontos em comum com a definição de saúde. Desse modo, percebemos a necessidade de analisar o corpo, a mente e até mesmo o contexto social no qual o indivíduo está inserido."
+   },
+   {
+    "text": "Um conjunto de bons hábitos, quando combinados, contribui para o menor risco de desenvolvimento de doenças, sejam elas físicas ou mentais. Não dá, por exemplo, para falar em vida saudável sem mencionar a alimentação, uma vez que hábitos alimentares saudáveis são importantes para a prevenção ou o surgimento de doenças. Alimentos mais naturais ou minimamente processados têm a capacidade de fornecer os nutrientes que seu corpo necessita e, assim, promover a manutenção e a restauração da saúde do seu organismo."
+   },
+   {
+    "text": "Além disso, beba mais água! O total de água existente no corpo dos seres humanos corresponde a 75% do peso na infância e a mais da metade na idade adulta. Ela é a grande responsável pelo transporte de nutrientes, pela regulação das células e de outras funções vitais do organismo. Depois disso, não resta mais nenhuma dúvida sobre a importância da água para a saúde, não é?"
+   },
+   {
+    "text": "Por último, mas não menos importante: você sabia que uma vida fisicamente ativa promove benefícios tanto na prevenção quanto no tratamento de diversas doenças, inclusive o câncer A prática de atividade física deve ser incentivada em todos os momentos da vida, pois traz muitos benefícios para a saúde. Quanto antes você iniciar, melhor. Você pode fazer atividade física no seu tempo livre, enquanto se desloca a pé ou de bicicleta, no seu trabalho ou nos estudos e até mesmo nas tarefas domésticas."
+   },
+   {
+    "text": "(Disponível em: https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2021/o-que-significa-ter-saude – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é a sílaba tônica (sílaba pronunciada com mais força) da palavra “importante”?",
+  "options": [
+   "im.",
+   "por.",
+   "tan.",
+   "te."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-21",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número 5.746 é formado por:",
+  "options": [
+   "5 centenas, 7 dezenas, 4 unidades de milhar e 6 unidades.",
+   "5 unidades de milhar, 7 centenas, 4 dezenas e 6 unidades.",
+   "5 dezenas, 7 unidades de milhar, 4 unidades e 6 centenas.",
+   "5 unidades, 7 centenas, 4 unidades de milhar e 6 dezenas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-22",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma prateleira há 8 caixas. Cada caixa contém 6 lápis. O total de lápis é:",
+  "options": [
+   "14.",
+   "42.",
+   "48.",
+   "56."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-24",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um número primo é aquele que possui apenas dois divisores: o 1 e ele mesmo. Assinale a alternativa que apresenta apenas números primos.",
+  "options": [
+   "2, 4, 6, 8.",
+   "3, 5, 7, 11.",
+   "9, 10, 13, 15.",
+   "1, 2, 3, 5."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-25",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número romano XXVII corresponde a qual número no sistema de numeração decimal?",
+  "options": [
+   "22.",
+   "24.",
+   "25.",
+   "27."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-26",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Em uma escola, havia 347 alunos matriculados. No meio do ano, 58 alunos se transferiram para outras escolas. Quantos alunos permaneceram matriculados?",
+  "options": [
+   "299.",
+   "295.",
+   "291.",
+   "289."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-28",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta um número divisível por 3.",
+  "options": [
+   "125.",
+   "236.",
+   "327.",
+   "418."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-29",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Analise os números decimais abaixo:\n0,75 ; 0,9 ; 0,68 ; 0,82\nQual desses números é o maior em valor?",
+  "options": [
+   "0,9.",
+   "0,82.",
+   "0,75.",
+   "0,68."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ },
+ {
+  "id": "samaecnovosauxoper-2026-30",
+  "exam": "samaecnovosauxoper",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Auxiliar de Operações",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma professora quer distribuir igualmente 96 lápis entre 8 alunos. Quantos lápis cada aluno receberá?",
+  "options": [
+   "10.",
+   "12.",
+   "14.",
+   "16."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1066.015_Auxiliar_de_Operacoes_NALF_DM_POS_PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1066/publico/1066_Edital_11-2026_GabaritosDefinitivosdasProvasTO_69fdf2dfaf51d.pdf"
+ }
+]

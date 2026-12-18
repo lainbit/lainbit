@@ -1,0 +1,117 @@
+[
+ {
+  "id": "saaelinharestecnicoti-2021-16",
+  "exam": "saaelinharestecnicoti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "“O vendedor da loja realiza a venda e faz a organização do estoque.”\nUma negação lógica para a afirmação acima é apresentada na alternativa:",
+  "options": [
+   "O vendedor da loja não realiza a venda ou não faz a organização do estoque.",
+   "Quem realiza a venda e faz a organização do estoque não é o vendedor da loja.",
+   "O vendedor da loja não realiza a venda, mas faz a organização do estoque.",
+   "O vendedor da loja não realiza a venda e não faz a organização do estoque.",
+   "Quem realiza a venda e não faz a organização do estoque é o vendedor da loja."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/SAAE-LINHARES-ES-T-cnico-em-Tecnologia-da-Informa-o-e-Comunica-o-T06-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/GABARITO-FNAL-SAAE.pdf"
+ },
+ {
+  "id": "saaelinharestecnicoti-2021-17",
+  "exam": "saaelinharestecnicoti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Amanda, Bianca, Cecília, Débora, Emília e Fernanda estão sentadas em círculo jogando cartas. Emília está à esquerda de Débora. Cecília está entre Amanda e Bianca. Fernanda está entre Emília e Amanda. À esquerda de Bianca está:",
+  "options": [
+   "Débora.",
+   "Fernanda.",
+   "Amanda.",
+   "Cecília.",
+   "Emília."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/SAAE-LINHARES-ES-T-cnico-em-Tecnologia-da-Informa-o-e-Comunica-o-T06-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/GABARITO-FNAL-SAAE.pdf"
+ },
+ {
+  "id": "saaelinharestecnicoti-2021-18",
+  "exam": "saaelinharestecnicoti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere que as afirmações abaixo são verdadeiras:\n- Todo engenheiro é bom em matemática.\n- Alguns professores de história são jornalistas.\n- Nenhum professor de história é bom em matemática. A partir dessas três afirmações, é possível concluir logicamente que:",
+  "options": [
+   "Alguns jornalistas podem ser engenheiros e alguns engenheiros são professores de história.",
+   "Alguns jornalistas podem ser engenheiros.",
+   "Nenhum jornalista pode ser engenheiro e nenhum engenheiro é professor de história.",
+   "Alguns engenheiros são professores de história.",
+   "Alguns jornalistas podem ser engenheiros ou alguns engenheiros são professores de história."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/SAAE-LINHARES-ES-T-cnico-em-Tecnologia-da-Informa-o-e-Comunica-o-T06-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/GABARITO-FNAL-SAAE.pdf"
+ },
+ {
+  "id": "saaelinharestecnicoti-2021-19",
+  "exam": "saaelinharestecnicoti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Rodrigo brincava na rua com seu amigo quando avistou uma mulher e disse: “Ela é a esposa do irmão do pai da minha irmã”.\nO que a mulher é do Rodrigo?",
+  "options": [
+   "Tia",
+   "Irmã",
+   "Avó",
+   "Mãe",
+   "Sogra"
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/SAAE-LINHARES-ES-T-cnico-em-Tecnologia-da-Informa-o-e-Comunica-o-T06-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/GABARITO-FNAL-SAAE.pdf"
+ },
+ {
+  "id": "saaelinharestecnicoti-2021-20",
+  "exam": "saaelinharestecnicoti",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Técnico em Tecnologia da Informação e Comunicação",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em um grupo de 5 amigos, Jorge é mais alto do que Daniel mas é mais baixo do que Vitor e Mateus. Vitor só é mais baixo do que Rafael. Se a altura do segundo mais alto é 1,70m e do segundo mais baixo 1,60m, uma altura possível para Mateus é:",
+  "options": [
+   "1,55m",
+   "1,70m",
+   "1,75m",
+   "1,60m",
+   "1,65m"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/SAAE-LINHARES-ES-T-cnico-em-Tecnologia-da-Informa-o-e-Comunica-o-T06-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/GABARITO-FNAL-SAAE.pdf"
+ }
+]

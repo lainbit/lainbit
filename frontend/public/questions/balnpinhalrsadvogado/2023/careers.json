@@ -1,0 +1,324 @@
+[
+ {
+  "id": "balnpinhalrsadvogado-2023-16",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcos tem um terreno quadrado. Ele pretende comprar um terreno retangular que faz divisa com o que ele já possui. O terreno que Marcos pretende adquirir tem área igual a 207 m². Após a compra, Marcos ficará com um terreno retangular de área igual a 736 m². Qual é a medida do lado do terreno quadrado de Marcos?",
+  "options": [
+   "9 m.",
+   "13 m.",
+   "23 m.",
+   "32 m.",
+   "35 m."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-17",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A sentença “Se Márcia for morar no litoral, então vai poder trabalhar de casa” é uma sentença logicamente falsa. Assim, de acordo com as regras da lógica proposicional, é possível determinar que a sentença verdadeira é:",
+  "options": [
+   "Márcia não vai morar no litoral.",
+   "Márcia vai poder trabalhar de casa.",
+   "Márcia vai morar no litoral e vai poder trabalhar de casa.",
+   "Márcia não vai morar no litoral ou vai poder trabalhar de casa.",
+   "Márcia vai morar no litoral."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-18",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considerando como universo da variável x o conjunto U = {-2,-1,0,1,2,3,4,5}, podemos dizer que o conjunto verdade da sentença aberta, que segue abaixo, é:\n“x − 4 < −2 ∧ x² > 3”",
+  "options": [
+   "{-2,2,3,4,5}",
+   "{-2,-1,0,1}",
+   "{-2,2}",
+   "{-2}",
+   "{3}"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-19",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere como universo da variável x o conjunto dos números naturais, ℕ = {0,1,2,3,4,5,6,7, … }. Com base no conjunto dado, analise as assertivas abaixo e assinale a alternativa correta.\nI. ∀x ∈ ℕ, x é múltiplo de 2 ou x é ímpar.\nII. ∃x ∈ ℕ, x é múltiplo de 5 e x é primo.\nIII. ∃x ∈ ℕ, x é múltiplo de 4 e x é primo.",
+  "options": [
+   "Todas estão corretas.",
+   "Todas estão incorretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-20",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma casa de festas cobra, de seus clientes, um valor fixo de R$ 890,00 mais uma taxa de R$ 42,60 que varia conforme o número de convidados da festa. Assim, o valor de uma festa é exatamente igual ao resultado da soma 42,6x + 890, onde x representa o número de convidados. Sabendo que Juliana pagou R$ 4.681,40 por uma festa que fez na casa de festas, qual o número de convidados da festa de Juliana?",
+  "options": [
+   "89.",
+   "93.",
+   "96.",
+   "97.",
+   "100."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-31",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Município de Balneário Pinhal pretende realizar a contratação de empresa para a prestação de serviços contínuos de limpeza nas escolas públicas municipais. O prazo máximo de contratação será de:",
+  "options": [
+   "1 ano, prorrogável uma vez pelo mesmo período.",
+   "2 anos, prorrogável uma vez pelo mesmo período.",
+   "3 anos.",
+   "5 anos.",
+   "10 anos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-32",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Se um cidadão pretende discutir em juízo a validade de um contrato administrativo firmado pelo Município de Balneário Pinhal, deverá propor:",
+  "options": [
+   "Ação civil coletiva.",
+   "Ação popular.",
+   "Ação civil pública.",
+   "Habeas data.",
+   "Mandado de segurança."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-33",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Em relação ao trabalho de adolescente, a Consolidação das Leis do Trabalho – CLT veda:",
+  "options": [
+   "O trabalho em período noturno.",
+   "Jornada de 8 horas diárias.",
+   "Jornada de 44 horas semanais.",
+   "Trabalhos prestados a mais de um empregador.",
+   "Trabalho na condição de aprendiz."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-34",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Em uma reclamatória trabalhista, o juiz, após a realização da audiência de instrução, determinou o comparecimento pessoal do reclamante a fim de interrogá-lo sobre fatos da causa. A conduta do magistrado está:",
+  "options": [
+   "Incorreta, pois o juiz não pode determinar o depoimento pessoal de uma das partes sem que a outra apresente requerimento neste sentido.",
+   "Incorreta, pois o depoimento pessoal do reclamante somente pode ser realizado a pedido da parte reclamada.",
+   "Incorreta, pois o depoimento de qualquer das partes não pode ser prestado após o encerramento da audiência de instrução.",
+   "Correta, pois o juiz pode, sem provocação das partes, e qualquer estado do processo, determinar o comparecimento de qualquer das partes a fim de interrogá-la sobre os fatos da causa.",
+   "Correta, pois o juiz pode sem provocação das partes, e qualquer estado do processo, determinar o comparecimento da parte reclamante a fim de interrogá-la sobre os fatos da causa, embora não possa fazê-lo em relação à parte reclamada."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-35",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Considerando as regras do Código Civil sobre Direito de Empresa, o médico, ao exercer a sua atividade profissional:",
+  "options": [
+   "É considerado empresário, eis que exerce atividade econômica de forma profissional.",
+   "Será considerado empresário quando estiver presente o elemento de empresa.",
+   "Será considerado empresário quando realizar a contratação de empregados na condição de auxiliares, como secretários e enfermeiros.",
+   "É um profissional civil, pois o exercício da medicina não é considerado como atividade de caráter empresarial, não podendo assumir a condição de empresário.",
+   "Somente será considerado empresário se vier a constituir sociedade com outros médicos para a prestação dos seus serviços."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-36",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Proposta ação de indenização em relação ao Município de Balneário Pinhal, o magistrado recebeu a petição inicial e designou audiência de conciliação ou mediação. Nenhuma das partes compareceu na audiência, tendo o magistrado fixado multa de 2% sobre o valor da causa a cada uma das partes. Nesta hipótese:",
+  "options": [
+   "Considerando que nenhuma das partes compareceu à audiência, não é devida a fixação de multa.",
+   "Houve equívoco do magistrado, pois a multa deveria ser direcionada aos advogados das partes.",
+   "O valor obtido com o pagamento das multas será revertido em favor do Estado do Rio Grande do Sul.",
+   "O valor obtido com o pagamento das multas será revertido em favor de um fundo de direitos difusos.",
+   "Houve excesso no valor da multa, que deveria ser de, no máximo, 1% do valor da causa."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-37",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "O Município de Balneário Pinhal ajuizou demanda cível de procedimento comum, entretanto a petição inicial não constou a indicação do valor da causa. O magistrado determinou a realização de emenda a petição inicial para a indicação do valor da causa, que deverá ser realizada no prazo de quantos dias úteis?",
+  "options": [
+   "5.",
+   "10.",
+   "15.",
+   "20.",
+   "30."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-38",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "No Direito Penal, a tentativa de prática de crime:",
+  "options": [
+   "Não é punida, por representar conduta atípica.",
+   "Somente é punida nos chamados crimes de mera conduta.",
+   "Somente é punida nos crimes culposos.",
+   "Salvo disposição em contrário, é punida com a pena correspondente ao crime consumado, diminuída pela metade.",
+   "Salvo disposição em contrário, é punida com a pena correspondente ao crime consumado, diminuída de um a dois terços."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrsadvogado-2023-39",
+  "exam": "balnpinhalrsadvogado",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "De acordo com o entendimento do Supremo Tribunal Federal, é correto afirmar que:",
+  "options": [
+   "É constitucional a adoção, no cálculo do valor de taxa, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra.",
+   "Os municípios não detêm competência constitucional para a imposição de taxas, cabendo apenas à União e aos Estados.",
+   "A taxa pode ter base de cálculo ou fato gerador idênticos aos que correspondam a imposto, mas não pode ser calculada em função do capital das empresas.",
+   "A Administração Pública não pode realizar a cobrança de taxa pelo exercício do poder de polícia.",
+   "Os municípios podem instituir a cobrança de taxa de iluminação pública."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.001_CE_Advogado_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ }
+]

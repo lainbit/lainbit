@@ -1,0 +1,163 @@
+[
+ {
+  "id": "ipeasociedade-2024-19",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um analista de planejamento coletou dados sobre o percentual de recursos aplicados pelo governo federal na educação, considerando as regiões do Brasil e os níveis de ensino (Básico e Superior). O analista tem interesse de saber se as regiões do Brasil aplicam os mesmos percentuais de recursos nesses níveis de educação.\nQue teste deve usar o analista para atingir o seu propósito?",
+  "options": [
+   "Independência",
+   "Aderência",
+   "Homogeneidade",
+   "t de Student com n-1 graus de liberdade",
+   "Kolmogorov-Sminov"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-27",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um instituto de pesquisa está planejando uma pesquisa em que uma das perguntas diz respeito à escolaridade do entrevistado. A pergunta admite os valores 1, 2, 3, 4 e 5, abrangendo desde ensino fundamental incompleto (1) até ensino superior completo (5).\nEssa é uma variável",
+  "options": [
+   "discreta",
+   "contínua",
+   "ordinal",
+   "nominal",
+   "natural"
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-28",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um pesquisador suspeita que o grau de apoio à política econômica do governo seja homogêneo entre os estados do Sudeste. Para testar essa hipótese, o pesquisador coleta uma amostra de 100 eleitores de cada um dos quatro estados dessa macrorregião e registra quantos apoiam, quantos são neutros e quantos se opõem à política econômica do governo.\nComo próximo passo, o pesquisador deve realizar um teste de independência qui-quadrado com",
+  "options": [
+   "6 graus de liberdade, confirmando sua hipótese caso o valor-p do teste seja inferior ao nível de significância.",
+   "6 graus de liberdade, confirmando sua hipótese caso o valor-p do teste seja superior ao nível de significância.",
+   "12 graus de liberdade, confirmando sua hipótese caso o valor-p do teste seja inferior ao nível de significância.",
+   "12 graus de liberdade, confirmando sua hipótese caso o valor-p do teste seja superior ao nível de significância.",
+   "99 graus de liberdade, confirmando sua hipótese caso o valor-p do teste seja inferior ao nível de significância."
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-34",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "O Disque Direitos Humanos - Disque 100 - é um serviço de utilidade pública do Ministério dos Direitos Humanos e da Cidadania, destinado a receber demandas relativas a violações de Direitos Humanos no Brasil. De acordo com os dados levantados através do Disque 100:\nEm 2022, foram feitas 96 mil denúncias de violência contra pessoas idosas. Não é possível distinguir quais delas foram cometidas em áreas urbanas ou rurais. Os filhos estão no topo dos agressores. Desse total, 48 mil, ou seja, a metade, foram cometidas por eles. Quase a metade, 43 mil, ocorreram nas casas onde moram as pessoas idosas e os agressores, e 42 mil, na casa onde moram apenas as pessoas idosas. As violências mais comuns são físicas, que envolvem exposição de risco à saúde, maus tratos, abandono e insubsistência material; e psíquicas, como tortura psíquica, insubsistência afetiva e constrangimento. Em seguida, estão as violências patrimoniais. Apenas no primeiro semestre deste ano, já foram feitas 65 mil denúncias, que seguem o mesmo padrão dos anos anteriores.\nTOKARNIA, Mariana. Estatuto do Idoso traz melhoras no campo, mas falta acesso a serviços. Agência Brasil, Rio de Janeiro, 29 set. 2023. Disponível em: https://agenciabrasil.ebc.com.br/ direitos-humanos/noticia/2023-09/estatuto-do-idoso-trazmelhoras-no-campo-mas-falta-acesso-servicos. Acesso em: 27 dez. 2023. Adaptado.\nNesse cenário de violação dos direitos, de acordo com o Estatuto da Pessoa Idosa, devem ser tomadas as medidas de proteção à pessoa idosa que",
+  "options": [
+   "poderão ser aplicadas, isolada ou cumulativamente, e levarão em conta os fins sociais a que se destinam, independentemente dos vínculos familiares e comunitários.",
+   "poderão ser determinadas pelo Ministério Público ou pelo Poder Judiciário, prioritariamente, quando houver a necessidade de orientação, apoio e acompanhamento permanentes.",
+   "são aplicáveis sempre que os seus direitos reconhecidos por lei sejam ameaçados ou violados por falta, omissão ou abuso da família, do curador ou de entidade de atendimento.",
+   "são aplicáveis, mediante denúncia feita aos Conselhos Nacional, Estaduais, do Distrito Federal e Municipais, aos quais compete afastar o(a) agressor(a) da convivência da pessoa idosa.",
+   "são aplicáveis somente quando os direitos da pessoa idosa forem ameaçados ou violados em razão de sua condição pessoal e de vulnerabilidade social."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-35",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Os dados levantados pela 10ª edição da pesquisa Violência Doméstica e Familiar contra a Mulher demonstram que 30% das mulheres do país já sofreram algum tipo de violência doméstica ou familiar provocada por um homem. Estima-se que mais de 25,4 milhões de brasileiras já tenham sofrido violência doméstica provocada por homem em algum momento da vida.\nConstitui violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial em vários âmbitos, sendo um deles o âmbito da",
+  "options": [
+   "comunidade, mediante violência cometida, perpetrada ou tolerada, estritamente, pelo Estado ou seus agentes, onde quer que ocorra.",
+   "unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, excluindo-se aquelas esporadicamente agregadas.",
+   "família, compreendida como a comunidade formada, exclusivamente, por indivíduos que são aparentados e unidos por laços naturais e consanguíneos.",
+   "relação íntima de afeto, qualquer que seja, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.",
+   "relação pessoal que, dependendo da orientação sexual da vítima, lhe constranja a manter conduta e/ou praticar atos sem a sua vontade expressa."
+  ],
+  "answer": "D",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-62",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere o texto sobre governança pública.\nA associação do termo governança com as disfunções do modelo burocrático, a complexificação dos problemas do setor público e os resultados indesejáveis de múltiplos pacotes de reforma e transformação da atuação do Estado contribuíram para a sua proliferação. [...] Na perspectiva que aborda a governança como uma estratégia analítica para investigar o funcionamento do Estado e das políticas públicas, ela passa a ser entendida como um instrumento heurístico que nos permite visualizar e problematizar a dinamicidade das formas de organização e atuação do Estado e das suas políticas públicas. Trata-se de transcender as definições específicas e situadas em nichos, buscando o (re)desenho contextualizado de arranjos de governança no âmbito do setor público brasileiro, para que as diferentes ações e programas de governo se tornem mais efetivos, sendo promovidas as diversas articulações necessárias, envolvendo: i) múltiplos órgãos do aparato governamental; ii) governos e iniciativa privada; iii) governos e sociedade civil; iv) iniciativa privada e sociedade civil; e v) redes entre os três. Em suma, governança diz respeito às dinâmicas relacionais entre os múltiplos atores envolvidos, as quais podem ser tomadas como objeto de intervenção estratégica, com a finalidade de produzir as capacidades necessárias para a efetivação da ação governamental.\nCAVALCANTE, P.; PIRES, R. Governança pública: construção de capacidades para a efetivação da ação governamental. Brasília: DF: Ipea. jul. 2018, Nota Técnica, n. 24, p. 6-8. Adaptado.\nA perspectiva de governança mencionada baseia-se fundamentalmente na(o)",
+  "options": [
+   "prescrição de formatos organizacionais padronizados a serem adotados por todos os órgãos públicos.",
+   "variação dos modos de governança no decorrer do tempo, de acordo com as estruturas dos seus arranjos e as ferramentas de políticas públicas disponíveis.",
+   "ênfase em aspectos técnico-burocráticos da governança ligados à gestão de riscos, ao monitoramento e controle da gestão das políticas públicas.",
+   "tendência à agencificação em detrimento do estímulo à intersetorialidade e do desenvolvimento de articulações transversais e interinstitucionais.",
+   "controle institucional ampliado da administração pública em detrimento de outras dimensões e mecanismos de gestão."
+  ],
+  "answer": "B",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ },
+ {
+  "id": "ipeasociedade-2024-66",
+  "exam": "ipeasociedade",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Políticas Públicas e Sociedade",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Considere os Textos I e II sobre governança.\nTexto I\nUm sistema de governança apenas pode resultar legítimo se incorpora a nova realidade do poder distribuído mediante novas formas de participação, ao mesmo tempo em que deve encontrar os meios para a gestão da complexidade em seu mais alto nível, tanto dentro dos Estados e nações quanto entre eles. Na prática, isso significa que o poder na tomada de decisões deve descentralizar-se ao máximo entre comunidades de cidadãos ativos nos âmbitos de sua competência. Calibrar a jurisdição apropriada para a governança se converte, assim, em seu maior desafio.\nBERGGRUEN, N.; GARDELS, N. Gobernanza Inteligente para el Siglo XXI. Madri: Taurus, 2013. p. 161. Adaptado.\nTexto II\nA governança pode ser entendida como o modo de governar os assuntos públicos e de caráter global com o concurso do Estado, do mercado e da sociedade civil. Assim, pode-se definir um modo de governança referido à utilização dos mecanismos gerenciais e da economia neoinstitucional no setor público, propondo sistemas de governo cuja preocupação esteja centrada na competência, nos mercados, nos consumidores e nos resultados ou impactos, bem como em princípios como eficiência e gestão por desempenho.\nGONZÁLEZ ESTEBAN, E. Ética y Gobernanza: un cosmopolitismo para el siglo XXI. Granada: Comares, 2013. p. 7. Adaptado.\nComparando-se mutuamente os Textos I e II, conclui-se o seguinte:",
+  "options": [
+   "o Texto I contesta o Texto II, restringindo-se à governança supranacional ou mundial.",
+   "o Texto I retifica o Texto II, recusando a governança como auto-organização das comunidades.",
+   "o Texto II especifica o Texto I, abordando a governança como nova gestão pública.",
+   "o Texto II contradiz o Texto I, definindo o conceito de governança corporativa ou empresarial.",
+   "os Textos I e II abordam a governança sob enfoques temáticos incompatíveis entre si."
+  ],
+  "answer": "C",
+  "source": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/78ba215a-5977-494e-ba22-dca5727ccc6d.pdf",
+  "key": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/8/conteudos/d0c78f01-838f-40e6-be14-b1dae419e59d.pdf"
+ }
+]

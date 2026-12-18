@@ -1,0 +1,477 @@
+[
+ {
+  "id": "funprespjudciencia-2026-36",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos regimes de previdência previstos no ordenamento jurídico brasileiro, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Por ser de natureza privada, o regime de previdência complementar prescinde de disciplina por lei complementar, podendo ser inteiramente regulado por atos internos das entidades que administram os planos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/D67C3A83B4B032E2714F57792081AD60B231EFEE90E005826804D0BD3E0AE911.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/727F3686AE4B0DA2CEA1F8C4F641CE56E378D866C04D471FC29E3D93CDE2C5D8.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-40",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Em relação à previdência complementar no Brasil, especialmente no que se refere ao seu regramento constitucional, aos órgãos regulador, fiscalizador e supervisor e às entidades fechadas de previdência complementar (EFPC), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O regime de previdência complementar instituído para servidores públicos ocupantes de cargo efetivo pode oferecer planos de benefícios nas modalidades benefício definido, contribuição definida ou contribuição variável, desde que administrados exclusivamente por EFPC.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/D67C3A83B4B032E2714F57792081AD60B231EFEE90E005826804D0BD3E0AE911.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/727F3686AE4B0DA2CEA1F8C4F641CE56E378D866C04D471FC29E3D93CDE2C5D8.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-42",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "support": [
+   {
+    "text": "Com base nas Leis Complementares n.º 108/2001 e n.º 109/2001, que disciplinam o regime de previdência complementar e a relação entre entes públicos patrocinadores e suas EFPC, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Nas entidades de previdência complementar patrocinadas pelo poder público e por suas empresas, o conselho fiscal, órgão máximo da estrutura organizacional, é responsável pela definição da política geral de administração da entidade, enquanto o conselho deliberativo, por ser órgão de controle interno, limita-se à fiscalização contábil e atuarial da entidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/D67C3A83B4B032E2714F57792081AD60B231EFEE90E005826804D0BD3E0AE911.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/727F3686AE4B0DA2CEA1F8C4F641CE56E378D866C04D471FC29E3D93CDE2C5D8.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-51",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca da modelagem estatística de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em séries temporais, a ordem temporal dos dados pode ser ignorada sem prejuízo para a modelagem, desde que a amostra seja grande.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-52",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca da modelagem estatística de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A normalização pode ser útil em etapas de preparação de dados, especialmente quando variáveis estão em escalas muito diferentes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-53",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca da modelagem estatística de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Testes t e F em regressão linear dependem, em sua formação clássica, da validade da estrutura de variância assumida pelo modelo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-54",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca da modelagem estatística de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Na regressão linear simples estimada pelo método dos mínimos quadrados ordinários, o coeficiente β₁ minimiza a soma dos quadrados dos resíduos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-55",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "support": [
+   {
+    "text": "Acerca da modelagem estatística de dados, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Em regressões múltiplas, a presença de multicolinearidade perfeita melhora a precisão dos coeficientes, pois aumenta a informação disponível ao modelo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-95",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca do tratamento de dados pessoais no poder público, julgue os itens seguintes."
+   }
+  ],
+  "statement": "No setor público, haja vista que a publicidade é a regra geral disposta na Lei de Acesso à Informação (LAI), os órgãos e entidades ficam desobrigados de realizar a análise de riscos ou de adotar salvaguardas sobre os dados pessoais cuja divulgação decorra do interesse público.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-96",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca do tratamento de dados pessoais no poder público, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A infração às normas da LGPD por agente público pode ensejar a sua responsabilização administrativa de forma pessoal e autônoma, com fundamento na Lei de Introdução às Normas do Direito Brasileiro (LINDB).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-97",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca do tratamento de dados pessoais no poder público, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Visando à execução de políticas públicas, os órgãos estatais devem manter os dados pessoais tratados em formato interoperável e estruturado, observando os princípios de proteção à privacidade dos titulares.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-98",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca do tratamento de dados pessoais no poder público, julgue os itens seguintes."
+   }
+  ],
+  "statement": "Diferentemente do princípio da transparência, que exige uma postura ativa do controlador de disponibilizar as informações independentemente de solicitação do titular, o princípio do livre acesso foca na obrigatoriedade de o agente fornecer mecanismos para que o titular possa solicitar e consultar informações sobre o tratamento de seus próprios dados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-99",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Acerca do tratamento de dados pessoais no poder público, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A base legal do legítimo interesse pode ser aplicada para fundamentar o tratamento de dados pessoais sensíveis.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-100",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "De acordo com a LGPD, os agentes de tratamento devem adotar medidas de segurança para proteger os dados pessoais contra acessos não autorizados e situações acidentais de destruição ou perda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-101",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "A LGPD estabelece um tempo máximo — padrão e obrigatório — pelo qual os dados pessoais podem ficar armazenados por qualquer empresa ou setor.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-102",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "A organização que realiza o tratamento de dados pessoais deve restringir a coleta ao mínimo indispensável para o alcance da finalidade proposta, sendo-lhe vedado o tratamento de dados que se revelem excessivos ou desproporcionais ao objetivo do serviço.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-103",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "No ambiente virtual, considera-se lícita a coleta do consentimento do titular por meio de caixas de seleção (checkboxes) previamente marcadas, desde que seja garantido ao usuário o direito de desmarcá-las em caso de discordância.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-104",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "Além de atuar como um controle de segurança dissuasivo, a auditoria automatizada viabiliza o cumprimento da obrigação legal imposta pela LGPD aos agentes de manter o registro da ampla variedade de operações que constituem o tratamento de dados pessoais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ },
+ {
+  "id": "funprespjudciencia-2026-105",
+  "exam": "funprespjudciencia",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista (Ciência de Dados e Inovação)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), julgue os itens a seguir."
+   }
+  ],
+  "statement": "Com base nas disposições da LGPD para a coleta de dados via web, a revogação do consentimento por parte do titular invalida retroativamente as operações de tratamento de dados que foram realizadas sob o amparo da autorização anterior.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/7E92AF127EDC1384FBB1947BDFA3C6AE05877B614EC4ADBEDDF4F8CF7BEC6EB7.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_26_JUD/arquivos/E13E2B3833C356EA314B5FC41D3C8C9A8E4CEFC21FFC2E4420C69DB9843C7802.pdf"
+ }
+]

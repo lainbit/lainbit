@@ -1,0 +1,914 @@
+[
+ {
+  "id": "tunasrsmotorista-2022-1",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto nos dá informações sobre:",
+  "options": [
+   "As árvores que devem ser cortadas.",
+   "Como as pessoas devem abolir o uso de carros.",
+   "A reciclagem e os tipos de caixas e plásticos.",
+   "Dicas para auxiliar na preservação do meio ambiente.",
+   "O lixo que deve ser depositado nos rios e lagos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-2",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as afirmações a seguir sobre o texto:\nI. Diariamente se percebe os efeitos negativos das mudanças climáticas.\nII. Economizar água e energia elétrica ajudam na preservação do meio ambiente.\nIII. A reciclagem não é importante para diminuir o lixo nas cidades.\nQuais estão corretas?",
+  "options": [
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-5",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta dígrafo, assim como a palavra “terra”.",
+  "options": [
+   "Chuva.",
+   "Produto.",
+   "Planeta.",
+   "Cidade.",
+   "Decoração."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-6",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “árvore” é proparoxítona. Com base nessa informação, qual das palavras abaixo também deveria ser acentuada pelo mesmo motivo?",
+  "options": [
+   "Carater.",
+   "Lampada.",
+   "Parabens.",
+   "Escola.",
+   "Garagem."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-9",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “pessoa” tem:",
+  "options": [
+   "6 letras e 3 fonemas.",
+   "5 letras e 4 fonemas.",
+   "6 letras e 5 fonemas.",
+   "5 letras e 6 fonemas.",
+   "7 letras e 7 fonemas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-10",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “reciclagem” é escrita com g. Considerando essa informação, assinale a alternativa em que ocorra o mesmo caso.",
+  "options": [
+   "Ma__estade.",
+   "In__eção.",
+   "Ob__eto.",
+   "A__enda.",
+   "Pro__eto."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-11",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a separação INCORRETA de sílabas.",
+  "options": [
+   "Po-ssí-vel.",
+   "La-gos.",
+   "E-lé-tri-ca.",
+   "Con-su-mo.",
+   "Car-ro."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-13",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “ilegal”, de acordo com a correta separação silábica, é classificada como:",
+  "options": [
+   "Monossílaba.",
+   "Dissílaba.",
+   "Trissílaba.",
+   "Polissílaba.",
+   "Nenhuma das alternativas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-14",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O trecho “Não realize podas ilegais e nunca desmate uma área” contém:",
+  "options": [
+   "1 verbo, 1 adjetivo e 1 artigo.",
+   "2 verbos, 2 adjetivos e 2 artigos.",
+   "3 verbos, 2 adjetivos e 1 artigo.",
+   "1 verbo, 2 adjetivos e 2 artigos.",
+   "2 verbos, 1 adjetivo e 1 artigo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-15",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Dicas importantes para preservar o meio ambiente"
+   },
+   {
+    "text": "Por Vanessa Sardinha dos Santos"
+   },
+   {
+    "text": "Todos nós sabemos que o planeta Terra não está bem, estamos observando de perto as mudanças climáticas e, infelizmente, estamos sofrendo diretamente com todo o impacto negativo que o homem causa ao planeta. Fato é que não podemos só observar todas as mudanças, devemos buscar melhorias."
+   },
+   {
+    "text": "Você deve estar pensando: como eu, uma única pessoa, posso salvar o planeta? Realmente não é uma tarefa fácil, entretanto, pequenos gestos ajudam a preservar o meio ambiente e fazer desse planeta um lugar melhor para as futuras gerações."
+   },
+   {
+    "text": "Preserve as árvores. Não realize podas ilegais e nunca desmate uma área. É importante também não colocar fogo em propriedades, pois isso pode atingir matas preservadas."
+   },
+   {
+    "text": "Cuide bem dos cursos de água. Nunca coloque lixo em rios lagos e outros ambientes aquáticos e, principalmente, preserve a mata em volta desses locais."
+   },
+   {
+    "text": "Cuide bem do seu lixo. Nunca jogue lixo no chão, e separe o lixo reciclável. A reciclagem é importante para diminuir a quantidade de lixo nas grandes cidades."
+   },
+   {
+    "text": "Reutilize, reaproveite e recicle tudo que for possível. Caixas e plásticos, por exemplo, podem ser utilizados para guardar alguns objetos. Roupas que você não utiliza mais podem ser doadas. Alguns produtos podem virar itens de decoração. O importante é sempre ter em mente que quanto mais diminuímos a nossa produção de lixo, mais preservamos o meio ambiente. Reduza o consumo de água. Para isso, basta criar maneiras de aproveitar melhor água, como reutilizar a água da máquina de lavar, armazenar a água da chuva, não lavar calçadas com água e diminuir o tempo de banho."
+   },
+   {
+    "text": "Reduza o consumo de energia elétrica. Evite o consumo exagerado, lembrando-se sempre de deixar aparelhos desligados quando não estiverem sendo usados e apagar as luzes que estão iluminando ambientes desnecessários."
+   },
+   {
+    "text": "Evite andar apenas de carro. Os carros poluem o meio ambiente, por isso, sempre que possível, opte por deixar o carro em casa. Você sempre pode optar por utilizar o transporte público de sua região, criar sistemas de caronas, andar de bicicleta ou ainda ir a pé, dependendo da distância a ser percorrida."
+   },
+   {
+    "text": "(Disponível em: https://mundoeducacao.uol.com.br/biologia/10-dicas-importantes-para-preservar-meio-ambiente.htm – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta as palavras em ordem alfabética.",
+  "options": [
+   "Homem – ilegal – mudança – lixo.",
+   "Ilegal – homem – lixo – mudança.",
+   "Mudança – lixo – ilegal – homem.",
+   "Homem – ilegal – lixo – mudança.",
+   "Lixo – mudança – homem – ilegal."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-20",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com fundamentos na Constituição Federal, assinale a alternativa INCORRETA.",
+  "options": [
+   "Homens e mulheres são iguais em direitos e obrigações.",
+   "Ninguém será submetido a tratamento desumano ou degradante.",
+   "Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei.",
+   "A pessoa somente será submetida a tortura quando não houver outro meio legal.",
+   "É livre a manifestação do pensamento."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-21",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Conforme a Lei Maria da Penha, para garantir a efetividade das medidas protetivas de urgência, poderá o juiz requisitar o auxílio da:",
+  "options": [
+   "Força familiar.",
+   "Seleção brasileira.",
+   "Força policial.",
+   "Associação de moradores.",
+   "Força jovem."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-22",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Segundo a Constituição Federal, a República Federativa do Brasil tem como fundamento a ________________ da pessoa humana.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "desonestidade",
+   "indignidade",
+   "sinceridade",
+   "dignidade",
+   "nobreza"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-23",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo os termos da Lei de Improbidade Administrativa, na apuração dos ilícitos previstos nessa Lei, será garantida ao investigado a oportunidade de manifestação por:",
+  "options": [
+   "Escrito.",
+   "Gestos.",
+   "Sinais.",
+   "Aplicativos de mensagens.",
+   "Tradutor."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-31",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Isaac Newton foi um grande matemático, físico e astrônomo inglês. Ele nasceu no ano de 1643 e morreu em 1727. A alternativa que representa, em números romanos, o ano em que ele morreu é:",
+  "options": [
+   "MDCCXXVII.",
+   "MDCCXXXVII.",
+   "MCCDXXIIV.",
+   "MLCCXXVII.",
+   "MLCCVIIXX."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-32",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Um número pode ser escrito sendo decomposto em fatores primos, ou seja, ele pode ser representado através da multiplicação de fatores primos. Assinale a alternativa que contém a fatoração em fatores primos corretamente.",
+  "options": [
+   "24 = 2 x 12",
+   "36 = 4 x 3 x 3",
+   "48 = 2 x 6 x 2 x 2",
+   "30 = 5 x 6",
+   "18 = 3 x 2 x 3"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-33",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Resolvendo a expressão: 33 – [ 2 x 3 + ( 30 : 2 + 4 ) ] tem-se como resultado:",
+  "options": [
+   "20",
+   "13",
+   "11",
+   "8",
+   "-8"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-34",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Débora foi ao mercado com uma nota de R$ 100,00. O valor da sua compra foi R$ 73,25. De troco Débora pode receber:",
+  "options": [
+   "Duas notas de dez reais, uma nota de cinco reais, uma moeda de cinquenta centavos e outra de cinco centavos.",
+   "Uma nota de vinte reais, uma nota de cinco reais, uma moeda de um real, e três moedas de vinte e cinco centavos.",
+   "Uma nota de vinte reais, 5 moedas de um real e três moedas de vinte e cinco centavos.",
+   "Três notas de dez reais, uma nota de cinco reais, uma moeda de um real, e três moedas de vinte e cinco centavos.",
+   "Uma nota de dez reais, seis moedas de um real, uma moeda de cinquenta centavos e uma moeda de vinte e cinco centavos."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-35",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Vinicius e Santiago trabalham em uma oficina mecânica e decidiram pedir uma pizza para almoçar em um sábado de trabalho. Vinicius comeu 3/6 da pizza e Santiago comeu 1/3 da pizza. A fração que representa a parte que sobrou da pizza é:",
+  "options": [
+   "5/6.",
+   "1/2.",
+   "4/6.",
+   "1/6.",
+   "1/12."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-36",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O valor do Mínimo Múltiplo Comum (MMC) entre 12, 15 e 10 é:",
+  "options": [
+   "60.",
+   "30.",
+   "20.",
+   "6.",
+   "3."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-37",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "As sentenças a seguir referem-se a três amigos:\n• Lívia gosta de sorvete de chocolate e de morango e não gosta de esportes.\n• Maria gosta de correr e nadar e não come sorvete apenas açaí.\n• Carlos gosta de sorvete de morango e açaí e gosta de nadar.\nAssinale a alternativa correta sobre as sentenças.",
+  "options": [
+   "Os três amigos gostam de sorvete, porém nem todos gostam de esportes.",
+   "Carlos e Maria gostam de açaí e Lívia gosta de nadar.",
+   "Lívia e Carlos gostam de sorvete de morango. Carlos não gosta de nadar.",
+   "Lívia e Maria gostam de açaí e de correr.",
+   "Carlos gosta de nadar. Lívia e Carlos gostam de sorvete de morango."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-38",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Das alternativas a seguir, assinale a que contém frações que se equivalem.",
+  "options": [
+   "1/2 = 3/5",
+   "4/8 = 1/2",
+   "5/6 = 10/36",
+   "1/3 = 1/6",
+   "2/3 = 6/12"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-39",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcelo e Antônio gostam de correr, Marcelo corre 5 dias por semana, durante 30 minutos por dia e Antônio corre 4 dias por semana, durante 45 minutos por dia. A soma do tempo que Marcelo e Antônio correm por semana é igual a:",
+  "options": [
+   "4 horas.",
+   "4 horas e 30 minutos.",
+   "5 horas.",
+   "5 horas e 30 minutos.",
+   "5 horas e 50 minutos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ },
+ {
+  "id": "tunasrsmotorista-2022-40",
+  "exam": "tunasrsmotorista",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Motorista",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "A forma correta de leitura da fração 2/10 é:",
+  "options": [
+   "Dois dez avos.",
+   "Dois décimos.",
+   "Dois centésimos.",
+   "Dois décimos avos.",
+   "Dois vírgula dez."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0682.008_BASE_NFI_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=682"
+ }
+]

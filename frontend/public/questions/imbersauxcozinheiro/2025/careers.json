@@ -1,0 +1,904 @@
+[
+ {
+  "id": "imbersauxcozinheiro-2025-1",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual o assunto principal do texto?",
+  "options": [
+   "As tradições natalinas.",
+   "O preço dos alimentos no Ano Novo.",
+   "Os significados das principais comidas do cardápio de Ano Novo.",
+   "O significado das cores das roupas usadas na virada do ano.",
+   "Dicas para fortalecimento dos relacionamentos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-2",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No texto foram citados ingredientes tradicionais de Ano Novo. Qual deles NÃO foi citado no texto?",
+  "options": [
+   "Espumante.",
+   "Lentilha.",
+   "Carne de porco.",
+   "Romã.",
+   "Uva."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-4",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta um antônimo (palavra de sentido oposta) da palavra “cozida”.",
+  "options": [
+   "Queimada.",
+   "Frita.",
+   "Limpa.",
+   "Crua.",
+   "Descascada."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-6",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “moedinha” contém:",
+  "options": [
+   "2 consoantes e 6 vogais.",
+   "3 consoantes e 5 vogais.",
+   "4 consoantes e 4 vogais.",
+   "5 consoantes e 3 vogais.",
+   "6 consoantes e 2 vogais."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-7",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta uma palavra trissílaba.",
+  "options": [
+   "Romã.",
+   "Uva.",
+   "Fertilidade.",
+   "Ondas.",
+   "Virada."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-8",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Sobre a palavra “fruta” é correto afirmar que:",
+  "options": [
+   "É verbo.",
+   "Contém um encontro consonantal.",
+   "Está no plural.",
+   "É do gênero masculino.",
+   "Deveria estar acentuada com acento circunflexo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-10",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta uma palavra que contém dígrafo.",
+  "options": [
+   "Romã.",
+   "Dinheiro.",
+   "Sorte.",
+   "Cardápio.",
+   "Receitas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-11",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta as palavras em ordem alfabética.",
+  "options": [
+   "Ano – novo – beijo.",
+   "Novo – beijo – ano.",
+   "Beijo – ano – novo.",
+   "Ano – beijo – novo.",
+   "Beijo – novo – ano."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-12",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a correta separação silábica da palavra “fartura”.",
+  "options": [
+   "Fa-rtu-ra.",
+   "Far-tur-a.",
+   "Far-tu-ra.",
+   "Far-tura.",
+   "Fartu-ra."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-13",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O plural da expressão “uma cor” é:",
+  "options": [
+   "Umas cores.",
+   "Uns cor.",
+   "As coris.",
+   "Uns cores.",
+   "Os cores."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-14",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual palavra abaixo é obrigatoriamente acentuada?",
+  "options": [
+   "Cadeira.",
+   "Relogio.",
+   "Foguete.",
+   "Abraço.",
+   "Refrigerante."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-15",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "As comidas de Ano Novo e seus significados"
+   },
+   {
+    "text": "Por Site Ana Maria Braga"
+   },
+   {
+    "text": "Você costuma preparar comidas de Ano Novo ou fazer simpatias e rituais para ter sorte na virada do ano? Algumas pessoas costumam fazer pedidos enquanto pulam ondas do mar, outras beijam o(a) parceiro(a) na hora da virada para fortalecer o relacionamento, há outras que utilizam uma cor de roupa específica, entre outros rituais ou simpatias."
+   },
+   {
+    "text": "O mais comum, porém, é seguir superstições com as comidas para dar sorte e prosperidade nos 365 dias seguintes. E caso os desejos não se concretizem, pelo menos todo mundo comeu coisas gostosas."
+   },
+   {
+    "text": "Aqui no Brasil, no cardápio de Réveillon, normalmente tem carne de porco, lentilha e frutas que têm vários significados e que também são usados em receitas e simpatias para dar sorte no Ano Novo. Você sabe o significado destas tradições?"
+   },
+   {
+    "text": "A lentilha representa a tão sonhada fartura, já que ela aumenta de tamanho quando cozida. Além disso, tem o formato de uma moedinha, e por isso é consumida para atrair dinheiro no ano que se inicia."
+   },
+   {
+    "text": "A carne de porco, no Ano Novo, envolve dois significados: por ser um animal que “fuça” para a frente, as pessoas costumam comer sua carne com o intuito de evoluir, deixar as coisas ruins que ocorreram no ano anterior para trás. Outro fator associado ao bichinho é a fartura, pois ele cresce bastante e rapidamente. A lógica dos cofres segue a mesma lógica."
+   },
+   {
+    "text": "A romã por ter muitas sementes é associada à prosperidade e à fertilidade. Por isso, é comum fazer simpatias com a fruta no Réveillon."
+   },
+   {
+    "text": "Assim como acontece com a romã, a uva também é associada a sorte e prosperidade para o ano que se inicia."
+   },
+   {
+    "text": "(Disponível em: receitas.globo.com/blog/dicas-da-ana-maria-braga/comidas-de-ano-novo-significados-receitas-e-simpatias-para-dar-sorte.ghtml– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual é o nome de pontuação utilizado para indicar que uma frase é uma pergunta?",
+  "options": [
+   "Vírgula.",
+   "Ponto final.",
+   "Ponto de interrogação.",
+   "Dois pontos.",
+   "Travessão."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-22",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Em defesa de um projeto de inclusão produtiva, Lívia cita um objetivo expresso no Estatuto Nacional da Igualdade Racial. Assinale a alternativa que apresenta um objetivo desse Estatuto.",
+  "options": [
+   "Promover a participação da população negra na vida econômica, social, política e cultural.",
+   "Assegurar isenção total de impostos a empresas de pessoas negras.",
+   "Impedir políticas afirmativas que favoreçam a população negra.",
+   "Determinar indenização individual a cada descendente de escravizados.",
+   "Consolidar ações de promoção da igualdade exclusivamente por campanhas educativas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-23",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Ricardo Barbosa, gestor de uma emissora de TV, consulta o Estatuto Nacional de Igualdade Racial sobre a produção de conteúdo audiovisual. Sobre o tema, assinale a alternativa correta.",
+  "options": [
+   "A produção deve destinar 50% do tempo para temas sobre cultura negra.",
+   "A produção deve contratar apenas atores negros.",
+   "A produção deve ser fiscalizada antes da veiculação.",
+   "A produção valorizará a herança cultural e a participação da população negra na história do País.",
+   "A produção deve ter cotas de 30% de profissionais negros."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-31",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número 915 está decomposto corretamente em qual das alternativas abaixo?",
+  "options": [
+   "90 + 10 + 5",
+   "90 + 100 + 5",
+   "900 + 5",
+   "900 + 10 + 5",
+   "900 + 50 + 1"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-32",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Mauro trabalha como motorista. Antes de começar o seu trajeto, ele percebeu que o marcador de combustível indicava que o tanque estava com metade da capacidade. Sabendo que o tanque cheio comporta 54 litros, quantos litros de combustível havia no tanque?",
+  "options": [
+   "14 litros.",
+   "17 litros.",
+   "24 litros.",
+   "27 litros.",
+   "34 litros."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-33",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma torta foi dividida em 9 partes iguais. Se 2 partes foram consumidas, que fração representa esse consumo?",
+  "options": [
+   "Dois oitavos.",
+   "Dois nove avos.",
+   "Dois nonos.",
+   "Nove dois.",
+   "Nove meios."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-34",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta apenas números primos.",
+  "options": [
+   "1, 3 e 21.",
+   "2, 5 e 11.",
+   "2, 6 e 9.",
+   "3, 5 e 14.",
+   "3, 7 e 33."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-35",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é o valor da expressão numérica abaixo?\n3 x 9 + 9",
+  "options": [
+   "36.",
+   "42.",
+   "48.",
+   "54.",
+   "81."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-36",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para realizar um trabalho, Mateus precisa de 3,5 sacos de cimento. Sabendo que um saco de cimento pesa 25 kg, quantos quilos de cimento Mateus precisará?",
+  "options": [
+   "20 kg.",
+   "85,5 kg.",
+   "87,5 kg.",
+   "200 kg.",
+   "875 kg."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-39",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma dúzia de ovos custa R$ 15,00. Ana comprou 2 dúzias e pagou com uma nota de R$ 50,00, qual foi o valor do troco que ela recebeu?",
+  "options": [
+   "Uma nota de R$ 10,00.",
+   "Uma nota de R$ 20,00.",
+   "Três notas de R$ 10,00.",
+   "Três notas de R$ 10,00 e uma nota de R$ 5,00.",
+   "Uma nota de R$ 20,00 e uma nota de R$ 5,00."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ },
+ {
+  "id": "imbersauxcozinheiro-2025-40",
+  "exam": "imbersauxcozinheiro",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Auxiliar de Cozinheiro",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Maria é auxiliar de cozinha e, ao chegar ao trabalho, sempre começa o dia seguindo esta sequência:\n• Troca de roupa.\n• Lava as mãos.\n• Coloca a touca.\n• Toma café.\n• Separa os ingredientes do cardápio do dia.\n• Lava as verduras e os legumes.\nO que Maria faz após colocar a touca?",
+  "options": [
+   "Toma café.",
+   "Lava as mãos.",
+   "Troca de roupa.",
+   "Lava as verduras e os legumes.",
+   "Separa os ingredientes do cardápio do dia."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1013.071_Auxiliar_de_Cozinheiro_NALF_SM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1013/publico/1013_Edital_15-2026_GabaritosDefinitivosdasProvasTO_REV2_6972b25f1eab8.pdf"
+ }
+]

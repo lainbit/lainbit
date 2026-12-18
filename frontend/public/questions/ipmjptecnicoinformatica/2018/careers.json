@@ -1,0 +1,163 @@
+[
+ {
+  "id": "ipmjptecnicoinformatica-2018-32",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Atualmente, os microcomputadores utilizam interfaces USB nas versões 2.0 e 3.0. Essas interfaces suportam velocidades máximas nominais, respectivamente, de:",
+  "options": [
+   "512 Mbps e 32 Gbps.",
+   "480 Mbps e 4,8 Gbps.",
+   "512 Mbps e 6,4 Gbps.",
+   "480 Mbps e 10 Gbps.",
+   "512 Mbps e 50 Gbps."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-33",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No que diz respeito à configuração dos microcomputadores, dois exemplos de dispositivos que podem atuar tanto na entrada como na saída de dados para processamento são:",
+  "options": [
+   "pendrive e impressora multifuncional.",
+   "plotter e impressora matricial.",
+   "teclado e impressora laserjet.",
+   "mouse e impressora deskjet.",
+   "scanner e impressora inkjet."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-36",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No Windows 10 BR, o acesso aos programas que estejam abertos e em execução concorrente pode ser realizado por meio de dois atalhos de teclado, o primeiro com o auxílio de uma janela de diálogo e o segundo diretamente, sem a ajuda dessa janela. Esses dois atalhos são, respectivamente:",
+  "options": [
+   "Alt + F3 e Alt + F4",
+   "Ctrl + F4 e Ctrl + F3",
+   "Alt + PgUp e Alt + PgDn",
+   "Ctrl + Esc e Ctrl + Tab",
+   "Alt + Tab e Alt + Esc"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-37",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Nas distribuições Linux, por default, um diretório armazena todos os arquivos de configuração do sistema enquanto outro os diretórios e arquivos de trabalho do superusuário. Esses diretórios são conhecidos, respectivamente, por:",
+  "options": [
+   "/etc e /root",
+   "/etc e /boot",
+   "/cfg e /root",
+   "/sys e /boot",
+   "/sys e /root"
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-41",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No que diz respeito à implementação de redes de computadores padrão Fast Ethernet e às características dos meios de transmissão, as guias do conector RJ45 utilizadas para TRANSMISSÃO (TX) e RECEPÇÃO (RX) e a maior vantagem do emprego da fibra óptica são, respectivamente:",
+  "options": [
+   "1-2 / 3-6 e baixa isolação elétrica em enlaces com acesso à internet.",
+   "3-6 / 1-2 e imunidade à interferência eletromagnética.",
+   "1-2 / 3-6 e imunidade à interferência eletromagnética.",
+   "3-6 / 1-2 e alta robustez da fibra nua a esforços de tração.",
+   "1-2 / 3-6 e alta robustez da fibra nua a esforços de tração."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-49",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No uso dos recursos do browser Firefox Mozilla v57, um internauta acionou a tecla de função F11 com o seguinte objetivo:",
+  "options": [
+   "visualizar impressão.",
+   "ocultar a Barra de Menus.",
+   "adicionar site à Barra de Favoritos.",
+   "verificar andamento de downloads.",
+   "exibir homepage na modalidade tela inteira."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjptecnicoinformatica-2018-50",
+  "exam": "ipmjptecnicoinformatica",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto da segurança na internet, um termo é utilizado para definir um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros. Esse termo é conhecido por:",
+  "options": [
+   "Rootkit",
+   "Spyware",
+   "Trojan",
+   "Botnet",
+   "Worm"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/T02T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ }
+]

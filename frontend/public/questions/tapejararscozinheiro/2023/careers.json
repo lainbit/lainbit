@@ -1,0 +1,936 @@
+[
+ {
+  "id": "tapejararscozinheiro-2023-1",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A história se passa em qual local?",
+  "options": [
+   "Brasil.",
+   "Rio Grande do Sul.",
+   "Cidade gaúcha.",
+   "África.",
+   "Estados Unidos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-2",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual foi o prêmio oferecido pelo homem branco na brincadeira?",
+  "options": [
+   "Uma viagem.",
+   "Uma cesta de frutas.",
+   "Brinquedos.",
+   "Dinheiro.",
+   "Mudas de árvores."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-4",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O antônimo (sentido contrário) da palavra “triste” é:",
+  "options": [
+   "Chateado.",
+   "Brabo.",
+   "Magoado.",
+   "Doente.",
+   "Feliz."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-5",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A alternativa que apresenta a flexão de plural escrita de forma INCORRETA é:",
+  "options": [
+   "Cesta – cestas.",
+   "Homem – homems.",
+   "Fruta – frutas.",
+   "Tribo – tribos.",
+   "Árvore – árvores."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-6",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A correta separação silábica da palavra “valores” é:",
+  "options": [
+   "Va-lo-res.",
+   "Va-lo-re-s.",
+   "V-a-l-o-res.",
+   "Valo-res.",
+   "Val-ores."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-7",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assim como “árvore”, qual das palavras abaixo deveria estar acentuada?",
+  "options": [
+   "Planta.",
+   "Terra.",
+   "Passaro.",
+   "Folha.",
+   "Grama."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-8",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “tempo” é escrita com M. Assinale a alternativa que apresenta uma palavra na qual ocorre o mesmo caso.",
+  "options": [
+   "Po__te.",
+   "Ca__tor.",
+   "Ba__deira.",
+   "E_prego.",
+   "E__velope."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-9",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A alternativa que apresenta as palavras, retiradas do texto, em ordem alfabética, é:",
+  "options": [
+   "Fruta – tribo – cesta.",
+   "Tribo – cesta – fruta.",
+   "Fruta – cesta – tribo.",
+   "Tribo – fruta – cesta.",
+   "Cesta – fruta – tribo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-10",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra que contém 12 letras e 12 fonemas é:",
+  "options": [
+   "Crianças.",
+   "Coletividade.",
+   "Felicidade.",
+   "Primeiro.",
+   "Importante."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-11",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assim como “pessoas”, qual das palavras abaixo contém dígrafo?",
+  "options": [
+   "Cachorro.",
+   "Prédio.",
+   "Floresta.",
+   "Janela.",
+   "Espaço."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-12",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta o número de vogais e consoantes da palavra “ubuntu”.",
+  "options": [
+   "1 vogal e 5 consoantes.",
+   "5 vogais e 1 consoante.",
+   "2 vogais e 4 consoantes.",
+   "4 vogais e 2 consoantes.",
+   "3 vogais e 3 consoantes."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-13",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta um substantivo feminino.",
+  "options": [
+   "Homem.",
+   "Cesta.",
+   "Tempo.",
+   "Prêmio.",
+   "Sinal."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-14",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “As crianças então esperaram o sinal”, o verbo é:",
+  "options": [
+   "As.",
+   "Crianças.",
+   "Então.",
+   "Sinal.",
+   "Esperaram."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-15",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Lenda Ubuntu"
+   },
+   {
+    "text": "Uma vez, um homem branco foi visitar uma tribo na África e se perguntou quais eram os valores daquelas pessoas, ou seja, o que elas consideram importante para a coletividade. Então ele sugeriu uma brincadeira. Propôs para as crianças que fizessem uma corrida até uma árvore onde havia uma cesta cheia de frutas. Quem chegasse primeiro poderia ficar com a cesta inteira."
+   },
+   {
+    "text": "As crianças então esperaram o sinal para começar a brincadeira e saíram de mãos dadas em direção à cesta. Por isso, chegaram ao mesmo tempo no lugar e puderam dividir as frutas que estavam na cesta."
+   },
+   {
+    "text": "O homem, curioso, quis saber:"
+   },
+   {
+    "text": "— Se apenas uma criança poderia ficar com o prêmio todo, por que vocês deram as mãos? Uma delas respondeu:"
+   },
+   {
+    "text": "— Ubuntu! Não é possível haver felicidade se um de nós estiver triste!"
+   },
+   {
+    "text": "(Disponível em: www.culturagenial.com/contos-infantis-que-as-criancas-vao-adorar/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a palavra que está escrita corretamente.",
+  "options": [
+   "Menas.",
+   "Garagen.",
+   "Família.",
+   "Ingual.",
+   "Relójio."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-17",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "João, morador da cidade de Tapejara, deseja ingressar como servidor efetivo no município. Para isso, é necessário que:",
+  "options": [
+   "Seja aprovado em concurso público.",
+   "Seja indicado pelo juiz da cidade.",
+   "Apresente-se para o prefeito da cidade.",
+   "Candidate-se a um mandado de vereador.",
+   "Participe da associação de membros do município."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-21",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Fátima é brasileira, tem 35 anos e trabalha de carteira assinada na empresa “X” no município de Belo Monte/RS. Ela está grávida de gêmeos e muito preocupada sobre como vai cuidar deles, assim que nascerem, porque não quer deixar o seu trabalho. De acordo com os direitos dos trabalhadores urbanos e rurais garantidos no Art. 7º da Constituição Federal, assinale a alternativa correta.",
+  "options": [
+   "Após o nascimento dos gêmeos, Fátima deverá retornar ao trabalho após 30 dias.",
+   "Não há previsão de qualquer garantia para Fátima.",
+   "A empresa poderá reduzir o salário de Fátima pela metade enquanto ela estiver de licença-maternidade.",
+   "Fátima terá direito à licença à gestante, sem prejuízo do seu emprego e salário, com duração de 120 dias.",
+   "Fátima terá direito à licença-maternidade, com duração de 90 dias, mas sem direito à remuneração."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-31",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Laís tem R$ 455,00 para gastar com presentes de dia das crianças. Ela dividirá esse valor entre seus 5 sobrinhos. Quanto cada sobrinho de Laís receberá de presente?",
+  "options": [
+   "R$ 80,00.",
+   "R$ 81,00.",
+   "R$ 90,00.",
+   "R$ 91,00.",
+   "R$ 101,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-32",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Paula comprou 3 barras de chocolate para fazer uma receita no final de semana. Cada barra de chocolate custa R$ 5,50. Qual é o valor total que Paula gastou com os chocolates nessa receita?",
+  "options": [
+   "R$ 11,00.",
+   "R$ 15,50.",
+   "R$ 16,00.",
+   "R$ 16,50.",
+   "R$ 17,50."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-33",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O valor da expressão numérica 100 : 4 + 7 × 2 é igual a:",
+  "options": [
+   "5.",
+   "19.",
+   "34.",
+   "39.",
+   "64."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-34",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a alternativa que contém a correta representação do número 567 no sistema de numeração romano.",
+  "options": [
+   "CCCCCLXIIIIIII.",
+   "DXLIIV.",
+   "DLIIV.",
+   "DLXVII.",
+   "DMLXVII."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-35",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número 132 é divisível por:",
+  "options": [
+   "3.",
+   "5.",
+   "7.",
+   "9.",
+   "10."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-36",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Oscar é motorista de ônibus escolar do município onde mora. Ele trabalha no turno da manhã e da tarde, fazendo uma viagem por turno. Pela manhã, ele transporta 42 estudantes. Sabendo que Oscar transporta 81 estudantes por dia, quantos estudantes Oscar transporta no turno da tarde?",
+  "options": [
+   "29.",
+   "33.",
+   "38.",
+   "39.",
+   "43."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-37",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número decimal que equivale à fração 45/100 é:",
+  "options": [
+   "0,045.",
+   "0,45.",
+   "4,5.",
+   "22.",
+   "45."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-38",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é a quantidade de classes que há no número 345.122?",
+  "options": [
+   "1 classe.",
+   "2 classes.",
+   "4 classes.",
+   "5 classes.",
+   "6 classes."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-39",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Qual das proposições a seguir é uma proposição composta?",
+  "options": [
+   "O livro é bom.",
+   "Ana é arquiteta.",
+   "Lucas é um bom aluno e Márcia ficou de recuperação.",
+   "João foi à praia.",
+   "Júlia plantou uma árvore."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararscozinheiro-2023-40",
+  "exam": "tapejararscozinheiro",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Cozinheiro",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Pedro vai para o trabalho de bicicleta todos os dias. Pedro demora 10 minutos no trajeto de ida e 8 minutos no trajeto de volta. Considerando que ele trabalhe 5 dias em uma semana e que mantenha esse mesmo tempo de ida e volta todos os dias, qual é o tempo total gasto por Pedro no seu trajeto de ida e volta para o trabalho em uma semana trabalhada (5 dias)?",
+  "options": [
+   "18 minutos.",
+   "60 minutos.",
+   "90 minutos.",
+   "98 minutos.",
+   "100 minutos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.062_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ }
+]

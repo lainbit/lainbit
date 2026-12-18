@@ -1,0 +1,278 @@
+[
+ {
+  "id": "bageauditor-2020-18",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "De acordo com as disposições do Regime Próprio de Previdência Social dos Servidores Públicos Municipais de Bagé, são considerados benefícios previdenciários aos segurados servidores, EXCETO:",
+  "options": [
+   "Auxílio-doença.",
+   "Auxílio-maternidade.",
+   "Auxílio-reclusão.",
+   "Aposentadoria especial.",
+   "Aposentadoria compulsória."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-23",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Considera-se base de cálculo das contribuições, para os efeitos do Regime Próprio de Previdência Social dos Servidores Públicos Municipais de Bagé, o total das parcelas de remuneração mensal, inclusive o décimo terceiro salário, o salário maternidade e o auxílio-doença, percebido pelo segurado, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, excluindo-se, entre outros(as):\nI. As diárias para viagens.\nII. A indenização de transporte.\nIII. O salário-família.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-25",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O Art. 41 da Constituição Federal estabelece que o servidor público estável só perderá o cargo:\nI. Mediante despacho administrativo expresso e de imediato da autoridade competente que tiver ciência ou notícia de ocorrência de irregularidade.\nII. Mediante processo administrativo em que lhe seja assegurada ampla defesa.\nIII. Em virtude de sentença judicial transitada em julgado.\nQuais estão corretas?",
+  "options": [
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-28",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O juro simples obtido na aplicação de R$6.500,00 durante um semestre, com uma taxa de 2% ao bimestre, é:",
+  "options": [
+   "R$ 390,00.",
+   "R$ 490,00.",
+   "R$ 590,00.",
+   "R$ 6.890,00.",
+   "R$ 7.390,00."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-29",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de símbolos:"
+   },
+   {
+    "text": "⇒ Condicional"
+   },
+   {
+    "text": "⇔ Bicondicional"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "⊻ Conector “ou” exclusivo"
+   },
+   {
+    "text": "¬ Negação da proposição"
+   }
+  ],
+  "statement": "Se P, Q e R são proposições simples verdadeiras, então o valor lógico de (P ∨ Q)⇒ (¬P ∧ ¬R) é:",
+  "options": [
+   "Contraditório.",
+   "Tautológico.",
+   "Verdadeiro.",
+   "Falso.",
+   "Impossível de saber."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-30",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição “Se o queijo é amargo, então o vinho é doce” é:",
+  "options": [
+   "Se o queijo não é amargo, então o vinho não é doce.",
+   "O queijo é amargo e o vinho não é doce.",
+   "O queijo é doce e o vinho é amargo.",
+   "O queijo não é amargo e o vinho é doce.",
+   "Se o vinho não é doce, então o queijo não é amargo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-31",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Em relação aos tributos de competência do Estado do Rio Grande do Sul e de competência do Município de Bagé, assinale a alternativa correta.",
+  "options": [
+   "A contribuição de melhoria é um tributo de competência exclusivamente municipal, ou seja, só os Municípios podem instituí-la, e resulta da valorização imobiliária em decorrência de obra pública realizada.",
+   "A União, os Estados, o Distrito Federal e os Municípios poderão instituir taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos à sua disposição.",
+   "A União, os Estados, o Distrito Federal e os Municípios, mediante lei complementar, poderão instituir empréstimos compulsórios para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência.",
+   "O imposto sobre operações relativas à circulação de mercadorias e prestação de serviços de transporte interestadual e intermunicipal e de comunicação (ICMS) é um tributo de competência do Estado, que o arrecada e transfere aos Municípios 50% do montante arrecadado.",
+   "O imposto sobre propriedade de veículos automotores é um tributo de competência estadual, cuja arrecadação destina-se exclusivamente às despesas de construção e/ou manutenção de vias públicas urbanas ou rurais, e demais obras destinadas à circulação de veículos automotores, tais como pontes e viadutos."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-32",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Administração Pública Direta e Indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, de acordo com a Constituição Federal (art. 37), submete-se, entre outros, aos seguintes preceitos:",
+  "options": [
+   "Caso haja compatibilidade de horários, é permitida a acumulação remunerada de um cargo público de médico com um de técnico científico.",
+   "É vedada a equiparação, mas permitida a vinculação de espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.",
+   "Obediência aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+   "Os cargos em comissão, a serem preenchidos por servidores de carreira nos casos previstos em lei, destinam-se às atribuições de direção, assessoramento, segurança, motorista e secretaria.",
+   "Os cargos, empregos e funções públicas são acessíveis exclusivamente aos brasileiros que preencham os requisitos estabelecidos em lei."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-33",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com o previsto estritamente na Constituição Federal, podemos citar como um exemplo de competência legislativa privativa da União:",
+  "options": [
+   "Assistência jurídica e Defensoria pública.",
+   "Direito tributário, financeiro, penitenciário, econômico e urbanístico.",
+   "Juntas comerciais.",
+   "Orçamento.",
+   "Trânsito e transporte."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-34",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Determinada empresa faturou R$ 12.000,00 no mês de dezembro de 2019. Essa empresa atinge seu ponto de equilíbrio quando fatura R$ 10.000,00, situação em que o montante de seus custos e despesas fixos correspondem a exatos 30% dos custos e despesas totais. Desconsiderando os aspectos tributários, está correto afirmar, em relação à hipotética empresa, que:",
+  "options": [
+   "Em dezembro/2019, a margem de segurança foi calculada em R$ 3.000,00.",
+   "Em dezembro/2919, a margem de segurança foi calculada em R$ 7.000,00.",
+   "Quando a empresa atinge o ponto de equilíbrio, a margem de contribuição é de R$ 2.000,00.",
+   "Quando a empresa atinge o ponto de equilíbrio, a margem de contribuição é de R$ 3.000,00.",
+   "Quando a empresa atinge o ponto de equilíbrio, a margem de contribuição é de R$ 7.000,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ },
+ {
+  "id": "bageauditor-2020-39",
+  "exam": "bageauditor",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Auditor",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal, a fiscalização do Município será exercida pelo ____________________________, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "Conselho Municipal de Controle Externo",
+   "Poder Legislativo Municipal",
+   "Tribunal de Contas da União",
+   "Tribunal de Contas do Estado",
+   "Tribunal de Contas do Município"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0539.006_Auditor_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=539"
+ }
+]

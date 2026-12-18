@@ -1,0 +1,187 @@
+[
+ {
+  "id": "imberscadastrador-2020-12",
+  "exam": "imberscadastrador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Cadastrador Imobiliário",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Gerações e comportamentos"
+   },
+   {
+    "text": "Por Erik Nybo"
+   },
+   {
+    "text": "Pesquisadores no mundo inteiro, de vários segmentos, costumam estudar como as diversas gerações se comportam no momento em que atingem a população economicamente ativa (PEA) para entender o seu padrão de consumo e como vão agir no mercado de trabalho."
+   },
+   {
+    "text": "Assim, sempre que surge uma nova geração, ouvimos falar sobre rótulos criados para identificar o seu comportamento no momento em que entram para a maioridade e passam a contribuir no setor produtivo. Os rótulos criados costumam identificar os anos em que esses grupos de pessoas _______, aos quais se adicionam 18 anos para entender aproximadamente em que ano essas pessoas entram no mercado de trabalho."
+   },
+   {
+    "text": "Ao longo dos anos, nota-se que cada grupo de indivíduos se comporta de determinada maneira com base na realidade do momento em que vivem. Eles também têm uma tendência a pensar de um jeito específico, e isso se torna importante no momento em que a sociedade deseja entender como essas pessoas vão se ______ na lógica de nosso sistema capitalista e como isso refletirá no futuro."
+   },
+   {
+    "text": "Logicamente, esses rótulos trazem generalizações e não contêm um estudo científico que garanta sua veracidade. Assim, não há um consenso formal sobre as datas que definem o início e o fim de cada geração, sequer sobre os traços que definem cada uma delas. No entanto, no decorrer dos anos, identificou-se um padrão de pensamento que pode ser, de alguma forma, generalizado e que acaba predominando em cada grupo de análise. Nesse sentido, algumas formas de pensamento levaram grupos de pessoas a agir de determinada maneira e, assim, a moldar o mundo como conhecemos hoje. De alguma forma, esses comportamentos auxiliam a explicar parte dos movimentos que experimentamos na sociedade atual. É importante ressaltar que estamos falando de um padrão e, portanto, para todo padrão podem existir _______."
+   },
+   {
+    "text": "(Disponível em: https://startupi.com.br/2019/03/ – texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as seguintes afirmações:\nI. Criar expectativas de comportamento das novas gerações no mercado de trabalho atrapalha as pesquisas sobre o tema.\nII. A definição de datas de início e de fim de cada geração não é consensual.\nIII. Entender o comportamento de determinados grupos em nada contribui para entender a sociedade atual.\nQuais encontram respaldo no texto?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.058_BASE_NM_15T_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberscadastrador-2020-21",
+  "exam": "imberscadastrador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Cadastrador Imobiliário",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de Símbolos:"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "⊻ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Se L, M e N são proposições simples tais que L e M são verdadeiras e N é falsa, então o valor lógico de (¬L ∨ M )⇒ ¬N é:",
+  "options": [
+   "Verdadeiro.",
+   "Falso.",
+   "Neutro.",
+   "Positivo.",
+   "Negativo."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.058_BASE_NM_15T_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberscadastrador-2020-22",
+  "exam": "imberscadastrador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Cadastrador Imobiliário",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição “Se os botos nadam, então o mar está calmo” é:",
+  "options": [
+   "Se os botos não nadam, então o mar não está calmo.",
+   "Se os botos não nadam, então o mar está agitado.",
+   "Os botos nadam e o mar não está calmo.",
+   "Os botos nadam ou o mar não está calmo.",
+   "Os botos não nadam ou mar está calmo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.058_BASE_NM_15T_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberscadastrador-2020-23",
+  "exam": "imberscadastrador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Cadastrador Imobiliário",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de Símbolos:"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "⊻ Conector “ou” exclusivo"
+   },
+   {
+    "text": "⇒ Conector “Se...então...”"
+   },
+   {
+    "text": "⇔ Conector “Se e somente se”"
+   },
+   {
+    "text": "¬ Negação de uma proposição"
+   }
+  ],
+  "statement": "Uma proposição equivalente de A ⇒ B é:",
+  "options": [
+   "A ∧ B",
+   "¬A∨ B",
+   "A ⇔ B",
+   "¬A⇒ ¬B",
+   "A ⇒ A"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.058_BASE_NM_15T_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberscadastrador-2020-24",
+  "exam": "imberscadastrador",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Cadastrador Imobiliário",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as seguintes proposições verdadeiras:\nI. Todo L é M.\nII. Alguns N são L.\nIII. João é N.\nDisso, pode-se concluir que:",
+  "options": [
+   "João certamente é L.",
+   "João certamente não é L.",
+   "João é M, porém não é L.",
+   "João não é M, apenas N.",
+   "João pode ser L e M."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.058_BASE_NM_15T_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ }
+]

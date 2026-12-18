@@ -1,0 +1,117 @@
+[
+ {
+  "id": "rolimdemouratecnicoinformatica-2025-41",
+  "exam": "rolimdemouratecnicoinformatica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a diferença entre rede PAN e WAN?",
+  "options": [
+   "O tipo de rede WAN consegue abranger um país ou um continente, já as redes PAN são usadas para que dispositivos se comuniquem em uma área muito limitada.",
+   "O tipo de rede PAN consegue abranger um país ou um continente, já as redes WAN são usadas para que dispositivos se comuniquem em uma área muito limitada.",
+   "As redes PAN e WAN interligam computadores dentro de um mesmo espaço físico, restrito, como exemplo, dentro de escola e empresas.",
+   "A rede WAN interliga computadores dentro de um mesmo espaço físico como exemplo dentro de escola, dentro de empresas, já a rede PAN consegue abranger um país ou um continente.",
+   "O tipo de rede PAN conecta redes locais dentro de algumas dezenas de quilômetros, já a rede WAN conecta redes de um mesmo espaço físico como dentro de uma empresa ou escola."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/9958d490cf10c52eddead50f494c5be9.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/50e5b2ee648617ff31953a27fa656804.pdf"
+ },
+ {
+  "id": "rolimdemouratecnicoinformatica-2025-42",
+  "exam": "rolimdemouratecnicoinformatica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual é a diferença entre WLAN e LAN?",
+  "options": [
+   "WLAN é uma rede de longa distância já a LAN é uma rede local.",
+   "WLAN é uma rede local sem fio já a LAN é uma rede local.",
+   "WLAN é uma rede metropolitana sem fio já a LAN é uma rede local sem fio.",
+   "WLAN é uma rede metropolitana já LAN é uma rede local.",
+   "WLAN é uma rede local já LAN é uma rede metropolitana."
+  ],
+  "answer": "B",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/9958d490cf10c52eddead50f494c5be9.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/50e5b2ee648617ff31953a27fa656804.pdf"
+ },
+ {
+  "id": "rolimdemouratecnicoinformatica-2025-43",
+  "exam": "rolimdemouratecnicoinformatica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Segundo os itens abaixo quantos são de entrada e quantos são de saída?\nTeclado, monitor, caixas de som e impressora.",
+  "options": [
+   "Dois itens de saída e dois itens de entrada.",
+   "Três itens de entrada e o um item de saída.",
+   "Um item de saída e os três itens de entrada.",
+   "Um item de entrada e três itens de saída.",
+   "Todos os itens são de saída."
+  ],
+  "answer": "D",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/9958d490cf10c52eddead50f494c5be9.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/50e5b2ee648617ff31953a27fa656804.pdf"
+ },
+ {
+  "id": "rolimdemouratecnicoinformatica-2025-44",
+  "exam": "rolimdemouratecnicoinformatica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quais são os nomes das 7 camadas do modelo OSI?",
+  "options": [
+   "Aplicação, Conexão, Sessão, Enlace físico, Depuração, Física, rede.",
+   "Aplicação, Apresentação, Sessão, Depuração, Conexão, Física, Enlace de dados.",
+   "Aplicação, Física, Apresentação, Sessão, Transporte, Rede, Enlace de dados.",
+   "Enlace físico, Apresentação, Conexão, Intermediação, Rede, Depuração, Aplicação.",
+   "Conexão, Depuração, Intermediação, Enlace físico, Apresentação, Rede."
+  ],
+  "answer": "C",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/9958d490cf10c52eddead50f494c5be9.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/50e5b2ee648617ff31953a27fa656804.pdf"
+ },
+ {
+  "id": "rolimdemouratecnicoinformatica-2025-48",
+  "exam": "rolimdemouratecnicoinformatica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Para que serve o VoIP?",
+  "options": [
+   "Permite a transmissão de voz por IP.",
+   "Permite a transmissão de imagem por IP.",
+   "Permite a transmissão de vídeo por IP.",
+   "Permite a transmissão de mensagens por IP.",
+   "Permite a transmissão de vídeo de dados bancários por IP."
+  ],
+  "answer": "A",
+  "source": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/9958d490cf10c52eddead50f494c5be9.zip",
+  "key": "https://ibade.selecao.site/arquivo.php?file=edital/1/90/50e5b2ee648617ff31953a27fa656804.pdf"
+ }
+]

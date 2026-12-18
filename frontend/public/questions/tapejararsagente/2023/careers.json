@@ -1,0 +1,824 @@
+[
+ {
+  "id": "tapejararsagente-2023-2",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as assertivas abaixo sobre o texto, assinalando V, se verdadeiras, ou F, se falsas.\n( ) No primeiro parágrafo do texto, a autora recomenda que o leitor conheça o ChatGPT.\n( ) No segundo parágrafo do texto, a autora explica o que é o ChatGPT e como funcionam programas de computação no geral.\n( ) No quarto e no quinto parágrafos, a autora menciona inúmeras solicitações que fez ao ChatGPT.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F.",
+   "V – V – V.",
+   "F – F – V.",
+   "V – F – V.",
+   "V – V – F."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-3",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Com base somente no que é expresso pelo texto, assinale a alternativa correta.",
+  "options": [
+   "A autora se diverte muito nos dias de intenso calor em Porto Alegre.",
+   "Outros sistemas, como BERT, RoBERTa e GPT3 são idênticos ao ChatGPT, inclusive em relação aos segmentos em que atuam.",
+   "O termo chat bot se refere a sistemas de inteligência artificial, que são focados em conversação com seres humanos.",
+   "Recentemente lançado, o sistema intitulado ProGen é um rival do ChatGPT.",
+   "O amigo da autora utilizou todas as sugestões do ChatGPT em sua palestra."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-6",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana”.\nSe a palavra “programas”, no trecho acima, fosse flexionada no singular, quantas outras palavras deveriam ser modificadas para manter a correta concordância verbo-nominal?",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-8",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o trecho “Isso certamente pareceu mais desafiador, dadas as pausas”, assinale a alternativa que apresenta um advérbio.",
+  "options": [
+   "certamente.",
+   "pareceu.",
+   "desafiador.",
+   "as.",
+   "pausas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-11",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Analise as seguintes asserções e a relação proposta entre elas:\nI. O vocábulo “todavia” é classificado como conjunção coordenativa conclusiva.\nPORQUE\nII. O vocábulo “todavia” exprime o sentido de oposição, de contraste.\nA respeito dessas asserções, assinale a alternativa correta.",
+  "options": [
+   "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+   "As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.",
+   "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.",
+   "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+   "As asserções I e II são proposições falsas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-12",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa em que todas as palavras foram grafadas corretamente.",
+  "options": [
+   "Asterístico – bicabornato.",
+   "Toráxico – beneficiente.",
+   "Metereologia – previlégio.",
+   "Empecilho – reivindicar.",
+   "Degladiar – madastra."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-13",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando as palavras retiradas da frase “Os três funcionários venceram a competição” às suas classes gramaticais.\nColuna 1\n1. Os.\n2. Três.\n3. Venceram.\n4. Competição.\nColuna 2\n( ) Verbo.\n( ) Substantivo.\n( ) Artigo.\n( ) Numeral.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "3 – 2 – 4 – 1.",
+   "1 – 3 – 4 – 2.",
+   "3 – 4 – 1 – 2.",
+   "4 – 3 – 2 – 1.",
+   "2 – 1 – 3 – 4."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-14",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Tendo em vista a frase “Meus colegas de trabalho receberam bonificações”, assinale a alternativa que apresenta um pronome.",
+  "options": [
+   "meus.",
+   "colegas.",
+   "de.",
+   "receberam.",
+   "bonificações."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-15",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O ChatGPT é um bom papo"
+   },
+   {
+    "text": "Por Cristina Bonorino"
+   },
+   {
+    "text": "Nestes dias de calor infernal de Porto Alegre, se puder, ache um canto fresquinho com seu computador e internet e passe umas horas conhecendo o ChatGPT, ...... vale a pena. Me diverti horrores fazendo isso."
+   },
+   {
+    "text": "Para quem ainda não ouviu falar, ele ...... sendo alardeado como o apocalipse dos modelos de avaliação estudantil, gerando pânico em professores de diversas áreas e níveis. Explico: o ChatGPT é chat bot – um sistema de inteligência artificial especializado em conversação com humanos. Esses programas de computação aprendem rapidamente, analisando incontáveis textos, em todas as línguas, e simulam os diferentes estilos de expressão de linguagem humana. Eles podem escrever textos em qualquer estilo, responder perguntas e interagir com as pessoas, de forma a mantê-las engajadas."
+   },
+   {
+    "text": "O ChatGPT é um de muitos outros sistemas, como o BERT, RoBERTa, ou GPT3 – cada um deles no seu nicho: um mais focado em análise de sentimentos, outro, em tradução, geração de textos etc. Mas o legal não é eu explicar, é você usar. Um amigo meu foi convidado a dar uma palestra sobre o ChatGPT, então ele pediu ao CHATGPT que gerasse uma palestra sobre o ChatGPT. Com exemplos engraçados. Claro que, no fim, ele usou a palestra humana, mas é legal comparar."
+   },
+   {
+    "text": "Vendo o exemplo dele, pedi para o sistema gerar uma coluna de jornal sobre o ChatGPT. Fiquei pensando: será que ele passa pelas mesmas dúvidas que eu, se debate sobre estilo, procura exemplos? Para de vez em quando e vai tomar um cafezinho? Mas não, ele rapidamente gerou um texto bem claro e simples, tipo uma redação de vestibular, estruturado. Bem bom, na minha opinião. Mas daí eu pedi: acrescenta exemplos interessantes e compara com filmes de ficção científica. Isso certamente pareceu mais desafiador, dadas as pausas; e só usou dois filmes, Ela e Ex-Machina. Interessante, pensei, dois exemplos de máquinas femininas. Talvez ele achasse que isso me deixaria mais confortável..."
+   },
+   {
+    "text": "Pedi então que gerasse uma piada sobre o ChatGPT, o Darth Vader e o Terminator entrando num bar. Ele demorou bem mais, mas conseguiu me fazer rir. Perguntei o que ele beberia se entrasse em um bar, e ele falou que só um suco de fruta, ...... ele é uma rede neural de processamento de linguagem, e, portanto, não deveria consumir álcool – muito sensato, pensei."
+   },
+   {
+    "text": "Escolas e universidades jamais devem se sentir ameaçadas – esta é uma ferramenta fantástica para ensinar. Esqueçam a ideia de pedir aos alunos para simplesmente escrever um texto – ao invés disso, digam a eles que peçam textos ao ChatGPT e os desafiem a fazer algo melhor! Na semana que passou, a Nature publicou um artigo em que outro modelo de linguagem, batizado de ProGen, interpretasse a língua da natureza. O código genético gera as proteínas que constituem nosso corpo e tudo o que nos cerca. Modelos de linguagem aprendem e fazem algo melhor. Desafiaram o ProGen a criar proteínas, melhores que as existentes. Será que conseguiram? Será que ChatGPT sabe?"
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/colunistas/cristina-bonorino/noticia/2023/02/o-chatgpt-e-um-bom-papo-cldx2owri001t0157ci60utf6.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando a oração “Meus colegas de trabalho receberam bonificações”, assinale a alternativa correta.",
+  "options": [
+   "O sujeito é classificado como composto.",
+   "O termo “meus” é classificado como adjunto adnominal do objeto.",
+   "O vocábulo “bonificações” é um predicativo do sujeito.",
+   "O núcleo do predicado é “bonificações”.",
+   "O predicado é classificado como verbal."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-26",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A nacionalidade encontra-se entre um dos direitos fundamentais da pessoa humana, e o texto constitucional de 1988 cuidou de estabelecer proteção especial sobre essa temática, definindo critérios de obtenção e perda de nacionalidade. Nesse sentido, acerca do que diz a Constituição Federal de 1988 sobre esse tema, assinale a alternativa INCORRETA.",
+  "options": [
+   "Uma criança que nasça na Argentina, quando seu pai, brasileiro, estiver naquele país a serviço da República Federativa do Brasil, será brasileira nata.",
+   "Antes de se naturalizar, um estrangeiro não poderá trabalhar ou adquirir propriedades no Brasil, ainda que resida no país.",
+   "A Constituição define cargos que são privativos de brasileiros natos, como o de Presidente da República.",
+   "A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição Federal de 1988.",
+   "Um estrangeiro que reside há 17 anos ininterruptos e não possui nenhuma condenação penal poderá requerer a nacionalidade brasileira."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-27",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Sobre os princípios, direitos e garantias fundamentais estabelecidos na Constituição Federal de 1988, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Um dos objetivos fundamentais da República Federativa do Brasil é promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.\n( ) A Constituição garante a livre expressão da atividade artística, independentemente de censura.\n( ) Por força constitucional, apenas os que pratiquem crimes hediondos poderão ser submetidos à tortura.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F.",
+   "V – F – V.",
+   "F – V – V.",
+   "F – F – V.",
+   "F – F – F."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-28",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando os conceitos apresentados pela Lei nº 12.288/2010, Estatuto Nacional da Igualdade Racial, às suas definições.\nColuna 1\n1. Desigualdade racial.\n2. População negra.\n3. Desigualdade de gênero.\n4. Políticas públicas.\nColuna 2\n( ) Toda situação injustificada de diferenciação de acesso e fruição de bens, serviços e oportunidades, nas esferas pública e privada, em virtude de raça, cor, descendência ou origem nacional ou étnica.\n( ) Assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais.\n( ) Ações, iniciativas e programas adotados pelo Estado no cumprimento de suas atribuições institucionais.\n( ) Conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou que adotam autodefinição análoga.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 3 – 4 – 2.",
+   "1 – 4 – 3 – 2.",
+   "2 – 3 – 1 – 4.",
+   "3 – 4 – 1 – 2.",
+   "4 – 1 – 2 – 3."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-29",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "A proteção dos direitos das mulheres brasileiras tem como importante marco a Lei Maria da Penha, que cria mecanismos para coibir violências dos mais diversos tipos contra as mulheres. Sobre a Lei Maria da Penha, assinale a alternativa correta.",
+  "options": [
+   "Embora seja passível de ocorrer em situações reais, a Lei Maria da Penha optou por não tratar de violência psicológica, por ser de definição subjetiva.",
+   "Para que se configure a violência doméstica e familiar contra a mulher, é necessário que o autor seja do sexo masculino e que o ato de agressão ocorra dentro da residência em que os dois habitam.",
+   "Caso a vítima de violência doméstica e familiar seja servidora pública, para preservar sua integridade física e psicológica, o juiz lhe assegurará acesso prioritário à remoção.",
+   "A Lei Maria da Penha não prevê a implementação de atendimento policial especializado para as mulheres, tampouco a criação de Delegacias de Atendimento à Mulher.",
+   "Em razão de seu conteúdo eminentemente punitivo, a Lei Maria da Penha não prevê a promoção de campanhas educativas de prevenção da violência doméstica e familiar contra a mulher."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-30",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "À organização da administração pública, a Constituição Federal de 1988 dedica um capítulo no qual apresenta os princípios gerais que a regem, estabelece as diretrizes básicas do regime jurídico dos servidores públicos civis e militares, entre outras providências. Sobre a organização da administração pública, analise as assertivas abaixo:\nI. O dever de obediência aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência recai apenas ao Poder Executivo da União, visto que os estados e municípios não são regidos, diretamente, pela Constituição.\nII. A Constituição Federal de 1988 determina que a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão.\nIII. Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, sendo vedado o acesso de estrangeiros a cargos públicos, por expresso mandamento constitucional.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-31",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Referente aos conjuntos numéricos e considerando os números 5 e 3,12, é correto afirmar sobre eles que:",
+  "options": [
+   "Ambos pertencem ao conjunto dos números naturais.",
+   "Apenas o número 3,12 pertence ao conjunto dos números inteiros.",
+   "O número 3,12 pertence ao conjunto dos números irracionais.",
+   "Os números 5 e 3,12 não pertencem ao conjunto dos números reais.",
+   "Os números 5 e 3,12 pertencem aos conjuntos dos números racionais."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-32",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Carlos pratica exercícios físicos 4 vezes por semana durante 1 hora e 30 minutos por dia. Considerando que o mês tenha 4 semanas e que ele mantenha constantes a quantidade de vezes por semana e a quantidade de horas em que se exercita, quantos minutos por mês Carlos pratica exercícios físicos?",
+  "options": [
+   "24 minutos.",
+   "66 minutos.",
+   "1.400 minutos.",
+   "1.440 minutos.",
+   "1.872 minutos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-33",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Se Mariana é amiga de Fernanda, então Ana é amiga de Laura. Se Ana é amiga de Laura, então Kelvin não namora Fernanda. Se Kelvin não namora Fernanda, então Bernardo joga futebol. Se Bernardo joga futebol então, Eduardo não é estudioso. Se Eduardo não é estudioso, então Francisco gosta de matemática. Ora, Francisco não gosta de matemática, portanto, é correto afirmar que:",
+  "options": [
+   "Eduardo é estudioso e Mariana é amiga de Fernanda.",
+   "Kelvin não namora Fernanda.",
+   "Bernardo joga futebol e Mariana é amiga de Fernanda.",
+   "Ana é amiga de Laura e Kelvin.",
+   "Ana não é amiga de Laura."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-34",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Mateus deseja pintar as paredes do seu quarto de azul. O quarto tem 4 paredes retangulares, sendo a primeira e a segunda paredes com comprimento de 4 m e altura de 2,5 m cada. A terceira e a quarta paredes têm comprimento de 3 m e altura de 2,5 m. Considerando que a medida da porta do quarto de Mateus é de 1,2 m por 2 m de altura e que a porta não será pintada e, ainda, que a porta tem formato retangular, qual a área total que Mateus pintará no seu quarto?",
+  "options": [
+   "2,4 m².",
+   "32,4 m².",
+   "32,6 m².",
+   "35 m².",
+   "37,4 m²."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-35",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número 345 é múltiplo de:",
+  "options": [
+   "Apenas de 2.",
+   "Apenas de 7.",
+   "2 e 5.",
+   "3 e 5.",
+   "5 e 4."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-36",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considerando que os elementos dos conjuntos a seguir pertencem ao conjunto dos números inteiros A = {-2, 0, 3, 7}, B = {-3, -2, -1, 0} e C = {-4, 0, 3}, o conjunto que representa (A ∪ B) ∩ C é:",
+  "options": [
+   "{0, 3, 4}",
+   "{0, 3}",
+   "{-3, -2, -1, 0, 3, 7}",
+   "{-4, 0, 3}",
+   "{0}"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-37",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Lucas é professor de matemática e perguntou aos alunos do 2º ano do Ensino Médio qual método de avaliação eles julgavam ser o mais eficaz no processo de aprendizagem. O resultado foi o seguinte: 10 alunos responderam que preferiam apenas prova como método de avaliação; 20 alunos preferiam apenas trabalhos como método de avaliação; e 4 alunos responderam que preferiam prova e trabalho como método de avaliação. Considerando que todos os alunos da turma responderam à pergunta do professor com alguma das respostas listadas, é possível afirmar que a quantidade de alunos dessa turma é:",
+  "options": [
+   "30 alunos.",
+   "38 alunos.",
+   "34 alunos.",
+   "28 alunos.",
+   "Não é possível determinar o número de alunos da turma."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-38",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Júlia decidiu destinar 15% do seu dia para se dedicar exclusivamente aos seus filhos, com brincadeiras, ajudando-os nas tarefas escolares, conversando, lendo, assistindo a um filme, etc. Considerando que o dia possui 24 horas, é correto afirmar que Júlia destinará aos seus filhos, por dia:",
+  "options": [
+   "1 hora e 36 minutos.",
+   "1 hora e 59 minutos.",
+   "3 horas e 06 minutos.",
+   "3 horas e 36 minutos.",
+   "4 horas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-39",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Cris está confeccionando uma mandala no formato circular. A mandala tem 20 cm de diâmetro. Qual é a área da mandala de Cris? Utilize π = 3,14",
+  "options": [
+   "31,4 cm².",
+   "62,8 cm².",
+   "125,6 cm².",
+   "314 cm².",
+   "1.256 cm²."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ },
+ {
+  "id": "tapejararsagente-2023-40",
+  "exam": "tapejararsagente",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente Administrativo",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Lívia está estudando para um concurso público. A meta dela é estudar, em média, 4 horas por dia durante 5 dias na semana. Considerando que em uma determinada semana no primeiro dia ela estudou 3 horas, no segundo dia 4 horas, no terceiro dia 2,5 horas e no quarto dia 4,5 horas, quantas horas Lívia deve estudar no quinto dia para conseguir atingir exatamente a sua meta?",
+  "options": [
+   "3 horas.",
+   "4 horas.",
+   "5 horas.",
+   "6 horas.",
+   "8 horas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0785.044_NM_DT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=785"
+ }
+]

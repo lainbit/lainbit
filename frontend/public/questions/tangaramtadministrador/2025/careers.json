@@ -1,0 +1,596 @@
+[
+ {
+  "id": "tangaramtadministrador-2025-21",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa especializada no desenvolvimento de aplicativos para dispositivos móveis realizou uma análise SWOT e identificou os seguintes elementos internos: dependência excessiva de um único cliente, equipe de suporte técnico insuficiente, carência de expertise em marketing digital e processos internos desestruturados. Esses aspectos devem ser classificados em qual quadrante da matriz SWOT?",
+  "options": [
+   "Forças.",
+   "Fraquezas.",
+   "Oportunidades.",
+   "Ameaças."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-22",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização adota um método de avaliação de desempenho em que o funcionário é avaliado de maneira abrangente por todos os indivíduos com quem interage diretamente em seu ambiente de trabalho. Essa avaliação é realizada por superiores, colegas de trabalho, subordinados, clientes (internos e externos) e até mesmo fornecedores, proporcionando uma visão multidimensional sobre o desempenho do avaliado. Apesar de ser um processo rico em informações, também pode gerar desconforto para o avaliado, que precisa estar preparado para receber críticas de múltiplas fontes. Com base na descrição, segundo Chiavenato (2014), qual é o nome dessa metodologia de avaliação de desempenho?",
+  "options": [
+   "Escalas gráficas.",
+   "Método dos incidentes críticos.",
+   "Avaliação 360°.",
+   "Escolha forçada."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-23",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma montadora adota uma estratégia de gestão operacional que visa sincronizar sua produção com os pedidos realizados, entregando os materiais necessários na quantidade exata, no momento certo e no local adequado. Essa abordagem busca minimizar desperdícios, aumentar a eficiência e reduzir o uso de recursos, eliminando atividades e processos que não geram valor para o cliente final. Esse modelo é amplamente reconhecido como uma prática eficaz em operações industriais. Qual é o nome dessa estratégia de gestão?",
+  "options": [
+   "Produção em Larga Escala.",
+   "Just in Time.",
+   "Análise ABC.",
+   "Kanban."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-24",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em relação às quatro fases do treinamento segundo Chiavenato (2014), analise as assertivas abaixo:\nI. A fase de diagnóstico é responsável por levantar as necessidades de treinamento, que podem estar relacionadas a lacunas passadas, presentes ou futuras.\nII. A fase de implementação consiste na elaboração do programa de treinamento com base nas necessidades previamente diagnosticadas.\nIII. A fase de avaliação tem como objetivo verificar os resultados obtidos com o treinamento realizado.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-25",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 14.133/2021, Nova Lei de Licitações e Contratos Administrativos, define, em seu art. 2º, as hipóteses de aplicação e exclusão de seu regime. Assinale a alternativa que descreve a hipótese que NÃO se subordina às normas dessa Lei.",
+  "options": [
+   "Prestação de serviços técnico-profissionais especializados.",
+   "Concessão de uso de bens públicos.",
+   "Contratos relacionados à operação de crédito interno.",
+   "Obras e serviços de arquitetura e engenharia."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-26",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Relacione a Coluna 1 à Coluna 2, associando os seguintes sistemas e métodos organizacionais aos seus respectivos conceitos.\nColuna 1\n1. Organograma.\n2. Fluxograma.\n3. Ciclo PDCA.\n4. Empowerment.\nColuna 2\n( ) Ferramenta de gestão que visa melhorar processos e resolver problemas de forma contínua, possuindo quatro etapas.\n( ) Abordagem de gestão que consiste em delegar poder de decisão e autonomia aos funcionários de uma empresa.\n( ) Diagrama que representa visualmente um processo, fluxo de trabalho ou algoritmo de computador.\n( ) Diagrama que representa a estrutura organizacional de uma empresa, mostrando a hierarquia entre os colaboradores, os departamentos e as suas funções.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "3 – 4 – 2 – 1.",
+   "3 – 4 – 1 – 2.",
+   "4 – 2 – 1 – 3.",
+   "4 – 1 – 2 – 3."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-27",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma empresa de grande porte enfrenta dificuldades para se adaptar às rápidas mudanças do mercado, com processos ineficientes e altos custos operacionais. Para superar esses desafios, decide adotar uma abordagem que envolve a reestruturação completa de seus processos de negócios, com o objetivo de alcançar melhorias radicais em indicadores críticos, como custo, qualidade, serviço e velocidade. Essa abordagem implica repensar profundamente como o trabalho é realizado na organização, buscando soluções inovadoras e rompendo com práticas tradicionais. Qual é o nome dessa abordagem de gestão?",
+  "options": [
+   "Reengenharia.",
+   "Kaizen.",
+   "Downsizing.",
+   "Ciclo PDCA."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-32",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma prefeitura concede uma licença para o funcionamento de uma casa de shows, desde que o estabelecimento cumpra condições estabelecidas pela legislação municipal, como isolamento acústico adequado e limite máximo de público. Após uma fiscalização, é constatado que a casa de shows descumpriu essas condições, resultando em excessivo barulho e perturbação à vizinhança. Em razão disso, a administração pública decide extinguir a licença anteriormente concedida. Essa situação exemplifica qual forma de extinção do ato administrativo?",
+  "options": [
+   "Convalidação.",
+   "Revogação.",
+   "Caducidade.",
+   "Cassação."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-33",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma prefeitura está enfrentando desafios para melhorar o transporte público na cidade. Então, o prefeito decide reunir uma equipe de gestores para definir objetivos claros, como a redução do tempo médio de espera dos ônibus e a ampliação da cobertura das linhas. Após avaliar a situação atual, a equipe analisa alternativas, como a contratação de mais veículos, a revisão das rotas existentes e a integração com outros modais de transporte. Após escolherem a alternativa mais viável, a prefeitura elabora um plano de ação, detalhando os prazos e os recursos necessários para sua execução. Essa situação descreve qual função administrativa?",
+  "options": [
+   "Planejamento.",
+   "Direção.",
+   "Controle.",
+   "Organização."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-34",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 8.429/1992, conhecida como Lei de Improbidade Administrativa, disciplina os atos de agentes públicos que causem enriquecimento ilícito, prejuízo ao erário ou atentem contra os princípios da Administração Pública. Seu objetivo é proteger a moralidade e o patrimônio público, impondo sanções aos responsáveis. Com base nessa Lei, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) É considerado ato de improbidade administrativa que importa enriquecimento ilícito o recebimento de vantagens patrimoniais indevidas em decorrência do exercício de função pública.\n( ) A mera perda patrimonial decorrente da atividade econômica acarretará improbidade administrativa em qualquer caso.\n( ) Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público é ato de improbidade administrativa que atenta contra os princípios da Administração Pública.\n( ) Permitir ou facilitar a aquisição, permuta ou locação de bem ou serviço por preço superior ao de mercado constitui ato de improbidade administrativa que importa em enriquecimento ilícito.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F – V.",
+   "V – F – V – F.",
+   "F – V – F – V.",
+   "F – V – V – F."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-35",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base na Lei de Improbidade Administrativa, analise as assertivas abaixo:\nI. O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.\nII. Os sócios, os cotistas, os diretores e os colaboradores de pessoa jurídica de direito privado poderão responder pelo ato de improbidade que venha a ser imputado à pessoa jurídica, dependendo do caso.\nIII. Estão sujeitos às sanções dessa Lei os atos de improbidade praticados contra o patrimônio de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos ou governamentais.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-36",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Com base nos conceitos sobre sistemas de informação de gestão de pessoas, analise as assertivas abaixo:\nI. Os bancos de dados são a base fundamental dos sistemas de informação, e o acesso a eles é proporcionado por terminais distribuídos na organização.\nII. A montagem de um sistema de informação de gestão de pessoas deve considerar o conceito de ciclo operacional, identificando o ponto inicial e o ponto final dos fluxos de informações.\nIII. Um dos objetivos do sistema de informação de gestão de pessoas é reduzir custos e tempo de processamento, além de oferecer suporte on-line para decisões estratégicas e operacionais.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-37",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma secretaria de saúde implementou um novo sistema de agendamento eletrônico para consultas médicas. Com esse sistema, os pacientes conseguem marcar consultas rapidamente, sem a necessidade de filas presenciais, e o tempo de espera para atendimento foi reduzido. Além disso, ele otimizou a utilização de recursos, como a mão de obra administrativa, e reduziu o desperdício de papel utilizado anteriormente para registros. Essa situação exemplifica qual conceito de administração?",
+  "options": [
+   "Eficiência.",
+   "Efetividade.",
+   "Planejamento.",
+   "Controle."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-40",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização pública deseja implementar um programa de treinamento para seus servidores que permita a aprendizagem sem a presença de um instrutor humano. Nesse método, informações são apresentadas em pequenas partes, seguidas de questões de múltipla escolha ou verdadeiro-falso, e os participantes recebem feedback imediato sobre suas respostas, podendo progredir no conteúdo de forma autônoma. Qual técnica de treinamento é descrita nessa situação?",
+  "options": [
+   "Leitura.",
+   "Instrução programada.",
+   "Treinamento em classe.",
+   "E-learning."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-41",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Entre as ferramentas utilizadas para análise de qualidade, há uma que se caracteriza por organizar, de forma visual, as causas potenciais de um problema a partir de diferentes ângulos e perspectivas. Sua estrutura lembra o formato de uma espinha de peixe, com o problema principal localizado na “cabeça”, e as possíveis causas representadas nos \"ramificações\". Qual é o nome dessa ferramenta?",
+  "options": [
+   "Fluxograma.",
+   "Diagrama de Ishikawa.",
+   "Ciclo PDCA.",
+   "5W2H."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-42",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Sobre as ferramentas da qualidade, analise as assertivas abaixo:\nI. O diagrama de Pareto, conhecido como regra 80-20, ajuda a identificar as causas mais comuns de problemas ou acertos, ordenando as frequências das ocorrências da maior para a menor.\nII. O ciclo PDCA se baseia em quatro partes e é utilizado para resolver problemas com base em processos periódicos.\nIII. O fluxograma é uma ferramenta estatística que, em forma de gráfico de barras, ilustra a distribuição de frequência.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-43",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um município concede uma licença para que um cidadão abra e opere um estabelecimento comercial após a verificação de que todas as exigências legais foram cumpridas, como normas de segurança e higiene. Esse tipo de ato administrativo ocorre quando a vontade do Poder Público coincide com o interesse do particular, permitindo o exercício de uma atividade ou a obtenção de um direito, mediante anuência do Estado. Atos administrativos como esse são classificados, de acordo com a teoria, como:",
+  "options": [
+   "Normativos.",
+   "Ordinatórios.",
+   "Negociais.",
+   "Enunciativos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-44",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Analise a sentença abaixo:\nNo Direito Administrativo, os atos administrativos são compostos por diversos elementos que garantem sua validade e eficácia (1ª parte). Um desses elementos refere-se ao modo de exteriorização do ato, que, como regra, deve ser formalizado por escrito (2ª parte). Quando há vício nesse elemento, ele é passível de convalidação, desde que não comprometa a finalidade do ato (3ª parte). Esse elemento do ato administrativo é conhecido como forma (4ª parte).\nQuais partes estão corretas?",
+  "options": [
+   "Apenas a 1ª e a 2ª partes.",
+   "Apenas a 3ª e a 4ª partes.",
+   "Apenas a 1ª, a 2ª e a 3ª partes.",
+   "Todas as partes."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-46",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma prefeitura determina que estabelecimentos comerciais particulares devem encerrar suas atividades às 22 horas em determinada região, visando reduzir ruídos e garantir a tranquilidade dos moradores. Essa decisão limita o horário de funcionamento desses estabelecimentos, regulando o exercício da atividade econômica em prol do interesse da coletividade. Essa atuação administrativa é um exemplo do exercício de qual poder da Administração Pública?",
+  "options": [
+   "Poder de polícia.",
+   "Poder hierárquico.",
+   "Poder normativo.",
+   "Poder disciplinar."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-47",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O art. 3º da Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, estabelece os direitos do administrado perante a Administração. Com base no referido artigo, são direitos do administrado:\nI. Formular alegações e apresentar documentos antes da decisão.\nII. Fazer-se assistir, facultativamente, por advogado, salvo determinação legal.\nIII. Ser tratado com respeito pelas autoridades e servidores.\nIV. Proceder com lealdade, urbanidade e boa-fé.\nQuais estão corretos?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "I, II, III e IV."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-49",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Sobre a Tecnologia da Informação (TI), analise as assertivas a seguir:\nI. A TI pode ser entendida como o conjunto de todas as atividades e soluções produzidas por meio de recursos tecnológicos da computação para realizar armazenamento, processamento, utilização e transmissão da informação.\nII. Exemplos comuns de TI são aparelhos telefônicos, softwares, computadores, satélites, redes de dados, entre outros.\nIII. Desde a pandemia de Covid-19, a utilização de recursos tecnológicos ganhou ainda mais destaque.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-50",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Uma organização adota uma técnica de controle de estoque que classifica os itens com base em sua importância, considerando o valor do estoque ou o volume de vendas. Essa técnica divide os itens em três categorias: os mais importantes, os de importância intermediária e os de menor importância. Essa abordagem ajuda a organização a priorizar a gestão dos itens de maior impacto. A referida técnica é denominada:",
+  "options": [
+   "Curva ABC.",
+   "Custo Médio.",
+   "PEPS (Primeiro a Entrar, Primeiro a Sair).",
+   "UEPS (Último a Entrar, Primeiro a Sair)."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-54",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre a modalidade diálogo competitivo da Lei nº 14.133/2021, analise as assertivas a seguir:\nI. É uma modalidade restrita a contratações em que a Administração vise a contratar objeto que envolva, entre outras condições, inovação tecnológica ou técnica.\nII. Os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital, e serão admitidos todos os interessados que preencherem os requisitos objetivos estabelecidos.\nIII. A Administração não poderá revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-55",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 55,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, trata-se de um conjunto de elementos necessários e suficientes para a execução completa da obra, incluindo o detalhamento das soluções previstas no projeto básico, a identificação de serviços, materiais e equipamentos a serem incorporados, além de suas especificações técnicas, conforme as normas pertinentes. Esse conceito, segundo a Lei, refere-se ao(à):",
+  "options": [
+   "Projeto Executivo.",
+   "Serviço de Engenharia.",
+   "Matriz de Riscos.",
+   "Estudo Técnico Preliminar."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-56",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma autoridade administrativa utiliza o poder que lhe foi conferido para um fim diverso daquele previsto na lei, buscando beneficiar interesses pessoais em vez de atender ao interesse público. Esse comportamento caracteriza um desvio de poder que está relacionado a um vício em qual elemento do ato administrativo?",
+  "options": [
+   "Competência.",
+   "Forma.",
+   "Motivo.",
+   "Finalidade."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-58",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Em uma organização, identificou-se que a estratégia corporativa não estava sendo efetivamente implementada, e as áreas não conseguiam alinhar suas ações aos objetivos estratégicos definidos pela alta administração. Para resolver esse problema, a empresa adotou uma metodologia de gestão que, entre outros processos, desdobra as metas estratégicas em objetivos específicos para todos os níveis da organização, promove a priorização de problemas críticos que impactam diretamente os resultados estratégicos e incentiva a participação de todas as áreas, gerando alinhamento e responsabilidade compartilhada na busca pelos resultados. Qual é o nome dessa metodologia de gestão?",
+  "options": [
+   "Gestão por Competências.",
+   "Gerenciamento Pelas Diretrizes (GPD).",
+   "Balanced Scorecard (BSC).",
+   "Reengenharia."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ },
+ {
+  "id": "tangaramtadministrador-2025-59",
+  "exam": "tangaramtadministrador",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Administrador",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O Balanced Scorecard (BSC) é uma ferramenta de gestão estratégica que utiliza diferentes perspectivas para alinhar as ações organizacionais aos objetivos estratégicos. Nesse sentido, as quatro perspectivas principais do BSC são:\nI. Financeira.\nII. Clientes.\nIII. Processos Internos.\nIV. Aprendizado e Crescimento.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "I, II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0933.037_Administrador_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/933/publico/933_Edital_04-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_67b66e2a7bdc3.pdf"
+ }
+]

@@ -1,0 +1,485 @@
+[
+ {
+  "id": "spggrsestatistico-2022-31",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Após um ano sem recidiva, a probabilidade de um paciente se curar de um determinado tipo de câncer é de 90%. Caso haja recidiva em menos de um ano, a probabilidade de cura é de 65%. Se os especialistas estimam em 30% a probabilidade de recidiva deste determinado tipo de câncer, qual a probabilidade de um paciente se curar?",
+  "options": [
+   "58,5%.",
+   "72,5%.",
+   "73,5%.",
+   "82,5%.",
+   "90,0%."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-32",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando os principais conceitos de teoria dos conjuntos e de probabilidade, analise as assertivas abaixo e assinale a alternativa correta.\nI. Eventos disjuntos têm intersecção igual a um conjunto vazio.\nII. Dois eventos são ditos complementares se sua união é o espaço amostral e sua intersecção é vazia.\nIII. Dois eventos são ditos disjuntos se a informação da ocorrência ou não de um não altera a probabilidade de ocorrência do outro.",
+  "options": [
+   "Todas estão incorretas.",
+   "Todas estão corretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-33",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um homem, uma mulher e uma criança necessitaram de internação hospitalar devido à contaminação por uma mesma doença. Sabendo que a probabilidade de sobrevivência do homem é de 2/5; da mulher, 3/4 e da criança, 8/10, qual a probabilidade de pelo menos um sobreviver?",
+  "options": [
+   "68%.",
+   "75%.",
+   "80%.",
+   "90%.",
+   "97%."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-34",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Quando uma distribuição é simétrica, a média, a mediana e a moda coincidem. No entanto, o mesmo não ocorre quando a distribuição é assimétrica. Assinale a alternativa que melhor representa a relação entre as três medidas em uma distribuição que é assimétrica à direita (positiva).",
+  "options": [
+   "Média < moda < mediana.",
+   "Mediana < média < moda.",
+   "Mediana < moda < média.",
+   "Moda < média < mediana.",
+   "Moda < mediana < média."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-35",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Podemos usar a distribuição de Poisson como uma aproximação da distribuição Binomial (n, p) quando n, o número de tentativas, for _________ e p ou 1 - p (q = 1 - p) for ___________, tal que _____ será o valor esperado do número de sucessos das tentativas.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "grande – pequeno – np",
+   "grande – pequeno – n(1-p)",
+   "grande – pequeno – p(1-p)/n",
+   "pequeno – grande – np",
+   "pequeno – grande – p(1-p)/n"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-38",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre a distribuição de probabilidade Normal, analise o seguinte trecho: qualquer variável aleatória normal tem ________ de chance de estar a menos de um desvio padrão de sua média e _____ de chances de estar a menos de dois desvios padrão de sua média, aproximadamente.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "68% – 90%",
+   "68% – 95%",
+   "90% – 68%",
+   "90% – 95%",
+   "95% – 68%"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-40",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando os métodos de amostragem probabilística, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) Quando os elementos da população são reunidos em grupos e, por sua vez, alguns destes grupos são sorteados para compor a amostra, o procedimento denomina-se amostragem aleatória estratificada.\n( ) A amostragem casual simples é o processo de amostragem probabilística em que as combinações dos diferentes elementos possuem igual probabilidade de serem sorteados.\n( ) A técnica de obtenção de amostras em que a população de elementos é previamente dividida em grupos mutuamente exclusivos, dentro dos quais são sorteados os elementos, chama-se amostragem por conglomerados.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F.",
+   "F – V – V.",
+   "V – F – F.",
+   "V – F – V.",
+   "V – V – V."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-41",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "O teorema do limite central fundamenta o ramo inferencial da estatística. Esse teorema descreve a relação entre a distribuição amostral de médias das amostras e a população das quais as amostras são tiradas. Neste contexto, analise as afirmações abaixo:\n1. Se amostras de tamanho n, onde n ≥ 30, são tiradas de qualquer população com média µ e desvio padrão σ, então a distribuição amostral de médias das amostras se aproxima da distribuição normal.\n2. Se uma população é normalmente distribuída, a distribuição amostral de médias das amostras é normalmente distribuída para qualquer amostra de tamanho n.\n3. A distribuição de médias das amostras se torna menos estendida (mais concentrada na média) conforme o tamanho da amostra n aumenta.\n4. A distribuição de médias das amostras tem a mesma média e a mesma variância que a população.\n5. O desvio padrão da distribuição amostral de médias das amostras também é chamado de erro padrão da média.\nO resultado do somatório dos números correspondentes às afirmações corretas é:",
+  "options": [
+   "9.",
+   "10.",
+   "11.",
+   "12.",
+   "15."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-42",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma indústria farmacêutica deseja saber em quantos voluntários deverá aplicar uma vacina para estimar o percentual de imunizados. Considerando que não há nenhum estudo prévio sobre o assunto e que o maior cenário deve ser considerado (aquele que dará o maior tamanho amostral), quantos voluntários devem ser vacinados, aceitando um erro de 2%, para um nível de significância de 5%, aproximadamente?",
+  "options": [
+   "24.",
+   "48.",
+   "250.",
+   "2.401.",
+   "4.802."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-45",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando as propriedades dos estimadores, relacione a Coluna 1 à Coluna 2.\nColuna 1\n1. Estimador consistente.\n2. Estimador de máxima verossimilhança.\n3. Estimador não tendencioso.\nColuna 2\n( ) Estimador que tende a convergir para o verdadeiro valor na medida em que aumenta o tamanho da amostra.\n( ) Estimador com a seguinte propriedade: se o verdadeiro valor do parâmetro desconhecido é esse, a probabilidade de obter a amostra efetivamente observada é máxima.\n( ) Estimador cujo valor esperado é igual ao verdadeiro valor do parâmetro que ele pretende estimar.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "1 – 2 – 3.",
+   "1 – 3 – 2.",
+   "2 – 1 – 3.",
+   "2 – 3 – 1.",
+   "3 – 2 – 1."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-46",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Qualquer função da amostra que não depende de um ____________ desconhecido é denominada uma estatística. Qualquer _____________ que assuma valores somente no conjunto dos possíveis valores de g(θ) é _______________ para g(θ) (BOLFARINE; SANDOVAL, 2001).\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "estimador – estatística – um parâmetro",
+   "estimador – inferência – uma estatística",
+   "parâmetro – estatística – um estimador",
+   "parâmetro – estimador – uma estatística",
+   "parâmetro – inferência – um estimador"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-47",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma pesquisa eleitoral, 20 eleitores se posicionaram a favor de um candidato A, enquanto 80 outros eleitores se posicionaram contra o mesmo candidato. Qual o intervalo com 95% de confiança para o percentual de aceitação do candidato A, aproximadamente?",
+  "options": [
+   "12,2% – 27,8%.",
+   "19,7% – 20,3%.",
+   "16,0% – 24,0%.",
+   "72,2% – 87,8%.",
+   "76,0% – 84,0%."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-48",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação aos erros que podem ser cometidos em um teste de hipótese, assinale a alternativa correta.",
+  "options": [
+   "α = P(erro tipo I) = P(não rejeitar H₀|H₀ falsa).",
+   "α = P(erro tipo II) = P(rejeitar H₀|H₀ verdadeira).",
+   "β = P(erro tipo II) = P(não rejeitar H₀|H₀ falsa).",
+   "β = P(erro tipo II) = P( rejeitar H₀|H₀ verdadeira).",
+   "1 − β = P(erro tipo II) = P(rejeitar H₀|H₀ verdadeira)."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-49",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assim como estimadores, testes de hipóteses também devem ter algumas propriedades. Sobre essas propriedades, analise as assertivas abaixo e assinale a alternativa correta.\nI. Um teste de hipótese é dito não viesado se a probabilidade de rejeitar a hipótese nula quando ela é falsa é maior do que a de rejeitar a hipótese nula quando ela é verdadeira.\nII. Um teste T₁ com significância α₁ e tendo β₁ como probabilidade de cometer o erro tipo II é dito inadmissível se houver um teste T₂ de tal modo que α₂ ≤ α₁ e β₂ ≤ β₁ (com a desigualdade estrita valendo em pelo menos um dos casos).\nIII. Um teste é dito mais poderoso se, para um dado nível de significância, for o teste que apresentar menor α, isto é, a menor probabilidade de rejeitar a hipótese nula quando ela é verdadeira.",
+  "options": [
+   "Todas estão incorretas.",
+   "Todas estão corretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-50",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Um hospital anuncia que o tempo de internação de pacientes com uma determinada enfermidade é inferior a 31 dias. Um pesquisador anotou o tempo de internação de 9 pacientes, obtendo:\n25, 28, 32, 31, 21, 15, 10, 33 e 39.\nSabe-se que o tempo de internação por esta enfermidade se distribui normalmente com variância 25 dias². Pode-se aceitar a afirmação do hospital ao nível de 5%?",
+  "options": [
+   "Não, pois não se rejeita a hipótese nula com Zcal > −1,64.",
+   "Não, pois não se rejeita a hipótese nula com Zcal < 1,96.",
+   "Sim, pois rejeita-se a hipótese nula com Zcal < −1,64.",
+   "Sim, pois rejeita-se a hipótese nula com Zcal > 1,64.",
+   "Sim, pois rejeita-se a hipótese nula com Zcal > 1,96."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-51",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 51,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Supondo que a variável bidimensional (X, Y) seja uniformemente distribuída com E(XY) = 1/4, tal que E(X) = 1/3, E(X²) = 1/6, E(Y) = 2/3 e E(Y²) = 1/2, o coeficiente de correlação será de:",
+  "options": [
+   "1/36.",
+   "1/18.",
+   "1/4.",
+   "1/2.",
+   "1."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-52",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre o coeficiente de correlação de Pearson, assinale a alternativa correta.",
+  "options": [
+   "É imprescindível que a relação se aproxime de uma função linear.",
+   "Uma maneira prática de verificar a suposição de linearidade da relação é a inspeção do histograma.",
+   "Por razões matemáticas, o coeficiente sempre será um número entre 0 e 1.",
+   "Um coeficiente de correlação igual a zero significa que as variáveis possuem uma relação muito fraca.",
+   "Quando duas variáveis apresentam uma correlação significativa, ao testar se o coeficiente difere de zero, pode-se dizer que as variáveis são independentes."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-53",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "A abordagem da análise de variância (ANOVA) é comumente apresentada através da soma dos quadrados dos desvios. A soma dos quadrados total (S.Q.Total) ajuda a expressar a variação total que pode ser atribuída a vários fatores e pode ser decomposta em duas partes:",
+  "options": [
+   "S.Q. de Tratamentos, que se refere à variação entre tratamentos, e S.Q. dos Erros, que se refere às variações dentro de tratamentos.",
+   "S.Q. de Tratamentos, que se refere à variação dentro de tratamentos, e S.Q. dos Erros, que se refere às variações entre os tratamentos.",
+   "S.Q. de Tratamentos, que representa o desvio de cada elemento em relação à média do grupo, e S.Q. dos Erros, que representa o desvio de cada média de grupo em relação à média global.",
+   "S.Q. de Tratamentos, que representa o desvio de cada elemento em relação à média global, e S.Q. dos Erros, que se refere às variações entre os tratamentos.",
+   "S.Q. de Tratamentos, que se refere à variação do tratamento experimental, e S.Q. dos Erros, que se refere às variações do tratamento padrão (ou controle)."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-56",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Suponha que há um conjunto de n pares de dados (xi, yi), tal que i = 1,2, … , n, nos quais foi utilizado o método de mínimos quadrados para se obter a equação da reta que melhor se ajusta aos n pontos que representam esses dados no plano bidimensional, isto é:\ny = a + bx.\nConsiderando os coeficientes a e b da equação da reta, analise as assertivas abaixo e assinale a, para as afirmativas que correspondem ao coeficiente a, ou b, para as afirmativas que correspondem ao coeficiente b.\n( ) Denominado de coeficiente angular da reta.\n( ) Mede a relação △ y/△ x, onde △ y e △ x representam, respectivamente, as variações de y e x.\n( ) É o intercepto da reta de regressão.\n( ) É interpretado como a mudança esperada em Y associada a um aumento de 1 unidade no valor de x.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "a – a – b – a.",
+   "a – b – a – b.",
+   "b – a – a – b.",
+   "b – b – a – b.",
+   "b – b – b – a."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-59",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em relação à análise de séries temporais e seus principais conceitos, assinale a alternativa correta.",
+  "options": [
+   "As séries temporais podem ser estacionárias ou não estacionárias. Além disso, podem ser estocásticas ou determinísticas. A série temporal não estacionária estocástica mais simples é uma constante.",
+   "Técnicas de transformações podem ser utilizadas para estabilizar a variância de uma série e tornar o efeito sazonal aditivo.",
+   "Um procedimento que é também utilizado para eliminar a sazonalidade de uma série é aquele de tomar diferenças, tal que ∆Zt = Zt − Zt−1.",
+   "Empiricamente, considera-se como tendência o fenômeno que ocorre regularmente de ano em ano, como um aumento de vendas de sorvete no verão.",
+   "Visualmente, observa-se a não estacionariedade se uma série flutua em torno de uma média fixa e se a variância da série é constante ao longo do tempo."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ },
+ {
+  "id": "spggrsestatistico-2022-60",
+  "exam": "spggrsestatistico",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Analista Estatístico",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Sobre os modelos ARIMA e a abordagem de Box-Jenkis para análise de séries temporais, analise as assertivas abaixo e assinale a alternativa correta.\nI. A identificação de um modelo é realizada com base na análise de autocorrelação, autocorrelação parcial e outros critérios.\nII. Séries cuja tendência é estocástica são chamadas séries integradas. Séries integradas são denotadas por I (d), sendo d a ordem de integração.\nIII. A verificação ou diagnóstico do modelo ajustado é feito através da análise de resíduos.",
+  "options": [
+   "Todas estão incorretas.",
+   "Todas estão corretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0637.008_CE_Analista_Estatistico_NS_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/637/publico/637_Edital10.2022_Gabaritos_Definitivos_TO_Rev2_62557b36ac26c.pdf"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "iperonestatistico-2017-50",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Escolha a alternativa correta para a seguinte pergunta: Qual a medida que antecede o cálculo da correlação, que pode ser expressa como a diferença entre o valor esperado da multiplicação de duas variáveis e a multiplicação do valor médio de cada uma dessas variáveis?",
+  "options": [
+   "Média",
+   "Variância",
+   "Desvio Padrão",
+   "Covariância",
+   "Mediana"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ },
+ {
+  "id": "iperonestatistico-2017-53",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Pode-se denominar uma variável aleatória (v.a.) como um característico numérico do resultado de um experimento. Tais v.a.'s são divididas em diferentes tipos dependendo da distribuição dos dados. Uma delas é denominada como categorizada. Assim, considerando este tipo de variável, é correto afirmar que são características de uma v.a. categórica (ou qualitativa) nominal:",
+  "options": [
+   "os dados são distribuídos em categorias mutuamente exclusivas, sem indicação de ordem.",
+   "os dados podem assumir quaisquer valores em um dado intervalo sendo contínuos ou discretos.",
+   "os dados só podem assumir valores em determinado intervalo contínuo, como o número de caras em 3 lançamentos de uma moeda.",
+   "os dados serão apresentados de forma hierarquizada e inclusivos.",
+   "os dados são mutuamente exclusivos possuindo o indicativo de ordem cujo objetivo é expressar a hierarquia nos dados contínuos."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ },
+ {
+  "id": "iperonestatistico-2017-54",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considerando os seguintes valores de uma variável aleatória, X = (3;34;13;26;5) assinale a alternativa correta sobre o valor da média harmônica.",
+  "options": [
+   "6,373",
+   "7,983",
+   "6,983",
+   "7,373",
+   "5,373"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ },
+ {
+  "id": "iperonestatistico-2017-57",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Wesley quis fazer um teste de hipótese para poder verificar se duas amostras tinham a mesma média. Ele quis analisar o p-valor deste teste, porém tinha esquecido tal conceito. Visando ajudar Wesley, pode-se afirmar, sobre a definição de p-valor, que:",
+  "options": [
+   "é chamado de nível descritivo ou probabilidade de insignificância.",
+   "considera-se como p-valor a probabilidade de se obter uma estatística de teste diferente que aquela observada em uma amostra.",
+   "o p-valor é a probabilidade de se obter uma estatística de teste igual ou mais extrema que aquela observada em uma amostra.",
+   "ele não pode ser denominado como nível descritivo.",
+   "indica a razão de chances de se obter uma igualdade das médias."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ },
+ {
+  "id": "iperonestatistico-2017-58",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma loja há duas funcionárias, Susana e Estela, que são responsáveis por 45% e 55% do volume total de vendas e compras de materiais respectivamente. Do volume de pedidos de compras e vendas de produtos de cada funcionária, 7% e 20% são autorizados respectivamente. Se um pedido de compra ou venda autorizado foi escolhido ao acaso, qual a probabilidade de ter sido de Susana?",
+  "options": [
+   "0,06",
+   "0,05",
+   "0,04",
+   "0,08",
+   "0,07"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ },
+ {
+  "id": "iperonestatistico-2017-59",
+  "exam": "iperonestatistico",
+  "year": 2017,
+  "day": 1,
+  "booklet": "Estatístico",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Em uma regressão linear simples, ao se analisar os resíduos no gráfico de dispersão foi notado que este tem a forma de um cone. Dessa forma, é correto afirmar que:",
+  "options": [
+   "há heterocedasticidade.",
+   "há homogeneidade.",
+   "os resíduos são independentes.",
+   "não há problema algum com a regressão.",
+   "os resíduos não seguem uma distribuição normal, pelo fato dos resíduos serem homogêneos."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/A06-T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IPERON.pdf"
+ }
+]

@@ -1,0 +1,873 @@
+[
+ {
+  "id": "abinadministracao-2018-61",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A gestão por projetos é típica de organizações que produzam muitos produtos e(ou) serviços distintos e de baixo custo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-62",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Nos órgãos públicos, o setor de gestão de pessoas realiza, também, a sua própria gestão de processos, que são considerados centrais à organização.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-63",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A gestão por processos é tipicamente empregada nas organizações que adotam o desenho horizontalizado, com múltiplos departamentos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-64",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Nas organizações que prestam vários serviços públicos diferentes, é esperado que haja elevado nível de diferenciação organizacional.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-65",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Nas organizações com estruturas fortemente descentralizadas, embora haja distanciamento dos gestores na tomada de decisão, é evidente a redução tanto de custos operacionais quanto da duplicidade de esforços.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-66",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Acerca das estruturas organizacionais e sua aplicação à administração pública, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A departamentalização por processos propicia otimizar o arranjo físico e o uso de recursos, embora se caracterize por baixa flexibilidade para mudanças organizacionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-67",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à gestão nas organizações da administração pública brasileira, julgue os próximos itens."
+   }
+  ],
+  "statement": "Pode-se descentralizar a execução de atividades na administração federal para unidades federadas por meio de concessões.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-68",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à gestão nas organizações da administração pública brasileira, julgue os próximos itens."
+   }
+  ],
+  "statement": "Fundações públicas são entidades dotadas de personalidade jurídica de direito público ligadas à administração indireta.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-69",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à gestão nas organizações da administração pública brasileira, julgue os próximos itens."
+   }
+  ],
+  "statement": "Nos órgãos públicos, o controle de desempenho pode ser medido por meio da qualidade atribuída ao serviço prestado, que se refere ao nível de atendimento às expectativas dos cidadãos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-70",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "No que se refere à gestão nas organizações da administração pública brasileira, julgue os próximos itens."
+   }
+  ],
+  "statement": "O controle nos órgãos da administração pública pode ser exercido em nível estratégico — a exemplo de controles do nível de satisfação dos usuários —, e também em nível tático — a exemplo do uso de controles do número de atendimentos mensais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-75",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base em disposições da Lei n.º 12.527/2011 (Lei de Acesso à Informação) e da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Informações que possam comprometer atividades de inteligência ou de investigação em andamento podem ser classificadas como reservadas — com restrição máxima de acesso por até cinco anos —; secreta — com restrição máxima de acesso por até dez anos —; ou ultrassecreta — com restrição máxima de acesso por até vinte e cinco anos.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-76",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base em disposições da Lei n.º 12.527/2011 (Lei de Acesso à Informação) e da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Segundo dispositivo da Lei da Transparência, informações sobre a execução orçamentária e financeira da União, dos estados, do Distrito Federal e dos municípios devem ser liberadas para acompanhamento da sociedade por meios eletrônicos e em tempo real.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-77",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base em disposições da Lei n.º 12.527/2011 (Lei de Acesso à Informação) e da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Segundo dispositivo da Lei de Acesso à Informação, na classificação do grau de sigilo de determinada informação, deve-se considerar o nível de interesse público e utilizar o critério mais restritivo possível, como garantia de segurança.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-78",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base em disposições da Lei n.º 12.527/2011 (Lei de Acesso à Informação) e da Lei Complementar n.º 131/2009 (Lei da Transparência), julgue os itens que se seguem."
+   }
+  ],
+  "statement": "A classificação de informação da administração pública federal no grau de sigilo ultrassecreto é de competência exclusiva do presidente e do vice-presidente da República.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-97",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes ao conceito de gestão de pessoas e à função do órgão responsável pela gestão de pessoas nas organizações."
+   }
+  ],
+  "statement": "É recomendado que os órgãos responsáveis pela gestão de pessoas implementem políticas para aumentar a qualidade de vida no trabalho e garantir que as condições de trabalho sejam excelentes para os empregados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-98",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Julgue os próximos itens, referentes ao conceito de gestão de pessoas e à função do órgão responsável pela gestão de pessoas nas organizações."
+   }
+  ],
+  "statement": "Do ponto de vista de gestão de pessoas, os empregados vinculados à organização compõem o patrimônio físico da organização.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-99",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A respeito do comportamento organizacional, do clima e da cultura organizacional no âmbito da gestão de pessoas nas organizações, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Clima organizacional relaciona-se à percepção de funcionários da organização sobre o sistema de punição por ela imposto para coibir práticas de corrupção e má gestão.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-100",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "A respeito do comportamento organizacional, do clima e da cultura organizacional no âmbito da gestão de pessoas nas organizações, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O comportamento organizacional refere-se primordialmente à forma como as organizações se relacionam entre si, com foco no aumento de sua eficiência e efetividade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-101",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 101,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao quadro de lotação de pessoal (QLP) e à análise de cargos no âmbito da gestão de pessoas nas organizações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "A análise de cargos baseia-se, entre outros fatores, no levantamento dos aspectos extrínsecos que o cargo exige, ou seja, no levantamento dos requisitos que o cargo demanda de seus ocupantes.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-102",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 102,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Com relação ao quadro de lotação de pessoal (QLP) e à análise de cargos no âmbito da gestão de pessoas nas organizações, julgue os itens seguintes."
+   }
+  ],
+  "statement": "O QLP da organização é composto somente pelos postos de trabalho ocupados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-103",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 103,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Considerando o disposto no Decreto n.º 7.133/2010 e na Lei n.º 8.112/1990, além da avaliação de desempenho, julgue os itens a seguir."
+   }
+  ],
+  "statement": "De acordo com a Lei n.º 8.112/1990, é dever do servidor atender o público em geral com presteza, fornecendo as informações requeridas, salvo aquelas protegidas por sigilo.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-104",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 104,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Considerando o disposto no Decreto n.º 7.133/2010 e na Lei n.º 8.112/1990, além da avaliação de desempenho, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A avaliação de desempenho tem como finalidade melhorar o desempenho da pessoa avaliada e gerar informações para apoiar a tomada de decisões a respeito dessa pessoa no âmbito da gestão de pessoas.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-105",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 105,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "support": [
+   {
+    "text": "Considerando o disposto no Decreto n.º 7.133/2010 e na Lei n.º 8.112/1990, além da avaliação de desempenho, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Conforme o Decreto n.º 7.133/2010, as metas de avaliação de desempenho institucional devem ser divididas em metas globais e metas intermediárias, sendo as metas intermediárias elaboradas em consonância com as metas globais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-124",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 124,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com dispositivos da Lei n.º 6.404/1976 e de legislação complementar, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para fins de apuração da base de cálculo das participações estatutárias, o prejuízo acumulado e a provisão para o imposto de renda são deduzidos do resultado do exercício. Obrigatoriamente, a absorção do prejuízo deverá obedecer à seguinte ordem: lucros acumulados, reserva legal e reserva de lucros.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-125",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 125,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com dispositivos da Lei n.º 6.404/1976 e de legislação complementar, julgue os itens a seguir."
+   }
+  ],
+  "statement": "A parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos poderá ser destinada para a constituição da reserva de incentivos fiscais, e deverá ser incluída na base de cálculo do dividendo obrigatório.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-126",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 126,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com dispositivos da Lei n.º 6.404/1976 e de legislação complementar, julgue os itens a seguir."
+   }
+  ],
+  "statement": "As normas expedidas pela Comissão de Valores Mobiliários (CVM) deverão ser observadas pelas companhias abertas na elaboração das demonstrações financeiras e esses relatórios serão submetidos à auditoria independente, assinados pelos administradores e por contabilistas legalmente habilitados.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-127",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 127,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com as normas contidas nas legislações de contabilidade aplicáveis às demonstrações contábeis, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Quando a apresentação do balanço patrimonial baseada na liquidez proporcionar informação confiável e mais relevante, a entidade deverá apresentar seus grupos de contas de forma sequenciada, sem separá-los em circulante e não circulante.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-128",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 128,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com as normas contidas nas legislações de contabilidade aplicáveis às demonstrações contábeis, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "O resultado da venda de ações em tesouraria deverá ser registrado a crédito (ganho) de conta específica de reservas de lucro ou a débito (prejuízo) da conta que contabiliza a origem dos recursos aplicados em sua aquisição.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-129",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 129,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com as normas contidas nas legislações de contabilidade aplicáveis às demonstrações contábeis, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Na elaboração da demonstração de fluxo de caixa (DFC) pelo método direto, é facultado à entidade fornecer a conciliação entre lucro líquido e fluxo de caixa líquido das atividades operacionais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-130",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 130,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com as normas contidas nas legislações de contabilidade aplicáveis às demonstrações contábeis, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "Na demonstração de resultado do exercício (DRE), as despesas devem ser subclassificadas. A escolha da classificação dos gastos pela função da despesa ou pelos gastos por natureza está baseada na capacidade de o método proporcionar informação mais confiável e mais relevante à entidade, cumpridas as determinações legais.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-131",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 131,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "De acordo com as normas contidas nas legislações de contabilidade aplicáveis às demonstrações contábeis, julgue os itens que se seguem."
+   }
+  ],
+  "statement": "As mutações na reserva de reavaliação, quando permitidas legalmente, e ganhos e perdas derivados de conversão de demonstrações contábeis de operações no exterior estão incluídos nos componentes de outros resultados abrangentes que figuram na demonstração de resultado abrangente (DRA).",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-133",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 133,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos Pronunciamentos Contábeis do Comitê de Pronunciamentos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Software em fase de desenvolvimento de projeto interno é exemplo de ativo intangível a ser reconhecido, em que os custos incorridos só podem ser capitalizados após a possibilidade de determinação da viabilidade tecnológica, se for possível medir os fluxos de benefícios econômicos futuros atribuídos a esse ativo, e ainda, se houver a intenção de uso ou venda.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-134",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 134,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Acerca dos Pronunciamentos Contábeis do Comitê de Pronunciamentos, julgue os itens a seguir."
+   }
+  ],
+  "statement": "Para que um item seja classificado como ativo intangível, o seu custo deve ser mensurado com confiabilidade e os fluxos de benefícios econômicos futuros esperados atribuíveis ao uso desse ativo devem ser gerados em favor da entidade.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ },
+ {
+  "id": "abinadministracao-2018-135",
+  "exam": "abinadministracao",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Oficial Técnico de Inteligência (Área 1)",
+  "number": 135,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "A Empresa Horus S.A. realizou, no exercício de 2017, as operações mostradas a seguir:"
+   },
+   {
+    "text": "• capital inicial: R$ 10.000 • acréscimo por ajuste de exercícios anteriores: R$ 500 • distribuição de dividendos: R$ 2.000 • aumento de capital social com a integralização de recursos pelos sócios: R$ 5.000"
+   },
+   {
+    "text": "• lucro líquido do exercício: R$ 4.000"
+   },
+   {
+    "text": "Destinação do lucro para as reservas de lucros:"
+   },
+   {
+    "text": "• reserva legal: R$ 200 • reserva para expansão: R$ 1.300"
+   },
+   {
+    "text": "Observação a) não havia saldo na conta provisão para o imposto de renda, haja vista que a empresa já havia efetuado o pagamento do imposto de renda no valor de R$ 600."
+   },
+   {
+    "text": "Observação b) o erro que provocou aumento indevido do resultado foi detectado após o encerramento do período contábil."
+   },
+   {
+    "text": "A partir dessas operações, julgue os itens subsecutivos, com referência à elaboração da demonstração de mutação do patrimônio líquido (DMPL)."
+   }
+  ],
+  "statement": "As reduções por ajustes dos exercícios anteriores decorrem de efeito de mudança de critério contábil ou de efeitos da aquisição das próprias ações da empresa.",
+  "options": [
+   "Certo",
+   "Errado"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_005_01.PDF",
+  "key": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/GAB_DEFINITIVO_378_ABIN_005_01.PDF"
+ }
+]

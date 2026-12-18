@@ -1,0 +1,127 @@
+[
+ {
+  "id": "ufrgsarquivista-2025-14",
+  "exam": "ufrgsarquivista",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Arquivista",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "A importância de olhar para a pessoa que você está ouvindo"
+   },
+   {
+    "text": "Por J. J. Camargo"
+   },
+   {
+    "text": "___ pressa tem sido atribuída a superficialidade das relações humanas, com repercussão imediata na crescente dificuldade de ouvir, que foi minguando a relação médico/paciente e empobrecendo criticamente a aproximação afetiva entre duas pessoas reunidas pela aleatoriedade da doença, que forçou o encontro de dois desconhecidos e que, independentemente da formação cultural deles, naquele instante não serão mais do que duas pessoas."
+   },
+   {
+    "text": "O impacto emocional do diagnóstico, o tamanho do risco envolvido, o tempo de convívio e o desfecho do tratamento contribuirão para o estabelecimento de vínculos afetivos tão variados quanto são diferentes as reações humanas em situações semelhantes. Esse vínculo pode ser tão superficial quanto aquele que resulta no esquecimento do nome de ambos. Mas outras vezes, e para encantamento mútuo, a vivência dramática compartilhada com intensidade por duas criaturas sensíveis pode resultar em amizade definitiva, cultivada com ternura e gratidão."
+   },
+   {
+    "text": "Quando revisamos o início dessas relações especiais que, com sobradas razões, serão guardadas com carinho definitivo no nosso arquivo emocional, concluímos que a primeira entrevista abriu o caminho. E que a conquista ou eventual repulsa que dela resultaram dependeram da nossa capacidade de ouvir — ou da falta dela."
+   },
+   {
+    "text": "Há muitos anos, quando entreguei a prescrição e lhe ofereci a mão para a despedida, uma velhinha, muito debochada, me surpreendeu: “Sei que esse nosso amor vai dar certo, porque você ouve com os olhos”. Hoje, com certeza, ela seria convidada a dar aula no nosso curso, A Medicina da Pessoa, por conta dessa lição que lá atrás me pareceu despretensiosa, mas que o tempo consagrou como duradoura."
+   },
+   {
+    "text": "Quando o paciente se queixa que “o doutor só olhava para o computador”, ele está certo: na ausculta integral, os olhos são imprescindíveis. Não querendo ser inflexível, e admitindo exceções, em princípio não confio que esteja mesmo ouvindo quem não olha para a pessoa que está falando. No momento mágico da escrita, não dá para fazer duas coisas ao mesmo tempo. E nenhuma conversa se completa se a linguagem corporal for excluída."
+   },
+   {
+    "text": "Por outro lado, nossos olhos são os melhores sensores para louvar a emoção ou delatar a hipocrisia, porque enxergam além do que consideramos ver. Como observaram os responsáveis pela seleção de candidatos ___ executivos de uma grande multinacional que, colocando um poderoso zoom no olho dos candidatos, identificavam instantaneamente os dispensáveis. Ótimos currículos não compensam córneas secas diante de um relato emocionante."
+   },
+   {
+    "text": "Além disso, os desprovidos de inteligência emocional são péssimos gestores de pessoas, não importa o quanto sejam tecnicamente qualificados. ___ menos que a tarefa destinada não inclua a interação com a vulnerabilidade de seres humanos em sofrimento."
+   },
+   {
+    "text": "(Disponível em: https://gauchazh.clicrbs.com.br/colunistas/jj-camargo/noticia/2025/10/a-importancia-de-olhar-para-a-pessoa-que-voce-esta-ouvindo-cmgtg6zdy01lh016bhrn1oy9a.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Conforme o Manual de Redação da Presidência da República (2018), assinale a alternativa INCORRETA a respeito do uso de siglas e acrônimos em documentos oficiais.",
+  "options": [
+   "Não se deve fazer uso indiscriminado de siglas e acrônimos. No caso de atos normativos, recomenda-se desprezar as formas popularizadas que não estejam previstas em algum dispositivo legal.",
+   "Em sua primeira citação, a expressão designada deve vir escrita por extenso, de forma completa e correta, sempre antes de sua sigla ou acrônimo respectivo, separados por travessão.",
+   "Siglas compostas por mais de três letras pronunciadas formando uma palavra devem ser escritas apenas com a inicial maiúscula, como, por exemplo, Agência Nacional de Aviação Civil (Anac).",
+   "Devem-se empregar as siglas e os acrônimos dos órgãos estrangeiros na sua versão em português, o que corresponde à expressão original traduzida.",
+   "As siglas de partidos políticos não dispensam o uso da expressão designada por extenso em sua primeira menção no texto oficial, mesmo quando a forma abreviada já se tornou sinônimo do próprio nome."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.002_Arquivista_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsarquivista-2025-35",
+  "exam": "ufrgsarquivista",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Arquivista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre a Lei de Acesso à Informação (LAI), Lei nº 12.527/2011, e a Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) A LAI define prazos, procedimentos e exceções para o acesso à informação.\n( ) A LGPD regula o uso de dados pessoais com base em necessidade e finalidade.\n( ) A LGPD substituiu totalmente a LAI nas regras de transparência.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F.",
+   "F – F – V.",
+   "V – V - F.",
+   "V – V – V.",
+   "V – F – F."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.002_Arquivista_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsarquivista-2025-46",
+  "exam": "ufrgsarquivista",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Arquivista",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a LAI, analise as assertivas abaixo:\nI. Divulgar a estrutura e os horários de atendimento é medida de transparência ativa.\nII. Interesses comerciais podem justificar sigilo de informações.\nIII. Informações pessoais têm acesso restrito por tempo indeterminado, salvo consentimento.\nIV. O sigilo não pode impedir a apuração de irregularidades ou a recuperação de fatos históricos.\nQuais estão corretas?",
+  "options": [
+   "Apenas IV.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "Apenas II, III e IV.",
+   "I, II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.002_Arquivista_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ },
+ {
+  "id": "ufrgsarquivista-2025-49",
+  "exam": "ufrgsarquivista",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Arquivista",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Quanto à complementaridade entre a LAI e a LGPD, analise as assertivas abaixo:\nI. A LAI garante a fiscalização do Estado, e a LGPD assegura transparência no uso de dados pessoais.\nII. Aos arquivos públicos é vedado atuar como controladores de dados pessoais.\nIII. A revogação do consentimento aplica-se a órgãos públicos, mas não a entidades privadas.\nIV. O sigilo de 100 anos impede totalmente a divulgação de arquivos públicos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas III e IV.",
+   "Apenas I, II e III.",
+   "I, II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1014.002_Arquivista_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1014/publico/1014_Edital_02-2025_GabaritosDefinitivosdasProvasTO_692862b15944a.pdf"
+ }
+]

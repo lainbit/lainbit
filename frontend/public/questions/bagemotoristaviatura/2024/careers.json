@@ -1,0 +1,845 @@
+[
+ {
+  "id": "bagemotoristaviatura-2024-1",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, são hábitos que aumentam a longevidade, EXCETO:",
+  "options": [
+   "Cuidar da alimentação.",
+   "Realizar atividades físicas.",
+   "Fumar cigarros.",
+   "Manter o sono regular.",
+   "Manter as consultas médicas em dia."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-2",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Segundo o texto, manter-se hidratado:",
+  "options": [
+   "Auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória.",
+   "Auxilia na perda contínua de memória.",
+   "Acarreta diabetes.",
+   "Auxilia na dependência química do cigarro.",
+   "Colabora para o agravamento de uma possível doença."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-4",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra que apresenta um dígrafo é:",
+  "options": [
+   "Viver.",
+   "Cigarro.",
+   "Exames.",
+   "Regular.",
+   "Naturais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-5",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Sobre a palavra “longevidade”, é correto afirmar que:",
+  "options": [
+   "Contém 6 vogais.",
+   "Contém 7 consoantes.",
+   "Contém 10 letras.",
+   "Sua separação silábica é longe-vi-dade.",
+   "É uma palavra polissílaba."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-6",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “horas” apresenta:",
+  "options": [
+   "5 letras e 4 fonemas.",
+   "5 letras e 6 fonemas.",
+   "4 letras e 5 fonemas.",
+   "6 letras e 4 fonemas.",
+   "4 letras e 3 fonemas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-7",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta o correto par de sinônimos (palavras com sentido similar).",
+  "options": [
+   "Longa – curta.",
+   "Atrasar – adiantar.",
+   "Noite – dia.",
+   "Redução – diminuição.",
+   "Melhora – piora."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-8",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A correta separação silábica da palavra “organismo” é:",
+  "options": [
+   "Orga-nismo.",
+   "Or-gani-s-mo.",
+   "Or-ga-nis-mo.",
+   "O-r-ga-ni-s-mo.",
+   "O-r-g-a-n-i-s-m-o."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-9",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta um verbo.",
+  "options": [
+   "Evitar.",
+   "Hábitos.",
+   "Proteínas.",
+   "Adultos.",
+   "Circulação."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-10",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O plural da expressão “a prática regular” é:",
+  "options": [
+   "Umas prática regularis.",
+   "Aos práticas regulares.",
+   "Umas práticas regulars.",
+   "As práticas regulares.",
+   "As prática regulars."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-11",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra que leva acento obrigatoriamente, assim como “mágica”, é:",
+  "options": [
+   "Arvore.",
+   "Refrigerante.",
+   "Hospital.",
+   "Natureza.",
+   "Corrida."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-12",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “longevidade” é escrita com a letra G. A palavra escrita corretamente com a mesma letra é:",
+  "options": [
+   "Fei__oada.",
+   "Ti__olo.",
+   "Ma__estade.",
+   "An__o.",
+   "Di__estão."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-14",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A alternativa que apresenta as palavras em correta ordem alfabética é:",
+  "options": [
+   "Vida – corpo – sono – dieta.",
+   "Dieta – sono – corpo – vida.",
+   "Corpo – dieta – sono – vida.",
+   "Vida – dieta – corpo – sono.",
+   "Sono – vida – dieta – corpo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-15",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Hábitos que aumentam a longevidade"
+   },
+   {
+    "text": "Por equipe São Lucas"
+   },
+   {
+    "text": "Longevidade pode ser definida como a capacidade de viver por um período mais longo, e para isso não existe fórmula mágica. No entanto, alguns hábitos cultivados durante a vida são capazes de atrasar o envelhecimento e proporcionar mais saúde e vigor."
+   },
+   {
+    "text": "Cuidar da alimentação: a alimentação é um dos fatores que mais contribuem para um organismo sadio. O excesso ou falta de substâncias é prejudicial e pode acarretar diversas doenças, como diabetes, por exemplo. Uma dieta nutritiva fornece a quantidade necessária de nutrientes, proteínas, açúcares, calorias e gorduras para o gasto diário."
+   },
+   {
+    "text": "Praticar atividades físicas: a prática regular de exercícios é indicada para todas as idades. Alguns dos benefícios são melhora da circulação sanguínea e fortalecimento do sistema imunológico e dos ossos, assim como redução do risco de cardiopatias."
+   },
+   {
+    "text": "Evitar o tabagismo: o cigarro causa dependência química pela presença da nicotina e está relacionado com mais de 55 doenças, incluindo o câncer de boca e de pulmão."
+   },
+   {
+    "text": "Manter o sono regular: o sono tem função restauradora. É durante a noite que o corpo realiza a síntese de proteínas, o crescimento muscular, a reposição de energia e a regulação do metabolismo. Especialistas orientam uma média de 8 horas de sono por dia para os adultos."
+   },
+   {
+    "text": "Manter-se hidratado: a ingestão de água, sucos naturais e água de coco auxilia no bom funcionamento do organismo, na aparência e textura da pele, na circulação sanguínea e até na memória. Consuma cerca de três litros de água por dia, inclusive no inverno."
+   },
+   {
+    "text": "Manter as consultas médicas em dia: todo mundo está sujeito a ser acometido por enfermidades. No entanto, visitas frequentes ao médico e exames de rotina ajudam no diagnóstico precoce de doenças, reduzindo, assim, um possível agravamento do quadro."
+   },
+   {
+    "text": "(Disponível em: www.saolucascopacabana.com.br/blog/dez-habitos-que-aumentam-a-longevidade/– texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra escrita corretamente é:",
+  "options": [
+   "Esplicação.",
+   "Almoço.",
+   "Cituação.",
+   "Anjelical.",
+   "Dezenho."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-20",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme o Art. 37, inciso VIII da Constituição Federal, a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua:",
+  "options": [
+   "Demissão.",
+   "Exoneração.",
+   "Promoção.",
+   "Remuneração.",
+   "Admissão."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-26",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marina está lendo um livro que possui 17 capítulos. A representação, em números romanos, da quantidade de capítulos que o livro de Marina possui é:",
+  "options": [
+   "XVII.",
+   "XIIIIIII.",
+   "XIV.",
+   "IVX.",
+   "IIXL."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-27",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Qual é o dobro do Máximo Divisor Comum entre os números 44 e 12?",
+  "options": [
+   "2.",
+   "4.",
+   "8.",
+   "132.",
+   "264."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-29",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Theo costuma fazer o almoço da sua família. Ele demora 55 minutos por dia para preparar o almoço. Considerando que Theo demore sempre o mesmo tempo para realizar essa tarefa, quantos minutos ele utiliza para fazer o almoço em 7 dias?",
+  "options": [
+   "275 minutos.",
+   "350 minutos.",
+   "355 minutos.",
+   "385 minutos.",
+   "485 minutos."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ },
+ {
+  "id": "bagemotoristaviatura-2024-30",
+  "exam": "bagemotoristaviatura",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Motorista de Viatura Pesada",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Qual alternativa abaixo apresenta uma proposição composta?",
+  "options": [
+   "João é médico.",
+   "Luiz tem um cachorro.",
+   "A noite está estrelada e Maria foi viajar.",
+   "A praia está limpa.",
+   "A casa está suja."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0852.036_BASE_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=852"
+ }
+]

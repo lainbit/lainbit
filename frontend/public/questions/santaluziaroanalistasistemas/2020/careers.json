@@ -1,0 +1,600 @@
+[
+ {
+  "id": "santaluziaroanalistasistemas-2020-21",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual do conceito de programação orientada a objetos que permite a criação de métodos com a mesma assinatura, porém com implementações diferentes?",
+  "options": [
+   "Encapsulamento",
+   "Herança",
+   "Herança múltipla",
+   "Polimorfismo",
+   "Interface"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-22",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O que será impresso na tela após a execução do código PHP?\n<?php function fibonacci($q){ if($q >= 2){ $f = [0,1]; for($i = 2; $i < $q; $i++){ $f[$i] = $f[$i-1] + $f[$i-2]; } return $f; } return ($q == 1)? [1]: []; }\n$fib = fibonacci(5); foreach($fib as $v){ echo (end($fib) == $v)? $v: $v.', '; }?>",
+  "options": [
+   "1, 1, 2, 3, 5.",
+   "0, 1, 1, 2, 3.",
+   "3, 2, 1, 1, 0.",
+   "5, 3, 2, 1, 1.",
+   "1."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-23",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na linguagem HTML5, o atributo da tag <form> que indica o tipo de mídia que será enviado quando o valor do atributo method é POST é:",
+  "options": [
+   "enctype.",
+   "method.",
+   "action.",
+   "autocomplete.",
+   "target."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-24",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual saída é esperada para o código Java a seguir? class Animal{ public void andar(){\nSystem.out.print(\"Animal anda. \"); } public void pensar(){\nSystem.out.println(\"Animal pensa. \"); } }\nclass Humano extends Animal{ public void pensar(){\nSystem.out.print(\"Humano pensa. \"); } }\npublic class Main { public static void main(String[] args) { Animal animal = new Humano(); animal.andar(); animal.pensar(); } }",
+  "options": [
+   "Animal anda. Animal pensa..",
+   "Animal anda. Animal pensa. Humano pensa..",
+   "Humano anda. Humano pensa..",
+   "Humano anda. Animal pensa..",
+   "Animal anda. Humano pensa.."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-25",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual saída é esperada para o código Java a seguir? class A { int x;\nA(){ setX(10); } int getX(){ return x; } void setX(int y){ x=y; } }\nclass B extends A {\nB(){ this(10); x*=2; }\nB(int y) { setX(y+getX()); } }\npublic class Main { public static void main(String[] args) { System.out.println(new B().getX()); } }",
+  "options": [
+   "5.",
+   "10.",
+   "20.",
+   "30.",
+   "40."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-26",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual porta é usada para navegação web com criptografia SSL?",
+  "options": [
+   "22.",
+   "21.",
+   "443.",
+   "80.",
+   "143."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-27",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando a rede 192.168.100.0/24, quantos endereços IPs podem ser distribuídos para os hosts desta rede?",
+  "options": [
+   "128.",
+   "126.",
+   "254.",
+   "255.",
+   "256."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-28",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quantas e quais são as camadas do modelo OSI?",
+  "options": [
+   "7 - Física, Enlace, Rede, Transporte, Sessão, Apresentação e Aplicação.",
+   "4 - Enlace, Internet, Transporte e Aplicação.",
+   "7 - Física, Enlace, Internet, Transporte, Sessão, Apresentação e Aplicação.",
+   "4 - Física, Transporte, Sessão e Aplicação.",
+   "5 - Enlace, Internet, Transporte, Apresentação e Aplicação."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-29",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto do protocolo DHCP, qual recurso é usado para criar uma concessão de endereço permanente associado ao MAC Address?",
+  "options": [
+   "Pool de endereços.",
+   "Reserva.",
+   "Intervalo de exclusão.",
+   "Escopo.",
+   "Concessão"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-30",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Trata-se de um sistema de computadores e redes interligados através da internet para fornecer conteúdo a usuários finais. Além da redistribuição de conteúdo esse sistema também oferece proteção contra ataques DDoS, por exemplo.\nAssinale a alternativa que melhor corresponde ao sistema do enunciado:",
+  "options": [
+   "LDAP (Lightweight Directory Access Protocol).",
+   "BGP (Border Gateway Protocol).",
+   "RIP (Routing Information Protocol).",
+   "CDN (Content Delivery Network).",
+   "DNS (Domain Name System)."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-31",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os endereços IPv4 são divididos em classes de endereço. Qual dos endereços pertence à classe C?",
+  "options": [
+   "14.15.92.65.",
+   "192.168.0.1.",
+   "123.10.0.1.",
+   "143.107.0.1.",
+   "230.23.0.1."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-32",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em um banco de dados relacional, qual comando SQL é usado para remover um registro de uma tabela?",
+  "options": [
+   "DROP.",
+   "INSERT.",
+   "UPDATE.",
+   "CREATE.",
+   "DELETE."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-33",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto dos subconjuntos da SQL, em qual deles está presente os comandos INSERT, DELETE e UPDATE?",
+  "options": [
+   "DML – Linguagem de Manipulação de Dados.",
+   "DQL – Linguagem de Consulta de Dados.",
+   "DTL – Linguagem de Transação de Dados.",
+   "DCL – Linguagem de Controle de Dados.",
+   "DDL – Linguagem de Definição de Dados."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-34",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual mecanismo, dos Sistemas Gerenciadores de Banco de Dados, é um conjunto resultado de uma consulta armazenada?",
+  "options": [
+   "Trigger.",
+   "Função.",
+   "Visão.",
+   "Índice.",
+   "Stored Procedure."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-36",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Considerando a string “Prefeitura Municipal ”, qual função nativa do MySQL pode ser usada para remover os espaços em branco do fim da string.",
+  "options": [
+   "RTRIM().",
+   "LTRIM().",
+   "LCASE().",
+   "TRIM().",
+   "LEFT()."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-37",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em relação à segurança de e-mails, qual alternativa define melhor o S/MIME?",
+  "options": [
+   "É uma tecnologia que permite criptografar e-mails.",
+   "É um protocolo usado para envio de e-mails.",
+   "É um sistema para autenticação de assinaturas de e-mail.",
+   "É um registro usado para informar quais hosts estão autorizados a enviar e-mails para um domínio.",
+   "É um protocolo de gerenciamento de e-mail."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-39",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto de segurança de redes o que é sniffing?",
+  "options": [
+   "Ataque que consiste na negação de serviço onde é feita a tentativa de sobrecarga em um servidor, de forma distribuída através de máquinas zumbis.",
+   "Ataque que consiste na negação de serviço onde é feita a tentativa de sobrecarga em um servidor, de forma que ele fique indisponível.",
+   "Ataque que consiste em mascarar pacotes IP utilizando endereços de remetentes falsos.",
+   "Ataque que consiste no roubo de dados através da interceptação do tráfego.",
+   "Ataque que consiste em uma verificação sistemática de todas as possíveis chaves e senhas."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-40",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No contexto de rede virtuais privadas, VPN, qual protocolo é responsável por encapsular os protocolos IP em datagramas do PPP?",
+  "options": [
+   "IMAP.",
+   "SMTP.",
+   "TLS.",
+   "RDP.",
+   "PPTP."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-41",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual diagrama da UML enfatiza a ordem temporal em que as mensagens são trocadas entre os objetos do sistema?",
+  "options": [
+   "Diagrama de Classes.",
+   "Diagrama de Sequência.",
+   "Diagrama de Objetos.",
+   "Diagrama de Colaboração.",
+   "Diagrama de Caso de Uso."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-43",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Métricas de software permitem o planejamento no contexto de gerenciamento de projetos. Trata-se de uma medida indireta:",
+  "options": [
+   "custo.",
+   "linhas de código.",
+   "eficiência.",
+   "velocidade de execução.",
+   "complexidade ciclomática."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-44",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em um projeto de software, quem são as pessoas interessadas na gestão do projeto?",
+  "options": [
+   "Milestones.",
+   "Stakeholders.",
+   "Sponsor.",
+   "Product Owner.",
+   "Customer."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-45",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Qual memória é de acesso rápido, com pouco espaço de armazenamento e usada pelo processador com a finalidade de reduzir o tempo médio de acesso aos dados?",
+  "options": [
+   "RAM.",
+   "DVD.",
+   "ROM.",
+   "Disco rígido.",
+   "Cache."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-46",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em uma arquitetura ponte norte e ponte sul, qual componente é controlado pelo chipset ponte sul?",
+  "options": [
+   "Memória RAM.",
+   "Placa de Vídeo PCIe.",
+   "Disco rígido.",
+   "Processador.",
+   "SSD PCIe."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-47",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A soma 1010₂+ 111₂ é:",
+  "options": [
+   "10001₂.",
+   "1111₂.",
+   "11111₂.",
+   "10101₂.",
+   "1010₂."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-48",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Dado um diretório minhaPasta, é desejado alterar seu dono de forma que todos os arquivos dentro dele e todos os subdiretórios pertençam ao usuário prefeito e ao grupo prefeitura.\nQual comando deve ser usado no Linux?",
+  "options": [
+   "sudo chown prefeito -R minhaPasta/",
+   "sudo chmod 766 minhaPasta/",
+   "sudo chmod 764 minhaPasta/",
+   "sudo chown prefeitura -R minhaPasta/",
+   "sudo chown prefeito:prefeitura -R minhaPasta/"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ },
+ {
+  "id": "santaluziaroanalistasistemas-2020-50",
+  "exam": "santaluziaroanalistasistemas",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista de Sistemas",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em um sistema Linux ao alterar a umask de um diretório para 007 como ficam as permissões de um arquivo novo dentro deste diretório?",
+  "options": [
+   "640.",
+   "770.",
+   "755.",
+   "660.",
+   "644."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/PREFEITURA-DE-SANTA-LUZIA-D-OESTE-RO-ANALISTA-DE-SISTEMAS-S03-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-APOS-RECURSO-da-Prova-Objetiva-IBADE-SANTA-LUZIA-DO-OESTE.pdf"
+ }
+]

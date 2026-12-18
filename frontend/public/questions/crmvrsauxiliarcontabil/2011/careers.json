@@ -1,0 +1,163 @@
+[
+ {
+  "id": "crmvrsauxiliarcontabil-2011-21",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Dadas as premissas:\n1. “Quando estou com fome, meu trabalho não rende.”\n2. “Se o meu trabalho não rende, sou advertido.”\nLogo,",
+  "options": [
+   "“Se não estou com fome, não sou advertido.”",
+   "“Se o meu trabalho rende, não sou advertido.”",
+   "“Se estou com fome, sou advertido.”",
+   "“Se não estou com fome, sou advertido.”",
+   "“Se o meu trabalho não rende, não sou advertido.”"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-22",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A proposição “Maria vai ao supermercado ou não é verdade que Maria vai ao supermercado e não vai trabalhar.” é",
+  "options": [
+   "uma tautologia.",
+   "uma contingência.",
+   "uma contradição.",
+   "um silogismo.",
+   "um paradoxo."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-23",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Na primeira divisão do campeonato de futebol de certo país, 12,5% das equipes participantes ficaram nas primeiras posições e melhor classificadas do que a equipe X. Outros 2/3 das equipes ficaram posicionadas abaixo da equipe X na classificação geral, mas ainda permaneceram na primeira divisão, e 1/6 das equipes foram rebaixadas para a segunda divisão. Considerando-se que nenhuma equipe ficou com o mesmo número de pontos de outra, pode-se concluir que a posição da equipe X no campeonato foi",
+  "options": [
+   "terceira.",
+   "quarta.",
+   "quinta.",
+   "sexta.",
+   "sétima."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-24",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma imobiliária organiza equipes, com cinco pessoas em cada uma, para vistoriar os apartamentos disponíveis para venda ou locação. Essa imobiliária possui três unidades na cidade, e no momento há, respectivamente, três, duas e quatro pessoas disponíveis para a tarefa nas unidades X, Y e Z. Desse modo, o número de possíveis equipes que poderão ser formadas, desde que cada uma delas tenha pelo menos uma pessoa de cada unidade dessa imobiliária é igual a",
+  "options": [
+   "98.",
+   "100.",
+   "108.",
+   "116.",
+   "126."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-32",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Lei nº 11.638/2007 alterou a Lei das Sociedades por Ações (Lei nº 6.404/1976), tornando obrigatório ao fim de cada exercício social a apresentação da Demonstração dos Fluxos de Caixa (DFC) e, em alguns casos, a Demonstração do Valor Adicionado (DVA). Analise as seguintes assertivas em relação a essas demonstrações:\nI. A DVA só é de apresentação obrigatória para companhias abertas.\nII. A DVA indicará, no mínimo, o valor da riqueza gerada pela companhia e a sua distribuição entre os elementos que contribuíram para a geração dessa riqueza, tais como empregados, financiadores, acionistas, governo e outros, excluída a parcela de riqueza não distribuída.\nIII. A riqueza gerada pela empresa, medida com utilização do conceito contábil, para fins da DVA, pode, resumidamente, ser assim calculada: Vendas (-) Insumos Adquiridos de Terceiros (-) Depreciação.\nIV. A DFC indicará as alterações ocorridas, durante o exercício, no saldo de caixa e nos equivalentes de caixa, segregando-se essas alterações, no mínimo, em três fluxos: das operações, dos financiamentos e dos investimentos.\nQuais estão corretas?",
+  "options": [
+   "Apenas I e II.",
+   "Apenas II e IV.",
+   "Apenas III e IV.",
+   "Apenas I, III e IV.",
+   "Apenas II, III e IV."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-34",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa comercial fabricante de turbinas de avião atingiu, no ano de 2010, em termos de custeio gerencial, o ponto de equilíbrio contábil (Break-even Point) com a venda de 20 turbinas, e obteve uma receita de vendas total de R$ 710.000,00. As despesas e os custos fixos no ano foram de R$ 190.000.00, e projeta-se um aumento de 10% para o próximo ano. Por outro lado, estima-se que os custos variáveis unitários permanecerão iguais, assim como o preço de venda unitário. Sabendo que a empresa fabrica um único tipo de turbina e que vende todas as turbinas pelo mesmo preço, quantas unidades a empresa terá de vender em 2011 para que os acionistas tenham um lucro de R$ 47.500,00?",
+  "options": [
+   "22.",
+   "23.",
+   "25.",
+   "27.",
+   "29."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ },
+ {
+  "id": "crmvrsauxiliarcontabil-2011-39",
+  "exam": "crmvrsauxiliarcontabil",
+  "year": 2011,
+  "day": 1,
+  "booklet": "Auxiliar Contábil",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "De acordo com os Pronunciamentos Técnicos do Comitê de Pronunciamentos Contábeis, analise as seguintes assertivas:\nI. Ativo Imobilizado é o item tangível mantido para uso na produção ou no fornecimento de mercadorias ou serviços, para aluguel a outros, ou para fins administrativos, e que se espera utilizar por mais de um período.\nII. Um item de Ativo Imobilizado deve ser reconhecido como ativo apenas se a probabilidade de que futuros benefícios econômicos associados ao item fluirão para a entidade, e desde que seu custo possa ser mensurado confiavelmente.\nIII. O Valor recuperável de um ativo é o menor montante entre o seu valor justo líquido de despesa de venda e o seu valor em uso.\nQuais estão corretas?",
+  "options": [
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0156_006.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=156"
+ }
+]

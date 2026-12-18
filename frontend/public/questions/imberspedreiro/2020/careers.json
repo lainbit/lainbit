@@ -1,0 +1,802 @@
+[
+ {
+  "id": "imberspedreiro-2020-1",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto tem o objetivo de:",
+  "options": [
+   "Explicar que a vacinação é a única forma de prevenção ao vírus da gripe.",
+   "Informar quais são os principais sintomas da gripe e os medicamentos indicados no tratamento da doença.",
+   "Criticar o sistema público de saúde por não oferecer vacinas suficientes para a população.",
+   "Informar maneiras simples de como diminuir as chances de transmitir e de ser contaminado pelo vírus da gripe.",
+   "Dar dicas de como amenizar os sintomas da gripe, como febre e dor de cabeça."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-2",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o texto, a gripe é uma doença",
+  "options": [
+   "que afeta somente países muito pobres, de acordo com a Organização Mundial da Saúde.",
+   "causada por um vírus chamado influenza.",
+   "que não apresenta sintomas.",
+   "de difícil transmissão.",
+   "causada por uma bactéria chamada influenza."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-3",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Conforme o texto, se uma pessoa estiver com os sintomas da gripe, o que ela deve fazer?",
+  "options": [
+   "Procurar um serviço de saúde.",
+   "Procurar um posto de saúde para tomar a vacina contra a gripe.",
+   "Pesquisar na internet quais medicamentos deve tomar para amenizar os sintomas.",
+   "Circular em ambientes com muitas pessoas para que o vírus seja transmitido.",
+   "Ficar isolado em ambiente fechado, sem ventilação."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-5",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a única palavra de gênero feminino entre as alternativas abaixo.",
+  "options": [
+   "Controle.",
+   "Países.",
+   "Contato.",
+   "Tosse.",
+   "Ambientes."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-7",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual das palavras abaixo é escrita com Z, assim como a palavra “minimizar”?",
+  "options": [
+   "De_enho.",
+   "A_edo.",
+   "Ca_amento.",
+   "Vi_ita.",
+   "Te_oura."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-8",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “organização” tem quantas consoantes?",
+  "options": [
+   "6.",
+   "5.",
+   "4.",
+   "3.",
+   "2."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-9",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Qual das alternativas abaixo apresenta a correta separação das sílabas da palavra “próximo”?",
+  "options": [
+   "Próx-im-o.",
+   "Próx-i-mo.",
+   "Pró-xi-mo.",
+   "Pró-xim-o.",
+   "Próxi-mo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-10",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Como se prevenir da gripe"
+   },
+   {
+    "text": "Por Carlos Américo"
+   },
+   {
+    "text": "A Organização Mundial da Saúde (OMS) considera a gripe um dos grandes desafios da saúde, que afeta todos os países. Por isso todas as medidas de prevenção e controle devem ser adotadas, sendo a vacinação a maneira mais eficaz de prevenir a doença, juntamente com a adoção de cuidados e hábitos saudáveis."
+   },
+   {
+    "text": "A gripe, doença causada pelo vírus influenza, é transmitida por meio de pequenas gotas expelidas pela pessoa doente ao falar, espirrar ou tossir e, ao respirar essas gotículas você pode se infectar com o vírus influenza. Outra forma de transmissão é levar as mãos à boca, ao nariz e aos olhos após tocar em uma superfície contaminada, como um corrimão ou mesa."
+   },
+   {
+    "text": "Porém, existem medidas simples que podem minimizar a transmissão e contaminação pelo vírus da gripe:"
+   },
+   {
+    "text": "• Evite o contato próximo a pessoas que apresentem sinais ou sintomas de gripe;"
+   },
+   {
+    "text": "• Lave as mãos frequentemente com água e sabão e, se não tiver água e sabão, use álcool em"
+   },
+   {
+    "text": "gel;"
+   },
+   {
+    "text": "• Evite tocar a boca, nariz e olhos;"
+   },
+   {
+    "text": "• Limpe e desinfete superfícies que podem estar contaminadas, como mesa e corrimão;"
+   },
+   {
+    "text": "• Mantenha hábitos saudáveis, como alimentação balanceada, beba bastante água e faça"
+   },
+   {
+    "text": "atividade física;"
+   },
+   {
+    "text": "• Se sentir os sintomas da doença (febre, calafrio, dor de cabeça, tosse, dor de garganta, ou"
+   },
+   {
+    "text": "outros sintomas) procure um serviço de saúde;"
+   },
+   {
+    "text": "• Não compartilhe objetos de uso pessoal, como talheres, pratos, copos ou garrafas;"
+   },
+   {
+    "text": "• Mantenha os ambientes bem ventilados, com portas e janelas abertas."
+   },
+   {
+    "text": "(Disponível em: http://www.blog.saude.gov.br/index.php/promocao-da-saude/53801-saiba-como-se-prevenir-da-gripe - texto adaptado especialmente para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Em relação à ordem alfabética, qual das palavras abaixo viria primeiro em uma lista?",
+  "options": [
+   "Pessoal.",
+   "Janelas.",
+   "Transmissão.",
+   "Hábitos.",
+   "Garganta."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-11",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para encher o tanque de gasolina de uma determinada moto, são necessários 14 litros de gasolina. Se cada litro de gasolina custa R$ 4,59, para encher o tanque dessa moto serão gastos:",
+  "options": [
+   "R$ 62,46.",
+   "R$ 63,46.",
+   "R$ 64,26.",
+   "R$ 67,36.",
+   "R$ 68,56."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-12",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Mário comprou quatro caixas de laranjas. Como o pagamento foi feito em dinheiro, Mário ganhou um desconto de R$12,00. Com o desconto, Mário pagou R$68,00 pelas quatro caixas. O preço de cada caixa, antes do desconto, era de:",
+  "options": [
+   "R$ 12,00.",
+   "R$ 17,00.",
+   "R$ 18,00.",
+   "R$ 20,00.",
+   "R$ 22,00."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-13",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Uma partida de vôlei teve a duração de 78 minutos. Esse período de tempo corresponde a:",
+  "options": [
+   "1h08min.",
+   "1h18min.",
+   "1h28min.",
+   "1h38min.",
+   "1h48min."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-16",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O resultado obtido ao efetuarmos 8 - 12:2 + 4 é:",
+  "options": [
+   "2.",
+   "4.",
+   "6.",
+   "8.",
+   "10."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-17",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O número de casas de uma rua é maior do que 32 e menor do que 40. O número de casas dessa rua é um número primo. Quantas casas têm nessa rua?",
+  "options": [
+   "33.",
+   "34.",
+   "35.",
+   "37.",
+   "39."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-18",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Marcos tem 3 caixas de maçãs para vender na feira do bairro. Em cada caixa, têm 47 maçãs. O número total de maçãs que Marcos tem para vender é de:",
+  "options": [
+   "141 maçãs.",
+   "151 maçãs.",
+   "157 maçãs.",
+   "161 maçãs.",
+   "167 maçãs."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-19",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as três sentenças simples indicadas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) 4 é um número par.\n( ) 2 é um número primo.\n( ) 12 é um múltiplo de 8.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – V.",
+   "V – V – F.",
+   "V – F – F.",
+   "F – V – V.",
+   "F – F – F."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ },
+ {
+  "id": "imberspedreiro-2020-20",
+  "exam": "imberspedreiro",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Pedreiro",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere três sentenças simples p, q e r. A única proposição composta que apresenta uma conjunção, uma condicional e uma negação, nessa ordem, é:",
+  "options": [
+   "(p↔~q)∨r.",
+   "(p∧q)↔~r.",
+   "p∨(q↔~r).",
+   "(~p→q)∨r.",
+   "(p∧q)→~r."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0558.084_BASE_NALF_15M_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=558"
+ }
+]

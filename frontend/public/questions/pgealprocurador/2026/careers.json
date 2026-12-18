@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "pgealprocurador-2026-1",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A respeito do regime de classificação de informações sigilosas e dos respectivos prazos de restrição de acesso, assinale a opção correta à luz da Lei de Acesso à Informação.",
+  "options": [
+   "Transcorrido o prazo de classificação ou consumado o evento que define seu termo final, a informação somente se torna acessível após nova decisão administrativa de desclassificação.",
+   "A informação classificada como reservada permanece sob sigilo pelo prazo máximo de 15 anos, contado da data da decisão de classificação.",
+   "Os prazos máximos de restrição de acesso vigoram a partir da data de produção da informação e correspondem a 25 anos para a ultrassecreta e 15 anos para a secreta.",
+   "O prazo de sigilo da informação ultrassecreta pode ser prorrogado sucessivas vezes, enquanto persistir a imprescindibilidade à segurança do Estado.",
+   "Para classificar a informação em determinado grau de sigilo, a autoridade deve adotar o critério mais restritivo possível, a fim de melhor resguardar a segurança do Estado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-2",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca de conceitos e princípios estabelecidos na Lei Geral de Proteção de Dados Pessoais (LGPD), assinale a opção correta.",
+  "options": [
+   "São exemplos de dados pessoais sensíveis: dado pessoal sobre origem racial ou étnica; dado referente à saúde ou à vida sexual; e dado genético ou biométrico, quando vinculado a uma pessoa natural.",
+   "Controlador e operador são denominações utilizadas indistintamente para designar quem materialmente executa o tratamento de dados pessoais.",
+   "O princípio da necessidade autoriza a coleta do maior número possível de dados, para eventual utilização futura pelo controlador.",
+   "O tratamento de dados pessoais sensíveis indispensável à execução, pela administração pública, de política pública prevista em lei somente poderá ser realizado com o consentimento do titular.",
+   "Os dados anonimizados não são considerados dados pessoais para os fins da LGPD, ainda quando revertido o processo de anonimização ao qual foram submetidos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-4",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "Com base na Lei n.º 13.303/2016, que dispõe sobre o estatuto jurídico da empresa pública e da sociedade de economia mista, julgue os itens a seguir."
+   },
+   {
+    "text": "I A lei alcança toda empresa pública e sociedade de economia mista da União, dos estados, do Distrito Federal e dos municípios, inclusive a que preste serviços públicos."
+   },
+   {
+    "text": "II A sociedade de economia mista tem a forma de sociedade anônima, cabendo a maioria das ações com direito a voto à União, aos estados, ao Distrito Federal, aos municípios ou à entidade de sua administração indireta."
+   },
+   {
+    "text": "III A empresa pública admite a participação minoritária de capital privado em seu capital social, contanto que o controle permaneça com o ente federativo."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-5",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Em relação ao chamamento público, assinale a opção correta de acordo com a Lei n.º 13.019/2014.",
+  "options": [
+   "As sociedades cooperativas não podem participar de chamamento público nem celebrar parcerias para os fins da citada lei.",
+   "É permitido condicionar a realização de chamamento público à prévia realização de procedimento de manifestação de interesse social.",
+   "O edital de chamamento público pode admitir a seleção de propostas apresentadas exclusivamente por concorrentes sediados ou com representação atuante e reconhecida na unidade da Federação onde será executado o objeto da parceria.",
+   "A administração pública pode suspender temporariamente a participação de organização da sociedade civil em chamamento público, desde que não ultrapassado o prazo máximo de cinco anos.",
+   "A celebração de parceria custeada por recursos decorrentes de emenda parlamentar deve ser precedida de chamamento público."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-7",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "support": [
+   {
+    "text": "O estado X editou lei que autoriza a celebração de parceria público-privada (PPP) para a construção de viadutos e praças e para obras de urbanização, sem vincular o contrato a prestação, operação, manutenção ou disponibilização de serviço público ou social. Segundo a referida lei, o contrato poderia ter valor superior a R$ 10 milhões e prazo superior a cinco anos."
+   }
+  ],
+  "statement": "Em relação a essa situação hipotética, assinale a opção correta à luz da jurisprudência do STF e do disposto na Lei n.º 11.079/2004.",
+  "options": [
+   "A modelagem configurada na lei estadual deve ser enquadrada como concessão patrocinada, pois a utilidade pública da obra substitui juridicamente a cobrança de tarifa dos usuários.",
+   "A lei estadual é inconstitucional, pois viola as normas gerais editadas pela União, uma vez que cria hipótese de PPP cujo objeto se limita à execução de obra pública desvinculada de serviço público ou social.",
+   "O modelo descrito na lei estadual configura-se como concessão administrativa, e não como PPP, pois toda obra pública fruída pela coletividade torna a administração pública usuária indireta do contrato.",
+   "A lei estadual é compatível com as normas gerais estipuladas na Lei n.º 11.079/2004, pois estabelece valor e prazo do contrato que superam os limites mínimos previstos na lei federal para a celebração de PPP.",
+   "A lei estadual atende ao previsto na Constituição Federal de 1988, pois obras urbanísticas constituem assunto de interesse regional, o que afasta a incidência das normas gerais de contratação pública editadas pela União."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-8",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Três municípios e o estado da Federação a que pertencem pretendem constituir pessoa jurídica para exercer, de modo integrado, atividades de saneamento básico e gestão regionalizada de resíduos sólidos. Os respectivos chefes do Poder Executivo assinaram protocolo de intenções, que foi publicado oficialmente e posteriormente ratificado por leis dos entes participantes. Nesse instrumento, está prevista a constituição de associação pública. Nessa situação hipotética, consoante previsto na Lei n.º 11.107/2005,",
+  "options": [
+   "o consórcio público adquirirá personalidade jurídica de direito público, como associação pública, mediante a vigência das leis de ratificação do protocolo de intenções, integrando a administração indireta de todos os entes consorciados.",
+   "o consórcio público será necessariamente empresa pública interfederativa, pois prestará serviços econômicos de interesse regional.",
+   "o protocolo de intenções produzirá efeitos definitivos, independentemente de ratificação legislativa, pois a assinatura dos chefes do Poder Executivo basta para criar obrigações permanentes aos entes federados.",
+   "o consórcio público, ainda que constituído como associação pública, será órgão interfederativo sem personalidade jurídica própria.",
+   "o consórcio público adquirirá personalidade jurídica somente com o registro civil de pessoa jurídica."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-9",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma autarquia estadual pretende contratar solução tecnológica ainda não disponível em configuração pronta no mercado, destinada à gestão integrada de emergências climáticas. A administração sabe o resultado funcional que pretende alcançar, mas ainda não consegue definir, com precisão suficiente, as especificações técnicas da solução. Conforme previsto na Lei n.º 14.133/2021, a modalidade de licitação adequada a essa situação hipotética é",
+  "options": [
+   "o diálogo competitivo, caso impossível a satisfação da necessidade sem adaptação de soluções disponíveis no mercado.",
+   "o regime diferenciado de contratação, pois se trata de serviço especial de grande vulto, que requer o critério de julgamento pela melhor técnica.",
+   "o concurso, caso a administração pretenda selecionar fornecedor para a execução continuada de serviço técnico especializado, remunerado por preço global.",
+   "o leilão, caso a autarquia vise à contratação da solução tecnológica pelo critério de maior retorno econômico.",
+   "o pregão, que se aplica a qualquer contratação de tecnologia, já que a referida norma legal presume comuns todos os objetos de informática."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-11",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com base no que dispõe a Constituição Federal de 1988 a respeito da proteção do meio ambiente, assinale a opção correta.",
+  "options": [
+   "Para fins de cumprimento da função social da propriedade rural, a preservação do meio ambiente poderá ser dispensada se a propriedade atender ao aproveitamento racional dos recursos.",
+   "Todos têm direito ao meio ambiente ecologicamente equilibrado, impondo-se unicamente ao poder público o dever de defendê-lo e preservá-lo para as presentes e futuras gerações, assim como para os animais sencientes e entidades naturais.",
+   "São disponíveis as terras devolutas ou arrecadadas pelos estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.",
+   "A localização das usinas que operem com reator nuclear deverá ser definida em lei estadual do respectivo ente federativo.",
+   "Os estados possuem competência para legislar sobre a responsabilidade por dano ao meio ambiente."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-21",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Em relação à classificação dos bens móveis e imóveis no Código Civil, assinale a opção correta.",
+  "options": [
+   "Consideram-se móveis para os efeitos legais as energias, independentemente de seu valor econômico.",
+   "Consideram-se imóveis para os efeitos legais os direitos reais sobre imóveis e as ações que os asseguram, bem como o direito à sucessão aberta.",
+   "Os materiais separados provisoriamente de um prédio, para nele se reempregarem, perdem o caráter de imóveis.",
+   "As edificações que, separadas do solo, mas conservando a sua unidade, forem removidas para outro local, perdem o caráter de imóveis.",
+   "Os materiais destinados a alguma construção são considerados bens imóveis por ficção."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-22",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos elementos acidentais do negócio jurídico — condição, termo e encargo —, julgue os itens a seguir."
+   },
+   {
+    "text": "I Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito a que ele visa."
+   },
+   {
+    "text": "II O termo inicial suspende o exercício do direito, mas não a sua aquisição."
+   },
+   {
+    "text": "III O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição resolutiva."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-23",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "No que concerne às pessoas jurídicas e às suas espécies no direito civil brasileiro, assinale a opção correta.",
+  "options": [
+   "Nas associações, se o associado for titular de quota ou fração ideal do patrimônio, a transferência dela importará, automaticamente, a atribuição da qualidade de associado ao adquirente ou ao herdeiro, salvo disposição diversa do estatuto.",
+   "Começa a existência legal das pessoas jurídicas de direito privado com a formalização do ato constitutivo, sendo a inscrição no respectivo registro mera condição de eficácia perante terceiros.",
+   "O Código Civil adotou a teoria maior da desconsideração da personalidade jurídica, exigindo o abuso da personalidade, caracterizado pelo desvio de finalidade ou pela confusão patrimonial.",
+   "Só é possível a instituição de fundação por ato inter vivos.",
+   "Em regra, a desconsideração da personalidade jurídica é episódica, produzindo efeitos em relação a terceiros automaticamente."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-24",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito da teoria dos fatos jurídicos, julgue os seguintes itens."
+   },
+   {
+    "text": "I O fato jurídico em sentido amplo compreende tanto as ocorrências naturais quanto os comportamentos humanos que produzem efeitos jurídicos."
+   },
+   {
+    "text": "II O nascimento com vida é um ato jurídico, por ser considerado um comportamento humano voluntário."
+   },
+   {
+    "text": "III A distinção entre negócio jurídico e ato jurídico em sentido estrito reside na liberdade para regulação dos efeitos jurídicos pretendidos pelas partes."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-25",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Acerca dos defeitos e da invalidade do negócio jurídico, assinale a opção correta.",
+  "options": [
+   "Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele ou dos responsáveis legais a importância paga.",
+   "O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo, de modo que, ainda que o negócio jurídico nulo contenha os requisitos de outro, não será possível a subsistência deste em nenhuma hipótese.",
+   "O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro, escusada a confirmação expressa, quando o negócio já tiver sido cumprido em parte pelo devedor, ciente do vício que o inquinava.",
+   "Ocorre a lesão quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.",
+   "A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens, sendo considerados coação, inclusive, a ameaça do exercício normal de um direito e o temor reverencial."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-26",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "No que se refere às obrigações no Código Civil brasileiro, assinale a opção correta.",
+  "options": [
+   "Nas obrigações alternativas, a escolha cabe ao devedor, se outra coisa não se estipulou, sendo-lhe permitido ainda obrigar o credor a receber parte em uma prestação e parte em outra.",
+   "Considera-se ocorrida a renúncia à solidariedade por meio da propositura de ação pelo credor contra um ou alguns dos devedores solidários.",
+   "Qualquer interessado na extinção da dívida pode pagá-la, desde que o credor a tanto não se oponha.",
+   "Na obrigação de dar coisa certa, após a celebração do negócio jurídico, eventuais frutos percebidos e pendentes pertencem ao credor.",
+   "Na obrigação de fazer, se o fato puder ser executado por terceiro, será livre ao credor mandá-lo executar à custa do devedor, havendo recusa ou mora deste, sem prejuízo da indenização cabível."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-27",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "support": [
+   {
+    "text": "A respeito dos direitos da personalidade, julgue os itens a seguir, considerando a jurisprudência do STF e do STJ."
+   },
+   {
+    "text": "I O dano moral coletivo atinge direitos de personalidade do grupo massificado, sendo desnecessária a demonstração de que a coletividade sinta a dor, a repulsa ou a indignação decorrente do dano como se fosse um indivíduo isolado."
+   },
+   {
+    "text": "II A pessoa transgênero tem direito fundamental subjetivo à alteração de seu prenome e de sua classificação de gênero no registro civil, não se exigindo, para tanto, nada além da manifestação de vontade do indivíduo, o qual poderá exercer tal faculdade tanto pela via judicial como diretamente pela via administrativa."
+   },
+   {
+    "text": "III Independe de prova do prejuízo a indenização pela publicação não autorizada de imagem de pessoa com fins econômicos ou comerciais."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-28",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Com base na Lei de Locação de Imóveis Urbanos (Lei n.º 8.245/1991), assinale a opção correta.",
+  "options": [
+   "O contrato de locação com cláusula de vigência, não averbado no registro de imóveis, pode ser denunciado pelo adquirente do bem, ainda que ele tenha tomado ciência inequívoca do contrato antes da aquisição.",
+   "À locação de imóveis residenciais aplica-se subsidiariamente o Código de Defesa do Consumidor em favor do locatário.",
+   "Havendo mais de um locador ou mais de um locatário, entende-se que são solidários caso não se tenha estipulado o contrário.",
+   "Nos contratos de locação, é inválida a cláusula de renúncia à indenização das benfeitorias e ao direito de retenção.",
+   "No caso de venda, promessa de venda, cessão ou promessa de cessão de direitos ou dação em pagamento, o locatário tem preferência para adquirir o imóvel locado, em igualdade de condições com terceiros, direito que, porém, não se aplica ao sublocatário."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-29",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com a Constituição Federal de 1988 (CF) e a jurisprudência do STF, a revisão constitucional prevista no art. 3.º do Ato das Disposições Constitucionais Transitórias (ADCT) deveria ocorrer, após cinco anos da promulgação da CF,",
+  "options": [
+   "mais de uma vez, mediante aprovação de três quintos dos membros de cada casa do Congresso Nacional.",
+   "mais de uma vez, mediante aprovação da maioria absoluta dos membros do Congresso Nacional, reunidos em sessão unicameral.",
+   "mais de uma vez, mediante aprovação da maioria absoluta dos membros de cada casa do Congresso Nacional, em sessões separadas.",
+   "uma única vez, mediante aprovação da maioria absoluta dos membros do Congresso Nacional, reunidos em sessão unicameral.",
+   "uma única vez, mediante aprovação da maioria absoluta dos membros de cada casa do Congresso Nacional, em sessões separadas."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-31",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com o disposto na CF e com o entendimento do STF, a atribuição, por Constituição estadual, de legitimidade ativa para a propositura de ação direta de inconstitucionalidade (ADI) a um único órgão é",
+  "options": [
+   "vedada, devendo o governador do estado constar entre os legitimados, obrigatoriamente.",
+   "vedada, devendo o procurador-geral de justiça constar entre os legitimados, obrigatoriamente.",
+   "vedada, devendo o procurador-geral da República constar entre os legitimados, obrigatoriamente.",
+   "admitida, desde que o legitimado seja o procurador-geral de justiça.",
+   "vedada, mas não é obrigatória a inclusão de qualquer autoridade específica no rol de legitimados."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-32",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Conforme o disposto na CF e o entendimento do STF, a escolha e a nomeação do procurador-geral dos estados e do Distrito Federal",
+  "options": [
+   "devem recair sobre advogado inscrito na Ordem dos Advogados do Brasil há pelo menos dez anos, requisito de observância obrigatória pelos estados e pelo Distrito Federal.",
+   "devem observar os mesmos requisitos constitucionais previstos para a nomeação do advogado-geral da União, por se tratar de norma de reprodução obrigatória pelos estados e pelo Distrito Federal.",
+   "devem recair sobre integrante da carreira de procurador do estado ou do Distrito Federal, escolhido dentre os membros mais antigos da carreira e com mais de 35 anos de idade.",
+   "devem ser precedidas da formação de lista tríplice elaborada pelos membros da carreira, a partir da qual o chefe do Poder Executivo escolherá o nomeado.",
+   "devem ser disciplinadas por cada estado e pelo Distrito Federal, no exercício de sua autonomia política e organizacional, não sendo obrigatória a observância do modelo estabelecido na CF para a nomeação do advogado-geral da União."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-33",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Determinado projeto de lei (PL) estadual, de iniciativa do governador do estado, foi encaminhado à assembleia legislativa. Durante sua tramitação, o PL recebeu emenda parlamentar, a qual dispunha sobre aumento de remuneração de determinada categoria de servidores públicos estaduais. O projeto foi aprovado pela assembleia legislativa e, posteriormente, sancionado, promulgado e publicado pelo governador do estado."
+   }
+  ],
+  "statement": "Considerando-se a situação hipotética precedente, o disposto na CF e a jurisprudência do STF, é correto afirmar que a lei estadual em apreço é",
+  "options": [
+   "constitucional, pois a sanção governamental convalidou eventual vício ocorrido no processo legislativo.",
+   "constitucional, pois a iniciativa reservada ao governador do estado impede apenas a apresentação de emendas supressivas.",
+   "constitucional, pois o aumento de despesa decorrente de emenda parlamentar é admitido em projetos de iniciativa do chefe do Poder Executivo.",
+   "inconstitucional, por vício formal no processo legislativo, não sanado pela sanção governamental, em razão da vedação ao aumento de despesa por emenda parlamentar em projeto de iniciativa reservada ao chefe do Poder Executivo.",
+   "inconstitucional, por vício material não sanado pela sanção governamental, em razão da vedação ao aumento de despesa por emenda parlamentar em projeto de iniciativa reservada ao chefe do Poder Executivo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-34",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Certa Constituição estadual ampliou rol de autoridades sujeitas à convocação e à requisição de informações pela assembleia legislativa previsto na CF, bem como estabeleceu que a recusa ou o não atendimento a essas convocações ou requisições configuraria crime de responsabilidade."
+   }
+  ],
+  "statement": "A previsão da Constituição estadual na situação hipotética precedente, de acordo com o disposto na CF e o entendimento do STF, é",
+  "options": [
+   "inconstitucional, pois os estados não podem ampliar o rol de autoridades sujeitas à convocação pela assembleia legislativa, embora possam criar novas hipóteses de crime de responsabilidade.",
+   "inconstitucional, pois os estados não podem ampliar o rol de autoridades sujeitas à convocação pela assembleia legislativa nem criar novas hipóteses de crime de responsabilidade.",
+   "constitucional quanto à ampliação do rol de autoridades sujeitas à convocação pela assembleia legislativa, mas inconstitucional quanto à criação de novas hipóteses de crime de responsabilidade.",
+   "constitucional, pois é facultado aos estados ampliar o rol de autoridades sujeitas à convocação pela assembleia legislativa e criar novas hipóteses de crime de responsabilidade.",
+   "inconstitucional, pois, embora seja facultado aos estados ampliar o rol de autoridades sujeitas à convocação pela assembleia legislativa, não lhes é permitido criar novas hipóteses de crime de responsabilidade."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-35",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Nas ações de controle concentrado de constitucionalidade, segundo a lei de regência e a jurisprudência do STF, a causa de pedir é",
+  "options": [
+   "aberta, de modo que a mera indicação do ato normativo impugnado é suficiente para instaurar o controle de constitucionalidade, independentemente de expor na petição inicial as razões jurídicas que sustentam a pretensão.",
+   "fechada, de modo que o tribunal está vinculado aos fundamentos constitucionais apresentados na petição inicial, sendo vedado o exame de outros parâmetros constitucionais não indicados pelo proponente da ação.",
+   "aberta, de modo que o tribunal pode apreciar fundamentos constitucionais diversos daqueles indicados na petição inicial, sem prejuízo do ônus do proponente da ação de demonstrar minimamente a incompatibilidade concreta entre o ato impugnado e o previsto na CF.",
+   "fechada, de modo que o tribunal somente pode declarar a inconstitucionalidade do ato impugnado com fundamentos nos parâmetros constitucionais expressamente invocados pelo proponente da ação.",
+   "aberta, de modo que o tribunal pode apreciar fundamentos constitucionais diversos daqueles indicados na petição inicial, sendo dispensável a demonstração da incompatibilidade entre o ato impugnado e o previsto na CF."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-36",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "support": [
+   {
+    "text": "Determinado partido político ajuizou ADI perante o STF, impugnando diversos dispositivos de lei federal. Durante a tramitação do processo, verificaram-se os seguintes fatos."
+   },
+   {
+    "text": "I Um dos dispositivos impugnados foi expressamente revogado por lei posterior."
+   },
+   {
+    "text": "II Outro dispositivo impugnado foi reconhecido como constitucional pelo STF em ação de controle concentrado de constitucionalidade anteriormente julgada."
+   },
+   {
+    "text": "III Determinado dispositivo impugnado possuía vigência temporária e teve sua eficácia integralmente exaurida antes do julgamento da ação."
+   },
+   {
+    "text": "IV Sobreveio emenda constitucional que promoveu alteração substancial nos dispositivos constitucionais apontados como parâmetro de controle na petição inicial."
+   }
+  ],
+  "statement": "Considerando-se a situação hipotética apresentada e a jurisprudência do STF, é correto afirmar que são hipóteses de prejudicialidade das ações de controle concentrado de constitucionalidade as situações descritas em",
+  "options": [
+   "I, II e III, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-37",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Suponha que tenha sido proposta ADI na qual se impugnou projeto de lei ainda pendente de sanção ou veto do presidente da República. Nesse caso, de acordo com o STF, a ADI deve ser",
+  "options": [
+   "conhecida sempre que houver alegação de violação direta a cláusula pétrea, ainda que o ato impugnado ainda não tenha ingressado validamente no ordenamento jurídico.",
+   "conhecida, pois o controle concentrado de constitucionalidade admite a impugnação de projetos de lei sempre que já aprovados pelo Poder Legislativo.",
+   "suspensa até a manifestação do presidente da República quanto à sanção ou ao veto, momento em que será analisada a admissibilidade da ação.",
+   "extinta sem resolução de mérito, pois proposições legislativas não gozam de força normativa e a CF não autoriza o controle abstrato preventivo de leis e atos normativos.",
+   "conhecida, desde que a matéria veiculada no projeto de lei seja de observância obrigatória pelos entes federados."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-38",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Lei federal n.º X disciplinava determinada matéria até a edição de medida provisória (MP) que passou a regulá-la de forma integralmente diversa do regime jurídico anteriormente vigente. No entanto, a MP não foi convertida em lei pelo Congresso Nacional. Nessa situação hipotética, de acordo com a CF e o entendimento do STF,",
+  "options": [
+   "a MP suspende a eficácia da lei anterior com ela incompatível depois da sua conversão em lei pelo Congresso Nacional, não produzindo efeitos antes da conversão em lei.",
+   "a não conversão da MP em lei impede o restabelecimento da eficácia da legislação anterior, salvo se houver expressa previsão em decreto legislativo editado pelo Congresso Nacional.",
+   "a edição de MP revoga definitivamente a legislação anterior com ela incompatível, ainda que não seja convertida em lei, em razão da estabilidade das relações jurídicas constituídas durante sua vigência.",
+   "a edição da MP revoga imediatamente a lei anterior com ela incompatível, mas a sua não conversão em lei ocasiona a repristinação do diploma anteriormente revogado.",
+   "a não conversão da MP em lei restaura a eficácia jurídica da legislação anteriormente vigente, não havendo repristinação, pois a restauração da eficácia decorre da própria não conversão da MP em lei."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-39",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "A respeito do instituto do aviso prévio no âmbito do direito do trabalho, assinale a opção correta.",
+  "options": [
+   "Não é devido o pagamento do aviso prévio nos casos de rescisão indireta do contrato de trabalho.",
+   "O pedido de dispensa do cumprimento do aviso prévio pelo empregado é suficiente para que o empregador não precise fazer o respectivo pagamento.",
+   "O pagamento do aviso prévio é devido pelo empregador, ainda que exista pedido de renúncia formulado pelo empregado, em razão de ter obtido novo emprego.",
+   "A concessão do aviso prévio na fluência da garantia do emprego é admissível se houver justificativa prévia para tal ato.",
+   "O direito ao aviso prévio é irrenunciável pelo empregado."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-40",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "No que diz respeito à extinção do contrato de trabalho, assinale a opção correta.",
+  "options": [
+   "O empregado assume o ônus de comprovar o término do contrato de trabalho nos casos em que o empregador negar a prestação do serviço e o despedimento.",
+   "É presumido o abandono de emprego quando o empregado não retorna ao trabalho no prazo de 30 dias após a cessação do benefício previdenciário sem justificativa para tal ausência.",
+   "O cometimento de falta grave por um dirigente sindical é motivo suficiente para a aplicação de justa causa, sendo desnecessária a abertura de inquérito judicial para apuração específica.",
+   "A empregada gestante possui autonomia para formular pedido de demissão válido, renunciando ao período de estabilidade.",
+   "A comprovação da ausência de depósitos referentes ao FGTS não é suficiente para motivar a rescisão indireta do contrato de trabalho."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-41",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Acerca da duração do trabalho, assinale a opção correta.",
+  "options": [
+   "A ausência da apresentação dos registros da jornada de trabalho pelo empregador doméstico gera presunção relativa de veracidade da jornada alegada em petição inicial.",
+   "Um acordo de compensação de jornadas pode ser declarado inválido de forma parcial, e essa declaração produz efeitos apenas na(s) semana(s) em que o acordo for descumprido.",
+   "Nos casos de trabalho externo, cumpre ao empregado comprovar a impossibilidade de controle da jornada de trabalho.",
+   "A ausência da assinatura do empregado nos cartões de ponto afasta a validade do controle dos horários.",
+   "A supressão total ou parcial do serviço prestado em jornada extraordinária habitual não gera o direito a indenização, já que cessou o direito ao recebimento da jornada extraordinária."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-42",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "No que diz respeito aos intervalos interjornada e intrajornada, bem como ao repouso semanal remunerado, assinale a opção correta.",
+  "options": [
+   "Os intervalos intrajornada são computados como horas trabalhadas.",
+   "O empregado que ocupa cargo de confiança não tem direito ao pagamento em dobro dos dias destinados a repouso, pois a natureza do cargo de confiança obriga o empregado a estar sempre à disposição do trabalho.",
+   "A majoração do valor do repouso semanal remunerado decorrente da integração de horas extras não deve repercutir no cálculo das férias, da gratificação natalina, do aviso prévio e do FGTS.",
+   "O intervalo interjornada será de, no mínimo, 11 horas, podendo ser reduzido mediante previsão expressa em convenção coletiva do trabalho.",
+   "O repouso semanal remunerado concedido após o sétimo dia consecutivo de trabalho deve ter seu pagamento efetuado em dobro."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-43",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "Assinale a opção em que é corretamente apresentada hipótese de suspensão do contrato de trabalho.",
+  "options": [
+   "convocação para a justiça eleitoral (mesários)",
+   "serviço militar obrigatório",
+   "representação sindical",
+   "férias",
+   "licença-maternidade"
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-45",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "As cláusulas de convenção coletiva do trabalho podem ser obrigatórias ou facultativas. Assinale a opção em que é apresentado exemplo de cláusula facultativa.",
+  "options": [
+   "cláusula que especifica a categoria ou classe de trabalhadores que estão sujeitos às regras da convenção coletiva",
+   "cláusula que contém regras para as relações individuais do trabalho",
+   "cláusula normativa social",
+   "qualificação das partes",
+   "prazo de vigência do acordo coletivo do trabalho"
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-46",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-do-trabalho"
+  ],
+  "statement": "No que se refere a remuneração e salário, assinale a opção correta.",
+  "options": [
+   "É do empregado o ônus de provar fato modificativo que justifique a sua equiparação salarial.",
+   "A cessão de empregados exclui a equiparação salarial, ainda que os empregados cedidos exerçam a mesma função em outro órgão governamental.",
+   "A equiparação salarial não é possível nos casos de trabalho intelectual em razão da falta de critérios para aferição da questão salarial.",
+   "A equiparação salarial só será possível se o empregado e o paradigma exercerem a mesma função e desempenharem as mesmas tarefas, independentemente de os cargos terem ou não a mesma denominação.",
+   "Para se comprovar a equiparação salarial, é necessário que reclamante e paradigma estejam a serviço do mesmo estabelecimento no tempo da reclamação."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-66",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A Constituição Federal de 1988 (CF) estabelece os objetivos que devem nortear a organização da seguridade social. Com base nas disposições constitucionais relativas à matéria, assinale a opção correta.",
+  "options": [
+   "O princípio da equidade, manifestado na forma de participação no custeio, determina que os benefícios da seguridade social variem necessariamente em proporção direta às contribuições individuais de cada segurado, configurando um modelo de seguro coletivo no qual o caráter sinalagmático entre contribuição e proteção é a pedra angular da legitimidade do sistema.",
+   "O princípio da proibição do retrocesso social veda que emendas constitucionais ampliem os requisitos de elegibilidade para aposentadoria, de tal modo que os trabalhadores que ingressaram em vínculos previdenciários antes das grandes reformas constitucionais têm direito adquirido a se aposentar pelas regras vigentes à época de seu ingresso, independentemente de qualquer reforma constitucional ulterior.",
+   "A doutrina do direito previdenciário, ao analisar o princípio constitucional da universalidade, distingue uma dimensão subjetiva — denominada universalidade de cobertura —, que determina a extensão da proteção a toda a população, e uma dimensão objetiva — denominada universalidade de atendimento —, que determina que todos os eventos e contingências sociais sejam objeto de proteção pelo sistema.",
+   "A diversidade da base de financiamento constitui objetivo da seguridade social, devendo-se identificar, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social.",
+   "A gestão democrática e descentralizada da seguridade social exige que a administração dos recursos arrecadados seja realizada pela União, sem participação dos estados e municípios."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-67",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Responsável por promover alterações significativas nos regimes previdenciários brasileiros, a Emenda Constitucional (EC) n.º 103/2019",
+  "options": [
+   "estabeleceu novas regras de transição para os servidores dos regimes próprios de previdência que podem ser consideradas constitucionalmente questionáveis à luz do entendimento do STF, que reconheceu expressamente, ao examinar reformas precedentes, que o direito à aposentadoria integra o catálogo implícito de cláusulas pétreas, sendo insuscetível de substancial desvantagem por emenda constitucional.",
+   "ampliou os requisitos contributivos e etários para aposentadoria, o que, conforme o STF, viola o princípio da proibição do retrocesso social, segundo o qual é vedada qualquer medida normativa que eleve os requisitos de acesso a benefícios previdenciários, por se tratar de direitos cujo padrão de proteção historicamente alcançado é juridicamente irreversível.",
+   "instituiu, como uma das regras de transição para os segurados do Regime Geral de Previdência Social (RGPS) já filiados ao sistema antes da vigência da EC, a aposentadoria por pontos, com somatório progressivo de idade e tempo de contribuição acrescido de um ponto por ano, até atingir os limites finais estabelecidos.",
+   "fixou o equilíbrio financeiro e atuarial como parâmetro basilar da reorganização previdenciária, impondo ao legislador o dever de demonstrar, mediante nota técnica atuarial certificada, que qualquer ampliação de benefícios previdenciários não compromete a solvência do sistema, sendo formalmente inconstitucional benefício concedido sem estudo técnico que comprove a sustentabilidade da despesa no longo prazo.",
+   "determinou que as alíquotas de contribuição para o Regime Geral de Previdência Social (RGPS) fossem fixadas em percentuais uniformes para todos os segurados, independentemente da remuneração auferida, com o objetivo de simplificar o sistema de arrecadação previdenciária."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-69",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Acerca do custeio da seguridade social e das hipóteses de incidência de contribuição previstas na CF, assinale a opção correta.",
+  "options": [
+   "O princípio constitucional do equilíbrio financeiro e atuarial da seguridade social, conjugado ao argumento da reserva do possível, autoriza que, diante de comprovado desequilíbrio atuarial, o Poder Executivo suspenda temporariamente, por decreto, o reajuste dos benefícios previdenciários em curso, com o objetivo de preservar a solvência do sistema para as gerações futuras.",
+   "Segundo o STJ, a ausência de recolhimento das contribuições previdenciárias pelo empregador, quando comprovada a relação de emprego, prejudica o segurado empregado para fins de reconhecimento do tempo de contribuição caso se comprove que o trabalhador também contribuiu de forma irregular para o sistema, configurando, nesses casos, responsabilidade solidária entre empregado e empregador pelo não pagamento das contribuições devidas.",
+   "A contribuição previdenciária do trabalhador para o RGPS deve ser fixada por lei complementar, por força de exigência constitucional.",
+   "As contribuições sociais para a seguridade social previstas no texto constitucional, quando não enquadradas na modalidade residual, podem ser instituídas por lei ordinária; as contribuições residuais, que pressupõem adoção de base de cálculo e fato gerador distintos dos já previstos e têm caráter não cumulativo, demandam lei complementar.",
+   "A contribuição do empregador, da empresa e da entidade a ela equiparada para a seguridade social pode incidir apenas sobre a folha de salários e demais rendimentos do trabalho, sendo vedada sua cobrança sobre a receita, o faturamento ou o lucro da empresa."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-70",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A legislação previdenciária disciplina os benefícios por incapacidade do RGPS, estabelecendo regras específicas quanto à carência, ao período de espera, ao cálculo da renda mensal e aos direitos do segurado especial. Com base nessa disciplina, assinale a opção correta.",
+  "options": [
+   "O segurado especial não tem direito ao auxílio por incapacidade temporária, pois a legislação previdenciária reserva esse benefício exclusivamente aos segurados empregados e trabalhadores avulsos que contribuem individualmente para o sistema.",
+   "O auxílio por incapacidade temporária é devido ao segurado que ficar incapacitado para seu trabalho ou sua atividade habitual por mais de dez dias consecutivos, e sua concessão exige, em regra, o cumprimento prévio de período de carência de doze contribuições mensais.",
+   "O segurado que retornar voluntariamente ao trabalho durante o período de gozo do auxílio por incapacidade temporária ficará impedido de requerer o mesmo benefício pelo período mínimo de um ano, contado a partir da data do retorno.",
+   "A aposentadoria por incapacidade permanente será devida ao segurado que, estando ou não em gozo de auxílio por incapacidade temporária, for considerado incapaz e insuscetível de reabilitação para o exercício de atividade que lhe garanta a subsistência, sendo dispensada a carência quando o benefício decorrer de acidente de qualquer natureza ou causa.",
+   "A renda mensal da aposentadoria por incapacidade permanente corresponde, em todos os casos, a 100% do salário de benefício, não havendo hipótese legal de acréscimo sobre esse percentual, ainda que o aposentado necessite da assistência permanente de outra pessoa para as atividades cotidianas."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-71",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A legislação previdenciária estabelece prazos específicos de prescrição e decadência para as pretensões relacionadas a benefícios do RGPS. Com base nessa disciplina e na jurisprudência do STJ, assinale a opção correta.",
+  "options": [
+   "O entendimento do STJ que afasta a prescrição do fundo de direito nas relações de trato sucessivo em que a fazenda pública figure como devedora aplica-se a todos os pedidos previdenciários indistintamente, inclusive àqueles em que o próprio fundo de direito tenha sido expressamente negado pela administração pública.",
+   "A prescrição das prestações previdenciárias não alcança o fundo de direito, incidindo somente sobre as parcelas vencidas antes do quinquênio anterior ao ajuizamento da ação, quando o benefício não tiver sido expressamente negado pela autarquia previdenciária.",
+   "O prazo de decadência para a revisão do ato de concessão do benefício pode ser suspenso quando o segurado formular pedido administrativo de revisão perante a autarquia previdenciária, por analogia às causas de suspensão da prescrição previstas no ordenamento civil.",
+   "O prazo para a revisão do ato de concessão de benefício previdenciário é de cinco anos, contados do dia primeiro do mês seguinte ao do recebimento da primeira prestação ou do dia em que o segurado tomar conhecimento da decisão que indeferiu o pedido do benefício, de forma definitiva, na esfera administrativa.",
+   "As prestações previdenciárias vencidas prescrevem em dez anos, por aplicação subsidiária do prazo geral de prescrição do direito civil, dado que a legislação previdenciária não estabelece prazo específico para a hipótese."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-72",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 72,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A Lei n.º 9.717/1998 estabelece regras gerais para a organização e o funcionamento dos RPPS dos servidores públicos. Com base nas disposições dessa lei e nas demais normas aplicáveis aos RPPS, assinale a opção correta.",
+  "options": [
+   "A avaliação atuarial dos RPPS pode ser realizada a qualquer tempo, segundo a conveniência do ente federativo, não havendo periodicidade mínima obrigatória estabelecida nas normas gerais aplicáveis ao regime.",
+   "A referida lei, desde sua promulgação, impôs a adoção obrigatória do regime de capitalização financeira para todos os entes federativos, vedando de forma absoluta a utilização do regime de repartição simples.",
+   "A referida lei prevê que os municípios podem instituir RPPS independentemente da quantidade de servidores efetivos vinculados, não havendo requisito mínimo relacionado ao número de segurados para a criação ou manutenção do regime.",
+   "Os RPPS podem conceder benefícios distintos dos previstos no RGPS, desde que autorizados por lei do próprio ente federativo instituidor do regime, independentemente de previsão expressa na CF.",
+   "A referida lei veda expressamente a utilização de recursos do fundo previdenciário para o pagamento de despesas de pessoal ou de custeio em geral do ente federativo, bem como para empréstimos de qualquer natureza, inclusive a outros órgãos ou entidades do mesmo ente."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-73",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "A respeito da organização e do funcionamento dos RPPS dos estados, incluído o do estado de Alagoas, assinale a opção correta à luz das normas constitucionais e das regras gerais obrigatoriamente aplicáveis.",
+  "options": [
+   "A lei complementar estadual que reorganizou o RPPS do estado de Alagoas prevalece sobre a Portaria MTP n.º 1.467/2022 nas matérias que disciplina, por ser lei estadual formalmente superior ao ato normativo infralegal federal.",
+   "O equilíbrio financeiro e atuarial é requisito constitucional obrigatório para o RPPS, impondo a realização de avaliações atuariais periódicas para verificação da suficiência das contribuições e reservas destinadas ao pagamento dos benefícios futuros dos segurados.",
+   "As despesas com a administração do RPPS, inclusive a remuneração dos servidores que atuam na unidade gestora do regime, podem ser suportadas diretamente pelo fundo previdenciário, por serem consideradas atividades-fim do regime.",
+   "O RPPS estadual pode estabelecer teto para os benefícios de aposentadoria e pensão superior ao limite máximo do RGPS, independentemente da criação de regime de previdência complementar, desde que lei estadual assim o preveja.",
+   "Aos servidores efetivos estaduais vinculados ao RPPS é assegurado o direito a proventos de aposentadoria integrais em relação à última remuneração recebida em atividade, em qualquer hipótese, por força do princípio constitucional da irredutibilidade dos benefícios."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-75",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Certo município foi condenado ao pagamento de indenização de R$ 800 mil a João, servidor público municipal aposentado, em razão de diferenças remuneratórias. Transitada em julgado a sentença e iniciado seu cumprimento, João apresentou demonstrativo discriminado e atualizado do crédito. O município, tempestivamente, impugnou a execução sob a alegação de excesso, sustentando que os índices de correção monetária aplicados pelo exequente eram incorretos. O juízo rejeitou a impugnação, homologou os cálculos de João, arbitrou honorários advocatícios sucumbenciais e determinou a expedição de precatório. O município, discordando dos valores homologados, pretende recorrer."
+   }
+  ],
+  "statement": "Considerando a situação hipotética precedente e o sistema recursal brasileiro, assinale a opção correta.",
+  "options": [
+   "Não cabem nem apelação nem agravo de instrumento, pois a decisão que homologa cálculos em cumprimento de sentença contra a fazenda pública tem natureza de decisão interlocutória irrecorrível de imediato, devendo as insurgências do município ser veiculadas apenas em eventual impugnação aos cálculos do precatório perante o tribunal competente.",
+   "O recurso cabível é o agravo de instrumento, meio idôneo de impugnação de decisões interlocutórias proferidas nessa fase procedimental, uma vez que a decisão foi proferida no bojo do cumprimento de sentença e sem comando expresso de extinção.",
+   "O recurso cabível é o agravo de instrumento, pois a impugnação ao cumprimento de sentença foi rejeitada, hipótese em que o procedimento executivo prossegue sem extinção; se a impugnação tivesse sido acolhida, geraria pronunciamento com natureza de sentença recorrível por apelação.",
+   "O recurso de apelação será cabível somente se o município comprovar, nas razões recursais, que a decisão produziu efeitos materialmente equivalentes aos de uma sentença extintiva, cabendo ao relator, no juízo de admissibilidade, aferir a presença desse requisito antes de conhecer do recurso.",
+   "O recurso cabível é a apelação, pois a determinação de expedição de precatório encerra a fase executória, sendo os efeitos terminativos inerentes ao ato, independentemente de haver ou não comando expresso de extinção do cumprimento de sentença."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-76",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 76,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Caio propôs ação de cobrança contra o estado X, com pedido de pagamento de R$ 900 mil referente a contrato administrativo inadimplido. O valor da causa era correspondente a esse montante. Ao final, na sentença, o juiz julgou procedente o pedido de Caio e condenou o estado X ao pagamento integral da quantia. O réu, inconformado, interpôs apelação, que foi integralmente desprovida pelo tribunal de justiça do estado X, o qual, ao fazê-lo, majorou os honorários sucumbenciais fixados em primeiro grau. Irresignado, o estado X opôs embargos de declaração contra o acórdão que negara provimento à apelação, sob o argumento de omissão quanto à possibilidade de fixação dos honorários por apreciação equitativa, pois entende que o valor dos honorários fixados, calculado sobre a condenação, seria excessivo."
+   }
+  ],
+  "statement": "A partir da situação hipotética apresentada, assinale a opção correta, com base no regime jurídico dos honorários advocatícios e nos precedentes vinculantes dos tribunais superiores.",
+  "options": [
+   "Os honorários sucumbenciais fixados na fase de conhecimento e majorados em sede recursal podem ser compensados com eventuais honorários devidos pela parte autora, caso sobrevenha sucumbência recíproca em embargos de declaração, desde que a compensação não implique redução que resulte em valor inferior ao mínimo legal de 10% do valor da causa.",
+   "A fixação de honorários por apreciação equitativa é cabível quando a aplicação dos percentuais legalmente previstos resulta em valor excessivo ou desproporcional.",
+   "Os honorários recursais devidos em razão do desprovimento da apelação poderão ser majorados novamente no julgamento dos embargos de declaração opostos pelo estado X, desde que o total dos honorários ainda não tenha alcançado o limite máximo de 20% sobre o valor da condenação.",
+   "Caso os polos fossem invertidos e o estado X figurasse como exequente em execução fiscal contra Caio, não seria admitida a condenação autônoma em honorários na sentença extintiva de embargos à execução, mas apenas a majoração dos honorários já fixados na execução, que integrariam o próprio crédito executado.",
+   "No cumprimento de sentença que se seguirá ao trânsito em julgado da decisão, o estado X poderá ser condenado ao pagamento de honorários sucumbenciais, calculados à razão de 10% sobre o valor da execução, independentemente de apresentar ou não impugnação, uma vez que a condenação ao pagamento de quantia superior a pequeno valor exige a expedição de precatório."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-77",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 77,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Cada uma das opções a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada a respeito do princípio da vinculação da sentença ao pedido, um dos princípios basilares do processo civil. Com base no ordenamento jurídico brasileiro e na jurisprudência dos tribunais superiores, assinale a opção que apresenta assertiva na qual a sentença proferida pelo juízo é devidamente vinculada ao pedido feito.",
+  "options": [
+   "Bruno ajuizou ação de indenização por danos materiais, com pedido genérico, sem indicar o valor exato do prejuízo. Nesse caso, é admissível que o juízo profira sentença ilíquida, relegando à fase de liquidação a apuração do quantum debeatur, sem necessidade de justificar na decisão por que não foi possível fixar o valor desde logo e de demonstrar qualquer impossibilidade de determinação do montante ou necessidade de prova de realização demorada ou dispendiosa.",
+   "Pedro ajuizou ação de cobrança de dívida líquida e certa no valor de R$ 30.000, e o juízo, ao apreciar o mérito, entendeu que o réu deveria pagar apenas R$ 15.000, além de ter reconhecido que Pedro era credor de outra obrigação, não discutida nos autos. Nesse caso, é admissível que o juízo inclua na condenação o pagamento adicional de R$ 10.000 a título de compensação por aquela segunda relação jurídica.",
+   "Carla ajuizou ação de despejo cumulada com pedido de condenação do réu ao pagamento de aluguéis em atraso. Nesse caso, é admissível que o juízo, ao apreciar a demanda, decrete o despejo e condene o réu ao pagamento dos aluguéis devidos, bem como que acrescente à condenação o pagamento de eventual multa contratual prevista no contrato juntado aos autos, uma vez que a multa decorre naturalmente da mora.",
+   "João ajuizou ação de obrigação de fazer contra o Estado, pleiteando a sua internação compulsória em unidade especializada de saúde pública, mas, diante da omissão estatal, ele próprio custeou sua internação em clínica particular. Nesse caso, após comprovação do ônus suportado por João, é admissível que o juízo converta a obrigação de fazer em condenação do Estado ao pagamento de indenização por perdas e danos equivalente aos valores despendidos, com o objetivo de garantir a efetiva satisfação do direito material reconhecido.",
+   "Maria ajuizou ação de indenização por danos morais contra uma empresa, formulando pedido certo no valor de R$ 50.000, mas o juízo entendeu que o dano sofrido era mais grave que o alegado. Nesse caso, é admissível que o juízo condene a empresa ao pagamento de valor superior ao pleiteado, sob o fundamento de que o valor pedido seria insuficiente para a reparação integral do dano."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-78",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 78,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Em ação de execução de título extrajudicial fundada em cédula de crédito bancário, o exequente, após frustradas diversas diligências de localização de bens do executado pelos meios tradicionais, requereu ao juízo a adoção de medidas executivas atípicas consistentes na apreensão da carteira nacional de habilitação e do passaporte do devedor, bem como no bloqueio de cartões de crédito deste. O magistrado indeferiu os pedidos, sob o fundamento de que tais medidas seriam ontologicamente exageradas e inadequadas à execução destinada à satisfação de crédito pecuniário."
+   }
+  ],
+  "statement": "Considerando a situação hipotética precedente, assinale a opção correta à luz do ordenamento jurídico vigente e da jurisprudência dos tribunais superiores.",
+  "options": [
+   "A decisão do magistrado é correta, pois as medidas executivas atípicas somente são cabíveis quando o exequente demonstra, de forma inequívoca e mediante prova documental pré-constituída, que o executado oculta patrimônio de forma dolosa e fraudulenta, o que não se presume pelo simples fato de as diligências típicas terem-se revelado infrutíferas.",
+   "A decisão do magistrado é correta, dado que as medidas executivas atípicas têm natureza estritamente alternativa, e não subsidiária, em relação às medidas típicas, de modo que o exequente somente pode requerer a medida atípica após o exaurimento completo e formal de todas as modalidades expropriatórias previstas na lei processual, documentadas nos autos.",
+   "As medidas executivas atípicas, por constituírem expressão do poder geral de efetivação conferido ao juiz pelo ordenamento processual vigente, podem ser decretadas de ofício ou a requerimento da parte em qualquer fase do processo executivo, independentemente da demonstração de que as medidas típicas se mostraram insuficientes, bastando que a decisão seja fundamentada nas especificidades do caso concreto.",
+   "A decisão do magistrado está em consonância com a jurisprudência dos tribunais superiores, pois medidas executivas atípicas que impliquem restrição à liberdade de locomoção e ao crédito do executado são, por sua natureza, desproporcionais em execuções que perseguem obrigações pecuniárias, sendo reservadas exclusivamente a obrigações de fazer, de não fazer e de entregar coisa.",
+   "A adoção de medida executiva atípica em execuções cíveis regidas exclusivamente pelo Código de Processo Civil é cabível se preenchidos cumulativamente os seguintes requisitos: ponderação dos princípios da efetividade e da menor onerosidade do executado; caráter prioritariamente subsidiário da medida; fundamentação adequada às especificidades do caso; e observância dos princípios do contraditório, da proporcionalidade e da razoabilidade, inclusive quanto à vigência temporal da medida."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-79",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 79,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "A respeito das prerrogativas processuais da fazenda pública no que se refere a prazos e intimação pessoal, assinale a opção correta de acordo com o ordenamento jurídico vigente e a jurisprudência dos tribunais superiores.",
+  "options": [
+   "A prerrogativa do prazo em dobro prevista no Código de Processo Civil aplica-se apenas aos prazos legais, não incidindo sobre os prazos judiciais, dado que, ao fixá-los, o juiz deve levar em conta a condição de destinatária da fazenda pública, motivo por que, nos procedimentos dos juizados da fazenda pública, não há prazo diferenciado para os atos processuais das pessoas jurídicas de direito público.",
+   "A prerrogativa do prazo em dobro incide nos processos de controle concentrado de constitucionalidade perante o STF.",
+   "Na hipótese de ter sido proposta demanda em litisconsórcio passivo entre a fazenda pública e um particular, com procuradores distintos, e tramitar o feito em autos físicos, a fazenda pública fará jus a prazo em quádruplo para suas manifestações processuais.",
+   "A prerrogativa de intimação pessoal da fazenda pública realiza-se exclusivamente por meio eletrônico nos processos que tramitem em autos digitais, sendo admitida, nos processos físicos, a intimação por meio de ofício expedido pelo advogado da parte contrária, desde que instruído com cópia da decisão.",
+   "A legislação estabelece que, no cumprimento de sentença, a fazenda pública é intimada para apresentar impugnação em 30 dias, mas aplica-se, ainda, o benefício da contagem em dobro previsto no Código de Processo Civil, o que resulta em prazo de 60 dias, raciocínio que também se aplica aos embargos à execução fundada em título extrajudicial, cujo prazo de 30 dias também é contado em dobro."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-80",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 80,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Marcos, na condição de servidor público federal, percebia regularmente a gratificação de atividade técnica especial (GATE). Em março de 2018, foi publicada lei federal de efeitos concretos que suprimiu integralmente a GATE. Marcos continuou recebendo seus contracheques mensais, contudo sem a verba correspondente à GATE, mas não ajuizou nenhuma ação a respeito. Em abril de 2023, depois de submetido regularmente a processo administrativo disciplinar, ele foi penalizado com demissão, então contratou advogado, que propôs, em outubro de 2023, ação ordinária com pedido de reconhecimento do direito à percepção da GATE e de condenação da fazenda pública ao pagamento das parcelas não recebidas desde março de 2018. A fazenda pública apresentou contestação, arguindo prescrição."
+   }
+  ],
+  "statement": "Com base na situação hipotética precedente, nas regras aplicáveis à matéria e na jurisprudência dos tribunais superiores, assinale a opção correta acerca da solução jurídica da controvérsia.",
+  "options": [
+   "A demanda é parcialmente procedente, pois a jurisprudência do STJ autoriza a cobrança de todas as parcelas vencidas nos últimos cinco anos, e o prazo de prescrição quinquenal recomeçou a contar da data da demissão de Marcos, em abril de 2023.",
+   "A pretensão de Marcos sujeita-se à regra das prestações de trato sucessivo, de modo que a prescrição atinge apenas as parcelas vencidas antes dos cinco anos anteriores ao ajuizamento da ação, sendo integralmente devidas as parcelas dos últimos cinco anos.",
+   "A pretensão é imprescritível quanto à verba de natureza alimentar, pois verbas remuneratórias de servidores públicos federais estão subtraídas da regra geral da prescrição quinquenal.",
+   "Aplica-se o prazo trienal do Código Civil, por se tratar de ação de reparação civil, de modo que a prescrição operou em março de 2021, então a demanda ajuizada em outubro de 2023 prescreveu integralmente.",
+   "Operou-se a decadência do fundo do direito, pois a lei de efeitos concretos, ao ter suprimido a GATE em março de 2018, marcou o termo inicial do prazo quinquenal, e Marcos somente ajuizou a demanda em outubro de 2023, quando já tinham transcorrido mais de cinco anos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-81",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 81,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Juízo de primeira instância deferiu contra determinado município tutela antecipada que determinou a imediata inclusão de servidora pública em folha de pagamento com o acréscimo de vantagem remuneratória, com fundamento em precedente obrigatório do STF. Inconformada, a fazenda pública municipal avalia as medidas de impugnação disponíveis."
+   },
+   {
+    "text": "A partir da situação hipotética apresentada, julgue os itens a seguir, considerando o regime jurídico da tutela provisória contra a fazenda pública e os meios de impugnação a ela opostos."
+   },
+   {
+    "text": "I A fazenda pública pode interpor agravo de instrumento e, simultaneamente, ajuizar pedido de suspensão perante o presidente do tribunal de justiça do estado a que pertence o município, sendo vedado, no entanto, o manejo cumulativo de reclamação constitucional, pois esta ostenta natureza recursal e ensejaria a incidência da regra da singularidade."
+   },
+   {
+    "text": "II Nenhum dos meios de impugnação se mostra adequado ao caso, pois a tutela antecipada não pode ser atacada pela fazenda pública quando o provimento antecipatório se apoia em entendimento já consolidado de tribunal superior, sendo incabíveis, nesse caso, o manejo de agravo de instrumento, a suspensão e a reclamação."
+   },
+   {
+    "text": "III A fazenda pública pode interpor agravo de instrumento e, de forma simultânea, ajuizar pedido de suspensão ao presidente do tribunal de justiça do estado a que pertence o município. A reclamação somente seria cabível se a tutela provisória houvesse sido concedida em contrariedade a enunciado de súmula vinculante, a precedente obrigatório ou a decisão do STF em sede de controle concentrado de constitucionalidade, hipótese que, no caso, não se configura."
+   },
+   {
+    "text": "IV É cabível reclamação constitucional independentemente de análise sobre a base jurídica em que se fundou a concessão da tutela antecipada."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Nenhum item está certo.",
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas o item IV está certo."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-82",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 82,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "support": [
+   {
+    "text": "Determinado município firmou contrato administrativo de longa duração com uma construtora para execução de obra de infraestrutura urbana complexa. O contrato, omisso quanto à cláusula de dispute board, previu apenas arbitragem como meio de solução de controvérsias, sendo o painel arbitral instituído durante a execução da obra, antes de formalizado qualquer litígio perante o Poder Judiciário. Diante de disputas técnicas recorrentes sobre o equilíbrio econômico-financeiro do contrato e do risco de paralisação da obra, a construtora propôs ao município a inclusão no contrato, por aditivo contratual, de um comitê de resolução de disputas (CRD), na modalidade DRB (dispute review board), com funcionamento concomitante à arbitragem já instaurada. O procurador do município, após análise, levantou as seguintes objeções: (i) o CRD dependeria de previsão em lei específica para ser adotado pela administração pública, já que a ausência de previsão original no contrato impediria sua inclusão posterior; (ii) a recomendação do DRB, se aceita por ambas as partes, seria vinculante e incorporar-se-ia ao contrato, tornando desnecessária a arbitragem em relação àquele objeto; (iii) a concomitância entre o DRB e a arbitragem seria juridicamente inviável, pois o árbitro já detém jurisdição sobre a matéria e não poderia coexistir com outro mecanismo."
+   }
+  ],
+  "statement": "Assinale a opção em que são corretamente avaliadas as objeções do procurador na situação hipotética precedente, considerando o sistema multiportas de justiça, a legislação aplicável e a jurisprudência dos tribunais superiores.",
+  "options": [
+   "A objeção (i) é parcialmente correta, pois o CRD exige previsão em lei específica, mas não precisaria estar no contrato original; as objeções (ii) e (iii) são equivocadas, pois a recomendação aceita é vinculante, e a arbitragem e o CRD podem coexistir, dado que operam sobre planos distintos.",
+   "As três objeções são equivocadas: a lei não exige previsão contratual originária para o CRD; o DRB, quando aceito por ambas as partes, é vinculante e se incorpora ao contrato; e a concomitância entre DRB e arbitragem é possível, pois o CRD não exerce jurisdição.",
+   "A objeção (i) é equivocada, pois o CRD decorre da liberdade de contratar e pode ser incluído por aditivo; as objeções (ii) e (iii) são corretas, porque a arbitragem, uma vez instaurada, atrai competência exclusiva sobre o objeto litigioso, inviabilizando outro mecanismo concomitante.",
+   "A objeção (i) é equivocada, pois o ordenamento jurídico autoriza expressamente a adoção do CRD e permite sua inclusão por aditivo contratual; a objeção (ii) é correta quanto ao efeito vinculante da recomendação aceita; a objeção (iii), por sua vez, é equivocada, pois a natureza não jurisdicional do CRD permite sua coexistência com a arbitragem.",
+   "As objeções (i) e (iii) são corretas, pois a ausência de previsão originária no contrato impede a adoção posterior do CRD, e a instauração da arbitragem exclui qualquer outro meio concomitante sobre o mesmo objeto; a objeção (ii) é equivocada, pois a recomendação do DRB nunca é vinculante."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-83",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 83,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "Com base na disciplina constitucional e legal do mandado de segurança, bem como na jurisprudência dos tribunais superiores sobre o tema, assinale a opção correta.",
+  "options": [
+   "O falecimento do impetrante durante a fase de conhecimento do mandado de segurança impõe a suspensão do processo para habilitação do espólio ou dos sucessores, salvo quando o direito discutido for de natureza personalíssima, hipótese em que o processo será extinto sem resolução do mérito.",
+   "O mandado de segurança coletivo, por tutelar direitos transindividuais, é cabível para a defesa de direitos difusos, coletivos e individuais homogêneos, sendo inadmissível apenas nos casos em que a prova não seja pré-constituída.",
+   "A pessoa jurídica de direito público tem interesse recursal para impugnar sentença que tenha denegado a segurança, ainda que concorde com o resultado, quando a denegação tiver se fundado na necessidade de dilação probatória, e não na inexistência do direito invocado pelo impetrante.",
+   "O prazo de 120 dias para impetração do mandado de segurança tem natureza decadencial, sujeitando-se, portanto, às causas de interrupção e suspensão previstas no Código Civil, sendo computado apenas em dias úteis.",
+   "A desistência do mandado de segurança pelo impetrante pode ser formulada a qualquer tempo e de forma unilateral, dispensando a anuência da autoridade coatora, inclusive após a prolação de sentença de mérito."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-85",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 85,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Em determinada ação trabalhista, a fazenda pública interpôs recurso com intuito manifestamente protelatório e o julgador, de ofício, condenou-a a pagar multa de 5% do valor corrigido da causa, por litigância de má-fé, e ainda a arcar com os honorários advocatícios de 1% sobre o valor da causa. Nessa situação hipotética, o magistrado atuou de forma",
+  "options": [
+   "equivocada no que se refere à incidência da multa por litigância de má-fé cobrada sobre o valor corrigido da causa, pois a referida multa deve ser aplicada sobre o valor da causa sem correção.",
+   "acertada no que se refere à multa aplicada, inserida dentro do percentual legal.",
+   "acertada no que se refere à condenação ao pagamento dos honorários de sucumbência, fixados dentro do percentual legal.",
+   "equivocada no que se refere à condenação por litigância de má-fé, que não pode ser aplicada de ofício.",
+   "equivocada no que se refere à condenação ao pagamento dos honorários de sucumbência, que não são devidos nas ações contra a fazenda pública."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-86",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 86,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Em relação à revelia e a seus efeitos no processo trabalhista, assinale a opção correta.",
+  "options": [
+   "Se houver pluralidade de reclamados e algum deles contestar a ação, a revelia não implicará sua confissão quanto à matéria de fato.",
+   "Se as alegações de fato formuladas pelo reclamante forem verossímeis, a revelia não implicará a confissão do reclamado quanto à matéria de fato.",
+   "Se a petição inicial estiver acompanhada de instrumento que a lei considere indispensável à prova do ato, a revelia não implicará a confissão do reclamado quanto à matéria de fato.",
+   "Se o litígio versar sobre direitos disponíveis, a revelia não implicará confissão do reclamado quanto à matéria de fato.",
+   "Se o reclamado for pessoa jurídica de direito público, a revelia não implicará sua confissão quanto à matéria de fato."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-87",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 87,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Em reclamação trabalhista de rito ordinário, cada uma das partes poderá indicar",
+  "options": [
+   "até três testemunhas, ressalvando-se para a fazenda pública, contudo, o dobro dessa quantidade.",
+   "no máximo duas testemunhas, em regra.",
+   "no máximo três testemunhas, em regra.",
+   "no máximo seis testemunhas, em regra.",
+   "até duas testemunhas, ressalvando-se para a fazenda pública, contudo, o dobro dessa quantidade."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-88",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 88,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Contra a decisão monocrática de ministro do TST que nega seguimento a recurso de revista por considerar ausente a transcendência da matéria,",
+  "options": [
+   "não cabe recurso.",
+   "cabe agravo de instrumento.",
+   "cabe recurso extraordinário.",
+   "cabe agravo interno.",
+   "cabe agravo de petição."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-89",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 89,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Assinale a opção em que é denominado o ato processual que autoriza a incorporação de bem penhorado ao próprio exequente, transferindo o referido bem diretamente para o seu nome, para quitar a dívida pelo valor correspondente.",
+  "options": [
+   "arrematação",
+   "remição",
+   "avaliação",
+   "adjudicação",
+   "outorga"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-90",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 90,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "statement": "Garantida a execução, a fazenda pública apresentou embargos no prazo de cinco dias, sob a alegação de quitação da dívida, e, como prova, arrolou testemunhas. Em relação à situação hipotética apresentada, assinale a opção correta.",
+  "options": [
+   "Caso julgue necessário, o juiz poderá agendar audiência para a produção das provas, a qual deverá ser realizada no prazo de cinco dias.",
+   "Os embargos não devem ser conhecidos, pois a fazenda pública descumpriu o prazo legalmente previsto.",
+   "Quitação de dívida é matéria que não pode ser alegada em sede de embargos à execução.",
+   "Em sede de embargos à execução, não é admissível prova testemunhal.",
+   "Na justiça do trabalho, é necessário que a fazenda pública garanta a execução para apresentar embargos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-91",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 91,
+  "area": "careers",
+  "topics": [
+   "processo-do-trabalho"
+  ],
+  "support": [
+   {
+    "text": "Com base no entendimento do TST sobre a ação rescisória, julgue os seguintes itens."
+   },
+   {
+    "text": "I O prazo de decadência, na ação rescisória, conta-se do dia imediatamente subsequente ao trânsito em julgado da última decisão proferida na causa, seja de mérito ou não."
+   },
+   {
+    "text": "II O acordo homologado judicialmente tem força de decisão irrecorrível e o termo conciliatório transita em julgado na data da sua homologação judicial."
+   },
+   {
+    "text": "III O prazo decadencial para o ajuizamento da ação, quando expirado em feriados, é prorrogado até o primeiro dia útil imediatamente subsequente."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item II está certo.",
+   "Apenas o item III está certo.",
+   "Apenas os itens I e II estão certos.",
+   "Apenas os itens I e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-92",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 92,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Em relação aos crimes contra a ordem tributária, previstos na Lei n.º 8.137/1990, assinale a opção correta, considerando o entendimento do STF.",
+  "options": [
+   "O mero inadimplemento de tributo regularmente declarado pelo contribuinte configura crime contra a ordem tributária previsto na Lei n.º 8.137/1990.",
+   "O não recolhimento do ICMS cobrado do adquirente de mercadoria de forma contumaz e com dolo de apropriação não configura crime tributário.",
+   "O parcelamento do débito tributário não produz qualquer efeito na persecução penal dos crimes tributários.",
+   "O pagamento do débito tributário após o recebimento da denúncia não extingue a punibilidade dos crimes tributários previstos na Lei n.º 8.137/1990.",
+   "O crime de suprimir ou reduzir tributo mediante declaração falsa às autoridades fazendárias é um crime material e, portanto, sua tipificação pressupõe o lançamento definitivo do tributo."
+  ],
+  "answer": "E",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-93",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 93,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "A respeito da execução fiscal, assinale a opção correta, considerando as disposições da Lei n.º 6.830/1980 e o entendimento jurisprudencial do STJ.",
+  "options": [
+   "Os embargos à execução somente serão admitidos se houver garantia integral da execução em dinheiro.",
+   "Cabe exceção de pré-executividade sobre toda matéria em direito admitida.",
+   "O executado tem direito subjetivo à aceitação do bem por ele nomeado à penhora.",
+   "A Lei n.º 6.830/1980 estabelece uma ordem de preferência dos bens sobre os quais recairá a penhora ou o arresto.",
+   "Na execução fiscal, admitem-se apenas duas formas de citação do executado: pessoalmente ou por edital."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-94",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 94,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção correta em relação à prescrição intercorrente na execução fiscal, considerando o entendimento do STJ.",
+  "options": [
+   "Computa-se no prazo de prescrição intercorrente o período em que o crédito tributário esteve com a exigibilidade suspensa.",
+   "A não localização de bens penhoráveis obsta o curso do prazo de prescrição intercorrente na execução fiscal.",
+   "Não cabe fixação de honorários advocatícios quando a exceção de pré-executividade é acolhida para extinguir a execução fiscal por prescrição intercorrente.",
+   "Se o juiz suspender o curso da execução em decorrência de não ter sido localizado o devedor, não correrá o prazo de prescrição, hipótese que acarreta a suspensão da exigibilidade do crédito tributário.",
+   "A prescrição intercorrente somente pode ser reconhecida mediante requerimento do executado."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-95",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 95,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A prescrição é uma das causas de extinção do crédito tributário."
+   }
+  ],
+  "statement": "No que concerne às hipóteses de interrupção da prescrição, assinale a opção correta, de acordo com o Código Tributário Nacional (CTN) e com a jurisprudência do STJ.",
+  "options": [
+   "O pedido de parcelamento do débito, ainda que indeferido, interrompe o prazo prescricional.",
+   "A interrupção da prescrição somente pode ocorrer uma única vez durante a cobrança judicial do crédito.",
+   "Somente o protesto por meio judicial da certidão da dívida ativa interrompe a prescrição.",
+   "A prescrição para a cobrança do crédito tributário é interrompida pelo ajuizamento da execução fiscal.",
+   "A inscrição do crédito em dívida ativa interrompe a prescrição."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-96",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 96,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "No que se refere ao processo administrativo tributário, julgue os itens a seguir."
+   },
+   {
+    "text": "I É inconstitucional a exigência de depósito prévio para admissibilidade de recurso administrativo."
+   },
+   {
+    "text": "II O recurso administrativo interposto nos termos das leis regulamentares extingue o crédito tributário sob condição resolutória."
+   },
+   {
+    "text": "III A interposição de recurso administrativo impede o posterior questionamento judicial do lançamento tributário."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "A",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-97",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 97,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção em que é corretamente apresentada causa de extinção do crédito tributário, de acordo com o CTN.",
+  "options": [
+   "depósito do montante integral",
+   "moratória",
+   "anistia",
+   "compensação",
+   "isenção"
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-98",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 98,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "support": [
+   {
+    "text": "A respeito do ilícito tributário, julgue os itens a seguir, considerando a jurisprudência do STF."
+   },
+   {
+    "text": "I A multa qualificada em razão de sonegação, dolo ou fraude no percentual de 75% do débito tributário possui caráter confiscatório."
+   },
+   {
+    "text": "II As multas moratórias instituídas pela União, pelos estados, pelo Distrito Federal e pelos municípios devem observar o teto de 20% do débito tributário."
+   },
+   {
+    "text": "III Caso não haja agravantes, a multa isolada aplicada por descumprimento de obrigação acessória não pode ultrapassar 60% do valor do tributo ou do crédito tributário vinculado."
+   }
+  ],
+  "statement": "Assinale a opção correta.",
+  "options": [
+   "Apenas o item I está certo.",
+   "Apenas o item II está certo.",
+   "Apenas os itens I e III estão certos.",
+   "Apenas os itens II e III estão certos.",
+   "Todos os itens estão certos."
+  ],
+  "answer": "D",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-99",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 99,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Assinale a opção correta em relação ao ICMS, à luz do entendimento do STF.",
+  "options": [
+   "É inconstitucional a incidência do ICMS na importação realizada por pessoa física que não seja contribuinte habitual do imposto, ainda que haja previsão para tanto em lei complementar federal.",
+   "Nas operações interestaduais de fornecimento de energia elétrica destinada a consumidor final para emprego em processo de industrialização, o ICMS é devido ao estado de origem da energia.",
+   "Adotada pelo legislador estadual a técnica da seletividade em relação ao ICMS, é inconstitucional a fixação de alíquota para serviços de telecomunicação em patamar superior ao das operações em geral.",
+   "Incide ICMS na transferência de mercadorias entre estabelecimentos do mesmo titular localizados em estados distintos.",
+   "Não cabe restituição do ICMS-ST pago a maior no regime de substituição tributária para a frente quando o preço real da operação for inferior ao presumido."
+  ],
+  "answer": "C",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ },
+ {
+  "id": "pgealprocurador-2026-100",
+  "exam": "pgealprocurador",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Procurador",
+  "number": 100,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Em relação ao IBS e a seu comitê gestor, assinale a opção correta.",
+  "options": [
+   "O IBS é imposto de competência compartilhada entre União, estados, Distrito Federal e municípios.",
+   "Quanto ao IBS, cada ente federativo fixará sua alíquota própria por lei específica.",
+   "O IBS incidirá sobre as exportações.",
+   "O IBS integra a sua própria base de cálculo.",
+   "Compete ao comitê gestor decidir contencioso administrativo e representar judicialmente os entes em contencioso judicial envolvendo a cobrança do IBS."
+  ],
+  "answer": "B",
+  "source": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/E30405D8FA2DE9B7FB3214F56781A2A33187C7F96567C12916CEF4940FDB29AC.pdf",
+  "key": "https://cdn.cebraspe.org.br/concursos/PGE_AL_26/arquivos/43C3F343C215B3BCA4EC0F173722CF4F373EF03D9FE757A0EED8F48A7869A341.pdf"
+ }
+]

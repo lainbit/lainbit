@@ -1,0 +1,416 @@
+[
+ {
+  "id": "vilavelhaestecinformatica-2020-31",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os antivírus são programas que monitoram todas as possíveis vias de contaminação por arquivos maliciosos do computador, como entradas físicas, sites da Internet e downloads, escaneando-os constantemente. Uma das estratégias de funcionamento de um antivírus é através do escaneamento de partes menores do código, analisando sua execução e caso o comportamento de um arquivo seja considerado similar a de algum malware já conhecido ou que fuja do comportamento esperado este é considerado uma possível ameaça. Esta técnica é conhecida como:",
+  "options": [
+   "análise heurística.",
+   "análise central.",
+   "análise de iteração.",
+   "análise abrasiva.",
+   "análise matricial."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-32",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Fabricantes de hardware de rede atribuem um identificador único aos dispositivos que produzem com a finalidade de fazer o “controle de acesso” em diversos tipos de redes. A identificação se torna parte de equipamentos como computadores, roteadores, smartphones, tablets, impressoras de rede e diversos outros equipamento que usam comunicação em rede. Como esse identificador é conhecido?",
+  "options": [
+   "Código QR",
+   "Número IMO",
+   "Endereço MAC",
+   "Registro CAS",
+   "Código de barras"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-33",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A memória cache foi criada como uma memória complementar, ajudando a controlar e gerenciar o processamento de dados, facilitando o acesso à informação e reduzindo o tempo de execução dessa leitura. Oferece mais agilidade ao desempenho da máquina, priorizando os processamentos cruciais para o funcionamento do sistema. A memória cache funciona principalmente em conjunto com qual hardware?",
+  "options": [
+   "Monitor",
+   "Disco Flexível",
+   "Teclado",
+   "Splitter",
+   "Processador"
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-35",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quando digitamos um endereço de um site em nosso navegador ele é enviado a um servidor com uma espécie de banco de dados que relaciona o endereço \"nominal\" (google.com, por exemplo) com o endereço real (número de IP, de Internet Protocol) para poder acessá-lo. Desta forma o usuário não precisa decorar os números IP para acessar os sites na internet e a navegação se torna mais intuitiva. Este recurso é chamado de:",
+  "options": [
+   "servidor DNS.",
+   "servidor POP.",
+   "servidor FTP.",
+   "servidor NTP.",
+   "servidor RTP."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-36",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Um sistema de arquivos é a forma de organização de dados em algum meio de armazenamento de dados em massa (exemplo: discos rígidos). Sabendo interpretar o sistema de arquivos de um determinado disco, o sistema operacional pode decodificar os dados armazenados e lê-los ou gravá-los. O sistema de arquivos é armazenado em:",
+  "options": [
+   "uma variável.",
+   "uma trigger.",
+   "uma partição.",
+   "uma query.",
+   "um batch."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-37",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na informática, memória representa todos os dispositivos que podem armazenar informações, temporária ou permanentemente. Observe as seguintes afirmações sobre memórias:\nI - necessitam de energia para armazenar dados;\nII - os dados são gravados somente uma vez na fábrica;\nIII - são conhecidas como memória de acesso aleatório;\nIV - permitem a leitura e a escrita de dados;\nV - mantêm os dados após o desligamento do computador.\nQual das alternativas abaixo contém somente a(s) característica(s) correspondente(s) à memória ROM (somente de leitura)?",
+  "options": [
+   "I e III estão corretas",
+   "III e IV estão corretas",
+   "II e V estão corretas",
+   "Somente a I está correta",
+   "Somente a IV está correta"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-38",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Ao conectar um novo dispositivo a um computador, o sistema operacional poderá solicitar a instalação de um determinado tipo de arquivo. Esse arquivo é um software especializado que permite ao sistema operacional se comunicar com um componente de hardware específico (por exemplo, uma impressora ou placa gráfica), servindo como um tipo de intermediário entre ambos. Este software é conhecido como:",
+  "options": [
+   "firewall.",
+   "compactador de arquivos.",
+   "navegador.",
+   "driver.",
+   "api."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-39",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O terminal do Linux, também chamado de Shell, é um programa que recebe os comandos do usuário e os envia às camadas de baixo nível do sistema operacional. Dessa maneira podemos o caracterizar como um mecanismo de software que faz o intermédio da interação do usuário com o sistema operacional. O comando de terminal do Linux que exibe informações dos dispositivos da máquina é:",
+  "options": [
+   "Lspci.",
+   "Who.",
+   "Mkdir.",
+   "Shutdown.",
+   "Mount."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-40",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "As técnicas de codificação constituem uma parte importante da segurança digital, pois protegem dados confidenciais. Para tanto é aplicado um algoritmo para codificá-los de modo que eles não tenham mais o formato original e, portanto, não possam ser lidos. Os dados só podem ser decodificados ao formato original com o uso de uma chave específica. Esta técnica é chamada de:",
+  "options": [
+   "compactação.",
+   "criptografia.",
+   "orientação a objetos.",
+   "spoofing.",
+   "patch."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-41",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os dispositivos/softwares desenvolvidos com o propósito de aplicar políticas de segurança ao tráfego de dados entre um computador e uma rede ou entre redes, bloqueando qualquer transmissão não autorizada de informações, protegendo o sistema contra invasões e ataques de malwares é conhecido como:",
+  "options": [
+   "firewall.",
+   "spyware.",
+   "compilador.",
+   "shareware.",
+   "VPN."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-42",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A prática de utilizar ferramentas/softwares que permitam um técnico ou qualquer representante de suporte se conectar a um computador através da internet, sem se preocupar com a distância física, para realizar diagnósticos ou reparar problemas em seu sistema é chamada de:",
+  "options": [
+   "IMAP.",
+   "protocolo POP3.",
+   "resolução de endereços.",
+   "SMTP.",
+   "acesso remoto."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-43",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Por definição, CSV é um formato de arquivo que significa “comma-separated-values” (valores separados por vírgulas). Isso significa que os campos de dados indicados neste formato normalmente são separados ou delimitados por uma vírgula. Analise as seguintes afirmações sobre o formato CSV:\nI - ele armazena dados, mas não contém formatação, fórmulas ou macros;\nII - pode fazer operações nos dados;\nIII - pode se conectar a fontes de dados externas para buscar dados;\nIV - os dados também podem ser armazenados na forma de gráficos;\nV - cada registro é armazenado como uma linha de um arquivo de texto.\nIdentifique a alternativa que contenha somente a(s) caracteríticas(s) do formato CSV:",
+  "options": [
+   "I e V estão corretas.",
+   "II e III estão corretas.",
+   "II e IV estão corretas.",
+   "III e IV estão corretas.",
+   "Somente a III está correta."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-44",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Em informática, o conjunto de ligações físicas (cabos, pistas de circuitos impressos, etc.) que transmitem as informações e permitem a interligação entre os dispositivos (CPU, memória, placa de vídeo) é denominado:",
+  "options": [
+   "cruzamento.",
+   "comutador.",
+   "concentrador.",
+   "barramento.",
+   "cluster."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-46",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A manutenção preventiva garante uma vida útil maior e um melhor funcionamento dos dispositivos, evitando, por exemplo, o mau funcionamento do software ou a perda de componentes importantes, como processadores e discos rígidos. Identifique a alternativa que contenha a recomendação INCORRETA de manutenção preventiva.",
+  "options": [
+   "Verificação e remoção de vírus e softwares maliciosos",
+   "Atualização dos drivers de dispositivos",
+   "Remoção do excesso de poeira das entradas e saídas de ar",
+   "Remoção da pasta térmica do processador",
+   "Limpeza de arquivos temporários do computador"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-47",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Uma rede de informática é constituída por computadores conectados entre eles graças às linhas de comunicação e elementos de hardware. O termo topologia ou mais especificamente topologia da rede, diz respeito ao layout físico da rede, ou seja, como os computadores, cabos e outros componentes estão ligados na rede. Qual das alternativas abaixo NÃO representa um tipo de topologia física de rede?",
+  "options": [
+   "Ponto a ponto",
+   "Barramento",
+   "Iterativa",
+   "Anel",
+   "Malha"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-48",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O envio em massa de mensagens eletrônicas de forma não autorizada que ocorrem em diversas modalidades de mensagens e meios de envio, desde mensagens por e-mail (correio eletrônico) até serviços telefônicos de mensagens curtas (SMS), cujo conteúdo geralmente possui propagandas indesejadas, códigos maliciosos e vírus diversos é conhecido como:",
+  "options": [
+   "spam.",
+   "irc.",
+   "cookie.",
+   "patch.",
+   "ping."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-49",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os dispositivos de entrada e saída (E/S) ou input/output (I/O) são também denominados periféricos. Estes dispositivos poderão estar na periferia (em torno) do computador ou dentro do próprio gabinete e permitem a interação do computador com o usuário, possibilitando a entrada e/ou a saída de dados. Observe as seguintes afirmações sobre periféricos:\nI - O mouse é um dispositivo de saída;\nII - o disco rígido é um dispositivo de entrada e saída;\nIII - o teclado é um dispositivo de entrada;\nIV - a caixa de som é um dispositivo de entrada;\nV - o scanner é um dispositivo de saída;\nIdentifique a alternativa que contenha somente a(s) característica(s) corretas sobre os dispositivos acima:",
+  "options": [
+   "I e IV estão corretas.",
+   "I e V estão corretas.",
+   "II e III estão corretas.",
+   "IV e V estão corretas.",
+   "Somente a V está correta."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ },
+ {
+  "id": "vilavelhaestecinformatica-2020-50",
+  "exam": "vilavelhaestecinformatica",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Técnico de Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Quando é necessário recuperar computadores de erros críticos ou irrecuperáveis, ou até mesmo melhorar o desempenho dos mesmos, um dos recursos utilizados é apagar de forma definitiva todas as informações (arquivos e sistema operacional) contidas em seu dispositivo de armazenamento. Este procedimento é conhecido como:",
+  "options": [
+   "escalonamento.",
+   "compilação.",
+   "mapeamento.",
+   "conversão.",
+   "formatação."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-155.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-3-retif.pdf"
+ }
+]

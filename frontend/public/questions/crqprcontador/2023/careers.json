@@ -1,0 +1,232 @@
+[
+ {
+  "id": "crqprcontador-2023-9",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com referência no capítulo dos direitos sociais previstos na Constituição Federal, analise as assertivas abaixo:\nI. Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.\nII. É assegurado o direito de greve, e os abusos cometidos sujeitam os responsáveis às penas da lei.\nIII. A licença à gestante com duração de cento e vinte dias é direito dos trabalhadores urbanos e rurais.\nQuais estão corretas?",
+  "options": [
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-15",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição “Ana não foi à escola e Mateus não foi ao médico” é:",
+  "options": [
+   "Ana foi à escola e Mateus foi ao médico.",
+   "Ana foi à escola ou Mateus não foi ao médico.",
+   "Ana não foi à escola ou Mateus não foi ao médico.",
+   "Ana foi à escola e Mateus não foi ao médico.",
+   "Ana foi à escola ou Mateus foi ao médico."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-16",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma escola perguntou a 160 pais de alunos do Ensino Fundamental quais eram as principais atividades que eles faziam com seus filhos no final de semana. O resultado foi:\n• 80 pais responderam que fazem esportes com seus filhos no final de semana.\n• 84 pais responderam que assistem a filmes com seus filhos no final de semana.\n• 92 pais responderam que passeiam com seus filhos no final de semana.\n• 37 pais responderam que assistem a filmes e fazem esportes com seus filhos no final de semana.\n• 49 pais responderam que passeiam e assistem a filmes com seus filhos no final de semana.\n• 37 pais responderam que passeiam e fazem esportes com seus filhos no final de semana.\n• 17 pais responderam que assistem a filmes, fazem esportes e passeiam com seus filhos no final de semana.\nDe acordo com essas informações, é correto afirmar que:",
+  "options": [
+   "15 pais responderam que não realizam nenhuma dessas atividades.",
+   "15 pais responderam que apenas assistem a filmes com seus filhos no final de semana.",
+   "Todos os pais responderam que fazem esportes, passeiam e assistem a filmes com seus filhos no final de semana.",
+   "Somente 60 pais fazem duas atividades com seus filhos no final de semana.",
+   "25 pais responderam que apenas passeiam com seus filhos no final de semana."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-19",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A funcionalidade do Google Chrome que permite navegar na internet sem deixar rastros de navegação, como histórico, cookies e arquivos temporários, é chamada de Modo:",
+  "options": [
+   "De Segurança.",
+   "De Privacidade.",
+   "Oculto.",
+   "Anônimo.",
+   "De Navegação Segura."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-21",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "“É a técnica de cumprimento de competências administrativas por meio de órgãos públicos despersonalizados e sem divisões internas” (Mazza, 2022). Esse é o conceito de:",
+  "options": [
+   "Centralização.",
+   "Descentralização.",
+   "Coordenação.",
+   "Concentração.",
+   "Desconcentração."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-22",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Conforme o artigo 6º, XXI, alínea a, da Lei nº 14.133/2021, o ___________________ pode ser definido como “todo serviço de engenharia que tem por objeto ações, objetivamente padronizáveis em termos de desempenho e qualidade, de manutenção, de adequação e de adaptação de bens móveis e imóveis, com preservação das características originais dos bens”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "serviço especial de engenharia",
+   "serviço comum de engenharia",
+   "termo de referência",
+   "estudo técnico preliminar",
+   "serviço técnico não especializado"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-23",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No dia a dia da gestão pública, e em atendimento à Lei de Licitações, há procedimentos e condutas que devem ser necessariamente observados para assegurar a lisura, a higidez e a isonomia de um certame. Nesse sentido, analise as assertivas abaixo:\nI. O desatendimento de exigências meramente formais, que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta, não importará seu afastamento da licitação ou a invalidação do processo.\nII. A prova de autenticidade de cópia de documento público ou particular poderá ser feita perante agente da Administração, mediante apresentação de original ou de declaração de autenticidade por advogado, sob sua responsabilidade pessoal.\nIII. Os atos serão preferencialmente em meio físico, de forma a permitir que sejam produzidos, comunicados, armazenados e validados por período não inferior a 5 anos.\nQuais estão INCORRETAS?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-24",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Ministério da Saúde realizou uma série de procedimentos licitatórios para contratação de serviços e obras imprescindíveis ao regular funcionamento do Sistema Único de Saúde (SUS), fundamentando e motivando a urgência e necessidade de redução dos prazos mínimos estabelecidos na Lei de Licitações. Com base nessas informações, qual é o menor prazo possível, em dias úteis, para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, quando o regime de execução for de contratação integrada?",
+  "options": [
+   "5.",
+   "15.",
+   "30.",
+   "45.",
+   "60."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-25",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A NBC TG 27 (R4) estabelece o tratamento contábil para ativos imobilizados, de forma que os usuários das demonstrações contábeis possam discernir a informação sobre o investimento da entidade em seus ativos imobilizados, bem como suas mutações. Assinale a alternativa correta quanto ao tratamento contábil e registro desses itens.",
+  "options": [
+   "Segundo o princípio de reconhecimento, a entidade reconhece no valor contábil de um item do ativo imobilizado os custos da manutenção periódica do item.",
+   "O reconhecimento dos custos no valor contábil de um item do ativo imobilizado não cessa quando o item está no local e nas condições operacionais pretendidas pela administração.",
+   "O custo de ativo construído pela própria empresa determina-se utilizando princípios diversos daqueles de um ativo adquirido.",
+   "Sobressalentes, peças de reposição, ferramentas e equipamentos de uso interno são necessariamente classificados como ativo imobilizado.",
+   "Um item do ativo imobilizado que seja classificado para reconhecimento como ativo deve ser mensurado pelo seu custo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ },
+ {
+  "id": "crqprcontador-2023-26",
+  "exam": "crqprcontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base na NBC TG 29 (R2), que estabelece o tratamento contábil e as respectivas divulgações relacionados aos ativos biológicos e aos produtos agrícolas, assinale a alternativa que apresenta apenas exemplos de ativos biológicos.",
+  "options": [
+   "Gado de leite, lã e algodão colhido.",
+   "Plantação de árvores para madeira, gado de leite e árvore frutífera.",
+   "Queijo, vinho e presunto.",
+   "Árvore frutífera, queijo e plantação de árvores para madeira.",
+   "Chá, fruta colhida e gado de leite."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0776.007_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=776"
+ }
+]

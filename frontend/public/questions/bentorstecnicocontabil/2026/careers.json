@@ -1,0 +1,117 @@
+[
+ {
+  "id": "bentorstecnicocontabil-2026-31",
+  "exam": "bentorstecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Com base na ITG 2000 (R1) – Escrituração Contábil, analise as assertivas abaixo e assinale a alternativa correta.\nI. A escrituração contábil deve ser feita em língua portuguesa e em moeda corrente nacional, observando-se a forma contábil, a ordem cronológica de dia, mês e ano, sem espaços em branco, entrelinhas, borrões, rasuras ou emendas.\nII. A escrituração contábil deve registrar os atos e fatos administrativos que provoquem ou possam vir a provocar alterações no patrimônio da entidade.\nIII. A escrituração contábil deve ser realizada com base em documentos de origem interna ou externa, idôneos, que comprovem os atos e fatos administrativos.\nQuais estão corretas?",
+  "options": [
+   "Todas as assertivas estão corretas.",
+   "Todas as assertivas estão incorretas.",
+   "Apenas a assertiva III está correta.",
+   "Apenas as assertivas I e II estão corretas.",
+   "Apenas as assertivas II e III estão corretas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1050.025_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1050/publico/1050_Edital_10-2026_GabaritosDefinitivosdasProvasTO_Conc0111_69b984091b9c6.pdf"
+ },
+ {
+  "id": "bentorstecnicocontabil-2026-32",
+  "exam": "bentorstecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, Lei das Licitações, analise as seguintes assertivas:\nI. Não poderá disputar licitação ou participar da execução de contrato, direta ou indiretamente, aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação.\nII. Os atos praticados no processo licitatório são públicos, ressalvadas as hipóteses de informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado, na forma da lei.\nIII. Os itens de consumo adquiridos para suprir as demandas das estruturas da Administração Pública deverão ser de qualidade comum, não superior à necessária para cumprir as finalidades às quais se destinam, vedada a aquisição de artigos de luxo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1050.025_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1050/publico/1050_Edital_10-2026_GabaritosDefinitivosdasProvasTO_Conc0111_69b984091b9c6.pdf"
+ },
+ {
+  "id": "bentorstecnicocontabil-2026-33",
+  "exam": "bentorstecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Com base na Lei nº 11.079/2004, que trata da parceria público-privada, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) A Lei institui normas gerais para licitação e contratação de parceria público-privada no âmbito dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.\n( ) Parceria público-privada é o contrato administrativo de concessão, na modalidade patrocinada ou administrativa.\n( ) É vedada a celebração de contrato de parceria público-privada cujo período de prestação do serviço seja inferior a 5 anos.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – V – F.",
+   "V – F – F.",
+   "V – V – F.",
+   "V – V – V.",
+   "F – F – V."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1050.025_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1050/publico/1050_Edital_10-2026_GabaritosDefinitivosdasProvasTO_Conc0111_69b984091b9c6.pdf"
+ },
+ {
+  "id": "bentorstecnicocontabil-2026-34",
+  "exam": "bentorstecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma empresa comercial apresentou as seguintes informações no mês de abril:\n• Estoque inicial: R$ 18.000.\n• Compras de mercadorias: R$ 62.000.\n• Devoluções de compras: R$ 7.000.\n• Fretes sobre compras: R$ 5.000.\n• Estoque final: R$ 21.000.\nCom base nesses dados, determine o Custo das Mercadorias Vendidas (CMV).",
+  "options": [
+   "R$ 57.000.",
+   "R$ 59.000.",
+   "R$ 62.000.",
+   "R$ 64.000.",
+   "R$ 67.000."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1050.025_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1050/publico/1050_Edital_10-2026_GabaritosDefinitivosdasProvasTO_Conc0111_69b984091b9c6.pdf"
+ },
+ {
+  "id": "bentorstecnicocontabil-2026-40",
+  "exam": "bentorstecnicocontabil",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Sobre o Patrimônio Líquido, analise as assertivas a seguir:\nI. Representa a participação residual nos ativos da entidade após a dedução de todos os seus passivos.\nII. É composto por capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.\nIII. As receitas e despesas reconhecidas no resultado do exercício integram diretamente o Patrimônio Líquido, independentemente da apuração do lucro ou prejuízo do período.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/1050.025_CE_Tecnico_em_Contabilidade_NM_DT_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/1050/publico/1050_Edital_10-2026_GabaritosDefinitivosdasProvasTO_Conc0111_69b984091b9c6.pdf"
+ }
+]

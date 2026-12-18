@@ -1,0 +1,117 @@
+[
+ {
+  "id": "esteiorscontador-2022-43",
+  "exam": "esteiorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "As características qualitativas da informação contábil representam, junto a outros aspectos, a base para a elaboração das demonstrações contábeis e financeiras. Considerando as características qualitativas da informação contábil, indique qual das alternativas a seguir apresenta apenas características qualitativas fundamentais.",
+  "options": [
+   "Materialidade e relevância.",
+   "Representação fidedigna e comparabilidade.",
+   "Relevância e representação fidedigna.",
+   "Materialidade e comparabilidade.",
+   "Comparabilidade e relevância."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.010_CE_Contador_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorscontador-2022-44",
+  "exam": "esteiorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Dentre os princípios fundamentais da contabilidade, existe um que orienta sobre a autonomia patrimonial da entidade e a separação dos patrimônios da empresa e de seus proprietários. Assinale, entre as alternativas a seguir, qual o princípio correspondente à descrição aqui mencionada.",
+  "options": [
+   "Entidade.",
+   "Continuidade.",
+   "Oportunidade.",
+   "Competência.",
+   "Prudência."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.010_CE_Contador_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorscontador-2022-45",
+  "exam": "esteiorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "O balanço patrimonial representa um dos principais demonstrativos contábeis. É composto por ativo, passivo e patrimônio líquido. Considerando a teoria das partidas dobradas, existem algumas situações possíveis para essa composição. Assinale a alternativa que indica situação patrimonial negativa.",
+  "options": [
+   "Ativo > passivo.",
+   "Passivo < patrimônio líquido.",
+   "Ativo < passivo.",
+   "Patrimônio líquido = ativo.",
+   "Ativo = passivo."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.010_CE_Contador_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorscontador-2022-46",
+  "exam": "esteiorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Os indicadores financeiros representam uma das principais ferramentas para a análise das demonstrações contábeis. Por meio deles, é possível verificar aspectos relacionados a liquidez, endividamento, rentabilidade, entre outros. Considerando esse contexto, assinale a alternativa que indique o índice que corresponde à seguinte fórmula: (ativo circulante – estoques) / passivo circulante.",
+  "options": [
+   "Participação de capital de terceiros.",
+   "Liquidez geral.",
+   "Margem líquida.",
+   "Liquidez seca.",
+   "Liquidez imediata."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.010_CE_Contador_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ },
+ {
+  "id": "esteiorscontador-2022-49",
+  "exam": "esteiorscontador",
+  "year": 2022,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Para que um determinado item patrimonial seja classificado como um passivo, dentre outros aspectos, é necessário que seja uma obrigação presente que exista como resultado de eventos passados. No entanto, a obrigação presente existe como resultado de eventos passados somente se:\nI. A entidade já tiver obtido benefícios econômicos ou tomado uma ação.\nII. Como consequência, a entidade terá ou poderá ter que transferir um recurso econômico que, de outro modo, não teria que transferir.\nIII. A entidade já tiver realizado a transferência do recurso em decorrência do benefício obtido.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0642.010_CE_Contador_NS_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=642"
+ }
+]

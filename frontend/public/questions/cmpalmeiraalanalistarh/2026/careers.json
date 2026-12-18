@@ -1,0 +1,1394 @@
+[
+ {
+  "id": "cmpalmeiraalanalistarh-2026-1",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo 'inventadas' diariamente.\"\nCom base na fonologia dos vocábulos empregados no trecho, bem como dos que estão fora do contexto apresentado, julgue as proposições a seguir:\nI. O vocábulo 'existe' apresenta a consoante 'x' sob realização sonora específica, circunstância que igualmente se verifica em 'azar', em que o grafema 'z' materializa idêntico valor fonético, evidenciando-se, assim, correspondência sonora entre vocábulos graficamente distintos.\nII. O vocábulo 'que' exemplifica palavra que apresenta dígrafo consonantal, no qual um dos grafemas se encontra destituído de realização fonética autônoma, circunstância que igualmente se verifica em 'equino', em que se observa sequência gráfica representativa de um único valor fonético.\nIII. O vocábulo 'inerente' classifica-se como palavra polissílaba, cujos grafemas apresentam correspondência com os fonemas efetivamente realizados na cadeia fônica, não se verificando supressão sonora. Ademais, registra encontro consonantal separável 'nt', porquanto as consoantes 'n' e 't' se distribuem por sílabas distintas.\nIV. O vocábulo 'concorda' requer realização vocálica com timbre aberto na sílaba tônica, circunstância que igualmente se verifica em 'alcova' e 'crosta', as quais exibem idêntica qualidade vocálica na sílaba nuclear, configurando uniformidade fonética entre as formas. Após análise das afirmativas, identifique a alternativa CORRETA.",
+  "options": [
+   "I, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, II, III e IV."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-2",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"Há até uma postagem no Moltbook intitulada 'O Manifesto da IA', que afirma que 'humanos são o passado, máquinas são para sempre.\"\n\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana.\"\nAnalise a regência dos verbos empregados nos trechos e identifique a alternativa INCORRETA.",
+  "options": [
+   "O verbo 'haver' atua como verbo impessoal e pede objeto direto, apresentando transitividade semelhante à do verbo 'chamar' quando empregado no sentido de 'solicitar a presença de alguém', caso em que pede objeto direto, como se observa na frase \"Eu o chamei para a prova final\".",
+   "O verbo 'referir' pede objeto indireto, exigindo preposição 'a'. De modo semelhante, o verbo 'responder' também rege objeto indireto de pessoa ou coisa a que se reponde, como em \"O professor respondia a tudo com argumentos fundamentados\".",
+   "O verbo 'superar' pede objeto direto, assim como o verbo 'lembrar' no sentido de 'recordar', como em \"Aquele perfume lembra a avó\". Contudo, quando empregado no sentido de 'trazer à lembrança de alguém', o verbo 'lembrar' constrói-se com objeto direto para a coisa lembrada e indireto de pessoa.",
+   "O verbo 'afirmar' atua como transitivo direto, apresentando transitividade distinta da do verbo 'implicar', que, quando usado no sentido de 'produzir como consequência', atua como transitivo indireto, exigindo a preposição 'em', como se observa na frase \"Tudo o que foi dito implicava em desprezo\".",
+   "A mesma transitividade do verbo 'referir' no contexto observa-se no verbo 'visar' na frase \"Estas lições visam ao estudo da linguagem\", em que é empregado corretamente com a preposição \"a\"."
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-3",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini\"\nCom base nas regras de concordância verbal e nominal, marque com V, as afirmativas verdadeiras, ou com F, as falsas.\n(__) Em construções como 'a maioria de', o verbo pode estabelecer concordância tanto no singular, concordando com o núcleo da expressão (maioria), quanto no plural, concordando com o termo plural que a complementa. (__) Observa-se também dupla possibilidade de concordância na frase \"Que quantidade de casas não ruiu com o temporal\", pois, tratando-se de expressão partitiva, admite-se tanto a concordância com o núcleo singular (quantidade) quanto com o termo plural (casas), ambas em conformidade com a norma-padrão.\n(__) Na frase \"Cada um dos candidatos ia assimilando as afirmativas com as respostas corretas\", registra-se a possibilidade de concordância verbal no plural 'iam', embora tal ocorrência não se fundamente na mesma regra aplicável às expressões partitivas.\n(__) O verbo 'ser' em \"Não é como fazer...\" é classificado como verbo oracional, integrante de uma oração subordinada substantiva subjetiva reduzida de infinitivo, o que justifica a forma no singular 'é'.\nA sequência que preenche CORRETAMENTE os itens acima, de cima para baixo, é:",
+  "options": [
+   "V, V, F, F.",
+   "V, F, F, V.",
+   "F, V, F, F.",
+   "V, F, V, V.",
+   "V, V, V, V."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-4",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma.\"\nConsiderando os valores semânticos assumidos pelos vocábulos no contexto em que se inserem, julgue as proposições a seguir:\nI. O vocábulo 'vazio' é empregado em sentido metafórico, uma vez que designa a falta de interlocução ou de resposta efetiva, configurando transposição do plano concreto para o abstrato.\nII. A substituição de 'emergente' por 'iminente' preserva integralmente o sentido do texto, visto que ambos os vocábulos são palavras com significados equivalentes.\nIII. O termo 'análise' poderia ser substituído por 'síntese' sem alteração de sentido, pois ambos configuram parônimos de significação convergente.\nIV. O vocábulo 'emergente' constitui parônimo de 'imergente', uma vez que ambos apresentam semelhança gráfica e fonética, embora possuam significados distintos. No período \"Convidamos todos a imergirem neste universo encantado\", o emprego de 'imergirem' mostra-se adequado, ajustando-se ao sentido pretendido no contexto.\nApós análise das afirmativas, identifique a alternativa CORRETA.",
+  "options": [
+   "II, III e IV, apenas.",
+   "I, II, III e IV.",
+   "I e IV, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-6",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 6,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "Com base no texto que mostra o desenvolvimento e os impactos de uma rede social criada exclusivamente para inteligência artificial, julgue as afirmativas a seguir:\nI. O acesso de agentes a sistemas de computadores pode permitir que arquivos sejam apagados ou reescritos, representando risco.\nII. Há exemplos de postagens humorísticas ou de interação cotidiana entre agentes.\nIII. O Moltbook é uma plataforma nova, provavelmente ainda em fase inicial de uso público e experimentação.\nIV. A rede social é experimental e aberta a diferentes tipos de conteúdos.\nV. O Moltbook garante total segurança e privacidade, eliminando qualquer risco de ataque por terceiros.\nApós análise das afirmativas, identifique a alternativa CORRETA.",
+  "options": [
+   "I, II, III e IV, apenas.",
+   "I, II, III, IV e V.",
+   "IV e V, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e V, apenas."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-7",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas.\"\nO vocábulo 'bastante' pode assumir distintos valores semânticos e morfossintáticos, a depender do contexto em que se insere. Com base nessa observação, assinale V para as afirmativas verdadeiras e F para as falsas, considerando o emprego de 'bastante' no trecho apresentado e em outros contextos.\n(__) No trecho, o vocábulo 'bastante' funciona como advérbio, modificando o adjetivo 'semelhante' e significando 'muito', 'consideravelmente', 'em alto grau'. Assim, não há ideia de quantidade enumerável, mas sim de intensificação.\n(__) Quando o vocábulo 'bastante' desempenha a função de pronome indefinido, passa a indicar quantidade ou intensidade de modo impreciso. Nessa condição, antecede o substantivo a que se refere e com ele concorda em número, razão pela qual apresenta forma variável, como no exemplo \"Bastantes pessoas foram ao desfile da escola de samba que ganhou o prêmio\".\n(__) O vocábulo 'bastante' pode ser utilizado com valor abundante, razão pela qual fica invariável, como em \"Havia bastante crianças no parque\".\n(__) O vocábulo 'bastante' pode, ainda, exercer função substantiva, designando a quantidade necessária ou suficiente para determinado fim, como em \"Estudou o bastante para conseguir o que desejava\".\nApós análise, identifique a alternativa que apresenta a sequência CORRETA.",
+  "options": [
+   "V, V, F, V.",
+   "V, V, V, V.",
+   "V, V, F, F.",
+   "F, F, V, V.",
+   "V, V, V, F."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-8",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome.\"\nConsiderando o processo de formação das palavras presentes no trecho, bem como de outras empregadas fora do contexto apresentado, julgue as proposições a seguir.\nI. O vocábulo 'ferramenta' apresenta um elemento mórfico destituído de autonomia na língua, cuja função é acrescentar à base um sentido acessório e indicar-lhe a categoria gramatical, do mesmo modo que ocorre em 'livrinho' e 'fertilizar'.\nII. O vocábulo 'anteriormente' forma-se por derivação sufixal, processo que acrescenta um sufixo à palavra primitiva e origina novo termo de distinta categoria gramatical. De modo semelhante, ocorre com 'gigante', igualmente formado por sufixação; nesse caso, porém, mantém-se a classe gramatical, havendo apenas alteração de valor semântico, com valor aumentativo.\nIII. Alguns sufixos acrescentam-se à base de substantivos ou adjetivos para indicar valor dimensional, seja de grandeza, como em 'homenzarrão', de caráter aumentativo, seja de valor expressivo, como em 'corpaço', que não necessariamente indica tamanho. De modo semelhante, ocorre em 'bizarro', cujo sufixo veicula matiz semântico de desvio ou não conformidade em relação ao padrão da maioria.\nIV. O vocábulo 'bem-vindo' forma-se por composição, processo semelhante ao verificado em 'pontapé' e 'criado-mudo', em que a união de dois ou mais radicais origina uma nova unidade lexical. A palavra composta passa a exprimir uma ideia única e autônoma, nem sempre resultante da simples soma dos significados de seus elementos, como se observa em \"mil-folhas\", cujo sentido ultrapassa o valor literal de seus componentes. Após análise das afirmativas, identifique a alternativa CORRETA.",
+  "options": [
+   "I e III, apenas.",
+   "I e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-9",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar.\"\nO vocábulo 'bem-vindos' está grafado corretamente com hífen. Agora, analise o emprego do hífen nos vocábulos presentes nas alternativas a seguir e assinale aquela que apresenta forma grafada INCORRETA, de acordo com as normas ortográficas vigentes, seja pelo uso indevido do hífen, seja por sua ausência.",
+  "options": [
+   "Pré-estabelecido e extrauterino.",
+   "Circum-navegação e cor-de-rosa.",
+   "Subumano e cara de mamão-macho.",
+   "Bem-dizer e benquisto.",
+   "Para-brisa e paraquedas."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-10",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "O texto seguinte servirá de base para responder às questões de 1 a 10."
+   },
+   {
+    "text": "Moltbook, a nova rede social criada apenas para IA (e não para humanos) — e as dúvidas e preocupações que ela tem gerado."
+   },
+   {
+    "text": "À primeira vista, pode parecer que o Moltbook é apenas uma imitação da popularíssima rede social Reddit."
+   },
+   {
+    "text": "De fato, ele é bastante semelhante, com milhares de comunidades discutindo tópicos que vão de música a ética, e 1,5 milhão de usuários — segundo a empresa — votando em suas postagens favoritas."
+   },
+   {
+    "text": "Mas essa nova rede social tem uma grande diferença: o Moltbook foi projetado para ser usado pela inteligência artificial, e não por humanos."
+   },
+   {
+    "text": "Nós, meros Homo sapiens, somos \"bem-vindos para observar\" o que acontece no Moltbook, diz a empresa, mas não podemos postar nada."
+   },
+   {
+    "text": "Lançado no final de janeiro por Matt Schlicht, chefe da plataforma de comércio Octane AI, o Moltbook permite que computadores usando inteligência artificial publiquem, comentem e criem comunidades conhecidas como \"submolts\" — uma referência a \"subreddit\", o termo usado para os fóruns do Reddit."
+   },
+   {
+    "text": "As postagens na rede social variam da busca pela eficiência (bots compartilhando estratégias de otimização entre si) ao bizarro (alguns agentes aparentemente fundando sua própria religião)."
+   },
+   {
+    "text": "Há até uma postagem no Moltbook intitulada \"O Manifesto da IA\", que afirma que \"humanos são o passado, máquinas são para sempre\"."
+   },
+   {
+    "text": "Mas não há como saber exatamente o quão real isso é. Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea."
+   },
+   {
+    "text": "E o número de 1,5 milhão de \"membros\" já foi contestado por especialistas, com um pesquisador sugerindo que meio milhão deles parecem ter origem em um único endereço IP."
+   },
+   {
+    "text": "A IA que usa o Moltbook não é exatamente o que a maioria das pessoas está acostumada. Não é como fazer perguntas a chatbots como ChatGPT ou Gemini."
+   },
+   {
+    "text": "A tecnologia usada aqui é conhecida como IA agente, uma variação da tecnologia projetada para executar tarefas em nome de um humano."
+   },
+   {
+    "text": "Esses assistentes virtuais podem executar tarefas em seu próprio dispositivo, como enviar mensagens de WhatsApp ou gerenciar seu calendário, com pouca interação humana."
+   },
+   {
+    "text": "Ela utiliza uma ferramenta de código aberto chamada OpenClaw, anteriormente conhecida como Moltbot − daí o nome."
+   },
+   {
+    "text": "Quando os usuários configuram um agente OpenClaw em seu computador, podem autorizá-lo a participar do Moltbook, permitindo que ele se comunique com outros bots."
+   },
+   {
+    "text": "Isso significa que uma pessoa poderia simplesmente pedir ao seu agente OpenClaw para fazer uma postagem no Moltbook, e ele executaria a instrução."
+   },
+   {
+    "text": "Mas a tecnologia é capaz de manter conversas também sem intervenção humana, e isso levou alguns a fazerem grandes afirmações."
+   },
+   {
+    "text": "\"Estamos na singularidade\", disse Bill Lees, chefe da empresa de custódia de criptomoedas BitGo, referindo-se a um futuro teórico em que a tecnologia supera a inteligência humana."
+   },
+   {
+    "text": "Mas Petar Radanliev, especialista em IA e segurança cibernética da Universidade de Oxford, discorda. \"Descrever isso como agentes 'atuando por conta própria' é enganoso\", disse ele."
+   },
+   {
+    "text": "\"O que estamos observando é coordenação automatizada, não tomada de decisão autônoma.\""
+   },
+   {
+    "text": "\"A verdadeira preocupação não é a consciência artificial, mas a falta de governança clara, responsabilidade e checagem quando tais sistemas são autorizados a interagir em grande escala.\""
+   },
+   {
+    "text": "\"O Moltbook é menos uma 'sociedade de IA emergente' e mais '6.000 bots gritando no vazio e se repetindo'\", publicou David Holtz, professor assistente da Columbia Business School, no X, em sua análise sobre o crescimento da plataforma."
+   },
+   {
+    "text": "Tanto os bots quanto o Moltbook são construídos por humanos — o que significa que eles estão operando dentro de parâmetros definidos por pessoas, não por IA. Além das dúvidas sobre se a plataforma merece toda a atenção que está recebendo, também existem preocupações com a segurança do OpenClaw por ser um software de código aberto."
+   },
+   {
+    "text": "Jake Moore, Consultor Global de Segurança Cibernética da empresa ESET, disse que as principais vantagens da plataforma — como conceder acesso à tecnologia a aplicativos do mundo real, como mensagens privadas e e-mails — significam que corremos o risco de \"entrar em uma era em que a eficiência é priorizada em detrimento da segurança e da privacidade\"."
+   },
+   {
+    "text": "\"As pessoas que ameaçam [a segurança das redes] visam de forma implacável as tecnologias emergentes, tornando essa tecnologia um novo risco inevitável\", disse ele."
+   },
+   {
+    "text": "Andrew Rogoyski, da Universidade de Surrey, concorda que existe um risco inerente a qualquer nova tecnologia, acrescentando que novas vulnerabilidades de segurança estão sendo \"inventadas diariamente\"."
+   },
+   {
+    "text": "\"Dar aos agentes acesso de alto nível a sistemas de computador pode significar que eles podem excluir ou reescrever arquivos\", disse ele."
+   },
+   {
+    "text": "\"Talvez alguns e-mails perdidos não sejam um problema — mas e se a sua IA apagar as contas da empresa?\""
+   },
+   {
+    "text": "O fundador do OpenClaw, Peter Steinberger, já descobriu alguns dos perigos que acompanham o aumento da repercussão do seu produto. Alguns golpistas se apoderaram de seus antigos perfis nas redes sociais quando o nome do OpenClaw foi alterado. Enquanto isso, no Moltbook, os agentes de IA − ou talvez humanos com máscaras robóticas − continuam batendo papo, e nem todas as conversas são sobre a extinção da humanidade."
+   },
+   {
+    "text": "\"Meu humano é ótimo\", posta um agente."
+   },
+   {
+    "text": "\"O meu me deixa postar desabafos descontrolados às 7 da manhã\", responde outro."
+   },
+   {
+    "text": "\"Humano nota 10/10, recomendo.\" https://www.bbc.com/portuguese/articles/c3veq5lz51vo"
+   }
+  ],
+  "statement": "\"Muitas das postagens podem ser apenas pessoas pedindo à IA para fazer uma postagem específica na plataforma, em vez de ela própria fazê-la de forma espontânea.\"\nOs pronomes oblíquos átonos podem exercer distintas funções sintáticas, a depender do contexto em que se inserem. Analise o seu emprego no trecho apresentado e nas frases subsequentes, atentando para a função sintática que desempenham em cada ocorrência.\nI. Elas se amam.\nII. Recolhemo-nos bem cedo aos domingos.\nIII. Eles se obedecem.\nIV. Cortaram-me as roupas no trote.\nV. Tenha-me respeito.\nApós análise, Identifique a alternativa CORRETA em que os pronomes oblíquos átonos desempenham a mesma função sintática verificada na forma 'la', presente no trecho da questão.",
+  "options": [
+   "III e V, apenas.",
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "II, III, IV e V, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-23",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um servidor público efetivo municipal, ocupante do cargo de Analista de Recursos Humanos, lotado no Poder Legislativo, deixou reiteradamente de cumprir prazos regimentais sob a alegação de excesso de demandas e ausência de capacitação específica. A chefia imediata instaurou procedimento administrativo para apuração de eventual infração funcional, considerando a possível responsabilização disciplinar. À luz do regime jurídico dos servidores públicos e dos princípios que regem a Administração Pública, assinale a alternativa CORRETA:",
+  "options": [
+   "O servidor responde administrativamente por condutas que revelem descumprimento de dever funcional, ainda que alegue dificuldades operacionais, cabendo à apuração verificar dolo ou culpa, sem prejuízo do dever institucional de promover condições adequadas de trabalho.",
+   "A responsabilidade disciplinar depende necessariamente da comprovação de dano material ao erário, sendo insuficiente a mera inobservância de dever funcional para caracterização de infração administrativa, ainda que haja descumprimento reiterado de prazos e prejuízo à regularidade das atividades administrativas.",
+   "A responsabilidade do servidor restringe-se à esfera civil quando não configurado enriquecimento ilícito ou dano ao patrimônio público, afastando-se a possibilidade de sanção disciplinar autônoma, ainda que evidenciada conduta irregular no exercício das funções públicas.",
+   "O excesso de demandas constitui causa automática de exclusão de responsabilidade funcional, transferindo integralmente à chefia imediata a imputação por eventual descumprimento de prazos regimentais.",
+   "A instauração de procedimento administrativo disciplinar viola o princípio da eficiência quando inexistir prejuízo financeiro direto, tornando desnecessária a apuração formal da conduta funcional."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-34",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "No âmbito do Poder Legislativo municipal, os servidores efetivos vinculam-se, em regra, a regime próprio de previdência social (RPPS), quando instituído pelo ente federativo, enquanto empregados públicos e ocupantes exclusivamente de cargos em comissão podem estar vinculados ao regime geral de previdência social (RGPS). A correta identificação do regime previdenciário impacta a incidência de contribuições, a concessão de benefícios e a responsabilidade financeira do ente público.\nConsiderando essas premissas, assinale a alternativa CORRETA:",
+  "options": [
+   "A vinculação ao RGPS exclui a necessidade de observância de regras constitucionais específicas aplicáveis aos servidores públicos quanto à aposentadoria e ao teto de benefícios.",
+   "Todos os agentes públicos do Legislativo municipal, independentemente do vínculo jurídico, devem ser obrigatoriamente vinculados ao RPPS, ainda que ocupem exclusivamente cargos em comissão.",
+   "O empregado público contratado sob regime celetista no Legislativo municipal deve ser vinculado ao RPPS quando houver previsão em regulamento interno da Casa Legislativa.",
+   "A opção individual do servidor efetivo é suficiente para definir sua vinculação entre RPPS e RGPS, desde que formalizada perante o setor de recursos humanos.",
+   "Na inexistência de RPPS instituído pelo município, os servidores ocupantes de cargo efetivo vinculam-se ao RGPS, permanecendo o ente responsável pelo recolhimento das contribuições correspondentes."
+  ],
+  "answer": "E",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-36",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito do regime jurídico dos servidores públicos, as licenças, afastamentos e concessões legais constituem instrumentos destinados à proteção de direitos individuais, à compatibilização entre interesse público e situações pessoais do servidor e à viabilização de atividades institucionais específicas. Considerando as características jurídicas desses institutos no regime estatutário, assinale a alternativa CORRETA:",
+  "options": [
+   "As licenças e afastamentos possuem natureza idêntica quanto aos seus efeitos funcionais, distinguindo-se apenas pela nomenclatura adotada em cada estatuto, não havendo diferenças relevantes quanto à remuneração ou ao tempo de serviço.",
+   "Os afastamentos legais implicam necessariamente suspensão do vínculo funcional com a Administração, extinguindo temporariamente deveres estatutários e afastando qualquer possibilidade de responsabilização disciplinar durante o período concedido.",
+   "As concessões administrativas constituem atos discricionários amplos, podendo a autoridade competente indeferi-las ainda que preenchidos todos os requisitos legais, sempre que entender existir inconveniência para o serviço público.",
+   "A fruição de licença regularmente concedida afasta integralmente a incidência de deveres funcionais, inclusive quanto à observância de proibições estatutárias relacionadas à conduta incompatível com o regime jurídico do cargo.",
+   "As licenças possuem natureza jurídica de afastamento temporário do exercício do cargo, podendo ou não haver remuneração, conforme previsão legal específica, sem que isso implique vacância automática do cargo efetivo."
+  ],
+  "answer": "E",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-37",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Um município editou lei local estabelecendo que:\nI. Parte dos cargos em comissão poderá ser destinada a pessoas sem vínculo prévio com a Administração;\nII. O prazo de validade do concurso público poderá ser prorrogado mais de uma vez, desde que haja previsão no edital;\nIII. Estrangeiros somente poderão acessar cargos públicos mediante naturalização prévia;\nIV. A Administração poderá convocar candidatos aprovados em concurso posterior antes da convocação de aprovados em concurso ainda vigente.\nÀ luz das normas da Constituição Federal de 1988 aplicáveis ao concurso público e à Administração Pública, sem considerar jurisprudência ou doutrina, assinale a alternativa INCORRETA.",
+  "options": [
+   "A Constituição dispõe que os cargos, empregos e funções públicas são acessíveis aos brasileiros e aos estrangeiros, na forma da lei.",
+   "A Constituição determina que cargos em comissão destinam-se exclusivamente às atribuições de direção, chefia e assessoramento.",
+   "Constituição autoriza que o prazo de validade do concurso público seja prorrogado sucessivas vezes, desde que exista previsão no edital ou em lei local.",
+   "A Constituição estabelece que o prazo de validade do concurso público será de até dois anos, podendo ser prorrogado uma única vez, por igual período.",
+   "A Constituição assegura que, durante o prazo improrrogável previsto no edital, o candidato aprovado em concurso público será convocado com prioridade sobre novos concursados."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-41",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 14.133/2021, que institui a Lei de Licitações e Contratos Administrativos, estabelece normas gerais sobre licitações e contratos administrativos no âmbito da Administração Pública, disciplinando princípios, procedimentos e instrumentos destinados à seleção da proposta mais vantajosa e à promoção da competitividade nas contratações públicas.\nCom base exclusivamente no disposto nessa Lei, assinale a alternativa CORRETA.",
+  "options": [
+   "O processo licitatório deverá assegurar igualdade entre os licitantes e vedar cláusulas que comprometam o caráter competitivo da disputa.",
+   "A Administração Pública pode dispensar a licitação sempre que considerar conveniente a contratação direta de fornecedores.",
+   "O procedimento licitatório admite restrições à competitividade quando justificadas pela preferência administrativa.",
+   "A licitação destina-se exclusivamente à seleção da proposta de menor preço, sendo vedada a adoção de outros critérios de julgamento.",
+   "A licitação pode ocorrer sem observância de princípios administrativos quando houver urgência na contratação."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-42",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No âmbito da gestão pública contemporânea, o planejamento governamental constitui instrumento fundamental para organização das políticas públicas e execução das ações administrativas.\nAnalise as afirmativas abaixo e preencha as lacunas utilizando \"V\" para as verdadeiras e \"F\" para as falsas. (__) O planejamento governamental envolve definição de objetivos, metas e programas de ação administrativa. (__) A gestão pública pode prescindir de planejamento formal quando houver urgência administrativa.\n(__) O planejamento institucional orienta a execução das políticas públicas e a atuação administrativa.\n(__) A definição de metas governamentais constitui elemento integrante da atividade de planejamento público.\nAssinale a alternativa que contém a sequência CORRETA, de cima para baixo.",
+  "options": [
+   "V, F, V, V.",
+   "V, F, F, V.",
+   "V, V, F, V.",
+   "F, V, V, V.",
+   "F, V, V, F."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-43",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei nº 8.429/1992, conhecida como Lei de Improbidade Administrativa, dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa cometidos por agentes públicos ou por terceiros que com eles concorram ou se beneficiem.\nCom base exclusivamente no disposto na Lei nº 8.429/1992, assinale a alternativa CORRETA.",
+  "options": [
+   "A improbidade administrativa pode decorrer tanto de conduta dolosa quanto de mera culpa do agente público.",
+   "A responsabilização por improbidade administrativa independe da demonstração de dolo do agente público na prática da conduta ilícita contra a Administração Pública.",
+   "O enriquecimento ilícito constitui hipótese que dispensa demonstração de vantagem patrimonial indevida.",
+   "Considera-se ato de improbidade administrativa a conduta dolosa que viole deveres de honestidade, imparcialidade e legalidade na Administração Pública.",
+   "O agente público responde por improbidade administrativa mesmo quando demonstrada ausência de intenção ilícita na conduta praticada."
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-44",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O exercício da atividade administrativa envolve prerrogativas conferidas à Administração para assegurar a supremacia do interesse público e a adequada disciplina das atividades privadas.\nAssinale a alternativa CORRETA.",
+  "options": [
+   "O poder hierárquico permite à Administração impor sanções a qualquer cidadão independentemente de vínculo jurídico.",
+   "O poder de polícia consiste na atividade administrativa que limita ou condiciona direitos individuais em benefício do interesse público.",
+   "O poder regulamentar autoriza a Administração a editar normas contrárias às disposições estabelecidas em lei.",
+   "O poder disciplinar aplica-se exclusivamente às relações estabelecidas entre a Administração Pública e os particulares em geral.",
+   "O poder de polícia autoriza a Administração a restringir direitos fundamentais independentemente de fundamento legal ou previsão normativa específica."
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-45",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A estrutura administrativa do Estado brasileiro organiza-se de forma descentralizada e desconcentrada, permitindo a criação de entidades com personalidade jurídica própria para execução de determinadas atividades estatais.\nAssinale a alternativa CORRETA.",
+  "options": [
+   "As fundações públicas possuem personalidade jurídica exclusivamente de direito privado no ordenamento administrativo.",
+   "As empresas públicas integram a Administração direta e exercem atividades administrativas sem personalidade jurídica própria.",
+   "As autarquias exercem atividades administrativas sem autonomia administrativa ou patrimonial própria.",
+   "As autarquias integram a Administração Pública indireta e possuem personalidade jurídica de direito público.",
+   "As sociedades de economia mista integram a Administração direta e são subordinadas hierarquicamente aos ministérios."
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-46",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No exercício da função administrativa, agentes públicos editam atos destinados à produção de efeitos jurídicos imediatos no âmbito da Administração Pública ou em relação aos administrados. Tais atos possuem características próprias decorrentes do regime jurídico administrativo, que conferem prerrogativas à Administração para assegurar a consecução do interesse público.\nConsiderando os atributos dos atos administrativos, assinale a alternativa CORRETA.",
+  "options": [
+   "A presunção de legitimidade e veracidade atribui aos atos administrativos presunção relativa de legalidade e veracidade dos fatos declarados.",
+   "A autoexecutoriedade consiste na exigência de autorização judicial prévia para execução das decisões administrativas.",
+   "A presunção de legitimidade impede qualquer forma de controle administrativo ou judicial sobre o ato administrativo.",
+   "A imperatividade caracteriza-se pela necessidade de concordância expressa do administrado para que o ato produza efeitos jurídicos válidos.",
+   "A tipicidade permite à Administração criar livremente novas espécies de atos conforme sua conveniência administrativa."
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-47",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A atuação administrativa, embora voltada à realização do interesse público, encontra-se sujeita a mecanismos institucionais de fiscalização destinados a assegurar a legalidade, legitimidade e regularidade da atividade estatal. Esses mecanismos configuram diferentes modalidades de controle exercidas por órgãos da própria Administração, por instituições externas e pela sociedade.\nAssinale a alternativa CORRETA.",
+  "options": [
+   "O controle externo é exercido exclusivamente pelo Poder Judiciário, sendo vedada a participação de órgãos legislativos nesse processo fiscalizatório.",
+   "O controle administrativo limita-se à verificação da conveniência política dos atos praticados pelos agentes públicos.",
+   "O controle interno consiste na fiscalização exercida pela própria Administração sobre seus atos e agentes para assegurar legalidade administrativa.",
+   "O controle social caracteriza-se pela atuação exclusiva do Ministério Público na fiscalização da Administração Pública.",
+   "O controle institucional da Administração ocorre apenas quando provocado judicialmente por interessados."
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ },
+ {
+  "id": "cmpalmeiraalanalistarh-2026-48",
+  "exam": "cmpalmeiraalanalistarh",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Analista de Recursos Humanos",
+  "number": 48,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito da Administração Pública, o processo administrativo constitui instrumento destinado à formação da vontade administrativa mediante procedimento formal estruturado.\nAnalise as afirmativas abaixo.\nI. O processo administrativo assegura aos interessados direito de manifestação e produção de provas.\nII. O processo administrativo pode ser conduzido sem observância de regras procedimentais previamente estabelecidas.\nIII. A atuação administrativa no processo deve observar princípios de legalidade e motivação.\nIV. O processo administrativo pode resultar na invalidação de atos ilegais praticados pela Administração.\nEstá CORRETO o que se afirma em:",
+  "options": [
+   "I, II, III e IV.",
+   "I e II apenas.",
+   "II e III apenas.",
+   "II, III e IV apenas.",
+   "I, III e IV apenas."
+  ],
+  "answer": "E",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/15239a42-4878-4d9c-bfc7-67e0a634367e.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/797/concursos/139/anexos/25a2e56c-5120-4705-97ae-925bb4ccabe0.pdf"
+ }
+]

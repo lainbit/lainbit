@@ -1,0 +1,150 @@
+[
+ {
+  "id": "portomauarsarquiteto-2019-3",
+  "exam": "portomauarsarquiteto",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Arquiteto",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Iluminação pública e redução de crimes"
+   },
+   {
+    "text": "\"Faça-se ........ luz! E a luz foi feita. Deus viu que a luz era boa, e separou a luz das trevas.\" Seja como metáfora, seja no sentido literal, a luz é descrita no Gênesis, o primeiro livro da Bíblia, como algo _______ desde a criação do mundo. Mas foi só agora que a ciência criminal conseguiu _______ o quanto a luz é capaz de reduzir crimes em espaços públicos. E, ainda assim, muito gestor municipal desconhece ou finge desconhecer sua importância para a segurança pública."
+   },
+   {
+    "text": "Se a escuridão favorece o fator surpresa da ação criminosa e dificulta a identificação de sua autoria, a principal hipótese é que o aumento da visibilidade permitido pela iluminação pública acabaria com essas vantagens. Sob a luz, se tornaria mais arriscado, portanto, cometer um crime."
+   },
+   {
+    "text": "Um experimento realizado em parceria com a polícia metropolitana de Nova York apontou para uma redução de 36% nos crimes ocorridos durante a noite em ruas que receberam iluminação pública extra por um período de seis meses, entre março e agosto de 2016. Os pesquisadores do Bureau Nacional de Pesquisa Econômica, nos EUA, sortearam 40 ruas com habitações de interesse social de um universo de 80. Todas eram consideradas prioritárias pela polícia de NY porque nelas a ocorrência de crimes não havia declinado nos últimos anos, como no restante da cidade. As localidades sorteadas receberam mais de 300 torres de luz distribuídas de acordo com o tamanho da área que deveria ser iluminada."
+   },
+   {
+    "text": "A partir de dados prévios de crimes como homicídio, roubo e furto ocorridos nestas localidades, a equipe liderada pelo economista Aaron Chalfin, da Universidade da Pensilvânia, nos EUA, detectou redução na taxa desses crimes que variou de 36% a 60%. Como os crimes noturnos representam 11% do total de ações criminosas dessas localidades, trata-se, na perspectiva mais conservadora, de uma diminuição de aproximadamente 4% no total dos crimes de rua desses endereços."
+   },
+   {
+    "text": "\"Para a literatura de crime, 4% de redução é um bom resultado\", explica o economista e professor da Fundação Getúlio Vargas de São Paulo (FGV-SP) Paulo Arvate. Ele é ______ de um estudo brasileiro que apontou para redução nos homicídios nas cidades do Norte e Nordeste que receberam iluminação elétrica por meio do programa Luz para Todos."
+   },
+   {
+    "text": "Aos leigos, para quem essa redução possa parecer modesta, os pesquisadores americanos lembram que diminuição semelhante seria esperada no caso de aumento de 10% no número de policiais nas ruas. E isso implicaria um custo muito mais alto aos cofres públicos. \"Todo mundo já sabia que iluminar os espaços teria esse impacto na criminalidade. Agora, o resultado existe e o impacto é grande. E o estudo ainda mostra que a relação custo-benefício da iluminação pública é muito relevante\", avalia Arvate."
+   },
+   {
+    "text": "A relação entre o ambiente e o comportamento ........, incluídas aí as atividades fora da lei, ........ sido objeto de estudos em áreas tão diversas como economia, psicologia, saúde e sociologia. Enquanto a criminologia clássica se preocupa com o crime depois que ele ocorreu, intervenções nos ambientes onde crimes ocorrem são de caráter preventivo e envolvem alguns mandamentos da infraestrutura urbana para evitar que crimes aconteçam."
+   },
+   {
+    "text": "Elas emergiram a partir dos anos 1970 como alternativa e complemento ........ política de encarceramento, cuja premissa é incapacitar o criminoso atrás das grades. Sua baixa eficiência no combate ao crime, defendem alguns pesquisadores, seria expressa nos altos índices de ________ dos egressos do sistema prisional. Soltos, voltam a cometer crimes e retornam para a prisão. O melhor, portanto, seria prevenir."
+   },
+   {
+    "text": "(Fonte: https://www1.folha.uol.com.br/cotidiano/2019/07/experimento-mostra-que-ruas-com-iluminacao-publica-tem-menor-riscos-de-serem-pontos-de-crime.shtml - Texto adaptado para esta prova.)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considere as ideias presentes no texto e analise as seguintes assertivas:\nI. Segundo os pesquisadores, proporcionar mais iluminação pública, mesmo parecendo pouco relevante para as pessoas, pode trazer tão bons resultados quanto aumentar o policiamento nas ruas, além de ser mais barato.\nII. As ruas selecionadas na pesquisa relatada foram escolhidas por apresentarem aumento de crimes nos últimos anos.\nIII. De acordo com o texto, o experimento feito em Nova York conseguiu comprovar que é possível diminuir pela metade a ocorrência de crimes noturnos com a instalação de mais postes de iluminação.\nQuais estão INCORRETAS?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0519.001_CE_Arquiteto_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=519"
+ },
+ {
+  "id": "portomauarsarquiteto-2019-26",
+  "exam": "portomauarsarquiteto",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Arquiteto",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Quatro meninos, Conrado, Ruan, Arthur e Vicente, gostam de nadar, patinar, caminhar e correr. Porém, não se sabe quem gosta de quê. Levando-se em consideração que cada um gosta de apenas uma atividade e que ninguém gosta da mesma, assinale a alternativa correta a partir das seguintes informações: Ruan não gosta de nadar, Conrado não gosta de patinar, Arthur gosta de patinação e Vicente não gosta de patinar.",
+  "options": [
+   "Ruan gosta de patinação, Conrado gosta de natação e Vicente gosta de corrida.",
+   "Vicente gosta de corrida, Ruan gosta de natação e Conrado gosta de caminhar.",
+   "Conrado gosta de natação, Ruan gosta de corrida e Vicente gosta de caminhar.",
+   "Conrado gosta de corrida, Ruan gosta de patinação e Vicente gosta de caminhar.",
+   "Conrado gosta de patinação, Vicente gosta de natação e Ruan gosta de caminhar."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0519.001_CE_Arquiteto_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=519"
+ },
+ {
+  "id": "portomauarsarquiteto-2019-27",
+  "exam": "portomauarsarquiteto",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Arquiteto",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta o valor para “x” tornar verdadeira a expressão: {2 + [ 5 . (3 – x) + 8]} = 10",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0519.001_CE_Arquiteto_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=519"
+ },
+ {
+  "id": "portomauarsarquiteto-2019-28",
+  "exam": "portomauarsarquiteto",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Arquiteto",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O produto das raízes da equação de segundo grau: x² + 3x – 4 é igual a:",
+  "options": [
+   "12",
+   "7",
+   "0",
+   "-1",
+   "-4"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0519.001_CE_Arquiteto_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=519"
+ },
+ {
+  "id": "portomauarsarquiteto-2019-30",
+  "exam": "portomauarsarquiteto",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Arquiteto",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Qual a negação da proposição simples “Pedro não é um mau pintor”?",
+  "options": [
+   "Pedro é um bom pintor.",
+   "Pedro é um mau pintor.",
+   "Pedro não sabe pintar.",
+   "Pedro não é um bom pintor.",
+   "Pedro tenta ser bom pintor."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0519.001_CE_Arquiteto_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=519"
+ }
+]

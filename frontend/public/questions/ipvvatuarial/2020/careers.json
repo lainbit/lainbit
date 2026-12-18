@@ -1,0 +1,117 @@
+[
+ {
+  "id": "ipvvatuarial-2020-33",
+  "exam": "ipvvatuarial",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Atuarial",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Acerca dos princípios da administração pública, considerando a Constituição Federal de 1988, marque a alternativa correta.",
+  "options": [
+   "São princípios da Administração Pública: a legalidade, a moralidade e a pontualidade",
+   "A publicidade relativa a um fato relevante deve ser regulada pela instância imediatamente superior ao nível do cargo do servidor que praticou conduta reprovável no exercício de suas atividades",
+   "A Eficiência diz respeito ao modo de agir em prazo mais curto no cumprimento das suas competências, demonstrando prontidão e excelência, buscando sempre o melhor resultado",
+   "Atender diferenciadamente ao portador de necessidades especiais constitui transgressão ao princípio da impessoalidade",
+   "Em termos normativos, a defesa do interesse público é requerida de qualquer servidor, mesmo que represente prejuízo ao povo"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-147.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-7.pdf"
+ },
+ {
+  "id": "ipvvatuarial-2020-36",
+  "exam": "ipvvatuarial",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Atuarial",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que X é uma variável aleatória contínua e exponencialmente distribuída com parâmetro igual a 0,2. Isto posto, tem-se que Var(X) é igual a:",
+  "options": [
+   "0,04.",
+   "0,2.",
+   "25.",
+   "5.",
+   "0."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-147.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-7.pdf"
+ },
+ {
+  "id": "ipvvatuarial-2020-37",
+  "exam": "ipvvatuarial",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Atuarial",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Um investimento de R$ 1000,00 reais a uma taxa nominal de 20% ao ano, com capitalização mensal, resulta num valor futuro, em dois meses, igual a:",
+  "options": [
+   "R$ 1.030,30",
+   "R$ 1.200,00",
+   "R$ 1.233,48",
+   "R$ 1.033,60",
+   "R$ 1.066,66"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-147.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-7.pdf"
+ },
+ {
+  "id": "ipvvatuarial-2020-38",
+  "exam": "ipvvatuarial",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Atuarial",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Sobre os sistemas de amortização, sabe-se que variam em modo com que o valor presente se apresenta ao longo do período de financiamento, afetado pelo processo de pagamento, se em parcelas pré-fixadas ou se estas variam em função do número de parcelas pagas ou da variação da taxa para fins de avaliar o saldo a pagar em qualquer momento do período de financiamento. Acerca do assunto, marque a alternativa verdadeira:",
+  "options": [
+   "tanto no sistema SAC quanto no Sistema Tabela Price, a amortização é constante.",
+   "no Sistema Tabela Price, a cada parcela fixa, tem-se um valor de juros e um valor de amortização onde as primeiras parcelas tem maior valor de amortização e as últimas parcelas tem maior valor dos juros.",
+   "no Sistema de Amortização Constante, o cliente paga mais no início e as parcelas vão diminuindo ao longo dos meses.",
+   "no sistema SAC, as parcelas não sofrem influência da variação do mercado.",
+   "no sistema da Tabela Price, o valor da parcela é fixo, porém ao final do financiamento será preciso quitar um valor residual correspondente a variação do mercado no período."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-147.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-7.pdf"
+ },
+ {
+  "id": "ipvvatuarial-2020-49",
+  "exam": "ipvvatuarial",
+  "year": 2020,
+  "day": 1,
+  "booklet": "Analista Previdenciário, Atuarial",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Seja X o resultado de um experimento aleatório que tem distribuição binomial (100, 0,02). A média de X é:",
+  "options": [
+   "200.",
+   "20.",
+   "2.",
+   "0,2.",
+   "100."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/X-147.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-FINAL-da-Prova-Objetiva-IBADE-7.pdf"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "ipmjpeconomista-2018-23",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Marque a alternativa correta em relação ao modelo probabilístico que mais se adequa ao seguinte caso: lançamento de uma moeda honesta, contando o número de casos até a realização da primeira coroa.",
+  "options": [
+   "Poisson",
+   "Geométrica",
+   "Hipergeométrica",
+   "Uniforme Discreta",
+   "Pareto"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpeconomista-2018-24",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Assinale a alternativa que apresenta corretamente o conceito de uma escala de medida.",
+  "options": [
+   "Na escala ordinal, transformações que preservam a ordem não alteram a estrutura de uma escala ordinal.",
+   "Todos os tipos de medidas são capazes de ser representados por medidas de locação e dispersão, tais como média e desvio padrão.",
+   "Na medida intervalar, transformações que preservam a ordem não alteram a estrutura de uma escala ordinal.",
+   "Na escala nominal, nem todas as transformações que não são capazes de preservar a ordem alteram a estrutura de uma escala ordinal.",
+   "Na medida intervalar, nenhuma transformação que não é capaz de preservar a ordem altera a estrutura de uma escala ordinal."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpeconomista-2018-35",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma análise exploratória é o procedimento de se analisar previamente os dados para poder entender e saber quais possíveis técnicas poderão ser aplicadas. Para tal etapa é muito usual estatísticas descritivas. No que compete ao significado ou características dessas estatísticas, assinale a opção cuja afirmativa está correta.",
+  "options": [
+   "O desvio-padrão é uma medida resistente. E, em comparação ao desvio-médio, o desvio-padrão é mais resistente.",
+   "Considerando um conjunto de valores, a saber, 30,35,40,60,70,75,96,130,140,144,150 o primeiro quartil é 140.",
+   "A média, sendo calculada como uma razão entre o somatório de um vetor de valores pelo tamanho deste vetor, torna-se uma medida de dispersão muito usual para se obter o valor central em que os dados se distribuem.",
+   "A covariância pode possuir valores em um intervalo de (-1,1).",
+   "O desvio-padrão é bastante afetado pela magnitude dos dados, isso significa que ele não é uma medida resistente."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpeconomista-2018-36",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "É sabido que o coeficiente de correlação tem por escopo comparar a variabilidade de dois conjuntos de dados. Sendo assim, considerando dois conjuntos de dados A e B, observou que a média do conjunto A era de 40,5, o desvio-padrão de B era 6,3 e de A era 4,2 e a média de B era 50,5. Assinale a alternativa correta quanto à afirmação sobre os resultados dos valores do coeficiente de variação para cada região dada.",
+  "options": [
+   "A variabilidade dos dados provenientes da região A é maior que a dos dados da região B.",
+   "O valor do coeficiente de variação para a região A foi duas vezes maior comparado com o valor do coeficiente de variação para a região B.",
+   "Foi observado que o valor do coeficiente de variação para a região B foi de 12,5 enquanto para a região A foi de 14,6.",
+   "A variabilidade dos dados provenientes da região B é maior que a dos dados da região A.",
+   "Foi observado que o valor do coeficiente de variação para a região B foi de 11,5 enquanto que para a região A foi de 9,4."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpeconomista-2018-42",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Foram selecionadas 36 bolas de uma caixa anotadas e recolocadas na caixa, em que esta representa a população de bolas. Assinale a opção que represente o tamanho de uma segunda amostra em que o desvio-padrão da segunda amostra é dois terços do desvio padrão da primeira.",
+  "options": [
+   "71",
+   "42",
+   "94",
+   "81",
+   "67"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ },
+ {
+  "id": "ipmjpeconomista-2018-50",
+  "exam": "ipmjpeconomista",
+  "year": 2018,
+  "day": 1,
+  "booklet": "Economista",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Com relação ao conceito de Séries Temporais é correto afirmar que, quando a covariância entre dois:",
+  "options": [
+   "pontos de um processo estocástico depender unicamente da distância temporal entre eles, e este processor ter média constante, porém a variância não precisa ser constante, este processo é considerado fracamente estacionário.",
+   "pontos de um processo estocástico depender unicamente da distância temporal entre eles, e este processor ter média constante, porém a variância não precisa ser constante, este processo é considerado fortemente estacionário.",
+   "pontos num sistema cartesiano de um processo estocástico depender unicamente da distância temporal entre eles, e este processor ter média e variância constantes, este processo é considerado fortemente estacionário.",
+   "membros de um processo estocástico depender unicamente da distância temporal entre eles, e este processo tem média e variância constantes, este processo estocástico é considerado estacionário de segunda ordem.",
+   "membros de um processo estocástico não depender unicamente da distância temporal entre eles, e este processo tem média e variância constantes, este processo estocástico é considerado estacionário de segunda ordem."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S08T.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-apos-recurso.pdf"
+ }
+]

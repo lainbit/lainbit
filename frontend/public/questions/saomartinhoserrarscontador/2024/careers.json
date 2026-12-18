@@ -1,0 +1,491 @@
+[
+ {
+  "id": "saomartinhoserrarscontador-2024-3",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Expectativa de vida do brasileiro sobe para 75,5 anos, mostra Censo"
+   },
+   {
+    "text": "A expectativa de vida do brasileiro ao nascer subiu para 75,5 anos, segundo dados do Censo 2022, divulgados nesta quarta-feira (29/12/2023) pelo IBGE. Na comparação com o último _________, realizado em 2010, os brasileiros ganharam pouco mais de 2 anos de expectativa de vida."
+   },
+   {
+    "text": "Na comparação com 2021, ano anterior ao da pesquisa atual, o ganho foi ainda maior, efeito da pandemia, que levou .... morte de muitos brasileiros. Em 2021, a expectativa de vida ao nascer era de 72,8 anos."
+   },
+   {
+    "text": "A esperança de vida ao nascer é determinada com base na taxa de mortalidade em todas as idades. Ao nascer, a estimativa é que um brasileiro viva, em média, até os 75 anos. No entanto, isso não quer dizer que, para quem chegou até os 70 anos, restam apenas cinco anos de vida."
+   },
+   {
+    "text": "De acordo com o IBGE, aqueles que alcançaram essa idade têm uma expectativa de vida adicional de 14,7 anos. Colocando de outro modo, se um adulto conseguiu chegar aos 70 anos, suas chances de ultrapassar o patamar esperado ao nascer são maiores."
+   },
+   {
+    "text": "Outro destaque é que as mulheres viveram sete anos a mais do que os homens em 2022. Entre elas, a esperança de vida ao nascer é de 79 anos. Para eles, é de apenas 72 anos."
+   },
+   {
+    "text": "De acordo com especialistas em demografia, isso acontece porque, durante a adolescência e a idade jovem adulta, a mortalidade dos homens se acentua, por estarem mais expostos .... violência, principalmente homicídios, e .... acidentes de trânsito ou no trabalho."
+   },
+   {
+    "text": "Além disso, a mortalidade da pandemia entre idosos pode ter contribuído para uma base fraca de comparação nos anos de 2020 e 2021, quando a esperança de vida ao nascer caiu depois de décadas avançando."
+   },
+   {
+    "text": "Em 2020, primeiro ano da pandemia, foram computados 1,556 milhão de mortes no Brasil, chegando a 1,832 milhão de mortes em 2021. Ano passado, esse patamar caiu para 1,542 milhão, mas ainda se encontra elevado, considerando a tendência de queda observada antes da pandemia."
+   },
+   {
+    "text": "Os próximos anos devem ser marcados pela diminuição do _________ de mortes entre os idosos, à medida que a pandemia é superada. Ao mesmo tempo, na comparação com os anos precedentes ao de 2019, deve haver aumento da mortalidade devido ao envelhecimento populacional."
+   },
+   {
+    "text": "(Disponível em: https://exame.com/brasil/expectativa-de-vida-do-brasileiro-sobe-para-755-anos-mostra-censo/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o exposto no texto, analise as assertivas a seguir:\nI. A expectativa de vida do brasileiro subiu mais de 75 anos em 2022.\nII. O Censo 2022 foi divulgado em dezembro de 2023.\nIII. O último censo foi realizado dois anos antes da pandemia.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-4",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Expectativa de vida do brasileiro sobe para 75,5 anos, mostra Censo"
+   },
+   {
+    "text": "A expectativa de vida do brasileiro ao nascer subiu para 75,5 anos, segundo dados do Censo 2022, divulgados nesta quarta-feira (29/12/2023) pelo IBGE. Na comparação com o último _________, realizado em 2010, os brasileiros ganharam pouco mais de 2 anos de expectativa de vida."
+   },
+   {
+    "text": "Na comparação com 2021, ano anterior ao da pesquisa atual, o ganho foi ainda maior, efeito da pandemia, que levou .... morte de muitos brasileiros. Em 2021, a expectativa de vida ao nascer era de 72,8 anos."
+   },
+   {
+    "text": "A esperança de vida ao nascer é determinada com base na taxa de mortalidade em todas as idades. Ao nascer, a estimativa é que um brasileiro viva, em média, até os 75 anos. No entanto, isso não quer dizer que, para quem chegou até os 70 anos, restam apenas cinco anos de vida."
+   },
+   {
+    "text": "De acordo com o IBGE, aqueles que alcançaram essa idade têm uma expectativa de vida adicional de 14,7 anos. Colocando de outro modo, se um adulto conseguiu chegar aos 70 anos, suas chances de ultrapassar o patamar esperado ao nascer são maiores."
+   },
+   {
+    "text": "Outro destaque é que as mulheres viveram sete anos a mais do que os homens em 2022. Entre elas, a esperança de vida ao nascer é de 79 anos. Para eles, é de apenas 72 anos."
+   },
+   {
+    "text": "De acordo com especialistas em demografia, isso acontece porque, durante a adolescência e a idade jovem adulta, a mortalidade dos homens se acentua, por estarem mais expostos .... violência, principalmente homicídios, e .... acidentes de trânsito ou no trabalho."
+   },
+   {
+    "text": "Além disso, a mortalidade da pandemia entre idosos pode ter contribuído para uma base fraca de comparação nos anos de 2020 e 2021, quando a esperança de vida ao nascer caiu depois de décadas avançando."
+   },
+   {
+    "text": "Em 2020, primeiro ano da pandemia, foram computados 1,556 milhão de mortes no Brasil, chegando a 1,832 milhão de mortes em 2021. Ano passado, esse patamar caiu para 1,542 milhão, mas ainda se encontra elevado, considerando a tendência de queda observada antes da pandemia."
+   },
+   {
+    "text": "Os próximos anos devem ser marcados pela diminuição do _________ de mortes entre os idosos, à medida que a pandemia é superada. Ao mesmo tempo, na comparação com os anos precedentes ao de 2019, deve haver aumento da mortalidade devido ao envelhecimento populacional."
+   },
+   {
+    "text": "(Disponível em: https://exame.com/brasil/expectativa-de-vida-do-brasileiro-sobe-para-755-anos-mostra-censo/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "De acordo com o exposto no texto, analise as assertivas a seguir:\nI. As pessoas que chegam aos 70 anos têm pouco tempo de vida sobrando.\nII. Pessoas idosas têm uma expectativa de vida adicional de 14 anos.\nIII. Em 2022, as mulheres viveram sete anos a mais do que os homens.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-5",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Expectativa de vida do brasileiro sobe para 75,5 anos, mostra Censo"
+   },
+   {
+    "text": "A expectativa de vida do brasileiro ao nascer subiu para 75,5 anos, segundo dados do Censo 2022, divulgados nesta quarta-feira (29/12/2023) pelo IBGE. Na comparação com o último _________, realizado em 2010, os brasileiros ganharam pouco mais de 2 anos de expectativa de vida."
+   },
+   {
+    "text": "Na comparação com 2021, ano anterior ao da pesquisa atual, o ganho foi ainda maior, efeito da pandemia, que levou .... morte de muitos brasileiros. Em 2021, a expectativa de vida ao nascer era de 72,8 anos."
+   },
+   {
+    "text": "A esperança de vida ao nascer é determinada com base na taxa de mortalidade em todas as idades. Ao nascer, a estimativa é que um brasileiro viva, em média, até os 75 anos. No entanto, isso não quer dizer que, para quem chegou até os 70 anos, restam apenas cinco anos de vida."
+   },
+   {
+    "text": "De acordo com o IBGE, aqueles que alcançaram essa idade têm uma expectativa de vida adicional de 14,7 anos. Colocando de outro modo, se um adulto conseguiu chegar aos 70 anos, suas chances de ultrapassar o patamar esperado ao nascer são maiores."
+   },
+   {
+    "text": "Outro destaque é que as mulheres viveram sete anos a mais do que os homens em 2022. Entre elas, a esperança de vida ao nascer é de 79 anos. Para eles, é de apenas 72 anos."
+   },
+   {
+    "text": "De acordo com especialistas em demografia, isso acontece porque, durante a adolescência e a idade jovem adulta, a mortalidade dos homens se acentua, por estarem mais expostos .... violência, principalmente homicídios, e .... acidentes de trânsito ou no trabalho."
+   },
+   {
+    "text": "Além disso, a mortalidade da pandemia entre idosos pode ter contribuído para uma base fraca de comparação nos anos de 2020 e 2021, quando a esperança de vida ao nascer caiu depois de décadas avançando."
+   },
+   {
+    "text": "Em 2020, primeiro ano da pandemia, foram computados 1,556 milhão de mortes no Brasil, chegando a 1,832 milhão de mortes em 2021. Ano passado, esse patamar caiu para 1,542 milhão, mas ainda se encontra elevado, considerando a tendência de queda observada antes da pandemia."
+   },
+   {
+    "text": "Os próximos anos devem ser marcados pela diminuição do _________ de mortes entre os idosos, à medida que a pandemia é superada. Ao mesmo tempo, na comparação com os anos precedentes ao de 2019, deve haver aumento da mortalidade devido ao envelhecimento populacional."
+   },
+   {
+    "text": "(Disponível em: https://exame.com/brasil/expectativa-de-vida-do-brasileiro-sobe-para-755-anos-mostra-censo/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que encontra respaldo no texto.",
+  "options": [
+   "A expectativa de vida das mulheres é de 72 anos.",
+   "Em 2021, no Brasil, foram constatadas menos mortes do que em 2020.",
+   "Segundo o IBGE, a mortalidade dos homens aumenta na fase adulta por estarem mais expostos a perigos.",
+   "No primeiro ano da pandemia, foram computadas mais de 1 milhão de mortes no Brasil.",
+   "Em 2022, ocorreram mais mortes do que em 2020."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-9",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Expectativa de vida do brasileiro sobe para 75,5 anos, mostra Censo"
+   },
+   {
+    "text": "A expectativa de vida do brasileiro ao nascer subiu para 75,5 anos, segundo dados do Censo 2022, divulgados nesta quarta-feira (29/12/2023) pelo IBGE. Na comparação com o último _________, realizado em 2010, os brasileiros ganharam pouco mais de 2 anos de expectativa de vida."
+   },
+   {
+    "text": "Na comparação com 2021, ano anterior ao da pesquisa atual, o ganho foi ainda maior, efeito da pandemia, que levou .... morte de muitos brasileiros. Em 2021, a expectativa de vida ao nascer era de 72,8 anos."
+   },
+   {
+    "text": "A esperança de vida ao nascer é determinada com base na taxa de mortalidade em todas as idades. Ao nascer, a estimativa é que um brasileiro viva, em média, até os 75 anos. No entanto, isso não quer dizer que, para quem chegou até os 70 anos, restam apenas cinco anos de vida."
+   },
+   {
+    "text": "De acordo com o IBGE, aqueles que alcançaram essa idade têm uma expectativa de vida adicional de 14,7 anos. Colocando de outro modo, se um adulto conseguiu chegar aos 70 anos, suas chances de ultrapassar o patamar esperado ao nascer são maiores."
+   },
+   {
+    "text": "Outro destaque é que as mulheres viveram sete anos a mais do que os homens em 2022. Entre elas, a esperança de vida ao nascer é de 79 anos. Para eles, é de apenas 72 anos."
+   },
+   {
+    "text": "De acordo com especialistas em demografia, isso acontece porque, durante a adolescência e a idade jovem adulta, a mortalidade dos homens se acentua, por estarem mais expostos .... violência, principalmente homicídios, e .... acidentes de trânsito ou no trabalho."
+   },
+   {
+    "text": "Além disso, a mortalidade da pandemia entre idosos pode ter contribuído para uma base fraca de comparação nos anos de 2020 e 2021, quando a esperança de vida ao nascer caiu depois de décadas avançando."
+   },
+   {
+    "text": "Em 2020, primeiro ano da pandemia, foram computados 1,556 milhão de mortes no Brasil, chegando a 1,832 milhão de mortes em 2021. Ano passado, esse patamar caiu para 1,542 milhão, mas ainda se encontra elevado, considerando a tendência de queda observada antes da pandemia."
+   },
+   {
+    "text": "Os próximos anos devem ser marcados pela diminuição do _________ de mortes entre os idosos, à medida que a pandemia é superada. Ao mesmo tempo, na comparação com os anos precedentes ao de 2019, deve haver aumento da mortalidade devido ao envelhecimento populacional."
+   },
+   {
+    "text": "(Disponível em: https://exame.com/brasil/expectativa-de-vida-do-brasileiro-sobe-para-755-anos-mostra-censo/ – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o fragmento adaptado “A expectativa de vida do brasileiro subiu”, analise as assertivas a seguir:\nI. O sujeito tem dois núcleos.\nII. Na oração, há predicativo do sujeito.\nIII. O verbo “subiu” é classificado como verbo intransitivo.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-20",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O Art. 5º da Constituição Federal de 1988 trata de direitos e garantias fundamentais. Sobre o assunto, assinale a alternativa correta.",
+  "options": [
+   "O município prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.",
+   "Qualquer pessoa é parte legítima para propor ação popular, bem como detém legitimidade para propositura da ação civil pública.",
+   "Mandado de Segurança Coletivo pode ser impetrado por partido político com representação no Congresso Nacional, organização sindical, União, Estado-Membro, Distrito Federal e Municípios.",
+   "São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito.",
+   "São gratuitas as ações de Habeas Corpus, Habeas Data e Mandado de Segurança."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-21",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "No que se refere aos direitos e deveres individuais e coletivos, disciplinados no Art. 5º da Constituição Federal, é correto afirmar que:",
+  "options": [
+   "O Estado deverá prestar assistência jurídica integral e gratuita àqueles que comprovarem insuficiência de recursos.",
+   "É livre a manifestação do pensamento, não sendo vedado o anonimato.",
+   "Nenhum brasileiro será extraditado, salvo o nato, em caso de crime comum, praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+   "A lei não poderá restringir a publicidade dos atos processuais mesmo quando a defesa da intimidade ou o interesse social o exigirem.",
+   "O Estado indenizará o condenado por erro judiciário, exceto para aquele que ficar preso além do tempo fixado na sentença."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-22",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "De acordo com a Lei Maria da Penha (Lei Federal nº 11.340/2006), a violência doméstica e familiar contra a mulher é qualquer ação ou omissão com base no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial. Conforme Art. 5º (I, II e III) da referida Lei, essa violência pode ocorrer nos âmbitos da unidade doméstica, da família ou em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente:",
+  "options": [
+   "Do grau da lesão.",
+   "De testemunho.",
+   "De coabitação.",
+   "Da legalidade da relação.",
+   "Da dinâmica do relacionamento."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-24",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Com base na Lei nº 11.340/2006, popularmente conhecida como Lei Maria da Penha, analise as assertivas abaixo:\nI. Na hipótese de prisão em flagrante por descumprimento de decisão judicial que defere medidas protetivas de urgência, somente a autoridade judicial poderá arbitrar fiança.\nII. O juiz assegurará à mulher em situação de violência doméstica e familiar, para preservar sua integridade física e psicológica, dentre outras medidas, encaminhamento à assistência judiciária, quando for o caso, inclusive para eventual ajuizamento da ação de separação judicial, de divórcio, de anulação de casamento ou de dissolução de união estável perante o juízo competente.\nIII. Aquele que, por ação ou omissão, causar lesão, violência física, sexual ou psicológica e dano moral ou patrimonial à mulher fica obrigado a ressarcir todos os danos causados, inclusive ressarcir ao Sistema Único de Saúde (SUS), de acordo com a tabela SUS, os custos relativos aos serviços de saúde prestados para o total tratamento das vítimas em situação de violência doméstica e familiar, recolhidos os recursos assim arrecadados ao fundo de saúde do ente federado responsável pelas unidades de saúde que prestarem os serviços.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-27",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere as funções reais g(x) = −x² + bx + c tal que g(2) = g(4) = 0. Qual é o valor máximo que a função g irá assumir?",
+  "options": [
+   "0.",
+   "1.",
+   "2.",
+   "3.",
+   "4."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-28",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para encher um reservatório em forma de um cilindro circular reto com 30 cm de diâmetro e 92 cm de altura foram utilizados cinco baldes completamente cheios. Qual é (em litros) o volume de cada balde?",
+  "options": [
+   "4,14π",
+   "5,52π",
+   "8,28π",
+   "16,56π",
+   "32,10π"
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-29",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Para fazer um churrasco, foram comprados 4 kg de costela por R$ 27,00 cada quilo; 3 kg de picanha, por R$ 54,00 cada quilo e 2 kg de maminha. Considerando que, do total de carne comprada, na média, o preço de cada quilo saiu por R$ 40,00, qual era o preço (em reais) de cada quilo de maminha?",
+  "options": [
+   "36.",
+   "38.",
+   "40.",
+   "42.",
+   "45."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-31",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Considerando os aspectos elementares da Administração Pública, “o princípio da ______________, também conhecido por princípio da finalidade pública, consiste no direcionamento da atividade e dos serviços públicos à efetividade do bem comum” (Moraes, 2005, p. 116).\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "legalidade",
+   "eficiência",
+   "razoabilidade",
+   "supremacia ou preponderância do interesse público",
+   "economicidade"
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-32",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo o Art. 73 da Lei nº 14.133/2021 (Lei de Licitações), “na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão ________________ pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "subsidiariamente",
+   "eventualmente",
+   "negativamente",
+   "positivamente",
+   "solidariamente"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-33",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Nos termos do Art. 21 da Lei de Licitações, “a Administração poderá convocar, com antecedência mínima de _____ dias úteis, audiência pública, presencial ou à distância, na forma eletrônica, sobre licitação que pretenda realizar, com disponibilização prévia de informações pertinentes, inclusive de estudo técnico preliminar e elementos do edital de licitação, e com possibilidade de manifestação de todos os interessados”.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "5 (cinco)",
+   "8 (oito)",
+   "10 (dez)",
+   "15 (quinze)",
+   "20 (vinte)"
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ },
+ {
+  "id": "saomartinhoserrarscontador-2024-36",
+  "exam": "saomartinhoserrarscontador",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Ao realizar a conciliação de saldos e contas bancárias da Prefeitura Municipal de VCT, um profissional da área contábil identificou um saldo de R$ 2.133.254,22 referente a Encargos Sociais a Pagar. Assinale a alternativa que apresenta a Classe à qual essa conta pertence.",
+  "options": [
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "5."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0825.003_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=825"
+ }
+]

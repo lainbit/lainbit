@@ -1,0 +1,301 @@
+[
+ {
+  "id": "chuirsadvogado-2019-26",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "João e Maria precisam dividir o lucro de R$36.000,00 oriundo da venda de sabonetes artesanais ocorrida no mês de julho de 2019. Para isso, decidem dividir o lucro de forma diretamente proporcional ao que cada um investiu inicialmente no negócio. João investiu R$6.000,00 e Maria investiu R$9.000,00. A parte do lucro que Maria recebeu após a divisão é:",
+  "options": [
+   "R$ 12.400,00.",
+   "R$ 14.400,00.",
+   "R$ 21.600,00.",
+   "R$ 25.600,00.",
+   "R$ 30.600,00."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-27",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "O valor do juro simples obtido na aplicação de R$21.000,00 durante dois quadrimestres, os quais rendem a uma taxa de 2% ao bimestre, é de:",
+  "options": [
+   "R$ 1.680,00.",
+   "R$ 1.480,00.",
+   "R$ 1.380,00.",
+   "R$ 1.280,00.",
+   "R$ 1.180,00."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-28",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A negação da proposição “Se Maria é colorada, então Maria é uma pessoa feliz” é:",
+  "options": [
+   "Se Maria não é colorada, então Maria não é uma pessoa feliz.",
+   "Se Maria não é colorada, então Maria é uma pessoa feliz.",
+   "Maria é colorada se e somente se Maria é uma pessoa feliz.",
+   "Maria não é colorada e Maria é uma pessoa feliz.",
+   "Maria é colorada e Maria não é uma pessoa feliz."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-29",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as seguintes proposições:\n• Todo morador de Chuí tem algum animal de estimação.\n• Nenhum morador de Chuí tem uma tartaruga como animal de estimação.\n• Pedro tem um animal de estimação e este não é uma tartaruga.\nPode-se concluir que:",
+  "options": [
+   "Pedro certamente é morador do Chuí.",
+   "Pedro pode ser morador do Chuí.",
+   "Pedro tem um gato de animal de estimação.",
+   "Pedro tem uma casa no Chuí.",
+   "Pedro tem alergia aos pêlos dos animais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-30",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "support": [
+   {
+    "text": "Lista de símbolos:"
+   },
+   {
+    "text": "⇒ Condicional"
+   },
+   {
+    "text": "⇔ Bicondicional"
+   },
+   {
+    "text": "∧ Conector “e”"
+   },
+   {
+    "text": "∨ Conector “ou”"
+   },
+   {
+    "text": "⊻ Conector “ou” exclusivo"
+   },
+   {
+    "text": "¬ Negação da proposição"
+   }
+  ],
+  "statement": "Se P , Q e ¬R são proposições simples verdadeiras, então o valor lógico da proposição (P ∨ ¬Q) ⇒ R é:",
+  "options": [
+   "Tautológico.",
+   "Positivo.",
+   "Verdadeiro.",
+   "Falso.",
+   "Impossível de saber."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-31",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A pessoa jurídica que controla a sociedade de economia mista:",
+  "options": [
+   "Poderá ser de direito público ou de direito privado, mesmo que não integre a administração pública indireta.",
+   "Deve ser integrante da administração pública indireta.",
+   "Tem os deveres e as responsabilidades do acionista controlador, estabelecidos na Lei das sociedades por ações.",
+   "Deverá ter registro na Comissão de Valores Mobiliários.",
+   "Somente poderá controlar uma única sociedade de economia mista."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-33",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Nos termos da Constituição Federal, são ações gratuitas:",
+  "options": [
+   "Habeas corpus e mandado de segurança.",
+   "Habeas corpus e habeas data.",
+   "Habeas data e mandado de segurança.",
+   "Mandado de segurança e ação civil pública.",
+   "Habeas corpus e ação civil pública."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-34",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Em relação à compra e venda, a cláusula de reserva de domínio:",
+  "options": [
+   "É vedada expressamente pelo Código Civil.",
+   "É permitida para alienação de bens imóveis.",
+   "Pode ser estipulada por escrito ou ser acordada verbalmente.",
+   "Terá por objeto bens fungíveis, sendo vedada para negociação de bens infungíveis.",
+   "É aquela em que o vendedor reserva para si a propriedade, até que o preço seja integralmente pago."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-36",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "No Processo Civil, a decisão do julgador que indefere a petição inicial por manifesta ilegitimidade ativa do único autor da demanda:",
+  "options": [
+   "Tem natureza de decisão interlocutória, podendo ser atacada por agravo de instrumento.",
+   "É irrecorrível.",
+   "Pode ser atacada por apelação.",
+   "Tem natureza de sentença, podendo ser atacada por agravo de instrumento.",
+   "Não admite retratação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-37",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "processo-civil"
+  ],
+  "statement": "No Processo Civil, o juiz poderá conhecer de ofício a:",
+  "options": [
+   "Incompetência territorial.",
+   "Incompetência relativa.",
+   "Convenção de arbitragem.",
+   "Abusividade da cláusula de eleição de foro, em qualquer momento do processo.",
+   "Coisa julgada."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-38",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "No Direito Penal, a legítima defesa:",
+  "options": [
+   "Pode ser própria ou de terceiro.",
+   "Afasta a tipicidade da conduta.",
+   "Somente pode ser própria.",
+   "Afasta a culpabilidade.",
+   "É causa de redução da pena."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ },
+ {
+  "id": "chuirsadvogado-2019-39",
+  "exam": "chuirsadvogado",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Advogado",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-tributario"
+  ],
+  "statement": "Nos termos indicados no Código Tributário Nacional, o prazo prescricional para o contribuinte pleitear a restituição de pagamento indevido de tributo é de:",
+  "options": [
+   "Seis meses.",
+   "Um ano.",
+   "Dois anos.",
+   "Três anos.",
+   "Cinco anos."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0535.001_CE_ADVOGADO_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=535"
+ }
+]

@@ -1,0 +1,755 @@
+[
+ {
+  "id": "sbentounapeprofessor-2026-1",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "\"A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo. A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê. [...] Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê.\nA placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores.\"\nConsiderando os mecanismos de coesão e os fatores de coerência presentes no trecho, assinale a alternativa CORRETA.",
+  "options": [
+   "O pronome 'a' em 'então o bebê acaba não a recebendo' retoma, por coesão referencial catafórica, o termo 'IgG', antecipando a comparação que será estabelecida no período seguinte.",
+   "O emprego da locução 'seja de uma infecção antiga, seja de uma vacina' constitui exemplo de coesão sequencial por meio de conjunção alternativa, cuja função é apresentar duas hipóteses mutuamente excludentes sobre a origem do 'inimigo específico' mencionado.",
+   "A expressão 'em que', em 'A placenta é como se fosse um filtro, com um microfuro em que as partículas menores', retoma o termo 'filtro', estabelecendo relação de coesão referencial entre a metáfora empregada e a explicação técnica que a segue.",
+   "A expressão 'por ser pequena o bastante', ao final do segundo período, rompe a coerência textual, pois contradiz a informação anterior de que a IgG seria 'menor e mais precisa' — uma vez que precisão e tamanho reduzido são características logicamente incompatíveis.",
+   "O advérbio 'então', em 'então o bebê acaba não a recebendo', exerce função textual de valor conclusivo, estabelecendo relação lógico-semântica de consequência entre a informação de que a IgM não atravessa a placenta por seu tamanho e o fato de o bebê não a receber."
+  ],
+  "answer": "E",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-2",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Com base em reescritas elaboradas a partir do texto, e considerando as regras de concordância verbal e nominal, marque com V as afirmativas verdadeiras ou com F as falsas.\n(__) Em 'Mais de um bebê morreu de coqueluche em decorrência da baixa cobertura vacinal', o verbo 'morrer' está corretamente empregado no singular porque nesse tipo de construção, com sujeito no singular precedido de 'mais de um', a concordância será no singular, ainda que a ideia expressa seja de pluralidade, diferentemente de 'menos de', em que a concordância é estabelecida com o numeral que vier imediatamente à frente.\n(__) Em 'Um dos anticorpos que atravessam a placenta', a concordância é facultativa, pois, nas construções formadas por 'um dos que' seguidas de substantivo no plural, o verbo pode ser empregado tanto no singular quanto no plural, conforme a ênfase atribuída ao conjunto ou ao indivíduo destacado.\n(__) Em 'Fazem-se necessárias novas campanhas de vacinação para reduzir o número de óbitos', a concordância verbal e nominal está adequada.\n(__) Em 'Há de existir outros fatores que explicam o aumento de casos de coqueluche', o verbo 'haver' está corretamente empregado no singular, pois integra a locução 'haver de + infinitivo' e, mantendo o valor de 'existir', permanece impessoal.\n(__) As construções 'O envio de anticorpos e de nutrientes os protegerão durante a gestação' e 'É necessária a vacinação das gestantes para a proteção dos bebês' estão com a concordância verbal e nominal adequadas.\nAssinale a alternativa CORRETA que apresenta a sequência de preenchimento dos itens acima, de cima para baixo.",
+  "options": [
+   "V, V, F, V, V.",
+   "F, F, F, V, V.",
+   "V, F, F, V, V.",
+   "V, V, V, F, F.",
+   "F, V, V, V, V."
+  ],
+  "answer": "D",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-3",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto apresenta informações sobre a transferência de anticorpos maternos para o feto, explica diferenças entre as imunoglobulinas e emprega comparações para tornar conceitos científicos mais compreensíveis ao leitor. Considerando sua organização e sua finalidade comunicativa, analise as proposições a seguir.\nI. Quanto à tipologia textual, predomina a sequência expositiva, uma vez que o texto apresenta e explica informações relacionadas à imunidade materna e à transferência de anticorpos, embora também recorra a outras formas de organização discursiva.\nII. O caráter predominantemente expositivo do texto impede a presença de sequências descritivas, uma vez que a descrição é incompatível com textos destinados à divulgação de informações científicas.\nIII. Quanto ao gênero textual, o texto se aproxima da divulgação científica, pois apresenta conhecimentos científicos a um público não necessariamente especializado, recorrendo a explicações e analogias para facilitar a compreensão do conteúdo.\nIV. A predominância da exposição não impede que o texto apresente recursos próprios de outros tipos textuais, como a descrição, especialmente quando caracteriza o funcionamento ou as propriedades dos elementos envolvidos.\nAssinale a alternativa que apresenta as proposições CORRETAS.",
+  "options": [
+   "I e II, apenas.",
+   "I, III e IV, apenas.",
+   "III e IV, apenas.",
+   "I, II, III e IV.",
+   "II e III, apenas."
+  ],
+  "answer": "B",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-4",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 4,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "\"A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche.\"\nConsiderando o emprego da crase no trecho acima e nas demais ocorrências a seguir, analise os itens.\nI. A crase é obrigatória porque 'gestante' é empregado em sentido genérico, referindo-se à categoria geral, e não a um indivíduo específico, sendo esse o fator determinante para a presença do artigo definido, que se funde à preposição 'a' exigida pelo verbo 'oferecer'.\nII. Caso a construção fosse 'A vacina foi entregue à Maria', o emprego da crase permaneceria obrigatório, uma vez que o verbo 'entregar' também exige complemento preposicionado e o substantivo próprio 'Maria' admite artigo.\nIII. Caso a construção fosse 'A gestante disse que iria à Bahia receber a vacina', o emprego da crase estaria correto, pois, apesar de a maioria dos estados brasileiros não admitirem crase, a Bahia recebe esse acento.\nIV. Na construção 'Chegarei ao posto de vacinação até às 20h', o emprego da crase seria facultativo. Entretanto, se a construção fosse 'Chegarei a uma hora no posto de vacinação', não haveria crase, pois, em regra, não se emprega crase antes de numeral.\nAssinale a alternativa que apresenta apenas as proposições CORRETAS.",
+  "options": [
+   "I e IV, apenas.",
+   "III, apenas.",
+   "I,II, III e IV.",
+   "I e II, apenas.",
+   "III e IV, apenas."
+  ],
+  "answer": "B",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-5",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "\"Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga.\"\nConsiderando a regência do verbo 'depender', no contexto, analise as asserções a seguir.\nI. O verbo 'depender' atua como transitivo indireto, apresentando a mesma transitividade do verbo 'impactar', como em 'A coqueluche impacta na saúde das crianças', preposições corretamente empregadas, embora semanticamente distintas.\nPORQUE\nII. Ambos os verbos possuem complementos que integram o sentido verbal, embora apresentem diferentes exigências quanto ao emprego de preposição e expressem relações semânticas distintas.\nA respeito das asserções, assinale a alternativa CORRETA.",
+  "options": [
+   "As asserções I e II são verdadeiras, mas a II não justifica corretamente a I.",
+   "As asserções I e II são falsas.",
+   "A asserção I é falsa, e a II é verdadeira.",
+   "A asserção I é verdadeira, e a II é falsa.",
+   "As asserções I e II são verdadeiras, e a II justifica corretamente a I."
+  ],
+  "answer": "C",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-7",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando os recursos estilísticos empregados nos trechos a seguir, marque com V as afirmativas verdadeiras ou com F as falsas.\n(__) Em 'A placenta é como se fosse um filtro, com um microfuro...', a representação da placenta como filtro constitui uma comparação, pois a função seletiva do órgão é aproximada da função atribuída ao elemento empregado na construção.\n(__) Em 'um receptor chamado FcRn — uma espécie de porteiro molecular...', há emprego de comparação, pois a expressão 'uma espécie de' funciona como conectivo comparativo, equivalente a 'como'.\n(__) Em 'a IgA... que age como um guarda posicionado nas portas de entrada do corpo', há emprego de metonímia, pois o termo 'guarda' substitui outro elemento por relação de contiguidade.\n(__) Em 'revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente', há emprego de personificação, pois se atribui a um processo biológico não consciente uma característica — a sabedoria — exclusivamente associada a seres racionais.\n(__) Em 'boca, intestino, vias respiratórias', enumerados como 'portas de entrada do corpo', há emprego de catacrese, pois a expressão preenche uma lacuna vocabular da língua, não havendo termo mais apropriado para designar essas aberturas anatômicas.\nAssinale a alternativa CORRETA que preenche os itens acima, de cima para baixo.",
+  "options": [
+   "F, F, V, V, V.",
+   "V, V, F, V, F.",
+   "F, V, V, V, V.",
+   "V, F, F, V, F.",
+   "V, V, F, F, V."
+  ],
+  "answer": "D",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-8",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Os anticorpos que atravessam a placenta: como vacina da mãe protege o bebê antes mesmo do parto. Quando uma vida humana começa, ela depende inteiramente do corpo que a abriga."
+   },
+   {
+    "text": "Dali vêm oxigênio, alimento, a temperatura estável que a protege do mundo lá fora e os hormônios que regulam seu próprio ritmo de crescimento."
+   },
+   {
+    "text": "O corpo da mãe também filtra e descarta os resíduos que essa vida em formação ainda não sabe processar sozinha."
+   },
+   {
+    "text": "E chega também um outro tipo de proteção: um repertório de defesas que vai acompanhar esse bebê nos primeiros meses depois de nascer."
+   },
+   {
+    "text": "Todo bebê vem ao mundo carregando uma herança da história imunológica da própria mãe — os anticorpos que o corpo dela acumulou ao longo da vida, de infecções que teve, de vacinas que já tomou, atravessam a placenta e chegam a ele ainda dentro do útero."
+   },
+   {
+    "text": "É um processo que revela uma espécie de sabedoria do corpo ao se antecipar a riscos que ainda nem se apresentam diretamente."
+   },
+   {
+    "text": "Mas esse mecanismo também pode, e deve, ser direcionado: quando a mãe é vacinada durante a gestação, ela protege a si mesma e fabrica, sob encomenda, uma defesa específica contra ameaças que o bebê pode encontrar assim que nascer."
+   },
+   {
+    "text": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche."
+   },
+   {
+    "text": "Em 2024, o país foi lembrado do que acontece quando essa proteção falha: o coeficiente de incidência da doença saltou para o maior patamar da série histórica desde 1990, depois de anos em que a taxa havia despencado para praticamente zero."
+   },
+   {
+    "text": "Naquele ano, 29 bebês com menos de 1 ano morreram de coqueluche no Brasil — 24 deles eram filhos de mães que não haviam sido vacinadas, segundo Renato Kfouri, vice-presidente da Sociedade Brasileira de Imunizações (SBIm), em entrevista à BBC News Brasil."
+   },
+   {
+    "text": "A explicação não tem um único culpado. A coqueluche é cíclica por natureza, e o último grande pico brasileiro, antes de 2024, foi em 2014."
+   },
+   {
+    "text": "A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos. Parte do salto também reflete a ampliação de testes de PCR no país, que passou a detectar casos que antes passavam despercebidos."
+   },
+   {
+    "text": "A vacina mais recente do calendário das gestantes também tem potencial para evitar mortes. A bronquiolite grave, causada majoritariamente pelo vírus sincicial respiratório (VSR), matou 537 crianças com menos de 1 ano no Brasil em 2024 — um patamar que se manteve elevado mesmo depois do pico histórico registrado em 2023."
+   },
+   {
+    "text": "O SUS incorporou o imunizante contra o VSR em dezembro de 2025, antes disponível apenas na rede privada e chegando a custar até R$ 1.760."
+   },
+   {
+    "text": "A vacina passou a ser oferecida à gestante a partir da 28ª semana, buscando repetir contra a bronquiolite o mesmo mecanismo de proteção que já existe contra a coqueluche."
+   },
+   {
+    "text": "A adesão surpreendeu: segundo Kfouri, a cobertura já se aproxima de 85%, patamar que, segundo ele, tem inclusive ajudado a puxar para cima a cobertura de gripe e de coqueluche."
+   },
+   {
+    "text": "Durante a gestação, o corpo da mãe continua produzindo os mesmos tipos de anticorpo que sempre fabricou ao longo da vida — só que agora, parte deles vai diretamente para o feto."
+   },
+   {
+    "text": "Cada tipo tem uma função diferente. A imunoglobulina-M (IgM) é a resposta mais rápida: aparece assim que uma ameaça nova surge, mas é grande demais para passar pela placenta, então o bebê acaba não a recebendo."
+   },
+   {
+    "text": "A imunoglobulina-G (IgG) é mais experiente — menor e mais precisa, é o anticorpo que o corpo continua fabricando depois de já ter aprendido a reconhecer um inimigo específico, seja de uma infecção antiga, seja de uma vacina. Por ser pequena o bastante, é a única capaz de atravessar a placenta e chegar ao bebê."
+   },
+   {
+    "text": "\"A placenta é como se fosse um filtro, com um microfuro em que as partículas menores têm mais facilidade de passar do que as maiores\", explica a ginecologista e obstetra Karina Belickas, do Hospital e Maternidade Santa Joana."
+   },
+   {
+    "text": "Esse filtro, porém, não deixa passar por acaso: ele reconhece especificamente a IgG e a carrega de propósito para o lado do bebê."
+   },
+   {
+    "text": "Quem faz esse trabalho é um receptor chamado FcRn — uma espécie de porteiro molecular — instalado numa camada finíssima de células que reveste a placenta por dentro, funcionando como uma fronteira ativa entre o sangue da mãe e o sangue fetal."
+   },
+   {
+    "text": "Esse mecanismo, explica Maria Carolina Pessoa Valença Rygaard, ginecologista e obstetra e membro da Comissão Nacional Especializada em Vacinas da Febrasgo, é ativo e seletivo: o receptor reconhece uma parte específica do anticorpo e libera a passagem até a circulação do bebê."
+   },
+   {
+    "text": "Há ainda uma última proteção: a IgA, que age como um guarda posicionado nas portas de entrada do corpo — boca, intestino, vias respiratórias. Ela também não passa pela placenta, mas chega ao bebê só depois do parto, pelo leite materno, protegendo essas mesmas entradas diretamente."
+   },
+   {
+    "text": "COMO vacina da mãe protege o bebê antes mesmo do parto. BBC News Brasil, 14 set. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cpq05983yv5o. Acesso em: 17 set. 2026.(Adaptado)",
+    "kind": "source"
+   }
+  ],
+  "statement": "\"A pandemia parece ter represado esse ciclo por um tempo, deixando uma população mais suscetível pela queda na cobertura vacinal desses anos.\"\nAssinale a alternativa CORRETA que apresenta o vocábulo mais adequado para substituir 'represado', preservando o sentido pretendido no texto.",
+  "options": [
+   "Deflagrado.",
+   "Estorvado.",
+   "Obliterado.",
+   "Mitigado.",
+   "Recrudescido."
+  ],
+  "answer": "B",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-9",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo — bom o bastante para que gerações inteiras não soubessem mais o que é ver uma criança morrer de coqueluche.\nCom base nas regras de acentuação, analise as afirmativas a seguir.\nI. O vocábulo 'construiu' não recebe acento gráfico, pois, embora o 'i' tônico forme hiato com a vogal anterior, está acompanhado da letra 'u'.\nII. O vocábulo 'década' está corretamente acentuado por ser uma palavra proparoxítona, assim como ocorre nos vocábulos 'crisântemo', 'tépido' e 'cheiíssimo', todos acentuados corretamente pela mesma regra.\nIII. O vocábulo 'mais' apresenta a mesma acentuação tônica do vocábulo 'pneu', além disso, possui a mesma classificação quanto ao número de sílabas.\nIV. O vocábulo 'para' não recebe acento gráfico tanto quando empregado como preposição quanto quando empregado como forma verbal. Também sofreram alteração na acentuação gráfica as formas verbais 'delinquo', anteriormente grafada com acento sobre o 'u', e 'apoia', anteriormente acentuada em razão do ditongo aberto.\nAssinale a alternativa CORRETA que apresenta a sequência que preenche corretamente os itens acima, de cima para baixo.",
+  "options": [
+   "II e IV, apenas.",
+   "I, II, III e IV.",
+   "III e IV, apenas.",
+   "I, apenas.",
+   "I e II, apenas."
+  ],
+  "answer": "B",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ },
+ {
+  "id": "sbentounapeprofessor-2026-10",
+  "exam": "sbentounapeprofessor",
+  "year": 2026,
+  "day": 1,
+  "booklet": "Professor I",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "\"O Brasil construiu, ao longo de décadas, um dos programas de imunização mais bem-sucedidos do mundo.\"\nCom base no emprego do hífen na palavra 'bem-sucedidos', analise as asserções a seguir.\nI. O vocábulo 'bem-sucedidos' está grafado corretamente com hífen, assim como os vocábulos 'bem-quisto' e 'bem-afortunado'.\nPORQUE\nII. O prefixo 'bem' é seguido de hífen quando o vocábulo seguinte possui vida autônoma, como acontece com 'bem-sucedido' e 'bem-quisto'; já no caso de 'bem-afortunado', o hífen é empregado também porque o segundo elemento inicia-se por vogal.\nA respeito das asserções, assinale a alternativa CORRETA.",
+  "options": [
+   "As asserções I e II são verdadeiras, mas a II não justifica a I.",
+   "As asserções I e II são verdadeiras, e a II justifica corretamente a I.",
+   "A asserção I é falsa, e a II é verdadeira.",
+   "As asserções I e II são falsas.",
+   "A asserção I é verdadeira, e a II é falsa."
+  ],
+  "answer": "D",
+  "source": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/cb07e01f-aa5e-4a9a-897a-3e3b8d269d2d.pdf",
+  "key": "https://anexos-r2.selecao.net.br/uploads/797/concursos/108/anexos/458633fc-61b7-4b4c-a0f1-9d363637cec8.pdf"
+ }
+]

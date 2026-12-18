@@ -1,0 +1,664 @@
+[
+ {
+  "id": "cromtassistentefiscal-2024-1",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Pergaminhos de 2 mil anos são revelados com ajuda de IA:"
+   },
+   {
+    "text": "‘É uma revolução na filosofia grega’"
+   },
+   {
+    "text": "Trio de pesquisadores criou algoritmos que conseguiram ler um lote de cartas da Grécia Antiga carbonizado pela erupção do Vesúvio, em 79 d.C."
+   },
+   {
+    "text": "As Ciências Humanas têm uma nova aliada: a inteligência artificial (IA)."
+   },
+   {
+    "text": "Um lote de pergaminhos em papiro de quase 2 mil anos de idade teve seu conteúdo enfim revelado pela primeira vez após pesquisadores utilizarem IA para decifrar o material, carbonizado e deteriorado com os séculos. Para a área, a descoberta pode destravar lacunas que a arqueologia e historiografia não conseguiram desvendar — uma revolução."
+   },
+   {
+    "text": "O anúncio foi realizado nesta segunda-feira, 5, como resultado do prêmio do Desafio do Vesúvio (Vesuvius Challenge), criado pelo cientista computacional Brent Seales, da Universidade do Kentucky, e por apoiadores no Vale do Silício, na Califórnia, EUA. Lançado no ano passado, o objetivo é chamar cientistas para desenvolverem algoritmos para escanear pergaminhos em papiro e transformá-los em imagens em alta resolução por meio de tomografia computadorizada."
+   },
+   {
+    "text": "Quem levou o prêmio foi o trio de jovens pesquisadores Youssef Nader (Alemanha), Luke Farritor (Estados Unidos) e Julian Schillinger (Suíça), recebendo US$ 700 mil, segundo o executivo americano Nat Friedman, um dos patrocinadores do desafio."
+   },
+   {
+    "text": "O trio criou um software que leu 2 mil cartas da Grécia Antiga. O lote era mantido em uma luxuosa villa romana em Heculano, mas foi queimado no ano de 79 depois de Cristo, quando o Vesúvio devastou a Pompeia e levou cinzas às cidades vizinhas. Escavações do século 18 recuperaram mais de mil pergaminhos do lote, cuja propriedade é atribuída ao sogro do imperador romano Júlio César — e, até então, o conteúdo dos pergaminhos estava oculto de pesquisadores, devido à carbonização do material."
+   },
+   {
+    "text": "O trio se uniu de forma pouco comum. Em outubro passado, Farritor criou um software que conseguiu identificar a palavra grega “roxo”, o que lhe resultou um prêmio de US$ 40 mil em desafio semelhante. Em novembro, ele se juntou a Nader e, dias depois, a Schillinger, que desenvolveu um algoritmo que revela imagens de tomografia computadorizada (TC). A inscrição do trio foi feita no prazo máximo para inscrever o projeto, em 31 de dezembro."
+   },
+   {
+    "text": "“Este é o início de uma revolução na papirologia de Herculano e na filosofia grega em geral. É a única biblioteca que chegou até nós da antiga Época Romana”, declarou ao jornal The Guardian a papirologista Federica Nicolardi, da Universidade de Nápole Federico II."
+   },
+   {
+    "text": "Link: https://www.estadao.com.br/link/cultura-digital/pergaminhos-de-2-mil-anos-sao-revelados-com-ajuda-de-ia-e-uma-revolucao-na-filosofia-grega/. Acesso em 05/02/2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto revela um fato inédito na história da humanidade, que é a/o:",
+  "options": [
+   "descoberta de um lote de pergaminhos de quase dois mil anos",
+   "reunião de três gênios, com o objetivo de decifrar antigos pergaminhos",
+   "revelação do conteúdo de textos antigos por meio da inteligência artificial",
+   "fato de antigos pergaminhos serem lidos, apesar da sua carbonização parcial ou total"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-2",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Pergaminhos de 2 mil anos são revelados com ajuda de IA:"
+   },
+   {
+    "text": "‘É uma revolução na filosofia grega’"
+   },
+   {
+    "text": "Trio de pesquisadores criou algoritmos que conseguiram ler um lote de cartas da Grécia Antiga carbonizado pela erupção do Vesúvio, em 79 d.C."
+   },
+   {
+    "text": "As Ciências Humanas têm uma nova aliada: a inteligência artificial (IA)."
+   },
+   {
+    "text": "Um lote de pergaminhos em papiro de quase 2 mil anos de idade teve seu conteúdo enfim revelado pela primeira vez após pesquisadores utilizarem IA para decifrar o material, carbonizado e deteriorado com os séculos. Para a área, a descoberta pode destravar lacunas que a arqueologia e historiografia não conseguiram desvendar — uma revolução."
+   },
+   {
+    "text": "O anúncio foi realizado nesta segunda-feira, 5, como resultado do prêmio do Desafio do Vesúvio (Vesuvius Challenge), criado pelo cientista computacional Brent Seales, da Universidade do Kentucky, e por apoiadores no Vale do Silício, na Califórnia, EUA. Lançado no ano passado, o objetivo é chamar cientistas para desenvolverem algoritmos para escanear pergaminhos em papiro e transformá-los em imagens em alta resolução por meio de tomografia computadorizada."
+   },
+   {
+    "text": "Quem levou o prêmio foi o trio de jovens pesquisadores Youssef Nader (Alemanha), Luke Farritor (Estados Unidos) e Julian Schillinger (Suíça), recebendo US$ 700 mil, segundo o executivo americano Nat Friedman, um dos patrocinadores do desafio."
+   },
+   {
+    "text": "O trio criou um software que leu 2 mil cartas da Grécia Antiga. O lote era mantido em uma luxuosa villa romana em Heculano, mas foi queimado no ano de 79 depois de Cristo, quando o Vesúvio devastou a Pompeia e levou cinzas às cidades vizinhas. Escavações do século 18 recuperaram mais de mil pergaminhos do lote, cuja propriedade é atribuída ao sogro do imperador romano Júlio César — e, até então, o conteúdo dos pergaminhos estava oculto de pesquisadores, devido à carbonização do material."
+   },
+   {
+    "text": "O trio se uniu de forma pouco comum. Em outubro passado, Farritor criou um software que conseguiu identificar a palavra grega “roxo”, o que lhe resultou um prêmio de US$ 40 mil em desafio semelhante. Em novembro, ele se juntou a Nader e, dias depois, a Schillinger, que desenvolveu um algoritmo que revela imagens de tomografia computadorizada (TC). A inscrição do trio foi feita no prazo máximo para inscrever o projeto, em 31 de dezembro."
+   },
+   {
+    "text": "“Este é o início de uma revolução na papirologia de Herculano e na filosofia grega em geral. É a única biblioteca que chegou até nós da antiga Época Romana”, declarou ao jornal The Guardian a papirologista Federica Nicolardi, da Universidade de Nápole Federico II."
+   },
+   {
+    "text": "Link: https://www.estadao.com.br/link/cultura-digital/pergaminhos-de-2-mil-anos-sao-revelados-com-ajuda-de-ia-e-uma-revolucao-na-filosofia-grega/. Acesso em 05/02/2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "O texto anterior é uma notícia, cujo objetivo é informar um fato aos leitores de modo claro e objetivo. Nesse gênero, predomina um modo específico de organização do discurso, que é o:",
+  "options": [
+   "injuntivo",
+   "expositivo",
+   "dissertativo",
+   "argumentativo"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-7",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Pergaminhos de 2 mil anos são revelados com ajuda de IA:"
+   },
+   {
+    "text": "‘É uma revolução na filosofia grega’"
+   },
+   {
+    "text": "Trio de pesquisadores criou algoritmos que conseguiram ler um lote de cartas da Grécia Antiga carbonizado pela erupção do Vesúvio, em 79 d.C."
+   },
+   {
+    "text": "As Ciências Humanas têm uma nova aliada: a inteligência artificial (IA)."
+   },
+   {
+    "text": "Um lote de pergaminhos em papiro de quase 2 mil anos de idade teve seu conteúdo enfim revelado pela primeira vez após pesquisadores utilizarem IA para decifrar o material, carbonizado e deteriorado com os séculos. Para a área, a descoberta pode destravar lacunas que a arqueologia e historiografia não conseguiram desvendar — uma revolução."
+   },
+   {
+    "text": "O anúncio foi realizado nesta segunda-feira, 5, como resultado do prêmio do Desafio do Vesúvio (Vesuvius Challenge), criado pelo cientista computacional Brent Seales, da Universidade do Kentucky, e por apoiadores no Vale do Silício, na Califórnia, EUA. Lançado no ano passado, o objetivo é chamar cientistas para desenvolverem algoritmos para escanear pergaminhos em papiro e transformá-los em imagens em alta resolução por meio de tomografia computadorizada."
+   },
+   {
+    "text": "Quem levou o prêmio foi o trio de jovens pesquisadores Youssef Nader (Alemanha), Luke Farritor (Estados Unidos) e Julian Schillinger (Suíça), recebendo US$ 700 mil, segundo o executivo americano Nat Friedman, um dos patrocinadores do desafio."
+   },
+   {
+    "text": "O trio criou um software que leu 2 mil cartas da Grécia Antiga. O lote era mantido em uma luxuosa villa romana em Heculano, mas foi queimado no ano de 79 depois de Cristo, quando o Vesúvio devastou a Pompeia e levou cinzas às cidades vizinhas. Escavações do século 18 recuperaram mais de mil pergaminhos do lote, cuja propriedade é atribuída ao sogro do imperador romano Júlio César — e, até então, o conteúdo dos pergaminhos estava oculto de pesquisadores, devido à carbonização do material."
+   },
+   {
+    "text": "O trio se uniu de forma pouco comum. Em outubro passado, Farritor criou um software que conseguiu identificar a palavra grega “roxo”, o que lhe resultou um prêmio de US$ 40 mil em desafio semelhante. Em novembro, ele se juntou a Nader e, dias depois, a Schillinger, que desenvolveu um algoritmo que revela imagens de tomografia computadorizada (TC). A inscrição do trio foi feita no prazo máximo para inscrever o projeto, em 31 de dezembro."
+   },
+   {
+    "text": "“Este é o início de uma revolução na papirologia de Herculano e na filosofia grega em geral. É a única biblioteca que chegou até nós da antiga Época Romana”, declarou ao jornal The Guardian a papirologista Federica Nicolardi, da Universidade de Nápole Federico II."
+   },
+   {
+    "text": "Link: https://www.estadao.com.br/link/cultura-digital/pergaminhos-de-2-mil-anos-sao-revelados-com-ajuda-de-ia-e-uma-revolucao-na-filosofia-grega/. Acesso em 05/02/2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "“Escavações do século 18 recuperaram mais de mil pergaminhos do lote” (5º parágrafo). À luz da norma-padrão, na voz passiva, essa frase seria reescrita da seguinte forma:",
+  "options": [
+   "escavações do século 18 foram recuperadas por mais de mil pergaminhos do lote.",
+   "mais de mil pergaminhos foram recuperados por escavações do lote do século 18.",
+   "escavações do século 18 recuperaram-se por meio de mais de mil pergaminhos do lote.",
+   "mais de mil pergaminhos do lote foram recuperados por escavações do século 18."
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-8",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto a seguir:"
+   },
+   {
+    "text": "Pergaminhos de 2 mil anos são revelados com ajuda de IA:"
+   },
+   {
+    "text": "‘É uma revolução na filosofia grega’"
+   },
+   {
+    "text": "Trio de pesquisadores criou algoritmos que conseguiram ler um lote de cartas da Grécia Antiga carbonizado pela erupção do Vesúvio, em 79 d.C."
+   },
+   {
+    "text": "As Ciências Humanas têm uma nova aliada: a inteligência artificial (IA)."
+   },
+   {
+    "text": "Um lote de pergaminhos em papiro de quase 2 mil anos de idade teve seu conteúdo enfim revelado pela primeira vez após pesquisadores utilizarem IA para decifrar o material, carbonizado e deteriorado com os séculos. Para a área, a descoberta pode destravar lacunas que a arqueologia e historiografia não conseguiram desvendar — uma revolução."
+   },
+   {
+    "text": "O anúncio foi realizado nesta segunda-feira, 5, como resultado do prêmio do Desafio do Vesúvio (Vesuvius Challenge), criado pelo cientista computacional Brent Seales, da Universidade do Kentucky, e por apoiadores no Vale do Silício, na Califórnia, EUA. Lançado no ano passado, o objetivo é chamar cientistas para desenvolverem algoritmos para escanear pergaminhos em papiro e transformá-los em imagens em alta resolução por meio de tomografia computadorizada."
+   },
+   {
+    "text": "Quem levou o prêmio foi o trio de jovens pesquisadores Youssef Nader (Alemanha), Luke Farritor (Estados Unidos) e Julian Schillinger (Suíça), recebendo US$ 700 mil, segundo o executivo americano Nat Friedman, um dos patrocinadores do desafio."
+   },
+   {
+    "text": "O trio criou um software que leu 2 mil cartas da Grécia Antiga. O lote era mantido em uma luxuosa villa romana em Heculano, mas foi queimado no ano de 79 depois de Cristo, quando o Vesúvio devastou a Pompeia e levou cinzas às cidades vizinhas. Escavações do século 18 recuperaram mais de mil pergaminhos do lote, cuja propriedade é atribuída ao sogro do imperador romano Júlio César — e, até então, o conteúdo dos pergaminhos estava oculto de pesquisadores, devido à carbonização do material."
+   },
+   {
+    "text": "O trio se uniu de forma pouco comum. Em outubro passado, Farritor criou um software que conseguiu identificar a palavra grega “roxo”, o que lhe resultou um prêmio de US$ 40 mil em desafio semelhante. Em novembro, ele se juntou a Nader e, dias depois, a Schillinger, que desenvolveu um algoritmo que revela imagens de tomografia computadorizada (TC). A inscrição do trio foi feita no prazo máximo para inscrever o projeto, em 31 de dezembro."
+   },
+   {
+    "text": "“Este é o início de uma revolução na papirologia de Herculano e na filosofia grega em geral. É a única biblioteca que chegou até nós da antiga Época Romana”, declarou ao jornal The Guardian a papirologista Federica Nicolardi, da Universidade de Nápole Federico II."
+   },
+   {
+    "text": "Link: https://www.estadao.com.br/link/cultura-digital/pergaminhos-de-2-mil-anos-sao-revelados-com-ajuda-de-ia-e-uma-revolucao-na-filosofia-grega/. Acesso em 05/02/2024",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “O lote era mantido em uma luxuosa villa romana em Heculano, mas foi queimado no ano de 79 depois de Cristo”, a vírgula foi empregada para:",
+  "options": [
+   "introduzir um vocativo",
+   "isolar um aposto explicativo",
+   "indicar uma oração coordenada",
+   "apresentar uma enumeração de itens"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-11",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No âmbito do hardware empregado nas configurações dos computadores, dois dispositivos são utilizados exclusivamente na saída dos dados já processados pela CPU. Esses dispositivos estão indicados na seguinte opção:",
+  "options": [
+   "impressora multifuncional e scanner",
+   "impressora matricial e modem",
+   "impressora inkjet e pendrive",
+   "impressora laserjet e plotter"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-12",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No que se refere aos comandos empregados no ambiente Linux, normalmente utilizados na interface de linha de comando (CLI), por padrão, ls é usado para mostrar os conteúdos do diretório atual em que o usuário estiver. Esse comando oferece a possibilidade de usar parâmetros para atender necessidades especiais. Nesse contexto, para listar todos os arquivos nos subdiretórios e para mostrar todos os arquivos ocultos, são usados, respectivamente, as seguintes sintaxes:",
+  "options": [
+   "ls –r e ls –a",
+   "ls –d e ls –h",
+   "ls –a e ls –r",
+   "ls –h e ls –d"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-15",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "No ambiente online, redes sociais são sites e aplicativos que operam em níveis diversos, particularmente profissional e de relacionamento, mas sempre permitindo o compartilhamento de informações entre pessoas e/ou empresas. Uma delas representa a maior rede profissional do mundo na internet, podendo ser utilizada por um usuário para encontrar o emprego ou estágio ideal, conectar e fortalecer as relações profissionais e aprender as competências necessárias para se ter sucesso na carreira. Uma facilidade oferecida por ela é que pode ser acessada a partir de um desktop ou aplicativos para dispositivos móveis. Um perfil completo nessa rede social pode ajudar um usuário na conexão com oportunidades, exibindo seu curriculum profissional, detalhando experiências, competências e formação acadêmica. Pode-se usá-la para organizar eventos offline, participar de grupos, escrever artigos, publicar fotos e vídeos. Essa rede social é conhecida por:",
+  "options": [
+   "TikTok",
+   "Linkedin",
+   "Telegram",
+   "Instagram"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-16",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O regime jurídico-administrativo é caracterizado pela incidência de normas jurídicas que conferem especiais contornos à atividade administrativa e são fundamentais para a compreensão das proteções e das restrições jurídicas que se refletem sobre tal atividade. É uma característica desse regime:",
+  "options": [
+   "a supremacia dos interesses coletivos, que se posicionam acima de direitos individuais que conflitarem com o Estado",
+   "privilégios que a Administração não pode dispor, como o juízo privativo, o processo especial de execução e a impenhorabilidade de seus bens",
+   "um conjunto de restrições e prerrogativas, encontradas comumente também nas relações entre particulares, que podem potencializar ou mesmo restringir as atividades da Administração Pública",
+   "prerrogativas reservadas ao regime jurídico da Administração Pública que decorrem da indisponibilidade do patrimônio público e de restrições amparadas pela supremacia do interesse público"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-17",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Constituição Federal revela uma série de princípios que direta ou indiretamente são aplicáveis à Administração Pública. Entre esses, está a garantia que cada parte envolvida em processo judicial ou administrativo tem de se manifestar sobre todas as provas e as alegações produzidas pela parte contrária, bem como a possibilidade de usar todos os meios legais para provar e para defender as suas manifestações. Nesse caso, trata-se do seguinte princípio administrativo implícito:",
+  "options": [
+   "legalidade",
+   "moralidade",
+   "contraditório e ampla defesa",
+   "supremacia do Interesse Público sobre o interesse particular"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-19",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Administração Pública Indireta é exercida por entidades responsáveis pela execução de atividades administrativas que necessitam ser desenvolvidas de forma descentralizada. As autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista:",
+  "options": [
+   "necessitam de lei específica para serem criadas",
+   "podem ser criadas ou terem sua criação autorizada exclusivamente pelo Poder Executivo",
+   "sofrem controle de ente da Administração Direta, no que tange ao cumprimento de suas finalidades essenciais",
+   "apresentam personalidade jurídica própria, de direito privado, apartada dos entes federativos responsáveis pela sua criação"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-20",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um ato administrativo pode deixar de produzir efeitos quando a situação nele contemplada não é mais tolerada pela nova legislação. O ato administrativo, no caso, é editado regularmente, mas torna-se ilegal em virtude da alteração legislativa. A modalidade de extinção do ato administrativo que ocorre na situação descrita é denominada de:",
+  "options": [
+   "cassação",
+   "anulação",
+   "revogação",
+   "caducidade"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-21",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A improbidade administrativa pode ser definida como ato ilegal ou contrário aos princípios básicos da Administração Pública, cometido por agente público, durante o exercício de função pública. É elemento essencial para configuração dos atos de improbidade a:",
+  "options": [
+   "prática de ato doloso",
+   "voluntariedade do agente",
+   "existência de dano ao erário",
+   "percepção de qualquer vantagem patrimonial"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-22",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 22,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A Lei Federal n.º 14.133/2021 estabelece expressamente uma série de princípios a serem observados nos procedimentos licitatórios. Entre eles, está inserido o dever da Administração em dispensar tratamento igualitário aos licitantes. Por isso, a Administração não pode estabelecer preferências ou distinções em razão da naturalidade, da sede ou domicílio dos licitantes, ou de qualquer outra circunstância impertinente ou irrelevante para o específico objeto do contrato. No sentido do descrito acima, deve ser observado princípio da:",
+  "options": [
+   "formalidade",
+   "publicidade",
+   "celeridade",
+   "isonomia"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-23",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Os contratos administrativos são ajustes celebrados pela Administração Pública por meio de regras previamente estipuladas por ela, sob um regime de direito público, visando à preservação dos interesses da coletividade. É uma característica específica dos contratos da administração:",
+  "options": [
+   "desigualdade entre as partes",
+   "autonomia da vontade",
+   "pacta sunt servanda",
+   "equilíbrio contratual"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-25",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O ato administrativo se caracteriza como acontecimento juridicamente relevante. Além disso, o ato administrativo:",
+  "options": [
+   "em regra, engloba as hipóteses em que ocorre omissão e silêncio da administração",
+   "quando o ato está sujeito ao regime público, recebe o nome de ato da administração",
+   "envolve todos os acontecimentos que produzem efeitos no mundo jurídico-administrativo",
+   "expressa a vontade unilateral da Administração, sob regime de direito público, gerando efeitos legais de interesse público"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-26",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No planejamento, a declaração reconhecida pelos integrantes da organização que enaltece o que esta pretende ser, ou seja, a posição que a organização deseja alcançar no futuro, se refere ao conceito de:",
+  "options": [
+   "meta",
+   "visão",
+   "missão",
+   "valores"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-27",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A organização é a função administrativa responsável pela distribuição de tarefas e recursos pelos membros e unidades da empresa. No processo de organização institucional, a divisão das atividades e tarefas inerentes e seu agrupamento em departamentos especializados referem-se ao processo denominado:",
+  "options": [
+   "amplitude",
+   "integração",
+   "diferenciação",
+   "intensificação"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-28",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "De acordo com a hierarquia das necessidades de Maslow (1954), a necessidade que é satisfeita pelo aumento de responsabilidades, prestígio, reconhecimento e status é a denominada:",
+  "options": [
+   "social",
+   "de estima",
+   "fisiológica",
+   "de segurança"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-29",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O conjunto de atividades que são utilizadas pelas organizações para atrair candidatos para suas vagas de emprego é denominado recrutamento, podendo ser realizado interna ou externamente. Assim, é uma vantagem do recrutamento interno:",
+  "options": [
+   "enriquecer o patrimônio humano pelo aporte de novas habilidades",
+   "renovar a cultura organizacional e a enriquecer com novas aspirações",
+   "motivar e encorajar o desenvolvimento profissional dos atuais funcionários",
+   "introduzir sangue novo na organização, com novos talentos, habilidades e expectativas"
+  ],
+  "answer": "C",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-30",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O tipo de manual administrativo que tem como objetivo orientar a ação dos executivos na direção da organização, estabelecendo a forma de atuação da empresa, dentro e fora dos seus limites, é o denominado manual:",
+  "options": [
+   "técnico",
+   "de políticas",
+   "organizacional",
+   "de procedimentos"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-32",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Há um tipo de organograma que apresenta um visual suave e que é relacionado ao trabalho em equipe. Esse organograma que é utilizado pelas organizações quando desejam sublimar a autoridade com o objetivo de reduzir conflitos, como nas áreas acadêmicas das universidades ou em hospitais, é do tipo:",
+  "options": [
+   "linear",
+   "radial",
+   "militar",
+   "vertical"
+  ],
+  "answer": "B",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-33",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "matematica-concursos"
+  ],
+  "statement": "Considere que um investimento foi corrigido pela inflação e, desde sua aplicação, em janeiro, até seu saque, em julho, aumentou de seu valor original de R$ 12.600,00 para um valor final de R$ 13.072,50. O aumento em termos percentuais do valor original é de:",
+  "options": [
+   "3,75",
+   "37,55",
+   "472,50",
+   "13.072,50"
+  ],
+  "answer": "A",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ },
+ {
+  "id": "cromtassistentefiscal-2024-35",
+  "exam": "cromtassistentefiscal",
+  "year": 2024,
+  "day": 1,
+  "booklet": "Assistente Administrativo, Fiscal",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O conjunto de características psicológicas estáveis e definidoras do indivíduo e que também o diferencia dos outros, refletindo-se em seu comportamento em equipe, refere-se ao conceito de personalidade. Nesse sentido, a pessoa que é sociável, comunicativa, assertiva e que se sente confortável nas relações interpessoais é a que tem o modelo de personalidade denominada:",
+  "options": [
+   "abertura a novas experiências",
+   "estabilidade emocional",
+   "agradabilidade",
+   "extroversão"
+  ],
+  "answer": "D",
+  "source": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/Ps0etc8bINjaexg0XXW1QAbdy71j9IxdF5DjB6Yg.pdf",
+  "key": "https://anexos.cdn.selecao.net.br/uploads/779/concursos/11/anexos/ogx665AU3OfVV4JfX1QAmZObMN1iXWXP0xkCCczU.pdf"
+ }
+]

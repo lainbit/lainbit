@@ -1,0 +1,324 @@
+[
+ {
+  "id": "vilhenarotecinformatica-2019-36",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O termo computação em nuvem (do inglês “cloud computing”) está associado a um novo paradigma na área de computação. Basicamente, esse novo paradigma tende a deslocar a localização de toda a infraestrutura computacional para um local remoto. Qual das alternativas abaixo NÃO pode ser caracterizada como uma vantagem do uso da computação em nuvem?",
+  "options": [
+   "Configuração dinâmica de recursos",
+   "Uso sem conexão a nenhum tipo de rede",
+   "Redução dos custos de software e hardware",
+   "Compartilhamento de recursos computacionais",
+   "Cobrança somente por recursos utilizados"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-37",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os dispositivos de saída ou periféricos de saída são os componentes de computação responsáveis pela transferência da informação da CPU para o meio externo. A alternativa que representa um dispositivo de saída é:",
+  "options": [
+   "teclado.",
+   "mouse.",
+   "scanner.",
+   "joystick.",
+   "monitor."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-38",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A memória de um computador consiste em dispositivos responsáveis pelo armazenamento dos dados que serão processados e das informações já processadas. A memória é, em geral, classificada em dois grandes tipos: memória principal e memória secundária. Qual das alternativas abaixo NÃO é característica principal da memória primária?",
+  "options": [
+   "Baixa velocidade de acesso",
+   "Custo Elevado",
+   "Baixa capacidade de armazenamento",
+   "Natureza volátil",
+   "Necessária para o funcionamento do computador"
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-39",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os comandos do interpretador de linha de comando, também conhecido como PROMPT do Windows, podem ser muito úteis para fazer a manutenção do sistema operacional em situações em que a interface gráfica não está disponível ou para obter informações mais rápidas e completas. Qual o comando utilizado para fazer varreduras nos arquivos do sistema e localizar erros e itens corrompidos?",
+  "options": [
+   "sfc /scannow",
+   "taskkill /f",
+   "systeminfo",
+   "ipconfig /all",
+   "netstat -an"
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-40",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "A segurança da informação (SI) é o ramo do conhecimento responsável pela preservação e descarte dos ativos de informação, seja ela pessoal ou corporativa, através da elaboração de critérios que protejam esses ativos contra furto, roubo, perda, corrupção ou uso indevido. Qual das alternativas abaixo NÃO representa um princípio da segurança da informação?",
+  "options": [
+   "Confidencialidade",
+   "Integridade",
+   "Indisponibilidade",
+   "Autenticidade",
+   "Irretratabilidade"
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-41",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 41,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O termo MALWARE foi criado da aglutinação do termo em inglês “malicious software” e significa código malicioso ou software malicioso. Qual das alternativas NÃO é considerada um MALWARE?",
+  "options": [
+   "Cavalo de tróia",
+   "Spyware",
+   "Ransomware",
+   "Shareware",
+   "Worm"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-42",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 42,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "As linguagens de programação podem ser agrupadas em dois grandes grupos: linguagens de baixo nível e linguagens de alto nível. As linguagens de baixo nível são restritas à linguagem de máquina e tem uma forte relação entre as operações implementadas pela linguagem e as operações implementadas pelo hardware. Qual das alternativas abaixo representa uma linguagem de baixo nível?",
+  "options": [
+   "Java",
+   "Assembly",
+   "Pascal",
+   "Basic",
+   "Python"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-43",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 43,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O Microsoft Word é o editor de textos do Microsoft Office. O programa permite um alto nível de controle das suas funções e ferramentas a partir do uso de atalhos de teclado. O atalho que permite desfazer uma ação é:",
+  "options": [
+   "ctrl+C.",
+   "ctrl+X.",
+   "ctrl+Z.",
+   "alt+Q.",
+   "ctrl+Y."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-44",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 44,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O programa Ubuntu pode ser definido como:",
+  "options": [
+   "compactador de arquivos.",
+   "editor de texto.",
+   "banco de dados.",
+   "sistema operacional.",
+   "navegador."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-45",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 45,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "URL (de Uniform Resource Locator), em português Localizador-Padrão de Recursos, é um termo muito utilizado quando falamos de internet. Este termo se refere a:",
+  "options": [
+   "um endereço de rede.",
+   "um correio-eletrônico.",
+   "um arquivo de áudio.",
+   "um servidor.",
+   "um serviço de streaming."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-46",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 46,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O processador é a parte mais importante do computador. É o processador que controla as outras partes do computador e faz com que ele consiga executar funções como operações matemáticas, elaboração de textos e armazenamento de dados. Sobre o processador, é INCORRETO afirmar que ele possui:",
+  "options": [
+   "um controlador, para controlar a execução das operações.",
+   "uma unidade lógica aritimética, onde são feitas as operações matemáticas.",
+   "um registrador de dados apagados, para onde os dados apagados vão.",
+   "um apontador de instrução, onde a ordem de processamento fica armazenada.",
+   "uma interface de barramentos, por onde os dados entram e saem."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-47",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 47,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Os nomes de arquivo do Microsoft Windows são divididos em duas partes por um ponto: a primeira é o nome do arquivo, e a segunda é uma extensão de três ou quatro caracteres que define o tipo de arquivo. Ao encontrarmos o arquivo \"teste.jpeg\" podemos afirmar se tratar de um arquivo:",
+  "options": [
+   "de vídeo.",
+   "de áudio.",
+   "de lote.",
+   "de dados temporários.",
+   "de imagem."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-49",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "O elemento responsável pela interligação dos componentes de um computador, transmitindo as informações (dados, endereço e controle) entre o processador, memória e todos os demais periféricos do computador, é chamado de:",
+  "options": [
+   "clock do processador.",
+   "placa de vídeo.",
+   "barramento.",
+   "fonte atx.",
+   "porta serial."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ },
+ {
+  "id": "vilhenarotecinformatica-2019-50",
+  "exam": "vilhenarotecinformatica",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Informática",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "informatica-concursos"
+  ],
+  "statement": "Na programação, um objeto que é capaz de reter e representar um valor ou expressão é chamado de:",
+  "options": [
+   "sintaxe.",
+   "arranjo.",
+   "constante.",
+   "operador.",
+   "variável."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/Prefeitura-de-Vilhena-R-ndonia-T-cnico-em-Inform-tica-M14-Tipo-1.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/gabarito-ap-s-recurso.pdf"
+ }
+]

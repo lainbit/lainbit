@@ -1,0 +1,94 @@
+[
+ {
+  "id": "balnpinhalrscontador-2023-29",
+  "exam": "balnpinhalrscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Com base na Constituição Federal, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) É plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.\n( ) Aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, não transmissível aos herdeiros.\n( ) No caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, eximindo-se de indenização em caso de dano.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F.",
+   "V – V – V.",
+   "V – F – V.",
+   "F – V – V.",
+   "F – F – F."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrscontador-2023-30",
+  "exam": "balnpinhalrscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "O Estatuto Nacional da Igualdade Racial prevê, EXCETO:",
+  "options": [
+   "A inclusão da temática saúde da população negra nos processos de formação política das lideranças de movimentos sociais.",
+   "O fomento à realização de estudos e pesquisas sobre racismo e saúde da população negra.",
+   "A inclusão do conteúdo da saúde da população negra nos processos de formação e educação permanente dos trabalhadores da saúde.",
+   "A promoção da saúde integral da população negra.",
+   "O retrocesso na qualidade dos sistemas de informação do SUS no que tange à coleta, ao processamento e à análise dos dados desagregados por cor, etnia e gênero."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrscontador-2023-33",
+  "exam": "balnpinhalrscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Uma distribuidora de água comprou um lote de garrafas por R$ 1.000,00. Metade da compra foi paga à vista, com dinheiro, e a outra será paga em 30 dias. Quais são as contas que serão usadas para o lançamento dessa compra?",
+  "options": [
+   "Crédito na conta Estoque (Passivo) de R$ 500,00 Débito na conta Caixa (Ativo) de R$ 500,00 Crédito na conta Fornecedores (Passivo) de R$ 1.000,00",
+   "Débito na conta Estoque (Passivo) de R$ 500,00 Débito na conta Caixa (Ativo) de R$ 500,00 Crédito na conta Fornecedores (Passivo) de R$ 1.000,00",
+   "Débito na conta Estoque (Ativo) de R$ 1.000,00 Crédito na conta Fornecedores (Passivo) de R$ 1.000,00",
+   "Crédito na conta Estoque (Passivo) de R$ 1.000,00 Débito na conta Fornecedores (Ativo) de R$ 1.000,00",
+   "Débito na conta Estoque (Ativo) de R$ 1.000,00 Crédito na conta Caixa (Ativo) de R$ 500,00 Crédito na conta Fornecedores (Passivo) de R$ 500,00"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ },
+ {
+  "id": "balnpinhalrscontador-2023-40",
+  "exam": "balnpinhalrscontador",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Contador",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-civil"
+  ],
+  "statement": "Segundo o Art. 98 do Código Civil:\n“São _____________ os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.”\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "penhorados",
+   "alienados",
+   "privados",
+   "concorrentes",
+   "públicos"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0737.005_CE_Contador_NS_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=737"
+ }
+]

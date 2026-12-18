@@ -1,0 +1,462 @@
+[
+ {
+  "id": "transpetroproducao-2023-24",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As três dimensões da sustentabilidade, segundo o conceito de triple bottom line, são as seguintes:",
+  "options": [
+   "econômica, política e ambiental",
+   "social, econômica e cultural",
+   "ambiental, econômica e social",
+   "cultural, ambiental e social",
+   "política, cultural e social"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-25",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma das formas de incorporar a inflação na análise econômica de projetos é o uso de taxas",
+  "options": [
+   "de opções reais",
+   "nominais unicamente",
+   "reais e fluxos nominais",
+   "nominais e fluxos reais",
+   "nominais e fluxos nominais"
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-26",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma das formas de considerar os impostos na análise econômica de projetos é usar fluxos de caixa",
+  "options": [
+   "antes dos impostos",
+   "depois dos impostos",
+   "equivalentes aos impostos",
+   "isentos de impostos",
+   "equivalentes aos impostos e depois dos impostos"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-27",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O seguinte critério é usado para avaliar a qualidade e a maturidade de um sistema organizacional na engenharia organizacional:",
+  "options": [
+   "Critério EFQM",
+   "Critério CMMI",
+   "Critério ISO 9001",
+   "Critério PDCA",
+   "Critério COBIT"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-28",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Qual abordagem de engenharia organizacional se concentra na adequação entre contexto, estrutura e desempenho das empresas?",
+  "options": [
+   "Teoria das Relações Humanas",
+   "Teoria da Contingência",
+   "Teoria institucional",
+   "Gestão por Objetivos (MBO)",
+   "Benchmarking"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-36",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O método Stage-Gate é um procedimento que apresenta várias etapas.\nA seguinte etapa é usada para a gestão do processo de desenvolvimento de produto para colocá-lo no mercado, que consiste em uma série de fases e portões para avaliar e controlar o progresso do projeto:",
+  "options": [
+   "descoberta e escopo",
+   "escopo e desenvolvimento",
+   "desenvolvimento e teste",
+   "teste e lançamento",
+   "lançamento"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-49",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 49,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Qual é a diferença entre missão e visão no planejamento estratégico?",
+  "options": [
+   "Missão é a razão de ser da empresa, e visão é a situação desejada para o futuro.",
+   "Missão é a situação desejada para o futuro, e visão é a razão de ser da empresa.",
+   "Missão é o conjunto de valores que guiam as decisões da empresa, e visão é o diferencial competitivo que ela oferece.",
+   "Missão é o diferencial competitivo que a empresa oferece, e visão é o conjunto de valores que guiam as decisões da empresa.",
+   "Missão e visão são sinônimos no planejamento estratégico."
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-50",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 50,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "No planejamento estratégico, quais são as características das metas SMART?",
+  "options": [
+   "Simples, Mensuráveis, Alcançáveis, Relevantes e Temporais",
+   "Específicas, Mensuráveis, Atribuíveis, Realistas e Temporais",
+   "Específicas, Mensuráveis, Alcançáveis, Relevantes e Temporais",
+   "Estratégicas, Mensuráveis, Ajustáveis, Realistas e Temporais",
+   "Estratégicas, Mensuráveis, Alcançáveis, Responsáveis e Temporais"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-52",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 52,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "São atribuídas aos autores Shewart e Deming as seguintes ferramentas de controle da qualidade:",
+  "options": [
+   "Análises de Pareto",
+   "Arranjos físicos de qualidade",
+   "Causas-raiz dos problemas da qualidade",
+   "Ciclos PDCA",
+   "Poka Yoke"
+  ],
+  "answer": "D",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-53",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 53,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Seis Sigma é um sistema abrangente e flexível de controle estatístico da qualidade para se alcançar, sustentar e maximizar o êxito nos negócios, por meio da redução, ao mínimo, de defeitos e de variabilidade nos processos. Ele utiliza amplamente os princípios e as ferramentas da gestão de sistemas da qualidade.\nO sistema Seis Sigma foi desenvolvido nas fábricas da Motorola, obtendo o seguinte número de defeitos da qualidade para cada milhão de produtos produzidos:",
+  "options": [
+   "0,019",
+   "3,4",
+   "6,21",
+   "233",
+   "66.807"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-54",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 54,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "O planejamento e o controle de qualidade com o método Seis Sigma utiliza uma ampla gama de métodos e de ferramentas extraídos da gestão da qualidade e dos sistemas de produção enxuta (Lean).\nO Seis Sigma, porém, tem um método próprio de estruturar o planejamento, cuja sigla é",
+  "options": [
+   "GEMBA",
+   "DMAIC",
+   "SIPOC",
+   "PDCA",
+   "VSM"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-56",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 56,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Considere que, em uma fábrica, após amostragem por grupos racionais, foi observado que uma determinada máquina que apresente defeito segue uma variável aleatória exponencial de taxa λ=1/2, ou seja, média de 2 horas para ser reparada. Essa fábrica, porém, encontra-se em um momento crítico da produção, e os gestores precisam saber qual é a probabilidade de que um reparo leve entre 2 e 4 horas para ser efetuado.\nApós realizar os cálculos, verificou-se que essa probabilidade é igual a",
+  "options": [
+   "0,1353",
+   "0,2206",
+   "0,2325",
+   "0,3267",
+   "0,3678"
+  ],
+  "answer": "C",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-58",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "estatistica-concursos"
+  ],
+  "statement": "Uma usina de produção de moldes de plástico opera com três componentes independentes e vitais para o seu funcionamento. Caso um componente falhe, toda a produção para. O tempo de vida dos componentes segue uma distribuição exponencial com valores esperados de 10t, 10t/3 e 10t/6. O diretor de produção está orçando as aquisições para o próximo ano e solicitou o cálculo da probabilidade de o sistema não falhar antes de t.\nEssa probabilidade é igual a",
+  "options": [
+   "0,1353",
+   "0,2206",
+   "0,2325",
+   "0,2540",
+   "0,3678"
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-62",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "As ferramentas mais adequadas para apoiar a gestão do conhecimento tácito são os sistemas de",
+  "options": [
+   "aprendizagem eletrônica",
+   "comunidades de prática",
+   "gerenciamento de documentos",
+   "inteligência artificial",
+   "mapas conceituais"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-63",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A gestão de desempenho organizacional é um processo",
+  "options": [
+   "periódico que visa identificar, medir e avaliar o desempenho da organização face a seus concorrentes.",
+   "periódico que visa identificar, medir e desenvolver o desempenho de cada colaborador, por meio da análise de metas e competências alinhadas com os objetivos estratégicos da empresa.",
+   "contínuo que visa identificar, medir e avaliar o desempenho da organização face a seus concorrentes.",
+   "contínuo que visa identificar, medir e avaliar o desempenho dos departamentos e das unidades organizacionais.",
+   "contínuo que visa identificar, medir e desenvolver o desempenho de cada colaborador, por meio da análise de metas e competências alinhadas com os objetivos estratégicos da empresa."
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-65",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Existe uma fase do planejamento estratégico que busca avaliar as forças, as fraquezas, as oportunidades e as ameaças (SWOT) da empresa, bem como os fatores políticos, econômicos, sociais, tecnológicos, ambientais e legais (PESTAL) que afetam um negócio.\nTrata-se da fase de",
+  "options": [
+   "acompanhamento dos resultados",
+   "análise do cenário",
+   "definição da missão, visão e valores",
+   "formulação das estratégias",
+   "implementação das ações"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-67",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "A Fundação Nacional da Qualidade desenvolveu, no Brasil, um modelo de excelência em gestão (MEG) composto pelas seguintes dimensões:",
+  "options": [
+   "liderança, estratégia e planos, clientes, resultados",
+   "liderança, estratégia e planos, clientes, sociedade, resultados",
+   "liderança, estratégia e planos, clientes, sociedade, resultados, informações, conhecimentos",
+   "liderança, estratégia e planos, clientes, resultados, informações, conhecimentos, geração de valor, pensamento sistêmico",
+   "pensamento sistêmico, aprendizado organizacional e inovação, liderança transformadora, compromisso com as partes interessadas, adaptabilidade, desenvolvimento sustentável, orientação por processos, geração de valor"
+  ],
+  "answer": "E",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-68",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "matematica-financeira"
+  ],
+  "statement": "Uma empresa avalia duas opções de pagamento na compra de um equipamento, cujo preço inicial é de R$ 4.000.000,00.\nOpção I – Pagamento à vista, com 5% de desconto.\nOpção II – Pagamento a prazo, em duas prestações semestrais iguais e consecutivas, no valor de R$ 2.000.000,00 cada, sendo a primeira paga 6 meses após a compra.\nComparando-se as duas opções, verifica-se que a taxa semestral de juros compostos, embutida nesse financiamento, está mais próxima de",
+  "options": [
+   "3,0%",
+   "3,5%",
+   "4,0%",
+   "4,5%",
+   "5,0%"
+  ],
+  "answer": "B",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-69",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um engenheiro coordena as aquisições de uma empresa pública e realiza estudo sobre preferências possíveis no procedimento licitatório.\nNos termos da Lei Complementar nº 123/2006, nas contratações públicas da administração direta e indireta, autárquica e fundacional, federal, estadual e municipal, deverá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte, objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à",
+  "options": [
+   "inovação tecnológica",
+   "redução de custos",
+   "exploração do teletrabalho",
+   "melhora da burocracia",
+   "atualização de procedimentos"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ },
+ {
+  "id": "transpetroproducao-2023-70",
+  "exam": "transpetroproducao",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Engenharia de Produção",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um engenheiro foi contratado por uma sociedade de economia mista como consultor para implantar métodos modernos de utilização das tecnologias mais eficazes e com menor custo, visando resolver o problema causado pela crise econômica pós-pandemia, que diminuiu o mercado consumidor.\nNos termos da Lei nº 13.303/2016, as licitações e os contratos disciplinados por essa lei devem respeitar, especialmente, as normas relativas à utilização de produtos, equipamentos e serviços que, comprovadamente, reduzam o",
+  "options": [
+   "consumo de energia",
+   "acesso à natureza",
+   "gasto com informática",
+   "nível de emprego",
+   "custo alimentar"
+  ],
+  "answer": "A",
+  "source": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/e8b7a955-629c-4f3c-a04c-0a83361421be.pdf",
+  "key": "https://transpetro.cesgranrio.org.br/media/gpoweb-prd/eventos/12/conteudos/f5caa934-1a4a-47ea-a78d-773b3993d5be.pdf"
+ }
+]

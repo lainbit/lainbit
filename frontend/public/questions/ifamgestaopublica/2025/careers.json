@@ -1,0 +1,639 @@
+[
+ {
+  "id": "ifamgestaopublica-2025-1",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Um convite para se reencontrar"
+   },
+   {
+    "text": "Por Sandra Cecília Peradelles"
+   },
+   {
+    "text": "Caríssimo, este texto é sobre você. Sim, sobre sua existência, seu valor, sua essência. Um lembrete de que, antes de qualquer coisa, há um protagonista na sua história. E esse protagonista é você."
+   },
+   {
+    "text": "Existe uma linha finíssima, quase invisível, entre ser uma boa pessoa para si e ser uma boa pessoa apenas para os outros. De um lado, você se enxerga, se respeita, compreende que tem dignidade e direito a ocupar espaço no mundo. Do outro, abre mão de si, se dissolve em demandas alheias, esquece de existir enquanto serve. O brilho se apaga, a subserviência toma conta, e você se torna um vulto de si mesmo."
+   },
+   {
+    "text": "Desprezar sua própria identidade é abrir caminho para o abismo. Um passo a mais para longe de si e, de repente, você se perde. No fundo desse buraco, tudo é escuro, nem sombra há para lhe guiar. Mas, eis uma boa nova: se a escuridão for total, olhe para cima. A luz está lá. E se o chão for enlameado, que sirva ao menos para o impulso de um salto. Afinal, não há outra opção ______ sair dali."
+   },
+   {
+    "text": "O curioso é que a queda é fácil. A sociedade não se cansa de oferecer empurrõezinhos. Certamente, você já ouviu frases como: “seja humilde”, “ame o próximo”, “o amor é uma prisão”, “o trabalho dignifica o homem”, “família acima de tudo”. Pequenos mantras repetidos sem questionamento, talhados .... exaustão no tecido social."
+   },
+   {
+    "text": "Veja bem, eu não discordo dessas sentenças de todo. Elas carregam verdades que foram moldadas por séculos. Mas me pergunto: ainda fazem sentido nos dias de hoje? Tomá-las como dogmas inquestionáveis é um convite .... ansiedade. É um chamado para o descontentamento e a dependência de psicotrópicos."
+   },
+   {
+    "text": "Vamos decupar essas ideias. A quem serve um amor que é sofrimento? Que valor tem um ____________ que anula o próprio ser? Excesso de humildade pode transformar alguém em tapete para ser pisado. O trabalho — que sim, pode ser dignificante — não pode ser a única fonte de dignidade. A família, por sua vez, não é uma bênção inquestionável; há laços de sangue que machucam mais que qualquer estranho."
+   },
+   {
+    "text": "Não estou falando de negar o amor, o trabalho, a família. _____ de se colocar no centro da própria existência. De compreender que nenhuma relação deve ser baseada na anulação de um dos lados. Amar sim, mas sem se perder. Trabalhar sim, mas sem se consumir. Valorizar quem está por perto, mas sem se submeter .... relações que ferem."
+   },
+   {
+    "text": "Se você não se enxerga, se não reconhece o próprio valor, você não existe. E um ser inexistente não ama de verdade, não constrói, não chega a lugar nenhum. Isso não é egoísmo. É sobrevivência."
+   },
+   {
+    "text": "Em resumo, viver exige protagonismo. Dentro do equilíbrio de ser parte de uma sociedade, é essencial construir nossas próprias regras de ______. Tudo começa ao entender que somos únicos, necessários e insubstituíveis para nós mesmos. Antes de fazer algo pelo mundo, é preciso saber quem somos dentro dele."
+   },
+   {
+    "text": "(Disponível em: gauchazh.clicrbs.com.br/pioneiro/colunistas/sandra-cecilia-peradelles/noticia/2025/02/um-convite-para-se-reencontrar.html – texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considerando o exposto pelo texto, analise as assertivas a seguir:\nI. Pode-se afirmar que o texto é uma crônica, tendo em vista que se trata de uma abordagem pessoal a respeito de um tema cotidiano.\nII. A autora apresenta profundo embasamento teórico e científico para suas afirmações, o que se percebe pelas citações que o texto traz.\nIII. Os ditos populares trazidos pela autora são parcialmente aceitos por ela, que questiona sua validade na contemporaneidade.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas II.",
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-11",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre a aplicabilidade da Lei Geral de Proteção de Dados (LGPD), Lei nº 13.709/2018, assinale a alternativa correta.",
+  "options": [
+   "Os dados pessoais coletados em território nacional estarão sujeitos à aplicabilidade da LGPD, desde que a pessoa jurídica que coletá-los tenha sede no Brasil.",
+   "O tratamento de dados pessoais realizado para fins exclusivamente de segurança pública deve ser submetido à aplicação da LGPD.",
+   "A finalidade jornalística ou artística é uma das hipóteses de tratamento de dados pessoais à qual não se aplica a LGPD.",
+   "A LGPD aplica-se exclusivamente ao momento de coleta e produção de dados pessoais.",
+   "Uma pessoa natural não pode realizar operação de tratamento de dados pessoais, dada a complexidade da operação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-12",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Tendo em vista os aspectos gerais da LGPD, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) A Lei preza pela transparência do tratamento de dados pessoais e garante a supressão da liberdade de opinião.\n( ) A principal caraterística da LGPD é a compreensão de que nem todas as pessoas possuem capacidade para se informar de maneira autodeterminada e, por esse motivo, a Lei promove a necessidade da doutrinação informativa.\n( ) A livre iniciativa, a livre concorrência e a defesa do consumidor estão entre os fundamentos da disciplina da proteção de dados.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – F – V.",
+   "V – F – V.",
+   "F – V – V.",
+   "F – V – F.",
+   "V – F – F."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-13",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Considerando o texto da Constituição Federal de 1988 a respeito da organização do Estado, assinale a alternativa correta.",
+  "options": [
+   "Embora dotado de autonomia administrativa, os Municípios não integram a organização político-administrativa da República Federativa do Brasil, que compreende apenas a União, os Estados e o Distrito Federal.",
+   "Sem ferir a laicidade do Estado brasileiro, a União pode manter relações de aliança com cultos religiosos ou igrejas, a fim de promover a fé do povo que representa.",
+   "Em razão da primazia da autonomia administrativa, todo ente Federado pode decretar intervenção federal.",
+   "O mar territorial é considerado um bem da União.",
+   "O Poder Legislativo do Distrito Federal é exercido pela Câmara Municipal de Brasília."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-14",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Entre os temas tratados pela Constituição Federal no bojo dos Direitos e Garantias Fundamentais, estão os partidos políticos. Sobre essa importante forma de manifestação do sistema representativo brasileiro, assinale a alternativa INCORRETA.",
+  "options": [
+   "Os partidos devem registrar seus estatutos no Tribunal Superior Eleitoral.",
+   "A Constituição proíbe expressamente o recebimento, pelos partidos políticos, de recursos financeiros de governo estrangeiro.",
+   "É vedada a utilização pelos partidos políticos de organização paramilitar.",
+   "Embora seja incomum, a Constituição autoriza, e até mesmo encoraja, a criação de partido político de âmbito municipal.",
+   "Uma das formas de um partido político ter direito a recursos do fundo partidário é ter elegido, pelo menos, 15 Deputados Federais distribuídos em pelo menos um terço das unidades da Federação."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-15",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Analise as seguintes asserções e a relação proposta entre elas, tendo por referência a Constituição Federal:\nI. Apenas o Poder Legislativo Federal pode criar leis que definam crimes e proponham penas.\nPORQUE\nII. Compete privativamente à União legislar sobre direito penal.\nA respeito dessas asserções, assinale a alternativa correta.",
+  "options": [
+   "As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.",
+   "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.",
+   "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+   "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+   "As asserções I e II são proposições falsas."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-16",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, assinale a alternativa correta.",
+  "options": [
+   "A Administração Pública tem, conforme a Lei, o dever de decidir em todos os processos, mesmo naqueles cuja matéria não seja de sua competência.",
+   "Todos os atos do processo administrativo tramitam exata e exclusivamente de acordo com a forma prevista em lei. Em caso da não existência de lei, não se pode proceder o ato.",
+   "Dada a vigência absoluta do princípio da supremacia do interesse público, é possível que o processo administrativo admita provas obtidas por meios ilícitos.",
+   "O impedimento de atuar em processo administrativo recai sobre o servidor que esteja em litígio judicial com o interessado. A lei, porém, não impede a atuação do servidor caso o litígio seja com cônjuge do interessado.",
+   "As organizações e associações representativas, no tocante a direitos e interesses coletivos, são legitimadas como interessadas no processo administrativo."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-17",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Analise as seguintes asserções e a relação proposta entre elas, tendo por referência a Lei Federal nº 9.784/1999:\nI. A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.\nPORQUE\nII. É dever do administrado perante a Administração, sem prejuízo de outros previstos em ato normativo, proceder com lealdade, urbanidade e boa-fé.\nA respeito dessas asserções, assinale a alternativa correta.",
+  "options": [
+   "As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.",
+   "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.",
+   "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+   "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+   "As asserções I e II são proposições falsas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-20",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Tendo em vista aspectos gerais do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Em 2024, celebrou-se 30 anos da promulgação do Código de Ética. O Decreto tem sido criticado por não mencionar a criação de Comissões de Ética, órgãos tão necessários na atualidade.\n( ) No escopo das regras deontológicas do Código de Ética, está a que afirma que ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, o que quase sempre conduz à desordem nas relações humanas.\n( ) O Código de Ética relaciona o custeio da remuneração paga ao servidor – pago por todos – e a moralidade administrativa.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – V.",
+   "F – V – V.",
+   "F – F – V.",
+   "V – V – F.",
+   "F – V – F."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-21",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 21,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "A prefeitura de um município lançou um programa de modernização administrativa com o objetivo de reduzir o tempo de atendimento ao público, digitalizar processos e otimizar a alocação de recursos humanos e materiais. Como resultado, os cidadãos passaram a receber respostas às suas demandas com maior rapidez, os custos operacionais diminuíram, e os servidores tiveram sua produtividade aumentada por meio do uso de novas tecnologias. Diante dessa situação, qual princípio da administração pública está sendo mais diretamente aplicado?",
+  "options": [
+   "Legalidade.",
+   "Impessoalidade.",
+   "Moralidade.",
+   "Publicidade.",
+   "Eficiência."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-23",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma empresa do setor financeiro realiza estudos estatísticos sobre o comportamento de seus clientes a partir dos dados coletados em suas operações. Para garantir a conformidade com a Lei Geral de Proteção de Dados (LGPD), a empresa decide aplicar técnicas para impedir que os dados possam ser vinculados a indivíduos específicos, garantindo que as informações não sejam associadas, direta ou indiretamente, a nenhuma pessoa natural identificada ou identificável. Com base na lei em questão, essa técnica é conhecida como:",
+  "options": [
+   "Pseudonimização.",
+   "Consentimento.",
+   "Anonimização.",
+   "Bloqueio.",
+   "Eliminação."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-24",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "administracao-publica"
+  ],
+  "statement": "Na teoria administrativa, a estrutura matricial é um modelo de organização de trabalho que permite que os funcionários tenham mais de um gestor. Em relação a essa estrutura, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) Pode ser considerada um tipo intermediário entre a estrutura funcional e a estrutura por projetos.\n( ) Requer que os gestores sejam capazes de cooperar uns com os outros.\n( ) Diminui o conflito de interesse entre gerentes funcionais e gerentes de projetos.\n( ) Permite menor flexibilidade e adaptabilidade da organização ao ambiente mutável.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – F – F – V.",
+   "V – V – F – F.",
+   "V – V – V – F.",
+   "F – V – F – V.",
+   "F – F – V – V."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-25",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre as normas constitucionais sobre administração pública e servidores públicos, analise as assertivas abaixo:\nI. As funções de confiança serão exercidas exclusivamente por servidores ocupantes de cargo efetivo.\nII. Em regra, o prazo de validade do concurso público será de até dois anos, sendo esse prazo improrrogável.\nIII. Segundo previsão constitucional, é facultada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-26",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 26,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um órgão público foi solicitado a fornecer dados estatísticos sobre gastos em programas sociais. Para garantir a confiabilidade das informações, a administração pública assegurou que os dados fossem extraídos diretamente das fontes originais, com o máximo de detalhamento possível, sem modificações. De acordo com a Lei nº 12.527/2011, essa característica da informação é conhecida como:",
+  "options": [
+   "Disponibilidade.",
+   "Autenticidade.",
+   "Integridade.",
+   "Primariedade.",
+   "Publicidade."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-27",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 27,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "O Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, estabelecido pelo Decreto nº 1.171/1994, tem como principal objetivo orientar a conduta dos servidores públicos no exercício de suas funções, garantindo que suas ações sejam pautadas por princípios éticos fundamentais. Com base nesse Código, são condutas vedadas ao servidor público:\nI. Negligenciar a aplicação de novas tecnologias e conhecimentos científicos disponíveis que possam aprimorar a qualidade do serviço prestado à sociedade.\nII. Criar obstáculos desnecessários ou burocráticos para retardar ou impedir o acesso de qualquer pessoa a seus direitos, resultando em prejuízo moral ou material.\nIII. Desviar servidor público para atendimento a interesse particular.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-28",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 28,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Uma concessionária de energia elétrica precisará realizar uma manutenção programada na rede para garantir a segurança e o bom funcionamento do sistema. Para isso, foi emitido um aviso prévio informando os usuários sobre a interrupção temporária do fornecimento de energia elétrica em determinada região da cidade. Diante dessa situação, a interrupção do serviço público por aviso prévio configura uma exceção a qual princípio da administração pública?",
+  "options": [
+   "Continuidade.",
+   "Impessoalidade.",
+   "Eficiência.",
+   "Universalidade.",
+   "Legalidade."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-29",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 29,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição Federal de 1988 (CF/88) estabelece um conjunto de direitos e deveres individuais e coletivos, garantindo liberdades fundamentais aos cidadãos e disciplinando limites para a atuação do Estado. Com base nesse contexto, analise as assertivas abaixo:\nI. É assegurado a todos o acesso à informação, vedado o sigilo da fonte, em qualquer situação.\nII. A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, em qualquer momento, por determinação judicial.\nIII. É plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e II.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-30",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 30,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O ciclo orçamentário é um processo contínuo que compreende as fases de elaboração, aprovação, execução, controle e avaliação dos programas do setor público, garantindo a correta aplicação dos recursos públicos. Com base na CF/88, qual órgão é responsável pela etapa de controle e avaliação do orçamento público?",
+  "options": [
+   "Poder Legislativo.",
+   "Poder Judiciário.",
+   "Poder Executivo.",
+   "Advocacia-Geral da União.",
+   "Conselho Nacional de Justiça."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-31",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Duas importantes contribuições para o Direito brasileiro e para a segurança jurídica estão entre os direitos e garantias individuais da CF/88. Um deles é que a lei não excluirá da apreciação do _________________ lesão ou ameaça a direito, e o outro é que a lei não prejudicará o __________________, o ato jurídico perfeito e a coisa julgada.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "Poder Legislativo – direito adquirido",
+   "Ministério Público – ato postulatório",
+   "Poder Judiciário – ato postulatório",
+   "Ministério Público – direito adquirido",
+   "Poder Judiciário – direito adquirido"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-32",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Segundo a Lei nº 9.784/99, que trata do processo administrativo, analise as assertivas abaixo, assinalando V, se verdadeiras, ou F, se falsas.\n( ) São deveres do administrado expor os fatos conforme a verdade, prestar as informações que lhe forem solicitadas e colaborar para o esclarecimento dos fatos.\n( ) É direito do administrado não agir de modo temerário.\n( ) O administrado deve fazer-se assistir, de forma obrigatória, por advogado.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "V – V – F.",
+   "V – F – F.",
+   "V – F – V.",
+   "F – V – F.",
+   "F – F – V."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-33",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um órgão público precisa contratar uma empresa para realizar uma obra de grande porte. Além da execução da obra, a empresa contratada será responsável por elaborar e desenvolver os projetos básico e executivo, fornecer bens e prestar serviços especiais, bem como realizar montagem, testes, pré-operação e todas as operações necessárias até a entrega final do objeto. Diante dessa situação, qual regime de contratação previsto na Lei nº 14.133/2021 deve ser utilizado?",
+  "options": [
+   "Empreitada por preço global.",
+   "Empreitada integral.",
+   "Contratação integrada.",
+   "Contratação semi-integrada.",
+   "Fornecimento e prestação de serviço associado."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-34",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 34,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Sobre a modalidade diálogo competitivo da Lei de Licitações nº 14.133/2021, assinale alternativa INCORRETA:",
+  "options": [
+   "Os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital.",
+   "A fase de diálogo poderá ser mantida até que a Administração, em decisão fundamentada, identifique a solução ou as soluções que atendam às suas necessidades.",
+   "O edital poderá prever a realização de fases sucessivas, caso em que cada fase poderá restringir as soluções ou as propostas a serem discutidas.",
+   "Pode ser utilizada em contratações em que as especificações técnicas são definidas com precisão suficiente pela Administração.",
+   "A Administração poderá solicitar esclarecimentos ou ajustes às propostas apresentadas, desde que não impliquem discriminação nem distorçam a concorrência entre as propostas."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-37",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Nos contratos administrativos celebrados com a Administração Pública, existem prerrogativas que conferem ao Poder Público uma posição de superioridade em relação ao contratado, justificadas pela supremacia do interesse público sobre o privado. Essas prerrogativas, que são características dos contratos administrativos, são conhecidas pela teoria como:",
+  "options": [
+   "Princípios contratuais.",
+   "Cláusulas exorbitantes.",
+   "Prerrogativas discricionárias.",
+   "Cláusulas compulsórias.",
+   "Disposições excepcionais."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-38",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 38,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "De acordo com a Lei nº 14.133/2021, a Administração Pública possui uma série de prerrogativas na gestão dos contratos administrativos, garantindo a adequada execução dos serviços e o interesse público. Assinale a alternativa que NÃO constitui uma prerrogativa da Administração na gestão desses contratos.",
+  "options": [
+   "Fiscalizar sua execução.",
+   "Extingui-los, unilateralmente, nos casos especificados nessa Lei.",
+   "Modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado.",
+   "Ocupar provisoriamente, em qualquer caso, bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato.",
+   "Aplicar sanções motivadas pela inexecução total ou parcial do ajuste."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-39",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 39,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No âmbito da Administração Pública, entende-se que ocorre o ato administrativo _________________ quando a Administração, diante de um caso concreto, aplica os critérios de conveniência e oportunidade. Contudo, há elementos do ato em que isso não é possível, como no elemento _____________, que diz respeito à premissa de que o objetivo sempre será o interesse público.\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+  "options": [
+   "discricionário – objeto",
+   "discricionário – forma",
+   "discricionário – finalidade",
+   "vinculado – finalidade",
+   "vinculado – objeto"
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ },
+ {
+  "id": "ifamgestaopublica-2025-40",
+  "exam": "ifamgestaopublica",
+  "year": 2025,
+  "day": 1,
+  "booklet": "Tecnólogo em Gestão Pública",
+  "number": 40,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Um prédio histórico localizado no centro de uma cidade foi reconhecido por sua importância cultural e arquitetônica. Para garantir sua preservação, o poder público impôs restrições ao uso e às modificações que poderiam ser feitas no imóvel, assegurando sua integridade para as futuras gerações. O proprietário continua com a posse do bem, mas precisa seguir normas específicas para sua conservação. A medida adotada pela Administração Pública nesse caso é denominada:",
+  "options": [
+   "Usucapião.",
+   "Desapropriação.",
+   "Tombamento.",
+   "Servidão administrativa.",
+   "Requisição administrativa."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0968.007_Tecnologo_em_Gestao_Publica_NS_DM_POS-PRELO.PDF",
+  "key": "https://concursos-publicacoes.s3.amazonaws.com/968/publico/968_Edital_14-2025_GabaritosDefinitivosdasProvasTO_COM_RECURSO_6801620bc8fd7.pdf"
+ }
+]

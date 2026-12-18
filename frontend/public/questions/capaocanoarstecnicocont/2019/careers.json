@@ -1,0 +1,155 @@
+[
+ {
+  "id": "capaocanoarstecnicocont-2019-31",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "Determinada empresa realizou lançamento com duas ou mais contas de débito e uma de crédito. Esse lançamento é conhecido como:",
+  "options": [
+   "1ª Fórmula.",
+   "2ª Fórmula.",
+   "3ª Fórmula.",
+   "4ª Fórmula.",
+   "5ª Fórmula."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ },
+ {
+  "id": "capaocanoarstecnicocont-2019-32",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 32,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "É todo evento econômico na entidade contábil que possui expressão monetária e que afeta o patrimônio, quantitativa ou qualitativamente. A que se refere esse conceito?",
+  "options": [
+   "Lançamento contábil.",
+   "Fato contábil.",
+   "Registro contábil.",
+   "Classificação contábil.",
+   "Relatório contábil."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ },
+ {
+  "id": "capaocanoarstecnicocont-2019-33",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 33,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "statement": "A Contabilidade possui duas funções básicas: administrativa e econômica. Em relação à função administrativa, é correto afirmar que ela tem como objetivo:",
+  "options": [
+   "Evidenciar o lucro ou prejuízo.",
+   "Realizar o registro dos fatos contábeis.",
+   "Analisar a autenticidade das operações.",
+   "Mensurar os erros ou fraudes.",
+   "Controlar o patrimônio."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ },
+ {
+  "id": "capaocanoarstecnicocont-2019-35",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 35,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 35 a 37, considere que, ao levantar o seu Patrimônio, uma empresa apurou os seguintes valores (em R$):\nDinheiro em caixa: 2.000.\nMercadorias: 3.000.\nBens de uso (imóveis): 5.000.\nBens de renda (aluguéis): 10.000.\nDuplicatas a receber: 12.000.\nEmpréstimos a receber: 13.000.\nFornecedores: 2.000.\nEmpréstimos a pagar: 8.000."
+   }
+  ],
+  "statement": "Qual o valor da Situação Líquida da empresa?",
+  "options": [
+   "10.000.",
+   "20.000.",
+   "25.000.",
+   "35.000.",
+   "45.000."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ },
+ {
+  "id": "capaocanoarstecnicocont-2019-36",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 36,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 35 a 37, considere que, ao levantar o seu Patrimônio, uma empresa apurou os seguintes valores (em R$):\nDinheiro em caixa: 2.000.\nMercadorias: 3.000.\nBens de uso (imóveis): 5.000.\nBens de renda (aluguéis): 10.000.\nDuplicatas a receber: 12.000.\nEmpréstimos a receber: 13.000.\nFornecedores: 2.000.\nEmpréstimos a pagar: 8.000."
+   }
+  ],
+  "statement": "Qual o valor dos recursos aplicados na empresa?",
+  "options": [
+   "10.000.",
+   "20.000.",
+   "35.000.",
+   "45.000.",
+   "55.000."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ },
+ {
+  "id": "capaocanoarstecnicocont-2019-37",
+  "exam": "capaocanoarstecnicocont",
+  "year": 2019,
+  "day": 1,
+  "booklet": "Técnico em Contabilidade",
+  "number": 37,
+  "area": "careers",
+  "topics": [
+   "contabilidade-geral"
+  ],
+  "support": [
+   {
+    "text": "Para responder às questões 35 a 37, considere que, ao levantar o seu Patrimônio, uma empresa apurou os seguintes valores (em R$):\nDinheiro em caixa: 2.000.\nMercadorias: 3.000.\nBens de uso (imóveis): 5.000.\nBens de renda (aluguéis): 10.000.\nDuplicatas a receber: 12.000.\nEmpréstimos a receber: 13.000.\nFornecedores: 2.000.\nEmpréstimos a pagar: 8.000."
+   }
+  ],
+  "statement": "Qual o valor do Capital de Terceiros ou Capital Alheio?",
+  "options": [
+   "10.000.",
+   "20.000.",
+   "35.000.",
+   "45.000.",
+   "55.000."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0531.047_CE_Tecnico_em_Contabilidade_SAB-TARDE_NMT_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=531"
+ }
+]

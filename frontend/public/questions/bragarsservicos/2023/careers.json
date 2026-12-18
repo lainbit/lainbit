@@ -1,0 +1,783 @@
+[
+ {
+  "id": "bragarsservicos-2023-1",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Considere as assertivas sobre o texto:\nI. Heitor Villa-Lobos foi um pesquisador francês.\nII. Ouvir música clássica antes de dormir atrapalha a qualidade do sono.\nIII. O Dia Nacional da Música Clássica é celebrado no dia 05 de março.\nQuais estão corretas?",
+  "options": [
+   "Apenas I.",
+   "Apenas III.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-2",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 2,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O assunto principal do texto é:",
+  "options": [
+   "Escolher o tipo de música ideal para a prática de atividade física.",
+   "Listar os mais famosos compositores franceses.",
+   "Apresentar toda a vida e obra de Heitor Villa-Lobos.",
+   "Dar dicas de remédios para dor após cirurgia.",
+   "Apresentar alguns benefícios para a saúde ao ouvir música clássica."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-3",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta um par correto de antônimos, ou seja, palavras de sentido oposto.",
+  "options": [
+   "Melhorar – ajudar.",
+   "Saúde – doença.",
+   "Grupo – turma.",
+   "Data – dia.",
+   "Sentimento – emoção."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-5",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 5,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa correta em relação à classificação silábica.",
+  "options": [
+   "Pesquisa (monossílaba).",
+   "Prazer (polissílaba).",
+   "Música (trissílaba).",
+   "Dopamina (monossílaba).",
+   "Cama (polissílaba)."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-7",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 7,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que apresenta a ordem alfabética das palavras.",
+  "options": [
+   "Fluxo – estilo – música – cama.",
+   "Estilo – cama – fluxo – música.",
+   "Música – cama – estilo – fluxo.",
+   "Cama – estilo – fluxo – música.",
+   "Estilo – música – cama – fluxo."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-8",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “problemas” está corretamente separada na alternativa:",
+  "options": [
+   "Pro-blemas.",
+   "Pro-ble-mas.",
+   "P-ro-b-le-m-as.",
+   "Pro-ble-ma-s.",
+   "Probl-e-mas."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-9",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a alternativa que contenha uma palavra com dígrafo, assim como “clássica”.",
+  "options": [
+   "Guitarra.",
+   "Piano.",
+   "Flauta.",
+   "Violino.",
+   "Partitura."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-10",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 10,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "A palavra “conhecimento” contém:",
+  "options": [
+   "4 consoantes e 8 vogais.",
+   "5 consoantes e 7 vogais.",
+   "6 consoantes e 6 vogais.",
+   "7 consoantes e 5 vogais.",
+   "8 consoantes e 4 vogais."
+  ],
+  "answer": "D",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-11",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale a palavra que é escrita com “X”.",
+  "options": [
+   "__imarrão.",
+   "Ca__orro.",
+   "Abaca__i.",
+   "__uva.",
+   "Lan__e."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-12",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale abaixo a palavra que deve ser acentuada da mesma forma que “clássica”, na primeira sílaba.",
+  "options": [
+   "Lampada.",
+   "Tambem.",
+   "Cafe.",
+   "Jacare.",
+   "Açucar."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-13",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "No trecho “os cientistas descobriram que alunos”, qual das palavras é um verbo?",
+  "options": [
+   "Os.",
+   "Cientistas.",
+   "Descobriram.",
+   "Que.",
+   "Alunos."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-14",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "Assinale o número de letras e de fonemas da palavra “habilidade”.",
+  "options": [
+   "5 letras e 10 fonemas.",
+   "8 letras e 5 fonemas.",
+   "9 letras e 9 fonemas.",
+   "9 letras e 10 fonemas.",
+   "10 letras e 9 fonemas."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-15",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 15,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Benefícios da música clássica para a saúde"
+   },
+   {
+    "text": "Dia 05 de março celebra-se o Dia Nacional da Música Clássica. A data é celebrada desde 2006 em homenagem ao aniversário de Heitor Villa-Lobos, um dos maiores compositores brasileiros do gênero."
+   },
+   {
+    "text": "Sabemos que a música auxilia nas atividades físicas no geral, mas vai além disso. Segundo um estudo desenvolvido na Universidade de Stanford, na Califórnia, ouvir música faz o fluxo de sangue aumentar em diversas áreas do cérebro. Esse movimento ativa as áreas ligadas à autonomia e emoção, ao mesmo tempo que outras áreas liberam a dopamina, que aumenta a sensação de prazer e bem-estar. Outros benefícios:"
+   },
+   {
+    "text": "Ajuda a absorver conhecimento: segundo uma pesquisa francesa, ouvir música ajuda o cérebro a absorver conhecimento. Os cientistas descobriram que alunos que ouviram uma palestra com música clássica ao fundo foram capazes de responder mais corretamente um questionário do que um outro grupo que somente ouviu a palestra, sem música clássica."
+   },
+   {
+    "text": "Alivia dores: fez uma cirurgia e está com dor? Ouvir música clássica alivia dores e é um método muito eficaz e seguro."
+   },
+   {
+    "text": "Melhora a produtividade: ouvir música clássica torna as atividades repetitivas muito mais agradáveis. Segundo pesquisas, um grupo de médicos radiologistas ficou muito mais focado e eficiente após ouvir o gênero."
+   },
+   {
+    "text": "Ajuda na qualidade do sono: se você tem problemas para dormir, os seus problemas acabaram. Segundo uma pesquisa, ouvir apenas 45 minutos de música clássica antes de ir para a cama é suficiente para melhorar a qualidade do sono."
+   },
+   {
+    "text": "Aumenta a memória: de acordo com um estudo italiano, pessoas que ouvem música clássica possuem uma maior habilidade de memorização. Isso acontece porque esse estilo musical aumenta a atividade cerebral que está ligada diretamente à memória."
+   },
+   {
+    "text": "(Disponível em: https://www.selecoes.com.br/saude-bem-estar/beneficios-da-musica-classica-para-a-saude/texto adaptado especialmente para esta prova).",
+    "kind": "source"
+   }
+  ],
+  "statement": "O plural da expressão “o dia” é:",
+  "options": [
+   "As dia.",
+   "Os dias.",
+   "O dias.",
+   "Aos dias.",
+   "As dias."
+  ],
+  "answer": "B",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-23",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 23,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "De acordo com o Estatuto Nacional da Igualdade Racial, a população negra tem direito a participar de atividades:",
+  "options": [
+   "De lazer.",
+   "Humilhantes.",
+   "De rebaixamento.",
+   "Deploráveis.",
+   "De exploração."
+  ],
+  "answer": "A",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-24",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 24,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "De acordo com o texto da Constituição Federal, a lei ________ qualquer discriminação atentatória dos direitos.\nAssinale a alternativa que preenche corretamente a lacuna do trecho acima.",
+  "options": [
+   "admitirá",
+   "tolerará",
+   "inocentará",
+   "absolverá",
+   "punirá"
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-25",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 25,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "De acordo com a Lei Maria da Penha, é assegurada a toda mulher as facilidades para viver sem:",
+  "options": [
+   "Amor.",
+   "Cuidado.",
+   "Violência.",
+   "Carinho.",
+   "Afeto."
+  ],
+  "answer": "C",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ },
+ {
+  "id": "bragarsservicos-2023-31",
+  "exam": "bragarsservicos",
+  "year": 2023,
+  "day": 1,
+  "booklet": "Agente de Serviços Gerais",
+  "number": 31,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "A medida do diâmetro do planeta terra é 12.756 km. Em relação a esse número, analise as assertivas abaixo e assinale V, se verdadeiras, ou F, se falsas.\n( ) É par.\n( ) É divisível por 3.\n( ) É primo.\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+  "options": [
+   "F – F – V.",
+   "F – V – V.",
+   "V – V – V.",
+   "V – F – F.",
+   "V – V – F."
+  ],
+  "answer": "E",
+  "source": "https://www.fundatec.org.br/home/portal/concursos/provas/0725.025_Agente_de_Servicos_Gerais_NFI_DM_POS-PRELO.PDF",
+  "key": "https://www.fundatec.org.br/portal/concursos/publicacoes_v2.php?concurso=725"
+ }
+]

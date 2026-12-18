@@ -1,0 +1,865 @@
+[
+ {
+  "id": "iseacassistentesocial-2021-1",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 1,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda ao que se pede."
+   },
+   {
+    "text": "VEJO A VIDA"
+   },
+   {
+    "text": "A vida tem duas faces:"
+   },
+   {
+    "text": "positiva e negativa"
+   },
+   {
+    "text": "o passado foi duro"
+   },
+   {
+    "text": "mas deixou o seu legado (...)"
+   },
+   {
+    "text": "Aceitar suas limitações"
+   },
+   {
+    "text": "e me fazer pedra de segurança"
+   },
+   {
+    "text": "dos valores que vão desmoronando."
+   },
+   {
+    "text": "Nasci em tempos rudes"
+   },
+   {
+    "text": "aceitei contradições"
+   },
+   {
+    "text": "lutas e pedras"
+   },
+   {
+    "text": "como lições de vida"
+   },
+   {
+    "text": "e delas me sirvo."
+   },
+   {
+    "text": "Aprendi a viver."
+   },
+   {
+    "text": "Cora Coralina"
+   }
+  ],
+  "statement": "A ideia central do texto, defendida pelo eu lírico é:",
+  "options": [
+   "A vida tem duas faces, mas devemos valorizar apenas a face positiva, que nos traz alegrias.",
+   "A vida tem duas faces, mas devemos rejeitar a face negativa, pois seu legado é duro e rude.",
+   "Aceitar as limitações da vida e suas contradições é ver os valores desmoronarem.",
+   "Aprender a viver é escolher o legado positivo da vida, renegando os aspectos negativos.",
+   "A face negativa da vida deixou legado de aprendizagens, o que recupera a ideia de face positiva, ensinando a viver."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-3",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 3,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda ao que se pede."
+   },
+   {
+    "text": "VEJO A VIDA"
+   },
+   {
+    "text": "A vida tem duas faces:"
+   },
+   {
+    "text": "positiva e negativa"
+   },
+   {
+    "text": "o passado foi duro"
+   },
+   {
+    "text": "mas deixou o seu legado (...)"
+   },
+   {
+    "text": "Aceitar suas limitações"
+   },
+   {
+    "text": "e me fazer pedra de segurança"
+   },
+   {
+    "text": "dos valores que vão desmoronando."
+   },
+   {
+    "text": "Nasci em tempos rudes"
+   },
+   {
+    "text": "aceitei contradições"
+   },
+   {
+    "text": "lutas e pedras"
+   },
+   {
+    "text": "como lições de vida"
+   },
+   {
+    "text": "e delas me sirvo."
+   },
+   {
+    "text": "Aprendi a viver."
+   },
+   {
+    "text": "Cora Coralina"
+   }
+  ],
+  "statement": "O texto de Cora Coralina apresenta uma linguagem de sentido:",
+  "options": [
+   "informativo.",
+   "denotativo.",
+   "conotativo.",
+   "coloquial.",
+   "metalinguístico."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-8",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 8,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "support": [
+   {
+    "text": "Leia o texto abaixo e responda ao que se pede."
+   },
+   {
+    "text": "VEJO A VIDA"
+   },
+   {
+    "text": "A vida tem duas faces:"
+   },
+   {
+    "text": "positiva e negativa"
+   },
+   {
+    "text": "o passado foi duro"
+   },
+   {
+    "text": "mas deixou o seu legado (...)"
+   },
+   {
+    "text": "Aceitar suas limitações"
+   },
+   {
+    "text": "e me fazer pedra de segurança"
+   },
+   {
+    "text": "dos valores que vão desmoronando."
+   },
+   {
+    "text": "Nasci em tempos rudes"
+   },
+   {
+    "text": "aceitei contradições"
+   },
+   {
+    "text": "lutas e pedras"
+   },
+   {
+    "text": "como lições de vida"
+   },
+   {
+    "text": "e delas me sirvo."
+   },
+   {
+    "text": "Aprendi a viver."
+   },
+   {
+    "text": "Cora Coralina"
+   }
+  ],
+  "statement": "Na frase “A Cidade Luz continua atraindo visitantes do mundo todo.”, há a seguinte figura de linguagem:",
+  "options": [
+   "metáfora.",
+   "perífrase.",
+   "metonímia.",
+   "eufemismo.",
+   "hipérbole."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-9",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 9,
+  "area": "careers",
+  "topics": [
+   "portugues-concursos"
+  ],
+  "statement": "Assinale a opção correta quanto à regência verbal:",
+  "options": [
+   "Assisti o seu desassossego ao se deparar com aquela cena violenta junto aos menores.",
+   "Não lhe conheço bem para entregar uma encomenda de tão grande relevância.",
+   "O médico queria ajudar a ele naquela situação, mas a família resistiu.",
+   "Assiste-lhe o direito de reclamar sobre o preço injustificável daquele produto.",
+   "Informei-o que não havia problema de chegar tarde."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-11",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 11,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Pedro sempre vai ao trabalho a pé. Hoje ele fez um caminho mais longo pois precisava passar em alguns determinados comércios antes do trabalho. O trajeto de Pedro nessa manhã a partir de sua casa até o trabalho foi:\n- Pedro andou 100m em direção ao norte, e então ele virou à direita e andou 250m.\n- Virou à direita novamente e andou mais 300m, então virou à esquerda e andou 100m.\n- Por fim, ele virou à esquerda e andou 200m.\nConsiderando que Pedro pode andar em linha reta até o seu trabalho, Pedro andou a mais nesse dia em comparação ao trajeto direto para o trabalho:",
+  "options": [
+   "950m.",
+   "350m.",
+   "300m.",
+   "600m.",
+   "450m."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-12",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 12,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a sequência abaixo.\nEMFN, GMHN, IMJN, ____, MMNN, ...\nA alternativa que corresponde ao termo que falta na sequência é:",
+  "options": [
+   "LMNO",
+   "KMLN",
+   "LMKN",
+   "JMKN",
+   "KLMN"
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-13",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 13,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Juliana estava olhando os álbuns de família quando apontou para uma fotografia e disse: “Eu não tenho irmã, e a mãe dessa mulher é filha da minha mãe”. A mulher da fotografia é a:",
+  "options": [
+   "Juliana.",
+   "filha da Juliana.",
+   "mãe da Juliana.",
+   "irmã da Juliana.",
+   "neta da Juliana."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-14",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 14,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "João e Maria decidiram jogar Tenis. Elas apostaram R$ 5,00 em cada partida. Após o fim das partidas, João ganhou 4 apostas e Maria ficou com um saldo de R$ 15,00. O número de partidas que eles jogaram foi de:",
+  "options": [
+   "7.",
+   "4.",
+   "11.",
+   "9.",
+   "14."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-16",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 16,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere a sequência abaixo.\n10, 25, 70, 205, ....\nA alternativa que corresponde ao termo que falta na sequência é:",
+  "options": [
+   "610.",
+   "430.",
+   "600.",
+   "470.",
+   "570."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-17",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 17,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Em um determinado ano, o mês de setembro teve 5 sábados e 5 domingos. Rodrigo faz aniversário no dia 1° de setembro. Em qual dia da semana foi o seu aniversário nesse ano?",
+  "options": [
+   "Domingo",
+   "Terça-Feira",
+   "Quinta-Feira",
+   "Sábado",
+   "Sexta-Feira"
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-18",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 18,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Uma empresa tem 100 funcionários. Sabe-se que dentre eles, 47 tem filhos, 62 pessoas têm 30 anos ou mais e, 25 pessoas sem filho têm menos de 30 anos.\nO número de funcionários com menos de 30 anos têm filhos é de:",
+  "options": [
+   "13.",
+   "18.",
+   "15.",
+   "28.",
+   "22."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-19",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 19,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "Considere as afirmações abaixo:\n- Se acordar tarde eu não vou à academia.\n- Ou eu assisto séries até a madrugada ou eu acordo cedo.\n- Se eu assistir séries até a madrugada eu termino todos os episódios.\n- Eu fui à academia.\nA partir dessas quatro afirmações, é possível concluir, logicamente, que:",
+  "options": [
+   "Eu assisti séries até a madrugada e acordei cedo.",
+   "Eu acordei tarde.",
+   "Eu assisti séries até a madrugada e não terminei todos os episódios.",
+   "Eu terminei todos os episódios.",
+   "Eu acordei cedo."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-20",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 20,
+  "area": "careers",
+  "topics": [
+   "raciocinio-logico"
+  ],
+  "statement": "As três irmãs Luana, Márcia e Neide e seus maridos Emerson, Felipe e Gabriel apresentam as seguintes profissões: arquiteto, publicitário, engenheiro, médico e professor, não necessariamente nessa ordem.\nUm dos casais é composto por dois arquitetos.\nEmerson é médico e Márcia é publicitária.\nNenhuma das irmãs é professora.\nAs profissões das três irmãs são:",
+  "options": [
+   "Arquiteta, Publicitária e Professora.",
+   "Médica, Publicitária e Professora.",
+   "Arquiteta, Publicitária e Engenheira.",
+   "Arquiteta, Médica e Professora.",
+   "Médica, Publicitária e Engenheira."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-57",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 57,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "A Declaração dos Direitos da Criança dispõe que a criança:",
+  "options": [
+   "gozará os benefícios de ser ingênua.",
+   "gozará os benefícios da previdência social.",
+   "tem direito a um advogado quando for processada pela prática de ato infracional.",
+   "tem direito a ser tratada com dignidade quando do cumprimento de medida socioeducativa de internação.",
+   "nascida com incapacidade física ou mental deve ser excluída do meio social em razão da própria incapacidade."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-58",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 58,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "A Declaração Universal dos Direitos Humanos prevê expressamente que, via de regra, todo ser humano, vítima de perseguição, tem o direito de procurar e de gozar:",
+  "options": [
+   "asilo em outros países.",
+   "refúgio nos Estados Unidos da América.",
+   "proteção no Consulado da Organização das Nações Unidas em Sydney, na Austrália.",
+   "garantia de permanecer em silêncio caso seja processado por ato ilícito.",
+   "prerrogativa de foro caso seja processado por ato ilícito."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-59",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 59,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "“Os jovens institucionalizados receberão os cuidados, a proteção e toda a assistência necessária social, educacional, profissional, psicológica, médica e física que requeiram devido à sua idade, sexo e personalidade e no interesse do desenvolvimento sadio”. O texto em destaque encontra previsão no seguinte diploma legal:",
+  "options": [
+   "Convenção de Belém do Pará sobre Violência Doméstica.",
+   "Ata de reunião da Revolução Francesa.",
+   "Constituição de Weimar.",
+   "Tratado de Versalhes.",
+   "Regras de Beijing."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-60",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 60,
+  "area": "careers",
+  "topics": [
+   "direitos-humanos"
+  ],
+  "statement": "Segundo as Regras das Nações Unidas para a Proteção dos Menores Privados de Liberdade, a colocação de um jovem numa instituição deve ser sempre:\nI – uma decisão de último recurso.\nII – pelo mínimo período necessário.\nIII – a medida adotada quando ele praticar um ato infracional.\nConsiderando os itens acima, pode-se afirmar que está (estão) correto(s) APENAS:",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "I e II.",
+   "II e III."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-61",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 61,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A República Federativa do Brasil (RFB) é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal e constitui-se em Estado Democrático de Direito. Segundo a Constituição Federal de 1988, a RFB tem como um de seus fundamentos, o(a):",
+  "options": [
+   "Dignidade da pessoa humana.",
+   "Erradicação da pobreza.",
+   "Promoção do bem de todos.",
+   "Desenvolvimento nacional.",
+   "Independência nacional."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-62",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 62,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "O direito de reunião é direito fundamental garantido pela Constituição Federal de 1988. Considerando o que o texto constitucional dispõe sobre este direito, é certo que:",
+  "options": [
+   "A reunião deve ser pacífica e sem armas.",
+   "A reunião pode ocorrer com pessoas armadas.",
+   "A reunião necessita de autorização do poder público para ocorrer.",
+   "É permitido frustrar-se outra reunião anteriormente convocada para o mesmo local.",
+   "É permitido realizar-se a reunião e, somente depois, avisar aos órgãos públicos de controle sobre a sua realização, desde que seja expedido relatório circunstanciado sobre como ela ocorreu."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-63",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 63,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "Um dos direitos sociais previstos na Constituição Federal de 1988 é o direito a:",
+  "options": [
+   "Advogado em caso de prisão em flagrante.",
+   "Pena de banimento.",
+   "Certidão de óbito.",
+   "Habeas corpus.",
+   "Saúde."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-64",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 64,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição Federal de 1988 prevê que as trabalhadoras da iniciativa privada, da área urbana ou rural, têm direito à licença gestante com duração de:",
+  "options": [
+   "60 (sessenta) dias.",
+   "100 (cem) dias.",
+   "120 (cento e vinte) dias.",
+   "140 (cento e quarenta) dias.",
+   "180 (cento e oitenta) dias."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-65",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 65,
+  "area": "careers",
+  "topics": [
+   "direito-constitucional"
+  ],
+  "statement": "A Constituição Federal de 1988 dispõe que o cargo de Ministro do Supremo Tribunal Federal é privativo de:",
+  "options": [
+   "Brasileiro naturalizado.",
+   "Brasileiro nato.",
+   "Brasileiro com dupla nacionalidade.",
+   "Apátrida.",
+   "Estrangeiro."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-66",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 66,
+  "area": "careers",
+  "topics": [
+   "direito-previdenciario"
+  ],
+  "statement": "Suponha que o servidor público Y seja ocupante exclusivamente de cargo comissionado, ou seja, ele não pertencia aos quadros da Administração Pública até que foi livremente nomeado por algum servidor para aquele cargo. Com relação a este servidor comissionado, é certo que para fins de previdência social, inclusive aposentadoria, a ele se aplica o Regime:",
+  "options": [
+   "De Aposentadoria especial.",
+   "De Aposentadoria rural.",
+   "De Aposentadoria sem tempo de contribuição.",
+   "Geral de Previdência Social.",
+   "Próprio de Previdência Social."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-67",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 67,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "“Nepotismo é o favorecimento dos vínculos de parentesco nas relações de trabalho ou emprego. As práticas de nepotismo substituem a avaliação de mérito para o exercício da função pública pela valorização de laços de parentesco”.\nFonte: <https://www.cnj.jus.br/o-que-e-nepotismo/>\nO nepotismo é prática proibida pela Constituição Federal, particularmente porque viola o princípio administrativo da:",
+  "options": [
+   "Publicidade.",
+   "Impessoalidade.",
+   "Proporcionalidade.",
+   "Ampla defesa.",
+   "Supremacia do interesse privado."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-68",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 68,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "Consoante a Lei de Acesso à Informação (Lei 12.527/2011), são consideradas imprescindíveis à segurança da sociedade ou do Estado e, portanto, passíveis de classificação as informações cuja divulgação ou acesso irrestrito possam:\nI – Pôr em risco a vida, a segurança ou a saúde da população.\nII – Pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional.\nIII – Comprometer atividades de inteligência, bem como de investigação ou fiscalização em andamento, relacionadas com a prevenção ou repressão de infrações.\nConsiderando os itens acima, pode-se afirmar que estão corretos APENAS:",
+  "options": [
+   "I.",
+   "II.",
+   "III.",
+   "I e II.",
+   "I, II e III."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-69",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 69,
+  "area": "careers",
+  "topics": [
+   "direito-administrativo"
+  ],
+  "statement": "No que se refere às Responsabilidades do agente público, a Lei de Acesso à Informação (Lei 12.527/2011) dispõe que:",
+  "options": [
+   "Destruir ou subtrair, por qualquer meio, documentos concernentes a possíveis violações de direitos humanos por parte de agentes do Estado constitui conduta sancionada com a cassação dos direitos políticos do agente público infrator.",
+   "Retardar deliberadamente o fornecimento informação requerida nos termos da citada lei constitui crime federal que enseja responsabilidade do agente público infrator.",
+   "Recusar-se a fornecer informação requerida nos termos da citada lei constitui conduta ilícita que enseja responsabilidade do agente público infrator.",
+   "Agir com dolo ou má-fé na análise das solicitações de acesso à informação constitui conduta sancionada com pena de reclusão de 6 (seis) a 10 (dez) anos.",
+   "Divulgar ou permitir a divulgação ou acessar ou permitir acesso indevido à informação sigilosa ou informação pessoal constitui conduta sancionada com pena de detenção de 4 (quatro) a 8 (oito) anos."
+  ],
+  "answer": "C",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-70",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 70,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Suponha que o funcionário público Evaresnildo tenha solicitado diretamente para si, no exercício de sua função e em razão dela, vantagem indevida consistente em R$10.000,00 (dez mil reais) para elaborar um laudo de saúde que favorecia um adolescente infrator em cumprimento de medida socioeducativa de internação, sendo que o laudo possibilitaria a colocação imediata do adolescente em liberdade. Nesse caso, Evaresnildo cometeu o crime de:",
+  "options": [
+   "Corrupção passiva.",
+   "Violência arbitrária.",
+   "Roubo.",
+   "Violação de sigilo funcional.",
+   "Condescendência criminosa."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-71",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 71,
+  "area": "careers",
+  "topics": [
+   "direito-penal"
+  ],
+  "statement": "Considerando o que dispõe o Código Penal, é correto afirmar que são crimes contra a Administração Pública:",
+  "options": [
+   "Estupro de vulnerável e Furto.",
+   "Prevaricação e Estelionato.",
+   "Concussão e Falsificação de documento público",
+   "Peculato e Advocacia administrativa.",
+   "Moeda falsa e Associação criminosa."
+  ],
+  "answer": "D",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-73",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 73,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "Considere as seguintes assertivas:\nI – O respeito aos direitos fundamentais da pessoa humana, especialmente quanto à sua autonomia e à sua liberdade.\nII – A promoção da responsabilidade compartilhada entre Estado e Sociedade, reconhecendo a importância da participação social nas atividades do Sisnad.\nIII – A adoção de abordagem multidisciplinar que reconheça a interdependência e a natureza complementar das atividades de prevenção do uso indevido, atenção e reinserção social de usuários e dependentes de drogas, repressão da produção não autorizada e do tráfico ilícito de drogas.\nA Lei 11.343/06, que instituiu o Sistema Nacional de Políticas Públicas sobre Drogas – Sisnad, dispõe que as assertivas I, II e III acima relacionadas, tratam-se de:",
+  "options": [
+   "Objetivos do Sisnad.",
+   "Princípios do Sisnad.",
+   "Premissas que, se desrespeitadas, ensejam a prática de crime previsto na Lei 11.343/06.",
+   "Premissas que, se desrespeitadas, ensejam a prática de infração administrativa prevista na Lei 11.343/06.",
+   "Pensamentos filosóficos impossíveis de se aplicar à realidade brasileira."
+  ],
+  "answer": "B",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-74",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 74,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "A internação em unidades de saúde e hospitais gerais é medida excepcional no tratamento do usuário ou dependente de drogas, devendo sempre ser priorizadas as modalidades de tratamento ambulatorial. Nesse contexto, sobre a internação involuntária, é correto afirmar que:",
+  "options": [
+   "Deve ser realizada após a formalização da decisão por médico responsável.",
+   "Pode ser indicada mesmo que ainda haja recursos extra-hospitalares disponíveis e suficientes.",
+   "Perdurará pelo tempo necessário à desintoxicação do internado, no prazo máximo de 1 (um) ano.",
+   "Seu término dar-se-á por solicitação escrita da pessoa internada, informando que deseja interromper o tratamento.",
+   "Após a internação, a família ou o representante legal não poderá interferir no tratamento, cabendo a interrupção do tratamento apenas pelo médico e após decorrido o tempo mínimo de internação, de 60 (sessenta) dias."
+  ],
+  "answer": "A",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ },
+ {
+  "id": "iseacassistentesocial-2021-75",
+  "exam": "iseacassistentesocial",
+  "year": 2021,
+  "day": 1,
+  "booklet": "Assistente Social",
+  "number": 75,
+  "area": "careers",
+  "topics": [
+   "legislacao-penal-especial"
+  ],
+  "statement": "O acolhimento do usuário ou dependente de drogas em comunidade terapêutica acolhedora caracteriza-se por:",
+  "options": [
+   "Internação involuntária, no prazo máximo de 180 (cento e oitenta) dias.",
+   "Isolamento físico do usuário ou dependente de drogas, em celas especiais.",
+   "Ser um projeto terapêutico de internação compulsória, determinada pela Justiça.",
+   "Acolhimento de pessoas com comprometimentos biológicos e psicológicos de natureza grave que mereçam atenção médico-hospitalar contínua ou de emergência.",
+   "Adesão e permanência voluntária, formalizadas por escrito, entendida como uma etapa transitória para a reinserção social e econômica do usuário ou dependente de drogas."
+  ],
+  "answer": "E",
+  "source": "https://ibade.org.br/wp-content/uploads/2026/05/S01-ASSISTENTE-SOCIAL-PROVA-X.pdf",
+  "key": "https://ibade.org.br/wp-content/uploads/2026/05/Gabarito-da-Prova-Objetiva-IBADE-17.pdf"
+ }
+]
