@@ -25,14 +25,6 @@
   }
 }
 
-.drill-filters .exam-chip {
-  min-height: 40px;
-  margin-left: auto;
-  padding: 7px 14px;
-  border-radius: min(12px, var(--radius));
-  font-size: 15px;
-}
-
 .drill-goal {
   display: grid;
   gap: 20px;
@@ -125,16 +117,14 @@
 
 .drill-bears {
   display: flex;
-  gap: 8px;
-
-  @media (max-width: 760px) {
-    gap: 6px;
-  }
+  gap: 6px;
+  align-items: center;
+  height: 40px;
 }
 
 .drill-bear {
-  width: 28px;
-  height: 28px;
+  width: 25px;
+  height: 25px;
   background: var(--line);
   mask: url(bear.svg) center / contain no-repeat;
   transition: background-color 200ms ease-out;
@@ -146,21 +136,24 @@
   &.is-wrong {
     background: #ff8468;
   }
-
-  @media (max-width: 760px) {
-    width: 26px;
-    height: 26px;
-  }
 }
 
 .drill-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
+  gap: 12px 10px;
+  align-items: flex-end;
 
   & .select {
-    max-width: 260px;
+    max-width: 190px;
+  }
+
+  & .select-trigger {
+    min-width: 92px;
+  }
+
+  & .select-trigger .select-hint {
+    display: none;
   }
 
   .exam & .select-trigger {
@@ -172,6 +165,87 @@
   .exam & :is(.select-trigger:hover, .select.is-open > .select-trigger) {
     background: var(--raised);
   }
+
+  .exam & .is-set .select-trigger {
+    background: var(--tone);
+    color: var(--ink);
+  }
+}
+
+.drill-field {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  min-width: 0;
+}
+
+.drill-label {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 2px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+
+  & strong {
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.drill-modes {
+  display: flex;
+  gap: 3px;
+  height: 40px;
+  padding: 3px;
+  border-radius: min(13px, var(--radius));
+  background: var(--panel);
+
+  & button {
+    padding: 0 13px;
+    border-radius: min(10px, var(--radius));
+    background: none;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  & button:hover {
+    color: var(--text);
+  }
+
+  & button.is-active {
+    background: var(--tone);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  & button.is-active:first-child {
+    background: var(--line);
+    color: var(--text);
+  }
+}
+
+.drill-clear {
+  min-height: 40px;
+  padding: 0 8px;
+  background: none;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 500;
+
+  &:hover {
+    background: none;
+    color: var(--text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+.drill-goal-bar {
+  display: grid;
+  gap: 6px;
 }
 
 .drill-scene {
@@ -319,8 +393,8 @@
 .drill-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px 24px;
-  align-items: center;
+  gap: 18px 24px;
+  align-items: flex-end;
   justify-content: space-between;
 }
 

@@ -5,7 +5,7 @@ module Lainbit.View.Drills.Subjects
   , subjectTile
   , mixedTile
   , goal
-  , bears
+  , goalBar
   , thousands
   , counted
   ) where
@@ -132,17 +132,29 @@ goal today answers = R.section
   studied day = Object.member (toIso day) days
   run day = if studied day then 1 + run (day - 1) else 0
 
-bears :: String -> Array Answer -> JSX
-bears today answers = R.div
-  { className: "drill-bears"
-  , role: "img"
-  , _aria: Object.singleton "label" label
-  , title: label
-  , children: Array.mapWithIndex (\index result -> R.span { key: show index, className: "drill-bear" <> markOf result }) (slotsOf results)
+goalBar :: String -> Array Answer -> JSX
+goalBar today answers = R.div
+  { className: "drill-goal-bar"
+  , children:
+      [ R.p
+          { className: "drill-label"
+          , children:
+              [ R.text (if done >= dailyGoal then "Meta de hoje batida" else "Meta de hoje")
+              , R.strong_ [ R.text (show done <> " de " <> show dailyGoal) ]
+              ]
+          }
+      , R.div
+          { className: "drill-bears"
+          , role: "img"
+          , _aria: Object.singleton "label" (show done <> " de " <> show dailyGoal <> " questões hoje")
+          , children: Array.mapWithIndex bear (slotsOf results)
+          }
+      ]
   }
   where
   results = resultsOn today answers
-  label = show (Array.length results) <> " de " <> show dailyGoal <> " questões hoje"
+  done = Array.length results
+  bear index result = R.span { key: show index, className: "drill-bear" <> markOf result, title: maybe "Ainda dormindo" (if _ then "Acertou" else "Errou") result }
 
 resultsOn :: String -> Array Answer -> Array Boolean
 resultsOn today = map _.right <<< Array.filter (\answer -> answer.day == today)

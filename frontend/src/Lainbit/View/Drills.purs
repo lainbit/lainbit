@@ -25,7 +25,7 @@ import Lainbit.Stage as Stage
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Types (Topic)
-import Lainbit.View.Drills.Subjects (Look, bears, counted, goal, lookOf, mixedTile, subjectTile, thousands)
+import Lainbit.View.Drills.Subjects (Look, counted, goal, goalBar, lookOf, mixedTile, subjectTile, thousands)
 import Lainbit.View.Exam.Paper (Mark(..), choices, lined, passages)
 import Lainbit.View.Exam.Questions (addCard)
 import Lainbit.View.Icon as Icon
@@ -276,7 +276,7 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     chooser = R.section
       { className: "drill-chooser"
       , children:
-          [ R.div { className: "drill-choose", children: [ R.h2_ [ R.text "Escolha a disciplina" ], R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice ] } ] }
+          [ R.div { className: "drill-choose", children: [ R.h2_ [ R.text "Escolha a disciplina" ], R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, clearButton ] } ] }
           , if Array.null shelves then R.p { className: "muted", children: [ R.text "Carregando as disciplinas…" ] }
             else R.div { className: "drill-groups", children: map groupView groups }
           ]
@@ -295,24 +295,24 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     noted row = row { fact = maybe row.fact (\s -> "Acertou " <> show s.right <> " de " <> show s.total) (scoreOf row.slug) }
 
     examChoice =
-      if Array.length examOptions > 1 || chosenExam /= "" then select
+      if Array.length examOptions > 1 || chosenExam /= "" then field "Prova" (chosenExam /= "") $ select
         { id: "drill-exam"
         , className: "question-exam"
         , label: "Prova"
         , align: Start
         , value: chosenExam
-        , options: [ { value: "", label: "Todas as provas", hint: "" } ] <> examOptions
+        , options: [ { value: "", label: "Todas", hint: "" } ] <> examOptions
         , onChange: \id -> setChosenExam id *> reset
         }
       else empty
 
-    bancaChoice = select
+    bancaChoice = field "Banca" (chosenBanca /= "") $ select
       { id: "drill-banca"
       , className: "question-exam"
       , label: "Banca"
       , align: Start
       , value: chosenBanca
-      , options: [ { value: "", label: "Todas as bancas", hint: "" } ] <> bancaOptions
+      , options: [ { value: "", label: "Todas", hint: "" } ] <> bancaOptions
       , onChange: \banca -> do
           setChosenExam ""
           setChosenBanca banca
@@ -320,14 +320,14 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
           reset
       }
 
-    sinceChoice = select
+    sinceChoice = field "Ano" (since > 0) $ select
       { id: "drill-since"
       , className: "question-exam"
       , label: "Ano"
       , align: Start
       , value: show since
       , options:
-          [ { value: "0", label: "Qualquer ano", hint: "" }
+          [ { value: "0", label: "Todos", hint: "" }
           , { value: show (thisYear - 1), label: "Últimos 2 anos", hint: "" }
           , { value: show (thisYear - 4), label: "Últimos 5 anos", hint: "" }
           ]
@@ -339,17 +339,31 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
           reset
       }
 
-    wrongToggle =
+    wrongChoice =
       if retrying || (missed == 0 && not onlyWrong) then empty
-      else R.button
-        { type: "button"
-        , className: "exam-chip" <> (if onlyWrong then " is-active" else "")
-        , _aria: Object.singleton "pressed" (if onlyWrong then "true" else "false")
-        , onClick: handler_ (setOnlyWrong (not onlyWrong) *> reset)
-        , children: [ R.text ("Só erradas (" <> show missed <> ")") ]
+      else R.div
+        { className: "drill-field"
+        , role: "group"
+        , _aria: Object.singleton "label" "Mostrar"
+        , children:
+            [ R.span { className: "drill-label", children: [ R.text "Mostrar" ] }
+            , R.div { className: "drill-modes", children: [ mode false "Todas", mode true ("Que errei (" <> show missed <> ")") ] }
+            ]
         }
 
-    filters = R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, examChoice, wrongToggle ] }
+    mode wrong label = R.button
+      { type: "button"
+      , className: if onlyWrong == wrong then "is-active" else ""
+      , _aria: Object.singleton "pressed" (if onlyWrong == wrong then "true" else "false")
+      , onClick: handler_ (unless (onlyWrong == wrong) (setOnlyWrong wrong *> reset))
+      , children: [ R.text label ]
+      }
+
+    clearButton =
+      if chosenExam == "" && chosenBanca == "" && since == 0 then empty
+      else R.button { type: "button", className: "drill-clear", onClick: handler_ clear, children: [ R.text "Limpar" ] }
+
+    filters = R.div { className: "drill-filters", children: [ bancaChoice, sinceChoice, examChoice, wrongChoice, clearButton ] }
 
     done = Array.length answeredHere
 
@@ -491,12 +505,18 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
                   , R.p_ [ R.text progress ]
                   ]
               }
-          , R.div { className: "drill-tools", children: [ filters, bears today mine ] }
+          , R.div { className: "drill-tools", children: [ filters, goalBar today mine ] }
           , R.div { id: "drill-question", className: "drill-stage", children: [ body ] }
           ]
       }
 
   pure (if training then trainingView else choosingView)
+
+field :: String -> Boolean -> JSX -> JSX
+field label isSet control = R.div
+  { className: "drill-field" <> (if isSet then " is-set" else "")
+  , children: [ R.span { className: "drill-label", children: [ R.text label ] }, control ]
+  }
 
 courthouse :: JSX
 courthouse = R.div
