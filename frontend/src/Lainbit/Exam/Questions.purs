@@ -52,6 +52,7 @@ import Effect.Ref as Ref
 import Effect.Unsafe (unsafePerformEffect)
 import Foreign.Object (Object)
 import Foreign.Object as Object
+import Lainbit.Exam.Careers (careerName)
 import Lainbit.Fetch as Fetch
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
@@ -307,7 +308,7 @@ examName = case _ of
   "sefazce" -> "Sefaz-CE"
   "tjrj" -> "TJ-RJ"
   "tjpr" -> "TJ-PR"
-  other -> String.toUpper other
+  other -> fromMaybe (String.toUpper other) (careerName other)
 
 sourceName :: Question -> String
 sourceName question = examName question.exam <> maybe "" (\edition -> " " <> String.toUpper edition) question.edition
