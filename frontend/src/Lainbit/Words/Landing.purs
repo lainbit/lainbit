@@ -192,7 +192,7 @@ english facts =
   , title: "lainbit, a free online computer science degree"
   , description: "Learn computer science for free with " <> show facts.en.courses <> " full university courses from MIT, Harvard, Berkeley and more, in the order a degree teaches them."
   , social: { image: "/social/en.jpg", alt: "lainbit, a computer science degree at your own pace", locale: "en_US" }
-  , other: { name: "Português", address: "/?lang=pt", tag: "pt-BR" }
+  , other: { name: "Português", address: "/pt", tag: "pt-BR" }
   , open: "Open the app"
   , hero:
       { title: "A computer science degree, at your own pace"

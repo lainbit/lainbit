@@ -15,11 +15,25 @@
       "continue": true
     },
     {
-      "src": "/(|en|index\\.html|en\\.html)",
+      "src": "/(|pt|en|index\\.html|en\\.html)",
       "headers": {
         "link": "</fonts/gabarito/files/gabarito-latin-wght-normal.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin, </fonts/onest/files/onest-latin-wght-normal.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin, </scenery/night-tall.webp>; rel=preload; as=image; media=\"(min-width: 901px)\", </scenery/night-tall-small.webp>; rel=preload; as=image; media=\"(max-width: 900px)\""
       },
       "continue": true
+    },
+    {
+      "src": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pt"
+        }
+      ],
+      "status": 308,
+      "headers": {
+        "location": "/pt"
+      }
     },
     {
       "src": "/",
@@ -36,10 +50,6 @@
           "value": "pt.*"
         },
         {
-          "type": "query",
-          "key": "lang"
-        },
-        {
           "type": "header",
           "key": "user-agent",
           "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|facebookexternalhit|WhatsApp|Lighthouse).*"
@@ -50,6 +60,10 @@
         "location": "/en",
         "vary": "accept-language, user-agent"
       }
+    },
+    {
+      "src": "/pt",
+      "dest": "/index.html"
     },
     {
       "src": "/en",
