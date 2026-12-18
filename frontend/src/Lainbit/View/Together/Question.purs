@@ -186,7 +186,9 @@ mkQuestion = map element $ memo' isSame $ reactComponent "TogetherQuestion" \{ r
     , className: "exam together-question tone-" <> room.me.tone
     , children:
         [ R.h2_ [ R.text (if isJust room.sheet then "Todo mundo na mesma questão" else "Que tal uma questão juntos?") ]
-        , if Array.null offered then empty else picker
+        , if Array.null shelves && problem == Nothing then R.p { className: "muted", role: "status", children: [ R.text "Carregando os assuntos…" ] }
+          else if Array.null offered then empty
+          else picker
         , maybe empty (\text -> R.p { role: "alert", children: [ R.text text ] }) problem
         , case room.sheet, question of
             Just sheet, Just q | q.id == sheet.question -> body sheet q
