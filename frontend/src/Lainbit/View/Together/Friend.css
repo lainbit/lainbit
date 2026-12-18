@@ -1,0 +1,204 @@
+.together-friend {
+  --s: 1;
+
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  z-index: var(--z, 2);
+  display: grid;
+  grid-template-columns: 100%;
+  justify-items: center;
+  width: 17cqw;
+  margin-left: -8.5cqw;
+  color: #fff8ea;
+  line-height: 1.25;
+  transition: left 520ms cubic-bezier(0.3, 1.2, 0.4, 1), top 520ms cubic-bezier(0.3, 1.2, 0.4, 1);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: together-sit 480ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  }
+
+  & > button, & > button:hover {
+    display: grid;
+    gap: 0;
+    justify-items: center;
+    min-height: 0;
+    padding: 0;
+    background: none;
+    color: inherit;
+  }
+
+  & > button:focus-visible {
+    outline: none;
+
+    & .together-bear {
+      outline: 3px solid #ffd04f;
+      border-radius: 24px;
+    }
+  }
+
+  & strong {
+    max-width: 100%;
+    overflow: hidden;
+    font: 700 clamp(12.5px, 3cqw, 16px)/1.25 var(--display);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.is-seat-0 { --x: 42.5%; --y: 80.6%; --s: 1.12; --z: 5; }
+  &.is-seat-1 { --x: 59.5%; --y: 80.1%; --s: 1.04; --z: 4; }
+  &.is-seat-2 { --x: 25.5%; --y: 79.1%; --s: 1.04; --z: 4; }
+  &.is-seat-3 { --x: 76%; --y: 78.3%; --z: 3; }
+  &.is-seat-4 { --x: 9.5%; --y: 75.2%; --s: 0.96; }
+  &.is-seat-5 { --x: 91%; --y: 74.7%; --s: 0.94; }
+
+  .is-lobby &.is-seat-0 { --x: 50%; --s: 1.6; }
+}
+
+.together-bear {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  display: block;
+  width: calc(18cqw * var(--s));
+  transform: translateX(-52%);
+
+  & img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    transform-origin: 50% 94%;
+    transition: transform 220ms cubic-bezier(0.3, 1.5, 0.5, 1);
+  }
+
+  &.is-new img {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: together-hop 380ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+    }
+  }
+
+  button:hover > & img {
+    transform: scale(1.07);
+  }
+
+  & .is-waving {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: together-wave 900ms ease-in-out;
+    }
+  }
+}
+
+.together-subject {
+  max-width: 100%;
+  overflow: hidden;
+  color: #e2d9ff;
+  font-size: clamp(12px, 3cqw, 14px);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  @media (max-width: 760px) {
+    display: none;
+  }
+}
+
+.together-doing input {
+  width: 16.5cqw;
+  min-width: 66px;
+  margin-top: 3px;
+  padding: 2px 3px 3px;
+  border: 0;
+  border-radius: 10px;
+  background: #1d1033;
+  color: #e2d9ff;
+  font-size: clamp(12px, 3cqw, 14px);
+  text-align: center;
+  text-overflow: ellipsis;
+
+  &::placeholder {
+    color: #e2d9ff;
+  }
+
+  &:focus {
+    box-shadow: 0 0 0 2px #ffd04f;
+    color: #fff8ea;
+    outline: none;
+  }
+
+  @media (max-width: 760px) {
+    min-width: 84px;
+    font-size: 16px;
+    transform: scale(0.85);
+  }
+}
+
+.together-friend.is-empty {
+  & strong {
+    max-width: none;
+  }
+
+  & .together-bear img {
+    opacity: 0.8;
+    filter: brightness(0.36) saturate(0.6);
+    transition: opacity 180ms ease-out;
+  }
+
+  & button:hover img, & button:focus-visible img {
+    opacity: 1;
+    filter: brightness(0.6) saturate(0.8);
+  }
+}
+
+.together-check {
+  position: absolute;
+  right: 4%;
+  bottom: 26%;
+  display: grid;
+  place-items: center;
+  width: max(22px, 4cqw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--tone);
+  color: #17141f;
+
+  & .icon {
+    width: 60%;
+    height: 60%;
+    stroke-width: 3.4;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: together-pop 320ms cubic-bezier(0.3, 1.6, 0.5, 1) both;
+  }
+}
+
+@keyframes together-sit {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.85);
+  }
+}
+
+@keyframes together-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+@keyframes together-hop {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+
+@keyframes together-wave {
+  20%, 60% {
+    transform: translateY(-14px) rotate(-7deg);
+  }
+
+  40%, 80% {
+    transform: translateY(0) rotate(7deg);
+  }
+}

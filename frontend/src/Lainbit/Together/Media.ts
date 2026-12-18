@@ -50,7 +50,7 @@ export const stop = (stream: MediaStream) => (): void => {
 };
 
 export const onEnded = (stream: MediaStream) => (effect: () => void) => (): void => {
-  for (const track of stream.getTracks().slice(0, 1)) {
+  for (const track of [...stream.getVideoTracks(), ...stream.getAudioTracks()].slice(0, 1)) {
     track.addEventListener("ended", () => effect());
   }
 };
@@ -77,6 +77,81 @@ export const play = (stream: MediaStream) => (): (() => void) => {
     audio.srcObject = null;
   };
 };
+
+type Ear = { hear: () => void };
+
+const ears = new Set<Ear>();
+
+let hearing: AudioContext | undefined;
+let timer: ReturnType<typeof setInterval> | undefined;
+
+const wake = (): void => {
+  hearing?.resume().catch(() => undefined);
+};
+
+const isLoud = (samples: Float32Array): boolean => {
+  let sum = 0;
+
+  for (const sample of samples) {
+    sum += sample * sample;
+  }
+
+  return sum > samples.length * 0.015 ** 2;
+};
+
+const addEar = (ear: Ear): void => {
+  ears.add(ear);
+  timer ??= setInterval(() => ears.forEach(({ hear }) => hear()), 120);
+};
+
+const dropEar = (ear: Ear): void => {
+  ears.delete(ear);
+
+  if (ears.size === 0) {
+    clearInterval(timer);
+    timer = undefined;
+  }
+};
+
+export const watch =
+  (stream: MediaStream) => (onChange: (isSpeaking: boolean) => () => void) => (): (() => void) => {
+    if (!hearing) {
+      hearing = new AudioContext();
+      addEventListener("pointerdown", wake);
+    }
+
+    const [track] = stream.getAudioTracks();
+    const source = hearing.createMediaStreamSource(stream);
+    const analyser = hearing.createAnalyser();
+    const samples = new Float32Array(analyser.fftSize);
+    const patience = 5;
+    let isSpeaking = false;
+    let quiet = patience;
+
+    const hear = () => {
+      if (track?.muted && !isSpeaking) {
+        return;
+      }
+
+      analyser.getFloatTimeDomainData(samples);
+      quiet = isLoud(samples) ? 0 : quiet + 1;
+
+      if (isSpeaking !== quiet < patience) {
+        isSpeaking = !isSpeaking;
+        onChange(isSpeaking)();
+      }
+    };
+    const ear = { hear };
+
+    source.connect(analyser);
+    addEar(ear);
+    wake();
+
+    return () => {
+      dropEar(ear);
+      source.disconnect();
+    };
+  };
 
 export const attach = (stream: MediaStream) => (node: Node) => (): void => {
   if (node instanceof HTMLVideoElement && node.srcObject !== stream) {

@@ -1,112 +1,45 @@
 module Lainbit.Together.Session
-  ( Outcome(..)
-  , Session
-  , current
-  , enter
+  ( enter
   , leave
-  , listen
   , loadSelf
-  , remembered
-  , wave
-  , quit
-  , now
   , pick
   , place
+  , quit
+  , remembered
   , restart
   , reveal
   , say
   , setDoing
   , toggle
-  , toggleRecording
-  , toggleScreen
-  , toggleVoice
+  , wave
   ) where
 
 import Prelude
 
 import Data.Array as Array
-import Data.DateTime.Instant (fromDateTime, unInstant)
-import Data.Either (Either(..))
-import Data.Foldable (any, for_, sequence_, traverse_)
-import Data.JSDate as JSDate
-import Data.Map (Map)
+import Data.Foldable (any, for_, traverse_)
 import Data.Map as Map
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
-import Data.Newtype (unwrap)
-import Data.Nullable (toNullable)
-import Data.String as String
+import Data.Set as Set
 import Effect (Effect)
-import Effect.Aff (Aff, attempt, launchAff_)
+import Effect.Aff (Aff)
 import Effect.Class (liftEffect)
-import Effect.Now (nowDateTime)
 import Effect.Random (randomInt)
-import Effect.Ref (Ref)
 import Effect.Ref as Ref
-import Effect.Timer (IntervalId, clearInterval, setInterval)
-import Effect.Unsafe (unsafePerformEffect)
+import Effect.Timer (clearInterval, setInterval)
 import Lainbit.Dom.Event (onWindow)
-import Lainbit.Dom.Files (download)
 import Lainbit.Dom.Sound (chime)
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Together.Cipher (randomCode)
-import Lainbit.Together.Media (Incoming, Recorder, Stream)
-import Lainbit.Together.Media as Media
-import Lainbit.Together.Mesh (Mesh)
 import Lainbit.Together.Mesh as Mesh
-import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase, Room)
+import Lainbit.Together.Room (Kind(..), Message(..), Pace, Person, Phase)
 import Lainbit.Together.Room as Room
-import Web.File.Blob as Blob
+import Lainbit.Together.Stage as Stage
+import Lainbit.Together.Store (change, live, now, refused, revise, share, tell, withLive)
 import Web.HTML (window)
 import Web.HTML.Window (sessionStorage)
 import Web.Storage.Storage as Web
-
-type Session = { code :: String, room :: Room, inReach :: Boolean, pictures :: Map String Stream, isVoiceDenied :: Boolean }
-
-type Heard = { incoming :: Incoming, hush :: Effect Unit }
-
-type Tape = { recorder :: Recorder, own :: Maybe Stream }
-
-type Live =
-  { session :: Session
-  , mesh :: Maybe Mesh
-  , pulse :: IntervalId
-  , unhook :: Effect Unit
-  , voice :: Maybe Stream
-  , screen :: Maybe Stream
-  , heard :: Map String Heard
-  , tape :: Maybe Tape
-  , isAsking :: Boolean
-  }
-
-data Outcome = Outside | Inside Session | Refused String
-
-live :: Ref (Maybe Live)
-live = unsafePerformEffect (Ref.new Nothing)
-
-refused :: Ref (Maybe String)
-refused = unsafePerformEffect (Ref.new Nothing)
-
-listeners :: Ref { next :: Int, effects :: Map Int (Effect Unit) }
-listeners = unsafePerformEffect (Ref.new { next: 0, effects: Map.empty })
-
-current :: Effect Outcome
-current = do
-  found <- Ref.read live
-  full <- Ref.read refused
-  pure case found, full of
-    Just { session }, _ -> Inside session
-    Nothing, Just code -> Refused code
-    Nothing, Nothing -> Outside
-
-listen :: Effect Unit -> Effect (Effect Unit)
-listen effect = do
-  { next } <- Ref.read listeners
-  Ref.modify_ (\all -> { next: next + 1, effects: Map.insert next effect all.effects }) listeners
-  pure (Ref.modify_ (\all -> all { effects = Map.delete next all.effects }) listeners)
-
-tell :: Effect Unit
-tell = Ref.read listeners >>= _.effects >>> sequence_
 
 enter :: String -> { name :: String, tone :: String } -> Aff Unit
 enter code { name, tone } = do
@@ -118,7 +51,7 @@ enter code { name, tone } = do
     since <- now
     pulse <- setInterval 1000 tick
     unhook <- onWindow "pagehide" (const leave)
-    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, pictures: Map.empty, isVoiceDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, screen: Nothing, heard: Map.empty, tape: Nothing, isAsking: false }) live
+    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, pictures: Map.empty, speaking: Set.empty, isVoiceDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, heard: Map.empty, tape: Nothing, isAsking: false }) live
     tell
     pure self
   mesh <- Mesh.join { code, self } (handlers self)
@@ -127,7 +60,7 @@ enter code { name, tone } = do
     case found of
       Just now' | now'.session.room.self == self -> do
         Ref.write (Just now' { mesh = Just mesh }) live
-        spread
+        Stage.spread
       _ -> mesh.leave
 
 handlers :: String -> Mesh.Handlers
@@ -140,22 +73,10 @@ handlers self =
         for_ mesh \found -> found.send peer (Room.encode (Room.snapshot moment session.room))
   , onLeave: \peer -> mine $ withLive \{ session } -> do
       for_ (Array.find (\person -> person.id == peer) (Room.present session.room)) (note Departed)
-      withLive \{ heard } -> for_ (Map.lookup peer heard) _.hush
-      edit \found -> found { heard = Map.delete peer found.heard, session = found.session { pictures = Map.delete peer found.session.pictures } }
+      Stage.deafen peer
       change (Room.part peer)
-  , onMedia: \peer incoming -> mine do
-      withLive \{ heard } -> for_ (Map.lookup peer heard) _.hush
-      hushVoice <- Media.play incoming.voice
-      hushSound <- Media.play incoming.sound
-      edit \found -> found
-        { heard = Map.insert peer { incoming, hush: hushVoice *> hushSound } found.heard
-        , session = found.session { pictures = Map.insert peer incoming.picture found.session.pictures }
-        }
-      remix
-      tell
-  , onReach: \inReach -> mine do
-      edit \found -> found { session = found.session { inReach = inReach } }
-      tell
+  , onMedia: \peer incoming -> mine (Stage.hear peer incoming)
+  , onReach: \inReach -> mine (revise _ { inReach = inReach })
   , onText: \peer text -> mine (traverse_ (receive peer) (Room.decode text))
   }
   where
@@ -187,12 +108,9 @@ leave :: Effect Unit
 leave = do
   Ref.write Nothing refused
   found <- Ref.read live
-  for_ found \{ mesh, pulse, unhook, voice, screen, heard, tape } -> do
+  for_ found \was@{ mesh, pulse, unhook } -> do
     Ref.write Nothing live
-    traverse_ save tape
-    traverse_ Media.stop voice
-    traverse_ Media.stop screen
-    traverse_ _.hush heard
+    Stage.close was
     clearInterval pulse
     unhook
     traverse_ _.leave mesh
@@ -210,120 +128,6 @@ wave :: Effect Unit
 wave = withLive \{ session, mesh } -> do
   change (Room.wave session.room.self)
   for_ mesh \found -> found.broadcast (Room.encode Waved)
-
-edit :: (Live -> Live) -> Effect Unit
-edit = flip Ref.modify_ live <<< map
-
-spread :: Effect Unit
-spread = do
-  withLive \{ mesh, voice, screen } -> for_ mesh \found -> found.feed { voice: toNullable voice, screen: toNullable screen }
-  remix
-
-remix :: Effect Unit
-remix = withLive \found -> for_ found.tape \{ recorder } -> Media.mix (sounds found) recorder
-
-sounds :: Live -> Array Stream
-sounds { voice, screen, heard } = Array.catMaybes [ voice, screen ] <> Array.concatMap (\{ incoming } -> [ incoming.voice, incoming.sound ]) (Array.fromFoldable heard)
-
-setLive :: (Room.Live -> Room.Live) -> Effect Unit
-setLive next = share \room -> room { me = room.me { live = next room.me.live } }
-
-ask :: Aff Stream -> Effect Unit -> (Stream -> Effect Unit) -> Effect Unit
-ask request onRefused onGranted = withLive \{ session, isAsking } -> unless isAsking do
-  edit _ { isAsking = true }
-  launchAff_ do
-    answer <- attempt request
-    liftEffect do
-      isHere <- maybe false (\found -> found.session.room.self == session.room.self) <$> Ref.read live
-      when isHere (edit _ { isAsking = false })
-      case answer of
-        Right stream | isHere -> onGranted stream
-        Right stream -> Media.stop stream
-        Left _ -> when isHere onRefused
-
-toggleVoice :: Effect Unit
-toggleVoice = withLive \{ voice } -> case voice of
-  Just stream -> do
-    Media.stop stream
-    edit _ { voice = Nothing }
-    spread
-    setLive _ { voice = false }
-  Nothing -> ask Media.askVoice (deny true) \stream -> do
-    edit _ { voice = Just stream }
-    deny false
-    spread
-    setLive _ { voice = true }
-  where
-  deny isVoiceDenied = edit (\found -> found { session = found.session { isVoiceDenied = isVoiceDenied } }) *> tell
-
-toggleScreen :: Effect Unit
-toggleScreen = withLive \{ screen } -> case screen of
-  Just _ -> hideScreen
-  Nothing -> ask Media.askScreen (pure unit) \stream -> do
-    edit _ { screen = Just stream }
-    Media.onEnded stream hideScreen
-    spread
-    setLive _ { screen = true }
-
-hideScreen :: Effect Unit
-hideScreen = withLive \{ screen } -> for_ screen \stream -> do
-  Media.stop stream
-  edit _ { screen = Nothing }
-  spread
-  setLive _ { screen = false }
-
-toggleRecording :: Effect Unit
-toggleRecording = withLive \found -> case found.tape, pictureIn found of
-  Just _, _ -> endRecording
-  Nothing, Just picture -> begin [ picture ] Nothing
-  Nothing, Nothing
-    | Media.canCapture -> ask Media.askScreen (pure unit) \stream -> do
-        Media.onEnded stream endRecording
-        begin [ stream ] (Just stream)
-    | otherwise -> begin [] Nothing
-  where
-  pictureIn { session, screen } = Room.presenter session.room >>= \{ id } ->
-    if id == session.room.self then Media.pictureOf <$> screen else Map.lookup id session.pictures
-
-  begin pictures own = do
-    setLive _ { recording = true }
-    withLive \found -> do
-      recorder <- Media.record pictures (sounds found <> Array.fromFoldable own)
-      edit _ { tape = Just { recorder, own } }
-
-endRecording :: Effect Unit
-endRecording = withLive \{ tape } -> for_ tape \found -> do
-  edit _ { tape = Nothing }
-  save found
-  setLive _ { recording = false }
-
-save :: Tape -> Effect Unit
-save { recorder, own } = launchAff_ do
-  blob <- Media.finish recorder
-  liftEffect do
-    traverse_ Media.stop own
-    day <- String.take 10 <$> (JSDate.now >>= JSDate.toISOString)
-    download ("lainbit-" <> day <> extension (Blob.type_ blob)) blob
-  where
-  extension kind = case unwrap <$> kind of
-    Just "video/mp4" -> ".mp4"
-    Just "audio/mp4" -> ".m4a"
-    _ -> ".webm"
-
-withLive :: (Live -> Effect Unit) -> Effect Unit
-withLive effect = Ref.read live >>= traverse_ effect
-
-change :: (Room -> Room) -> Effect Unit
-change next = do
-  edit \found -> found { session = found.session { room = Room.settle (next found.session.room) } }
-  tell
-
-share :: (Room -> Room) -> Effect Unit
-share next = do
-  change next
-  withLive \{ session, mesh } -> do
-    moment <- now
-    for_ mesh \found -> found.broadcast (Room.encode (Room.snapshot moment session.room))
 
 tick :: Effect Unit
 tick = withLive \{ session } -> do
@@ -386,6 +190,3 @@ remember code = do
 
 roomKey :: String
 roomKey = "lainbit.together.room"
-
-now :: Effect Number
-now = nowDateTime <#> \at -> unwrap (unInstant (fromDateTime at))

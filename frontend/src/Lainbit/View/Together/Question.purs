@@ -18,19 +18,29 @@ import Lainbit.Together.Session as Session
 import Lainbit.Types (Topic)
 import Lainbit.View.Exam.Paper (Mark(..), paper)
 import Lainbit.View.Select (Align(..), select)
-import React.Basic (JSX, empty)
+import React.Basic (JSX, element, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
-import React.Basic.Hooks (Component, component, useEffect, useState', (/\))
+import React.Basic.Hooks (Component, memo', reactComponent, useEffect, useState', (/\))
 import React.Basic.Hooks as React
+import Unsafe.Reference (unsafeRefEq)
 
 type Props = { room :: Room, topics :: Array Topic, today :: String, touch :: Effect Unit }
+
+isSame :: Props -> Props -> Boolean
+isSame old new =
+  old.room.sheet == new.room.sheet
+    && old.room.me == new.room.me
+    && old.room.others == new.room.others
+    && old.today == new.today
+    && unsafeRefEq old.topics new.topics
+    && unsafeRefEq old.touch new.touch
 
 questionId :: String
 questionId = "together-question"
 
 mkQuestion :: Component Props
-mkQuestion = component "TogetherQuestion" \{ room, topics, today, touch } -> React.do
+mkQuestion = map element $ memo' isSame $ reactComponent "TogetherQuestion" \{ room, topics, today, touch } -> React.do
   shelves /\ setShelves <- useState' ([] :: Array Shelf)
   question /\ setQuestion <- useState' (Nothing :: Maybe Question)
   chosen /\ setChosen <- useState' ""

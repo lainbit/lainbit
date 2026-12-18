@@ -1,0 +1,400 @@
+.together-dock {
+  position: sticky;
+  bottom: 18px;
+  z-index: 4;
+  width: min(600px, calc(100% - 32px));
+  margin: auto auto 0;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #2d2740;
+  color: #fff8ea;
+
+  & > h2 {
+    display: none;
+  }
+
+  & form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    padding: 8px;
+  }
+
+  & form > .together-head {
+    width: 42px;
+    height: 42px;
+  }
+
+  & input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 8px;
+    border: 0;
+    background: none;
+    color: #fff8ea;
+    font-size: 16px;
+    outline: none;
+
+    &::placeholder {
+      color: #b7b0c4;
+    }
+  }
+
+  & button {
+    flex: none;
+    min-height: 42px;
+    padding: 0 14px;
+    border-radius: 16px;
+    background: #453d5e;
+    color: #fff8ea;
+    font-size: 15px;
+
+    &:hover {
+      background: #584f76;
+    }
+  }
+
+  & .primary {
+    width: 42px;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--tone);
+    color: #17141f;
+  }
+
+  & .together-fold {
+    width: 42px;
+    padding: 0;
+
+    & .icon {
+      width: 17px;
+      height: 17px;
+      stroke-width: 2.8;
+      transform: rotate(-90deg);
+      transition: transform 200ms ease-out;
+    }
+
+    &.is-open .icon {
+      transform: rotate(90deg);
+    }
+  }
+
+  @media (max-width: 760px) {
+    bottom: 88px;
+  }
+}
+
+.together-jump.is-time {
+  font: 700 17px/1 var(--display);
+  font-variant-numeric: tabular-nums;
+}
+
+.together-head {
+  flex: none;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  padding: 5px 2px 0;
+  border-radius: 50%;
+  background: var(--tone);
+  object-fit: contain;
+  object-position: 50% 100%;
+}
+
+.together-history {
+  display: none;
+  flex-direction: column-reverse;
+  max-height: min(380px, 50svh);
+  overflow-y: auto;
+  scrollbar-color: #584f76 transparent;
+  scrollbar-width: thin;
+
+  & > :first-child {
+    margin-bottom: auto;
+  }
+
+  &.is-open {
+    display: flex;
+  }
+}
+
+.together-quiet {
+  display: grid;
+  margin-top: auto;
+  justify-items: center;
+  padding: 18px 20px 6px;
+  color: #cfc8dc;
+  font-size: 16px;
+  text-align: center;
+  text-wrap: balance;
+
+  & img {
+    width: 170px;
+    height: auto;
+  }
+}
+
+.together-talk {
+  display: grid;
+  padding: 4px 16px 10px;
+
+  & li {
+    position: relative;
+    display: grid;
+    justify-items: start;
+    margin-top: 24px;
+    padding-top: 38px;
+  }
+
+  & li:not(.is-note) > .together-peeking {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    width: 58px;
+    height: auto;
+  }
+
+  & strong {
+    position: absolute;
+    top: 12px;
+    left: 74px;
+    font: 700 15px/1.3 var(--display);
+  }
+
+  & p {
+    position: relative;
+    min-width: 78px;
+    max-width: 88%;
+    padding: 10px 16px 11px;
+    border-radius: 20px;
+    background: var(--tone);
+    color: #17141f;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.38;
+    overflow-wrap: anywhere;
+  }
+
+  & .is-more {
+    margin-top: 4px;
+    padding-top: 0;
+  }
+
+  & .is-mine {
+    justify-items: end;
+
+    &:not(.is-note) > .together-peeking {
+      right: 10px;
+      left: auto;
+    }
+
+    & strong {
+      right: 74px;
+      left: auto;
+    }
+  }
+
+  & .is-note {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: #cfc8dc;
+    font-size: 14px;
+
+    & .together-peeking {
+      width: 30px;
+      height: auto;
+    }
+  }
+
+  & .is-note + .is-note {
+    margin-top: 4px;
+  }
+
+  & > li:last-child:not(.is-note) {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: together-say 320ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+      transform-origin: 20% 100%;
+    }
+  }
+
+  & > .is-mine:last-child {
+    transform-origin: 80% 100%;
+  }
+
+  & > li:has(> .together-sticker) {
+    padding-top: 4px;
+
+    & > .together-peeking {
+      display: none;
+    }
+
+    & strong {
+      position: static;
+      padding: 0 8px;
+    }
+  }
+
+  & > .is-more:has(> .together-sticker) {
+    padding-top: 0;
+  }
+
+  &.is-peek li {
+    margin-top: 8px;
+  }
+
+  &.is-peek .together-sticker {
+    width: 120px;
+  }
+}
+
+.together-sticker {
+  display: grid;
+  justify-items: center;
+  width: 176px;
+
+  & img {
+    width: 100%;
+    height: auto;
+  }
+
+  & b {
+    margin-top: -10px;
+    padding: 4px 13px 5px;
+    border-radius: 13px;
+    background: var(--tone);
+    color: #17141f;
+    font: 700 16px/1.2 var(--display);
+    transform: rotate(-3deg);
+  }
+}
+
+.together-stickers {
+  display: none;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2px;
+  padding: 4px 10px 0;
+
+  &.is-open {
+    display: grid;
+  }
+
+  & button, & button:hover {
+    min-height: 0;
+    padding: 4px 0;
+    background: none;
+  }
+
+  & button {
+    transition: transform 160ms cubic-bezier(0.3, 1.6, 0.5, 1);
+
+    &:hover {
+      transform: translateY(-5px) scale(1.14);
+    }
+  }
+
+  & .together-sticker {
+    width: 100%;
+  }
+
+  & b {
+    display: none;
+  }
+}
+
+@container (min-width: 960px) {
+  .together:has(> .together-dock) {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 0 24px;
+    padding: 0 28px 0 0;
+  }
+
+  .together-dock {
+    top: 76px;
+    bottom: auto;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    grid-row: 1 / span 2;
+    grid-column: 2;
+    width: 100%;
+    height: calc(100dvh - 104px);
+    margin: 76px 0 28px;
+    overflow: visible;
+    border-radius: 0;
+    background: none;
+    color: var(--text);
+
+    & form {
+      margin: 6px 0 0;
+      padding: 7px;
+      border-radius: 26px;
+      background: var(--raised);
+
+      &:focus-within {
+        box-shadow: 0 0 0 3px var(--tone);
+      }
+    }
+
+    & input {
+      padding-left: 14px;
+      color: var(--text);
+
+      &::placeholder {
+        color: var(--muted);
+      }
+    }
+
+    & form > .together-head, & .together-fold, & .together-jump:not(.is-time), & .is-peek {
+      display: none;
+    }
+
+    & .together-jump {
+      padding: 0 12px;
+      background: none;
+      color: var(--text);
+    }
+
+    & .together-history {
+      display: flex;
+      flex: 1;
+      min-height: 0;
+      max-height: none;
+    }
+
+    & .together-talk {
+      padding: 0 4px 12px;
+    }
+
+    & :is(.together-quiet, .is-note) {
+      color: var(--muted);
+    }
+
+    & .together-quiet img {
+      width: 220px;
+    }
+
+    & .together-stickers {
+      display: grid;
+      padding: 16px 0 6px;
+    }
+  }
+}
+
+@keyframes together-say {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes together-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}

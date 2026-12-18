@@ -1,4 +1,4 @@
-module Lainbit.View.Together.Grove (grove, painted, seat) where
+module Lainbit.View.Together.Grove (Grove, mkGrove, bloomed, painted, seat) where
 
 import Prelude
 
@@ -7,21 +7,30 @@ import Data.Int (round, toNumber)
 import Data.Maybe (fromMaybe)
 import Data.String.CodeUnits as Units
 import Foreign.Object as Object
-import React.Basic (JSX, empty)
+import React.Basic (JSX, element, empty)
 import React.Basic.DOM as R
+import React.Basic.Hooks (Component, memo', reactComponent)
 
 type Tuft = { picture :: Int, left :: Number, top :: Number, width :: Number }
 
 seat :: Int -> String
 seat place = "is-seat-" <> show place
 
-grove :: { bloom :: Number, isFalling :: Boolean } -> JSX
-grove { bloom, isFalling } = R.div
+type Grove = { bloom :: Number, isFalling :: Boolean }
+
+bloomed :: Number -> Number
+bloomed share = toNumber (round (share * 200.0)) / 200.0
+
+mkGrove :: Component Grove
+mkGrove = element <$> memo' eq (reactComponent "Grove" (pure <<< draw))
+
+draw :: Grove -> JSX
+draw { bloom, isFalling } = R.div
   { className: "grove"
   , children:
-      [ R.img { className: "grove-moon", src: "grove/moon.webp", alt: "", width: "900", height: "900", draggable: false }
-      , R.img { className: "grove-island", src: "grove/island.webp", alt: "", width: "1500", height: "545", draggable: false }
-      , R.div { className: "grove-tree", children: map tuft behind <> [ R.img { className: "grove-bones", src: "grove/tree.webp", alt: "", width: "1300", height: "791", draggable: false } ] <> map tuft before }
+      [ R.img { className: "grove-moon", src: "grove/moon.webp", alt: "", width: "680", height: "680", draggable: false }
+      , R.img { className: "grove-island", src: "grove/island.webp", alt: "", width: "1000", height: "363", draggable: false }
+      , R.div { className: "grove-tree", children: map tuft behind <> [ R.img { className: "grove-bones", src: "grove/tree.webp", alt: "", width: "870", height: "530", draggable: false } ] <> map tuft before }
       , if isFalling then R.div { className: "grove-petals", children: map petal (Array.range 1 14) } else empty
       ]
   }

@@ -1,0 +1,95 @@
+.together-stage {
+  position: relative;
+  container-type: inline-size;
+  isolation: isolate;
+  width: min(100%, 500px, 46svh);
+  aspect-ratio: 1500 / 1545;
+}
+
+.grove {
+  position: absolute;
+  inset: 0;
+
+  & img {
+    position: absolute;
+    max-width: none;
+    height: auto;
+  }
+}
+
+.grove-moon {
+  left: 16.7%;
+  width: 66.6%;
+}
+
+.grove-island {
+  top: 64.6%;
+  width: 100%;
+}
+
+.grove-tree {
+  position: absolute;
+  top: 23.3%;
+  left: 6.7%;
+  width: 86.7%;
+  aspect-ratio: 1300 / 791;
+}
+
+.grove-bones {
+  inset: 0;
+  width: 100%;
+}
+
+.grove-tuft {
+  transform-origin: 50% 78%;
+  transition: transform 1s linear;
+}
+
+.grove-petal {
+  position: absolute;
+  top: 44%;
+  width: 1.5cqw;
+  height: 1.05cqw;
+  border-radius: 80% 10% 70% 20%;
+  background: #ffb6d6;
+  opacity: 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: grove-fall 11s linear infinite;
+  }
+
+  &:nth-child(1) { left: 22%; animation-delay: -0s; animation-duration: 11s; }
+  &:nth-child(2) { left: 34%; animation-delay: -2s; animation-duration: 13s; }
+  &:nth-child(3) { left: 82%; animation-delay: -4s; animation-duration: 11s; }
+  &:nth-child(4) { left: 71%; animation-delay: -7s; animation-duration: 14s; }
+  &:nth-child(5) { left: 55%; animation-delay: -9s; animation-duration: 11s; }
+  &:nth-child(6) { left: 88%; animation-delay: -1s; animation-duration: 12s; }
+  &:nth-child(7) { left: 64%; animation-delay: -5.5s; animation-duration: 11s; }
+  &:nth-child(8) { left: 77%; animation-delay: -8.2s; animation-duration: 11s; }
+  &:nth-child(9) { left: 43%; animation-delay: -6.4s; animation-duration: 15s; }
+  &:nth-child(10) { left: 28%; animation-delay: -10.5s; animation-duration: 11s; }
+  &:nth-child(11) { left: 68%; animation-delay: -3.1s; animation-duration: 12.5s; }
+  &:nth-child(12) { left: 49%; animation-delay: -11.6s; animation-duration: 14.5s; }
+  &:nth-child(13) { left: 74%; animation-delay: -0.4s; animation-duration: 11s; }
+  &:nth-child(14) { left: 38%; animation-delay: -7.7s; animation-duration: 11s; }
+}
+
+@keyframes grove-fall {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0);
+  }
+
+  8%, 86% {
+    opacity: 1;
+  }
+
+  50% {
+    transform: translate(-6cqw, 18cqw) rotate(190deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-15cqw, 40cqw) rotate(420deg);
+  }
+}

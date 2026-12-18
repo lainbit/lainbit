@@ -6,6 +6,7 @@ import Data.Foldable (for_)
 import Data.Nullable (Nullable, null)
 import Lainbit.Together.Media (Stream)
 import Lainbit.Together.Media as Media
+import Lainbit.View.Together.Head (headOf)
 import Lainbit.Words.Together (words)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
@@ -27,7 +28,8 @@ mkScreen = component "TogetherScreen" \{ name, tone, stream } -> React.do
     , children:
         [ R.video { ref: node, muted: true, autoPlay: true, playsInline: true }
         , R.figcaption_
-            [ R.strong_ [ R.text (words.screenOf name) ]
+            [ headOf tone
+            , R.strong_ [ R.text (words.screenOf name) ]
             , R.button { type: "button", onClick: handler_ (readRefMaybe node >>= \found -> for_ found Media.enlarge), children: [ R.text words.enlarge ] }
             ]
         ]

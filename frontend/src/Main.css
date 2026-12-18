@@ -52,6 +52,12 @@
 @import "./Lainbit/View/Exam/Questions.css";
 @import "./Lainbit/View/Drills.css";
 @import "./Lainbit/View/Exam/Setup.css";
-@import "./Lainbit/View/Together.css";
+@import "./Lainbit/View/Together/Scene.css";
+@import "./Lainbit/View/Together/Grove.css";
+@import "./Lainbit/View/Together/Media.css";
+@import "./Lainbit/View/Together/Lobby.css";
+@import "./Lainbit/View/Together/Friend.css";
+@import "./Lainbit/View/Together/Question.css";
+@import "./Lainbit/View/Together/Dock.css";
 @import "./Lainbit/View/Start.css";
 @import "./Lainbit/Stage.css";

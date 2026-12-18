@@ -36,7 +36,6 @@ type Words =
   , doingHint :: String
   , ready :: String
   , focusing :: String
-  , focusHint :: Int -> String
   , resting :: String
   , paused :: String
   , pausedHint :: String
@@ -70,6 +69,7 @@ type Words =
   , endRecord :: String
   , voiceDenied :: String
   , showingMine :: String
+  , question :: String
   , screenOf :: String -> String
   , enlarge :: String
   , recordedBy :: Array String -> String
@@ -109,7 +109,6 @@ pt =
   , doingHint: "assunto?"
   , ready: "Prontos?"
   , focusing: "Foco"
-  , focusHint: \left -> if left <= 1 then "Falta um minuto para a cerejeira ficar toda florida." else "Faltam " <> show left <> " minutos para a cerejeira ficar toda florida."
   , resting: "Pausa"
   , paused: "Parado"
   , pausedHint: "A árvore espera vocês voltarem."
@@ -142,8 +141,9 @@ pt =
   , record: "Gravar"
   , endRecord: "Salvar"
   , voiceDenied: "O navegador bloqueou o microfone. Libere no cadeado ao lado do endereço e toque em Falar de novo."
-  , showingMine: "A turma está vendo sua tela"
-  , screenOf: \name -> "Tela de " <> name
+  , showingMine: "Sua tela está aparecendo para a turma"
+  , question: "Questão"
+  , screenOf: \name -> name <> " está mostrando a tela"
   , enlarge: "Tela cheia"
   , recordedBy: \names -> joinWith " e " names <> if Array.length names == 1 then " está gravando a sala" else " estão gravando a sala"
   }
@@ -179,7 +179,6 @@ en =
   , doingHint: "topic?"
   , ready: "Ready?"
   , focusing: "Focus"
-  , focusHint: \left -> if left <= 1 then "One minute until the cherry tree is in full bloom." else show left <> " minutes until the cherry tree is in full bloom."
   , resting: "Break"
   , paused: "Paused"
   , pausedHint: "The tree waits for you."
@@ -212,8 +211,9 @@ en =
   , record: "Record"
   , endRecord: "Save"
   , voiceDenied: "The browser blocked the microphone. Allow it from the lock next to the address and press Talk again."
-  , showingMine: "Everyone can see your screen"
-  , screenOf: \name -> name <> "'s screen"
+  , showingMine: "Your screen is showing to the group"
+  , question: "Question"
+  , screenOf: \name -> name <> " is sharing the screen"
   , enlarge: "Full screen"
   , recordedBy: \names -> joinWith " and " names <> if Array.length names == 1 then " is recording the room" else " are recording the room"
   }

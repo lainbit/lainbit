@@ -16,6 +16,7 @@ module Lainbit.Together.Media
   , play
   , record
   , stop
+  , watch
   ) where
 
 import Prelude
@@ -50,6 +51,8 @@ foreign import onEnded :: Stream -> Effect Unit -> Effect Unit
 foreign import pictureOf :: Stream -> Stream
 
 foreign import play :: Stream -> Effect (Effect Unit)
+
+foreign import watch :: Stream -> (Boolean -> Effect Unit) -> Effect (Effect Unit)
 
 foreign import attach :: Stream -> Node -> Effect Unit
 
