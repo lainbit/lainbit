@@ -9,6 +9,7 @@ import Data.Int (toNumber)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.String (joinWith, trim)
 import Data.Tuple (Tuple(..))
+import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Api as Api
 import Lainbit.Art (art, edge)
@@ -38,6 +39,10 @@ import React.Basic.Hooks as React
 
 type Draft = { name :: String, parts :: Array Part, essay :: Int }
 
+newestItems :: (Items -> Effect Unit) -> Array Int -> Effect Unit
+newestItems found candidates = for_ (Array.uncons candidates) \{ head, tail } ->
+  Api.run (const (newestItems found tail)) (Scale.loadItems head) found
+
 mkMocks :: Component Desk
 mkMocks = component "ExamMocks" \desk -> React.do
   chosen /\ setChosen <- useState' (maybe "enem" _.id (Array.head desk.plan.exams))
@@ -54,8 +59,7 @@ mkMocks = component "ExamMocks" \desk -> React.do
     Bank.loadLanguage >>= setLanguage
     Api.run (const (pure unit)) Bank.shelves \found -> do
       setShelves found
-      for_ (maximum (map _.year (Array.filter (\shelf -> shelf.exam == "enem") found))) \latest ->
-        Api.run (const (pure unit)) (Scale.loadItems latest) (setItems <<< Just)
+      newestItems (setItems <<< Just) (Array.reverse (Array.sort (Array.nub (map _.year (Array.filter (\shelf -> shelf.exam == "enem") found)))))
     pure (pure unit)
 
   let
