@@ -21,9 +21,8 @@ import Data.Foldable (for_, traverse_)
 import Data.Int (toNumber)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Number (cos, pi, sin, sqrt)
-import Data.String.CodeUnits (length, slice)
 import Data.String.Regex (Regex, match)
-import Data.String.Regex.Flags (global)
+import Data.String.Regex.Flags (noFlags)
 import Data.String.Regex.Unsafe (unsafeRegex)
 import Data.Traversable (for, traverse)
 import Effect (Effect)
@@ -169,26 +168,31 @@ coverNow = do
   cover <- wholePage >>= first "main :is(.cover, .banner)"
   Array.head <$> Array.filterA isVisible (Array.fromFoldable cover)
 
-scenesOf :: Element -> Effect (Array String)
-scenesOf cover = do
-  painted <- styled "background-image" cover
-  images <- every ":scope > img" (Element.toParentNode cover)
-  drawings <- traverse sourceOf images
-  pure (map address (maybe [] (Array.catMaybes <<< NonEmpty.toArray) (match painting painted)) <> drawings)
+scenes :: Effect (Array String)
+scenes = do
+  page <- wholePage
+  covers <- every "main :is(.cover, .banner)" page
+  painted <- every "main [class*='tone-']:not(.cover, .banner)" page >>= Array.filterA isVisible
+  drawn <- every "main img:not([loading='lazy'])" page >>= Array.filterA isVisible
+  lands <- traverse (styled "--land") covers
+  friends <- traverse (styled "--friend") covers
+  thumbs <- traverse (styled "--thumb") painted
+  drawings <- traverse sourceOf drawn
+  pure (Array.nub (Array.mapMaybe address (lands <> friends <> thumbs) <> drawings))
   where
-  address found = slice 5 (length found - 2) found
+  address found = match painting found >>= flip NonEmpty.index 1 >>= identity
 
 painting :: Regex
-painting = unsafeRegex "url\\(\"([^\"]+)\"\\)" global
+painting = unsafeRegex "url\\(\"?([^\")]+)\"?\\)" noFlags
 
-coverReady :: Int -> Aff Unit
-coverReady tries = when (tries > 0) do
+scenesReady :: Int -> Aff Unit
+scenesReady tries = when (tries > 0) do
   cover <- liftEffect (wholePage >>= first "main :is(.cover, .banner, .review)")
   case cover of
-    Just found -> do
-      scenes <- liftEffect (scenesOf found)
-      sequential (parallel (parTraverse_ decoded scenes) <|> parallel (delay (Milliseconds 350.0)))
-    Nothing -> delay (Milliseconds 16.0) *> coverReady (tries - 1)
+    Just _ -> do
+      found <- liftEffect scenes
+      sequential (parallel (parTraverse_ decoded found) <|> parallel (delay (Milliseconds 350.0)))
+    Nothing -> delay (Milliseconds 16.0) *> scenesReady (tries - 1)
 
 naming :: Element -> Effect Unit
 naming = style "view-transition-name" "land"
@@ -197,27 +201,13 @@ unnaming :: Element -> Effect Unit
 unnaming = unstyle "view-transition-name"
 
 travel :: Effect Unit -> Effect Unit
-travel update = do
-  named <- Ref.new Nothing
-  canPlay <- Transition.isSupported
-  isCalm <- isStill
-  let
-    clean = Ref.read named >>= traverse_ unnaming
-    name = do
-      clean
-      cover <- coverNow
-      traverse_ naming cover
-      Ref.write cover named
-  when (canPlay && not isCalm) name
-  play [ "is-travelling" ] (arrive name update) clean
+travel update = play [ "is-travelling" ] (arrive update) (pure unit)
 
-arrive :: Effect Unit -> Effect Unit -> Aff Unit
-arrive name update = do
+arrive :: Effect Unit -> Aff Unit
+arrive update = do
   flushed update
   playing <- liftEffect (Ref.read running)
-  when (isJust playing) do
-    coverReady 12
-    liftEffect name
+  when (isJust playing) (scenesReady 12)
 
 fold :: Effect Unit -> Effect Unit
 fold update = do
