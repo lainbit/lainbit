@@ -21,6 +21,7 @@ library
     exposed-modules:  Lainbit.Books
                       Lainbit.Calendar
                       Lainbit.Completion
+                      Lainbit.Concursos
                       Lainbit.Curriculum
                       Lainbit.Document
                       Lainbit.Editor

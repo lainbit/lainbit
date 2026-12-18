@@ -6,6 +6,7 @@ module Lainbit.Curriculum
   , stageOf
   ) where
 
+import Lainbit.Concursos (concursos)
 import Lainbit.Enem (enem)
 import Lainbit.Parts qualified as Parts
 import Lainbit.Roadmap (Resource (..), Slug, Stage (..), Topic (..), Track (..))
@@ -29,6 +30,7 @@ curriculum =
         , functional
         , career
         , enem
+        , concursos
         ]
     )
 

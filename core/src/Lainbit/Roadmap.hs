@@ -29,7 +29,7 @@ import GHC.Generics (Generic)
 
 type Slug = Text
 
-data Course = Computing | Enem
+data Course = Computing | Enem | CivilService
   deriving stock (Show, Eq, Enum, Bounded, Generic)
   deriving anyclass (ToJSON, FromJSON)
 
@@ -37,6 +37,7 @@ courseName :: Course -> Text
 courseName = \case
   Computing -> "Computação"
   Enem -> "ENEM"
+  CivilService -> "Concursos"
 
 data Track
   = Foundations
@@ -61,6 +62,12 @@ data Track
   | History
   | Geography
   | Society
+  | Core
+  | Courts
+  | Police
+  | Revenue
+  | Banking
+  | SocialSecurity
   deriving stock (Show, Eq, Ord, Enum, Bounded, Generic)
   deriving anyclass (ToJSON)
 
@@ -88,11 +95,18 @@ trackName = \case
   History -> "História"
   Geography -> "Geografia"
   Society -> "Filosofia e Sociologia"
+  Core -> "Básicas"
+  Courts -> "Tribunais"
+  Police -> "Policial"
+  Revenue -> "Fiscal"
+  Banking -> "Bancária"
+  SocialSecurity -> "INSS"
 
 trackCourse :: Track -> Course
 trackCourse track
   | track < Writing = Computing
-  | otherwise = Enem
+  | track < Core = Enem
+  | otherwise = CivilService
 
 data Resource = Resource
   { title :: Text
