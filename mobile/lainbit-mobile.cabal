@@ -90,3 +90,16 @@ library
                     , text >=2.0 && <2.2
                     , time
                     , transformers
+
+test-suite spec
+    import:           shared
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Spec.hs
+    build-depends:    base
+                    , containers
+                    , hspec >=2.10 && <2.12
+                    , lainbit-core
+                    , lainbit-mobile
+                    , text
+                    , time

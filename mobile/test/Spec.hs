@@ -1,0 +1,749 @@
+module Main (main) where
+
+import Control.Monad (forM_)
+import Data.List (permutations, subsequences)
+import Data.Map.Strict (Map)
+import Data.Map.Strict qualified as Map
+import Data.Maybe (isJust)
+import Data.Text (Text)
+import Data.Text qualified as T
+import Data.Time.Calendar (fromGregorian)
+import Lainbit.Curriculum (curriculum)
+import Lainbit.Editor (Field (cursor))
+import Lainbit.Editor qualified as Editor
+import Lainbit.Exam qualified as Exam
+import Lainbit.Format qualified as Format
+import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeight)
+import Lainbit.Mobile.Dress (dress)
+import Lainbit.Mobile.Finder (Found (..), choices)
+import Lainbit.Mobile.Footsteps (freshen)
+import Lainbit.Mobile.Model
+  ( Choice (..)
+  , Corner (..)
+  , ExamChoice (..)
+  , Model (..)
+  , Msg (..)
+  , Screen (..)
+  , Section (..)
+  , open
+  , propertiesOf
+  )
+import Lainbit.Mobile.Notebook qualified as Notebook
+import Lainbit.Mobile.Rich (Touch (..), touched)
+import Lainbit.Mobile.Session
+import Lainbit.Mobile.Settings
+import Lainbit.Mobile.Tokens (bg, foreground)
+import Lainbit.Mobile.Trail (trail)
+import Lainbit.Notes (Card (..), Page (..), PageInfo (..), allCards, pageInfo)
+import Lainbit.Outline (Block (..))
+import Lainbit.Progress (emptyProgress)
+import Lainbit.Roadmap (Topic (..), Track (..))
+import Lainbit.Srs (Grade (..))
+import Lainbit.Tree qualified as Tree
+import Native.Diff (NodeId, Op (..), patch, render)
+import Native.Runtime (App (..), Window (..))
+import Native.View hiding (Place)
+import Test.Hspec
+
+data Live = Live
+  { kinds :: Map NodeId Widget
+  , traits :: Map NodeId (Map PropKey Prop)
+  , heard :: Map NodeId [Event]
+  , kids :: Map NodeId [NodeId]
+  , top :: Maybe NodeId
+  }
+
+data Shape = Shape Widget [Prop] [Event] [Shape]
+  deriving stock (Show, Eq)
+
+blank :: Live
+blank = Live Map.empty Map.empty Map.empty Map.empty Nothing
+
+run :: Live -> [Op] -> Live
+run = foldl' step
+  where
+    step live = \case
+      Create n w ->
+        live
+          { kinds = Map.insert n w live.kinds
+          , traits = Map.insert n Map.empty live.traits
+          , kids = Map.insert n [] live.kids
+          }
+      Set n p -> live {traits = Map.adjust (Map.insert (propKey p) p) n live.traits}
+      Unset n k -> live {traits = Map.adjust (Map.delete k) n live.traits}
+      Listen n e -> live {heard = Map.insertWith (<>) n [e] live.heard}
+      Mute n e -> live {heard = Map.adjust (filter (/= e)) n live.heard}
+      Insert p i c -> live {kids = Map.adjust (\cs -> take i cs <> [c] <> drop i cs) p live.kids}
+      Detach p c -> live {kids = Map.adjust (filter (/= c)) p live.kids}
+      Destroy n -> live {kinds = Map.delete n live.kinds}
+      Root n -> live {top = Just n}
+
+shape :: Live -> NodeId -> Shape
+shape live n =
+  Shape
+    (live.kinds Map.! n)
+    (Map.elems (Map.findWithDefault Map.empty n live.traits))
+    (Map.findWithDefault [] n live.heard)
+    (map (shape live) (Map.findWithDefault [] n live.kids))
+
+shown :: Live -> Maybe Shape
+shown live = shape live <$> live.top
+
+fresh :: View () -> Maybe Shape
+fresh view = let (_, ops, _) = render 0 view in shown (run blank ops)
+
+patched :: View () -> View () -> (Live, [Op], [Op])
+patched old new =
+  let (node, first, next) = render 0 old
+      (_, second, _) = patch next node new
+   in (run (run blank first) second, first, second)
+
+list :: [Text] -> View ()
+list items = column [gap 8] [label [keyed i] i | i <- items]
+
+creates :: [Op] -> Int
+creates ops = length [() | Create {} <- ops]
+
+keysIn :: View msg -> [Text]
+keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
+
+main :: IO ()
+main = hspec $ do
+  let window = Window {across = 412, down = 915}
+      app = trail window "." (const (pure ()))
+      steps =
+        foldl
+          (\model msg -> model >>= app.update msg)
+          (pure (open window Nothing (fromGregorian 2026 1 1) emptyProgress))
+  describe "areas" $ do
+    let onAreas = Go (Areas (Just Foundations))
+        panelOf = "unfolded-primeiro-programa"
+    it "unfolds a stop and folds it on a second tap" $ do
+      once <- steps [onAreas, Unfold "primeiro-programa"]
+      twice <- steps [onAreas, Unfold "primeiro-programa", Unfold "primeiro-programa"]
+      keysIn (app.view once) `shouldContain` [panelOf]
+      keysIn (app.view twice) `shouldNotContain` [panelOf]
+    it "folds the panel on back before leaving the screen" $ do
+      unfolded <- steps [onAreas, Unfold "primeiro-programa"]
+      returned <- maybe (pure unfolded) (\msg -> app.update msg unfolded) (app.back unfolded)
+      keysIn (app.view returned) `shouldContain` ["areas"]
+      keysIn (app.view returned) `shouldNotContain` [panelOf]
+    it "forgets the panel when leaving the screen" $ do
+      returned <-
+        steps
+          [ onAreas
+          , Unfold "primeiro-programa"
+          , Go (Discipline "primeiro-programa")
+          , Back
+          ]
+      keysIn (app.view returned) `shouldNotContain` [panelOf]
+  describe "window" $ do
+    let sideways = Window {across = 915, down = 412}
+    it "keeps the screen and whatever is open when the phone turns" $ do
+      let panel = "unfolded-primeiro-programa"
+      rotated <- steps [Go (Areas (Just Foundations)), Unfold "primeiro-programa", app.resized sideways]
+      rotated.window `shouldBe` sideways
+      keysIn (app.view rotated) `shouldContain` ["areas"]
+      keysIn (app.view rotated) `shouldContain` [panel]
+    it "hides the top bar only while writing on a short window" $ do
+      let page = "2026-01-01"
+          writing = [Write page [Editor.WriteAtEnd]]
+      upright <- steps writing
+      short <- steps (app.resized sideways : writing)
+      resting <- steps [app.resized sideways]
+      keysIn (app.view upright) `shouldContain` ["top"]
+      keysIn (app.view short) `shouldNotContain` ["top"]
+      keysIn (app.view resting) `shouldContain` ["top"]
+  describe "projects" $ do
+    let locked = "desenho-de-programas"
+    it "keeps locked projects folded until asked" $ do
+      folded <- steps [Go Projects]
+      shownLater <- steps [Go Projects, ToggleLater]
+      keysIn (app.view folded) `shouldContain` ["primeiro-programa"]
+      keysIn (app.view folded) `shouldNotContain` [locked]
+      keysIn (app.view shownLater) `shouldContain` [locked]
+    it "folds them again when coming back" $ do
+      returned <- steps [Go Projects, ToggleLater, Go (Discipline locked), Back]
+      keysIn (app.view returned) `shouldNotContain` [locked]
+  describe "journal" $ do
+    let day = "2026-01-01"
+        key content = Typing day content (T.length content)
+        begun = [Write day [Editor.WriteAtEnd]]
+        texts model = [(block.indent, block.text) | page <- model.pages, page.name == day, block <- page.blocks]
+        focused model = snd <$> Editor.activeField (Notebook.sheet day model.notebook)
+    it "opens on the journal" $ do
+      model <- steps []
+      keysIn (app.view model) `shouldContain` ["journal"]
+    it "keeps what is typed and splits the line on enter" $ do
+      model <- steps (begun <> [key "um", Typing day "um\n" 3, key "dois"])
+      texts model `shouldBe` [(0, "um"), (0, "dois")]
+    it "splits in the middle of a line, leaving the caret on the new one" $ do
+      model <- steps (begun <> [key "umdois", Typing day "um\ndois" 3])
+      texts model `shouldBe` [(0, "um"), (0, "dois")]
+      fmap (.cursor) (focused model) `shouldBe` Just 0
+    it "keeps the same native field when enter opens a new line" $ do
+      typed <- steps (begun <> [key "um"])
+      split <- steps (begun <> [key "um", Typing day "um\n" 3])
+      let (node, _, next) = render 0 (settle (app.view typed))
+          (_, ops, _) = patch next node (settle (app.view split))
+      [w | Create _ w <- ops, w == Field] `shouldBe` []
+    it "turns pasted lines into blocks" $ do
+      model <- steps (begun <> [key "a\nb\nc"])
+      texts model `shouldBe` [(0, "a"), (0, "b"), (0, "c")]
+    it "writes the answer of a card inside it and queues the card" $ do
+      model <-
+        steps
+          ( begun
+              <> [ key "O que é um gene?"
+                 , Write day [Editor.Apply Format.Card (Editor.Range 16 16)]
+                 , Typing day "O que é um gene?\n #card" 17
+                 , key "Um trecho de DNA"
+                 , Rest
+                 ]
+          )
+      texts model `shouldBe` [(0, "O que é um gene? #card"), (1, "Um trecho de DNA")]
+      map (.front) model.session.queue `shouldBe` ["O que é um gene?"]
+    it "joins a line with the one above when erasing at its start" $ do
+      model <-
+        steps
+          ( begun
+              <> [ key "um"
+                 , Typing day "um\n" 3
+                 , key "dois"
+                 , Write day [Editor.JoinAbove]
+                 ]
+          )
+      texts model `shouldBe` [(0, "umdois")]
+      fmap (.cursor) (focused model) `shouldBe` Just 2
+    it "shows the toolbar only while writing, and back puts the tabs back" $ do
+      writing <- steps begun
+      closed <- maybe (pure writing) (\msg -> app.update msg writing) (app.back writing)
+      keysIn (app.view writing) `shouldContain` ["toolbar"]
+      keysIn (app.view writing) `shouldNotContain` ["tabs"]
+      keysIn (app.view closed) `shouldContain` ["tabs"]
+    it "offers commands after a slash and applies the chosen one" $ do
+      offered <- steps (begun <> [key "/tar"])
+      chosen <- steps (begun <> [key "/tar", Write day [Editor.Choose 0]])
+      keysIn (app.view offered) `shouldContain` ["suggestions"]
+      texts chosen `shouldBe` [(0, "TODO ")]
+    it "lays the month out from sunday, and never turns past this month" $ do
+      now <- steps []
+      keysIn (app.view now) `shouldContain` ["4", "2026-01-01", "5", "2026-01-02"]
+      ahead <- steps [TurnMonth (-1)]
+      ahead.monthsBack `shouldBe` 0
+      december <- steps [TurnMonth 1]
+      keysIn (app.view december) `shouldContain` ["2025-12-31"]
+  describe "pages" $ do
+    let names model = map (.name) model.pages
+        contents name model = [map (.text) page.blocks | page <- model.pages, page.name == name]
+        created = [NewPage Nothing, Naming "Sem título" "Receitas", Rest]
+
+    it "creates a page under the name that was typed" $ do
+      model <- steps created
+      take 1 model.screens `shouldBe` [Note "Receitas"]
+      names model `shouldContain` ["Receitas"]
+      names model `shouldNotContain` ["Sem título"]
+
+    it "moves on to the first line when enter is pressed in the title" $ do
+      model <- steps [NewPage Nothing, Naming "Sem título" "Receitas\n"]
+      model.notebook.front `shouldBe` Just "Receitas"
+
+    it "keeps what is typed in a page" $ do
+      model <- steps (created <> [Write "Receitas" [Editor.WriteAtEnd], Typing "Receitas" "Bolo" 4])
+      contents "Receitas" model `shouldBe` [["Bolo"]]
+
+    it "refuses the name of another page and says why" $ do
+      model <- steps (created <> [NewPage Nothing, Naming "Sem título" "receitas", Rest])
+      model.notice `shouldBe` Just "Já existe uma nota com esse nome."
+      length (filter (== "Receitas") (names model)) `shouldBe` 1
+
+    it "follows the links when a page is renamed" $ do
+      let day = "2026-01-01"
+      model <-
+        steps
+          ( created
+              <> [ Tab Journal
+                 , Write day [Editor.WriteAtEnd]
+                 , Typing day "ver [[Receitas]]" 16
+                 , Rest
+                 , Open "Receitas"
+                 , Naming "Receitas" "Doces"
+                 , Rest
+                 ]
+          )
+      contents day model `shouldBe` [["ver [[Doces]]"]]
+
+    it "paints the page with the chosen color" $ do
+      model <- steps (created <> [Write "Receitas" [Editor.SetProperty "cor" (Just "verde")]])
+      propertiesOf model "Receitas" `shouldBe` Map.singleton "cor" "verde"
+
+    it "leaves the cover out of a page inside another, until asked" $ do
+      let inner = created <> [NewPage (Just "Receitas"), Naming "Sem título" "Doces", Rest]
+      plain <- steps inner
+      covered <- steps (inner <> [Write "Doces" [Editor.SetProperty "cover" (Just "shown")]])
+      keysIn (app.view plain) `shouldNotContain` ["art"]
+      keysIn (app.view covered) `shouldContain` ["art"]
+
+    it "removes a page and returns to where it was opened" $ do
+      model <- steps (Tab Library : created <> [Remove "Receitas"])
+      names model `shouldNotContain` ["Receitas"]
+      model.screens `shouldBe` [Library]
+
+    it "opens the discipline of a page named after a topic" $ do
+      forM_ (take 1 curriculum) $ \topic -> do
+        model <- steps [Open topic.title]
+        take 1 model.screens `shouldBe` [Discipline topic.slug]
+
+  describe "menu" $ do
+    let named name = [NewPage Nothing, Naming "Sem título" name, Rest]
+        within = [NewPage (Just "Receitas"), Naming "Sem título" "Doces", Rest]
+        names model = map (.name) model.pages
+        shownKeys model = keysIn (app.view model)
+
+    it "keeps an unnamed page inside its parent while it is written" $ do
+      model <-
+        steps
+          ( named "Receitas"
+              <> [ NewPage (Just "Receitas")
+                 , Write "Sem título" [Editor.WriteAtEnd]
+                 , Typing "Sem título" "Bolo" 4
+                 ]
+          )
+      Map.lookup "dentro" (propertiesOf model "Sem título") `shouldBe` Just "[[Receitas]]"
+
+    it "opens over the screen, unfolded down to the current page, and back closes it" $ do
+      menu <- steps (named "Receitas" <> within <> [Choose Menu])
+      shownKeys menu `shouldContain` ["drawer"]
+      shownKeys menu `shouldContain` ["Doces"]
+      closed <- maybe (pure menu) (\msg -> app.update msg menu) (app.back menu)
+      shownKeys closed `shouldNotContain` ["drawer"]
+      take 1 closed.screens `shouldBe` [Note "Doces"]
+
+    it "folds the courses away and brings them back" $ do
+      away <- steps [Choose Menu, FoldCourses]
+      shownKeys away `shouldNotContain` ["projects"]
+      back' <- steps [Choose Menu, FoldCourses, FoldCourses]
+      shownKeys back' `shouldContain` ["projects"]
+
+    it "renames a page without leaving the menu" $ do
+      model <-
+        steps
+          ( named "Receitas"
+              <> [ Tab Journal
+                 , Choose Menu
+                 , Choose (PageOptions "Receitas" (Contact 0 0 0))
+                 , Naming "Receitas" "Receitas"
+                 , Naming "Receitas" "Bolos\n"
+                 ]
+          )
+      names model `shouldBe` ["Bolos"]
+      model.choosing `shouldBe` Just Menu
+      model.screens `shouldBe` [Journal]
+
+    it "duplicates the content but not the pin" $ do
+      model <-
+        steps
+          ( named "Receitas"
+              <> [ Write "Receitas" [Editor.WriteAtEnd]
+                 , Typing "Receitas" "Bolo" 4
+                 , Pin "Receitas"
+                 , Duplicate "Receitas"
+                 ]
+          )
+      take 1 model.screens `shouldBe` [Note "Receitas (cópia)"]
+      Map.member "fixada" (propertiesOf model "Receitas") `shouldBe` True
+      propertiesOf model "Receitas (cópia)" `shouldBe` Map.empty
+      [map (.text) page.blocks | page <- model.pages, page.name == "Receitas (cópia)"]
+        `shouldBe` [["Bolo"]]
+
+    it "moves a page into the one above it and out again" $ do
+      let roots model = map (.name) (Tree.roots (map pageInfo model.pages))
+          start = named "Arroz" <> named "Feijão"
+      nested <- steps (start <> [Move "Feijão" (Tree.Within "Arroz")])
+      roots nested `shouldBe` ["Arroz"]
+      out <-
+        steps
+          ( start
+              <> [ Move "Feijão" (Tree.Within "Arroz")
+                 , Move "Feijão" (Tree.Above "Arroz")
+                 ]
+          )
+      roots out `shouldBe` ["Feijão", "Arroz"]
+
+  describe "colours" $ do
+    it "blends a translucent colour over a solid one" $
+      argb (Over (Faded 0.5 (rgb 0xffffff)) (rgb 0x000000)) `shouldBe` 0xff808080
+
+    it "keeps the hidden channels of a colour that faded away" $
+      argb (Faded 0 (rgb 0x123456)) `shouldBe` 0x00123456
+
+    it "finds named colours inside blends" $
+      recolored (`lookup` [("sky", 0xff0000ff)]) (Faded 0.5 (Named "sky" 0xff000000))
+        `shouldBe` Solid 0x800000ff
+
+  describe "settings" $ do
+    let wardrobe settings =
+          ( dress
+              settings
+              ( label
+                  [ ink foreground
+                  , fill bg
+                  , corner 26
+                  , face "body" 400
+                  ]
+                  "x"
+              )
+          ).props
+        texts view = [content | Text content <- view.props] <> concatMap texts view.children
+
+    it "dresses a view in the chosen theme, font and corners" $ do
+      let props = wardrobe standard {theme = Paper, prose = Lexend, corners = Square}
+      props `shouldContain` [Ink (Solid 0xff2a2319)]
+      props `shouldContain` [Fill (Solid 0xfff8f1e3)]
+      props `shouldContain` [Corner 3]
+      props `shouldContain` [Face "lexend" 400]
+
+    it "leaves circles round whatever the corners" $
+      (dress standard {corners = Square} (label [height 20, corner 10] "1")).props
+        `shouldContain` [Corner 10]
+
+    it "leaves no colour or font without a theme on any screen" $ do
+      let loose = \case
+            Ink (Named name _) -> [name]
+            Fill (Named name _) -> [name]
+            Tint (Named name _) -> [name]
+            Face family _ | family `elem` ["display", "body"] -> [family]
+            _ -> []
+          unresolved view = concatMap loose view.props <> concatMap unresolved view.children
+      forM_
+        ( [[Choose (Customization each)] | each <- [minBound .. maxBound]]
+            <> [ [Choose Menu]
+               , [Choose Searching]
+               , [Tab Course]
+               , [Tab Library]
+               ]
+        )
+        $ \msgs -> do
+          model <- steps msgs
+          unresolved (app.view model) `shouldBe` []
+
+    it "applies a preset and takes it off again" $
+      forM_ presets $ \preset -> do
+        toggled preset standard `shouldSatisfy` (`wearing` preset)
+        toggled preset (toggled preset standard) `shouldBe` standard
+
+    it "takes the suggestion, streak and bear off the journal" $ do
+      plain <- steps []
+      keysIn (app.view plain) `shouldContain` ["panel"]
+      keysIn (app.view plain) `shouldContain` ["friend"]
+      hidden <- steps [Adjust standard {suggestion = False, friend = False}]
+      keysIn (app.view hidden) `shouldNotContain` ["panel"]
+      keysIn (app.view hidden) `shouldNotContain` ["speech"]
+      keysIn (app.view hidden) `shouldNotContain` ["friend"]
+
+    it "offers to go back only when something changed" $ do
+      same <- steps [Choose (Customization Colors)]
+      texts (app.view same) `shouldNotContain` ["Voltar tudo ao padrão"]
+      changed <- steps [Choose (Customization Colors), Adjust standard {theme = Ocean}]
+      texts (app.view changed) `shouldContain` ["Voltar tudo ao padrão"]
+
+    it "survives being written down and read back" $ do
+      let chosen = standard {theme = Wine, accent = "rosa", size = Huge}
+      read (show chosen) `shouldBe` chosen
+
+  describe "finder" $ do
+    let named name = [NewPage Nothing, Naming "Sem título" name, Rest]
+        searching query = [Choose Searching, Search query]
+        labels model = [(choice.label, choice.hint) | choice <- choices model]
+
+    it "finds pages without minding accents or case" $ do
+      model <- steps (named "Equações" <> searching "equacoes")
+      take 1 (labels model) `shouldBe` [("Equações", "")]
+
+    it "puts the last opened pages first" $ do
+      model <-
+        steps
+          ( named "Arroz"
+              <> named "Feijão"
+              <> [ Open "Arroz"
+                 , Tab Journal
+                 , Choose Searching
+                 ]
+          )
+      take 2 (map fst (labels model)) `shouldBe` ["Arroz", "Feijão"]
+
+    it "offers to create only what does not exist" $ do
+      missing <- steps (named "Arroz" <> searching "Arr")
+      last (labels missing) `shouldBe` ("Arr", "criar página")
+      existing <- steps (named "Arroz" <> searching "arroz")
+      map snd (labels existing) `shouldNotContain` ["criar página"]
+
+    it "creates a page with the typed name and opens it" $ do
+      model <- steps (searching "Feijão" <> [CreateNamed "Feijão"])
+      take 1 model.screens `shouldBe` [Note "Feijão"]
+      model.choosing `shouldBe` Nothing
+
+    it "searches the lectures from three letters on" $ do
+      short <- steps (searching "al")
+      long <- steps (searching "algoritmo")
+      filter ("aula de" `T.isPrefixOf`) (map snd (labels short)) `shouldBe` []
+      filter ("aula de" `T.isPrefixOf`) (map snd (labels long)) `shouldNotBe` []
+
+  describe "map" $ do
+    let page name content = pageInfo Page {name, blocks = [Block 0 content]}
+        infos =
+          [ page "Receitas" "ver [[doces]] e [[Nada]]"
+          , page "Doces" "ver [[Receitas]]"
+          , page "Ideias" "soltas"
+          , page "2026-01-01" "li [[Ideias]]"
+          , page "2026-01-02" "dia sem ligação"
+          ]
+        drawn = chart 372 infos
+
+    it "shows the pages and only the days that link to something" $
+      map (.name) drawn.places `shouldBe` ["Receitas", "Doces", "Ideias", "2026-01-01"]
+
+    it "joins the pages that exist" $
+      drawn.edges
+        `shouldBe` [ Edge "Receitas" "Doces"
+                   , Edge "Doces" "Receitas"
+                   , Edge "2026-01-01" "Ideias"
+                   ]
+
+    it "keeps every page inside the drawing" $
+      forM_ drawn.places $ \node -> do
+        (node.x, node.width / 2) `shouldSatisfy` \(x, half) -> x - half >= 0 && x + half <= drawn.across
+        node.y `shouldSatisfy` \y -> y - nodeHeight / 2 >= 0 && y + nodeHeight / 2 <= drawn.down
+
+    it "has nothing to draw without pages" $
+      (chart 372 []).places `shouldBe` []
+
+  describe "touched" $ do
+    let source = "a **bc** [[Mat]] fim"
+
+    it "counts the marks that are not drawn" $
+      map (touched source) [0, 2, 4, 9, 12] `shouldBe` [At 0, At 4, At 8, At 17, At 20]
+
+    it "opens the link under the finger" $
+      touched source 5 `shouldBe` On "Mat"
+
+    it "opens the address under the finger" $
+      touched "ver [site](https://a.b)" 5 `shouldBe` Out "https://a.b"
+
+    it "leaves the caret at the end of a formula" $
+      touched "é $2^{10}$ sim" 3 `shouldBe` At 9
+
+  describe "review" $ do
+    let deck =
+          allCards
+            [ Page
+                { name = "P"
+                , blocks =
+                    [ Block 0 "a #card"
+                    , Block 1 "x"
+                    , Block 0 "b #card"
+                    , Block 1 "y"
+                    ]
+                }
+            ]
+        start = (open window Nothing (fromGregorian 2026 1 1) emptyProgress) {session = begin deck}
+        play = foldl (\model msg -> model >>= app.update msg) (pure start)
+        fronts model = map (.front) model.session.queue
+    it "sends a wrong card to the end and drops a remembered one" $ do
+      wrong <- play [ShowAnswer, Answer Again]
+      fronts wrong `shouldBe` ["b", "a"]
+      recalled <- play [ShowAnswer, Answer Again, ShowAnswer, Answer Good]
+      fronts recalled `shouldBe` ["a"]
+      remembered recalled.session `shouldBe` 1
+    it "reveals a question by its options and only asks again after a wrong one" $ do
+      let quizzed =
+            start
+              { session =
+                  begin
+                    (allCards [Page {name = "P", blocks = Block 0 "2 + 2? #card" : map (Block 1) ["TODO 3", "DONE 4"]}])
+              , screens = [Review]
+              }
+          chosen index = app.update (Pick index) quizzed
+          offered model =
+            filter
+              ( `elem`
+                  [ "show"
+                  , "again"
+                  , "Errei"
+                  , "Bom"
+                  ]
+              )
+              (keysIn (app.view model))
+      offered quizzed `shouldBe` []
+      wrong <- chosen 0
+      offered wrong `shouldBe` ["again"]
+      right <- chosen 1
+      offered right `shouldBe` ["Bom"]
+      stubborn <- app.update (Pick 1) wrong
+      stubborn.session.chosen `shouldBe` Just 0
+    it "undoes an answer, in the queue and in the progress" $ do
+      back <- play [ShowAnswer, Answer Again, Undo]
+      fronts back `shouldBe` ["a", "b"]
+      back.progress `shouldBe` emptyProgress
+    it "holds back new cards after fifteen and offers ten more" $ do
+      let many =
+            [ Page
+                { name = "P"
+                , blocks = concat [[Block 0 (T.pack (show n) <> " #card"), Block 1 "x"] | n <- [1 .. 30 :: Int]]
+                }
+            ]
+          full = start {pages = many, screens = [Review]}
+          answerAll model =
+            foldl
+              (\now msg -> now >>= app.update msg)
+              (pure model)
+              (concat (replicate (length model.session.queue) [ShowAnswer, Answer Good]))
+          offers = filter (== "more") . keysIn . app.view
+      rested <- freshen full
+      length rested.session.queue `shouldBe` 15
+      offers rested `shouldBe` []
+      done <- answerAll rested
+      offers done `shouldBe` ["more"]
+      further <- app.update LearnMore done
+      length further.session.queue `shouldBe` 10
+      last' <- answerAll further >>= app.update LearnMore
+      length last'.session.queue `shouldBe` 5
+      ended <- answerAll last'
+      offers ended `shouldBe` []
+    it "reviews one subject at a time and then offers the rest" $ do
+      let page name fronts' = Page {name, blocks = concat [[Block 0 (front <> " #card"), Block 1 "x"] | front <- fronts']}
+          mixed =
+            start
+              { session =
+                  begin (allCards [page "P" ["a", "b"], page "Redes de computadores" ["c"], page "Q" ["d", "e"]])
+              , screens = [Review]
+              }
+          follow = foldl (\now msg -> now >>= app.update msg) (pure mixed)
+          offers = filter (`elem` ["deck-choice", "rest", "more"]) . keysIn . app.view
+          passed = [ShowAnswer, Answer Good]
+          onlyQ = Focus (Just (OfPage "Q"))
+      offers mixed `shouldBe` ["deck-choice"]
+      subjects mixed.session
+        `shouldBe` [OfTrack Networks, OfPage "P", OfPage "Q", OfPage "Redes de computadores"]
+      filtered <- follow [ShowAnswer, onlyQ]
+      map (.front) (selected filtered.session) `shouldBe` ["d", "e"]
+      filtered.session.revealed `shouldBe` False
+      again <- follow [onlyQ, ShowAnswer, Answer Again]
+      map (.front) (selected again.session) `shouldBe` ["e", "d"]
+      fronts again `shouldBe` ["a", "b", "e", "c", "d"]
+      undone' <- follow ([onlyQ] <> passed <> [Undo])
+      map (.front) (selected undone'.session) `shouldBe` ["d", "e"]
+      part <- follow ([onlyQ] <> passed <> passed)
+      offers part `shouldBe` ["rest"]
+      whole <- follow ([onlyQ] <> passed <> passed <> [Focus Nothing])
+      fronts whole `shouldBe` ["a", "b", "c"]
+    it "hides the answer until asked" $ do
+      let answers = filter ("answer-" `T.isPrefixOf`) . keysIn . app.view
+      asked <- play [Go Review]
+      told <- play [Go Review, ShowAnswer]
+      answers asked `shouldBe` []
+      answers told `shouldBe` ["answer-0"]
+  describe "exam" $ do
+    let planned = steps [Tab (Vestibular Today), Replan Exam.Begin]
+        offers texts model = all (`elem` keysIn (app.view model)) texts
+    it "asks for a plan first and then opens the day" $ do
+      asked' <- steps [Tab (Vestibular Today)]
+      offers ["exam-setup", "ready"] asked' `shouldBe` True
+      ready <- planned
+      ready.screens `shouldBe` [Vestibular Today]
+      offers ["exam-today", "strip"] ready `shouldBe` True
+      ready.exam.started `shouldSatisfy` isJust
+    it "chooses a date, the time of a day and what matters" $ do
+      let at = Contact 0 300 400
+          day = fromGregorian 2030 11 3
+      opened <- steps [Tab (Vestibular Setup), Choose (ExamMenu (Hours 0) at)]
+      offers ["menu"] opened `shouldBe` True
+      chosen <- app.update (Replan (Exam.Spend 0 180)) opened
+      offers ["menu"] chosen `shouldBe` False
+      take 1 chosen.exam.week `shouldBe` [180]
+      dated <- app.update (Replan (Exam.Schedule Exam.Inep (Just day))) chosen
+      offers ["pieces"] dated `shouldBe` True
+    it "skips a subject already known and takes it back" $ do
+      let topic = head' (Exam.topicsIn Exam.blank Writing)
+          finished model = Exam.isFinished model.progress topic
+          head' = foldr const (error "no topic")
+      ready <- planned
+      learned <- app.update (Know topic) ready
+      finished learned `shouldBe` True
+      learned.exam.kept `shouldSatisfy` (not . null)
+      forgotten <- app.update (Know topic) learned
+      finished forgotten `shouldBe` False
+      forgotten.exam.kept `shouldSatisfy` null
+  describe "render" $
+    it "shows the root patched building it" $ do
+      let (_, ops, next) = render 0 (list ["a", "b"])
+      [Root n | Create n _ <- take 1 ops] `shouldBe` drop (length ops - 1) ops
+      next `shouldBe` 3
+
+  describe "patch" $ do
+    let orders = concatMap permutations (subsequences ["a", "b", "c", "d"])
+    let check old new = let (live, _, _) = patched old new in shown live `shouldBe` fresh new
+
+    it "does nothing when the view is the same" $ do
+      let (_, _, ops) = patched (list ["a", "b"]) (list ["a", "b"])
+      ops `shouldBe` []
+
+    it "sets only the prop that changed" $ do
+      let (_, _, ops) = patched (label [size 12] "x") (label [size 14] "x")
+      length ops `shouldBe` 1
+      check (label [size 12] "x") (label [size 14] "x")
+
+    it "brings the new in before letting the old go" $ do
+      let (_, _, ops) = patched (list ["a", "b", "c"]) (list ["a", "d", "c"])
+          positions wanted = [at | (at, op) <- zip [0 :: Int ..] ops, wanted op]
+      maximum (positions (\case Insert {} -> True; _ -> False))
+        `shouldSatisfy` (< minimum (positions (\case Detach {} -> True; _ -> False)))
+      check (list ["a", "b", "c"]) (list ["a", "d", "c"])
+
+    it "empties a scroll before filling it again" $ do
+      let page name = scroll [] (label [keyed name] name)
+          (_, _, ops) = patched (page "a") (page "b")
+          changes = [op | op <- ops, case op of Insert {} -> True; Detach {} -> True; _ -> False]
+      map (\case Detach {} -> "out"; _ -> "in" :: Text) changes `shouldBe` ["out", "in"]
+      check (page "a") (page "b")
+
+    it "reaches the same view from any shuffle" $
+      forM_ [(old, new) | old <- orders, new <- orders] $
+        \(old, new) -> check (list old) (list new)
+
+    it "unsets a prop that went away" $
+      check (label [bold, ink (rgb 0xff0000)] "x") (label [] "x")
+
+    it "moves keyed children instead of rebuilding them" $ do
+      let (_, _, ops) = patched (list ["a", "b", "c"]) (list ["c", "a", "b"])
+      creates ops `shouldBe` 0
+      check (list ["a", "b", "c"]) (list ["c", "a", "b"])
+
+    it "adds and removes keyed children" $ do
+      check (list ["a", "b", "c"]) (list ["b", "d"])
+      check (list []) (list ["x", "y"])
+      check (list ["x", "y"]) (list [])
+
+    it "survives two children with the same key" $
+      check (list ["a", "a"]) (list ["a", "b", "a"])
+
+    it "replaces a widget of another kind" $ do
+      check (column [] [label [] "a"]) (column [] [button [] "a"])
+      check (label [] "a") (row [] [label [] "a"])
+
+    it "pairs unkeyed children in order" $ do
+      let old = column [] [label [] "a", button [] "b"]
+          new = column [] [label [] "z", button [] "b", label [] "c"]
+          (_, _, ops) = patched old new
+      creates ops `shouldBe` 1
+      check old new
+
+    it "follows handlers on and off" $ do
+      check (button [onTap ()] "a") (button [] "a")
+      check (button [] "a") (button [onTap ()] "a")
+
+  describe "settle" $
+    it "tells each child its parent and the gap before it" $ do
+      let View {children} = settle (column [gap 8] [label [] "a", label [] "b"])
+      [[p | p@(Lead _) <- c.props] | c <- children] `shouldBe` [[], [Lead 8]]
+      [[p | p@(Within _) <- c.props] | c <- children] `shouldBe` [[Within Column], [Within Column]]
