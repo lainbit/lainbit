@@ -29,7 +29,7 @@ val questions by tasks.registering(Sync::class) {
     val bank = rootDir.resolve("../../../frontend/public/questions")
     val shelf = layout.buildDirectory.dir("bank/questions")
     from(bank) {
-        include(boards.map { "$it/**" })
+        include(boards.map { "vestibular/$it/**" })
         exclude("**/items.json")
     }
     into(shelf)

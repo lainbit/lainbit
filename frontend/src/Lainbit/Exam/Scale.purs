@@ -34,7 +34,7 @@ type Items = { scale :: Object Line, areas :: Object Area }
 type Response = { id :: String, right :: Boolean }
 
 loadItems :: Int -> Aff Items
-loadItems year = fetchJson ("questions/enem/" <> show year <> "/items.json")
+loadItems year = fetchJson ("questions/vestibular/enem/" <> show year <> "/items.json")
 
 steepness :: Number
 steepness = 1.0

@@ -1,6 +1,20 @@
 {
   "routes": [
     {
+      "src": "/questions/(enem|fuvest|unicamp)/(.*)",
+      "status": 308,
+      "headers": {
+        "location": "/questions/vestibular/$1/$2"
+      }
+    },
+    {
+      "src": "/questions/(?!vestibular/|concurso/)([^/]+)/(.*)",
+      "status": 308,
+      "headers": {
+        "location": "/questions/concurso/$1/$2"
+      }
+    },
+    {
       "src": "/chunks/(.*)",
       "headers": {
         "cache-control": "public, max-age=31536000, immutable"
