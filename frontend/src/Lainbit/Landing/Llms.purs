@@ -102,7 +102,7 @@ school :: Roadmap -> String
 school roadmap = lines
   [ "## ENEM and vestibulares, in Portuguese"
   , ""
-  , lines (Array.filter (\track -> track.course /= "Computing") roadmap.tracks <#> \track -> lines
+  , lines (Array.filter (\track -> track.course == "Enem") roadmap.tracks <#> \track -> lines
       [ "### " <> track.name
       , ""
       , lines (Array.filter (\topic -> topic.track == track.track) roadmap.topics <#> \topic -> lines

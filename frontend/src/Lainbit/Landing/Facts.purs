@@ -86,7 +86,7 @@ course semester roadmap =
     }
 
 subjects :: Roadmap -> Array Card
-subjects roadmap = Array.filter (\track -> track.course /= "Computing") roadmap.tracks <#> \track ->
+subjects roadmap = Array.filter (\track -> track.course == "Enem") roadmap.tracks <#> \track ->
   let
     topics = Array.filter (\topic -> topic.track == track.track) roadmap.topics <#> _.title
   in
@@ -119,7 +119,7 @@ found sources = do
         { pt: course (\number -> show number <> "º semestre") roadmap
         , en: course (\number -> "Semester " <> show number) translated
         , subjects: subjects roadmap
-        , topics: Array.length roadmap.topics - Array.length (computing roadmap)
+        , topics: sum (subjects roadmap <#> \subject -> Array.length (Array.filter (\topic -> topic.track == subject.track) roadmap.topics))
         , questions: sum (exams <#> _.count)
         , enemYears: Array.length (Array.nub (Array.filter (\exam -> exam.exam == "enem") exams <#> _.year))
         , offers: Array.length sisu.offers
