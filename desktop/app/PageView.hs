@@ -3,7 +3,7 @@ module PageView (pageView) where
 import App (App (..), Dialog (..))
 import App qualified
 import Blocks (blocks)
-import Control.Monad (forM_, unless, when)
+import Control.Monad (forM_, unless, void, when)
 import Cover (Banner (..), cover, crumbs, toned)
 import Data.Foldable (for_)
 import Data.IORef (readIORef)
@@ -123,7 +123,7 @@ pageCover app state room shades look properties name = do
   titleHeight <- if isNaming then pure 64 else heightOf (room.column - 100) ink shown
   let emojiHeight = if isJust emoji then 58 else 0
       tall = titleHeight + emojiHeight + (if isJust topic then 36 else 0)
-  _ <- cover app room shades banner {above = 116} tall (const (pure ())) (over dialog) $ do
+  void $ cover app room shades banner {above = 116} tall (const (pure ())) (over dialog) $ do
     for_ emoji $ \drawing ->
       canvas (fixedWH 60 58) $ \(Rect x y _ _) ->
         drawTextWith
