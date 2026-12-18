@@ -235,6 +235,28 @@
   visibility: hidden;
 }
 
+.banner .title-edit.is-long {
+  font-size: 34px;
+  line-height: 1.1;
+
+  & > * {
+    max-height: 4.4em;
+  }
+
+  & .title-mirror {
+    overflow: hidden;
+  }
+
+  & textarea {
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  @media (max-width: 760px) {
+    font-size: 25px;
+  }
+}
+
 .banner-tools {
   position: absolute;
   top: 12px;

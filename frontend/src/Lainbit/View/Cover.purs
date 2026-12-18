@@ -5,6 +5,7 @@ import Prelude
 import Data.Array as Array
 import Data.Maybe (Maybe(..), maybe)
 import Data.String (Pattern(..), Replacement(..), replaceAll, stripPrefix, trim)
+import Data.String.CodeUnits as String
 import Effect (Effect)
 import Foreign.Object as Object
 import Lainbit.Art (art, edge)
@@ -65,13 +66,14 @@ mkCover = component "Cover" \{ name, topic, detail, plain, header: { properties,
 
     heading
       | renamable = R.h1
-          { className: "title-edit"
+          { className: "title-edit" <> if String.length title > 36 then " is-long" else ""
           , children:
               [ R.span { className: "title-mirror", children: [ R.text (if title == "" then words.untitled else title) ] }
               , R.textarea
                   { id: "page-title"
                   , title: words.pageName
                   , rows: 1
+                  , maxLength: max longestName (String.length name)
                   , spellCheck: false
                   , placeholder: words.untitled
                   , value: title
@@ -200,3 +202,6 @@ emojis = Array.concat
   , [ "💻", "λ", "🧮", "📐", "📊", "🔬", "🧪", "🧬" ]
   , [ "🌱", "🌎", "🏛️", "⚖️", "🎨", "🎵", "💬", "🚀" ]
   ]
+
+longestName :: Int
+longestName = 80
