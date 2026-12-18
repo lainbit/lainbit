@@ -61,7 +61,7 @@ def moon():
             context.move_to(px - 9, py + 2)
             context.line_to(px + 9, py - 2)
             context.stroke()
-    save(canvas, "moon.webp", 900)
+    save(canvas, "moon.webp", 680)
 
 
 def island():
@@ -125,7 +125,7 @@ def island():
     for _ in range(1300):
         turn, reach = rng.uniform(0, 6.3), rng.random() ** 0.6 * 0.86
         flower(context, middle + math.cos(turn) * reach * wide, top + math.sin(turn) * reach * tall, rng.uniform(2, 4.2), rng.uniform(0, 6), ramp(NIGHT["bloom"], rng.uniform(0.3, 0.9)))
-    save(canvas, "island.webp", 1500)
+    save(canvas, "island.webp", 1000)
 
 
 def twigs(context, rng, start, angle, length, width, depth):
@@ -204,9 +204,9 @@ def main():
     right = max(picture.getbbox()[2] for picture in [tree, *tufts])
     bottom = tree.getbbox()[3]
     wide, tall = right - left, bottom - top
-    share = 1300 / wide
-    print("frame", round(1300), round(tall * share), "root", round((ROOT[0] * K - left) / wide * 100, 2), round((ROOT[1] * K - top) / tall * 100, 2))
-    tree.crop((left, top, right, bottom)).resize((1300, round(tall * share)), Image.LANCZOS).save(OUT + "tree.webp", quality=84, method=6)
+    share = 870 / wide
+    print("frame", 870, round(tall * share), "root", round((ROOT[0] * K - left) / wide * 100, 2), round((ROOT[1] * K - top) / tall * 100, 2))
+    tree.crop((left, top, right, bottom)).resize((870, round(tall * share)), Image.LANCZOS).save(OUT + "tree.webp", quality=84, method=6)
     places = []
     for index, picture in enumerate(tufts):
         box = picture.getbbox()
