@@ -329,12 +329,9 @@ card { name, note, summary, track } =
   R.li
     { className: "landing-card tone-" <> trackTone track
     , children:
-        [ R.figure_ [ R.img { src: "/art/" <> track <> ".webp", alt: "", width: "480", height: "400", loading: "lazy" } ]
-        , R.div_
-            [ R.span_ [ R.text note ]
-            , R.h3_ [ R.text name ]
-            , R.p_ [ R.text summary ]
-            ]
+        [ R.span_ [ R.text note ]
+        , R.h3_ [ R.text name ]
+        , R.p_ [ R.text summary ]
         ]
     }
 
