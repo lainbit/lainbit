@@ -25,8 +25,8 @@ $GHC -package-env /src/mobile/platform/android/$ENV \
     -O1 -fPIC -shared -flink-rts -threaded \
     -isrc -odir $WORK/objects -hidir $WORK/objects -stubdir $WORK/stubs \
     src/Lainbit/Mobile/Android.hs \
-    -L/rust -llainbit_glue -llog \
-    -optl-Wl,-u,JNI_OnLoad \
+    cbits/load.c -optc-Wall \
+    -llog \
     -optl-Wl,--no-undefined \
     -o $OUT/liblainbit.so
 
