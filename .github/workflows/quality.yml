@@ -55,10 +55,11 @@ jobs:
             storage/**/*.hs
             backend/**/*.hs
             desktop/**/*.hs
+            mobile/**/*.hs
       - uses: haskell-actions/hlint-setup@v2
       - uses: haskell-actions/hlint-run@v2
         with:
-          path: '["core/", "storage/", "backend/", "desktop/"]'
+          path: '["core/", "storage/", "backend/", "desktop/", "mobile/"]'
           fail-on: warning
 
   haskell-build:
