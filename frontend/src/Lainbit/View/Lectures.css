@@ -8,6 +8,11 @@
 }
 
 .lecture {
+  --card: var(--panel);
+  --card-hover: color-mix(in srgb, var(--tone) 14%, var(--panel));
+  --card-button: color-mix(in srgb, var(--text) 8%, transparent);
+  --card-button-hover: color-mix(in srgb, var(--text) 14%, transparent);
+  --card-detail: color-mix(in srgb, var(--text) 72%, var(--bg));
   position: relative;
   display: grid;
   grid-template-columns: 160px minmax(0, 1fr) auto;
@@ -15,11 +20,19 @@
   align-items: center;
   padding: 10px 18px 10px 10px;
   border-radius: min(20px, var(--radius));
-  background: var(--panel);
+  background: var(--card);
   transition: background 140ms ease-out;
 
+  :is(:root:not([data-theme]), [data-theme="noite"]) & {
+    --card: #282240;
+    --card-hover: #332b52;
+    --card-button: #40376a;
+    --card-button-hover: #51468a;
+    --card-detail: #c9c1e6;
+  }
+
   &:hover {
-    background: color-mix(in srgb, var(--tone) 14%, var(--panel));
+    background: var(--card-hover);
   }
 
   &:hover .play {
@@ -34,20 +47,26 @@
 
   & .mark.is-watched:not(.is-chosen) {
     margin-right: 4px;
-    background: color-mix(in srgb, var(--text) 8%, transparent);
+    background: var(--card-button);
     color: var(--text);
+
+    &:hover {
+      background: var(--card-button-hover);
+    }
   }
 
   & .mark:not(.is-chosen, .is-watched) {
     padding: 9px;
     background: none;
+    color: var(--card-detail);
 
     & span {
       display: none;
     }
 
     &:hover {
-      background: color-mix(in srgb, var(--text) 10%, transparent);
+      background: var(--card-button);
+      color: var(--text);
     }
   }
 
@@ -56,7 +75,7 @@
   }
 
   &.is-marked .lecture-text a {
-    color: var(--muted);
+    color: var(--card-detail);
   }
 
   @container (max-width: 560px) {
@@ -139,7 +158,7 @@
 
   & p {
     margin: 5px 0 0;
-    color: color-mix(in srgb, var(--text) 72%, var(--bg));
+    color: var(--card-detail);
     font-size: 15px;
   }
 }
