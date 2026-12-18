@@ -6,6 +6,9 @@ module Lainbit.Calendar
   , shortWeekdayOf
   , dateOf
   , shortMonthOf
+  , monthYearOf
+  , monthName
+  , weekdayNames
   , numberOf
   , lastDays
   , Sky (..)
@@ -58,8 +61,19 @@ numberOf day = number
 shortMonthOf :: Day -> Text
 shortMonthOf = T.take 3 . monthOf
 
+monthYearOf :: Day -> Text
+monthYearOf day = monthOf day <> " de " <> T.pack (show year)
+  where
+    (year, _, _) = toGregorian day
+
+weekdayNames :: [Text]
+weekdayNames = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
+
+monthName :: Int -> Text
+monthName month = T.concat (take 1 (drop (month - 1) months))
+
 monthOf :: Day -> Text
-monthOf day = T.concat (take 1 (drop (month - 1) months))
+monthOf day = monthName month
   where
     (_, month, _) = toGregorian day
 
