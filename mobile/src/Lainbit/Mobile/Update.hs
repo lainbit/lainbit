@@ -24,6 +24,7 @@ import Lainbit.Mobile.Drafting qualified as Drafting
 import Lainbit.Mobile.Examiner (preparing, rehearse)
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Lessons (trackKey)
+import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
@@ -171,6 +172,11 @@ update device msg model = case msg of
     replanning
       (\plan -> plan {Exam.sisu = decided (Exam.scoresOf plan) step plan.sisu})
       model {admission = applied step model.admission}
+  Dating step -> do
+    (today, _) <- moment
+    replanning
+      (dated model.milestones.ahead step)
+      model {milestones = walked today step model.milestones, choosing = Nothing}
   StartClock name place minutes -> do
     now <- getCurrentTime
     keepClock (Just (Clock.set name place minutes now)) model
@@ -359,6 +365,7 @@ update device msg model = case msg of
           , drafting = undrafted
           , rehearsal = rested named.rehearsal
           , admission = relisted named.admission
+          , milestones = unopened named.today
           }
     reviseWith now topic change = do
       (today, _) <- moment

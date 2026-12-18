@@ -5,6 +5,7 @@ module Lainbit.Mobile.Screen.Exam
 import Data.Maybe (isJust)
 import Lainbit.Exam (Plan (..))
 import Lainbit.Mobile.Model
+import Lainbit.Mobile.Screen.Exam.Dates (dates)
 import Lainbit.Mobile.Screen.Exam.Essay (composing)
 import Lainbit.Mobile.Screen.Exam.Essays (essays)
 import Lainbit.Mobile.Screen.Exam.Mocks (mocking)
@@ -28,6 +29,7 @@ exam model = \case
   Result wanted -> result model wanted
   Questions -> questions model
   Sisu -> sisu model
+  Dates -> dates model
   Today | isPlanned -> todayPlan model
   Week | isPlanned -> weekPlan model
   _ -> setup model

@@ -16,6 +16,7 @@ import Data.Text qualified as T
 import Data.Time.Calendar (fromGregorian)
 import Data.Time.Clock (UTCTime (..), addUTCTime)
 import Lainbit.Curriculum (curriculum)
+import Lainbit.Dates qualified as Dates
 import Lainbit.Editor (Field (cursor))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
@@ -30,6 +31,7 @@ import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
 import Lainbit.Mobile.Dress (dress)
 import Lainbit.Mobile.Finder (Found (..), choices)
 import Lainbit.Mobile.Footsteps (freshen)
+import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Model
   ( Choice (..)
   , Corner (..)
@@ -966,6 +968,40 @@ main = hspec $ do
     it "never takes a score above 1000" $ do
       model <- onSisu [Admission.Scoring 4 9999]
       model.exam.sisu.mine `shouldBe` Just [0, 0, 0, 0, 1000]
+
+  describe "dates" $ do
+    let dating = foldl (\now step -> now >>= follow step) (steps [Tab (Vestibular Dates)])
+        follow step model = app.update (Dating (step (rowsIn model))) model
+        rowsIn model = concatMap (Dates.rowsOf model.today model.exam.exams model.exam.dates Nothing) model.exam.exams
+        rowAt stage rows = fromMaybe (blankRow stage) (listToMaybe [one | one <- rows, one.stage == stage])
+        blankRow stage =
+          Dates.Row {slot = Dates.Blank Inep stage, board = Inep, label = "", stage, found = Nothing}
+        signup = fromGregorian 2026 5 20
+    it "opens a calendar on the step and closes it once a day is picked" $ do
+      open' <- dating [Milestones.Opening . rowAt Dates.Signup]
+      keysIn (app.view open') `shouldContain` ["calendar"]
+      marked <-
+        dating
+          [ Milestones.Opening . rowAt Dates.Signup
+          , \rows -> Milestones.Marking (rowAt Dates.Signup rows) signup
+          ]
+      keysIn (app.view marked) `shouldNotContain` ["calendar"]
+      [(one.stage, one.day, one.warning) | one <- marked.exam.dates]
+        `shouldBe` [(Dates.Signup, signup, 7)]
+    it "keeps the exam day in the plan" $ do
+      let mark rows = Milestones.Marking (rowAt Dates.FirstRound rows) signup
+      marked <- dating [mark]
+      map (.date) marked.exam.exams `shouldBe` [Just signup]
+      length marked.exam.dates `shouldBe` 0
+      unmarked <- dating [mark, Milestones.Unmarking . rowAt Dates.FirstRound]
+      map (.date) unmarked.exam.exams `shouldBe` [Nothing]
+    it "changes the warning and takes the date away" $ do
+      let mark rows = Milestones.Marking (rowAt Dates.Call rows) signup
+          warn rows = Milestones.Warning (rowAt Dates.Call rows) 30
+      warned <- dating [mark, warn]
+      map (.warning) warned.exam.dates `shouldBe` [30]
+      gone <- dating [mark, warn, Milestones.Unmarking . rowAt Dates.Call]
+      length gone.exam.dates `shouldBe` 0
 
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200

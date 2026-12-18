@@ -13,6 +13,7 @@ import Lainbit.Exam qualified as Exam
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces
+import Lainbit.Mobile.Screen.Exam.Dates (alertList)
 import Lainbit.Mobile.Screen.Exam.Desk
 import Lainbit.Mobile.Screen.Exam.Timer (timer)
 import Lainbit.Mobile.Session (Session (..))
@@ -26,6 +27,7 @@ todayPlan model =
     [keyed "exam-today", padding 0 0 120 0]
     ( [banner model, strip Today, examDates model]
         <> [timer [margin 0 20 24 20] clock | clock <- maybeToList model.clock]
+        <> maybeToList (alertList model)
         <> maybeToList (passedNotice model)
         <> [ column
                [keyed "errands", margin 0 20 0 20, gap 26]

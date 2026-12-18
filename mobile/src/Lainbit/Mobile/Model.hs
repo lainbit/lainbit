@@ -19,6 +19,7 @@ import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Time.Calendar (Day)
 import Lainbit.Calendar (nameOf)
+import Lainbit.Dates (Row)
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Skill, Theme)
 import Lainbit.Exam (Board)
@@ -28,6 +29,8 @@ import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
+import Lainbit.Mobile.Milestones (Milestones, unopened)
+import Lainbit.Mobile.Milestones qualified as Milestones
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice (Practice, Training, idle)
@@ -68,6 +71,7 @@ data Corner
   | Result Int
   | Questions
   | Sisu
+  | Dates
   | Setup
   deriving stock (Show, Read, Eq)
 
@@ -96,6 +100,7 @@ data ExamChoice
   | YearOf Board Day
   | AboutTopic
   | Grading Int Skill
+  | Warned Row
   deriving stock (Show, Eq)
 
 data Section = Colors | Lettering | Paging | Diary
@@ -134,6 +139,7 @@ data Model = Model
   , drafting :: Drafting
   , rehearsal :: Rehearsal
   , admission :: Admission
+  , milestones :: Milestones
   , clock :: Maybe (Clock Corner)
   }
 
@@ -159,6 +165,7 @@ data Msg
   | DiscardEssay Int
   | Mocking Step
   | Applying Admission.Step
+  | Dating Milestones.Step
   | StartClock Text Corner Int
   | ToggleClock
   | StopClock
@@ -231,6 +238,7 @@ open window store today progress =
     , drafting = undrafted
     , rehearsal = unrehearsed
     , admission = unlisted
+    , milestones = unopened today
     , clock = Nothing
     }
 

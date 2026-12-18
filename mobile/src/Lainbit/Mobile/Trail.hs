@@ -20,6 +20,7 @@ import Lainbit.Mobile.Screen.Customize (customize)
 import Lainbit.Mobile.Screen.Discipline (discipline)
 import Lainbit.Mobile.Screen.Drawer (drawer, pageOptions)
 import Lainbit.Mobile.Screen.Exam (exam)
+import Lainbit.Mobile.Screen.Exam.Dates (warningMenu)
 import Lainbit.Mobile.Screen.Exam.Desk (examMenu)
 import Lainbit.Mobile.Screen.Exam.Essay (gradeMenu)
 import Lainbit.Mobile.Screen.Exam.Questions (topicMenu)
@@ -101,6 +102,7 @@ view model =
       Just (DeckChoice at) -> [("deck", deckOptions model at)]
       Just (ExamMenu AboutTopic at) -> [("topics", topicMenu model at)]
       Just (ExamMenu (Grading essay skill) at) -> [("grades", gradeMenu model essay skill at)]
+      Just (ExamMenu (Warned one) at) -> [("warnings", warningMenu model one at)]
       Just (ExamMenu choice at) -> [("exam-menu", examMenu model choice at)]
       Just Searching -> [("search", finder model)]
       _ -> []

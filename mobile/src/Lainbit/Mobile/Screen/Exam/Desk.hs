@@ -157,6 +157,7 @@ strip here =
             , (Mocks, "Simulados")
             , (Questions, "Questões")
             , (Sisu, "Sisu")
+            , (Dates, "Datas")
             ]
         )
     )
@@ -307,6 +308,7 @@ examMenu model choice at = menu model End 220 at $ case choice of
         ]
   AboutTopic -> []
   Grading _ _ -> []
+  Warned _ -> []
   where
     entry key name chosen change = Entry {key, name, count = Nothing, chosen, msg = Replan change}
 
