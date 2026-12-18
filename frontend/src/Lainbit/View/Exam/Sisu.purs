@@ -3,21 +3,22 @@ module Lainbit.View.Exam.Sisu (mkSisu) where
 import Prelude
 
 import Data.Array as Array
+import Data.Foldable (foldl, maximum, minimum)
 import Data.Int (round, toNumber)
 import Data.Maybe (Maybe(..), fromMaybe, isJust, maybe)
 import Data.Number.Format (fixed, toStringWith)
-import Data.String (Pattern(..), split, trim)
+import Data.String (Pattern(..), split)
 import Data.String as String
 import Foreign.Object as Object
 import Lainbit.Api as Api
-import Lainbit.Art (art, edge)
+import Lainbit.Art (art, edge, prop)
 import Lainbit.Dom (onEdit)
 import Lainbit.Exam.Sisu (Choices, Offer, Table)
 import Lainbit.Exam.Sisu as Sisu
 import Lainbit.Exam.Store as Store
 import Lainbit.Route (Corner(..))
 import Lainbit.Search as Search
-import Lainbit.View.Exam.Desk (Desk, strip)
+import Lainbit.View.Exam.Desk (Desk, andList, counted, strip)
 import Lainbit.View.Icon as Icon
 import React.Basic (empty)
 import React.Basic.DOM as R
@@ -41,7 +42,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
 
   index <- useMemo (maybe "" _.edition table) \_ -> case table of
     Nothing -> []
-    Just found -> map (\offer -> { offer, key: Sisu.keyOf found offer, text: Search.fold (haystack found offer) }) found.offers
+    Just found -> map (\offer -> { offer, key: Sisu.keyOf found offer, text: " " <> String.joinWith " " (wordsOf (haystack found offer)) <> " " }) found.offers
 
   let
     fromMocks = Sisu.latestScores desk.plan
@@ -57,19 +58,22 @@ mkSisu = component "ExamSisu" \desk -> React.do
     add key = change choices { targets = Array.nub (Array.snoc choices.targets key) }
     drop key = change choices { targets = Array.delete key choices.targets }
 
-    words = Array.filter (_ /= "") (split (Pattern " ") (Search.fold (trim query)))
+    states = maybe [] (Array.nub <<< map (Search.fold <<< _.state) <<< _.colleges) table
+    words = wordsOf query <#> \word -> " " <> word <> if Array.elem word states then " " else ""
     matches = if Array.null words then [] else Array.filter (\one -> Array.all (\word -> String.contains (Pattern word) one.text) words) index
-    shown = Array.take 40 (Array.sortBy (\a b -> compare b.offer.cutoff a.offer.cutoff) (if reachable && hasScores then Array.filter (\one -> scoreFor one.offer >= one.offer.cutoff) matches else matches))
+    reached = if reachable && hasScores then Array.filter (\one -> scoreFor one.offer >= one.offer.cutoff && Array.null (Sisu.misses one.offer mine)) matches else matches
+    shown = Array.take 40 (Array.sortBy (\a b -> compare b.offer.cutoff a.offer.cutoff) reached)
 
     scoreFor offer = Sisu.weighted offer.weights mine
 
     targets = Array.mapMaybe (\key -> Array.find (\one -> one.key == key) index) choices.targets
 
-    scoreField position label tone = R.label
-      { key: label
-      , className: "sisu-score " <> tone
+    scoreField position area = R.label
+      { key: area.name
+      , className: "sisu-score " <> area.tone
       , children:
-          [ R.span_ [ R.text label ]
+          [ R.span { className: "sisu-scene", children: [ prop area.prop ] }
+          , R.span { className: "sisu-area", children: [ R.text area.name ] }
           , R.input
               { type: "text"
               , inputMode: "numeric"
@@ -84,18 +88,17 @@ mkSisu = component "ExamSisu" \desk -> React.do
     scores = R.section
       { className: "sisu-mine"
       , children:
-          [ R.h2_ [ R.text "Suas notas" ]
-          , R.p { className: "muted", children: [ R.text (if isJust choices.mine then "Você digitou estas notas." else if hasScores then "Do seu último simulado do Enem, pela TRI. Dá para mudar." else "Faça um simulado do Enem aqui ou digite suas notas.") ] }
-          , R.div
-              { className: "sisu-scores"
+          [ R.div
+              { className: "sisu-heading"
               , children:
-                  [ scoreField 0 "Linguagens" "tone-yellow"
-                  , scoreField 1 "Humanas" "tone-orange"
-                  , scoreField 2 "Natureza" "tone-green"
-                  , scoreField 3 "Matemática" "tone-blue"
-                  , scoreField 4 "Redação" "tone-coral"
+                  [ R.div_
+                      [ R.h2_ [ R.text "Suas notas" ]
+                      , R.p { className: "muted", children: [ R.text (if isJust choices.mine then "Você digitou estas notas." else if hasScores then "Do seu último simulado do Enem, pela TRI. Dá para mudar." else "Faça um simulado do Enem aqui ou digite suas notas.") ] }
+                      ]
+                  , if hasScores then R.p { className: "sisu-mean", children: [ R.span { className: "muted", children: [ R.text "média simples" ] }, R.strong_ [ R.text (gap (Sisu.weighted [ 1.0, 1.0, 1.0, 1.0, 1.0 ] mine)) ] ] } else empty
                   ]
               }
+          , R.div { className: "sisu-scores", children: Array.mapWithIndex scoreField areas }
           , if isJust choices.mine then R.button { type: "button", className: "quiet", onClick: handler_ (change choices { mine = Nothing }), children: [ R.text "Usar as notas dos simulados" ] } else empty
           ]
       }
@@ -104,9 +107,12 @@ mkSisu = component "ExamSisu" \desk -> React.do
 
     verdict offer
       | not hasScores = empty
-      | not (Array.null (Sisu.misses offer mine)) = R.span { className: "sisu-gap is-short", children: [ R.text "abaixo da nota mínima" ] }
-      | gapOf offer >= 0.0 = R.span { className: "sisu-gap is-over", children: [ R.text ("+" <> gap (gapOf offer)) ] }
-      | otherwise = R.span { className: "sisu-gap is-short", children: [ R.text ("faltam " <> gap (-(gapOf offer))) ] }
+      | otherwise = case Array.mapMaybe (Array.index areas) (Sisu.misses offer mine) of
+          [] | gapOf offer >= 0.0 -> pill "is-over" ("sobram " <> gap (gapOf offer))
+          [] -> pill "is-short" ("faltam " <> gap (-(gapOf offer)))
+          short -> pill "is-short" ("abaixo da mínima em " <> andList (map _.name short))
+
+    pill state label = R.span { className: "sisu-gap " <> state, children: [ R.text label ] }
 
     collegeLine offer = case table of
       Just found ->
@@ -116,9 +122,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
           college.short <> ", " <> offer.city <> " (" <> college.state <> ")" <> (if offer.campus == "" then "" else ", " <> offer.campus)
       Nothing -> ""
 
-    courseLine offer = offer.course <> ", " <> offer.degree <> ", " <> offer.shift
-
-    weightsLine offer = "pesos " <> String.joinWith ", " (Array.zipWith (\name w -> name <> " " <> number w) [ "L", "H", "N", "M", "R" ] offer.weights)
+    detailLine offer = offer.degree <> ", " <> offer.shift
 
     targetCard one = R.li
       { key: one.key
@@ -126,65 +130,141 @@ mkSisu = component "ExamSisu" \desk -> React.do
           [ R.div
               { className: "sisu-target-head"
               , children:
-                  [ R.div_
-                      [ R.strong_ [ R.text (courseLine one.offer) ]
-                      , R.span { className: "muted", children: [ R.text (collegeLine one.offer) ] }
-                      ]
-                  , R.button { type: "button", className: "quiet", title: "Tirar dos meus cursos", onClick: handler_ (drop one.key), children: [ Icon.close ] }
+                  [ R.div
+                      { className: "sisu-name"
+                      , children:
+                          [ R.h3_ [ R.text one.offer.course ]
+                          , R.span_ [ R.text (collegeLine one.offer) ]
+                          , R.span { className: "muted", children: [ R.text (detailLine one.offer <> ", " <> counted one.offer.seats "vaga" "vagas" <> " na ampla") ] }
+                          ]
+                      }
+                  , R.button { type: "button", className: "quiet", title: "Tirar dos meus cursos", _aria: Object.singleton "label" ("Tirar " <> one.offer.course <> " dos meus cursos"), onClick: handler_ (drop one.key), children: [ Icon.close ] }
                   ]
               }
-          , R.div
-              { className: "sisu-compare"
-              , children:
-                  [ R.span_ [ R.span { className: "muted", children: [ R.text "corte " ] }, R.strong_ [ R.text (points one.offer.cutoff) ] ]
-                  , if hasScores then R.span_ [ R.span { className: "muted", children: [ R.text "você " ] }, R.strong_ [ R.text (points (scoreFor one.offer)) ] ] else empty
-                  , verdict one.offer
-                  ]
-              }
-          , if hasScores then meter one.offer else empty
-          , R.span { className: "muted sisu-weights", children: [ R.text (weightsLine one.offer <> ", " <> show one.offer.seats <> " vagas na ampla") ] }
+          , if hasScores then climb one.offer
+            else R.p { className: "sisu-cut-alone", children: [ R.span { className: "muted", children: [ R.text "corte" ] }, R.strong_ [ R.text (points one.offer.cutoff) ] ] }
+          , weights one.offer
           ]
       }
 
-    meter offer =
+    climb offer =
       let
         low = offer.cutoff - 150.0
-        high = offer.cutoff + 100.0
-        at value = clampNumber 0.0 100.0 ((value - low) / (high - low) * 100.0)
+        at value = clampNumber 4.0 96.0 ((value - low) / 2.5)
+        here = at (scoreFor offer)
+        place = show here <> "%"
+        isOver = gapOf offer >= 0.0 && Array.null (Sisu.misses offer mine)
       in
         R.div
-          { className: "sisu-meter" <> if gapOf offer >= 0.0 then " is-over" else ""
+          { className: "sisu-climb" <> if isOver then " is-over" else ""
           , children:
-              [ R.span { className: "sisu-meter-fill", style: R.css { width: show (at (scoreFor offer)) <> "%" } }
-              , R.span { className: "sisu-meter-cut", style: R.css { left: show (at offer.cutoff) <> "%" } }
+              [ R.div
+                  { className: "sisu-you" <> if here > 50.0 then " is-late" else ""
+                  , style: R.css { left: place }
+                  , children:
+                      [ R.img { src: "art/bit.webp", alt: "", draggable: false }
+                      , R.span_ [ R.span { className: "muted", children: [ R.text "você" ] }, R.strong_ [ R.text (points (scoreFor offer)) ] ]
+                      ]
+                  }
+              , R.div { className: "sisu-path", children: [ R.span { style: R.css { width: place } } ] }
+              , R.div { className: "sisu-goal", style: R.css { left: show (at offer.cutoff) <> "%" }, children: [ R.span { className: "muted", children: [ R.text "corte" ] }, R.strong_ [ R.text (points offer.cutoff) ] ] }
+              , verdict offer
               ]
           }
 
-    resultRow one = R.li
-      { key: one.key
-      , children:
-          [ R.div_
-              [ R.strong_ [ R.text (courseLine one.offer) ]
-              , R.span { className: "muted", children: [ R.text (collegeLine one.offer) ] }
+    weights offer =
+      let
+        most = fromMaybe 1.0 (maximum offer.weights)
+      in
+        R.ul
+          { className: "sisu-weights"
+          , children: Array.zipWith
+              ( \area weight -> R.li
+                  { key: area.name
+                  , className: area.tone
+                  , children:
+                      [ R.span { className: "muted", children: [ R.text area.name ] }
+                      , R.strong_ [ R.text ("peso " <> number weight) ]
+                      , R.span { className: "sisu-weight", children: [ R.span { style: R.css { width: show (weight / max 1.0 most * 100.0) <> "%" } } ] }
+                      ]
+                  }
+              )
+              areas
+              offer.weights
+          }
+
+    resultRow one =
+      let
+        isKept = Array.elem one.key choices.targets
+        label = if isKept then "Tirar dos meus cursos" else "Guardar nos meus cursos"
+      in
+        R.li
+          { key: one.key
+          , children:
+              [ R.div
+                  { className: "sisu-name"
+                  , children:
+                      [ R.h3_ [ R.text one.offer.course ]
+                      , R.span_ [ R.text (collegeLine one.offer) ]
+                      , R.span { className: "muted", children: [ R.text (detailLine one.offer) ] }
+                      ]
+                  }
+              , R.div
+                  { className: "sisu-cut"
+                  , children:
+                      [ R.span_ [ R.span { className: "muted", children: [ R.text "corte" ] }, R.strong_ [ R.text (points one.offer.cutoff) ] ]
+                      , verdict one.offer
+                      ]
+                  }
+              , R.button
+                  { type: "button"
+                  , className: "sisu-keep" <> if isKept then " is-kept" else ""
+                  , title: label
+                  , _aria: Object.fromHomogeneous { label: label <> ", " <> one.offer.course, pressed: if isKept then "true" else "false" }
+                  , onClick: handler_ ((if isKept then drop else add) one.key)
+                  , children: [ if isKept then Icon.check else Icon.plus ]
+                  }
               ]
-          , R.span { className: "sisu-cut", children: [ R.strong_ [ R.text (points one.offer.cutoff) ], verdict one.offer ] }
-          , if Array.elem one.key choices.targets then R.span { className: "muted", children: [ R.text "nos seus cursos" ] }
-            else R.button { type: "button", className: "quiet", onClick: handler_ (add one.key), children: [ R.text "Adicionar" ] }
-          ]
-      }
+          }
+
+    ideas = popular <#> \course ->
+      let
+        cuts = Array.filter (_ > 0.0) (map _.offer.cutoff (Array.filter (\one -> one.offer.course == course) index))
+      in
+        R.li
+          { key: course
+          , children:
+              [ R.button
+                  { type: "button"
+                  , onClick: handler_ (setQuery course)
+                  , children:
+                      [ R.strong_ [ R.text course ]
+                      , case minimum cuts, maximum cuts of
+                          Just least, Just most -> R.span { className: "muted", children: [ R.text ("corte de " <> show (round least) <> " a " <> show (round most)) ] }
+                          _, _ -> empty
+                      ]
+                  }
+              ]
+          }
 
     search = R.section
       { className: "sisu-search"
       , children:
           [ R.h2_ [ R.text "Procurar curso" ]
-          , R.input
-              { type: "search"
-              , className: "sisu-query"
-              , value: query
-              , placeholder: "Medicina UFMG, direito são paulo, engenharia noturno..."
-              , onChange: onEdit \edit -> setQuery edit.value
+          , R.label
+              { className: "sisu-query"
+              , children:
+                  [ Icon.search
+                  , R.input
+                      { type: "search"
+                      , value: query
+                      , _aria: Object.singleton "label" "Procurar curso"
+                      , placeholder: "Medicina UFMG, direito são paulo, engenharia noturno..."
+                      , onChange: onEdit \edit -> setQuery edit.value
+                      }
+                  ]
               }
-          , if hasScores then R.button
+          , if hasScores && not (Array.null words) then R.button
               { type: "button"
               , className: "exam-chip" <> if reachable then " is-active" else ""
               , _aria: Object.singleton "pressed" (if reachable then "true" else "false")
@@ -194,10 +274,10 @@ mkSisu = component "ExamSisu" \desk -> React.do
             else empty
           , case table of
               Nothing -> R.p { className: "muted", children: [ R.text "Carregando os cursos…" ] }
-              Just _ | Array.null words -> empty
-              Just _ | Array.null shown -> R.p { className: "muted", children: [ R.text "Nenhum curso encontrado assim." ] }
+              Just _ | Array.null words -> R.ul { className: "sisu-ideas", children: ideas }
+              Just _ | Array.null shown -> R.div { className: "sisu-nothing", children: [ art "sleep", R.p { className: "muted", children: [ R.text (if Array.null matches then "Nenhum curso encontrado assim." else "Com estas notas, nenhum destes cursos ainda.") ] } ] }
               Just _ -> R.ul { className: "sisu-results", children: map resultRow shown }
-          , if Array.length matches > 40 && not (Array.null words) then R.p { className: "muted", children: [ R.text ("Mostrando 40 de " <> show (Array.length matches) <> ". Escreva mais para filtrar.") ] } else empty
+          , if Array.length reached > 40 then R.p { className: "muted", children: [ R.text ("Mostrando 40 de " <> show (Array.length reached) <> ". Escreva mais para filtrar.") ] } else empty
           ]
       }
 
@@ -205,7 +285,7 @@ mkSisu = component "ExamSisu" \desk -> React.do
       Just found -> R.p
         { className: "muted question-credit"
         , children:
-            [ R.text ("Notas de corte da chamada regular do Sisu " <> found.edition <> ", ampla concorrência" <> (if found.cutoffKind == "official" then "" else ", pela menor nota aprovada") <> ". Fonte: ")
+            [ R.text ("Notas de corte da chamada regular do Sisu " <> found.edition <> ", ampla concorrência" <> (if found.cutoffKind == "official" then "" else ", pela menor nota aprovada") <> ". Os números vêm dos ")
             , R.a { href: found.source, target: "_blank", rel: "noreferrer", children: [ R.text "dados abertos do MEC" ] }
             , R.text ". O corte muda de um ano para o outro."
             ]
@@ -236,6 +316,23 @@ mkSisu = component "ExamSisu" \desk -> React.do
             }
         ]
     }
+
+areas :: Array { name :: String, tone :: String, prop :: String }
+areas =
+  [ { name: "Linguagens", tone: "tone-yellow", prop: "Portuguese" }
+  , { name: "Humanas", tone: "tone-orange", prop: "History" }
+  , { name: "Natureza", tone: "tone-green", prop: "flask" }
+  , { name: "Matemática", tone: "tone-blue", prop: "SchoolMath" }
+  , { name: "Redação", tone: "tone-coral", prop: "Writing" }
+  ]
+
+popular :: Array String
+popular = [ "Medicina", "Direito", "Psicologia", "Ciência da Computação", "Engenharia Civil", "Pedagogia" ]
+
+wordsOf :: String -> Array String
+wordsOf = Array.filter (_ /= "") <<< split (Pattern " ") <<< spaced <<< Search.fold
+  where
+  spaced text = foldl (\kept mark -> String.replaceAll (Pattern mark) (String.Replacement " ") kept) text [ "/", "-", "(", ")", ",", "." ]
 
 haystack :: Table -> Offer -> String
 haystack table offer = String.joinWith " " [ offer.course, offer.degree, offer.shift, college.short, college.name, college.state, offer.city, offer.campus ]
