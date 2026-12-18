@@ -132,10 +132,12 @@ const offline = (folder: string, home: string, page: string): Promise<unknown> =
   const fonts = readdirSync(`${folder}/fonts`).map((font) => `fonts/${font}/index.css`);
   const chunks = readdirSync(`${folder}/chunks`).map((chunk) => `chunks/${chunk}`);
   const art = readdirSync(`${folder}/art`).map((picture) => `art/${picture}`);
-  const files = [home, ...shell, ...fonts, ...chunks, ...art];
+  const styles = readFileSync(`${folder}/style.css`, "utf8");
+  const props = [...new Set(styles.match(/props\/\w+\.webp/g))];
+  const files = [home, ...shell, ...fonts, ...chunks, ...art, ...props];
   const hash = createHash("sha256");
 
-  for (const file of [...shell, ...fonts, ...chunks, ...art, page]) {
+  for (const file of [...shell, ...fonts, ...chunks, ...art, ...props, page]) {
     hash.update(readFileSync(`${folder}/${file}`));
   }
 

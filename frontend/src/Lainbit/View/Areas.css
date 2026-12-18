@@ -1,9 +1,8 @@
 .areas .exam-mark {
   &.is-Foundations {
-    background-image: url(art/Foundations.webp);
-    background-position: -20.4px -14.5px;
-    background-size: 46.3px auto;
-    clip-path: inset(0 1px 0 2px);
+    background-image: url(props/Foundations.webp);
+    background-position: center;
+    background-size: contain;
   }
 
   &.is-Mathematics {
@@ -28,10 +27,9 @@
   }
 
   &.is-Functional {
-    background-image: url(art/Functional.webp);
-    background-position: -14.3px -6.4px;
-    background-size: 37.8px auto;
-    clip-path: inset(0 1px 0 5px);
+    background-image: url(props/Functional.webp);
+    background-position: center;
+    background-size: contain;
   }
 
   &.is-Algorithms {
@@ -49,17 +47,16 @@
   }
 
   &.is-Languages {
-    background-image: url(art/Languages.webp);
-    background-position: -21.7px -4.3px;
-    background-size: 49.0px auto;
-    clip-path: inset(0 1px 0 1px);
+    background-image: url(props/Languages.webp);
+    background-position: center;
+    background-size: contain;
   }
 
   &.is-Theory {
-    background-image: url(art/Theory.webp);
-    background-position: -36.6px -55.2px;
-    background-size: 101.1px auto;
-    clip-path: inset(0 1px 0 1px);
+    background-image: url(props/Theory.webp);
+    background-position: -40.6px -35.2px;
+    background-size: 108px auto;
+    clip-path: inset(0 1.5px);
   }
 
   &.is-Intelligence {

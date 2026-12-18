@@ -148,14 +148,9 @@
   }
 
   &.is-scroll {
-    background-image: url(art/CivilService.webp);
-    background-position: -18.8px -7px;
-    background-size: 44.2px auto;
-  }
-
-  .is-pair > &.is-scroll {
-    background-position: -16.1px -6px;
-    background-size: 37.9px auto;
+    background-image: url(props/CivilService.webp);
+    background-position: center;
+    background-size: contain;
   }
 
   .is-pair > &.is-flame {
