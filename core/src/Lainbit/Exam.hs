@@ -14,6 +14,7 @@ module Lainbit.Exam
   , weakTracks
   , Ending (..)
   , blank
+  , scoresOf
   , boardName
   , examName
   , rhythms
@@ -59,6 +60,7 @@ import Lainbit.Mock (Mock (..), Sitting, weakArea)
 import Lainbit.Paper (tracksOf)
 import Lainbit.Progress (Mark (..), Progress (..), TopicProgress (..))
 import Lainbit.Roadmap (Course (Enem), Slug, Topic (..), Track (Writing), trackCourse)
+import Lainbit.Sisu (Choices (..), latestScores, unchosen)
 import Lainbit.Srs (CardState, Grade (..))
 import Lainbit.Srs qualified as Srs
 import Lainbit.Study qualified as Study
@@ -131,6 +133,7 @@ data Plan = Plan
   , mocks :: [Mock]
   , goals :: Map Board Int
   , sitting :: Maybe Sitting
+  , sisu :: Choices
   }
   deriving stock (Show, Eq, Generic)
   deriving anyclass (ToJSON)
@@ -158,7 +161,11 @@ blank =
     , mocks = []
     , goals = Map.empty
     , sitting = Nothing
+    , sisu = unchosen
     }
+
+scoresOf :: Plan -> [Int]
+scoresOf plan = fromMaybe (latestScores plan.mocks plan.essays) plan.sisu.mine
 
 writingDays :: Plan -> Set Day
 writingDays plan = plan.written <> Set.fromList (mapMaybe (.finished) plan.essays)

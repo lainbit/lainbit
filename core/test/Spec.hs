@@ -18,6 +18,7 @@ import Lainbit.Roadmap (Status (..), Topic (..), statusOf, suggestions, validate
 import Lainbit.Srs (CardState (..), Grade (..), review)
 import MockSpec qualified
 import QuestionsSpec qualified
+import SisuSpec qualified
 import StudySpec qualified
 import Test.Hspec
 import Test.Hspec.QuickCheck (prop)
@@ -42,6 +43,7 @@ main = hspec $ do
   ExamSpec.spec
   MockSpec.spec
   QuestionsSpec.spec
+  SisuSpec.spec
   StudySpec.spec
   TextSpec.spec
 
