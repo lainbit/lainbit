@@ -112,6 +112,34 @@
   }
 }
 
+.lectures.is-long {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+
+  @media (min-width: 761px) {
+    & .lecture {
+      grid-template-rows: auto;
+      grid-template-columns: 124px minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: center;
+      padding: 7px 14px 7px 7px;
+      border-radius: min(18px, var(--radius));
+    }
+
+    & .lecture-cover {
+      border-radius: min(12px, var(--radius));
+    }
+
+    & .lecture-text {
+      padding: 0;
+    }
+
+    & .lecture-text a {
+      font-size: 16px;
+    }
+  }
+}
+
 .lecture-cover {
   position: relative;
   display: grid;

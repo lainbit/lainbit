@@ -67,7 +67,7 @@ import Lainbit.Editor.Rows (continued)
 import Lainbit.View.Places (mkFocusSwitch, places)
 import Lainbit.View.Page (beside, page, roomNotes, itemNotes, topicNotes)
 import Lainbit.View.Palette (mkPalette)
-import Lainbit.View.Parts (goalsDone, itemPage, notePages)
+import Lainbit.View.Parts (goalsDone, itemPage, notePages, mkPartList)
 import Lainbit.View.Overview (mkOverview)
 import Lainbit.View.Start (start)
 import Lainbit.View.Review (mkReview)
@@ -107,6 +107,7 @@ mkApp loaders = do
   customize <- mkCustomize
   sidebar <- mkSidebar
   trail <- mkTrail
+  partList <- mkPartList
   room <- mkRoom
   examView <- later "ExamLater" (R.div { className: "later" }) (\show { corner, desk } -> show corner desk) loaders.exam
   sharedPage <- mkShared
@@ -541,7 +542,7 @@ mkApp loaders = do
       topicNamed name = Array.find (\t -> t.title == name) plan.topics
 
       topicScreen topic = topicPage
-        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, noteOf: noteIn topic, jots: topicJotting topic, tipHidden, hideTip, questions: Bank.countFor topic.slug shelves }
+        { plan, update: updateTopic, teachers, classroom, returning: returning schedule, noteOf: noteIn topic, jots: topicJotting topic, tipHidden, hideTip, questions: Bank.countFor topic.slug shelves, partList }
         topic
 
       isOpen name = case route of

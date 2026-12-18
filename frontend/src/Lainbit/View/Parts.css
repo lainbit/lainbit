@@ -1,6 +1,6 @@
 .parts {
   display: grid;
-  gap: 36px;
+  gap: 6px;
 
   & .goals {
     display: grid;
@@ -15,22 +15,79 @@
   display: grid;
   gap: 8px;
 
+  &.is-open {
+    margin-bottom: 26px;
+  }
+
   & h3 {
-    display: flex;
-    gap: 10px;
-    align-items: baseline;
+    margin: 0;
     font-size: 19px;
     line-height: 1.25;
   }
 
-  & h3 span {
-    color: var(--muted);
-    font-size: 15px;
-    font-weight: 500;
+  &.is-whole .part-head span {
+    color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  }
+}
+
+.part-head {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: calc(100% + 20px);
+  margin-inline: -10px;
+  padding: 11px 10px;
+  border-radius: min(14px, var(--radius));
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+
+  &:hover {
+    background: var(--panel);
   }
 
-  &.is-whole h3 span {
-    color: color-mix(in srgb, var(--tone) var(--vivid), var(--text));
+  & strong {
+    font-weight: inherit;
+    text-wrap: balance;
+  }
+
+  & span {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  & .part-lessons {
+    margin-left: auto;
+  }
+
+  & .icon {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    color: var(--muted);
+    transition: transform 150ms ease-out;
+  }
+
+  .is-open > h3 > & .icon {
+    transform: rotate(90deg);
+  }
+}
+
+.part-more {
+  justify-self: start;
+  padding: 10px 16px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+
+  &:hover {
+    background: var(--raised);
   }
 }
 
@@ -72,7 +129,7 @@
   }
 
   & .parts {
-    gap: 24px 40px;
+    gap: 6px 40px;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
     align-items: start;
   }

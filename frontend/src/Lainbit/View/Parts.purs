@@ -1,11 +1,13 @@
-module Lainbit.View.Parts (Update, Slice, Jotting, ItemNote, partList, itemPage, notePages, jotTools, goalList, slices, looseLessons, goalsDone) where
+module Lainbit.View.Parts (Update, Slice, Jotting, ItemNote, mkPartList, itemPage, notePages, jotTools, PartsProps, goalList, slices, looseLessons, goalsDone) where
 
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..), maybe)
+import Data.Maybe (Maybe(..), fromMaybe, maybe)
 import Effect (Effect)
 import Foreign.Object as Object
+import Lainbit.Lessons (Visits)
+import Lainbit.Lessons as Lessons
 import Lainbit.Stage as Stage
 import Lainbit.Teachers as Teachers
 import Lainbit.Types (Goal, Lesson, Status(..), Topic, TopicUpdate)
@@ -14,6 +16,8 @@ import Lainbit.View.Lectures (Classroom, lectureList)
 import React.Basic (JSX, empty)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
+import React.Basic.Hooks (Component, component, useLayoutEffect, useState, (/\))
+import React.Basic.Hooks as React
 import Lainbit.Words.Study (words)
 
 type Update = String -> TopicUpdate -> Effect Unit
@@ -41,31 +45,84 @@ jotToolsWith writes { write, snap, speak } = R.div
   where
   tool title icon effect = R.button { type: "button", title, onClick: handler_ effect, children: [ icon, R.span_ [ R.text title ] ] }
 
-partList :: { noteOf :: Maybe (String -> ItemNote), update :: Update, favourite :: Maybe String, classroom :: Classroom } -> Topic -> JSX
-partList { noteOf, update, favourite, classroom } topic = R.div { className: "parts", children: map slice (slices topic) <> [ loose ] }
-  where
-  slice :: Slice -> JSX
-  slice { name, goals, lessons } = R.section
-    { key: name
-    , className: if Array.all _.done goals then "part is-whole" else "part"
-    , children:
-        [ R.h3_ [ R.text name, R.span_ [ R.text (show (Array.length (Array.filter _.done goals)) <> "/" <> show (Array.length goals)) ] ]
-        , goalList { update, noteOf } topic goals
-        , lectures lessons
-        ]
-    }
+type PartsProps = { topic :: Topic, noteOf :: Maybe (String -> ItemNote), update :: Update, favourite :: Maybe String, classroom :: Classroom }
 
-  loose = case looseLessons topic of
-    [] -> empty
-    others -> R.section
-      { key: "loose-lessons"
-      , className: "part"
-      , children: [ R.h3_ [ R.text (if Array.length others == Array.length topic.lessons then words.parts.lectures else words.parts.more) ], lectures others ]
+mkPartList :: Component PartsProps
+mkPartList = component "PartList" \{ topic, noteOf, update, favourite, classroom } -> React.do
+  opened /\ setOpened <- useState ([] :: Array String)
+  whole /\ setWhole <- useState ([] :: Array String)
+
+  let
+    sections = map (\part -> part { lessons = Teachers.arranged favourite part.lessons }) (slices topic <> loose)
+
+    loose = case looseLessons topic of
+      [] -> []
+      others -> [ { name: if Array.length others == Array.length topic.lessons then words.parts.lectures else words.parts.more, goals: [], lessons: others } ]
+
+    current = maybe "" _.name case Lessons.upcoming classroom.visits (Array.concatMap _.lessons sections) of
+      Just lesson -> Array.find (\part -> Array.any (\l -> l.url == lesson.url) part.lessons) sections
+      Nothing -> Array.find (Array.any (not <<< _.done) <<< _.goals) sections
+
+    flipped name names = if Array.elem name names then Array.delete name names else Array.cons name names
+
+    section part = R.section
+      { key: part.name
+      , className: "part" <> (if isOpen then " is-open" else "") <> (if isWhole then " is-whole" else "")
+      , children:
+          [ R.h3_
+              [ R.button
+                  { type: "button"
+                  , className: "part-head"
+                  , _aria: Object.singleton "expanded" (if isOpen then "true" else "false")
+                  , onClick: handler_ (setOpened (flipped part.name))
+                  , children:
+                      [ Icon.chevron
+                      , R.strong_ [ R.text part.name ]
+                      , if Array.null part.goals then empty else R.span_ [ R.text (show (Array.length (Array.filter _.done part.goals)) <> "/" <> show (Array.length part.goals)) ]
+                      , if Array.null part.lessons || isOpen then empty else R.span { className: "part-lessons", children: [ R.text (words.parts.count (Array.length part.lessons)) ] }
+                      ]
+                  }
+              ]
+          ] <> if isOpen then [ goals, lectures ] else []
       }
+      where
+      isOpen = Array.elem part.name opened
+      isWhole = not (Array.null part.goals) && Array.all _.done part.goals
+      isLong = Array.length part.lessons > shortest
+      showsAll = Array.elem part.name whole
 
-  lectures lessons
-    | Array.null lessons = empty
-    | otherwise = lectureList classroom topic (Teachers.arranged favourite lessons)
+      goals = if Array.null part.goals then empty else goalList { update, noteOf } topic part.goals
+
+      lectures
+        | Array.null part.lessons = empty
+        | not isLong = lectureList "" classroom topic part.lessons
+        | otherwise = React.fragment
+            [ if showsAll then lectureList " is-long" classroom topic part.lessons else lectureList "" classroom topic (nearest classroom.visits part.lessons)
+            , R.button
+                { type: "button"
+                , className: "part-more"
+                , onClick: handler_ (setWhole (flipped part.name))
+                , children: [ R.text (if showsAll then words.parts.fewer else words.parts.all (Array.length part.lessons)) ]
+                }
+            ]
+
+  useLayoutEffect current do
+    when (current /= "") (setOpened (\names -> if Array.elem current names then names else Array.cons current names))
+    pure (pure unit)
+
+  pure (R.div { className: "parts", children: map section sections })
+
+shown :: Int
+shown = 3
+
+shortest :: Int
+shortest = 4
+
+nearest :: Visits -> Array Lesson -> Array Lesson
+nearest visits lessons = Array.take shown (Array.drop start lessons)
+  where
+  next = fromMaybe 0 (Array.findIndex (\lesson -> Lessons.markOf visits lesson == Nothing) lessons)
+  start = min next (Array.length lessons - shown)
 
 goalList :: { update :: Update, noteOf :: Maybe (String -> ItemNote) } -> Topic -> Array Goal -> JSX
 goalList { update, noteOf } topic goals = R.ul { className: "goals", children: map goal goals }

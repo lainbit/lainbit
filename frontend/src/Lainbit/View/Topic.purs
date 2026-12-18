@@ -18,9 +18,9 @@ import Lainbit.Teachers (Teachers)
 import Lainbit.Teachers as Teachers
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom, roomOf)
-import Lainbit.View.Parts (ItemNote, Jotting, Update, goalsDone, jotTools, partList, slices, looseLessons)
+import Lainbit.View.Parts (ItemNote, Jotting, Update, goalsDone, jotTools, PartsProps, slices, looseLessons)
 import Lainbit.Types (Book, Course(..), Resource, Roadmap, Status(..), Topic)
-import React.Basic (JSX, empty)
+import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.Events (handler_)
 import Lainbit.Words.Study (words)
@@ -49,10 +49,11 @@ type Props =
   , tipHidden :: Boolean
   , hideTip :: Effect Unit
   , questions :: Int
+  , partList :: PartsProps -> JSX
   }
 
 topicPage :: Props -> Topic -> JSX
-topicPage { plan, update, teachers, classroom, returning, noteOf, jots, tipHidden, hideTip, questions } topic = R.article
+topicPage { plan, update, teachers, classroom, returning, noteOf, jots, tipHidden, hideTip, questions, partList } topic = R.article
   { className: "topic " <> look.tone
   , children:
       [ R.header
@@ -70,7 +71,7 @@ topicPage { plan, update, teachers, classroom, returning, noteOf, jots, tipHidde
           { className: "topic-body"
           , children:
               [ if tipHidden then empty else tip
-              , partList { noteOf: Just noteOf, update, favourite, classroom } topic
+              , keyed topic.slug (partList { topic, noteOf: Just noteOf, update, favourite, classroom })
               , R.section { id: notesId, className: "topic-notes", children: [ R.header_ [ R.h2_ [ R.text words.topic.notes ], jotTools jots ], jots.paper ] }
               , practice
               , R.section

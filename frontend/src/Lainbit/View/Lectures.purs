@@ -23,8 +23,8 @@ import Lainbit.Words.Study (words)
 
 type Classroom = { visits :: Visits, mark :: Topic -> Lesson -> Maybe Mark -> Effect Unit }
 
-lectureList :: Classroom -> Topic -> Array Lesson -> JSX
-lectureList classroom topic lessons = R.ul { className: "lectures", children: map lecture lessons }
+lectureList :: String -> Classroom -> Topic -> Array Lesson -> JSX
+lectureList kind classroom topic lessons = R.ul { className: "lectures" <> kind, children: map lecture lessons }
   where
   lecture lesson = R.li
     { key: lesson.url

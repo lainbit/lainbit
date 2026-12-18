@@ -99,7 +99,7 @@ type Words =
       , unhelpful :: String
       , unmark :: String
       }
-  , parts :: { lectures :: String, more :: String, practice :: String }
+  , parts :: { lectures :: String, more :: String, practice :: String, fewer :: String, all :: Int -> String, count :: Int -> String }
   , areas :: { course :: String, areas :: String, projects :: String, done :: Int -> Int -> String }
   , projects ::
       { title :: String
@@ -277,7 +277,7 @@ pt =
       , unhelpful: "Não ajudou"
       , unmark: "Desmarcar"
       }
-  , parts: { lectures: "Aulas", more: "Mais aulas", practice: "Na prática" }
+  , parts: { lectures: "Aulas", more: "Mais aulas", practice: "Na prática", fewer: "Ver só as próximas", all: \total -> "Ver todas as " <> show total <> " aulas", count: \total -> show total <> (if total == 1 then " aula" else " aulas") }
   , areas:
       { course: "Curso"
       , areas: "Áreas"
@@ -467,7 +467,7 @@ en =
       , unhelpful: "Didn't help"
       , unmark: "Unmark"
       }
-  , parts: { lectures: "Lectures", more: "More lectures", practice: "In practice" }
+  , parts: { lectures: "Lectures", more: "More lectures", practice: "In practice", fewer: "Show only the next ones", all: \total -> "Show all " <> show total <> " lectures", count: \total -> show total <> (if total == 1 then " lecture" else " lectures") }
   , areas:
       { course: "Course"
       , areas: "Areas"

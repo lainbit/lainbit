@@ -16,10 +16,10 @@ import Lainbit.Teachers as Teachers
 import Lainbit.Types (Course(..), Roadmap, Status(..), Topic, Track, statusClass, statusLabel)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Lectures (Classroom)
-import Lainbit.View.Parts (Update, goalsDone, partList)
+import Lainbit.View.Parts (Update, PartsProps, goalsDone, mkPartList)
 import Lainbit.View.Select (Align(..), select)
 import Foreign.Object as Object
-import React.Basic (JSX, empty)
+import React.Basic (JSX, empty, keyed)
 import React.Basic.DOM as R
 import React.Basic.DOM.SVG as SVG
 import React.Basic.Events (handler_)
@@ -37,20 +37,22 @@ type Props =
   }
 
 mkTrail :: Component Props
-mkTrail = component "Trail" \props -> React.do
-  unfolded /\ setUnfolded <- useState ""
+mkTrail = do
+  partList <- mkPartList
+  component "Trail" \props -> React.do
+    unfolded /\ setUnfolded <- useState ""
 
-  useEffect unfolded do
-    when (unfolded /= "") (reveal unfoldedId)
-    pure (pure unit)
+    useEffect unfolded do
+      when (unfolded /= "") (reveal unfoldedId)
+      pure (pure unit)
 
-  pure (trail props unfolded \slug -> setUnfolded \current -> if current == slug then "" else slug)
+    pure (trail partList props unfolded \slug -> setUnfolded \current -> if current == slug then "" else slug)
 
 unfoldedId :: String
 unfoldedId = "unfolded-topic"
 
-trail :: Props -> String -> (String -> Effect Unit) -> JSX
-trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
+trail :: (PartsProps -> JSX) -> Props -> String -> (String -> Effect Unit) -> JSX
+trail partList { track: wanted, plan: { topics, tracks }, teachers, prefer, update, classroom } unfolded unfold = R.div
   { className: "trail"
   , children:
       [ R.header
@@ -151,7 +153,7 @@ trail { track: wanted, plan: { topics, tracks }, teachers, prefer, update, class
             , R.p_ [ R.text topic.summary ]
             , before topic
             ]
-        , partList { noteOf: Nothing, update, favourite: Teachers.preferred teachers topic.track, classroom } topic
+        , keyed topic.slug (partList { topic, noteOf: Nothing, update, favourite: Teachers.preferred teachers topic.track, classroom })
         ]
     }
 
