@@ -19,6 +19,8 @@ import Effect.Ref (Ref)
 import Effect.Ref as Ref
 import Lainbit.Together.Cipher as Cipher
 import Lainbit.Together.Media (Incoming, Outgoing)
+import Lainbit.Together.Relay (Relay)
+import Lainbit.Together.Relay as Relay
 import Lainbit.Together.Socket (Socket)
 import Lainbit.Together.Socket as Socket
 import Lainbit.Together.Tracker (Heard(..), Place)
@@ -40,6 +42,7 @@ type Handlers =
   , onMedia :: String -> Incoming -> Effect Unit
   , onLeave :: String -> Effect Unit
   , onReach :: Boolean -> Effect Unit
+  , onBlocked :: Boolean -> Effect Unit
   }
 
 type Link = { id :: String, wire :: Wire }
@@ -57,6 +60,9 @@ type Net =
   , links :: Ref (Map String Link)
   , lines :: Ref (Map String Line)
   , outgoing :: Ref Outgoing
+  , relays :: Array Relay
+  , blocked :: Ref (Map String String)
+  , isHurrying :: Ref Boolean
   }
 
 capacity :: Int
@@ -72,13 +78,16 @@ join :: { code :: String, self :: String } -> Handlers -> Aff Mesh
 join { code, self } handlers = do
   swarm <- String.take 20 <$> Cipher.fingerprint ("lainbit:room:" <> code)
   secret <- Cipher.key ("lainbit:key:" <> code)
+  relays <- Relay.relays
   liftEffect do
     isOver <- Ref.new false
     waiting <- Ref.new Map.empty
     links <- Ref.new Map.empty
     lines <- Ref.new Map.empty
     outgoing <- Ref.new { voice: null, screen: null, camera: null }
-    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines, outgoing }
+    blocked <- Ref.new Map.empty
+    isHurrying <- Ref.new false
+    let net = { place: { swarm, self }, secret, handlers, isOver, waiting, links, lines, outgoing, relays, blocked, isHurrying }
     for_ trackers \tracker -> dial net tracker 0
     pure
       { send: \peer text -> Ref.read links >>= Map.lookup peer >>> traverse_ (Wire.send text <<< _.wire)
@@ -177,7 +186,7 @@ follow net socket = case _ of
       attempt (Wire.answer sdp try.wire >>= Cipher.seal net.secret) >>= case _ of
         Right reply -> do
           liftEffect (Socket.send (Tracker.answer net.place { peer, id, sealed: reply }) socket)
-          expire net try
+          expire net id try
         Left _ -> liftEffect (Wire.close try.wire)
   Answered { peer, id, sealed } -> do
     found <- Map.lookup id <$> Ref.read net.waiting
@@ -186,22 +195,53 @@ follow net socket = case _ of
         Ref.modify_ (Map.delete id) net.waiting
         Ref.write (Just peer) try.peer
       attempt (Wire.accept sdp try.wire) >>= case _ of
-        Right _ -> expire net try
+        Right _ -> expire net id try
         Left _ -> liftEffect (Wire.close try.wire)
 
-expire :: Net -> Attempt -> Aff Unit
-expire net try = do
-  delay (Milliseconds 20000.0)
-  liftEffect do
-    isOpen <- Ref.read try.isOpen
-    isOver <- Ref.read net.isOver
-    when (isOver || not isOpen) (Wire.close try.wire)
+expire :: Net -> String -> Attempt -> Aff Unit
+expire net id try = do
+  delay (Milliseconds 10000.0)
+  liftEffect (unlessOpen (during net suspect))
+  delay (Milliseconds 12000.0)
+  liftEffect (unlessOpen (Wire.close try.wire))
+  delay (Milliseconds 45000.0)
+  liftEffect (during net forgive)
+  where
+  unlessOpen effect = Ref.read try.isOpen >>= flip unless effect
+
+  suspect = do
+    links <- Ref.read net.links
+    Ref.read try.peer >>= traverse_ \peer -> unless (Map.member peer links) do
+      Ref.modify_ (Map.insert peer id) net.blocked
+      tellBlocked net
+
+  forgive = do
+    Ref.modify_ (Map.filter (_ /= id)) net.blocked
+    tellBlocked net
+
+tellBlocked :: Net -> Effect Unit
+tellBlocked net = Ref.read net.blocked >>= net.handlers.onBlocked <<< not <<< Map.isEmpty
+
+hurry :: Net -> Effect Unit
+hurry net = do
+  isHurrying <- Ref.read net.isHurrying
+  unless isHurrying do
+    Ref.write true net.isHurrying
+    launchAff_ do
+      delay (Milliseconds 800.0)
+      liftEffect (Ref.write false net.isHurrying)
+      lines <- liftEffect (Ref.read net.lines)
+      for_ lines \line -> liftEffect $ launchAff_ do
+        offers <- gather net 2
+        liftEffect (during net (Socket.send (Tracker.announce net.place false offers) line.socket))
+        delay (Milliseconds 30000.0)
+        liftEffect (traverse_ (forget net <<< _.id) offers)
 
 begin :: Net -> String -> Ref (Maybe String) -> Effect Attempt
 begin net id peer = do
   isOpen <- Ref.new false
   holder <- Ref.new Nothing
-  wire <- Wire.create finders
+  wire <- Wire.create finders net.relays
     { onOpen: do
         Ref.write true isOpen
         during net $ withBoth holder \wire from -> linked net from { id, wire }
@@ -217,6 +257,7 @@ begin net id peer = do
         when (map _.id current == Just id) do
           Ref.modify_ (Map.delete from) net.links
           net.handlers.onLeave from
+          hurry net
     }
   Ref.write (Just wire) holder
   pure { wire, peer, isOpen }
@@ -247,4 +288,6 @@ linked net peer link = do
   where
   keep links = do
     Ref.write (Map.insert peer link links) net.links
+    Ref.modify_ (Map.delete peer) net.blocked
+    tellBlocked net
     Ref.read net.outgoing >>= flip Wire.feed link.wire

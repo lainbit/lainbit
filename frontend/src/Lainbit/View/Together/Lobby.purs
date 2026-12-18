@@ -10,6 +10,7 @@ import Lainbit.Dom (onEdit)
 import Lainbit.Dom.Event (preventing)
 import Lainbit.Route (Route(..), navigate)
 import Lainbit.Together.Cipher (randomCode)
+import Lainbit.Together.Relay as Relay
 import Lainbit.Together.Room as Room
 import Lainbit.Together.Session as Session
 import Lainbit.Together.Wire (isSupported)
@@ -43,6 +44,7 @@ mkLobby = do
         enter room { name: trim name, tone }
 
     useEffect code do
+      Relay.warm
       saved <- Session.loadSelf
       setName saved.name
       setTone saved.tone

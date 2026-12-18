@@ -64,14 +64,15 @@ type Scene =
   }
 
 scene :: Scene -> JSX
-scene { session: session@{ room, inReach, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, shown } = R.header
+scene { session: session@{ room, inReach, isBlocked, speaking, isVoiceDenied, isCameraDenied, faces }, moment, invite, copied, link, quit, grove, film, question, doing, shown } = R.header
   { id: sceneId
   , className: "together-scene" <> if mode == Island then "" else " is-focused"
   , children:
       [ R.button { type: "button", className: "together-leave", title: words.leave, _aria: Object.singleton "label" words.leave, onClick: handler_ quit, children: [ Icon.chevron, R.text words.leave ] }
       , recordingNote room
     ] <> (if mode == Island then island else focused) <>
-      [ if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
+      [ if isBlocked then R.p { className: "together-hint", role: "status", children: [ R.text words.blocked ] } else empty
+      , if isVoiceDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.voiceDenied ] } else empty
       , if isCameraDenied then R.p { className: "together-hint", role: "alert", children: [ R.text words.cameraDenied ] } else empty
       , hint
       ]

@@ -50,6 +50,8 @@ const styles = (): Promise<unknown> =>
 
 const sources = (): string[] => globSync("src/**/*.ts");
 
+const functions = (): string[] => globSync("api/*.ts");
+
 const foreign = (): Promise<unknown> =>
   esbuild.build({
     entryPoints: sources().filter((file) => !file.endsWith(".d.ts")),
@@ -60,13 +62,13 @@ const foreign = (): Promise<unknown> =>
   });
 
 const ffi = async (): Promise<void> => {
-  run("oxfmt", ...sources());
+  run("oxfmt", ...functions(), ...sources());
   run("tsrs", "-p", "tsconfig.json");
   await foreign();
 };
 
 const check = async (): Promise<void> => {
-  run("oxfmt", "--check", "build.ts", ...sources());
+  run("oxfmt", "--check", "build.ts", ...functions(), ...sources());
   run("tsrs", "-p", "tsconfig.json");
   await foreign();
   run("spago", "build");

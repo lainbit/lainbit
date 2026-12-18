@@ -6,6 +6,7 @@ import Control.Promise (Promise, toAffE)
 import Effect (Effect)
 import Effect.Aff (Aff)
 import Lainbit.Together.Media (Incoming, Outgoing)
+import Lainbit.Together.Relay (Relay)
 
 foreign import data Wire :: Type
 
@@ -18,7 +19,7 @@ type Handlers =
 
 foreign import isSupported :: Boolean
 
-foreign import create :: Array String -> Handlers -> Effect Wire
+foreign import create :: Array String -> Array Relay -> Handlers -> Effect Wire
 
 foreign import offerImpl :: Wire -> Effect (Promise String)
 

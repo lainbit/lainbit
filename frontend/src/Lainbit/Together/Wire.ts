@@ -6,6 +6,7 @@ type Wire = {
   lanes: RTCRtpTransceiver[];
   outgoing: Outgoing;
   isCaller: boolean;
+  awaited: RTCIceCandidateType;
 };
 
 type Incoming = {
@@ -14,6 +15,8 @@ type Incoming = {
   picture: MediaStream;
   camera: MediaStream;
 };
+
+type Relay = { urls: string[]; username: string; credential: string };
 
 type Handlers = {
   onOpen: () => void;
@@ -26,7 +29,7 @@ const patience = 2500;
 
 const grace = 120;
 
-const gathered = (connection: RTCPeerConnection): Promise<string> =>
+const gathered = ({ connection, awaited }: Wire): Promise<string> =>
   new Promise((resolve) => {
     let last: ReturnType<typeof setTimeout> | undefined;
 
@@ -39,7 +42,7 @@ const gathered = (connection: RTCPeerConnection): Promise<string> =>
     const timer = setTimeout(finish, patience);
 
     connection.addEventListener("icecandidate", ({ candidate }) => {
-      if (candidate?.type === "srflx") {
+      if (candidate?.type === awaited) {
         last ??= setTimeout(finish, grace);
       }
     });
@@ -161,52 +164,53 @@ const openLanes = (wire: Wire, signal: RTCDataChannel, handlers: Handlers): void
 
 export const isSupported = typeof globalThis.RTCPeerConnection === "function";
 
-export const create = (servers: string[]) => (handlers: Handlers) => (): Wire => {
-  const connection = new RTCPeerConnection({ iceServers: [{ urls: servers }] });
-  const channel = connection.createDataChannel("lainbit", { negotiated: true, id: 0 });
-  const signal = connection.createDataChannel("lanes", { negotiated: true, id: 1 });
-  const wire: Wire = {
-    connection,
-    channel,
-    lanes: [],
-    outgoing: { voice: null, screen: null, camera: null },
-    isCaller: false,
+export const create =
+  (finders: string[]) => (relays: Relay[]) => (handlers: Handlers) => (): Wire => {
+    const connection = new RTCPeerConnection({ iceServers: [{ urls: finders }, ...relays] });
+    const channel = connection.createDataChannel("lainbit", { negotiated: true, id: 0 });
+    const signal = connection.createDataChannel("lanes", { negotiated: true, id: 1 });
+    const wire: Wire = {
+      connection,
+      channel,
+      lanes: [],
+      outgoing: { voice: null, screen: null, camera: null },
+      isCaller: false,
+      awaited: relays.length > 0 ? "relay" : "srflx",
+    };
+
+    channel.addEventListener("open", () => handlers.onOpen());
+    channel.addEventListener("close", () => handlers.onClose());
+    channel.addEventListener("message", (event: MessageEvent) => {
+      if (typeof event.data === "string") {
+        handlers.onText(event.data)();
+      }
+    });
+    connection.addEventListener("connectionstatechange", () => {
+      if (connection.connectionState === "failed") {
+        handlers.onClose();
+      }
+    });
+
+    openLanes(wire, signal, handlers);
+
+    return wire;
   };
-
-  channel.addEventListener("open", () => handlers.onOpen());
-  channel.addEventListener("close", () => handlers.onClose());
-  channel.addEventListener("message", (event: MessageEvent) => {
-    if (typeof event.data === "string") {
-      handlers.onText(event.data)();
-    }
-  });
-  connection.addEventListener("connectionstatechange", () => {
-    if (connection.connectionState === "failed") {
-      handlers.onClose();
-    }
-  });
-
-  openLanes(wire, signal, handlers);
-
-  return wire;
-};
 
 export const offerImpl = (wire: Wire) => async (): Promise<string> => {
   const { connection } = wire;
 
   wire.isCaller = true;
   await connection.setLocalDescription(await connection.createOffer());
-  return gathered(connection);
+  return gathered(wire);
 };
 
-export const answerImpl =
-  (sdp: string) =>
-  ({ connection }: Wire) =>
-  async (): Promise<string> => {
-    await connection.setRemoteDescription({ type: "offer", sdp });
-    await connection.setLocalDescription(await connection.createAnswer());
-    return gathered(connection);
-  };
+export const answerImpl = (sdp: string) => (wire: Wire) => async (): Promise<string> => {
+  const { connection } = wire;
+
+  await connection.setRemoteDescription({ type: "offer", sdp });
+  await connection.setLocalDescription(await connection.createAnswer());
+  return gathered(wire);
+};
 
 export const acceptImpl =
   (sdp: string) =>

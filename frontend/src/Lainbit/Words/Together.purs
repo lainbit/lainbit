@@ -29,6 +29,7 @@ type Words =
   , leave :: String
   , looking :: String
   , offline :: String
+  , blocked :: String
   , you :: String
   , wave :: String
   , answered :: String
@@ -107,6 +108,7 @@ pt =
   , invited: "Link copiado"
   , leave: "Sair da sala"
   , looking: "Abrindo a sala…"
+  , blocked: "A rede de um de vocês está bloqueando a conexão. Continuo tentando, mas trocar o Wi-Fi pelo 4G costuma resolver."
   , offline: "A internet oscilou e ninguém novo consegue entrar por enquanto."
   , you: "Você"
   , wave: "Acenar para a sala"
@@ -183,6 +185,7 @@ en =
   , invited: "Link copied"
   , leave: "Leave room"
   , looking: "Opening the room…"
+  , blocked: "The network on one side is blocking the connection. I keep trying, but switching from Wi-Fi to mobile data usually fixes it."
   , offline: "The connection wobbled and nobody new can join for now."
   , you: "You"
   , wave: "Wave to the room"

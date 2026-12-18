@@ -42,6 +42,7 @@ type Session =
   { code :: String
   , room :: Room
   , inReach :: Boolean
+  , isBlocked :: Boolean
   , pictures :: Map String Stream
   , faces :: Map String Stream
   , speaking :: Set String

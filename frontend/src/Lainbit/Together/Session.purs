@@ -51,7 +51,7 @@ enter code { name, tone } = do
     since <- now
     pulse <- setInterval 1000 tick
     unhook <- onWindow "pagehide" (const leave)
-    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
+    Ref.write (Just { session: { code, room: Room.fresh { self, name, tone, since }, inReach: false, isBlocked: false, pictures: Map.empty, faces: Map.empty, speaking: Set.empty, isVoiceDenied: false, isCameraDenied: false }, mesh: Nothing, pulse, unhook, voice: Nothing, hushVoice: pure unit, screen: Nothing, camera: Nothing, heard: Map.empty, tape: Nothing, asking: Set.empty }) live
     tell
     pure self
   mesh <- Mesh.join { code, self } (handlers self)
@@ -77,6 +77,7 @@ handlers self =
       change (Room.part peer)
   , onMedia: \peer incoming -> mine (Stage.hear peer incoming)
   , onReach: \inReach -> mine (revise _ { inReach = inReach })
+  , onBlocked: \isBlocked -> mine (withLive \{ session } -> when (session.isBlocked /= isBlocked) (revise _ { isBlocked = isBlocked }))
   , onText: \peer text -> mine (traverse_ (receive peer) (Room.decode text))
   }
   where
