@@ -25,8 +25,8 @@ import Lainbit.Stage as Stage
 import Lainbit.Storage (Key)
 import Lainbit.Storage as Storage
 import Lainbit.Types (Topic)
-import Lainbit.View.Drills.Subjects (Look, bears, counted, goal, lookOf, mixedTile, sceneView, subjectTile, thousands)
-import Lainbit.View.Exam.Paper (Mark(..), paperUnder)
+import Lainbit.View.Drills.Subjects (Look, bears, counted, goal, lookOf, mixedTile, subjectTile, thousands)
+import Lainbit.View.Exam.Paper (Mark(..), choices, lined, passages)
 import Lainbit.View.Exam.Questions (addCard)
 import Lainbit.View.Icon as Icon
 import Lainbit.View.Select (Align(..), select)
@@ -365,7 +365,25 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
       _ | isNothing questions || (isNothing question && not (Array.null waiting)) -> R.p { className: "muted", children: [ R.text "Carregando as questões…" ] }
       Nothing | onlyWrong -> nothingHere "Nenhuma errada por aqui. Boa!"
       Nothing -> nothingHere "Nenhuma questão com esses filtros."
-      Just q -> paperUnder (headingOf q) { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: verdict q }
+      Just q -> R.article
+        { key: q.id
+        , className: "drill-question" <> (if Bank.isJudgement q then " is-judgement" else "")
+        , children:
+            [ R.div { className: "drill-reading", children: [ headingOf q, passages q.support ] <> (if isLong q then [] else asking q) }
+            , R.div
+                { className: "drill-answer"
+                , children:
+                    (if isLong q then asking q else [])
+                      <> [ choices { question: q, markOf: markOf q, locked: isJust picked, onPick: choose q, beside: const empty, after: empty }, verdict q ]
+                }
+            ]
+        }
+
+    asking q = [ R.p { className: "question-statement", children: lined q.statement }, passages q.below ]
+
+    isLong q = Array.any (isJust <<< _.image) support || sum (map (maybe 0 String.length <<< _.text) support) > 420
+      where
+      support = fromMaybe [] q.support
 
     nothingHere line = R.div
       { className: "drill-nothing"
@@ -402,9 +420,10 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
             ]
         }
       Just letter -> R.div
-        { className: "question-verdict"
+        { className: "drill-verdict" <> (if letter == q.answer then " is-right" else " is-wrong")
         , children:
-            [ R.p
+            [ art "bit"
+            , R.p
                 { className: "drill-words"
                 , children:
                     [ R.strong_ [ R.text (if letter == q.answer then "Acertou!" else "Não foi dessa vez") ]
@@ -458,17 +477,22 @@ mkDrills = component "Drills" \{ topic: place, catalog, today, onError, onSaved,
     trainingView = R.div
       { className: "exam drill-training " <> look.tone
       , children:
-          [ R.a { className: "drill-back", href: href (Drills ""), children: [ Icon.chevron, R.text "Disciplinas" ] }
-          , R.header
-              { className: "drill-top"
+          [ R.header
+              { className: "cover drill-strip"
               , children:
-                  [ sceneView (prop look.scene)
-                  , R.div { className: "drill-words", children: [ R.h1_ [ R.text name ], R.span_ [ R.text progress ] ] }
-                  , bears today mine
+                  [ edge
+                  , R.div
+                      { className: "drill-pair"
+                      , _aria: Object.singleton "hidden" "true"
+                      , children: [ prop look.scene, art "bit" ]
+                      }
+                  , R.a { className: "drill-back", href: href (Drills ""), children: [ Icon.chevron, R.text "Disciplinas" ] }
+                  , R.h1_ [ R.text name ]
+                  , R.p_ [ R.text progress ]
                   ]
               }
-          , filters
-          , R.div { id: "drill-question", className: "drills", children: [ body ] }
+          , R.div { className: "drill-tools", children: [ filters, bears today mine ] }
+          , R.div { id: "drill-question", className: "drill-stage", children: [ body ] }
           ]
       }
 

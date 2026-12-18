@@ -1,7 +1,8 @@
 module Lainbit.View.Exam.Paper
   ( Mark(..)
   , paper
-  , paperUnder
+  , choices
+  , passages
   , figureOf
   , lined
   , languageName
@@ -36,24 +37,24 @@ type Props =
   }
 
 paper :: Props -> JSX
-paper props = paperUnder (originOf props.question) props
-
-originOf :: Question -> JSX
-originOf q = R.p { className: "question-origin", children: [ R.text (Bank.sourceName q <> " " <> show q.year <> (if Bank.isJudgement q then ", item " else ", questão ") <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
-
-paperUnder :: JSX -> Props -> JSX
-paperUnder heading { question: q, markOf, locked, onPick, beside, after } = R.article
+paper props@{ question: q, after } = R.article
   { key: q.id
   , className: "question"
   , children:
-      [ heading
-      , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.support) }
+      [ R.p { className: "question-origin", children: [ R.text (Bank.sourceName q <> " " <> show q.year <> (if Bank.isJudgement q then ", item " else ", questão ") <> show q.number <> languageName q.language <> ", " <> Bank.paperName q) ] }
+      , passages q.support
       , R.p { className: "question-statement", children: lined q.statement }
-      , R.div { className: "question-support", children: map pieceOf (fromMaybe [] q.below) }
-      , R.div { className: "options-list", children: Array.mapWithIndex optionOf q.options }
+      , passages q.below
+      , choices props
       , after
       ]
   }
+
+passages :: Maybe (Array Piece) -> JSX
+passages pieces = R.div { className: "question-support", children: map pieceOf (fromMaybe [] pieces) }
+
+choices :: Props -> JSX
+choices { question: q, markOf, locked, onPick, beside } = R.div { className: "options-list", children: Array.mapWithIndex optionOf q.options }
   where
   imageOf index = join (Array.index (fromMaybe [] q.optionImages) index)
 

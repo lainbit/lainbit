@@ -4,7 +4,6 @@ module Lainbit.View.Drills.Subjects
   , lookOf
   , subjectTile
   , mixedTile
-  , sceneView
   , goal
   , bears
   , thousands
@@ -14,7 +13,7 @@ module Lainbit.View.Drills.Subjects
 import Prelude
 
 import Data.Array as Array
-import Data.Maybe (Maybe(..), maybe)
+import Data.Maybe (Maybe(..), isJust, maybe)
 import Data.String.CodeUnits as String
 import Data.Tuple (Tuple(..))
 import Foreign.Object as Object
@@ -91,25 +90,42 @@ goal today answers = R.section
   { className: "drill-goal"
   , children:
       [ R.div
-          { className: "drill-words"
-          , children: [ R.strong_ [ R.text title ], R.span_ [ R.text fact ] ]
+          { className: "drill-goal-head"
+          , children:
+              [ R.div { className: "drill-words", children: [ R.h2_ [ R.text title ], R.span_ [ R.text fact ] ] }
+              , R.p { className: "drill-count", children: [ R.strong_ [ R.text (show done) ], R.text (" de " <> show dailyGoal) ] }
+              ]
           }
-      , bears today answers
+      , R.ol
+          { className: "drill-crowd"
+          , role: "img"
+          , _aria: Object.singleton "label" (show done <> " de " <> show dailyGoal <> " questões hoje")
+          , children: Array.mapWithIndex seat (slotsOf results)
+          }
       ]
   }
   where
-  results = map _.right (Array.filter (\answer -> answer.day == today) answers)
+  results = resultsOn today answers
   done = Array.length results
   rights = Array.length (Array.filter identity results)
+  left = dailyGoal - done
+
   title
-    | done == 0 = "Dez questões por dia"
-    | done < dailyGoal = "Faltam " <> show (dailyGoal - done) <> " para a meta de hoje"
-    | otherwise = "Meta de hoje batida"
+    | done == 0 = "Acorde os dez ursinhos de hoje"
+    | left == 1 = "Falta só um ursinho"
+    | left > 0 = "Faltam " <> show left <> " ursinhos"
+    | otherwise = "Todos acordados, meta batida"
 
   fact
     | done == 0 && streak > 0 = counted streak "dia seguido" "dias seguidos" <> ". Responda uma hoje para continuar."
-    | done == 0 = "Cada resposta acende um ursinho."
-    | otherwise = counted rights "acerto" "acertos" <> " em " <> show done <> (if streak > 1 then ", " <> show streak <> " dias seguidos" else "")
+    | done == 0 = "Cada questão que você responde acorda um."
+    | otherwise = counted rights "acerto" "acertos" <> " hoje" <> (if streak > 1 then ", " <> show streak <> " dias seguidos" else "")
+
+  seat index result = R.li
+    { key: show index
+    , className: "drill-seat" <> markOf result <> (if index == done then " is-next" else "")
+    , children: [ if isJust result then art "bit" else R.span { className: "drill-bear" } ]
+    }
 
   days = Object.fromFoldable (map (\answer -> Tuple answer.day unit) answers)
   streak = maybe 0 (\day -> if studied day then run day else run (day - 1)) (fromIso today)
@@ -120,15 +136,24 @@ bears :: String -> Array Answer -> JSX
 bears today answers = R.div
   { className: "drill-bears"
   , role: "img"
-  , _aria: Object.singleton "label" (show (Array.length results) <> " de " <> show dailyGoal <> " questões hoje")
-  , title: show (Array.length results) <> " de " <> show dailyGoal <> " questões hoje"
-  , children: Array.mapWithIndex bear slots
+  , _aria: Object.singleton "label" label
+  , title: label
+  , children: Array.mapWithIndex (\index result -> R.span { key: show index, className: "drill-bear" <> markOf result }) (slotsOf results)
   }
   where
-  results = map _.right (Array.filter (\answer -> answer.day == today) answers)
+  results = resultsOn today answers
+  label = show (Array.length results) <> " de " <> show dailyGoal <> " questões hoje"
+
+resultsOn :: String -> Array Answer -> Array Boolean
+resultsOn today = map _.right <<< Array.filter (\answer -> answer.day == today)
+
+slotsOf :: Array Boolean -> Array (Maybe Boolean)
+slotsOf results = shown <> Array.replicate (dailyGoal - Array.length shown) Nothing
+  where
   shown = map Just (Array.takeEnd dailyGoal results)
-  slots = shown <> Array.replicate (dailyGoal - Array.length shown) Nothing
-  bear index result = R.span { key: show index, className: "drill-bear" <> maybe "" (if _ then " is-right" else " is-wrong") result }
+
+markOf :: Maybe Boolean -> String
+markOf = maybe "" (if _ then " is-right" else " is-wrong")
 
 counted :: Int -> String -> String -> String
 counted n one many = thousands n <> " " <> (if n == 1 then one else many)
