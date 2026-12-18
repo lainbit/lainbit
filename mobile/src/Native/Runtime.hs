@@ -1,6 +1,7 @@
 module Native.Runtime
   ( App (..)
   , Window (..)
+  , Device (..)
   , Apply
   , Runtime
   , start
@@ -11,6 +12,7 @@ module Native.Runtime
 
 import Control.Exception (bracket_)
 import Control.Monad (unless)
+import Data.ByteString (ByteString)
 import Data.IORef (IORef, newIORef, readIORef, writeIORef)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
@@ -29,6 +31,13 @@ import Native.View
 
 data Window = Window {across :: Double, down :: Double}
   deriving stock (Show, Eq)
+
+data Device = Device
+  { window :: Window
+  , folder :: FilePath
+  , browse :: Text -> IO ()
+  , asset :: Text -> IO ByteString
+  }
 
 data App model msg = App
   { initial :: IO model

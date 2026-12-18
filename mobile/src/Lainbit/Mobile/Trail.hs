@@ -3,7 +3,6 @@ module Lainbit.Mobile.Trail
   ) where
 
 import Data.Maybe (fromMaybe, isJust, listToMaybe)
-import Data.Text (Text)
 import Data.Text qualified as T
 import Lainbit.Mobile.Dress (dress, isLight)
 import Lainbit.Mobile.Footsteps (load)
@@ -34,12 +33,12 @@ import Lainbit.Mobile.Update (retreating, update)
 import Lainbit.Mobile.Writing.Toolbar (suggestions, toolbar)
 import Lainbit.Roadmap (Course (Enem), Topic (..), trackCourse)
 import Lainbit.Study qualified as Study
-import Native.Runtime (App (..), Window (..))
+import Native.Runtime (App (..), Device, Window (..))
 import Native.View
 
-trail :: Window -> FilePath -> (Text -> IO ()) -> App Model Msg
-trail window folder visit =
-  App {initial = load window folder, update = update visit, view, back = retreating, resized = Resize}
+trail :: Device -> App Model Msg
+trail device =
+  App {initial = load device, update = update device, view, back = retreating, resized = Resize}
 
 view :: Model -> View Msg
 view model =

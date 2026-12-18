@@ -6,6 +6,7 @@ module Native.View
   , Spot (..)
   , Extent (..)
   , Framing (..)
+  , Keeping (..)
   , Run (..)
   , bare
   , backed
@@ -37,6 +38,7 @@ module Native.View
   , button
   , field
   , image
+  , sketch
   , hint
   , size
   , bold
@@ -61,6 +63,7 @@ module Native.View
   , turned
   , contain
   , centered
+  , rightward
   , underline
   , struck
   , tint
@@ -202,6 +205,9 @@ data Framing
   | Grounded Double Double
   deriving stock (Show, Eq)
 
+data Keeping = Kept | Passing
+  deriving stock (Show, Eq)
+
 data Prop
   = Text Text
   | Hint Text
@@ -215,7 +221,7 @@ data Prop
   | Grow Double
   | Within Widget
   | Lead Double
-  | Source Text
+  | Source Keeping Text
   | Face Text Double
   | Width Extent
   | Height Extent
@@ -228,6 +234,7 @@ data Prop
   | Turned Double
   | Contain
   | Centered
+  | Trailing
   | Underline
   | Struck
   | Tint Color
@@ -271,6 +278,7 @@ data PropKey
   | KTurned
   | KContain
   | KCentered
+  | KTrailing
   | KUnderline
   | KStruck
   | KTint
@@ -302,7 +310,7 @@ propKey = \case
   Grow _ -> KGrow
   Within _ -> KWithin
   Lead _ -> KLead
-  Source _ -> KSource
+  Source _ _ -> KSource
   Face _ _ -> KFace
   Width _ -> KWidth
   Height _ -> KHeight
@@ -315,6 +323,7 @@ propKey = \case
   Turned _ -> KTurned
   Contain -> KContain
   Centered -> KCentered
+  Trailing -> KTrailing
   Underline -> KUnderline
   Struck -> KStruck
   Tint _ -> KTint
@@ -396,11 +405,12 @@ scroll, slide :: [Attr msg] -> View msg -> View msg
 scroll attrs inner = build Scroll attrs [inner]
 slide attrs inner = build Slide attrs [inner]
 
-label, button, field, image :: [Attr msg] -> Text -> View msg
+label, button, field, image, sketch :: [Attr msg] -> Text -> View msg
 label attrs content = build Label (AProp (Text content) : attrs) []
 button attrs content = build Button (AProp (Text content) : attrs) []
 field attrs content = build Field (AProp (Text content) : attrs) []
-image attrs source = build Image (AProp (Source source) : attrs) []
+image attrs source = build Image (AProp (Source Kept source) : attrs) []
+sketch attrs source = build Image (AProp (Source Passing source) : attrs) []
 
 rich :: [Attr msg] -> [Run] -> View msg
 rich attrs runs = build Label (AProp (Runs runs) : attrs) []
@@ -421,7 +431,7 @@ width, height :: Double -> Attr msg
 width = AProp . Width . Exactly
 height = AProp . Height . Exactly
 
-bold, grow, wide, tall, contain, centered, underline, struck :: Attr msg
+bold, grow, wide, tall, contain, centered, rightward, underline, struck :: Attr msg
 bold = AProp Bold
 grow = stretch 1
 
@@ -431,6 +441,7 @@ wide = AProp (Width Filling)
 tall = AProp (Height Filling)
 contain = AProp Contain
 centered = AProp Centered
+rightward = AProp Trailing
 underline = AProp Underline
 struck = AProp Struck
 

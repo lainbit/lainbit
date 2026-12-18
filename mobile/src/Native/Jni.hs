@@ -14,6 +14,7 @@ module Native.Jni
   , Java (..)
   , Object
   , JavaString
+  , ByteArray
   , IntArray
   , FloatArray
   , Machine
@@ -43,6 +44,7 @@ module Native.Jni
   , ints
   , floats
   , fromJava
+  , bytes
   , machine
   , attached
   ) where
@@ -51,7 +53,9 @@ import Control.Exception (bracket, bracket_)
 import Control.Monad (unless, when, zipWithM_)
 import Control.Monad.IO.Class (MonadIO (..))
 import Control.Monad.Trans.Reader (ReaderT (..))
+import Data.ByteString (ByteString)
 import Data.ByteString qualified as BS
+import Data.ByteString.Internal (create)
 import Data.ByteString.Unsafe (unsafeUseAsCStringLen)
 import Data.IORef (IORef, atomicModifyIORef', newIORef, readIORef)
 import Data.Int (Int32, Int64)
@@ -115,6 +119,7 @@ class Java c where
 
 data Object
 data JavaString
+data ByteArray
 data IntArray
 data FloatArray
 
@@ -124,6 +129,9 @@ instance Java Object where
 
 instance Java JavaString where
   className = "java/lang/String"
+
+instance Java ByteArray where
+  className = "[B"
 
 instance Java IntArray where
   className = "[I"
@@ -386,13 +394,22 @@ array making filling values = withEnv $ \env -> do
   make <- slot env making
   made <- newArray make env (fromIntegral count)
   load <- slot env filling
-  withArray values $ \buffer -> fillArray load env made 0 (fromIntegral count) (castPtr buffer)
+  withArray values $ \buffer -> regionOf load env made 0 (fromIntegral count) (castPtr buffer)
   pure (Ref made)
   where
     count = length values
 
 fromJava :: Ref JavaString -> Jni Text
 fromJava (Ref raw) = withEnv (rawText raw)
+
+bytes :: Ref ByteArray -> Jni ByteString
+bytes (Ref raw)
+  | raw == nullPtr = pure BS.empty
+  | otherwise = withEnv $ \env -> do
+      measure <- slot env GetArrayLength
+      count <- lengthOf measure env raw
+      copy <- slot env GetByteArrayRegion
+      create (fromIntegral count) (regionOf copy env raw 0 count . castPtr)
 
 machine :: Jni Machine
 machine = withEnv $ \env -> do
@@ -422,7 +439,7 @@ rawText raw env
   | raw == nullPtr = pure mempty
   | otherwise = do
       measure <- slot env GetStringLength
-      count <- stringLength measure env raw
+      count <- lengthOf measure env raw
       allocaBytes (2 * fromIntegral count) $ \into -> do
         f <- slot env GetStringRegion
         stringRegion f env raw 0 count into
@@ -513,8 +530,10 @@ data Entry
   | GetStaticObjectField
   | NewString
   | GetStringLength
+  | GetArrayLength
   | NewIntArray
   | NewFloatArray
+  | GetByteArrayRegion
   | SetIntArrayRegion
   | SetFloatArrayRegion
   | GetJavaVM
@@ -553,8 +572,10 @@ position = \case
   GetStaticObjectField -> 145
   NewString -> 163
   GetStringLength -> 164
+  GetArrayLength -> 171
   NewIntArray -> 179
   NewFloatArray -> 181
+  GetByteArrayRegion -> 200
   SetIntArrayRegion -> 211
   SetFloatArrayRegion -> 213
   GetJavaVM -> 219
@@ -609,7 +630,7 @@ foreign import ccall "dynamic"
   newArray :: FunPtr (Env -> Int32 -> IO Raw) -> Env -> Int32 -> IO Raw
 
 foreign import ccall "dynamic"
-  fillArray
+  regionOf
     :: FunPtr (Env -> Raw -> Int32 -> Int32 -> Ptr () -> IO ())
     -> Env
     -> Raw
@@ -650,7 +671,7 @@ foreign import ccall "dynamic"
   newString :: FunPtr (Env -> Ptr Word8 -> Int32 -> IO Raw) -> Env -> Ptr Word8 -> Int32 -> IO Raw
 
 foreign import ccall "dynamic"
-  stringLength :: FunPtr (Env -> Raw -> IO Int32) -> Env -> Raw -> IO Int32
+  lengthOf :: FunPtr (Env -> Raw -> IO Int32) -> Env -> Raw -> IO Int32
 
 foreign import ccall "dynamic"
   stringRegion

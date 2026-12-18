@@ -82,8 +82,8 @@ library
                          Native.Android.Picture
                          Native.Android.State
                          Lainbit.Mobile.Android
-        build-depends:   bytestring
     build-depends:    base >=4.18 && <5
+                    , bytestring
                     , containers
                     , lainbit-core
                     , lainbit-storage

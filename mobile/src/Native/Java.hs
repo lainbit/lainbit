@@ -203,6 +203,9 @@ edit = Method "edit"
 openAsset :: Method AssetManager (Text -> Jni (Ref InputStream))
 openAsset = Method "open"
 
+readAllBytes :: Method InputStream (Jni (Ref ByteArray))
+readAllBytes = Method "readAllBytes"
+
 closeStream :: Method InputStream (Jni ())
 closeStream = Method "close"
 

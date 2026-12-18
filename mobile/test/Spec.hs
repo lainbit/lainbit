@@ -41,7 +41,7 @@ import Lainbit.Roadmap (Topic (..), Track (..))
 import Lainbit.Srs (Grade (..))
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
-import Native.Runtime (App (..), Window (..))
+import Native.Runtime (App (..), Device (..), Window (..))
 import Native.View hiding (Place)
 import Test.Hspec
 
@@ -110,7 +110,7 @@ keysIn node = maybe id (:) node.key (concatMap keysIn node.children)
 main :: IO ()
 main = hspec $ do
   let window = Window {across = 412, down = 915}
-      app = trail window "." (const (pure ()))
+      app = trail Device {window, folder = ".", browse = const (pure ()), asset = const (pure mempty)}
       steps =
         foldl
           (\model msg -> model >>= app.update msg)

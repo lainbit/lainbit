@@ -38,7 +38,7 @@ import Lainbit.Roadmap (Status (..), Topic (..))
 import Lainbit.Store (exclusively, loadPages, trashPage, validName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
-import Native.Runtime (Window (..))
+import Native.Runtime (Device (browse), Window (..))
 
 retreating :: Model -> Maybe Msg
 retreating model
@@ -48,8 +48,8 @@ retreating model
   | length model.screens > 1 = Just Back
   | otherwise = Nothing
 
-update :: (Text -> IO ()) -> Msg -> Model -> IO Model
-update visit msg model = case msg of
+update :: Device -> Msg -> Model -> IO Model
+update device msg model = case msg of
   Go screen -> leave model >>= remember . charting . visiting screen
   Tab screen -> leave model >>= \left -> charting <$> freshen left {screens = [screen]}
   ShowAnswer -> pure model {session = revealing model.session}
@@ -95,7 +95,7 @@ update visit msg model = case msg of
      in reviseWith model topic (if finished then changed {mark = Just Done} else changed)
   MarkAs mark topic -> reviseWith model topic (Study.marked mark topic model.progress)
   Restart topic -> reviseWith model topic Study.restarted
-  Visit address -> model <$ visit address
+  Visit address -> model <$ device.browse address
   Choose choice -> do
     named <- settled model
     pure
@@ -225,7 +225,7 @@ update visit msg model = case msg of
         , screens = if null staying then [Library] else staying
         }
   where
-    again = update visit
+    again = update device
     charting now
       | take 1 now.screens == [Atlas] =
           now {charted = chart (max 290 (now.window.across - 40)) (map pageInfo now.pages)}

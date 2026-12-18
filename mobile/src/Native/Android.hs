@@ -49,7 +49,17 @@ import Native.Jni
   , runJni
   , static
   )
-import Native.Runtime (App, Apply, Runtime, Window (..), dispatch, resize, retreat, start)
+import Native.Runtime
+  ( App
+  , Apply
+  , Device (..)
+  , Runtime
+  , Window (..)
+  , dispatch
+  , resize
+  , retreat
+  , start
+  )
 import Native.View (Contact (..), Signal (..))
 
 type JObject = Raw
@@ -63,7 +73,7 @@ data Session = Session
   }
 
 open
-  :: Env -> JObject -> JString -> (Window -> FilePath -> (Text -> IO ()) -> App model msg) -> IO Session
+  :: Env -> JObject -> JString -> (Device -> App model msg) -> IO Session
 open env this folder app = do
   cache <- newCache
   (activity, scale, window, path, vm) <- runJni cache env . framed $ do
@@ -83,7 +93,14 @@ open env this folder app = do
   let stage =
         Stage {cache, activity, scale, lives, top, bars, faces, pictures, requested, downloads, arrived}
   downloader <- forkOS (download stage vm)
-  runtime <- start (app window (T.unpack path) (onStage stage env . browse stage)) (perform stage env)
+  let device =
+        Device
+          { window
+          , folder = T.unpack path
+          , browse = onStage stage env . visit stage
+          , asset = onStage stage env . readAsset stage
+          }
+  runtime <- start (app device) (perform stage env)
   pure Session {stage, runtime, downloader}
 
 close :: Env -> Session -> IO ()
@@ -114,8 +131,8 @@ perform stage env = traverse_ $ \op -> onStage stage env $ case op of
   Destroy node -> destroy stage node
   Root node -> root stage node
 
-browse :: Stage -> Text -> Jni ()
-browse stage address = do
+visit :: Stage -> Text -> Jni ()
+visit stage address = do
   uri <- static parse address
   new intent "android.intent.action.VIEW" uri >>= call stage.activity startActivity
 

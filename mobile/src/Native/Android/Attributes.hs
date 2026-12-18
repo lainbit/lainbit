@@ -52,13 +52,14 @@ assign stage prop live = case prop of
     constant ellipsisAtEnd >>= call (label live) setEllipsize
   Limit points | isText live -> call (label live) textMaxWidth (pixels stage points)
   Balance | isText live -> call (label live) setBreakStrategy balancedBreaks
+  Trailing | isText live -> call (label live) textGravity topTrailing
   Centered
     | isText live -> call (label live) textGravity center
     | live.kind `elem` [Column, Row] -> call (linear live) linearGravity center
   Caret offset revision | live.kind == Field && live.caretRevision /= Just revision -> do
     void (change (\l -> l {caretRevision = Just revision}))
     call (entryOf live) edit (fromIntegral offset)
-  Source source | live.kind == Image -> display stage source live
+  Source keeping source | live.kind == Image -> display stage keeping source live
   Contain | live.kind == Image -> fitting (imageView live) fitCenter
   Crop framing | live.kind == Image -> do
     shown <- change (\l -> l {crop = Just framing})
@@ -117,6 +118,7 @@ unassign stage key live = case key of
     call (label live) setEllipsize nil
   KLimit | isText live -> call (label live) textMaxWidth maxBound
   KBalance | isText live -> call (label live) setBreakStrategy simpleBreaks
+  KTrailing | isText live -> call (label live) textGravity topLeading
   KCentered -> case live.kind of
     Button -> call (label live) textGravity center
     Row -> call (linear live) linearGravity centerVertical

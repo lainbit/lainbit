@@ -27,7 +27,7 @@ import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
 import Lainbit.Notes (PageName)
 import Lainbit.Store (exclusively, loadExam, loadPages, loadProgress, openStore, saveExam)
 import Lainbit.Study qualified as Study
-import Native.Runtime (Window (..))
+import Native.Runtime (Device (..))
 import Text.Read (readMaybe)
 
 data Saved = Saved Int [(Text, Text)] [(Text, Watch)]
@@ -36,8 +36,8 @@ data Saved = Saved Int [(Text, Text)] [(Text, Watch)]
 data Footsteps = Footsteps [PageName] [PageName] Bool
   deriving stock (Show, Read)
 
-load :: Window -> FilePath -> IO Model
-load window folder = do
+load :: Device -> IO Model
+load device = do
   store <- openStore folder
   progress <- loadProgress store
   exam <- loadExam store
@@ -46,7 +46,7 @@ load window folder = do
   settings <- recalled standard (preferences folder)
   (today, _) <- moment
   freshen
-    (open window (Just store) today progress)
+    (open device.window (Just store) today progress)
       { recent
       , exam
       , opened = Set.fromList opened
@@ -58,6 +58,8 @@ load window folder = do
       , teachers = Map.fromList teachers
       , watches = Map.fromList watches
       }
+  where
+    folder = device.folder
 
 beginning :: Start -> Screen
 beginning = \case

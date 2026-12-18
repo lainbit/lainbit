@@ -12,6 +12,7 @@ module Native.Android.Constants
   , centerVertical
   , center
   , topLeading
+  , topTrailing
   , simpleBreaks
   , balancedBreaks
   , wrapping
@@ -51,11 +52,12 @@ gravityTrailing = 0x800005
 gravityTop = 48
 gravityBottom = 80
 
-centerHorizontal, centerVertical, center, topLeading :: Int32
+centerHorizontal, centerVertical, center, topLeading, topTrailing :: Int32
 centerHorizontal = 1
 centerVertical = 16
 center = 17
 topLeading = 0x800033
+topTrailing = 0x800035
 
 simpleBreaks, balancedBreaks :: Int32
 simpleBreaks = 0

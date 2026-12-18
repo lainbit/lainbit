@@ -5,6 +5,7 @@ module Native.Android.Picture
   , fitting
   , frameImage
   , resized
+  , readAsset
   , download
   , drain
   ) where
@@ -12,6 +13,7 @@ module Native.Android.Picture
 import Control.Concurrent.Chan (readChan, writeChan)
 import Control.Monad (forever, unless, void, when)
 import Control.Monad.IO.Class (MonadIO (..))
+import Data.ByteString (ByteString)
 import Data.Foldable (for_)
 import Data.IORef (atomicModifyIORef', modifyIORef', readIORef)
 import Data.Int (Int32)
@@ -28,6 +30,7 @@ import Native.Jni
   , Machine
   , Ref
   , attached
+  , bytes
   , call
   , constant
   , framed
@@ -39,10 +42,13 @@ import Native.Jni
   , static
   , upcast
   )
-import Native.View (Framing (..))
+import Native.View (Framing (..), Keeping (..))
 
-display :: Stage -> Text -> Live -> Jni ()
-display stage source live
+display :: Stage -> Keeping -> Text -> Live -> Jni ()
+display stage keeping source live
+  | keeping == Passing = do
+      void (update stage live (\l -> l {wanted = Nothing, bitmap = nil}))
+      openedAsset stage source >>= decoded >>= call (imageView live) setImageBitmap
   | "http" `T.isPrefixOf` source = do
       waiting <- update stage live (\l -> l {wanted = Just source})
       known <- liftIO (readIORef stage.pictures)
@@ -108,18 +114,27 @@ asset stage path = do
   maybe load pure (Map.lookup path known)
   where
     load = do
-      assets <- call stage.activity getAssets
-      bitmap <- call assets openAsset path >>= decoded
+      bitmap <- openedAsset stage path >>= decoded >>= kept
       unless (isNil bitmap) $ liftIO (modifyIORef' stage.pictures (Map.insert path bitmap))
       pure bitmap
+
+openedAsset :: Stage -> Text -> Jni (Ref InputStream)
+openedAsset stage path = call stage.activity getAssets >>= \assets -> call assets openAsset path
+
+readAsset :: Stage -> Text -> Jni ByteString
+readAsset stage path = do
+  stream <- openedAsset stage path
+  if isNil stream
+    then pure mempty
+    else (call stream readAllBytes >>= bytes) <* call stream closeStream
 
 decoded :: Ref InputStream -> Jni (Ref Bitmap)
 decoded stream
   | isNil stream = pure nil
-  | otherwise = do
-      bitmap <- static decodeStream stream
-      call stream closeStream
-      if isNil bitmap then pure nil else global bitmap
+  | otherwise = static decodeStream stream <* call stream closeStream
+
+kept :: Ref Bitmap -> Jni (Ref Bitmap)
+kept bitmap = if isNil bitmap then pure nil else global bitmap
 
 request :: Stage -> Text -> Jni ()
 request stage address = liftIO $ do
@@ -132,7 +147,7 @@ download stage vm = attached vm $ \env -> forever $ do
   address <- readChan stage.downloads
   runJni stage.cache env . framed $ do
     link <- new url address
-    bitmap <- if isNil link then pure nil else call link openStream >>= decoded
+    bitmap <- if isNil link then pure nil else call link openStream >>= decoded >>= kept
     unless (isNil bitmap) $ do
       liftIO (atomicModifyIORef' stage.arrived (\waiting -> ((address, bitmap) : waiting, ())))
       call stage.activity runOnUiThread (upcast stage.activity)
