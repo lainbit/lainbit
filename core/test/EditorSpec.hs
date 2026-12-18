@@ -1,5 +1,6 @@
 module EditorSpec (spec) where
 
+import Data.Foldable (forM_)
 import Data.Maybe (isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -17,7 +18,7 @@ import Lainbit.Editor
   , update
   )
 import Lainbit.Editor qualified as Editor
-import Lainbit.Format (Style (Bold))
+import Lainbit.Format (Kind (..), Style (Bold), body, kindOf, prefix)
 import Lainbit.Keymap (Key (..), KeyPress (..), keymap)
 import Lainbit.Markup (Token (..), tokenize)
 import Lainbit.Outline (Block (Block), normalize)
@@ -119,6 +120,16 @@ spec = do
     it "splits bold, math and links" $
       tokenize "a **b** $x^2$ [[Álgebra]]"
         `shouldBe` [Plain "a ", Strong "b", Plain " ", Math "x^2", Plain " ", PageLink "Álgebra"]
+
+  describe "Format" $ do
+    it "reads each kind of block and gives its text back" $
+      forM_ [Bullet, Number "12", Toggle, Title, Subtitle, Heading, Quote, Callout, Task, Done] $ \kind -> do
+        kindOf (prefix kind <> "a") `shouldBe` kind
+        body (prefix kind <> "a") `shouldBe` "a"
+
+    it "keeps years and prices as plain text" $
+      map kindOf ["2026. fim", "1.5", ". a"] `shouldBe` [Paragraph, Paragraph, Paragraph]
+
 
   describe "Search" $
     it "ignores accents and case" $

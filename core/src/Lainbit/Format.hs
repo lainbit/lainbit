@@ -2,6 +2,8 @@ module Lainbit.Format
   ( Kind (..)
   , prefix
   , kindOf
+  , isItem
+  , isSameKind
   , body
   , turnInto
   , flipTask
@@ -19,30 +21,67 @@ module Lainbit.Format
   , codeBlock
   ) where
 
+import Control.Applicative ((<|>))
+import Control.Monad (guard)
 import Data.Char (isDigit)
 import Data.List (find)
-import Data.Maybe (fromMaybe, isJust)
+import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
 import Data.Text (Text)
 import Data.Text qualified as T
 import Text.Read (readMaybe)
 
-data Kind = Paragraph | Bullet | Title | Subtitle | Quote | Task | Done
-  deriving stock (Show, Eq, Enum, Bounded)
+data Kind
+  = Paragraph
+  | Bullet
+  | Number Text
+  | Toggle
+  | Title
+  | Subtitle
+  | Heading
+  | Quote
+  | Callout
+  | Task
+  | Done
+  deriving stock (Show, Eq)
 
 prefix :: Kind -> Text
 prefix = \case
   Paragraph -> ""
   Bullet -> "- "
+  Number digits -> digits <> ". "
+  Toggle -> "+ "
   Title -> "# "
   Subtitle -> "## "
+  Heading -> "### "
   Quote -> "> "
+  Callout -> "> [!note] "
   Task -> "TODO "
   Done -> "DONE "
 
 kindOf :: Text -> Kind
-kindOf source = fromMaybe Paragraph (find matches [Bullet ..])
+kindOf source =
+  fromMaybe
+    Paragraph
+    (find matches [Bullet, Toggle, Title, Subtitle, Heading, Callout, Quote, Task, Done] <|> numbered)
   where
     matches kind = prefix kind `T.isPrefixOf` source
+    numbered = do
+      let (digits, rest) = T.span isDigit source
+      guard (not (T.null digits) && T.length digits < 4 && ". " `T.isPrefixOf` rest)
+      pure (Number digits)
+
+isItem :: Kind -> Bool
+isItem = \case
+  Bullet -> True
+  Number _ -> True
+  Toggle -> True
+  Task -> True
+  Done -> True
+  _ -> False
+
+isSameKind :: Kind -> Kind -> Bool
+isSameKind (Number _) (Number _) = True
+isSameKind one other = one == other
 
 body :: Text -> Text
 body source = T.drop (T.length (prefix (kindOf source))) source
@@ -60,10 +99,22 @@ cycleTask source = case kindOf source of
   _ -> prefix Task <> source
 
 autoformat :: Text -> Text
-autoformat source
-  | Just rest <- T.stripPrefix "[] " source = prefix Task <> rest
-  | Just rest <- T.stripPrefix "[ ] " source = prefix Task <> rest
-  | otherwise = source
+autoformat source = fromMaybe source (listToMaybe (mapMaybe translate shorthands))
+  where
+    translate (typed, kind) = (prefix kind <>) <$> T.stripPrefix typed source
+    shorthands =
+      [ ("[] ", Task)
+      , ("[ ] ", Task)
+      , ("[x] ", Done)
+      , ("- [] ", Task)
+      , ("- [ ] ", Task)
+      , ("- [x] ", Done)
+      , ("* ", Bullet)
+      , ("1) ", Number "1")
+      , ("\" ", Quote)
+      , (">> ", Toggle)
+      , ("! ", Callout)
+      ]
 
 data Continuation = Continuation
   { next :: Text
@@ -73,18 +124,15 @@ data Continuation = Continuation
 
 continuing :: Text -> Maybe Continuation
 continuing source = case kindOf source of
-  Bullet -> Just (Continuation (prefix Bullet) bare)
-  Task -> Just (Continuation (prefix Task) bare)
-  Done -> Just (Continuation (prefix Task) bare)
-  _ -> numbered
+  Bullet -> following Bullet
+  Toggle -> following Toggle
+  Task -> following Task
+  Done -> following Task
+  Number digits ->
+    following (Number (maybe digits (T.pack . show . (+ 1)) (readMaybe (T.unpack digits) :: Maybe Int)))
+  _ -> Nothing
   where
-    bare = T.null (body source)
-
-    numbered = do
-      let (digits, rest) = T.breakOn ". " source
-      number <- if T.all isDigit digits then readMaybe (T.unpack digits) else Nothing
-      item <- T.stripPrefix ". " rest
-      pure (Continuation (T.pack (show (number + 1 :: Integer)) <> ". ") (T.null item))
+    following kind = Just (Continuation (prefix kind) (T.null (body source)))
 
 afterQuestion :: Text -> Int -> Int -> Bool
 afterQuestion source start end = case T.stripSuffix cardTag source of

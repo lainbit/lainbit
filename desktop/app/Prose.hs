@@ -59,6 +59,7 @@ inkOf :: Kind -> Ink
 inkOf = \case
   Title -> plain 30 WeightBold DecorationNone Look.text
   Subtitle -> plain 23 WeightSemiBold DecorationNone Look.text
+  Heading -> plain 20 WeightSemiBold DecorationNone Look.text
   Quote -> plain 18 WeightNormal DecorationNone Look.muted
   Done -> plain 18 WeightNormal DecorationStrikethrough Look.muted
   _ -> plain 18 WeightNormal DecorationNone Look.text

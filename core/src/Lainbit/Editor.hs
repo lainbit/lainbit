@@ -242,7 +242,7 @@ update msg model = case msg of
       let shape = Format.frame r.text
           code = Format.isCode r.text
           raw = shape.opening <> new <> shape.closing
-          formatted = if T.null shape.opening then Format.autoformat raw else raw
+          formatted = if code then raw else Format.autoformat raw
           offset = T.length shape.opening + at + T.length formatted - T.length raw
           changed = Document.setText r.rowId formatted doc
           sameGroup = model.typingIn == Just r.rowId
