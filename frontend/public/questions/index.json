@@ -3238,5 +3238,142 @@
    "razao-porcentagem": 1,
    "contagem-probabilidade": 1
   }
+ },
+ {
+  "exam": "bb",
+  "year": 2023,
+  "area": "careers",
+  "file": "bb/2023/careers.json",
+  "count": 57,
+  "topics": {
+   "portugues-concursos": 7,
+   "matematica-concursos": 4,
+   "conhecimentos-bancarios": 13,
+   "matematica-financeira": 4,
+   "informatica-concursos": 14,
+   "vendas-negociacao": 15
+  }
+ },
+ {
+  "exam": "caixa",
+  "year": 2024,
+  "area": "careers",
+  "file": "caixa/2024/careers.json",
+  "count": 44,
+  "topics": {
+   "portugues-concursos": 5,
+   "matematica-financeira": 4,
+   "estatistica-concursos": 4,
+   "direito-administrativo": 1,
+   "conhecimentos-bancarios": 15,
+   "informatica-concursos": 5,
+   "vendas-negociacao": 10
+  }
+ },
+ {
+  "exam": "inss",
+  "year": 2022,
+  "area": "careers",
+  "file": "inss/2022/careers.json",
+  "count": 109,
+  "topics": {
+   "portugues-concursos": 14,
+   "direito-administrativo": 16,
+   "direito-constitucional": 10,
+   "informatica-concursos": 2,
+   "raciocinio-logico": 4,
+   "direito-previdenciario": 63
+  }
+ },
+ {
+  "exam": "pf",
+  "year": 2021,
+  "area": "careers",
+  "file": "pf/2021/careers.json",
+  "count": 96,
+  "topics": {
+   "portugues-concursos": 24,
+   "direito-administrativo": 3,
+   "direito-constitucional": 2,
+   "processo-penal": 2,
+   "direito-penal": 1,
+   "legislacao-penal-especial": 2,
+   "raciocinio-logico": 12,
+   "informatica-concursos": 32,
+   "contabilidade-geral": 18
+  }
+ },
+ {
+  "exam": "prf",
+  "year": 2021,
+  "area": "careers",
+  "file": "prf/2021/careers.json",
+  "count": 65,
+  "topics": {
+   "portugues-concursos": 18,
+   "matematica-concursos": 6,
+   "informatica-concursos": 6,
+   "direito-administrativo": 8,
+   "administracao-publica": 1,
+   "direito-constitucional": 5,
+   "direito-penal": 5,
+   "processo-penal": 5,
+   "legislacao-penal-especial": 6,
+   "direitos-humanos": 5
+  }
+ },
+ {
+  "exam": "receita",
+  "year": 2023,
+  "area": "careers",
+  "file": "receita/2023/careers.json",
+  "count": 94,
+  "topics": {
+   "portugues-concursos": 15,
+   "direito-constitucional": 14,
+   "direito-administrativo": 12,
+   "estatistica-concursos": 5,
+   "direito-tributario": 10,
+   "matematica-concursos": 2,
+   "raciocinio-logico": 1,
+   "contabilidade-geral": 10,
+   "direito-previdenciario": 6,
+   "administracao-publica": 9,
+   "informatica-concursos": 10
+  }
+ },
+ {
+  "exam": "trt8",
+  "year": 2022,
+  "area": "careers",
+  "file": "trt8/2022/careers.json",
+  "count": 40,
+  "topics": {
+   "portugues-concursos": 6,
+   "raciocinio-logico": 2,
+   "informatica-concursos": 5,
+   "direito-administrativo": 5,
+   "direito-constitucional": 4,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 5,
+   "administracao-publica": 8
+  }
+ },
+ {
+  "exam": "trt8",
+  "year": 2023,
+  "area": "careers",
+  "file": "trt8/2023/careers.json",
+  "count": 43,
+  "topics": {
+   "portugues-concursos": 6,
+   "raciocinio-logico": 5,
+   "informatica-concursos": 4,
+   "direito-administrativo": 6,
+   "direito-constitucional": 4,
+   "direito-do-trabalho": 5,
+   "processo-do-trabalho": 4,
+   "administracao-publica": 9
+  }
  }
 ]
