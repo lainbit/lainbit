@@ -108,6 +108,7 @@ view model =
       | Vestibular Essays <- current = 82
       | Vestibular (Composing _) <- current = 82
       | Vestibular Mocks <- current = 82
+      | Vestibular Sisu <- current = 82
       | null writing = 0
       | otherwise = 70
     current = fromMaybe Journal (listToMaybe model.screens)

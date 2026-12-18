@@ -11,6 +11,7 @@ import Lainbit.Mobile.Screen.Exam.Mocks (mocking)
 import Lainbit.Mobile.Screen.Exam.Questions (questions)
 import Lainbit.Mobile.Screen.Exam.Result (result)
 import Lainbit.Mobile.Screen.Exam.Setup (setup)
+import Lainbit.Mobile.Screen.Exam.Sisu (sisu)
 import Lainbit.Mobile.Screen.Exam.Subjects (subjectList)
 import Lainbit.Mobile.Screen.Exam.Taking (taking)
 import Lainbit.Mobile.Screen.Exam.Today (todayPlan)
@@ -26,6 +27,7 @@ exam model = \case
   Taking -> taking model
   Result wanted -> result model wanted
   Questions -> questions model
+  Sisu -> sisu model
   Today | isPlanned -> todayPlan model
   Week | isPlanned -> weekPlan model
   _ -> setup model

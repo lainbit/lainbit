@@ -111,6 +111,7 @@ drawer model =
             (Tab (Vestibular Essays))
             []
         , spot "exam-mocks" "Simulados" (isRehearsing here) (Tab (Vestibular Mocks)) []
+        , spot "exam-sisu" "Sisu" (here == Just (Vestibular Sisu)) (Tab (Vestibular Sisu)) []
         , spot
             "exam-questions"
             "Questões"

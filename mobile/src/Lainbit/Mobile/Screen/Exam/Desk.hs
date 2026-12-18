@@ -156,6 +156,7 @@ strip here =
             , (Essays, "Redação")
             , (Mocks, "Simulados")
             , (Questions, "Questões")
+            , (Sisu, "Sisu")
             ]
         )
     )

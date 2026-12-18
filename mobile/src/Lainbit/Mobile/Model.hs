@@ -23,6 +23,8 @@ import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Skill, Theme)
 import Lainbit.Exam (Board)
 import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Admission (Admission, unlisted)
+import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Atlas (Chart, chart)
 import Lainbit.Mobile.Clock (Clock)
 import Lainbit.Mobile.Drafting (Drafting, Edit, undrafted)
@@ -65,6 +67,7 @@ data Corner
   | Taking
   | Result Int
   | Questions
+  | Sisu
   | Setup
   deriving stock (Show, Read, Eq)
 
@@ -130,6 +133,7 @@ data Model = Model
   , practice :: Practice
   , drafting :: Drafting
   , rehearsal :: Rehearsal
+  , admission :: Admission
   , clock :: Maybe (Clock Corner)
   }
 
@@ -154,6 +158,7 @@ data Msg
   | AskRemoval
   | DiscardEssay Int
   | Mocking Step
+  | Applying Admission.Step
   | StartClock Text Corner Int
   | ToggleClock
   | StopClock
@@ -225,6 +230,7 @@ open window store today progress =
     , practice = idle
     , drafting = undrafted
     , rehearsal = unrehearsed
+    , admission = unlisted
     , clock = Nothing
     }
 

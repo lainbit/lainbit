@@ -24,6 +24,7 @@ android {
 }
 
 val boards = listOf("enem", "fuvest", "unicamp", "unesp")
+val props = listOf("Portuguese", "History", "flask", "SchoolMath", "Writing")
 
 val siteAssets by tasks.registering(Sync::class) {
     val site = rootDir.resolve("../../../frontend/public")
@@ -33,6 +34,11 @@ val siteAssets by tasks.registering(Sync::class) {
     from(bank) {
         into("questions")
         include(boards.map { "vestibular/$it/**" })
+    }
+    from(site.resolve("sisu")) { into("sisu") }
+    from(site.resolve("props")) {
+        into("props")
+        include(props.map { "$it.webp" })
     }
     into(shelf)
     inputs.file(bank.resolve("index.json"))

@@ -22,6 +22,8 @@ import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
 import Lainbit.Exam (Board (Inep))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Format qualified as Format
+import Lainbit.Mobile.Admission (Admission (..))
+import Lainbit.Mobile.Admission qualified as Admission
 import Lainbit.Mobile.Atlas (Chart (..), Edge (..), Place (..), chart, nodeHeight)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), Edit (..), undrafted)
@@ -84,6 +86,7 @@ import Lainbit.Progress (emptyProgress)
 import Lainbit.Questions (Area (..), Language (..), Question (..), Shelf (..), topicsOn)
 import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Topic (..), Track (..))
+import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
@@ -937,6 +940,33 @@ main = hspec $ do
       gone.exam.sitting `shouldSatisfy` null
       gone.screens `shouldBe` [Vestibular Mocks]
       gone.exam.mocks `shouldBe` []
+  describe "sisu" $ do
+    let onSisu msgs = onBank (Tab (Vestibular Sisu) : map Applying msgs)
+        typed = [Admission.Scoring index 700 | index <- [0 .. 4]]
+        seeking = Admission.Seeking "medicina ufmg"
+    it "finds courses in the bundled table" $ do
+      empty <- onSisu []
+      keysIn (app.view empty) `shouldContain` ["exam-sisu"]
+      keysIn (app.view empty) `shouldContain` ["ideas"]
+      keysIn (app.view empty) `shouldNotContain` ["results"]
+      found <- onSisu [seeking]
+      keysIn (app.view found) `shouldContain` ["results"]
+      nothing <- onSisu [Admission.Seeking "curso de nada"]
+      keysIn (app.view nothing) `shouldContain` ["nothing"]
+    it "keeps the typed scores and the chosen courses" $ do
+      listed <- onSisu []
+      let wanted = map (.key) (take 1 (foldMap (Sisu.matching "medicina ufmg") listed.admission.catalogue))
+          wanting = typed <> map Admission.Wanting (wanted <> wanted)
+      length wanted `shouldBe` 1
+      model <- onSisu wanting
+      model.exam.sisu `shouldBe` Sisu.Choices {targets = wanted, mine = Just (replicate 5 700)}
+      keysIn (app.view model) `shouldContain` ["climb"]
+      left <- onSisu (wanting <> map Admission.Forgetting wanted <> [Admission.Restoring])
+      left.exam.sisu `shouldBe` Sisu.unchosen
+    it "never takes a score above 1000" $ do
+      model <- onSisu [Admission.Scoring 4 9999]
+      model.exam.sisu.mine `shouldBe` Just [0, 0, 0, 0, 1000]
+
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200
         later seconds = addUTCTime seconds noon

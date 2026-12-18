@@ -10,6 +10,7 @@ import Data.Text qualified as T
 import Data.Time.Calendar (Day)
 import Data.Time.Clock (getCurrentTime)
 import Lainbit.Exam (Board (..), Plan (..), drilled)
+import Lainbit.Mobile.Admission (Admission (..), listed)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Model
@@ -81,6 +82,9 @@ preparing device model = case model.screens of
   Vestibular Mocks : _ | Nothing <- model.rehearsal.scale -> do
     scale <- newest (yearsOf Inep model.practice.shelves)
     pure model {rehearsal = model.rehearsal {scale}}
+  Vestibular Sisu : _ | Nothing <- model.admission.catalogue -> do
+    table <- bundled device "sisu/2026.json"
+    pure model {admission = listed table model.admission}
   Vestibular Taking : _ | Just now <- model.exam.sitting -> laid now.board now.paper
   Vestibular (Result number) : _
     | Just mock <- find ((== number) . (.number)) model.exam.mocks

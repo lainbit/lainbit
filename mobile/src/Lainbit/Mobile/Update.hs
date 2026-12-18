@@ -16,6 +16,7 @@ import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (..))
 import Lainbit.Essay qualified as Essay
 import Lainbit.Exam qualified as Exam
+import Lainbit.Mobile.Admission (applied, decided, relisted)
 import Lainbit.Mobile.Atlas (chart)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Drafting (Drafting (..), undrafted)
@@ -166,6 +167,10 @@ update device msg model = case msg of
         then revise stepped (Progress.recordNote today)
         else pure stepped
     maybe (pure studied) (\place -> again (Go (Vestibular place)) studied) corner
+  Applying step ->
+    replanning
+      (\plan -> plan {Exam.sisu = decided (Exam.scoresOf plan) step plan.sisu})
+      model {admission = applied step model.admission}
   StartClock name place minutes -> do
     now <- getCurrentTime
     keepClock (Just (Clock.set name place minutes now)) model
@@ -353,6 +358,7 @@ update device msg model = case msg of
           , notebook = Notebook.rest named.notebook
           , drafting = undrafted
           , rehearsal = rested named.rehearsal
+          , admission = relisted named.admission
           }
     reviseWith now topic change = do
       (today, _) <- moment

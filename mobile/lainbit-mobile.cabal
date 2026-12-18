@@ -19,7 +19,8 @@ common shared
 library
     import:           shared
     hs-source-dirs:   src
-    exposed-modules:  Lainbit.Mobile.Atlas
+    exposed-modules:  Lainbit.Mobile.Admission
+                      Lainbit.Mobile.Atlas
                       Lainbit.Mobile.Choices
                       Lainbit.Mobile.Clock
                       Lainbit.Mobile.Drafting
@@ -52,6 +53,7 @@ library
                       Lainbit.Mobile.Screen.Exam.Result
                       Lainbit.Mobile.Screen.Exam.Sheet
                       Lainbit.Mobile.Screen.Exam.Setup
+                      Lainbit.Mobile.Screen.Exam.Sisu
                       Lainbit.Mobile.Screen.Exam.Subjects
                       Lainbit.Mobile.Screen.Exam.Taking
                       Lainbit.Mobile.Screen.Exam.Timer
