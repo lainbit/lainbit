@@ -195,4 +195,5 @@ openingOf = case _ of
   "Revenue" -> { title: "Carreira fiscal", lead: "Para concursos como Receita Federal, Sefaz e ISS." }
   "Banking" -> { title: "Carreira bancária", lead: "Para concursos como Banco do Brasil e Caixa." }
   "SocialSecurity" -> { title: "INSS", lead: "Para a prova de técnico do INSS." }
+  "Education" -> { title: "Carreira da educação", lead: "Para concursos de professor, pedagogo e coordenador pedagógico." }
   _ -> { title: "Comece pela base", lead: "O que cai em quase todo edital, seja qual for a carreira." }

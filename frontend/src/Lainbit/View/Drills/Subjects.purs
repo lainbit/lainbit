@@ -53,6 +53,13 @@ lookOf = case _ of
   "matematica-financeira" -> dressed "Algorithms" "lime"
   "conhecimentos-bancarios" -> dressed "Banking" "purple"
   "vendas-negociacao" -> dressed "Society" "green"
+  "didatica" -> dressed "Education" "pink"
+  "psicologia-educacao" -> dressed "Intelligence" "purple"
+  "curriculo-escolar" -> dressed "Languages" "sand"
+  "legislacao-educacional" -> dressed "CivilService" "lime"
+  "educacao-inclusiva" -> dressed "Society" "coral"
+  "alfabetizacao-letramento" -> dressed "pencil" "yellow"
+  "gestao-escolar" -> dressed "Systems" "green"
   _ -> dressed "CivilService" "blue"
   where
   dressed scene tone = { scene, tone: "tone-" <> tone }

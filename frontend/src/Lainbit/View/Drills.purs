@@ -475,6 +475,10 @@ groups =
     , mixed: false
     , slugs: [ "contabilidade-geral", "direito-tributario", "estatistica-concursos", "matematica-financeira", "conhecimentos-bancarios", "vendas-negociacao" ]
     }
+  , { name: "Educação"
+    , mixed: false
+    , slugs: [ "didatica", "psicologia-educacao", "curriculo-escolar", "legislacao-educacional", "educacao-inclusiva", "alfabetizacao-letramento", "gestao-escolar" ]
+    }
   ]
 
 countIn :: String -> Shelf -> Int

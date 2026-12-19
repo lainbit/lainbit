@@ -29,4 +29,5 @@ trackTone = case _ of
   "Revenue" -> "green"
   "Banking" -> "yellow"
   "SocialSecurity" -> "coral"
+  "Education" -> "pink"
   _ -> "pink"

@@ -25,4 +25,8 @@
   &.is-SocialSecurity {
     background-image: url(props/SocialSecurity.webp);
   }
+
+  &.is-Education {
+    background-image: url(props/Education.webp);
+  }
 }
