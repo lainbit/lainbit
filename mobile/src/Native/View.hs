@@ -42,6 +42,7 @@ module Native.View
   , image
   , sketch
   , player
+  , slider
   , hint
   , size
   , bold
@@ -91,6 +92,7 @@ module Native.View
   , caret
   , motion
   , daylight
+  , awake
   , linear
   , easing
   , keyed
@@ -100,6 +102,7 @@ module Native.View
   , onSelect
   , onErase
   , onFollow
+  , onDrag
   , settle
   ) where
 
@@ -122,6 +125,7 @@ data Widget
   | Flow
   | Supple
   | Player
+  | Slider
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Color
@@ -199,7 +203,7 @@ bare content =
 backed :: Color -> Run -> Run
 backed color run = run {ground = Just color}
 
-data Axis = Across | Down | Opacity | Turn | Squeeze
+data Axis = Across | Down | Opacity | Turn | Squeeze | Flatten
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Curve = Curve Double Double Double Double
@@ -277,6 +281,8 @@ data Prop
   | Motion [Tween]
   | Daylight
   | Film Text Int
+  | Level Int Int
+  | Awake
   deriving stock (Show, Eq)
 
 data PropKey
@@ -326,6 +332,8 @@ data PropKey
   | KMotion
   | KDaylight
   | KFilm
+  | KLevel
+  | KAwake
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 propKey :: Prop -> PropKey
@@ -377,8 +385,10 @@ propKey = \case
   Motion _ -> KMotion
   Daylight -> KDaylight
   Film _ _ -> KFilm
+  Level _ _ -> KLevel
+  Awake -> KAwake
 
-data Event = Tap | Change | Select | Erase | Follow
+data Event = Tap | Change | Select | Erase | Follow | Drag
   deriving stock (Show, Eq, Ord, Enum, Bounded)
 
 data Contact = Contact
@@ -397,6 +407,7 @@ data Signal
   | Selected Int Int
   | Erased
   | Followed Int Playback
+  | Dragged Int
   deriving stock (Show, Eq)
 
 raisedBy :: Signal -> Event
@@ -406,6 +417,7 @@ raisedBy = \case
   Selected _ _ -> Select
   Erased -> Erase
   Followed _ _ -> Follow
+  Dragged _ -> Drag
 
 data Handler msg
   = OnTap msg
@@ -414,6 +426,7 @@ data Handler msg
   | OnSelect (Int -> Int -> msg)
   | OnErase msg
   | OnFollow (Int -> Playback -> msg)
+  | OnDrag (Int -> msg)
   deriving stock (Functor)
 
 eventOf :: Handler msg -> Event
@@ -424,6 +437,7 @@ eventOf = \case
   OnSelect _ -> Select
   OnErase _ -> Erase
   OnFollow _ -> Follow
+  OnDrag _ -> Drag
 
 data View msg = View
   { widget :: Widget
@@ -466,6 +480,9 @@ sketch attrs source = build Image (AProp (Source Passing source) : attrs) []
 
 player :: [Attr msg] -> Text -> Int -> View msg
 player attrs video start = build Player (AProp (Film video start) : attrs) []
+
+slider :: [Attr msg] -> Int -> Int -> View msg
+slider attrs position total = build Slider (AProp (Level position total) : attrs) []
 
 rich :: [Attr msg] -> [Run] -> View msg
 rich attrs runs = build Label (AProp (Runs runs) : attrs) []
@@ -535,8 +552,9 @@ reveal = AProp Reveal
 caret :: Int -> Int -> Attr msg
 caret offset revision = AProp (Caret offset revision)
 
-daylight :: Attr msg
+daylight, awake :: Attr msg
 daylight = AProp Daylight
+awake = AProp Awake
 
 motion :: [Tween] -> Attr msg
 motion = AProp . Motion
@@ -600,6 +618,9 @@ onErase = AOn . OnErase
 
 onFollow :: (Int -> Playback -> msg) -> Attr msg
 onFollow = AOn . OnFollow
+
+onDrag :: (Int -> msg) -> Attr msg
+onDrag = AOn . OnDrag
 
 settle :: View msg -> View msg
 settle = go []

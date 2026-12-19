@@ -91,6 +91,7 @@ widget stage = \case
     call input setIncludeFontPadding False
     call input setBackground nil
     pure (upcast input)
+  Slider -> upcast <$> make @SeekBar
   Player -> upcast <$> new theater stage.activity
   Button -> do
     wording <- make @TextView
@@ -145,9 +146,12 @@ root stage node = withLive stage node $ \live -> do
   respectBars stage
 
 listen :: Stage -> Event -> Bool -> Live -> Jni ()
-listen stage event on live = when (event == Tap) $ do
-  call live.view setOnClickListener (if on then upcast stage.activity else nil)
-  call live.view setClickable on
+listen stage event on live = case event of
+  Tap -> do
+    call live.view setOnClickListener (if on then upcast stage.activity else nil)
+    call live.view setClickable on
+  Drag -> call (seekBar live) setOnSeekBarChangeListener (if on then upcast stage.activity else nil)
+  _ -> pure ()
 
 reveal :: Live -> Jni ()
 reveal live = when (live.attached && live.revealing) $ do

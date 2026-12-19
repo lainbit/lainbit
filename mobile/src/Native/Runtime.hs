@@ -3,6 +3,7 @@ module Native.Runtime
   , Window (..)
   , Device (..)
   , Steering (..)
+  , Tune (..)
   , Platform (..)
   , Runtime
   , start
@@ -11,15 +12,16 @@ module Native.Runtime
   , resize
   , pulse
   , deliver
+  , allow
+  , vanish
   ) where
 
 import Control.Exception (bracket_)
-import Control.Monad (unless, when)
+import Control.Monad (unless)
 import Data.ByteString (ByteString)
 import Data.IORef (IORef, newIORef, readIORef, writeIORef)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust)
 import Data.Text (Text)
 import Native.Diff (Node (..), NodeId, Op, patch, render)
 import Native.View
@@ -46,9 +48,16 @@ data Device = Device
   , steer :: Steering -> IO ()
   , pick :: FilePath -> IO ()
   , snap :: FilePath -> IO ()
+  , dictate :: FilePath -> IO Bool
+  , cease :: IO ()
+  , tune :: Tune -> IO ()
+  , hear :: IO (Bool, Double)
   }
 
 data Steering = Resume | Halt | SeekTo Int
+  deriving stock (Show, Eq)
+
+data Tune = Load FilePath | Roll Double | Stay | Jump Double
   deriving stock (Show, Eq)
 
 data App model msg = App
@@ -57,13 +66,15 @@ data App model msg = App
   , view :: model -> View msg
   , back :: model -> Maybe msg
   , resized :: Window -> msg
-  , beat :: model -> Maybe msg
+  , beat :: model -> Maybe (Double, msg)
   , pictured :: FilePath -> msg
+  , allowed :: Bool -> msg
+  , vanished :: msg
   }
 
 data Platform = Platform
   { apply :: [Op] -> IO ()
-  , awaken :: IO ()
+  , awaken :: Double -> IO ()
   }
 
 data Live model msg = Live
@@ -83,7 +94,7 @@ start app platform = do
   live <- newIORef Live {model, node, handlers = handlersOf node shown, next}
   busy <- newIORef False
   platform.apply ops
-  when (isJust (app.beat model)) platform.awaken
+  mapM_ (platform.awaken . fst) (app.beat model)
   pure (Runtime app live busy)
 
 dispatch :: Runtime -> Platform -> NodeId -> Signal -> IO ()
@@ -104,6 +115,7 @@ answering signal handler = case (signal, handler) of
   (Selected from to, OnSelect toMsg) -> Just (toMsg from to)
   (Erased, OnErase msg) -> Just msg
   (Followed seconds phase, OnFollow toMsg) -> Just (toMsg seconds phase)
+  (Dragged position, OnDrag toMsg) -> Just (toMsg position)
   _ -> Nothing
 
 retreat :: Runtime -> Platform -> IO Bool
@@ -121,12 +133,21 @@ resize (Runtime app live busy) platform window = do
 pulse :: Runtime -> Platform -> IO ()
 pulse (Runtime app live busy) platform = do
   now <- readIORef live
-  mapM_ (step app live busy platform now) (app.beat now.model)
+  mapM_ (step app live busy platform now . snd) (app.beat now.model)
 
-deliver :: Runtime -> Platform -> FilePath -> IO ()
-deliver (Runtime app live busy) platform path = do
+deliver :: FilePath -> Runtime -> Platform -> IO ()
+deliver path = report (\app -> app.pictured path)
+
+allow :: Bool -> Runtime -> Platform -> IO ()
+allow isAllowed = report (\app -> app.allowed isAllowed)
+
+vanish :: Runtime -> Platform -> IO ()
+vanish = report (.vanished)
+
+report :: (forall model msg. App model msg -> msg) -> Runtime -> Platform -> IO ()
+report telling (Runtime app live busy) platform = do
   now <- readIORef live
-  step app live busy platform now (app.pictured path)
+  step app live busy platform now (telling app)
 
 step
   :: App model msg -> IORef (Live model msg) -> IORef Bool -> Platform -> Live model msg -> msg -> IO ()
@@ -138,7 +159,7 @@ step app live busy platform now msg = do
         (node, ops, next) = patch now.next now.node shown
     writeIORef live Live {model, node, handlers = handlersOf node shown, next}
     platform.apply ops
-    when (isJust (app.beat model)) platform.awaken
+    mapM_ (platform.awaken . fst) (app.beat model)
 
 handlersOf :: Node -> View msg -> Map (NodeId, Event) (Handler msg)
 handlersOf node view =

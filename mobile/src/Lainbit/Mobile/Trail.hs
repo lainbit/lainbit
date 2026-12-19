@@ -37,6 +37,7 @@ import Lainbit.Mobile.Screen.Room (room, theaterOf)
 import Lainbit.Mobile.Screen.Start (start)
 import Lainbit.Mobile.Session (Session (..))
 import Lainbit.Mobile.Settings (Settings (..))
+import Lainbit.Mobile.Tape (Step (Allowed, Hush), isRolling)
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Update (retreating, update)
 import Lainbit.Mobile.Writing.Figure (enlarged)
@@ -56,10 +57,14 @@ trail device =
     , resized = Resize
     , beat = beating
     , pictured = Pictured
+    , allowed = Taping . Allowed
+    , vanished = Taping Hush
     }
 
-beating :: Model -> Maybe Msg
-beating model = Beat <$ find isRunning model.clock
+beating :: Model -> Maybe (Double, Msg)
+beating model
+  | isRolling model.tape = Just (0.25, Beat)
+  | otherwise = (1, Beat) <$ find isRunning model.clock
 
 view :: Model -> View Msg
 view model =

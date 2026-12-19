@@ -3,7 +3,7 @@ module Lainbit.Mobile.Update
   , retreating
   ) where
 
-import Control.Monad (foldM)
+import Control.Monad (foldM, when)
 import Data.List (find)
 import Data.Map.Strict qualified as Map
 import Data.Maybe (fromMaybe, isJust, isNothing, listToMaybe, mapMaybe, maybeToList)
@@ -39,11 +39,13 @@ import Lainbit.Mobile.Practice
   , unfocused
   )
 import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Recorder (ceased, hushed, listened, operate, rolling)
 import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Studies (Studies (..), toggled)
 import Lainbit.Mobile.Syllabus (Syllabus (..), turned)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Tape (Step (Discard))
 import Lainbit.Mobile.Theater (Step (..), Theater (..), following, isRolling, placed, seated)
 import Lainbit.Moment (Moment (..))
 import Lainbit.Moment qualified as Moment
@@ -66,14 +68,10 @@ import Lainbit.Properties qualified as Properties
 import Lainbit.Questions qualified as Questions
 import Lainbit.Records (renameNote, reviseProgress, saveNote)
 import Lainbit.Roadmap (Lesson (..), Status (..), Topic (..))
-import Lainbit.Store (exclusively, loadPages, trashPage, validName)
+import Lainbit.Store (Media (..), exclusively, loadPages, trashPage, validName)
 import Lainbit.Study qualified as Study
 import Lainbit.Tree qualified as Tree
-import Native.Runtime
-  ( Device (browse, copy, pick, play, snap, steer)
-  , Steering (..)
-  , Window (..)
-  )
+import Native.Runtime (Device (browse, copy, pick, play, snap, steer), Steering (..), Window (..))
 import Native.View (Playback (Ended, Playing))
 
 retreating :: Model -> Maybe Msg
@@ -239,10 +237,11 @@ update device msg model = case msg of
   StopClock -> keepClock Nothing model
   Beat -> do
     now <- getCurrentTime
+    tape <- listened device now model.tape
     let clock = Clock.ticked now <$> model.clock
-    if maybe False Clock.isOver clock
-      then device.play "chime.wav" *> keepClock clock model
-      else pure model {clock}
+    if any Clock.isRunning model.clock && any Clock.isOver clock
+      then device.play "chime.wav" *> keepClock clock model {tape}
+      else pure model {clock, tape}
   Train step -> training step model
   Back ->
     leave model >>= \left ->
@@ -313,6 +312,15 @@ update device msg model = case msg of
       housed taken.holder taken.page model {album, shot = Nothing}
         >>= write taken.page [Editor.Attach taken.spot (Picture.toText picture)]
     _ -> pure model
+  Dictate page holder caption -> do
+    named <- settled model
+    when (isRolling model.theater) (device.steer Halt)
+    housed holder page named >>= dictating device page Nothing caption
+  Taping step -> do
+    operated <- operate device step model
+    case step of
+      Discard page key _ -> write page [Editor.Clear key] operated
+      _ -> pure operated
   Picked start end -> pure model {notebook = Notebook.picked start end model.notebook}
   Rest -> do
     named <- settled model
@@ -466,7 +474,8 @@ update device msg model = case msg of
         [ info.name | name <- maybeToList (current now), info <- Tree.ancestors (map pageInfo now.pages) name
         ]
     leave now = do
-      named <- maybe pure (keeping . snd) (attended now) now >>= settled
+      kept <- maybe pure (keeping . snd) (attended now) now
+      named <- ceased device kept >>= hushed device >>= settled
       pure
         named
           { choosing = Nothing
@@ -566,11 +575,21 @@ shooting :: Device -> Lens -> PageName -> Maybe Int -> Maybe PageName -> Model -
 shooting device lens page spot holder model = case model.store of
   Nothing -> pure model
   Just store -> do
-    (source, path) <- sourceAt store <$> getCurrentTime
+    (source, path) <- sourceAt Pictures store <$> getCurrentTime
     case lens of
       Album -> device.pick path
       Camera -> device.snap path
     pure model {shot = Just Shot {page, spot, holder, source, path}}
+
+dictating :: Device -> PageName -> Maybe Int -> Text -> Model -> IO Model
+dictating device page spot caption model = case model.store of
+  Nothing -> pure model
+  Just store -> do
+    (source, path) <- sourceAt Sounds store <$> getCurrentTime
+    let line = Picture.toText Picture {source, caption = Picture.tidy caption}
+    ceased device model
+      >>= writing device page [Editor.Attach spot line]
+      >>= rolling device source path
 
 writing :: Device -> PageName -> [Editor.Msg] -> Model -> IO Model
 writing device name msgs model = foldM perform model {notebook} (settling effects)
@@ -585,6 +604,7 @@ writing device name msgs model = foldM perform model {notebook} (settling effect
     perform now = \case
       Editor.Save blocks -> record now name blocks
       Editor.CopyText _ -> pure now
+      Editor.Dictate spot -> dictating device name (Just spot) "" now
       Editor.Capture lens spot -> shooting device lens name (Just spot) Nothing now
       Editor.CreatePage -> do
         let created = Tree.untitled (map pageInfo now.pages)

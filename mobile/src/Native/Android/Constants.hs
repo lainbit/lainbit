@@ -35,6 +35,10 @@ module Native.Android.Constants
   , reversing
   , oval
   , sweepGradient
+  , granted
+  , microphone
+  , mpeg4
+  , aac
   ) where
 
 import Data.Int (Int32)
@@ -104,3 +108,9 @@ reversing = 2
 oval, sweepGradient :: Int32
 oval = 1
 sweepGradient = 2
+
+granted, microphone, mpeg4, aac :: Int32
+granted = 0
+microphone = 1
+mpeg4 = 2
+aac = 3

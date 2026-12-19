@@ -45,6 +45,8 @@ import Lainbit.Mobile.Settings (Settings (..), standard)
 import Lainbit.Mobile.Studies (Studies, everything)
 import Lainbit.Mobile.Syllabus (Syllabus, untouched)
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Tape (Tape, silent)
+import Lainbit.Mobile.Tape qualified as Tape
 import Lainbit.Mobile.Theater (Theater, seated)
 import Lainbit.Mobile.Theater qualified as Theater
 import Lainbit.Notes (Page (..), PageInfo (..), PageName, pageInfo, sameName)
@@ -147,6 +149,7 @@ data Model = Model
   , notebook :: Notebook
   , album :: Album
   , shot :: Maybe Shot
+  , tape :: Tape
   , monthsBack :: Int
   , earlier :: Int
   , gusts :: Int
@@ -223,6 +226,8 @@ data Msg
   | Typing PageName Text Int
   | Snap PageName (Maybe PageName)
   | Pictured FilePath
+  | Dictate PageName (Maybe PageName) Text
+  | Taping Tape.Step
   | Picked Int Int
   | Rest
   | TurnMonth Int
@@ -265,6 +270,7 @@ open window store today progress =
     , notebook = Notebook.empty (nameOf today)
     , album = Map.empty
     , shot = Nothing
+    , tape = silent Map.empty
     , monthsBack = 0
     , earlier = 5
     , gusts = 0

@@ -25,6 +25,7 @@ import Lainbit.Mobile.Writing.Figure (figure)
 import Lainbit.Mobile.Writing.Lettering
 import Lainbit.Mobile.Writing.Marks (marks)
 import Lainbit.Mobile.Writing.Table (table)
+import Lainbit.Mobile.Writing.Voice (voice)
 import Lainbit.Notes (PageName, isJournal)
 import Lainbit.Table qualified as Table
 import Native.Runtime (Window (..))
@@ -81,9 +82,10 @@ framed block
     guided = marked && settings.guides && line.level > 0
     origin = if marked then gutter - 7 else gutter
     above = if block.first then 0 else spaceAbove settings line.kind
-    identity = keyed (if isJust line.field && not isFigure then "writing" else number line.key)
-    isFigure = case line.content of
+    identity = keyed (if isJust line.field && not isAttached then "writing" else number line.key)
+    isAttached = case line.content of
       Figure _ -> True
+      Voice _ -> True
       _ -> False
     rail level =
       column
@@ -115,13 +117,15 @@ framed block
             inside
     inside = marks block <> [content block [grow, place Start Start]]
     around
-      | isFigure = 10
+      | Figure _ <- line.content = 10
+      | Voice _ <- line.content = 8
       | isItem line.kind = max 0 (blockGap settings - 1)
       | otherwise = blockGap settings + 4
     callout = mix block.tone bg (case block.paint of Filled _ -> wash; _ -> 0.13)
 
 content :: Block -> [Attr Model.Msg] -> View Model.Msg
 content block placing = case (line.content, line.field) of
+  (Voice sound, _) -> voice block sound placing
   (Figure picture, _) -> figure block picture placing
   (Prose _, _) | Just found <- Table.fromText line.source -> table (textSize settings) room block.tone found attrs
   (_, Just writing) -> editing block writing (attrs <> dressed block)

@@ -6,7 +6,7 @@ import Data.Aeson qualified as Aeson
 import Data.Aeson.KeyMap qualified as KeyMap
 import Data.ByteString (ByteString)
 import Data.ByteString qualified as BS
-import Data.IORef (modifyIORef, newIORef, readIORef)
+import Data.IORef (modifyIORef, newIORef, readIORef, writeIORef)
 import Data.List (nub, permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
@@ -99,6 +99,8 @@ import Lainbit.Mobile.Settings
 import Lainbit.Mobile.Settings qualified as Settings
 import Lainbit.Mobile.Studies (Studies (..))
 import Lainbit.Mobile.Syllabus qualified as Syllabus
+import Lainbit.Mobile.Tape (Listening (at), Step (..), Tape (..))
+import Lainbit.Mobile.Tape qualified as Tape
 import Lainbit.Mobile.Theater (Step (PlayPause, Reach, Retry, Rewind), Theater (..))
 import Lainbit.Mobile.Tokens (bg, foreground)
 import Lainbit.Mobile.Trail (trail)
@@ -115,12 +117,13 @@ import Lainbit.Questions qualified as Questions
 import Lainbit.Roadmap (Course (Computing, Enem), Lesson (..), Topic (..), Track (..))
 import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
+import Lainbit.Sound qualified as Sound
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
 import Lainbit.Training (Focus (..), Pick (question), Subject (..))
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
-import Native.Runtime (App (..), Device (..), Steering (..), Window (..))
+import Native.Runtime (App (..), Device (..), Steering (..), Tune (..), Window (..))
 import Native.View hiding (Place)
 import System.Directory (createDirectoryIfMissing, getTemporaryDirectory, removePathForcibly)
 import System.FilePath ((</>))
@@ -229,6 +232,10 @@ deviceOn folder window =
     , steer = const (pure ())
     , pick = const (pure ())
     , snap = const (pure ())
+    , dictate = const (pure True)
+    , cease = pure ()
+    , tune = const (pure ())
+    , hear = pure (False, 0)
     }
 
 main :: IO ()
@@ -1422,6 +1429,82 @@ main = hspec $ do
       keysIn (app.view near) `shouldContain` ["enlarged"]
       back <- maybe (pure near) (\msg -> app.update msg near) (app.back near)
       keysIn (app.view back) `shouldNotContain` ["enlarged"]
+  describe "sounds" $ do
+    let name = "Ideias"
+        withTape act = do
+          folder <- (</> "lainbit-sounds") <$> getTemporaryDirectory
+          removePathForcibly folder
+          createDirectoryIfMissing True folder
+          orders <- newIORef []
+          isAllowed <- newIORef True
+          let recorder =
+                trail
+                  (deviceOn folder window)
+                    { dictate = \path -> do
+                        canStart <- readIORef isAllowed
+                        if canStart then True <$ writeFile path "som" else pure False
+                    , tune = \order -> modifyIORef orders (<> [order])
+                    , hear = pure (True, 1.5)
+                    }
+              go model msg = model >>= recorder.update msg
+          begun <- foldl' go recorder.initial [Embark Journal, CreateNamed name]
+          () <- act recorder go begun orders isAllowed
+          removePathForcibly folder
+        sourceIn model =
+          head'
+            [ sound.source
+            | page <- model.pages
+            , page.name == name
+            , block <- page.blocks
+            , Just sound <- [Sound.fromText block.text]
+            ]
+        stateIn model = Tape.stateOf (sourceIn model) model.tape
+    it "records what is said and remembers it on the next launch" $
+      withTape $ \recorder go begun _ _ -> do
+        live <- go (pure begun) (Dictate name Nothing "aula [1]")
+        stateIn live `shouldBe` Tape.Recording 0
+        fmap fst (recorder.beat live) `shouldBe` Just 0.25
+        saved <- foldl' go (pure live) [Beat, Taping Cease]
+        [text | page <- saved.pages, page.name == name, Block _ text <- page.blocks]
+          `shouldBe` ["![aula [1)](" <> sourceIn saved <> ")"]
+        fmap fst (recorder.beat saved) `shouldBe` Nothing
+        later <- recorder.initial
+        later.tape.sounds `shouldBe` saved.tape.sounds
+        Map.keys later.tape.sounds `shouldBe` [sourceIn saved]
+    it "waits for the microphone, and says when it was refused" $
+      withTape $ \_ go begun _ isAllowed -> do
+        writeIORef isAllowed False
+        asking <- go (pure begun) (Dictate name Nothing "")
+        stateIn asking `shouldBe` Tape.Asking
+        refused <- go (pure asking) (Taping (Allowed False))
+        stateIn refused `shouldBe` Tape.Refused
+        writeIORef isAllowed True
+        live <- go (pure asking) (Taping (Allowed True))
+        stateIn live `shouldBe` Tape.Recording 0
+        again <- go (pure refused) (Taping (Retake (sourceIn refused)))
+        stateIn again `shouldBe` Tape.Recording 0
+    it "keeps what was said when leaving the page or the app" $
+      withTape $ \_ go begun _ _ -> do
+        left <- foldl' go (pure begun) [Dictate name Nothing "", Tab Library]
+        length left.tape.sounds `shouldBe` 1
+        hidden <- foldl' go (pure begun) [Dictate name Nothing "", Taping Hush]
+        length hidden.tape.sounds `shouldBe` 1
+    it "plays, seeks, changes speed and rests" $
+      withTape $ \recorder go begun orders _ -> do
+        saved <- foldl' go (pure begun) [Dictate name Nothing "", Taping Cease]
+        let source' = sourceIn saved
+        heard' <- foldl' go (pure saved) [Taping (PlayOrRest source'), Beat]
+        fmap (.at) heard'.tape.listening `shouldBe` Just 1.5
+        fmap fst (recorder.beat heard') `shouldBe` Just 0.25
+        _ <-
+          foldl' go (pure heard') [Taping Quicken, Taping (Seek source' 0.5), Taping (PlayOrRest source')]
+        drop 1 <$> readIORef orders `shouldReturn` [Roll 1, Roll 1.5, Jump 0.5, Stay]
+    it "stops recording what is removed" $
+      withTape $ \_ go begun _ _ -> do
+        live <- go (pure begun) (Dictate name Nothing "")
+        gone <- go (pure live) (Taping (Discard name 0 (sourceIn live)))
+        gone.tape.recording `shouldBe` Nothing
+        concat [page.blocks | page <- gone.pages, page.name == name] `shouldBe` [Block 0 ""]
   describe "clock" $ do
     let noon = UTCTime (fromGregorian 2026 1 1) 43200
         later seconds = addUTCTime seconds noon

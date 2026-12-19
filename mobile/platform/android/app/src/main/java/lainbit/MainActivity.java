@@ -1,7 +1,9 @@
 package lainbit;
 
 import android.app.Activity;
+import android.Manifest;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.content.res.Configuration;
 import android.graphics.Bitmap;
 import android.graphics.ImageDecoder;
@@ -22,6 +24,7 @@ import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputConnectionWrapper;
 import android.webkit.WebChromeClient;
 import android.widget.EditText;
+import android.widget.SeekBar;
 import android.widget.TextView;
 import android.window.OnBackInvokedDispatcher;
 import androidx.core.content.FileProvider;
@@ -31,13 +34,15 @@ import java.io.IOException;
 import java.io.OutputStream;
 
 public final class MainActivity
-        extends Activity implements View.OnClickListener, View.OnLayoutChangeListener, Runnable {
+        extends Activity implements View.OnClickListener, View.OnLayoutChangeListener,
+                SeekBar.OnSeekBarChangeListener, Runnable {
     static {
         System.loadLibrary("lainbit");
     }
 
     private static final int PICKING = 1;
     private static final int TAKING = 2;
+    private static final int LISTENING = 3;
     private static final int QUALITY = 84;
 
     private long session;
@@ -68,6 +73,12 @@ public final class MainActivity
     native void followed(long session, int view, int seconds, int phase);
 
     native void chosen(long session, String address);
+
+    native void permitted(long session, boolean isAllowed);
+
+    native void dragged(long session, int view, int position);
+
+    native void hidden(long session);
 
     native void wake(long session);
 
@@ -102,6 +113,12 @@ public final class MainActivity
     public void onConfigurationChanged(Configuration changed) {
         super.onConfigurationChanged(changed);
         resize(session);
+    }
+
+    @Override
+    protected void onStop() {
+        hidden(session);
+        super.onStop();
     }
 
     @Override
@@ -162,6 +179,31 @@ public final class MainActivity
         if (result == RESULT_OK) {
             chosen(session, (request == TAKING ? photo() : data.getData()).toString());
         }
+    }
+
+    void askMicrophone() {
+        requestPermissions(new String[] {Manifest.permission.RECORD_AUDIO}, LISTENING);
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int request, String[] permissions, int[] results) {
+        super.onRequestPermissionsResult(request, permissions, results);
+        permitted(session, results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED);
+    }
+
+    @Override
+    public void onProgressChanged(SeekBar bar, int position, boolean isTouched) {
+        if (isTouched) {
+            dragged(session, bar.getId(), position);
+        }
+    }
+
+    @Override
+    public void onStartTrackingTouch(SeekBar bar) {
+    }
+
+    @Override
+    public void onStopTrackingTouch(SeekBar bar) {
     }
 
     boolean shrink(String from, String to, int longest) {

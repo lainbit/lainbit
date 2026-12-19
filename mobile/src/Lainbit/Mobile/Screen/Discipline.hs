@@ -16,7 +16,7 @@ import Lainbit.Mobile.Pieces
 import Lainbit.Mobile.Practice (Practice (..))
 import Lainbit.Mobile.Screen.Finish (returning)
 import Lainbit.Mobile.Screen.Note (beneath)
-import Lainbit.Mobile.Screen.Parts (Place (..), jotTool, partList)
+import Lainbit.Mobile.Screen.Parts (Place (..), jotTool, partList, spokenOn)
 import Lainbit.Mobile.Syllabus (Step (HideTip), Syllabus (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
@@ -142,7 +142,7 @@ tip =
     [ image [keyed "friend", width 38, height 38, contain] (drawing "bit")
     , label
         ([keyed "text", grow, ink muted] <> body 400 15 <> [leading 20.25])
-        "Toque em um item para anotar nele. Vale texto ou foto do caderno."
+        "Toque em um item para anotar nele. Vale texto, foto do caderno ou áudio."
     , stack
         [keyed "hide", width 38, height 38, margin 0 (-12) 0 0, onTap (Browsing HideTip)]
         [icon "close" 15 muted [keyed "close", place Middle Middle]]
@@ -159,6 +159,7 @@ notes model topic =
               [keyed "tools", hug, gap 2]
               [ jotTool False "pencil" "Escrever" (Write topic.title [WriteAtEnd])
               , jotTool False "camera" "Foto do caderno" (Snap topic.title Nothing)
+              , jotTool False "microphone" "Gravar áudio" (Dictate topic.title Nothing (spokenOn model.today))
               ]
           ]
       , outline model topic.title (Just 56)

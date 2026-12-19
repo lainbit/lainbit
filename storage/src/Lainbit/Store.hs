@@ -15,8 +15,10 @@ module Lainbit.Store
   , saveExam
   , loadAnswers
   , saveAnswers
-  , pictureNames
-  , picturePath
+  , Media (..)
+  , mediaNames
+  , mediaPath
+  , isSaved
   ) where
 
 import Control.Concurrent.MVar (MVar, newMVar, withMVar)
@@ -40,7 +42,13 @@ import Lainbit.Outline (Block, parse, render)
 import Lainbit.Progress (Progress, emptyProgress)
 import Lainbit.Questions (Answers)
 import Numeric (showHex)
-import System.Directory (createDirectoryIfMissing, doesFileExist, listDirectory, renameFile)
+import System.Directory
+  ( createDirectoryIfMissing
+  , doesFileExist
+  , getFileSize
+  , listDirectory
+  , renameFile
+  )
 import System.FilePath (dropExtension, takeDirectory, takeExtension, takeFileName, (<.>), (</>))
 
 data Store = Store
@@ -50,7 +58,9 @@ data Store = Store
 
 openStore :: FilePath -> IO Store
 openStore path = do
-  mapM_ (createDirectoryIfMissing True . (path </>)) ["pages", "journals", "trash", "pictures"]
+  mapM_
+    (createDirectoryIfMissing True . (path </>))
+    ["pages", "journals", "trash", "pictures", "sounds"]
   Store path <$> newMVar ()
 
 exclusively :: Store -> IO a -> IO a
@@ -157,13 +167,30 @@ saveAnswers store = writeAtomically (answersPath store) . LBS.toStrict . encode
 answersPath :: Store -> FilePath
 answersPath store = store.root </> "answers.json"
 
-pictureNames :: Store -> IO [Text]
-pictureNames store = do
-  files <- listDirectory (takeDirectory (picturePath store ""))
-  pure [T.pack (dropExtension file) | file <- files, takeExtension file == ".webp"]
+data Media = Pictures | Sounds
+  deriving stock (Show, Eq, Enum, Bounded)
 
-picturePath :: Store -> Text -> FilePath
-picturePath store name = store.root </> "pictures" </> T.unpack name <.> "webp"
+mediaNames :: Store -> Media -> IO [Text]
+mediaNames store media = do
+  files <- listDirectory (takeDirectory (mediaPath store media ""))
+  pure [T.pack (dropExtension file) | file <- files, takeExtension file == "." <> extensionOf media]
+
+mediaPath :: Store -> Media -> Text -> FilePath
+mediaPath store media name = store.root </> folder </> T.unpack name <.> extensionOf media
+  where
+    folder = case media of
+      Pictures -> "pictures"
+      Sounds -> "sounds"
+
+extensionOf :: Media -> String
+extensionOf = \case
+  Pictures -> "webp"
+  Sounds -> "m4a"
+
+isSaved :: FilePath -> IO Bool
+isSaved path = do
+  exists <- doesFileExist path
+  if exists then (> 0) <$> getFileSize path else pure False
 
 salvaged :: FromJSON a => a -> FilePath -> IO a
 salvaged usual path = do

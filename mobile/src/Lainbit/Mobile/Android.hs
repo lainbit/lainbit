@@ -54,6 +54,15 @@ foreign export ccall "Java_lainbit_MainActivity_followed"
 foreign export ccall "Java_lainbit_MainActivity_chosen"
   chosen :: Env -> JObject -> Handle -> JString -> IO ()
 
+foreign export ccall "Java_lainbit_MainActivity_permitted"
+  permitted :: Env -> JObject -> Handle -> Word8 -> IO ()
+
+foreign export ccall "Java_lainbit_MainActivity_dragged"
+  dragged :: Env -> JObject -> Handle -> Int32 -> Int32 -> IO ()
+
+foreign export ccall "Java_lainbit_MainActivity_hidden"
+  hidden :: Env -> JObject -> Handle -> IO ()
+
 foreign export ccall "Java_lainbit_MainActivity_wake"
   wake :: Env -> JObject -> Handle -> IO ()
 
@@ -104,6 +113,17 @@ followed env _ handle view seconds phase =
 
 chosen :: Env -> JObject -> Handle -> JString -> IO ()
 chosen env _ handle address = during () handle $ \session -> Android.chosen env session address
+
+permitted :: Env -> JObject -> Handle -> Word8 -> IO ()
+permitted env _ handle isAllowed =
+  during () handle $ \session -> Android.permitted env session (isAllowed /= 0)
+
+dragged :: Env -> JObject -> Handle -> Int32 -> Int32 -> IO ()
+dragged env _ handle view position =
+  during () handle $ \session -> Android.dragged env session view position
+
+hidden :: Env -> JObject -> Handle -> IO ()
+hidden env _ handle = during () handle (Android.hidden env)
 
 wake :: Env -> JObject -> Handle -> IO ()
 wake env _ handle = during () handle (Android.woken env)

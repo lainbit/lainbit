@@ -184,6 +184,7 @@ notes model topic lesson =
         [ label ([keyed "heading", grow, ink foreground, leading 21.85] <> display 700 19) "Notas"
         , tool "back" (Screening Rewind)
         , tool (if isRolling model.theater then "pause" else "play") (Screening PlayPause)
+        , tool "microphone" (Dictate topic.title Nothing lesson.title)
         , tool "pencil" (Write topic.title [WriteAtEnd])
         ]
     , row

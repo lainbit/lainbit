@@ -145,7 +145,7 @@ request :: Stage -> Text -> Jni ()
 request stage address = liftIO $ do
   isNew <- atomicModifyIORef' stage.requested $ \asked ->
     (Set.insert address asked, Set.notMember address asked)
-  when isNew $ writeChan stage.errands (Load address)
+  when isNew $ writeChan stage.errands (Fetch address)
 
 forgotten :: Stage -> Live -> Jni ()
 forgotten stage live = for_ live.wanted $ \address -> when ("file:" `T.isPrefixOf` address) $ do
@@ -161,7 +161,7 @@ errand stage vm = attached vm $ \env -> forever $ do
   next <- readChan stage.errands
   runJni stage.cache env . framed $ do
     arrival <- case next of
-      Load address -> fmap (Loaded address) <$> loaded address
+      Fetch address -> fmap (Fetched address) <$> loaded address
       Keep from path -> do
         isSaved <- call stage.activity shrink from (T.pack path) longest
         pure (if isSaved then Just (Stored path) else Nothing)
@@ -184,7 +184,7 @@ loaded address = do
 drain :: Stage -> Jni [FilePath]
 drain stage = do
   arrivals <- liftIO (atomicModifyIORef' stage.arrived ([],))
-  for_ [(address, bitmap) | Loaded address bitmap <- arrivals] $ \(address, bitmap) -> do
+  for_ [(address, bitmap) | Fetched address bitmap <- arrivals] $ \(address, bitmap) -> do
     liftIO (modifyIORef' stage.pictures (Map.insert address bitmap))
     known <- liftIO (readIORef stage.lives)
     for_ known $ \live -> when (live.wanted == Just address) $ wear stage live bitmap

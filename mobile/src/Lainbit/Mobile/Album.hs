@@ -4,8 +4,10 @@ module Lainbit.Mobile.Album
   , gathered
   , addressOf
   , sourceAt
+  , homeOf
   ) where
 
+import Data.Char (isAlphaNum)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
 import Data.Text (Text)
@@ -14,7 +16,7 @@ import Data.Time.Clock (UTCTime)
 import Data.Time.Clock.POSIX (utcTimeToPOSIXSeconds)
 import Lainbit.Notes (PageName)
 import Lainbit.Picture (Picture (..))
-import Lainbit.Store (Store, pictureNames, picturePath)
+import Lainbit.Store (Media (..), Store, mediaNames, mediaPath)
 import Numeric (showIntAtBase)
 
 type Album = Map Text FilePath
@@ -28,21 +30,26 @@ data Shot = Shot
   }
   deriving stock (Show, Eq)
 
-scheme :: Text
-scheme = "picture:"
+schemeOf :: Media -> Text
+schemeOf = \case
+  Pictures -> "picture:"
+  Sounds -> "sound:"
 
-gathered :: Store -> IO Album
-gathered store = do
-  names <- pictureNames store
-  pure (Map.fromList [(scheme <> name, picturePath store name) | name <- names])
+gathered :: Media -> Store -> IO Album
+gathered media store = do
+  names <- mediaNames store media
+  pure (Map.fromList [(schemeOf media <> name, mediaPath store media name) | name <- names])
 
 addressOf :: Album -> Picture -> Maybe Text
 addressOf album picture
   | any (`T.isPrefixOf` picture.source) ["https://", "http://"] = Just picture.source
   | otherwise = ("file:" <>) . T.pack <$> Map.lookup picture.source album
 
-sourceAt :: Store -> UTCTime -> (Text, FilePath)
-sourceAt store now = (scheme <> name, picturePath store name)
+homeOf :: Media -> Store -> Text -> FilePath
+homeOf media store = mediaPath store media . T.filter isAlphaNum . T.drop (T.length (schemeOf media))
+
+sourceAt :: Media -> Store -> UTCTime -> (Text, FilePath)
+sourceAt media store now = (schemeOf media <> name, mediaPath store media name)
   where
     name = T.pack (showIntAtBase 36 (digits !!) ticks "")
     ticks = floor (utcTimeToPOSIXSeconds now * 1_000_000_000) :: Integer

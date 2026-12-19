@@ -14,6 +14,7 @@ module Lainbit.Mobile.Footsteps
   , keepTip
   , keepStudies
   , keepPlaces
+  , keepSounds
   ) where
 
 import Control.Exception (IOException, try)
@@ -39,12 +40,14 @@ import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
 import Lainbit.Mobile.Studies (Studies, everything)
 import Lainbit.Mobile.Syllabus (Syllabus (hasTip), untouched)
+import Lainbit.Mobile.Tape (Sound (..), Tape (sounds), silent)
 import Lainbit.Mobile.Welcome (welcome)
 import Lainbit.Notes (Page (..), PageName)
 import Lainbit.Progress (Progress, emptyProgress)
 import Lainbit.Questions (Answers, Shelf (file))
 import Lainbit.Store
-  ( Store
+  ( Media (..)
+  , Store
   , exclusively
   , loadAnswers
   , loadExam
@@ -70,7 +73,9 @@ load device = do
   progress <- loadProgress store
   exam <- loadExam store
   answers <- loadAnswers store
-  album <- gathered store
+  album <- gathered Pictures store
+  recordings <- gathered Sounds store
+  lengths <- recalled Map.empty (recordingTimes folder)
   shelves <- fromMaybe [] <$> bundled device "questions/index.json"
   clock <- recalled Nothing (ticking folder)
   language <- recalled idle.language (tongue folder)
@@ -87,6 +92,7 @@ load device = do
       { recent
       , exam
       , album
+      , tape = silent (Map.intersectionWith Sound recordings lengths)
       , practice = idle {shelves, answers, language, board, subject}
       , clock
       , opened = Set.fromList opened
@@ -203,6 +209,7 @@ saved
   , greeting
   , enrolment
   , whereabouts
+  , recordingTimes
     :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
@@ -214,6 +221,7 @@ hint folder = folder <> "/tip.txt"
 greeting folder = folder <> "/greeted.txt"
 enrolment folder = folder <> "/studies.txt"
 whereabouts folder = folder <> "/lectures.txt"
+recordingTimes folder = folder <> "/sounds.txt"
 
 remember :: Model -> IO Model
 remember model = do
@@ -248,6 +256,12 @@ keepTip model = do
 keepStudies :: Model -> IO Model
 keepStudies model = do
   when (isJust model.store) (stored (enrolment model.folder) model.studies)
+  pure model
+
+keepSounds :: Model -> IO Model
+keepSounds model = do
+  when (isJust model.store) $
+    stored (recordingTimes model.folder) (Map.map (.seconds) model.tape.sounds)
   pure model
 
 keepPlaces :: Model -> IO Model

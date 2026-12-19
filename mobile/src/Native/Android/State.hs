@@ -18,6 +18,7 @@ module Native.Android.State
   , entryOf
   , imageView
   , webView
+  , seekBar
   ) where
 
 import Control.Concurrent.Chan (Chan)
@@ -48,12 +49,14 @@ data Stage = Stage
   , arrived :: IORef [Arrival]
   , wished :: IORef (Maybe FilePath)
   , player :: IORef (Maybe (Ref MediaPlayer))
+  , voice :: IORef (Maybe (Ref MediaPlayer))
+  , recorder :: IORef (Maybe (Ref MediaRecorder))
   , expected :: IORef (Maybe Double)
   }
 
-data Errand = Load Text | Keep Text FilePath
+data Errand = Fetch Text | Keep Text FilePath
 
-data Arrival = Loaded Text (Ref Bitmap) | Stored FilePath
+data Arrival = Fetched Text (Ref Bitmap) | Stored FilePath
 
 data Edge = Edge
   { thickness :: Double
@@ -163,6 +166,9 @@ label live = assume live.view
 
 entryOf :: Live -> Ref Entry
 entryOf live = assume live.view
+
+seekBar :: Live -> Ref SeekBar
+seekBar live = assume live.view
 
 webView :: Live -> Ref WebView
 webView live = assume live.view

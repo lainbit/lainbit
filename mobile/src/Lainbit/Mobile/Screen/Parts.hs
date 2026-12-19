@@ -2,6 +2,7 @@ module Lainbit.Mobile.Screen.Parts
   ( Place (..)
   , partList
   , jotTool
+  , spokenOn
   , goal
   , shapeOf
   , wordsOf
@@ -14,6 +15,8 @@ import Data.Maybe (isJust)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
+import Data.Time.Calendar (Day)
+import Lainbit.Calendar qualified as Calendar
 import Lainbit.Mobile.Lessons
 import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model
@@ -155,23 +158,27 @@ goal setting model topic name = case setting of
       | otherwise = label ([keyed "state", ink muted] <> body 400 14) "Anotar"
     writing = Jot topic name
     snapping = jotTool True "camera" "Foto do caderno" (Snap page (Just topic.title))
+    speaking = jotTool True "microphone" "Gravar áudio" (Dictate page (Just topic.title) (spokenOn model.today))
     note =
       column
         [keyed "note", margin 6 (-gutter) 18 16]
         ( if isJust written
             then
               [ outline model page Nothing
-              , row
-                  [keyed "tools", hug, margin 4 0 0 12, gap 2]
-                  [jotTool True "pencil" "Escrever" writing, snapping]
+              , flow
+                  [keyed "tools", margin 4 0 0 12]
+                  [jotTool True "pencil" "Escrever" writing, snapping, speaking]
               ]
             else
               [ label
                   ([keyed "unwritten", ink muted, least 40, padding 4 gutter 4 gutter, onTap writing] <> copyText)
                   "Escreva aqui"
-              , row [keyed "tools", hug, margin 4 0 0 12] [snapping]
+              , flow [keyed "tools", margin 4 0 0 12] [snapping, speaking]
               ]
         )
+
+spokenOn :: Day -> Text
+spokenOn day = "Explicação de " <> Calendar.dateOf day <> " de " <> T.take 4 (Calendar.nameOf day)
 
 jotTool :: Bool -> Text -> Text -> Msg -> View Msg
 jotTool isWorded shape title msg =

@@ -17,7 +17,7 @@ import Native.Android.Paint
 import Native.Android.Picture
 import Native.Android.State
 import Native.Java
-import Native.Jni (Chars (..), Jni, call, constant, new, nil, upcast)
+import Native.Jni (Chars (..), Jni, call, constant, new, nil, static, upcast)
 import Native.View (Color (..), Prop (..), PropKey (..), Widget (..), rgb)
 
 assign :: Stage -> Prop -> Live -> Jni ()
@@ -36,11 +36,16 @@ assign stage prop live = case prop of
   Bold | isText live -> do
     current <- call (label live) getTypeface
     call (label live) setTypefaceStyle current boldStyle
+  Ink color | live.kind == Slider -> tinted color >>= call (seekBar live) setProgressBackgroundTintList
   Ink color | isText live -> do
     call (label live) setTextColor (channels color)
     call (label live) setHintTextColor (channels (Faded 0.6 color))
   Tint color
     | live.kind == Image -> call (imageView live) setColorFilter (channels color)
+    | live.kind == Slider -> do
+        shade <- tinted color
+        call (seekBar live) setProgressTintList shade
+        call (seekBar live) setThumbTintList shade
     | live.kind == Field -> do
         bar <- new gradient
         call bar setColor (channels color)
@@ -105,6 +110,10 @@ assign stage prop live = case prop of
   Unclip | isGroup live -> do
     call (group live) setClipChildren False
     call (group live) setClipToPadding False
+  Level position total | live.kind == Slider -> do
+    call (seekBar live) setMax (fromIntegral total)
+    call (seekBar live) setProgress (fromIntegral position)
+  Awake -> call live.view setKeepScreenOn True
   Daylight -> call stage.activity setDaylight True
   Film video start | live.kind == Player -> do
     page <- decodeUtf8 <$> readAsset stage "player.html"
@@ -112,6 +121,7 @@ assign stage prop live = case prop of
   _ -> pure ()
   where
     change = update stage live
+    tinted = static colorStateList . channels
 
 premiere :: Text -> Int -> Text
 premiere video start = "https://bit.lain.app/?video=" <> video <> "&start=" <> T.pack (show start)
@@ -178,6 +188,7 @@ unassign stage key live = case key of
     void (change (\l -> l {revealing = False}))
     call live.view setFocusableInTouchMode False
     call live.view setFocusable False
+  KAwake -> call live.view setKeepScreenOn False
   KDaylight -> call stage.activity setDaylight False
   _ -> pure ()
   where

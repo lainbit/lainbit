@@ -38,6 +38,7 @@ library
                       Lainbit.Mobile.Pieces
                       Lainbit.Mobile.Planning
                       Lainbit.Mobile.Practice
+                      Lainbit.Mobile.Recorder
                       Lainbit.Mobile.Rehearsal
                       Lainbit.Mobile.Rich
                       Lainbit.Mobile.Screen.Areas
@@ -85,18 +86,21 @@ library
                       Lainbit.Mobile.Studies
                       Lainbit.Mobile.Syllabus
                       Lainbit.Mobile.Tokens
+                      Lainbit.Mobile.Tape
                       Lainbit.Mobile.Theater
                       Lainbit.Mobile.Trail
                       Lainbit.Mobile.Update
                       Lainbit.Mobile.Welcome
                       Lainbit.Mobile.Writing
                       Lainbit.Mobile.Writing.Block
+                      Lainbit.Mobile.Writing.Caption
                       Lainbit.Mobile.Writing.CardTag
                       Lainbit.Mobile.Writing.Figure
                       Lainbit.Mobile.Writing.Lettering
                       Lainbit.Mobile.Writing.Marks
                       Lainbit.Mobile.Writing.Table
                       Lainbit.Mobile.Writing.Toolbar
+                      Lainbit.Mobile.Writing.Voice
                       Native.Diff
                       Native.Runtime
                       Native.View

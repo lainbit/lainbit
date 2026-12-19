@@ -45,6 +45,7 @@ propertyOf = \case
   Opacity -> "alpha"
   Turn -> "rotation"
   Squeeze -> "scaleX"
+  Flatten -> "scaleY"
 
 cancelMotions :: Live -> Jni ()
 cancelMotions live = for_ live.motions $ \animator -> do

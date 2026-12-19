@@ -17,11 +17,13 @@ import Lainbit.Mobile.Session
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (isWritten, reading)
 import Lainbit.Mobile.Writing.Figure (sheet)
+import Lainbit.Mobile.Writing.Voice (playback)
 import Lainbit.Notes (Card (..))
 import Lainbit.Outline (Block (..))
 import Lainbit.Picture qualified as Picture
 import Lainbit.Progress (Progress (..))
 import Lainbit.Roadmap (Topic (..))
+import Lainbit.Sound qualified as Sound
 import Lainbit.Srs (CardState (..), Grade (..))
 import Lainbit.Srs qualified as Srs
 import Native.View
@@ -77,6 +79,8 @@ solved model card =
     lapses = maybe 0 (.lapses) (Map.lookup card.cardId model.progress.cards)
     links = (fst (lookOf model card.page)).tone
     written block
+      | Just sound <- Sound.fromText block.text =
+          playback model sound [padding 8 0 8 (fromIntegral block.indent * 26)]
       | Just picture <- Picture.fromText block.text =
           sheet model picture [padding 10 0 10 (fromIntegral block.indent * 26)]
       | otherwise = worded block

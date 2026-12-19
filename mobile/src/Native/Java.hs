@@ -20,6 +20,11 @@ data AssetManager
 data InputStream
 data AssetFile
 data MediaPlayer
+data MediaRecorder
+data PlaybackParams
+data SeekBar
+data ColorStateList
+data OnSeekBarChangeListener
 data Clipboard
 data Clip
 data Uri
@@ -75,7 +80,9 @@ instance Java Activity where
   className = "android/app/Activity"
 instance Java MainActivity where
   type Super MainActivity = Activity
-  type Interfaces MainActivity = '[OnClickListener, OnLayoutChangeListener, Runnable]
+  type
+    Interfaces MainActivity =
+      '[OnClickListener, OnLayoutChangeListener, OnSeekBarChangeListener, Runnable]
   className = "lainbit/MainActivity"
 instance Java Resources where className = "android/content/res/Resources"
 instance Java DisplayMetrics where className = "android/util/DisplayMetrics"
@@ -83,6 +90,14 @@ instance Java AssetManager where className = "android/content/res/AssetManager"
 instance Java InputStream where className = "java/io/InputStream"
 instance Java AssetFile where className = "android/content/res/AssetFileDescriptor"
 instance Java MediaPlayer where className = "android/media/MediaPlayer"
+instance Java MediaRecorder where className = "android/media/MediaRecorder"
+instance Java PlaybackParams where className = "android/media/PlaybackParams"
+instance Java SeekBar where
+  type Super SeekBar = View
+  className = "android/widget/SeekBar"
+instance Java ColorStateList where className = "android/content/res/ColorStateList"
+instance Java OnSeekBarChangeListener where
+  className = "android/widget/SeekBar$OnSeekBarChangeListener"
 instance Java Clipboard where className = "android/content/ClipboardManager"
 instance Java Clip where className = "android/content/ClipData"
 instance Java Uri where className = "android/net/Uri"
@@ -210,6 +225,12 @@ takePicture = Method "takePicture"
 shrink :: Method MainActivity (Text -> Text -> Int32 -> Jni Bool)
 shrink = Method "shrink"
 
+askMicrophone :: Method MainActivity (Jni ())
+askMicrophone = Method "askMicrophone"
+
+checkSelfPermission :: Method Context (Text -> Jni Int32)
+checkSelfPermission = Method "checkSelfPermission"
+
 setContentView :: Method Activity (Ref View -> Jni ())
 setContentView = Method "setContentView"
 
@@ -257,6 +278,75 @@ prepare = Method "prepare"
 
 startPlaying :: Method MediaPlayer (Jni ())
 startPlaying = Method "start"
+
+setDataPath :: Method MediaPlayer (Text -> Jni ())
+setDataPath = Method "setDataSource"
+
+pausePlaying :: Method MediaPlayer (Jni ())
+pausePlaying = Method "pause"
+
+isPlaying :: Method MediaPlayer (Jni Bool)
+isPlaying = Method "isPlaying"
+
+getCurrentPosition :: Method MediaPlayer (Jni Int32)
+getCurrentPosition = Method "getCurrentPosition"
+
+seekTo :: Method MediaPlayer (Int32 -> Jni ())
+seekTo = Method "seekTo"
+
+setPlaybackParams :: Method MediaPlayer (Ref PlaybackParams -> Jni ())
+setPlaybackParams = Method "setPlaybackParams"
+
+playbackParams :: New PlaybackParams (Jni (Ref PlaybackParams))
+playbackParams = New
+
+setSpeed :: Method PlaybackParams (Float -> Jni (Ref PlaybackParams))
+setSpeed = Method "setSpeed"
+
+mediaRecorder :: New MediaRecorder (Ref Context -> Jni (Ref MediaRecorder))
+mediaRecorder = New
+
+setAudioSource
+  , setOutputFormat
+  , setAudioEncoder
+  , setAudioEncodingBitRate
+  , setAudioSamplingRate
+    :: Method MediaRecorder (Int32 -> Jni ())
+setAudioSource = Method "setAudioSource"
+setOutputFormat = Method "setOutputFormat"
+setAudioEncoder = Method "setAudioEncoder"
+setAudioEncodingBitRate = Method "setAudioEncodingBitRate"
+setAudioSamplingRate = Method "setAudioSamplingRate"
+
+setOutputFile :: Method MediaRecorder (Text -> Jni ())
+setOutputFile = Method "setOutputFile"
+
+prepareRecording, startRecording, stopRecording, releaseRecorder :: Method MediaRecorder (Jni ())
+prepareRecording = Method "prepare"
+startRecording = Method "start"
+stopRecording = Method "stop"
+releaseRecorder = Method "release"
+
+setMax, setProgress :: Method SeekBar (Int32 -> Jni ())
+setMax = Method "setMax"
+setProgress = Method "setProgress"
+
+setProgressTintList
+  , setProgressBackgroundTintList
+  , setThumbTintList
+    :: Method SeekBar (Ref ColorStateList -> Jni ())
+setProgressTintList = Method "setProgressTintList"
+setProgressBackgroundTintList = Method "setProgressBackgroundTintList"
+setThumbTintList = Method "setThumbTintList"
+
+setOnSeekBarChangeListener :: Method SeekBar (Ref OnSeekBarChangeListener -> Jni ())
+setOnSeekBarChangeListener = Method "setOnSeekBarChangeListener"
+
+colorStateList :: Static ColorStateList (Int32 -> Jni (Ref ColorStateList))
+colorStateList = Static "valueOf"
+
+setKeepScreenOn :: Method View (Bool -> Jni ())
+setKeepScreenOn = Method "setKeepScreenOn"
 
 release :: Method MediaPlayer (Jni ())
 release = Method "release"
