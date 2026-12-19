@@ -45,6 +45,7 @@ library
                       Lainbit.Mobile.Screen.Drawer
                       Lainbit.Mobile.Screen.Exam
                       Lainbit.Mobile.Screen.Exam.AnswerCard
+                      Lainbit.Mobile.Screen.Exam.Calendar
                       Lainbit.Mobile.Screen.Exam.Charts
                       Lainbit.Mobile.Screen.Exam.Dates
                       Lainbit.Mobile.Screen.Exam.Desk

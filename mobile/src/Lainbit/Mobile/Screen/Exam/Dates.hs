@@ -8,14 +8,7 @@ import Data.List (nub, sort)
 import Data.Maybe (isJust, maybeToList)
 import Data.Text (Text)
 import Data.Text qualified as T
-import Data.Time.Calendar
-  ( Day
-  , addDays
-  , addGregorianMonthsClip
-  , dayOfWeek
-  , fromGregorian
-  , toGregorian
-  )
+import Data.Time.Calendar (Day)
 import Lainbit.Calendar
 import Lainbit.Dates
 import Lainbit.Exam (Plan (..))
@@ -23,7 +16,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Menu
 import Lainbit.Mobile.Milestones
 import Lainbit.Mobile.Model
-import Lainbit.Mobile.Pieces (gridOf)
+import Lainbit.Mobile.Screen.Exam.Calendar
 import Lainbit.Mobile.Screen.Exam.Desk
 import Lainbit.Mobile.Tokens
 import Native.View
@@ -105,7 +98,17 @@ milestone model index one =
            ]
         <> [ column
                [keyed "panel", padding 4 14 18 14, gap 12]
-               [calendar model one, options model one]
+               [ calendar
+                   Calendar
+                     { hue = coral
+                     , today = model.today
+                     , month = model.milestones.month
+                     , chosen = (.deadline.day) <$> one.found
+                     , turn = Dating . Turning
+                     , choose = Dating . Marking one
+                     }
+               , options model one
+               ]
            | isOpen
            ]
     )
@@ -120,53 +123,6 @@ milestone model index one =
     noteLook
       | isNear = [ink (legible accent)] <> body 700 14
       | otherwise = [ink muted] <> body 400 14
-
-calendar :: Model -> Row -> View Msg
-calendar model one =
-  column
-    [keyed "calendar", limit 380, gap 6]
-    [ row
-        [keyed "head"]
-        [ turn "chevron-left" (-1)
-        , label
-            ([keyed "month", grow, centered, ink foreground] <> body 700 16)
-            (monthYearOf first)
-        , turn "chevron-right" 1
-        ]
-    , gridOf 7 2 2 (map weekday [6, 0, 1, 2, 3, 4, 5] <> map blankDay [1 .. skipped] <> map dayCell days)
-    ]
-  where
-    (year, month, _) = toGregorian model.milestones.month
-    first = fromGregorian year month 1
-    days = takeWhile (< addGregorianMonthsClip 1 first) (iterate (addDays 1) first)
-    skipped = fromEnum (dayOfWeek first) `mod` 7
-    turn shape step =
-      stack
-        [keyed shape, width 44, height 44, onTap (Dating (Turning (addGregorianMonthsClip step first)))]
-        [icon shape 20 foreground [keyed "icon", place Middle Middle]]
-    weekday index =
-      label
-        ([keyed ("weekday-" <> number index), grow, centered, ink muted, padding 4 0 4 0] <> body 400 13)
-        (T.toLower (T.take 3 (T.concat (take 1 (drop index weekdayNames)))))
-    blankDay :: Int -> View Msg
-    blankDay index = column [keyed ("blank-" <> number index), grow, height 44] []
-    dayCell day =
-      stack
-        ( [ keyed (nameOf day)
-          , grow
-          , height 44
-          , corner radius.control
-          , onTap (Dating (Marking one day))
-          ]
-            <> [fill coral.tone | isChosen day]
-            <> [stroke 2 line | day == model.today, not (isChosen day)]
-        )
-        [label ([keyed "date", hug, place Middle Middle] <> dateLook day) (number (numberOf day))]
-    isChosen day = fmap (.deadline.day) one.found == Just day
-    dateLook day
-      | isChosen day = [ink darkInk] <> body 600 16
-      | day < model.today = [ink muted] <> body 400 16
-      | otherwise = [ink foreground] <> body 600 16
 
 options :: Model -> Row -> View Msg
 options model one =
