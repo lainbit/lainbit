@@ -17,25 +17,22 @@ module Lainbit.Questions
   , carded
   , drillOf
   , scores
-  , weakest
   , topicsOn
   , missedFrom
   , holds
   , sourceName
-  , creditOf
   , cardOf
   , isCarded
   , hasDrawnOptions
   ) where
 
-import Control.Applicative ((<|>))
 import Data.Aeson (FromJSON (..), ToJSON, Value, withObject, (.!=), (.:), (.:?))
 import Data.Aeson.Types (Parser)
 import Data.Char (chr, ord)
 import Data.List (elemIndex, find, sortBy)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (isJust, listToMaybe, mapMaybe, maybeToList)
+import Data.Maybe (isJust, mapMaybe, maybeToList)
 import Data.Ord (Down (..), comparing)
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -43,9 +40,8 @@ import Data.Time.Calendar (Day)
 import GHC.Generics (Generic)
 import Lainbit.Board (examName)
 import Lainbit.Curriculum (curriculum)
-import Lainbit.Exam (Board (..), Drill (..), Plan (..), boardName, weakTracks)
+import Lainbit.Exam (Board (..), Drill (..), boardName)
 import Lainbit.Format (Kind (Done, Task), prefix, tagged)
-import Lainbit.Mock (weakArea)
 import Lainbit.Outline (Block (..))
 import Lainbit.Paper
 import Lainbit.Roadmap (Slug, Topic (..))
@@ -225,11 +221,6 @@ scores answers =
           [(slug, (fromEnum answer.right, 1)) | answer <- Map.elems answers, slug <- answer.topics]
     weaker one other = compare (one.right * other.total) (other.right * one.total)
 
-weakest :: Plan -> Maybe Area
-weakest plan = weakArea plan.mocks <|> (listToMaybe (weakTracks plan) >>= areaOf)
-  where
-    areaOf track = find ((track `elem`) . tracksOf) [minBound .. maxBound]
-
 topicsOn :: [Shelf] -> Map Slug Int
 topicsOn = Map.unionsWith (+) . map (.topics)
 
@@ -253,13 +244,6 @@ holds codes shelf = any (edition `T.isPrefixOf`) codes
 
 sourceName :: Question -> Text
 sourceName question = examName question.exam <> maybe "" ((" " <>) . T.toUpper) question.edition
-
-creditOf :: Board -> Text
-creditOf = \case
-  Inep -> "Inep"
-  Unicamp -> "Comvest, Unicamp"
-  Unesp -> "Vunesp, Unesp"
-  board -> boardName board
 
 keyOwner :: Board -> Text
 keyOwner = \case

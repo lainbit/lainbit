@@ -9,7 +9,7 @@ import Data.ByteString qualified as BS
 import Data.List (permutations, subsequences)
 import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, isJust, listToMaybe, mapMaybe)
+import Data.Maybe (fromMaybe, isJust, listToMaybe, maybeToList)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -20,7 +20,7 @@ import Lainbit.Dates qualified as Dates
 import Lainbit.Editor (Field (cursor))
 import Lainbit.Editor qualified as Editor
 import Lainbit.Essay (Essay (..), Theme (Theme), gradeOf)
-import Lainbit.Exam (Board (Inep))
+import Lainbit.Exam (Board (Fuvest, Inep))
 import Lainbit.Exam qualified as Exam
 import Lainbit.Format qualified as Format
 import Lainbit.Mobile.Admission (Admission (..))
@@ -46,10 +46,9 @@ import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook qualified as Notebook
 import Lainbit.Mobile.Practice
   ( Practice (..)
-  , Training (Carding, Following, OnArea, OnTopic, OnYear, OnlyWrong, Speaking)
-  , here
+  , Round (..)
+  , Training (Carding, Focusing, Moving, OnBoard, Restarting)
   , idle
-  , pool
   )
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rehearsal
@@ -92,6 +91,7 @@ import Lainbit.Sisu qualified as Sisu
 import Lainbit.Sitting (Offer (..), offersOf)
 import Lainbit.Srs (Grade (..))
 import Lainbit.Study qualified as Study
+import Lainbit.Training (Focus (..), Pick (question), Subject (..))
 import Lainbit.Tree qualified as Tree
 import Native.Diff (NodeId, Op (..), patch, render)
 import Native.Runtime (App (..), Device (..), Window (..))
@@ -762,8 +762,11 @@ main = hspec $ do
       finished forgotten `shouldBe` False
       forgotten.exam.kept `shouldSatisfy` null
   describe "questions" $ do
-    let asking model = Practice.facing model.practice
+    let asking model = (.question) <$> (model.practice.ongoing >>= Practice.facing)
         codeOf model = fmap (.code) (asking model)
+        playing = foldl (\now msg -> now >>= app.update msg) . pure
+        wrongOn model = maybe 0 (\question -> if question.answer == 0 then 1 else 0) (asking model)
+        onSubject track = Train (Focusing (OnSubject (Subject track Nothing)))
     it "finds every paper and every topic in the curriculum" $ do
       found <- shelved
       length found `shouldSatisfy` (> 100)
@@ -772,53 +775,70 @@ main = hspec $ do
         paper <-
           Aeson.eitherDecodeStrict <$> bank ("questions/" <> shelf.file) :: IO (Either String [Question])
         fmap (not . null) paper `shouldBe` Right True
-    it "opens with one question and waits for an answer" $ do
+    it "opens a round of ten and waits for an answer" $ do
       model <- onBank [Tab (Vestibular Questions)]
       keysIn (app.view model) `shouldContain` ["exam-questions"]
       keysIn (app.view model) `shouldContain` ["options"]
       keysIn (app.view model) `shouldNotContain` ["verdict"]
+      keysIn (app.view model) `shouldNotContain` ["back"]
+      fmap (length . (.picks)) model.practice.ongoing `shouldBe` Just 10
     it "marks the answer once and goes on to another question" $ do
       model <- onBank [Tab (Vestibular Questions)]
-      replied <-
-        foldl
-          (\now msg -> now >>= app.update msg)
-          (pure model)
-          [Train (Practice.Reply 0), Train (Practice.Reply 1)]
+      replied <- playing model [Train (Practice.Reply 0), Train (Practice.Reply 1)]
       fmap (.chosen) (Map.elems replied.practice.answers) `shouldBe` [0]
       length replied.exam.drills `shouldBe` 1
       keysIn (app.view replied) `shouldContain` ["verdict"]
-      next' <- app.update (Train Following) replied
-      codeOf next' `shouldNotBe` codeOf model
+      next' <- app.update (Train (Moving 1)) replied
       codeOf next' `shouldSatisfy` isJust
-      next'.practice.picked `shouldBe` Nothing
+      codeOf next' `shouldNotBe` codeOf model
+      keysIn (app.view next') `shouldContain` ["back"]
+      back' <- app.update (Train (Moving (-1))) next'
+      codeOf back' `shouldBe` codeOf model
+      keysIn (app.view back') `shouldContain` ["verdict"]
+    it "ends with the score, what to review and another round" $ do
+      model <- onBank [Tab (Vestibular Questions)]
+      done <- playing model (concat (replicate 10 [Train (Practice.Reply 0), Train (Moving 1)]))
+      asking done `shouldBe` Nothing
+      keysIn (app.view done) `shouldContain` ["outcome"]
+      keysIn (app.view done) `shouldContain` ["lost"]
+      more <- app.update (Train Restarting) done
+      codeOf more `shouldSatisfy` isJust
+      fmap (.at) more.practice.ongoing `shouldBe` Just 0
     it "turns a wrong answer into a card only once" $ do
-      model <- onBank [Tab (Vestibular Questions), Train (OnTopic (Just "seres-vivos"))]
-      let wrong = maybe 0 (\question -> if question.answer == 0 then 1 else 0) (asking model)
-      done <-
-        foldl
-          (\now msg -> now >>= app.update msg)
-          (pure model)
-          [Train (Practice.Reply wrong), Train Carding, Train Carding]
+      model <- onBank [Practise (OnTopic "seres-vivos")]
+      done <- playing model [Train (Practice.Reply (wrongOn model)), Train Carding, Train Carding]
       length (allCards done.pages) `shouldBe` 1
       map (.carded) (Map.elems done.practice.answers) `shouldBe` [True]
-    it "follows the filters and drops a topic the other exam lacks" $ do
-      topic <- onBank [Practise (OnTopic (Just "seres-vivos"))]
+    it "goes to the subject of a topic and forgets it on another visit" $ do
+      topic <- onBank [Practise (OnTopic "seres-vivos")]
       take 1 topic.screens `shouldBe` [Vestibular Questions]
-      snd (here topic.exam topic.practice) `shouldBe` Nature
+      Practice.subjectHere topic.practice `shouldBe` Just (Subject Biology Nothing)
       fmap (elem "seres-vivos" . (.topics)) (asking topic) `shouldBe` Just True
-      math <- app.update (Train (OnArea Numeracy)) topic
-      math.practice.topic `shouldBe` Nothing
-      snd (here math.exam math.practice) `shouldBe` Numeracy
-      year <- app.update (Train (OnYear (Just 2023))) math
-      fmap (.year) (asking year) `shouldBe` Just 2023
-      wrong <- app.update (Train OnlyWrong) year
-      asking wrong `shouldBe` Nothing
-      keysIn (app.view wrong) `shouldContain` ["nothing"]
-    it "asks in one foreign language at a time" $ do
-      model <- onBank [Tab (Vestibular Questions), Train (OnArea Letters), Train (Speaking Spanish)]
-      let spoken = mapMaybe (.language) (pool model.practice)
-      spoken `shouldSatisfy` (not . null)
-      spoken `shouldSatisfy` all (== Spanish)
+      again <- app.update (Tab (Vestibular Questions)) topic
+      Practice.subjectHere again.practice `shouldBe` Just (Subject Portuguese Nothing)
+    it "remembers the subject and keeps the round when it is tapped again" $ do
+      model <- onBank [Tab (Vestibular Questions), onSubject Physics]
+      moved <- playing model [Train (Moving 1), onSubject Physics]
+      fmap (.at) moved.practice.ongoing `shouldBe` Just 1
+      later <- playing moved [Tab Journal, Tab (Vestibular Questions)]
+      Practice.focusOf later.practice `shouldBe` OnSubject (Subject Physics Nothing)
+      fmap (.at) later.practice.ongoing `shouldBe` Just 0
+    it "offers only the missed questions once there are some" $ do
+      model <- onBank [Tab (Vestibular Questions)]
+      keysIn (app.view model) `shouldNotContain` ["missed"]
+      wrong <- app.update (Train (Practice.Reply (wrongOn model))) model
+      keysIn (app.view wrong) `shouldContain` ["missed"]
+      retaking <- app.update (Train (Focusing OnMissed)) wrong
+      codeOf retaking `shouldBe` codeOf model
+      fmap (length . (.picks)) retaking.practice.ongoing `shouldBe` Just 1
+    it "asks in the chosen foreign language and trades Spanish for English elsewhere" $ do
+      let spanish = Subject Portuguese (Just Spanish)
+      model <- onBank [Tab (Vestibular Questions), Train (Focusing (OnSubject spanish))]
+      let spoken now = [pick.question.language | round' <- maybeToList now.practice.ongoing, pick <- round'.picks]
+      spoken model `shouldBe` replicate 10 (Just Spanish)
+      fuvest <- app.update (Train (OnBoard Fuvest)) model
+      Practice.subjectHere fuvest.practice `shouldBe` Just (Subject Portuguese (Just English))
+      keysIn (app.view fuvest) `shouldNotContain` ["Espanhol"]
   describe "essays" $ do
     let theme = Theme Inep Nothing "Tema"
         onEssay msgs = steps ([Tab (Vestibular Essays), BeginEssay theme] <> msgs)

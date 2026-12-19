@@ -12,7 +12,7 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Model hiding (Msg)
 import Lainbit.Mobile.Model qualified as Model
 import Lainbit.Mobile.Pieces
-import Lainbit.Mobile.Practice (Practice (..), Training (..))
+import Lainbit.Mobile.Practice (Practice (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Mobile.Writing (outline)
 import Lainbit.Progress (Mark (..))
@@ -27,6 +27,7 @@ import Lainbit.Roadmap
   , trackName
   )
 import Lainbit.Study qualified as Study
+import Lainbit.Training (Focus (OnTopic))
 import Native.View
 
 discipline :: Model -> Topic -> View Model.Msg
@@ -71,7 +72,7 @@ discipline model topic =
                        ( [ keyed "practice"
                          , ink (legible hue.tone)
                          , padding 4 0 4 0
-                         , onTap (Practise (OnTopic (Just topic.slug)))
+                         , onTap (Practise (OnTopic topic.slug))
                          ]
                            <> actionText
                        )

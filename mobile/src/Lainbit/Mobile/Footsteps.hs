@@ -9,17 +9,16 @@ module Lainbit.Mobile.Footsteps
   , bundled
   , practising
   , keepAnswers
-  , keepLanguage
+  , keepPractice
   , keepClock
   ) where
 
 import Control.Exception (IOException, try)
 import Control.Monad (void, when)
 import Data.Aeson (FromJSON, decodeStrict)
-import Data.List (sortOn)
+import Data.List (unfoldr)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (catMaybes, fromMaybe, isJust)
-import Data.Ord (Down (..))
+import Data.Maybe (fromMaybe, isJust)
 import Data.Set qualified as Set
 import Data.Text (Text)
 import Data.Text qualified as T
@@ -35,8 +34,7 @@ import Lainbit.Mobile.Practice
 import Lainbit.Mobile.Session
 import Lainbit.Mobile.Settings (Settings (..), Start (..), standard)
 import Lainbit.Notes (PageName)
-import Lainbit.Questions (Answers)
-import Lainbit.Questions qualified as Questions
+import Lainbit.Questions (Answers, Shelf (file))
 import Lainbit.Store
   ( exclusively
   , loadAnswers
@@ -66,6 +64,7 @@ load device = do
   shelves <- fromMaybe [] <$> bundled device "questions/index.json"
   clock <- recalled Nothing (ticking folder)
   language <- recalled idle.language (tongue folder)
+  (board, subject) <- recalled (idle.board, idle.subject) (desk folder)
   Saved pace teachers watches <- recalled fresh (saved folder)
   Footsteps recent opened folded <- recalled (Footsteps [] [] False) (footsteps folder)
   settings <- recalled standard (preferences folder)
@@ -74,7 +73,7 @@ load device = do
     (open device.window (Just store) today progress)
       { recent
       , exam
-      , practice = idle {shelves, answers, language}
+      , practice = idle {shelves, answers, language, board, subject}
       , clock
       , opened = Set.fromList opened
       , folded
@@ -99,15 +98,25 @@ bundled device path = decodeStrict <$> device.asset path
 
 practising :: Device -> Model -> IO Model
 practising device model
-  | fmap fst model.practice.loaded == Just place = pure (dealing model)
+  | isJust model.practice.ongoing = pure model
   | otherwise = do
-      found <-
-        traverse (bundled device . ("questions/" <>) . (.file)) (shelvesHere model.exam model.practice)
-      let newest = sortOn (\question -> (Down question.year, question.number)) (concat (catMaybes found))
-      pure (dealing model {practice = stocked place newest model.practice})
+      (today, _) <- moment
+      let plan = model.exam
+          (first, others) = splitAt 1 (missing plan model.practice)
+          gathering practice batches
+            | isReady today plan practice = pure practice
+            | otherwise = case batches of
+                [] -> pure practice
+                batch : later -> do
+                  found <- traverse opened batch
+                  gathering (stocked found practice) later
+      practice <- gathering model.practice (first : batchesOf 4 others)
+      pure model {practice = dealt today plan practice}
   where
-    place = here model.exam model.practice
-    dealing now = now {practice = dealt now.practice}
+    opened shelf = (shelf.file,) . fromMaybe [] <$> bundled device ("questions/" <> shelf.file)
+
+batchesOf :: Int -> [a] -> [[a]]
+batchesOf amount = takeWhile (not . null) . unfoldr (Just . splitAt amount)
 
 keepAnswers :: (Answers -> Answers) -> Model -> IO Model
 keepAnswers change model = do
@@ -121,10 +130,14 @@ keepClock clock model = do
   when (isJust model.store) (stored (ticking model.folder) clock)
   pure model {clock}
 
-keepLanguage :: Model -> IO Model
-keepLanguage model = do
-  when (isJust model.store) (stored (tongue model.folder) model.practice.language)
+keepPractice :: Model -> IO Model
+keepPractice model = do
+  when (isJust model.store) $ do
+    stored (tongue model.folder) practice.language
+    stored (desk model.folder) (practice.board, practice.subject)
   pure model
+  where
+    practice = model.practice
 
 recalled :: Read a => a -> FilePath -> IO a
 recalled usual path = do
@@ -156,11 +169,12 @@ freshen model = do
 fresh :: Saved
 fresh = Saved 5 [] []
 
-saved, footsteps, preferences, tongue, ticking :: FilePath -> FilePath
+saved, footsteps, preferences, tongue, desk, ticking :: FilePath -> FilePath
 saved folder = folder <> "/mobile.txt"
 footsteps folder = folder <> "/pages.txt"
 preferences folder = folder <> "/settings.txt"
 tongue folder = folder <> "/language.txt"
+desk folder = folder <> "/practice.txt"
 ticking folder = folder <> "/clock.txt"
 
 remember :: Model -> IO Model

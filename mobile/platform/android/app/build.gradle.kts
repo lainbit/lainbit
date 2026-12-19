@@ -24,7 +24,10 @@ android {
 }
 
 val boards = listOf("enem", "fuvest", "unicamp", "unesp")
-val props = listOf("Portuguese", "History", "flask", "SchoolMath", "Writing")
+val props = listOf(
+    "Biology", "Career", "Chemistry", "Geography", "History", "Physics", "Portuguese", "SchoolMath", "Society",
+    "Writing", "flask", "pencil",
+)
 
 val siteAssets by tasks.registering(Sync::class) {
     val site = rootDir.resolve("../../../frontend/public")

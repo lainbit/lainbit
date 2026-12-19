@@ -1,161 +1,219 @@
 module Lainbit.Mobile.Practice
   ( Practice (..)
   , Training (..)
+  , Round (..)
   , idle
   , trained
+  , unfocused
+  , speaking
+  , focusOf
+  , subjectHere
+  , topicsHere
   , here
+  , boards
+  , missedHere
+  , isReady
+  , missing
   , stocked
   , dealt
-  , shelvesHere
-  , boards
-  , pool
-  , languages
   , facing
-  , following
+  , asking
+  , replied
+  , repliedTo
+  , rightsOf
   ) where
 
 import Control.Applicative ((<|>))
-import Control.Monad (mfilter)
-import Data.List (find, partition)
+import Data.Foldable (toList)
+import Data.List (find, partition, sortOn)
+import Data.Map.Strict (Map)
 import Data.Map.Strict qualified as Map
-import Data.Maybe (fromMaybe, listToMaybe, mapMaybe)
+import Data.Maybe (fromMaybe, isJust, listToMaybe)
+import Data.Ord (Down (..))
 import Data.Text (Text)
-import Lainbit.Exam (Board (..), Plan)
-import Lainbit.Exam qualified as Exam
-import Lainbit.Questions (Answers, Area (..), Language (..), Question, Shelf, tracksOf, weakest)
-import Lainbit.Questions qualified as Questions
-import Lainbit.Roadmap (Slug, Track)
+import Data.Time.Calendar (Day)
+import Lainbit.Exam (Board (..), Chosen (..), Plan (..))
+import Lainbit.Questions
+  ( Answers
+  , Language (English)
+  , Question (code)
+  , Score (..)
+  , Shelf (..)
+  , holds
+  , isRight
+  , missedFrom
+  , scores
+  )
+import Lainbit.Roadmap (Slug, Track (Portuguese))
+import Lainbit.Training
 
 data Practice = Practice
   { shelves :: [Shelf]
-  , loaded :: Maybe ((Board, Area), [Question])
+  , bank :: Map Text [Question]
   , answers :: Answers
   , board :: Maybe Board
-  , area :: Maybe Area
-  , topic :: Maybe Slug
-  , year :: Maybe Int
-  , onlyWrong :: Bool
+  , subject :: Subject
+  , focus :: Maybe Focus
   , language :: Language
-  , order :: [Text]
-  , picked :: Maybe Int
-  , turns :: Int
+  , ongoing :: Maybe Round
+  }
+
+data Round = Round
+  { picks :: [Pick]
+  , at :: Int
+  , replies :: Map Text Int
+  , isTurning :: Bool
   }
 
 data Training
   = OnBoard Board
-  | OnArea Area
-  | OnTrack Track
-  | OnTopic (Maybe Slug)
-  | OnYear (Maybe Int)
-  | OnlyWrong
-  | Speaking Language
+  | Focusing Focus
   | Reply Int
-  | Following
+  | Moving Int
+  | Restarting
   | Carding
+  deriving stock (Show, Eq)
 
 idle :: Practice
 idle =
   Practice
     { shelves = []
-    , loaded = Nothing
+    , bank = Map.empty
     , answers = Map.empty
     , board = Nothing
-    , area = Nothing
-    , topic = Nothing
-    , year = Nothing
-    , onlyWrong = False
+    , subject = Subject Portuguese Nothing
+    , focus = Nothing
     , language = English
-    , order = []
-    , picked = Nothing
-    , turns = 0
+    , ongoing = Nothing
     }
 
-trained :: Training -> Practice -> Practice
-trained training practice = case training of
+trained :: Plan -> Training -> Practice -> Practice
+trained plan training practice = case training of
   OnBoard board ->
-    practice
-      { board = Just board
-      , year = Nothing
-      , topic = mfilter (const (any (covers practice.topic) (shelvesOf board practice))) practice.topic
-      }
-  OnArea area -> practice {area = Just area, topic = Nothing}
-  OnTrack track -> practice {area = find ((track `elem`) . tracksOf) [minBound .. maxBound], topic = Nothing}
-  OnTopic Nothing -> practice {topic = Nothing}
-  OnTopic topic ->
-    practice
-      { topic
-      , area = Nothing
-      , year = Nothing
-      , board = mfilter (any (covers topic) . (`shelvesOf` practice)) practice.board
-      }
-  OnYear year -> practice {year}
-  OnlyWrong -> practice {onlyWrong = not practice.onlyWrong}
-  Speaking language -> practice {language}
+    turned
+      practice
+        { board = Just board
+        , subject = fromMaybe practice.subject (subjectHere practice)
+        , focus = Just (kept board)
+        }
+  Focusing (OnSubject subject) -> turned practice {board = Just (here plan practice), subject, focus = Just (OnSubject subject)}
+  Focusing focus -> turned practice {focus = Just (aimed practice.subject focus)}
+  Moving step -> practice {ongoing = moved step <$> practice.ongoing}
+  Restarting -> practice {ongoing = Nothing}
   _ -> practice
+  where
+    kept board = case focusOf practice of
+      OnSubject subject | subject `notElem` subjects board -> OnSubject (Subject subject.track (Just English))
+      focus -> focus
+    turned changed
+      | place changed == place practice = changed
+      | otherwise = changed {ongoing = Nothing}
+    place now = (here plan now, focusOf now)
+    moved step now = now {at = now.at + step, isTurning = True}
 
-covers :: Maybe Slug -> Shelf -> Bool
-covers topic shelf = maybe False (`Map.member` shelf.topics) topic
+unfocused :: Practice -> Practice
+unfocused practice = practice {focus = Nothing, ongoing = Nothing}
 
-shelvesOf :: Board -> Practice -> [Shelf]
-shelvesOf board = filter ((== board) . (.exam)) . (.shelves)
+speaking :: Language -> Practice -> Practice
+speaking spoken practice = practice {language = spoken}
+
+focusOf :: Practice -> Focus
+focusOf practice = fromMaybe (OnSubject practice.subject) practice.focus
+
+subjectHere :: Practice -> Maybe Subject
+subjectHere = subjectOf . focusOf
 
 boards :: Practice -> [Board]
 boards practice = filter (\board -> any ((== board) . (.exam)) practice.shelves) [minBound .. maxBound]
 
-here :: Plan -> Practice -> (Board, Area)
-here plan practice = (board, area)
+shelvesOf :: Board -> Practice -> [Shelf]
+shelvesOf board = filter ((== board) . (.exam)) . (.shelves)
+
+here :: Plan -> Practice -> Board
+here plan practice = fromMaybe Inep (find reaches preferred <|> listToMaybe preferred)
   where
     known = boards practice
-    preferred = filter (`elem` known) (map (.board) plan.exams) <> known
-    board =
-      fromMaybe Inep $
-        mfilter (`elem` known) practice.board
-          <|> find (any (covers practice.topic) . (`shelvesOf` practice)) preferred
-          <|> listToMaybe preferred
-    own = shelvesOf board practice
-    areas = map (.area) own
-    topical = (.area) <$> find (covers practice.topic) own
-    wanted = fromMaybe Letters (practice.area <|> topical <|> weakest plan)
-    area = fromMaybe wanted (find (== wanted) areas <|> listToMaybe areas)
+    preferred = filter (`elem` known) (toList practice.board <> map (.board) plan.exams) <> known
+    reaches board = any (covers (focusOf practice)) (shelvesOf board practice)
+
+topicsHere :: Plan -> Practice -> [Slug]
+topicsHere plan practice = foldMap (`topicsFor` shelvesOf (here plan practice) practice) (subjectHere practice)
+
+missedHere :: Plan -> Practice -> [Text]
+missedHere plan practice = missedFrom (here plan practice) practice.answers
 
 shelvesHere :: Plan -> Practice -> [Shelf]
-shelvesHere plan practice = filter ((== area) . (.area)) (shelvesOf board practice)
+shelvesHere plan practice =
+  sortOn
+    (\shelf -> (Down shelf.year, isJust shelf.edition))
+    (filter isWanted (shelvesOf (here plan practice) practice))
   where
-    (board, area) = here plan practice
+    focus = focusOf practice
+    isWanted shelf
+      | focus == OnMissed = holds (missedHere plan practice) shelf
+      | otherwise = covers focus shelf
 
-stocked :: (Board, Area) -> [Question] -> Practice -> Practice
-stocked place questions practice = practice {loaded = Just (place, questions)}
-
-languages :: Practice -> [Language]
-languages practice = filter (`elem` mapMaybe (.language) (questionsOf practice)) [minBound .. maxBound]
-
-questionsOf :: Practice -> [Question]
-questionsOf = foldMap snd . (.loaded)
-
-pool :: Practice -> [Question]
-pool practice = filter fits questions
+missing :: Plan -> Practice -> [Shelf]
+missing plan practice = take 1 others <> withMissed <> drop 1 others
   where
-    questions = questionsOf practice
-    isChoosing = length (languages practice) > 1
-    fits question =
-      maybe True (`elem` question.topics) practice.topic
-        && (not isChoosing || maybe True (== practice.language) question.language)
-        && maybe True (== question.year) practice.year
-        && (not practice.onlyWrong || maybe False (not . (.right)) (Map.lookup question.code practice.answers))
+    (withMissed, others) = partition (holds (missedHere plan practice)) (absent plan practice)
 
-dealt :: Practice -> Practice
-dealt practice = practice {order = map (.code) (fresh <> seen), picked = Nothing, turns = 0}
+absent :: Plan -> Practice -> [Shelf]
+absent plan practice = filter ((`Map.notMember` practice.bank) . (.file)) (shelvesHere plan practice)
+
+stocked :: [(Text, [Question])] -> Practice -> Practice
+stocked found practice = practice {bank = Map.union (Map.fromList found) practice.bank}
+
+isReady :: Day -> Plan -> Practice -> Bool
+isReady today plan practice =
+  null left
+    || focusOf practice /= OnMissed
+      && not (any (holds (missedHere plan practice)) left)
+      && length (picksFor today plan practice) >= roundSize
   where
-    (seen, fresh) = partition ((`Map.member` practice.answers) . (.code)) (pool practice)
+    left = absent plan practice
 
-facing :: Practice -> Maybe Question
-facing practice = do
-  code <- listToMaybe practice.order
-  find ((== code) . (.code)) (questionsOf practice)
-
-following :: Practice -> Practice
-following practice
-  | null rest = (dealt practice) {turns = practice.turns + 1}
-  | otherwise = practice {order = rest, picked = Nothing, turns = practice.turns + 1}
+picksFor :: Day -> Plan -> Practice -> [Pick]
+picksFor today plan practice = case focusOf practice of
+  OnMissed -> retaken practice.answers questions
+  OnTopic _ -> focused today practice.answers questions
+  OnSubject _ -> mixed today practice.answers (take commonTopics topics) weak questions
   where
-    rest = drop 1 practice.order
+    topics = topicsHere plan practice
+    weak = [score.slug | score <- scores practice.answers, isWeak score, score.slug `elem` topics]
+    questions =
+      [ question
+      | shelf <- shelvesHere plan practice
+      , question <- Map.findWithDefault [] shelf.file practice.bank
+      , fits practice.language (focusOf practice) question
+      ]
+
+commonTopics :: Int
+commonTopics = 8
+
+isWeak :: Score -> Bool
+isWeak score = score.total >= 2 && score.right * 10 < score.total * 7
+
+dealt :: Day -> Plan -> Practice -> Practice
+dealt today plan practice =
+  practice
+    { ongoing =
+        Just Round {picks = picksFor today plan practice, at = 0, replies = Map.empty, isTurning = False}
+    }
+
+facing :: Round -> Maybe Pick
+facing now = listToMaybe (drop now.at now.picks)
+
+asking :: Round -> Maybe Question
+asking = fmap (.question) . facing
+
+repliedTo :: Round -> Question -> Maybe Int
+repliedTo now question = Map.lookup question.code now.replies
+
+replied :: Question -> Int -> Round -> Round
+replied question index now = now {replies = Map.insert question.code index now.replies}
+
+rightsOf :: Round -> Int
+rightsOf now =
+  length
+    [() | pick <- now.picks, fmap (isRight pick.question) (repliedTo now pick.question) == Just True]

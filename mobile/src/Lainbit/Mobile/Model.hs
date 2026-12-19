@@ -43,6 +43,7 @@ import Lainbit.Properties qualified as Properties
 import Lainbit.Roadmap (Slug, Topic (..), Track (..))
 import Lainbit.Srs (Grade)
 import Lainbit.Store (Store)
+import Lainbit.Training (Focus)
 import Lainbit.Tree qualified as Tree
 import Native.Runtime (Window (..))
 import Native.View (Contact)
@@ -155,7 +156,7 @@ data Msg
   | Replan Exam.Change
   | Know Topic
   | Train Training
-  | Practise Training
+  | Practise Focus
   | Propose Text
   | BeginEssay Theme
   | Edit Int Edit

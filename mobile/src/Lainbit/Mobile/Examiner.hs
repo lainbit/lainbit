@@ -14,8 +14,7 @@ import Lainbit.Mobile.Admission (Admission (..), listed)
 import Lainbit.Mobile.Clock qualified as Clock
 import Lainbit.Mobile.Footsteps
 import Lainbit.Mobile.Model
-import Lainbit.Mobile.Practice (Practice (..), trained)
-import Lainbit.Mobile.Practice qualified as Practice
+import Lainbit.Mobile.Practice (Practice (..), speaking)
 import Lainbit.Mobile.Rehearsal
 import Lainbit.Mock
 import Lainbit.Questions (Question (..), Shelf (..), answered, drillOf)
@@ -25,7 +24,7 @@ import Native.Runtime (Device)
 
 rehearse :: Step -> Model -> IO (Model, Maybe Corner)
 rehearse step model = case step of
-  Speaking language -> staying <$> keepLanguage model {practice = trained (Practice.Speaking language) model.practice}
+  Speaking language -> staying <$> keepPractice model {practice = speaking language model.practice}
   Keeping
     | Just draft <- rehearsal.draft
     , isCountable draft.counts -> do

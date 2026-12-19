@@ -28,7 +28,12 @@ import Lainbit.Mobile.Milestones (Milestones (..), dated, unopened, walked)
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Notebook (Notebook (..))
 import Lainbit.Mobile.Notebook qualified as Notebook
-import Lainbit.Mobile.Practice (Practice (..), Training (Carding, Following), following, trained)
+import Lainbit.Mobile.Practice
+  ( Practice (..)
+  , Training (Carding, Focusing, Reply)
+  , trained
+  , unfocused
+  )
 import Lainbit.Mobile.Practice qualified as Practice
 import Lainbit.Mobile.Rehearsal (rested)
 import Lainbit.Mobile.Session
@@ -99,31 +104,38 @@ update device msg model = case msg of
         | answers -> revise replanned (Progress.recordNote today)
         | Exam.Begin <- change -> pure replanned {screens = [Vestibular Today]}
         | otherwise -> pure replanned
-  Practise training ->
-    again (Go (Vestibular Questions)) model {practice = trained training model.practice}
-  Train Following -> pure model {practice = following model.practice}
-  Train (Practice.Reply index) -> case Practice.facing model.practice of
-    Just question | isNothing model.practice.picked -> do
-      (today, _) <- moment
-      answered <-
+  Practise focus -> do
+    left <- leave model
+    training
+      (Focusing focus)
+      (visiting (Vestibular Questions) left {practice = unfocused left.practice})
+  Train (Reply index)
+    | Just now <- model.practice.ongoing
+    , Just question <- Practice.asking now
+    , Nothing <- Practice.repliedTo now question -> do
+        (today, _) <- moment
+        answered <-
+          keepAnswers
+            (Questions.answered today question index)
+            model {practice = model.practice {ongoing = Just (Practice.replied question index now)}}
+        drilled <- replanning (maybe id Exam.drilled (Questions.drillOf today question index)) answered
+        revise drilled (Progress.recordNote today)
+  Train Carding
+    | Just question <- model.practice.ongoing >>= Practice.asking
+    , Just topic <- listToMaybe (mapMaybe Study.topicAt question.topics) -> do
+        let blocks = concat [page.blocks | page <- model.pages, sameName page.name topic.title]
+            written = filter (not . T.null . (.text)) blocks
+        saved <-
+          if Questions.isCarded question blocks
+            then pure model
+            else
+              record
+                model
+                topic.title
+                ((if null written then [] else blocks) <> Questions.cardOf question)
         keepAnswers
-          (Questions.answered today question index)
-          model {practice = model.practice {picked = Just index}}
-      drilled <- replanning (maybe id Exam.drilled (Questions.drillOf today question index)) answered
-      revise drilled (Progress.recordNote today)
-    _ -> pure model
-  Train Carding -> case Practice.facing model.practice of
-    Just question | Just topic <- listToMaybe (mapMaybe Study.topicAt question.topics) -> do
-      let blocks = concat [page.blocks | page <- model.pages, sameName page.name topic.title]
-          written = filter (not . T.null . (.text)) blocks
-      saved <-
-        if Questions.isCarded question blocks
-          then pure model
-          else record model topic.title ((if null written then [] else blocks) <> Questions.cardOf question)
-      keepAnswers
-        (Questions.carded question)
-        saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
-    _ -> pure model
+          (Questions.carded question)
+          saved {notebook = Notebook.gather (nameOf saved.today) saved.pages}
   Propose content
     | "\n" `T.isInfixOf` content
     , Just theme <- Essay.ownTheme [] proposal ->
@@ -190,9 +202,7 @@ update device msg model = case msg of
     if maybe False Clock.isOver clock
       then device.play "chime.wav" *> keepClock clock model
       else pure model {clock}
-  Train training ->
-    keepLanguage model {practice = trained training model.practice, choosing = Nothing}
-      >>= practising device
+  Train step -> training step model
   Back ->
     leave model >>= \left ->
       preparing device . charting $
@@ -334,8 +344,11 @@ update device msg model = case msg of
         }
   where
     again = update device
+    training step now =
+      keepPractice now {practice = trained now.exam step now.practice, choosing = Nothing}
+        >>= practising device
     entering now = case now.screens of
-      Vestibular Questions : _ -> practising device now
+      Vestibular Questions : _ -> practising device now {practice = unfocused now.practice}
       _ -> preparing device now
     charting now
       | take 1 now.screens == [Atlas] =

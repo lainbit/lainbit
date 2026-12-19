@@ -2,6 +2,7 @@ module Lainbit.Mobile.Choices
   ( Mark (..)
   , choiceRow
   , choiceInk
+  , choiceGround
   , isBold
   ) where
 
@@ -21,7 +22,7 @@ choiceRow key mark pick badge content =
       , padding 12 18 12 12
       , corner radius.bar
       , gap 14
-      , fill ground
+      , fill (choiceGround mark)
       ]
         <> map onTap (maybeToList pick)
     )
@@ -35,12 +36,13 @@ choiceRow key mark pick badge content =
         [badge]
     , content
     ]
-  where
-    ground = case mark of
-      Correct -> green.tone
-      Mistaken -> danger
-      Marked -> blue.tone
-      _ -> panel
+
+choiceGround :: Mark -> Color
+choiceGround = \case
+  Correct -> green.tone
+  Mistaken -> danger
+  Marked -> blue.tone
+  _ -> panel
 
 isBold :: Mark -> Bool
 isBold = (`elem` [Marked, Correct, Mistaken])

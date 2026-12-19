@@ -19,7 +19,7 @@ module Lainbit.Mobile.Screen.Exam.Desk
   , spentOn
   ) where
 
-import Data.List (sort)
+import Data.List (find, sort)
 import Data.Map.Strict qualified as Map
 import Data.Set qualified as Set
 import Data.Text (Text)
@@ -40,11 +40,11 @@ import Lainbit.Mobile.Look
 import Lainbit.Mobile.Menu
 import Lainbit.Mobile.Model
 import Lainbit.Mobile.Pieces
-import Lainbit.Mobile.Practice (Training (..))
 import Lainbit.Mobile.Tokens
 import Lainbit.Paper (Area (..))
 import Lainbit.Roadmap (Slug, Topic (..), trackName)
 import Lainbit.Study qualified as Study
+import Lainbit.Training (Focus (..), Subject (..), subjects)
 import Native.View
 
 data Errand = Errand
@@ -99,11 +99,12 @@ errandOf model item = case item.task of
       { title = "Questões de " <> trackName track
       , kind = "Treino"
       , notes = ["De provas antigas, refazendo as que errar."]
-      , target = Practise (OnTrack track)
+      , target = maybe (Go (Vestibular Questions)) (Practise . OnSubject) (subjectFor track)
       , act = "Achar questões"
       }
   where
     titleOf slug = maybe slug (.title) (Study.topicAt slug)
+    subjectFor track = find ((== track) . (.track)) (subjects Inep)
     toned track =
       Errand
         { hue = toneOf track
